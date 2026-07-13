@@ -845,6 +845,12 @@ with open(idx_file, 'w') as f:
     echo -ne "  Highlighting anchor verses..."
     python3 "$SCRIPT_DIR/transforms/transform_anchor_verses.py" "$OUTPUT_DIR/chapters"
 
+    # Web-only: a standalone single Bible verse (italic quote + (Book c:v) alone
+    # in a <p> or single-verse blockquote) becomes a verse card, matching the PDF.
+    # Runs after anchor-verses so the four anchors keep their special callout.
+    echo -ne "  Carding standalone verses..."
+    python3 "$SCRIPT_DIR/transforms/transform_verse_cards.py" "$OUTPUT_DIR/chapters"
+
     # Manual asterisk endnotes: link each `word*` marker to its `<p>* ...` note
     # so the reader can click from marker to note and back. The PDF adds page
     # pointers; on the web it is a plain jump. See scripts/lib/footnote_refs.py.
