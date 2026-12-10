@@ -1,0 +1,176 @@
+# Edition 2 on the web reader (inthemindofgod.com)
+
+The upcoming Second Edition lives in `editions/2nd-edition/` and is published
+**only** on the web reader at inthemindofgod.com/mind until print (~2030). The
+First Edition (`editions/1st-edition/`) is frozen. Never edit it.
+
+**The rule (Brandan):** every Edition 2 addition, including glossary and index
+entries, is visibly labeled "New in the upcoming Second Edition" on the web, so a
+buyer of the printed book or ebook (the First Edition) is never misled.
+
+First shipped 2026-12-10: Mind `720b749`, itmog `aac6248`.
+
+---
+
+## Adding more Edition 2 content: the whole loop
+
+### 1. Write it into `editions/2nd-edition/` with markers
+
+Wrap every new block in markers on their own lines:
+
+```markdown
+<!-- ED2:START optional note -->
+
+## A New Section
+
+*A one-line italic note saying this is new in the upcoming Second Edition.*
+
+...
+
+<!-- ED2:END -->
+```
+
+- Markers must enclose **whole blocks**: complete sections, paragraphs, objection
+  pairs, or study groups. Never open one inside a paragraph or a list.
+- Keep the visible italic note. The note keeps even unstyled HTML honest.
+- Objections: put the markers *between* objection pairs. The objection-card
+  transform ends a card at a marker.
+- Study groups: same idea, between `**Topic:** refs` paragraphs.
+- **Glossary entry** (`appendix-r-glossary.md`): wrap the single entry paragraph
+  in markers, and end its text with `*New in the upcoming Second Edition.*`.
+  The popover turns that sentence into a badge.
+- **Topical index** (`content/index-data/topical-index.json`): a new headword
+  gets `"edition": 2` on the entry AND on each location. A new location on an
+  existing headword gets `"edition": 2` on that location only. Phrases must
+  occur verbatim in the chapter markdown once `*` is stripped. Avoid quote marks.
+- **Glossary index** (`glossary-index.json`): `"edition": 2` on new terms.
+- **Scripture index**: regenerate `content/appendix-p-scripture-index.md` with
+  `engine/indexing/build_scripture_index.py <content dir>`. References found
+  only inside ED2 markers come out as `Ch. N (Ed. 2)`.
+- A **new chapter-level section** needs no TOC work. chapters.json picks up
+  the `##` headings, and the label transform flags the ones inside markers.
+
+### 2. Build
+
+```bash
+cd ~/Anna/Mind && ./engine/build.sh 2nd-edition web-html
+```
+
+About 45 s. Look for this line in the output:
+
+```
+done (labeled N pages: ...; chapters.json flags: ...; scripture index Ed. 2 links: X retargeted, Y to region top; topical legend: yes)
+```
+
+`Y to region top` means a verse wasn't quoted verbatim in the new material, so
+its link falls back to the first new section. That's fine, just worth a glance.
+The build exits with an error if an ED2 region isn't self-contained (unbalanced
+div/aside/ul).
+
+### 3. Copy into the reader (selective, never the whole build)
+
+```bash
+cd ~/inthemindofgod.com
+python3 scripts/sync_edition2.py --dry-run   # which pages it will take
+python3 scripts/sync_edition2.py
+```
+
+It copies only the pages carrying Edition 2 material, plus appendix-p/q/r and
+copyright. It merges just those pages' chapters.json entries and copies
+glossary.json. It runs the song chips, undoes the chips' whitespace-only churn
+in other pages, and checks every index/glossary deep link. Then it regenerates
+`search-index.json` and prints `git diff --stat`.
+
+**Why selective:** the live pages and the engine output differ in markup
+(itmog's own July 2026 verse-card transform vs the engine's later port), and
+About the Author has a hand edit on the live site (the inthemindofgod.com/contact
+link). A full copy would rewrite about 44 pages for no content reason. The
+`ix-`/`glx-` anchor ids in untouched pages were verified identical between
+builds. The script re-checks that every time and stops if any anchor misses.
+About 42 "legacy heading misses" are normal and pre-existing: the old
+Scripture-index linker points at heading ids that never existed, and those links
+land at page top.
+
+If the script reports `!! <page> changed outside the Edition 2 set`, that's drift.
+Stop and look before deploying.
+
+### 4. Review, commit explicit paths, deploy
+
+```bash
+cd ~/inthemindofgod.com
+git diff --stat                      # expect only the Edition 2 pages + chapters.json,
+                                     # glossary.json, search-index.json
+git add <explicit paths>             # NEVER git add -A (index.html may hold unrelated work)
+git commit -m "..."
+./deploy.sh                          # takes no args; push + VPS pull + nginx purge
+```
+
+Commit the Mind side too, with explicit paths. Leave the Edition 1 stamp noise
+(`editions/1st-edition/VERSION.txt`, its copyright pages, output PDFs) alone.
+
+### 5. Verify live
+
+- `https://inthemindofgod.com/mind/chapter/6?x=1`: badges + gold margin rule;
+  `?s=<new-section-id>#<id>` shows the badge below the top bar.
+- Sidebar section tags + chapter-row "Ed. 2" chip (sidebar and mobile modal).
+- `/mind/chapter/appendix-q`, `appendix-p`, `appendix-r`: legends + markers;
+  the glossary filter still finds new entries.
+- Glossary popover on a new term shows the badge line.
+- Search finds the new text and names the new section ("in ...").
+- Assets: fetch the versioned `reader.css?v=` / `reader.js?v=` the page
+  references, not the bare URL (Cloudflare keeps assets a year).
+- Dark + light, desktop + 390 px.
+
+Local preview without the Mac's broken PHP:
+
+```bash
+# router: /mind/chapter/{slug} -> mind/index.php?chapter={slug}
+docker run -d --rm --name itmog-dev -v ~/inthemindofgod.com:/app:ro \
+  -v <dir with router.php>:/router:ro -p 8097:8097 -w /app php:8.4-cli \
+  php -S 0.0.0.0:8097 -t /app /router/router.php
+```
+
+```php
+<?php // router.php
+$p = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+if (preg_match('#^/mind/chapter/([^/]+)/?$#', $p, $m)) { $_GET['chapter'] = $m[1]; chdir('/app/mind'); require '/app/mind/index.php'; return true; }
+return false;
+```
+
+Lint: `docker exec itmog-dev php -l /app/mind/index.php`; `node --check mind/reader.js`.
+
+---
+
+## How the labeling works (so you can change it)
+
+| Piece | Where | What it does |
+|---|---|---|
+| `transforms/transform_edition_labels.py` | Mind engine, web build only, runs LAST in the post-build block of `build-book.sh` | Wraps each ED2 region in `div.ed2[data-edition=2]`. Puts a `div.ed2-badge` eyebrow before every id'd h2/h3 inside it (`.ed2-badge-head`), or at the region top when it doesn't open with a heading. Glossary entries get only `p.ed2` (the filter needs bare `<p>` children of `.glossary`). Wraps Scripture-index `(Ed. 2)` in `span.ix-ed2` and retargets those links into the new material. Adds `div.ed2-legend` to p/q/r. Writes `ed2: true` (not front matter) + `ed2_sections` into chapters.json. Idempotent. |
+| `transform_objection_cards.py` | Mind | An `<!-- ED2:` marker ends a card body. Without it the last First Edition card swallowed the marker and the note. |
+| `indexing/index_anchors.py` + `inject_web_index.py` | Mind | `render_index_markdown(..., ed2=True)`: `(Ed. 2)` after flagged locations, an `ix-ed2-entry` tag after new headwords. Only the web injector passes `ed2=True`. The EPUB and PDF render byte-identically to before (verified). |
+| `build.sh` | Mind | Copies `glossary.json` into the flattened web-html output (it used to be lost). |
+| `mind/index.php` | itmog | `build_toc()` adds `is-ed2` + a `title` to section links in `ed2_sections` and to the chapter row when `ed2`. |
+| `mind/reader.css` | itmog | Bottom block "Second Edition material". The TOC "Ed. 2" chips are `::after`, so link text never changes (reader.js reads `.r-toc-section` textContent for search section names). Light theme uses solid `--gold-bright` (the foil gradient washed out on paper). |
+| `mind/reader.js` | itmog | Glossary popover: a definition ending "New in the upcoming Second Edition." gets that sentence moved to a badge line. `ed2-badge`/`ed2-legend` are skipped by the tooltip scanner. |
+| `scripts/build_search_index.py` | itmog | Rebuilds `search-index.json` from the pages on disk. |
+| `scripts/sync_edition2.py` | itmog | Step 3 above. |
+
+Wrapping a region in a div was safe because every heading feature uses
+descendant selectors: the per-heading Share/Bookmark pills (`h2[id], h3[id]` under
+`#article`), the scroll-spy, the `?s=` share previews in index.php (regex on the
+heading, then the first `<p>`), and section bookmarks (keyed by heading id).
+The only child-combinator consumers are the glossary (`.glossary > p`) and
+topical-index (`.topical-index > ul > li`) filters, and neither is wrapped.
+
+## Known gaps / later
+
+- Edition 2 still carries the First Edition ISBNs (TODO in `edition.toml`
+  before print).
+- Edition 2 PDF/EPUB are on hold (~2030). When they come, decide how print
+  marks ED2 material; nothing renders the markers there today.
+- The legacy Scripture-index linker anchors by **book name** (it finds the first
+  section citing that book), so many non-Ed. 2 references land in the wrong
+  section or on missing ids. This is pre-existing and Edition 1 behaves the same.
+  The Ed. 2 refs are retargeted correctly by the label transform.
+- `docs/deploy.md` still describes the old PristineGrace deploy path. The web
+  reader's home is inthemindofgod.com now (pristinegrace.org/mind 301s there).

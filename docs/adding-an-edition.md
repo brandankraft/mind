@@ -1,5 +1,8 @@
 # Adding an Edition
 
+> The Second Edition exists (`editions/2nd-edition/`, web-only until print). To add more
+> Edition 2 material and ship it to the web reader, follow [edition-2-web.md](edition-2-web.md).
+
 A second edition is a new subfolder under `editions/`. The engine is shared; you add content and config, not a new copy of the engine.
 
 ## Step 1: Create the edition directory
