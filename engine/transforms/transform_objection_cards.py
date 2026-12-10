@@ -116,9 +116,13 @@ def transform_one(html):
         return html, 0
 
     # Boundary markers. Includes <section/</section> so an objection body never
-    # swallows epub's section wrappers (which would break XHTML nesting).
+    # swallows epub's section wrappers (which would break XHTML nesting). An
+    # <!-- ED2:START/END --> marker (Second Edition additions) is a boundary too:
+    # without it the last First Edition card swallowed the marker plus the
+    # "next five objections are new" note, and the last new card swallowed the
+    # END marker, so transform_edition_labels could not find a clean region.
     BOUNDARY_RE = re.compile(
-        r'<h[1-3]\b|<hr\s*/?>|<aside\b|</?section\b',
+        r'<h[1-3]\b|<hr\s*/?>|<aside\b|</?section\b|<!--\s*ED2:',
         re.IGNORECASE,
     )
 

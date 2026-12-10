@@ -88,7 +88,9 @@ for section, locs in sorted(by_section.items()):
 for e in entries:
     e['locations'] = [l for l in e['locations'] if l['id'] in resolved]
 
-index_md = index_anchors.render_index_markdown(entries, 'web')
+# ed2=True: label Second Edition entries/locations (web reader only; EPUB keeps
+# calling without it, so its index is unchanged).
+index_md = index_anchors.render_index_markdown(entries, 'web', ed2=True)
 index_html = subprocess.run(
     ['pandoc', '--from', 'markdown+smart', '--to', 'html5'],
     input=index_md, capture_output=True, text=True).stdout

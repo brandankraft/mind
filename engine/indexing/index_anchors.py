@@ -212,17 +212,27 @@ def is_scripture_ref(term):
     return len(re.sub(r'[\d:\-–—,.\s]', '', t)) <= len(m.group(1)) + 6
 
 
-def _refs_html(entry, fmt):
+# Web-only Second Edition marker (render_index_markdown(..., ed2=True)). The
+# visible text stays "(Ed. 2)", the same convention the Scripture index uses; the
+# title spells it out. PDF/EPUB never pass ed2=True, so their output is unchanged.
+ED2_TITLE = 'New in the upcoming Second Edition'
+ED2_LOC_HTML = f'<span class="ix-ed2" title="{ED2_TITLE}">(Ed. 2)</span>'
+ED2_ENTRY_HTML = f'<span class="ix-ed2-entry">{ED2_TITLE}</span>'
+
+
+def _refs_html(entry, fmt, ed2=False):
     """PDF: plain, deduped, sorted page numbers (precomputed in entry['_pages']).
-    Web: clickable links to each location's anchor, labeled by section."""
+    Web: clickable links to each location's anchor, labeled by section. With
+    ed2=True, a location flagged "edition": 2 gets an "(Ed. 2)" marker."""
     if fmt == 'pdf':
         return ', '.join(str(p) for p in entry.get('_pages', []))
     return ', '.join(
         f'<a class="ixref" href="#{l["id"]}">{_esc(l.get("section", ""))}</a>'
+        + ((' ' + ED2_LOC_HTML) if ed2 and l.get('edition') == 2 else '')
         for l in entry.get('locations', []))
 
 
-def render_index_markdown(entries, fmt):
+def render_index_markdown(entries, fmt, ed2=False):
     """Generate the A-Z topical-index body as markdown (raw-HTML entries pandoc
     passes through). Proper index form: ONE alphabetical list with letter-group
     headers; subentries NEST under their main headword; see-also cross-refs are
@@ -267,11 +277,17 @@ def render_index_markdown(entries, fmt):
             gid = 'num' if letter == '#' else letter.lower()
             out.append(f'\n<h2 class="ix-group" id="ix-group-{gid}">{letter}</h2>\n')
         main = g['main']
-        main_refs = _refs_html(main, fmt) if main else ''
+        main_refs = _refs_html(main, fmt, ed2) if main else ''
+        # A whole headword that is new in Edition 2 ("edition": 2 on the entry)
+        # carries the full-wording tag right after the headword.
+        new_entry = ed2 and main is not None and main.get('edition') == 2
         out.append(f"- <strong>{_esc(term)}</strong>"
+                   + ((' ' + ED2_ENTRY_HTML) if new_entry else '')
                    + ((' ' + main_refs) if main_refs else '')
                    + see_html(g['see'], term))
         for s in sorted(g['subs'], key=lambda x: sort_key(x.get('sub', ''))):
-            srefs = _refs_html(s, fmt)
-            out.append(f"    - {_esc(s['sub'])}" + ((' ' + srefs) if srefs else ''))
+            srefs = _refs_html(s, fmt, ed2)
+            out.append(f"    - {_esc(s['sub'])}"
+                       + ((' ' + ED2_ENTRY_HTML) if ed2 and s.get('edition') == 2 else '')
+                       + ((' ' + srefs) if srefs else ''))
     return '\n'.join(out)

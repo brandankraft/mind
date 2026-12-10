@@ -965,6 +965,14 @@ with open(idx_file, 'w') as f:
             python3 "$SCRIPT_DIR/inject_web_glossary.py" "$POST_BUILD_DIR" "$BOOK_SOURCE_DIR/index-data/glossary-index.json"
         fi
 
+        # Second Edition labels (web only): badge + margin rule on every
+        # <!-- ED2:START/END --> region, "(Ed. 2)" markers + retargeted links in the
+        # Scripture index, legends on the index/glossary pages, and ed2 flags in
+        # chapters.json for the reader's TOC tags. Runs LAST: it reads the final
+        # card markup and the index/glossary anchors stamped above. No-op for an
+        # edition without ED2 markers (the First Edition).
+        python3 "$SCRIPT_DIR/transforms/transform_edition_labels.py" "$POST_BUILD_DIR" >&2
+
         # Add more post-build transforms here as needed
 
         echo -e " ${GREEN}done${NC}"

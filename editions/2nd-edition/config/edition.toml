@@ -1,0 +1,31 @@
+title = "A Thought in the Mind of God"
+subtitle = "A Systematic Theology"
+author = "Brandan Kraft"
+publisher = "Pristine Grace Publishing"
+version = "2.0.0"
+# Date of last edits for this version. Bump this together with `version`.
+# major.minor.patch: major = new edition, minor = content change (pages may
+# move), patch = corrections/cleanup with no pagination change.
+version_date = "December 10, 2026"
+# Reader-facing edition name on the copyright page (engine/stamp_version.py).
+edition_label = "Upcoming Second Edition (online)"
+# Second Edition is web-only until print (~2030). Every Edition 2 addition is
+# wrapped in <!-- ED2:START --> / <!-- ED2:END --> and labeled on the web.
+
+# ISBNs by edition type
+# TODO before print: the Second Edition needs its own ISBNs. These are still
+# the First Edition's numbers, carried over by the clone.
+isbn_paperback_7x10 = "979-8-9965852-0-5"
+isbn_hardcover_bw_7x10 = "979-8-9965852-1-2"
+isbn_hardcover_color_7x10 = "979-8-9965852-2-9"
+isbn_hardcover_color_8x11 = "979-8-9965852-3-6"
+isbn_ebook = "979-8-9965852-4-3"
+
+# Directory names (relative to edition root)
+content_dir = "content"
+output_base = "output"
+indexdata_dir = "content/index-data"
+
+# Output filename pattern (tokens: {slug}, {version}, {format})
+output_pattern = "{slug}-{version}-{format}"
+slug = "a-thought-in-the-mind-of-god"

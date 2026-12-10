@@ -66,7 +66,8 @@ def stamp(edition: str = "1st-edition") -> None:
     build_ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
     # Reader-facing printing line (two physical lines). Middot = not a dash.
-    line1 = f"First Edition · Version {version}"
+    edition_label = cfg.get("edition_label", "First Edition")
+    line1 = f"{edition_label} · Version {version}"
     line2 = f"Revised {version_date} · build {githash}"
 
     md_path = edir / "content" / "front-matter" / "03-copyright.md"

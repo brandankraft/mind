@@ -140,6 +140,9 @@ if [ "$FORMAT" = "web-html" ]; then
   # This matches the golden layout (HTML at root, chapters.json at root).
   cp "$SCRATCH_DIR/chapters"/*.html "$FINAL_OUTPUT_DIR/"
   cp "$SCRATCH_DIR/chapters.json" "$FINAL_OUTPUT_DIR/chapters.json"
+  # The glossary tooltip map (extract_glossary.py) lands beside chapters.json;
+  # keep it, or the reader's popovers never see new glossary entries.
+  [ -f "$SCRATCH_DIR/glossary.json" ] && cp "$SCRATCH_DIR/glossary.json" "$FINAL_OUTPUT_DIR/glossary.json"
   OUTPUT_DIR="$FINAL_OUTPUT_DIR"
   echo "  Artifact: $OUTPUT_DIR/chapters.json (+ *.html)"
 else

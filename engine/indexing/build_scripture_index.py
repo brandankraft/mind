@@ -9,7 +9,17 @@ import os
 import sys
 from collections import defaultdict
 
-BOOK_DIR = os.path.dirname(os.path.abspath(__file__))
+# Content dir: first CLI arg (e.g. editions/2nd-edition/content), as
+# docs/adding-an-edition.md documents; falls back to this script's own dir,
+# which was the original behavior.
+BOOK_DIR = (os.path.abspath(sys.argv[1]) if len(sys.argv) > 1
+            else os.path.dirname(os.path.abspath(__file__)))
+
+# Second Edition additions are wrapped in <!-- ED2:START ... --> / <!-- ED2:END -->.
+# A reference that occurs in a file ONLY inside those markers is labeled "(Ed. 2)"
+# (e.g. "Ch. 6 (Ed. 2)") so readers of the First Edition are not misled.
+_ED2_RE = re.compile(r'<!--\s*ED2:START.*?-->(.*?)<!--\s*ED2:END\s*-->', re.S)
+ED2_SUFFIX = " (Ed. 2)"
 
 # Bible book names and abbreviations
 BIBLE_BOOKS = [
@@ -130,7 +140,6 @@ def scan_file(filepath):
     lists, not places Scripture is quoted, discussed, or marshaled as evidence, so
     they don't belong in the Scripture Index (decision 2026-06-08, option B).
     """
-    refs = set()
     with open(filepath, encoding='utf-8') as f:
         content = f.read()
 
@@ -140,13 +149,19 @@ def scan_file(filepath):
     content = re.sub(r'(?ims)^##\s*For Further Study\b.*?(?=^\#{1,6}\s|\Z)', '', content)
     content = re.sub(r'(?is)\*\*For further study:?\*\*.*?(?=\n\n|\Z)', '', content)
 
-    # Match full names AND abbreviations; normalize the book to its canonical full
-    # name so "Rom. 8:30" and "Romans 8:30" collapse to one entry.
-    for m in _BOOK_REF_RE.finditer(content):
-        full = BOOK_FORMS[m.group(1)]
-        refs.add(f"{full} {m.group(2)}")
+    def refs_in(text):
+        # Match full names AND abbreviations; normalize the book to its canonical
+        # full name so "Rom. 8:30" and "Romans 8:30" collapse to one entry.
+        out = set()
+        for m in _BOOK_REF_RE.finditer(text):
+            out.add(f"{BOOK_FORMS[m.group(1)]} {m.group(2)}")
+        return out
 
-    return refs
+    ed2_text = ''.join(_ED2_RE.findall(content))
+    base_refs = refs_in(_ED2_RE.sub('', content))
+    ed2_only = refs_in(ed2_text) - base_refs
+
+    return base_refs, ed2_only
 
 def main():
     # Find all content files
@@ -173,12 +188,16 @@ def main():
 
     for filepath in files:
         label = get_chapter_label(filepath)
-        refs = scan_file(filepath)
+        refs, ed2_only = scan_file(filepath)
         for ref in refs:
             index[ref].add(label)
+        for ref in ed2_only:
+            index[ref].add(label + ED2_SUFFIX)
 
     # Sort references by Bible book order
-    sorted_refs = sorted(index.keys(), key=sort_key)
+    # Tiebreak on the ref string: "Genesis 9:2" and "Genesis 9:2-3" share a sort
+    # key, and set order varies between runs, so without it the output reorders.
+    sorted_refs = sorted(index.keys(), key=lambda r: (sort_key(r), r))
 
     # Generate markdown
     lines = []
@@ -207,7 +226,7 @@ def main():
         # Sort chapter labels
         labels = sorted(index[ref], key=lambda x: (
             0 if x.startswith("Ch.") else 1 if x.startswith("App.") else 2,
-            int(x.split()[-1]) if x.startswith("Ch.") else x
+            int(x.replace(ED2_SUFFIX, "").split()[-1]) if x.startswith("Ch.") else x
         ))
         label_str = ', '.join(labels)
         lines.append(f'- {ref} - {label_str}')
