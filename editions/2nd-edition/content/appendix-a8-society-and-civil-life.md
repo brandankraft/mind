@@ -117,6 +117,34 @@ Christ redeemed His people *"out of every kindred, and tongue, and people, and n
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Slavery" section, added in the Second Edition, December 2026 -->
+
+## On Slavery
+
+*This section is new in the upcoming Second Edition.*
+
+*"And he that stealeth a man, and selleth him, or if he be found in his hand, he shall surely be put to death"* (Exodus 21:16).
+
+Slavery is a terrible evil. One man takes another man's body, his work, his wife and his children, and calls them property. I don't have a softer word for it, and I don't want one.
+
+Look at how much that one verse covers. It condemns the man who steals him, the man who sells him, and the man who is found holding him. The American slave trade was built on stolen men. Every plantation that bought one was standing under that sentence, and many of the owners had a Bible in the house.
+
+The law also said, *"Thou shalt not deliver unto his master the servant which is escaped from his master unto thee"* (Deuteronomy 23:15). This country passed laws requiring the opposite. And when God introduced Himself to Moses, He was on the side of the slaves: *"I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows"* (Exodus 3:7).
+
+The critic will say the Bible allows slavery, and I won't hide his verses. Leviticus let Israel buy bondmen from the nations around them (Leviticus 25:44-46). Paul told servants to obey their masters (Ephesians 6:5). But Moses also allowed divorce, and Jesus said that was *"because of the hardness of your hearts"* (Matthew 19:8). The law put limits on things it never called good. And no Christian can reach back to Leviticus for permission, because Christ is the end of the law (Chapter 20).
+
+Paul was writing to people who were already in chains and had no power to break them. He told them how to live there, and he also told them, *"if thou mayest be made free, use it rather"* (1 Corinthians 7:21). He told the masters to quit threatening, because they had a Master in heaven too (Ephesians 6:9). And when he sent Onesimus home, he told Philemon to receive him *"not now as a servant, but above a servant, a brother beloved"* (Philemon 1:16). You can't own a man once you've understood that sentence.
+
+I believe God authors all things, and that includes this. It doesn't make slavery any less evil. Joseph was sold by his own brothers, and he told them, *"ye thought evil against me; but God meant it unto good"* (Genesis 50:20). God's purpose was good, and what they did was still wicked. No man gets to hide his sin behind God's decree.
+
+And it isn't over. Men, women and children are being bought and sold today, many of them for sex (Appendix A7). The man who pays for it is in the same trade.
+
+Christ bought people too, and He paid with His own blood. *"Ye are bought with a price; be not ye the servants of men"* (1 Corinthians 7:23). Every other buyer took a man's freedom. He gave us ours.
+
+**For further study:** Gen. 37:26-28; Gen. 50:20; Ex. 3:7-10; Ex. 21:16; Lev. 25:39-46; Deut. 15:12-15; Deut. 23:15-16; Job 31:13-15; Isa. 58:6; Amos 2:6; Matt. 7:12; Luke 4:18; 1 Cor. 7:21-23; Gal. 3:28; Eph. 6:5-9; Col. 4:1; 1 Tim. 1:9-10; Philem. 1:10-19; James 5:4; Rev. 18:11-13.
+
+<!-- ED2:END -->
+
 ## On Wealth and Poverty
 
 *"The LORD maketh poor, and maketh rich"* (1 Samuel 2:7).

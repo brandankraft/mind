@@ -3242,6 +3242,11 @@
    {
     "phrase": "Scripture says God authors evil for His purposes.",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "No man gets to hide his sin behind God's decree",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "sub": "God authors evil but does not sin",
@@ -6671,6 +6676,11 @@
    {
     "phrase": "dead to ALL the law. Christ is the rule",
     "section": "Appendix I"
+   },
+   {
+    "phrase": "no Christian can reach back to Leviticus for permission",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -27838,6 +27848,11 @@
    {
     "phrase": "Joseph in Egypt, Moses leading Israel out of bondage",
     "section": "Chapter 9"
+   },
+   {
+    "phrase": "Joseph was sold by his own brothers",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "sub": "meant for evil, God meant it for good",
@@ -44504,6 +44519,11 @@
    {
     "phrase": "In the framework, a corrupted process is redeemed.",
     "section": "Appendix G"
+   },
+   {
+    "phrase": "Christ bought people too, and He paid with His own blood",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -57963,10 +57983,23 @@
     "phrase": "Men who preached sovereign grace have owned slaves and defended it from the pulpit",
     "section": "Appendix A8",
     "edition": 2
+   },
+   {
+    "phrase": "Slavery is a terrible evil",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "The critic will say the Bible allows slavery",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "see_also": [
-   "Racism"
+   "Racism",
+   "Human trafficking",
+   "Onesimus",
+   "Christ, the end of the law"
   ]
  },
  {
@@ -58081,6 +58114,34 @@
    "Ekklesia",
    "Elders",
    "Participatory ecclesiology"
+  ]
+ },
+ {
+  "term": "Human trafficking",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Men, women and children are being bought and sold today",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Slavery"
+  ]
+ },
+ {
+  "term": "Onesimus",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "when he sent Onesimus home, he told Philemon to receive him",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Slavery"
   ]
  }
 ]

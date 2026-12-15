@@ -173,7 +173,7 @@ The appendices are not ornaments. They are the framework applied to specific dom
 
 **Appendix A7: Personal Ethics.** The purpose clause and the covenant clause applied to embodied ethics. Divorce and remarriage. Marriage and submission. Women at work and in the church. Homosexuality and God's love. Premarital sex. Pornography. Masturbation. Singleness. Birth control. Corporal punishment. Alcohol and drugs. Tobacco. Obesity. Euthanasia. The longest appendix in the book. Every section holds the covenant substance and rejects the Platonic body-denigration Appendix N diagnoses.
 
-**Appendix A8: Society and Civil Life.** "Sustained by His will" applied to the polity. Government and politics. Capital punishment. War. Gun control and self-defense. Racism. Wealth and poverty. Tithing. UFOs and aliens. Every question derives from the Author's sovereignty over social, political, and cosmic domains.
+**Appendix A8: Society and Civil Life.** "Sustained by His will" applied to the polity. Government and politics. Capital punishment. War. Gun control and self-defense. Racism. Slavery. Wealth and poverty. Tithing. UFOs and aliens. Every question derives from the Author's sovereignty over social, political, and cosmic domains.
 
 **Appendix A9: Hard Questions and Biblical Figures.** "Everything that exists" applied to theodicy and the edge cases. Suffering and theodicy. Natural disasters. Communication with the dead. Other religions. Judas. Pharaoh. Balaam's donkey. AI consciousness. Christianity in the age of AI. The Lord's Prayer. Derives from the universal clause, and shows the framework's reach into questions most systematic theologies leave unanswered.
 

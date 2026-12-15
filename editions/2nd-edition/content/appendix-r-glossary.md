@@ -839,6 +839,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Sinless perfection.** The teaching, in various Wesleyan and Holiness forms, that the believer can attain complete freedom from sin in this life. The framework denies it on architectural grounds. Regeneration flashes the firmware, but the old boot parameters keep sending their signals until the body itself is re-rendered: *"For the flesh lusteth against the Spirit, and the Spirit against the flesh"* (Galatians 5:17). The believer's holiness is perfect positionally, in Christ, and never perfected experientially before glory. To claim sinlessness now is to mistake the status for the experience. See Perfectionism, Continuous sanctification, Positional sanctification, Firmware, and Chapters 17 and 18.
 
+<!-- ED2:START -->
+
+**Slavery.** One man owning another as property. A terrible evil. The law put the man who stole a man and sold him to death (Exodus 21:16), and it limited what it never called good. No Christian can appeal to Leviticus for permission, because Christ is the end of the law. God's authorship of all things excuses no man who does it. See Racism, Redemption, Chapter 20, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Socinianism.** The sixteenth-century anti-Trinitarian movement that denied the deity of Christ, the Trinity, and penal substitution. Rejected on every count. The framework affirms the triune God, the eternal deity of the Son, and the cross as real penal substitution -- the blood satisfaction that turned away the Father's wrath for the elect. See Trinity, Penal substitutionary atonement, Propitiation, Arius / Arianism, and Chapters 6 and 15 and Appendix A1.
 
 **Sola Fide.** *"Faith alone."* The Reformation principle that the sinner is justified through faith alone, apart from works. The framework affirms it and guards it from the usual misreading: faith is not a work the sinner contributes but a fruit of the Spirit (Galatians 5:22), the *experience* of salvation rather than its cause. Faith is the instrument that receives, never the ground that earns -- the ground is Christ's righteousness imputed. Justification is by faith alone because faith looks away from itself to Christ alone. See Faith, Justification from eternity, Solus Christus, Sola Gratia, Monergism, and Chapters 15 and 30.

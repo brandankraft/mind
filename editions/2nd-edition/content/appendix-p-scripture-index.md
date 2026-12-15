@@ -66,11 +66,12 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 32:30 - Ch. 6, App. A2
 - Genesis 38:8-10 - App. A7
 - Genesis 38:9 - App. A7
-- Genesis 50:20 - App. A11
+- Genesis 50:20 - App. A11, App. A8 (Ed. 2)
 
 **Exodus**
 
 - Exodus 3:4 - Ch. 6
+- Exodus 3:7 - App. A8 (Ed. 2)
 - Exodus 3:13-14 - Ch. 6 (Ed. 2)
 - Exodus 3:14-15 - App. A1
 - Exodus 3:15 - Ch. 6 (Ed. 2), App. A1
@@ -89,6 +90,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Leviticus**
 
 - Leviticus 16:22 - Ch. 9
+- Leviticus 25:44-46 - App. A8 (Ed. 2)
 
 **Numbers**
 
@@ -106,6 +108,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Deuteronomy 7:6-8 - Ch. 25
 - Deuteronomy 18:10-12 - App. A9
 - Deuteronomy 21:20 - App. A7
+- Deuteronomy 23:15 - App. A8 (Ed. 2)
 - Deuteronomy 24:16 - Ch. 11
 - Deuteronomy 25:5-6 - App. A6 (Ed. 2)
 - Deuteronomy 29:29 - Ch. 6 (Ed. 2), App. A12
@@ -411,6 +414,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 18:17 - App. A5
 - Matthew 18:20 - Epilogue
 - Matthew 19:6 - Ch. 29, App. A6
+- Matthew 19:8 - App. A8 (Ed. 2)
 - Matthew 19:9 - App. A6, App. A7
 - Matthew 19:14 - App. A12
 - Matthew 21:13 - App. A10
@@ -743,6 +747,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 7:9 - App. A7
 - 1 Corinthians 7:14 - App. A6
 - 1 Corinthians 7:15 - App. A6, App. A7
+- 1 Corinthians 7:21 - App. A8 (Ed. 2)
+- 1 Corinthians 7:23 - App. A8 (Ed. 2)
 - 1 Corinthians 7:32 - App. A7
 - 1 Corinthians 7:39 - App. A6, App. A8 (Ed. 2)
 - 1 Corinthians 8:3 - Ch. 6 (Ed. 2)
@@ -859,6 +865,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 5:31-32 - Ch. 10, Ch. 26, App. A6, App. A7, App. J, App. N
 - Ephesians 5:32 - Ch. 10
 - Ephesians 6:1-4 - App. A6
+- Ephesians 6:5 - App. A8 (Ed. 2)
+- Ephesians 6:9 - App. A8 (Ed. 2)
 - Ephesians 6:12 - App. A2
 - Ephesians 6:16 - App. A2
 
@@ -962,6 +970,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Titus 2:3 - App. A7 (Ed. 2)
 - Titus 2:13 - Ch. 27
 - Titus 3:4-7 - Ch. 25
+
+**Philemon**
+
+- Philemon 1:16 - App. A8 (Ed. 2)
 
 **Hebrews**
 
