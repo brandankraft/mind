@@ -115,6 +115,15 @@ today, and commit the content first so the copyright stamp names that commit. `s
 targets in `topical-index.json` must be topical-index headwords, which can differ from the
 glossary's name for the same thing ("Jehovah (divine name)", not "Jehovah / YHWH").
 
+**The two "What's New in the Second Edition" pages update themselves.** `sync_edition2.py` ends by running
+`scripts/build_second_edition.py`, which rewrites `/second-edition/` (main site) and
+`/mind/chapter/second-edition` (reader). Brandan (2026-12-15) wants both current with every batch. Nothing is
+kept by hand: additions come from the ED2 markers, corrections from comparing the First Edition's text with the
+Second's (so the old wording shows beside the new), dates from git. So: commit the writing before syncing, keep
+`editions/1st-edition/content` frozen, and give every marker a title (`<!-- ED2:START "On X" section, added in the
+Second Edition, December 2026 -->`). After a hand edit to a live page, run `build_second_edition.py` and then
+`build_search_index.py` again. Commit `second-edition/` and `book-content/web-html/second-edition.html` too.
+
 ### 4. Review, commit explicit paths, deploy
 
 ```bash
