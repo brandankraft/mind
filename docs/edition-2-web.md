@@ -110,6 +110,12 @@ made by hand in the live page too, then `python3 scripts/build_search_index.py`.
 minor edits need no "new in the Second Edition" label; only new sections and entries do
 (Brandan, 2026-12-15).
 
+**Rewording a sentence can break an older index entry (2026-12-15).** Index phrases must match the text word for
+word, and Appendix B's section lists are quoted by many of them, so adding "Pacifism." to a list breaks the entries
+for its neighbors. `check_edition2.py` now flags these ("an edit reworded this index phrase"); update the phrase in
+`topical-index.json` or `glossary-index.json`. Also, a phrase lands on its FIRST match in the chapter: when a new
+section quotes the same verse earlier, give the older entry a phrase only its own section has.
+
 **Before building:** set `version_date` in `editions/2nd-edition/config/edition.toml` to
 today, and commit the content first so the copyright stamp names that commit. `see_also`
 targets in `topical-index.json` must be topical-index headwords, which can differ from the
