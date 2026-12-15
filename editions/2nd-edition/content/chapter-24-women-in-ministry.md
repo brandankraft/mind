@@ -50,9 +50,17 @@ In the one-man pulpit model, participation and teaching authority are the same t
 
 In the participatory model, the structure creates natural space. A woman can share a psalm, offer a word of encouragement, pray, ask a question, tell the body what God has done in her life. She can exercise her spiritual gifts (mercy, hospitality, exhortation, helps, giving) without exercising *teaching authority* over men, because in a body where everyone speaks, not every act of speaking is an act of teaching authority.
 
-This is closer to what the early church actually looked like. Priscilla helped teach Apollos (Acts 18:26). The daughters of Philip prophesied (Acts 21:9). Women were involved. They participated. They served. They spoke. But the authoritative teaching and the governance, the elder function, was restricted to men. And the two things coexisted without contradiction in a model where the body functioned as a body.
+This is closer to what the early church actually looked like. Priscilla helped teach Apollos (Acts 18:26). The daughters of Philip prophesied (Acts 21:9). Women were involved. They participated. They served. They spoke. But the authoritative teaching and the office of elder were restricted to men. And the two things coexisted without contradiction in a model where the body functioned as a body.
 
 The modern debate has been warped by the modern structure. When you have a one-man pulpit, the question becomes binary: can a woman stand behind it or not? But the New Testament never imagined a one-man pulpit. The New Testament imagined a body. And in a body, there's room for every member to function according to their gift, within the order that God established.
+
+<!-- ED2:START "office of elder" amendment, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition. The First Edition used the word "governance" in this chapter where this edition says "the office of elder."*
+
+I changed that word because it said more than I believe. Elders are men, and they lead by teaching and by example. But no elder governs the church by himself, and the elders don't govern it as a group either. The decisions belong to the whole congregation, and women have full authority in making them, the same as the men (Appendix A5). A woman can also lead in prayer, read the Scriptures, lead the singing, teach women and children, and teach a man privately the way Priscilla did (Appendix A7).
+
+<!-- ED2:END -->
 
 ## Incorrect Practice Doesn't Damn
 
@@ -101,7 +109,7 @@ Christ was tender. He wept at the tomb of Lazarus (John 11:35). He cooked breakf
 
 This is why participatory ecclesiology (Chapter 23) matters so much for women. In a one-man pulpit model, women are spectators. They sit and listen and maybe teach children in the back room. But in a participatory body where everyone contributes, *"every one of you hath a psalm, hath a doctrine, hath a tongue, hath a revelation, hath an interpretation"* (1 Corinthians 14:26), the gifts of mercy, encouragement, hospitality, exhortation, comfort, prayer, and wisdom are exercised by everyone, in real time, face to face. And in that environment, the woman who carries tenderness naturally isn't restricted. She's essential. She's the one holding the body together while the men are arguing about supralapsarianism.
 
-The restriction Paul placed is narrow: authoritative teaching and governance. The freedom is wide: everything else. And *everything else* is where most of the actual ministry happens.
+The restriction Paul placed is narrow: authoritative teaching and the office of elder. The freedom is wide: everything else. And *everything else* is where most of the actual ministry happens.
 
 ## Head Coverings
 

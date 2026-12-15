@@ -15117,7 +15117,7 @@
   "term": "Eldership",
   "locations": [
    {
-    "phrase": "the authoritative teaching and the governance -- the elder function -- was restricted to men",
+    "phrase": "the authoritative teaching and the office of elder were restricted to men",
     "section": "Chapter 24"
    },
    {
@@ -15131,6 +15131,11 @@
    {
     "phrase": "A good elder persuades",
     "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "they lead by teaching and by example",
+    "section": "Chapter 24",
     "edition": 2
    }
   ],
@@ -21676,14 +21681,25 @@
   "term": "Governance, church",
   "locations": [
    {
-    "phrase": "the authoritative teaching and the governance -- the elder function -- was restricted to men",
+    "phrase": "the authoritative teaching and the office of elder were restricted to men",
     "section": "Chapter 24"
+   },
+   {
+    "phrase": "the elders don't govern it as a group either",
+    "section": "Chapter 24",
+    "edition": 2
+   },
+   {
+    "phrase": "I believe that authority resides in the whole congregation",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
-  "sub": "elder governance restricted to men",
+  "sub": "decided by the whole congregation; elders lead",
   "see_also": [
    "Eldership",
-   "Complementarianism"
+   "Complementarianism",
+   "Consensus in the church"
   ]
  },
  {
@@ -37843,6 +37859,11 @@
    {
     "phrase": "Priscilla and her husband took Apollos aside",
     "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "teach a man privately the way Priscilla did",
+    "section": "Chapter 24",
     "edition": 2
    }
   ],
@@ -57341,6 +57362,11 @@
     "phrase": "The whole church includes the women, and they have full authority in those decisions",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "women have full authority in making them, the same as the men",
+    "section": "Chapter 24",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -58043,6 +58069,11 @@
    {
     "phrase": "a church that can't agree can usually afford to wait",
     "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "The decisions belong to the whole congregation",
+    "section": "Chapter 24",
     "edition": 2
    }
   ],
