@@ -487,6 +487,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 20:36 - App. A6 (Ed. 2)
 - Luke 22:18 - Ch. 10, App. A7, App. N
 - Luke 22:19 - Ch. 10
+- Luke 22:26 - App. A5 (Ed. 2)
 - Luke 22:30 - App. A6 (Ed. 2)
 - Luke 22:36 - App. A8
 - Luke 22:38 - App. A8
@@ -1014,7 +1015,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 13:4 - App. A6, App. N
 - Hebrews 13:8 - Ch. 2, Ch. 18
 - Hebrews 13:10 - App. A5
-- Hebrews 13:17 - Ch. 23
+- Hebrews 13:17 - Ch. 23, App. A5 (Ed. 2)
 
 **James**
 
