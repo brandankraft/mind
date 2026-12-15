@@ -8938,6 +8938,11 @@
    {
     "phrase": "If it reminds you of Christ, wear it in liberty",
     "section": "Appendix A5"
+   },
+   {
+    "phrase": "Then leave your brother alone about it",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -15245,6 +15250,11 @@
    {
     "phrase": "the affections are the seat of religious experience, not the reason",
     "section": "Appendix E"
+   },
+   {
+    "phrase": "Jonathan Edwards took that kind of risk",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -15589,7 +15599,7 @@
     "section": "Appendix A7"
    },
    {
-    "phrase": "Obesity. Euthanasia. The longest appendix in the book",
+    "phrase": "Euthanasia. The longest appendix in the book",
     "section": "Appendix B"
    }
   ],
@@ -32852,6 +32862,11 @@
    {
     "phrase": "And also therapy if indicated. Medication if indicated",
     "section": "Appendix A12"
+   },
+   {
+    "phrase": "God heals, and most of the time He uses something to do it",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "sub": "as legitimate stewardship",
@@ -36070,7 +36085,7 @@
     "section": "Appendix A7"
    },
    {
-    "phrase": "Tobacco. Obesity. Euthanasia.",
+    "phrase": "Tobacco. Obesity. Vaccines and disputed medicine",
     "section": "Appendix B"
    }
   ],
@@ -58569,6 +58584,99 @@
   ],
   "see_also": [
    "Pacifism"
+  ]
+ },
+ {
+  "term": "Vaccines",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The COVID vaccine is a fair example",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "Churches split over this shot",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Vaccine mandates",
+   "Medication"
+  ]
+ },
+ {
+  "term": "Vaccine mandates",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I'm against forcing any of it",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "I know the argument for herd immunity",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Vaccines",
+   "Conscience, liberty of"
+  ]
+ },
+ {
+  "term": "Smallpox inoculation",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "They did it then by giving a man a mild case on purpose",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Edwards, Jonathan",
+   "Vaccines"
+  ]
+ },
+ {
+  "term": "GLP-1 weight loss drugs",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "GLP-1 medications (Ozempic, Wegovy, Mounjaro)",
+    "section": "Appendix A7"
+   },
+   {
+    "phrase": "The weight loss drugs are the same kind of question",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Obesity",
+   "Medication"
+  ]
+ },
+ {
+  "term": "Physicians",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "had suffered many things of many physicians",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "The doctor is a man",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Medication"
   ]
  }
 ]

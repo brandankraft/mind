@@ -164,6 +164,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **2 Kings**
 
 - 2 Kings 14:6 - Ch. 11
+- 2 Kings 20:7 - App. A7 (Ed. 2)
 - 2 Kings 22:14 - App. A7 (Ed. 2)
 - 2 Kings 23:10 - App. A6
 
@@ -253,6 +254,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Proverbs 12:10 - App. A1
 - Proverbs 13:24 - App. A7
 - Proverbs 14:10 - App. E
+- Proverbs 14:15 - App. A7 (Ed. 2)
 - Proverbs 16:4 - Ch. 5, Ch. 6 (Ed. 2), Ch. 11, Ch. 13
 - Proverbs 16:18 - Ch. 14
 - Proverbs 18:17 - Preface
@@ -480,6 +482,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Mark**
 
 - Mark 5:9 - App. A8
+- Mark 5:26 - App. A7 (Ed. 2)
 - Mark 6:3 - App. A3
 - Mark 9:24 - App. A10, App. A11
 - Mark 9:44 - App. A6
@@ -951,6 +954,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 2:17 - App. A6 (Ed. 2)
 - Colossians 3:3 - Ch. 6 (Ed. 2)
 - Colossians 3:16 - App. A5
+- Colossians 4:14 - App. A7 (Ed. 2)
 
 **1 Thessalonians**
 

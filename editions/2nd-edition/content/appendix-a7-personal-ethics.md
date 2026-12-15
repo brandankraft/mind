@@ -733,6 +733,30 @@ The body is good. The food is good. The mastery is the issue. Eat with thanksgiv
 
 **For further study:** Gen. 1:29-30; Gen. 9:3; Deut. 21:20; Prov. 23:1-3; Prov. 23:20-21; Prov. 25:16; Prov. 25:27; Prov. 28:7; Eccl. 5:18-19; Eccl. 9:7; Isa. 25:6; Matt. 6:25; Luke 12:22-23; Luke 21:34; Rom. 14:17; 1 Cor. 6:12; 1 Cor. 6:19-20; 1 Cor. 9:25-27; 1 Cor. 10:31; Gal. 5:22-23; Phil. 3:19; Phil. 4:5; 1 Tim. 4:1-5.
 
+<!-- ED2:START "On Vaccines and Disputed Medicine" section, added in the Second Edition, December 2026 -->
+
+## On Vaccines and Disputed Medicine
+
+*This section is new in the upcoming Second Edition.*
+
+*"They that be whole need not a physician, but they that are sick"* (Matthew 9:12).
+
+Medicine is a gift. Paul called Luke *"the beloved physician"* (Colossians 4:14). When God had already promised to heal Hezekiah, Isaiah still said, *"Take a lump of figs"* (2 Kings 20:7). God heals, and most of the time He uses something to do it.
+
+Medicine can also fail. Mark tells us about a woman who *"had suffered many things of many physicians, and had spent all that she had, and was nothing bettered, but rather grew worse"* (Mark 5:26). The doctor is a man. He can be wrong, and the company that made the pill wants to sell it. *"The simple believeth every word: but the prudent man looketh well to his going"* (Proverbs 14:15). Ask what it does, what it can do to you, and what happens if you don't take it.
+
+The COVID vaccine is a fair example. It was oversold. People were told it would keep them from catching the disease and passing it on, and it didn't. It gave a small number of young men inflamed hearts. It also kept a great many old people alive, and it did very little for the young, who were in little danger to begin with.[^a7-covid] A grandmother and a healthy boy of twenty could look at the same shot and both be wise to answer differently. The weight loss drugs are the same kind of question (see *On Obesity* above). They help some people a great deal, they make others sick, and the weight often comes back when the drug stops.
+
+Jonathan Edwards took that kind of risk. Smallpox was near Princeton in 1758, and he had himself inoculated. They did it then by giving a man a mild case on purpose. In Boston a generation earlier it had killed about two in a hundred, and smallpox itself had killed about fourteen.[^a7-edwards] He weighed it soberly, took the safer road, and died of it. He wasn't a fool, and God wasn't caught off guard. *"His days are determined"* (Job 14:5). You can make a wise decision and still die of it, because the outcome was never in your hands.
+
+I'm against forcing any of it. I believe most people should be vaccinated for things like measles, and I'd tell you so if you asked me. I would never force it on you. I know the argument for herd immunity, that your shot protects your neighbor too. It's a good reason to choose the shot. It isn't a reason to hold a man down. God gave you your body, and you answer to Him for what you do with it (1 Corinthians 6:19-20). Somebody will say I just made the argument for abortion. I didn't. The child in the womb has a body of his own, and nobody asked him.
+
+So decide, and don't be afraid. Then leave your brother alone about it. *"Let every man be fully persuaded in his own mind"* (Romans 14:5). Churches split over this shot. One side called the other murderers, and the other side called them cowards and sheep. Christ never made a needle the test of anything.
+
+**For further study:** 2 Kings 20:1-7; 2 Chron. 16:12; Job 14:5; Prov. 14:15; Prov. 22:3; Matt. 9:12; Mark 5:25-34; Luke 10:34; Rom. 14:1-12; 1 Cor. 6:19-20; Col. 4:14; 1 Tim. 5:23; James 4:13-15.
+
+<!-- ED2:END -->
+
 ## On Euthanasia
 
 The modern world has produced scenarios the pre-modern world could not have imagined: a body kept functioning by machines for decades, a mind dissolved by dementia while the body persists, a terminal cancer that could, under secular law in some jurisdictions, be ended by a scheduled injection at the patient's request, a seventy-year-old spouse watching a ninety-year-old parent in a nursing home bed and quietly wondering how long this will go on. These scenarios are real. The questions they raise are real. And the church has been mostly silent, mostly confused, or mostly wrong in both directions. The framework can do better.
@@ -810,3 +834,7 @@ The body is authored. Every ethical question about the body resolves when the fr
 [^a7-humanaevitae]: Pope Paul VI, *Humanae Vitae* (1968), sec. 11: "each and every marriage act must remain open to the transmission of life."
 
 [^a7-spurgeon]: Spurgeon's defense of cigars followed an 1874 exchange at the Metropolitan Tabernacle with Dr. George F. Pentecost; he restated it in a letter to *The Daily Telegraph* (London, 1874): "I intend to smoke a good cigar to the glory of God."
+
+[^a7-covid]: John P. A. Ioannidis and others, "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024," *JAMA Health Forum* 6, no. 7 (2025): e252223. The study estimates about 2.5 million deaths averted worldwide, around 90 percent of them among people 60 and older. *New in the upcoming Second Edition.*
+
+[^a7-edwards]: Edwards was inoculated in February 1758, soon after becoming president of the College of New Jersey at Princeton, and died on March 22. This was inoculation with smallpox itself. Edward Jenner's vaccine came in 1796. The Boston figures are Zabdiel Boylston's, from the epidemic of 1721. *New in the upcoming Second Edition.*

@@ -226,6 +226,8 @@ Aquinas, Thomas. *Summa Theologiae,* Prima Pars, Question 1, Article 1. Thirteen
 
 Rowbotham, Samuel Birley ("Parallax"). *Zetetic Astronomy: Earth Not a Globe.* London, 1865. Expanded from a pamphlet of 1849. The founding book of the modern flat earth movement, cited in Appendix A1 as a position this book rejects. *New in the upcoming Second Edition.*
 
+Ioannidis, John P. A., and others. "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024." *JAMA Health Forum* 6, no. 7 (2025): e252223. Cited in Appendix A7, On Vaccines and Disputed Medicine. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 ## Scholarship and Reference Works

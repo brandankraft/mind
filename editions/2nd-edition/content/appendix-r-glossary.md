@@ -1015,6 +1015,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Universalism.** The belief that all people are finally saved. The framework rejects it as the denial of the two seeds. The elect were authored for mercy and the reprobate are *"the vessels of wrath fitted to destruction"* (Romans 9:22); the reprobate do not cease to exist and are not reconciled, but remain under shame and contempt in the presence they refused. Universalism is grace with no object -- a salvation that saves everyone saves no one in particular, and erases the very election that makes grace grace. See Two seeds, Reprobation / the reprobate, Vessels of wrath and vessels of mercy, Limited atonement, and Chapter 28.
 
+<!-- ED2:START -->
+
+**Vaccine mandates.** Laws or rules that force a person to be vaccinated. Rejected. The author believes most people should be vaccinated for things like measles and would force it on no one, since each person answers to God for his own body (1 Corinthians 6:19-20). See Conscience, Liberty (Christian), and Appendix A7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Van Til, Cornelius.** Twentieth-century Dutch-American theologian, father of presuppositional apologetics. Credited gratefully but at arm's length: the author did not learn presuppositionalism from Van Til but arrived at it from Scripture and experience, then found that Van Til and Bahnsen had built an entire method on the same foundation and given it a vocabulary. See Bahnsen, Greg, Presuppositionalism, Classical apologetics, Boot parameters, and Chapter 25.
 
 **Venial sin.** In Roman Catholic theology, a lesser sin that wounds but does not destroy the life of grace, distinguished from mortal sin. The framework denies the gradation at the root. Every sin is the same infinite distance from a holy God, because the measure of an offense is the dignity of the One offended, not the size of the act: *"For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all"* (James 2:10). There are no small sins against an infinite God, and therefore no class of sin that grace can afford to overlook. See Hamartiology, Mass of sin, Curse of the law, and Chapter 14.
