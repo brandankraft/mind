@@ -8,7 +8,8 @@ First Edition (`editions/1st-edition/`) is frozen. Never edit it.
 entries, is visibly labeled "New in the upcoming Second Edition" on the web, so a
 buyer of the printed book or ebook (the First Edition) is never misled.
 
-First shipped 2026-12-10: Mind `720b749`, itmog `aac6248`.
+First shipped 2026-12-10: Mind `720b749`, itmog `aac6248`. Second batch 2026-12-15 (men and
+women in the resurrection, Costume 24): Mind `1a51c89`.
 
 ---
 
@@ -93,6 +94,22 @@ land at page top.
 
 If the script reports `!! <page> changed outside the Edition 2 set`, that's drift.
 Stop and look before deploying.
+
+**New glossary terms renumber anchors (2026-12-15).** Each `glx-` id after the new term
+shifts, including in pages that aren't copied. The script now gives those live pages the
+build's numbers (anchors only, and only where the surrounding words match). It should end
+with `0 anchor misses`.
+
+**Small edits outside ED2 markers are not copied.** A changed word in an unmarked
+paragraph (Appendices B and O went from twenty-three to twenty-four costumes) has to be
+made by hand in the live page too, then `python3 scripts/build_search_index.py`. Such
+minor edits need no "new in the Second Edition" label; only new sections and entries do
+(Brandan, 2026-12-15).
+
+**Before building:** set `version_date` in `editions/2nd-edition/config/edition.toml` to
+today, and commit the content first so the copyright stamp names that commit. `see_also`
+targets in `topical-index.json` must be topical-index headwords, which can differ from the
+glossary's name for the same thing ("Jehovah (divine name)", not "Jehovah / YHWH").
 
 ### 4. Review, commit explicit paths, deploy
 
