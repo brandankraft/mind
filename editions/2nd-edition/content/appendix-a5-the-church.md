@@ -37,6 +37,26 @@ The "senior pastor" model is not biblical. It is corporate. And the church is no
 
 **For further study:** Acts 11:30; Acts 14:23; Acts 15:2; Acts 15:6; Acts 20:17; Acts 20:28; Phil. 1:1; 1 Tim. 3:1-7; 1 Tim. 5:17-19; Titus 1:5-9; Heb. 13:7; Heb. 13:17; James 5:14; 1 Pet. 5:1-4.
 
+<!-- ED2:START "On Who Makes the Decisions" section, added in the Second Edition, December 2026 -->
+
+## On Who Makes the Decisions
+
+*This section is new in the upcoming Second Edition.*
+
+No elder has full authority to decide for a church, and neither does a small group of them. I believe that authority resides in the whole congregation. The word *ekklesia* already means a body that makes decisions together (Chapter 23).
+
+Scripture shows it working that way. When the widows were being neglected, the apostles could have named seven men themselves. They told the brethren, *"look ye out among you seven men,"* and *"the saying pleased the whole multitude"* (Acts 6:3-5). When a brother won't hear, the last step is to *"tell it unto the church"* (Matthew 18:17). When a man had to be put out at Corinth, Paul didn't write to the elders. He told the church to do it *"when ye are gathered together"* (1 Corinthians 5:4).
+
+The critic will point to Jerusalem, where *"the apostles and elders came together for to consider of this matter"* (Acts 15:6). They did, and elders ought to lead that kind of discussion. But keep reading. The decision *"pleased it the apostles and elders, with the whole church"* (Acts 15:22), and the letter they sent says they were *"assembled with one accord"* (Acts 15:25). The whole church includes the women, and they have full authority in those decisions, the same as the men.
+
+That's consensus, and it's different from a vote. In a vote, fifty-one people can run over forty-nine and call it the will of God. Consensus means the body keeps talking, praying and listening until it can move together. It won't always be possible. But a church that can't agree can usually afford to wait, and *"being of one accord, of one mind"* (Philippians 2:2) is worth waiting for.
+
+So what do elders do? They teach, they guide, and they go first. When Paul speaks of *"the elders that rule well"* (1 Timothy 5:17), Peter tells us what that ruling looks like: *"Neither as being lords over God's heritage, but being ensamples to the flock"* (1 Peter 5:3). A good elder persuades. If he has to give orders, he has already stopped leading.
+
+**For further study:** Matt. 18:15-20; Matt. 20:25-28; Acts 1:15-26; Acts 6:1-6; Acts 15:6; Acts 15:22-25; 1 Cor. 1:10; 1 Cor. 5:4-5; 2 Cor. 2:6; Eph. 4:1-3; Phil. 2:1-4; 1 Tim. 5:17; Heb. 13:17; 1 Pet. 5:1-5.
+
+<!-- ED2:END -->
+
 ## On Clerical Titles
 
 *"Holy and reverend is his name"* (Psalm 111:9).

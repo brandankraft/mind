@@ -587,13 +587,17 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 5:3 - App. A1
 - Acts 5:29 - App. A8
 - Acts 5:31 - App. A1
+- Acts 6:3-5 - App. A5 (Ed. 2)
 - Acts 8:36 - App. O
 - Acts 10:34 - App. A8 (Ed. 2)
 - Acts 10:41 - App. A6 (Ed. 2)
 - Acts 13:33 - App. A1, App. N
 - Acts 13:48 - Ch. 25
 - Acts 14:23 - App. A5
+- Acts 15:6 - App. A5 (Ed. 2)
 - Acts 15:18 - Ch. 2
+- Acts 15:22 - App. A5 (Ed. 2)
+- Acts 15:25 - App. A5 (Ed. 2)
 - Acts 16:14 - Ch. 25, App. A10, App. A7 (Ed. 2)
 - Acts 16:30-31 - Ch. 30
 - Acts 16:31 - App. O
@@ -725,6 +729,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 3:7 - App. A5
 - 1 Corinthians 3:12-15 - App. A3
 - 1 Corinthians 4:7 - Ch. 30, App. A10, App. A8 (Ed. 2)
+- 1 Corinthians 5:4 - App. A5 (Ed. 2)
 - 1 Corinthians 5:7 - Ch. 9
 - 1 Corinthians 6:2-3 - Ch. 28, App. I
 - 1 Corinthians 6:9 - Ch. 14, App. A7
@@ -861,6 +866,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Philippians 1:6 - Ch. 21, Ch. 25
 - Philippians 1:23 - App. A11, App. A3
+- Philippians 2:2 - App. A5 (Ed. 2)
 - Philippians 2:5-7 - Ch. 6
 - Philippians 2:7 - Ch. 6
 - Philippians 2:9 - App. A1
@@ -1012,7 +1018,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 3:3-4 - Ch. 21
 - 1 Peter 3:15 - Ch. 21
 - 1 Peter 5:1-3 - Ch. 23, App. A5
-- 1 Peter 5:3 - Ch. 23
+- 1 Peter 5:3 - Ch. 23, App. A5 (Ed. 2)
 - 1 Peter 5:8 - App. A6
 
 **2 Peter**

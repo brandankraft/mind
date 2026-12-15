@@ -3179,6 +3179,11 @@
    {
     "phrase": "Paul made tents. Peter fished. The gospel was free because the preachers had jobs",
     "section": "Appendix A5"
+   },
+   {
+    "phrase": "I believe that authority resides in the whole congregation",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "spiritual gift, not institutional office",
@@ -7241,6 +7246,11 @@
    {
     "phrase": "A wrong description does not excommunicate the saint",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "When a man had to be put out at Corinth, Paul didn't write to the elders",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -15054,6 +15064,11 @@
    {
     "phrase": "It was participatory by definition. Every citizen had a voice.",
     "section": "Chapter 23"
+   },
+   {
+    "phrase": "already means a body that makes decisions together",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -15085,6 +15100,11 @@
     "phrase": "What's left is preaching and the office of elder",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "No elder has full authority to decide for a church",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -15107,6 +15127,11 @@
    {
     "phrase": "They are among the flock, not above it",
     "section": "Appendix A5"
+   },
+   {
+    "phrase": "A good elder persuades",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "lead by example, not hierarchy",
@@ -28023,6 +28048,11 @@
    {
     "phrase": "The Jerusalem council failed to fully condemn the radical Judaizers",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "The critic will point to Jerusalem",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -40820,6 +40850,11 @@
    {
     "phrase": "plural eldership follows directly from the participatory ecclesiology of Chapter 23",
     "section": "Appendix A5"
+   },
+   {
+    "phrase": "Consensus means the body keeps talking, praying and listening until it can move together",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "every member contributes; 1 Corinthians 14 pattern",
@@ -57301,6 +57336,11 @@
     "phrase": "A woman should have the same opportunity as a man to testify",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "The whole church includes the women, and they have full authority in those decisions",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -57936,6 +57976,11 @@
     "phrase": "In the church, women are equal priests",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "The whole church includes the women, and they have full authority in those decisions",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -57984,6 +58029,27 @@
   ],
   "see_also": [
    "Equality of the sexes"
+  ]
+ },
+ {
+  "term": "Consensus in the church",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That's consensus, and it's different from a vote",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "a church that can't agree can usually afford to wait",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Ekklesia",
+   "Elders",
+   "Participatory ecclesiology"
   ]
  }
 ]

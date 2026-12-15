@@ -177,6 +177,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Conditional immortality.** See *Annihilationism*. The view that immortality is granted only to the saved, and the unsaved ultimately cease to exist. The framework rejects this as a complete answer but acknowledges the destruction language it relies on. See Chapter 28.
 
+<!-- ED2:START -->
+
+**Congregational consensus.** The whole church, men and women alike, deciding a matter together by talking, praying and listening until it can move as one. The framework holds that decision-making authority resides in the congregation, and that elders lead by teaching and example. Distinguished from rule by one man or a few, and from majority vote. See Ekklesia, Participatory ecclesiology, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Conscience.** The decisive arbiter in the space Scripture leaves open. In matters of liberty -- holy days, dress, food, the marriage bed -- *"let every man be fully persuaded in his own mind"* (Romans 14:5), and *"he that doubteth is damned if he eat"* (Romans 14:23). Conscience binds the individual but does not manufacture universal law: the framework refuses to bind what Scripture did not bind and refuses to bless what Scripture condemns. Against the state, conscience overrides submission where the government commands what God forbids (Acts 5:29). The law is not the believer's rule; the indwelling Spirit is the inward rule the external law could never be. See Liberty (Christian), Antinomianism, Sola Scriptura, and Chapters 20 and 21 and Appendix A7.
 
 **Conscious Realism.** Donald Hoffman's positive theory that consciousness, not matter, is the ground floor of reality, and that the physical world is derived from a network of interacting "conscious agents." The framework agrees that consciousness is fundamental and matter derived, and parts ways at the exit: Hoffman's ground is impersonal and finite minds are fragments of it, where the framework's ground is the personal Author and we are thoughts distinct from Him. See Hoffman (Donald), Interface Theory of Perception, Pantheism, and Appendix J.
