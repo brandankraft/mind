@@ -65,7 +65,7 @@ That pleasure is what troubles me most. One side of our politics has a blood lus
 
 ## On War
 
-The framework doesn't produce pacifism. God authored war. He commanded it (Joshua). He used it (Babylon against Israel). He works through it (the Roman empire that spread the gospel). War is part of the rendering.
+The framework doesn't make pacifism a rule for nations. I'm nearly a pacifist in my own conduct, and I explain that below (see *On Pacifism*). But how I treat the man in front of me and what a government may do to defend its people are two different questions. God authored war. He commanded it (Joshua). He used it (Babylon against Israel). He works through it (the Roman empire that spread the gospel). War is part of the rendering.
 
 But the framework also doesn't produce militarism. The saints are not called to conquer by the sword. *"The weapons of our warfare are not carnal"* (2 Corinthians 10:4). The kingdom advances through the Spirit, not through armies.
 
@@ -117,7 +117,7 @@ The brother who won't lift his hand at all, even to save his own life, is still 
 
 <!-- ED2:START "On Gun Control and Self-Defense" corrections note, added in the Second Edition, December 2026 -->
 
-*Four passages in this section have been corrected in the upcoming Second Edition. The First Edition made the Law the foundation of self-defense, allowed deadly force in defense of the home itself, and was harder on the pacifist than I am.*
+*Five passages in this section have been corrected in the upcoming Second Edition. The First Edition made the Law the foundation of self-defense, allowed deadly force in defense of the home itself, and was harder on the pacifist than I am.*
 
 <!-- ED2:END -->
 
@@ -125,7 +125,7 @@ The church has been wrong in both directions on this question and usually for po
 
 **What Scripture says.**
 
-Scripture is not pacifist. It is also not militarist. It permits and in some cases requires the use of force in defense of self and family, and it forbids retaliation and vengeance.
+Scripture does not forbid all force. It is also not militarist. It permits and in some cases requires the use of force in defense of self and family, and it forbids retaliation and vengeance.
 
 The oldest text on self-defense is in the Law. I'm not under that law (Chapter 20), but it shows how carefully God weighed a thief's life. *"If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him. If the sun be risen upon him, there shall be blood shed for him"* (Exodus 22:2-3). At night, when intent is unclear, deadly force in defense of the people inside is permitted. In daylight, when the intruder can be identified and managed otherwise, killing is not. Necessity, not preference.
 
