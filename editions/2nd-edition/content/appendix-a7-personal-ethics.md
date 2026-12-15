@@ -533,6 +533,24 @@ The Author authored your family. You are a steward, not a god. Steward faithfull
 
 **For further study:** Gen. 1:28; Gen. 30:1-2; Gen. 30:22-23; Ruth 4:13; 1 Sam. 1:5-20; Ps. 30:5; Ps. 127:3-5; Ps. 128:3-4; Ps. 139:13-16; Prov. 5:18-19; Eccl. 6:3; Isa. 44:2; Jer. 1:5; Mal. 2:15; Luke 1:7; Luke 1:13; Luke 1:36-37; Rom. 14:22-23; 1 Cor. 7:3-5; Eph. 5:31-32.
 
+<!-- ED2:START "On Artificial Insemination" section, added in the Second Edition, December 2026 -->
+
+## On Artificial Insemination
+
+*This section is new in the upcoming Second Edition.*
+
+When a husband and wife can't conceive, a doctor can sometimes help by placing the husband's seed where it needs to go. I see nothing wrong with it. The child is theirs, the covenant is theirs, and medicine is a gift. No doctor ever made a child God didn't author.
+
+A donor is harder. He brings a third person into what belongs to two. Abraham and Sarah tried to get a child through somebody else, and it brought grief to everyone in the tent (Genesis 16:1-6). It isn't adultery, and I won't call it that. But I'd counsel a couple against it.
+
+In vitro fertilization raises another question, because it often makes more embryos than will ever be carried. I've said that life begins at conception. An embryo in a freezer is somebody, and he shouldn't be thrown away. A couple who goes that road ought to make only the children they're willing to carry.
+
+If your child came to you in any of these ways, he isn't a mistake. God wrote all his members in His book *"when as yet there was none of them"* (Psalm 139:16).
+
+**For further study:** Gen. 2:24; Gen. 16:1-6; Gen. 30:1-2; 1 Sam. 1:5-20; Job 31:15; Ps. 127:3; Ps. 139:13-16; Jer. 1:5; Luke 1:6-7; Rom. 14:22-23.
+
+<!-- ED2:END -->
+
 ## On Corporal Punishment and the Rod
 
 The "rod" in Proverbs is the most misapplied word in Christian parenting. *"He that spareth his rod hateth his son: but he that loveth him chasteneth him betimes"* (Proverbs 13:24). Most Christians read that and hear: hit your children. I read it and hear: guide them.

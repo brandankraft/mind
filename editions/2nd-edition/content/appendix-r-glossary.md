@@ -71,6 +71,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Arminianism.** The theological system that holds salvation is conditioned on human free will and that God's grace can be resisted. Rejected throughout this book. The system is false; some who use its language may be confused, not rebellious. See Chapters 19 and 30.
 
+<!-- ED2:START -->
+
+**Artificial insemination.** Medical help for a couple who cannot conceive. The framework sees nothing wrong with it between husband and wife, counsels against a donor, and holds that an embryo made by in vitro fertilization is a person who should not be thrown away. A child who came by any of these ways was authored by God. See Appendix A7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Ascension.** Christ's bodily departure into heaven forty days after the resurrection (Acts 1:9). In the framework it is not a relocation to a far-off place but the Author resuming the director's chair He never actually vacated: the right hand of the Father is a statement about authority, not an address. The character who walked the rendering is now seated over it, and *"this same Jesus"* (Acts 1:11) will return as bodily as He left. See States of Christ (humiliation and exaltation), Author, the, Second coming of Christ, and Chapter 6.
 
 **Aseity.** God's self-existence: He depends on nothing because everything depends on Him. The tetragrammaton *YHWH* renders the attribute into the name -- *"I AM THAT I AM"* (Exodus 3:14), pure being without dependence, beginning, or limit. In the framework aseity is the line that divides operational idealism from every form of panentheism: the Author does not need the rendering to be the Author. He was who He is before the first frame was thought, and would be who He is if it had never been thought at all. The rendering is freely given, not necessarily extruded. See Panentheism, Jehovah / YHWH, Immutability, Author, the, and Appendices A1 and J.
@@ -125,6 +131,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Canon.** The collection of books recognized as Scripture. In the framework, the canon was always Scripture before any church council acknowledged it. The councils were the ceremony; the canon was the substance. See Chapters 10 and 26.
 
+<!-- ED2:START -->
+
+**Capital punishment.** The putting to death of a criminal by the state. The framework lays out the case on both sides and leaves the matter to conscience. The author is against it, without denying that the state bears the sword (Romans 13:4). See Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Cappadocian fathers.** Fourth-century Greek theologians (Basil of Caesarea, Gregory of Nyssa, Gregory Nazianzus) who refined Origen's emanationist Trinitarian articulation -- Origen being Plotinus's contemporary in the same Alexandrian Platonist milieu -- into what became the Nicene-Constantinopolitan formulation, including eternal generation. The framework honors their fight against Arius while rejecting the Plotinian template they used to mount the defense. See Appendix A1.
 
 **Ceremonial law.** The sacrifices, priesthood, dietary rules, and festal regulations of Sinai. The framework grants that they are fulfilled in Christ but refuses to treat "ceremonial" as a separate tier the believer is selectively freed from. It was part of the one Sinai works-overlay and ended with all the rest when Christ fulfilled every jot and tittle. See Tripartite division of the law, Moral law, Civil law, Covenant of works, and Chapters 8 and 20.
@@ -142,6 +154,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Chaver.** Hebrew term in Malachi 2:14 naming the wife as *covenant companion*. The word denotes one bound together in the deepest covenantal sense, stronger than *soul mate*. See Covenant companion, Chapter 29, and Appendix A6.
 
 **Cheung, Vincent.** Contemporary Clarkian rationalist and occasionalist, the one prior published writer to affirm outright that God is the author of sin and to dismiss the author/cause distinction as wordplay (*The Author of Sin*, 2014). He reasons from occasionalism within Clark's scripturalism while retaining the traditional fall narratives for Satan and Adam. The framework honors the candor, arrives by ontology instead, and follows the proposition all the way down. See Occasionalism, Clark, Gordon, and Appendix I.
+
+<!-- ED2:START -->
+
+**Christian nationalism.** The effort to make a nation Christian by the power of the state. Rejected. Christ's kingdom is not of this world (John 18:36), no nation is the bride of Christ, and a law can restrain evil but cannot give anyone a new heart. See Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Christology.** The doctrine of the Person and work of Christ. The framework's contribution is to hold the two natures without strain: one Person operating at two layers, the divine sustaining the universe while the human bore death, the rendering constraints applying to the humanity and not the deity. Only operational idealism, it argues, can hold the hypostatic union at maximum stress without breaking. See Hypostatic union, Chalcedonian Definition, Incarnation, Communicatio idiomatum, Divine impassibility, and Chapter 6 and Appendix A1.
 
@@ -876,6 +894,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Special revelation.** God's self-disclosure in His Word and supremely in Christ -- the source from which the framework's whole sentence is derived. Distinguished from general revelation not by greater clarity to a neutral mind (there is no neutral mind) but by being the ontological ground itself: not an axiom merely assumed and not nature read autonomously, but the Word the rendering is a rendering of. See General revelation, Sola Scriptura, Self-authentication, Presuppositionalism, and Chapters 25 and 26 and Appendix I.
 
 **Spirit baptism.** The real baptism of the New Covenant. The Spirit uniting the believer with Christ. Colossians 2:11-12 describes Spirit baptism, not water. See Chapter 22.
+
+<!-- ED2:START -->
+
+**State of Israel.** The modern nation founded in 1948. The framework holds that it is a nation like any other, ordained as all governments are, and not the fulfillment of God's promise to Abraham, whose seed is Christ (Galatians 3:16). This gives no one a reason to hate Jews. See Dispensationalism, Chapter 27, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **States of Christ (humiliation and exaltation).** The two conditions of the incarnate Son: humiliation (His self-binding to the rendering constraints -- conception, suffering, death, burial) and exaltation (resurrection, ascension, session, and return in glory). The framework recasts both through operational idealism. Humiliation is the Author constraining Himself to the limits of His own story; exaltation is the Author resuming the resolution He never actually lost. The risen body is the first state of the new creation, rendered ahead of time. See Humiliation of Christ, Ascension, Kenosis, Higher resolution rendering, and Chapters 6 and 28.
 

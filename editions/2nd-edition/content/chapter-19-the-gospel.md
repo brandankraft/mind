@@ -168,6 +168,20 @@ We preach the facts. We proclaim the accomplishment. We announce the good news. 
 
 Read the context. Paul is writing to the saints at Corinth. *To the saints.* He's not addressing unregenerate men on a street corner. He's exhorting *believers* to live in the reconciliation they already have. "Be reconciled" doesn't mean "get saved." It means "live in the reality of what's already true." This is Paul telling Christians to stop acting like orphans and start acting like sons. The reconciliation is accomplished. He's urging them to walk in it.
 
+<!-- ED2:START "Ezekiel 33:11" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Ezekiel 33:11 says God has no pleasure in the death of the wicked. That's a sincere offer to everybody."**
+
+Read who He's talking to. God is speaking to the house of Israel, a nation already under judgment and pining away in its sins (Ezekiel 33:10). They've accused Him of being unfair: *"The way of the Lord is not equal"* (Ezekiel 33:17). He's answering that charge. The death in view is the death that was falling on that nation in this life.
+
+Then read the terms. *"Walk in the statutes of life, without committing iniquity; he shall surely live"* (Ezekiel 33:15). That's law. If this is a gospel offer, then the gospel is to keep the statutes and live. And the righteous man who turns away *"shall even die thereby"* (Ezekiel 33:18), so a saved man could be lost. The Calvinist who quotes verse 11 as a free offer believes neither one. He lifts one verse and leaves the rest of the chapter behind.
+
+The verse still says what it says. God has no pleasure in the death of the wicked. Moses also told that nation, *"the LORD will rejoice over you to destroy you"* (Deuteronomy 28:63). Both are true. God isn't cruel, and He takes no delight in misery for its own sake. He judges because it's right, and He says, *"I will do all my pleasure"* (Isaiah 46:10). What the verse never says is that God is trying to save men He didn't choose, and failing.
+
+<!-- ED2:END -->
+
 **"If God doesn't love the reprobate, preaching the gospel to everyone is dishonest."**
 
 Because we don't know who is elect. The wheat and the tares grow together. The gospel is proclaimed indiscriminately, the same message, to all people, in all places. But the message is not "God loves you." The message is "Christ has saved His people." And the Spirit sorts out who is who. We preach to everyone because God commands it. We don't need universal love as the motivation. Obedience to the command is the motivation. And the content of the message is true regardless of who hears it.

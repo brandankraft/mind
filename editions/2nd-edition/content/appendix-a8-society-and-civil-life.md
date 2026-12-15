@@ -21,6 +21,24 @@ The framework doesn't produce a political party. It produces a posture: submit, 
 
 **For further study:** Prov. 8:15-16; Prov. 21:1; Isa. 10:5-7; Isa. 45:1; Jer. 27:5-6; Dan. 2:21; Dan. 4:17; Dan. 4:25; Matt. 22:21; John 19:11; 1 Tim. 2:1-2; Titus 3:1; 1 Pet. 2:13-17; 1 Pet. 2:17.
 
+<!-- ED2:START "On Christian Nationalism" section, added in the Second Edition, December 2026 -->
+
+## On Christian Nationalism
+
+*This section is new in the upcoming Second Edition.*
+
+*"My kingdom is not of this world: if my kingdom were of this world, then would my servants fight"* (John 18:36).
+
+Once a crowd tried to *"take him by force, to make him a king"* (John 6:15). Jesus left. Men have been trying to do it for Him ever since.
+
+I love my country, and I vote my conscience. But no nation is the bride of Christ. A government can make a man behave, and it can make him go to church, and it can't give him a new heart. Every time the church has picked up the sword to make a nation Christian, it has ended up using that sword on other Christians.
+
+A law can restrain evil, and I'm glad when it does. But when a man can't tell his flag from his cross, he has already traded one for the other. *"Our conversation is in heaven"* (Philippians 3:20), and the old word *conversation* there means citizenship.
+
+**For further study:** Jer. 29:7; Zech. 4:6; Matt. 22:21; Luke 17:20-21; John 6:15; John 18:36; Rom. 14:17; 2 Cor. 10:4; Phil. 3:20; Heb. 11:13-16; 1 Pet. 2:9-11.
+
+<!-- ED2:END -->
+
 ## On Capital Punishment
 
 This is one of the places where the framework supports both sides honestly, and I'll present them both.
@@ -30,6 +48,18 @@ This is one of the places where the framework supports both sides honestly, and 
 **The case against:** The wheat and tares grow together. *"Nay; lest while ye gather up the tares, ye root up also the wheat with them. Let both grow together until the harvest"* (Matthew 13:29-30). You can't know who is elect. If you execute someone whose firmware hasn't been flashed yet (someone the Spirit was going to reach next year, next decade), you've cut short a thought God was still rendering. That is man playing Author, interfering with God's timeline. And the rendering increased: *"Ye have heard that it hath been said, An eye for an eye, and a tooth for a tooth: But I say unto you, That ye resist not evil"* (Matthew 5:38-39). The old rendering included capital punishment. The new rendering moves toward grace.
 
 **Where the framework lands:** It doesn't force a position. Both sides have scriptural weight. The framework derives the principles (the sanctity of life, the authority of government, the wheat and tares, the progressive rendering of ethics), but the application is a matter of conscience where believers may differ. And if your brother lands on the other side and is resting in Christ, that's enough (Chapter 30).
+
+<!-- ED2:START "Where I land" on capital punishment, added in the Second Edition, December 2026 -->
+
+*The next three paragraphs are new in the upcoming Second Edition.*
+
+**Where I land.** I'm against it. I don't deny that Romans 13 gives the state a sword. But courts make mistakes, and about two hundred people sentenced to death in this country since 1973 have later been cleared.[^a8-exonerated] You can let a man out of prison. You can't let him out of the grave.
+
+Moses killed a man and hid him in the sand (Exodus 2:12). David had Uriah killed (2 Samuel 11:15). Saul of Tarsus consented to Stephen's death (Acts 8:1). God had a use for all three. He says, *"I have no pleasure in the death of the wicked"* (Ezekiel 33:11). He said that to Israel about men dying under His judgment in this life, and it's no offer of salvation to everybody (Chapter 19). But if God takes no pleasure in it, I don't see how I can take any.
+
+That pleasure is what troubles me most. One side of our politics has a blood lust for the unborn, and the other has a blood lust for criminals, and I'm tired of both. I don't know how I'd feel if someone murdered my family. But I know that putting him to death wouldn't comfort me.
+
+<!-- ED2:END -->
 
 **For further study:** Gen. 9:5-6; Ex. 21:12; Lev. 24:17; Num. 35:30-31; Deut. 19:11-13; Matt. 5:21-22; Matt. 5:38-39; Matt. 13:29-30; John 8:7; Rom. 12:17-19; Rom. 13:1-4; 1 Pet. 2:13-14.
 
@@ -42,6 +72,22 @@ But the framework also doesn't produce militarism. The saints are not called to 
 The framework says: governments wield the sword by God's appointment (Romans 13:1-4). Individual believers extend grace, not violence. Both coexist in the same rendering. The government punishes evil. The believer loves enemies. Both are authored. Both are right for their sphere.
 
 **For further study:** Ex. 15:3; Deut. 20:1-4; Josh. 6:2; Judges 3:1-2; 1 Sam. 17:47; 2 Chron. 20:15; Ps. 144:1; Eccl. 3:8; Isa. 2:4; Matt. 5:9; Matt. 5:44; Matt. 26:52; Luke 3:14; John 18:36; Eph. 6:10-12.
+
+<!-- ED2:START "On the Draft" section, added in the Second Edition, December 2026 -->
+
+## On the Draft
+
+*This section is new in the upcoming Second Edition.*
+
+I'm against the draft completely, because I see it as slavery. It takes a man's body and his years, and it may take his life, and he has no say in it.
+
+Israel numbered its men for war (Numbers 1:3), and a critic will point there. But when the army gathered, the officers had to ask, *"What man is there that is fearful and fainthearted? let him go and return unto his house"* (Deuteronomy 20:8). When Gideon asked, twenty-two thousand men went home (Judges 7:3), and God won the battle with three hundred.
+
+Someone will say the man who stays home is riding free on the man who goes. But the man who stays home grows the food, builds the trucks and pays the taxes, and the soldier couldn't fight without him. If not enough men will volunteer for a war, I take that as a sign it isn't worth fighting.
+
+**For further study:** Num. 1:2-3; Deut. 20:5-8; Judg. 5:2; Judg. 5:9; Judg. 7:2-7; 1 Sam. 8:11-18; Ps. 110:3; Matt. 7:12.
+
+<!-- ED2:END -->
 
 ## On Gun Control and Self-Defense
 
@@ -145,6 +191,42 @@ Christ bought people too, and He paid with His own blood. *"Ye are bought with a
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Jews and the State of Israel" and "On the Immigrant" sections, added in the Second Edition, December 2026 -->
+
+## On the Jews and the State of Israel
+
+*This section is new in the upcoming Second Edition.*
+
+*"They are not all Israel, which are of Israel"* (Romans 9:6).
+
+Dispensational theology has made Israel into far more than it is. It gave her a separate program, a separate future and a rebuilt temple (Chapter 27), and it has taught millions of Christians to watch a government in the Middle East as if it were the center of God's plan. Christ is the center of God's plan. The promises were made to Abraham and his seed, and Paul says that seed *"is Christ"* (Galatians 3:16). If you belong to Him, you're *"Abraham's seed, and heirs according to the promise"* (Galatians 3:29), whatever blood you have. There was never a second people.
+
+The verse they'll bring is *"I will bless them that bless thee"* (Genesis 12:3). Paul quotes the end of that same verse, *"In thee shall all nations be blessed,"* and calls it the gospel (Galatians 3:8). God was promising Abraham a Savior. He wasn't writing foreign policy.
+
+So the modern state of Israel is a nation like any other. God ordained it the way He ordains all of them (Romans 13:1). It isn't holy and it isn't the fulfillment of prophecy. A Christian owes it no special loyalty, and he can judge what it does the way he'd judge any other government.
+
+None of that gives anyone a reason to hate Jews. Paul told the Gentiles, *"Boast not against the branches"* (Romans 11:18). When Jesus told the Pharisees, *"Ye are of your father the devil"* (John 8:44), He had just told the same men, *"I know that ye are Abraham's seed"* (John 8:37). They were Abraham's children by blood and the devil's by nature, so the second can't be a matter of blood. The Man speaking was a Jew, and so were the apostles.
+
+Martin Luther recovered justification by faith, and he also told rulers to set fire to the synagogues.[^a8-luther] I'm grateful for the first, and the second was wicked. A Jew needs what I needed, and he gets it the same way, by grace.
+
+**For further study:** Gen. 12:1-3; Matt. 23:37-39; John 4:22; John 8:31-44; Rom. 2:28-29; Rom. 9:1-8; Rom. 10:1; Rom. 10:12; Rom. 11:1-32; Gal. 3:7-9; Gal. 3:16; Gal. 3:26-29; Gal. 6:15-16; Eph. 2:11-22; Phil. 3:3.
+
+## On the Immigrant
+
+*This section is new in the upcoming Second Edition.*
+
+*"I was a stranger, and ye took me in"* (Matthew 25:35).
+
+Nations have borders and laws, and God ordained governments to keep order. But the man who crossed the border is a man. Some came legally and some didn't. Breaking that law makes him a lawbreaker, and so am I (Chapter 14). It doesn't make him an animal, and nobody has the right to treat him like one.
+
+Moses told Israel that God *"loveth the stranger, in giving him food and raiment"* (Deuteronomy 10:18). I'm not under Moses (Chapter 20), but that verse tells me who God loves, and He hasn't changed. Malachi says the LORD is *"a swift witness"* against those who *"turn aside the stranger from his right"* (Malachi 3:5). Christ Himself was carried into Egypt at night because a king wanted Him dead (Matthew 2:13-14).
+
+If a government has to send a man home, it can do it without cruelty. It can feed him, treat him when he's sick, hear his case, and keep his children with him. Those are the least of what we'd want done for us (Matthew 7:12). Christians can disagree about the law. But when a Christian laughs at a frightened family, something has gone wrong in him that has nothing to do with politics. We were all *"strangers from the covenants of promise"* once (Ephesians 2:12), and Christ brought us in.
+
+**For further study:** Ex. 22:21; Ex. 23:9; Lev. 19:33-34; Deut. 10:18-19; Ruth 2:10-12; Ps. 146:9; Jer. 22:3; Mal. 3:5; Matt. 2:13-15; Matt. 7:12; Matt. 25:35-40; Luke 10:30-37; Rom. 13:1-4; Eph. 2:12-19; Heb. 13:2.
+
+<!-- ED2:END -->
+
 ## On Wealth and Poverty
 
 *"The LORD maketh poor, and maketh rich"* (1 Samuel 2:7).
@@ -222,3 +304,7 @@ The cosmos is His. Whatever is out there, He made it, sustains it, and holds it 
 The polity is authored. Government, justice, and war are each a frame. The Christian lives inside these frames without giving them ultimate authority, because ultimate authority belongs to the Author. Render unto Caesar what is Caesar's, and unto God what is God's. The framework makes the distinction clean, and it makes the priority clean.
 
 [^a8-ufo]: J. Allen Hynek, scientific consultant to the U.S. Air Force's Project Blue Book, set out his categories in *The UFO Experience: A Scientific Inquiry* (Chicago: Henry Regnery, 1972) and later entertained interdimensional hypotheses. John A. Keel developed the "ultraterrestrials" concept in *UFOs: Operation Trojan Horse* (New York: G. P. Putnam's Sons, 1970) and *The Mothman Prophecies* (New York: Saturday Review Press, 1975).
+
+[^a8-exonerated]: The Death Penalty Information Center counted 204 people sentenced to death in the United States since 1973 and later exonerated, as of December 2026 (deathpenaltyinfo.org, "Innocence"). *New in the upcoming Second Edition.*
+
+[^a8-luther]: Martin Luther, *On the Jews and Their Lies* (1543). His first piece of advice is "to set fire to their synagogues or schools." *New in the upcoming Second Edition.*

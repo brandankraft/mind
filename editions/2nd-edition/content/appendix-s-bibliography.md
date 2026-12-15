@@ -136,6 +136,12 @@ Luther, Martin. *The Bondage of the Will.* 1525.
 
 Luther, Martin. *Preface to the New Testament.* 1522. The "right strawy epistle" (*eyn rechte stroern Epistel*) remark on James, dropped from later printings; in *Luther's Works,* vol. 35 (Philadelphia: Muhlenberg, 1960), 362. Referenced in Chapters 12 and 26.
 
+<!-- ED2:START -->
+
+Luther, Martin. *On the Jews and Their Lies.* 1543. Advises rulers to burn the synagogues. Cited in Appendix A8, On the Jews and the State of Israel, as a wickedness this book condemns. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Mahan, Henry T. *Bible Class Commentary.* Multi-volume New Testament series. Darlington, England: Evangelical Press. Sovereign-grace preacher quoted in Chapters 6 and 30.
 
 Poythress, Vern S. *In the Beginning Was the Word: Language -- A God-Centered Approach.* Wheaton: Crossway, 2009. The closest contemporary Reformed thinker to operational idealism, though Poythress never commits to the idealist position. See Appendix J.

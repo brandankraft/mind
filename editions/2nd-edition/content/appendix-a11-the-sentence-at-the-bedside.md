@@ -27,6 +27,22 @@ God did not take the baby from you. The baby is a thought God is still thinking.
 
 Every sin is the same distance from grace, which is no distance at all. The blood covers it, not because it is small, but because the blood is big enough. And the God who justified you from eternity knew about this frame before it played. He did not look away. He did not reconsider. He saw it and called you righteous anyway, because the righteousness was never yours. It was Christ's. And Christ does not lose His righteousness because you lost your composure. *"There is therefore now no condemnation to them which are in Christ Jesus"* (Romans 8:1). Now. Not after you feel better about it. Now.
 
+<!-- ED2:START "On Not Being Able to Have Children" section, added in the Second Edition, December 2026 -->
+
+## On Not Being Able to Have Children
+
+*This section is new in the upcoming Second Edition.*
+
+**"Why won't God give us a child?"**
+
+I don't know why, and anyone who tells you he knows is guessing. I do know whose hand it's in. Scripture says of Hannah that *"the LORD had shut up her womb"* (1 Samuel 1:5). I won't soften that, because the alternative is worse. If God didn't do it, then your grief is an accident and nobody is holding it.
+
+It isn't a punishment. Zacharias and Elisabeth *"were both righteous before God,"* and the next verse says *"they had no child"* (Luke 1:6-7). Hannah *"wept sore"* (1 Samuel 1:10), and God never scolded her for it. Her husband asked, *"am not I better to thee than ten sons?"* (1 Samuel 1:8). He loved her and he meant well, and it didn't help. People will say things like that to you. You're allowed to cry anyway.
+
+Hannah was given a son, and I can't promise you will be. But your marriage isn't waiting on a child to become whole. God called the two of you one flesh before He gave anybody children (Genesis 2:24). And to those who would never have any, He promised *"a place and a name better than of sons and of daughters"* (Isaiah 56:5).
+
+<!-- ED2:END -->
+
 ## On a Child with Disabilities
 
 **"Why is my child like this?"**

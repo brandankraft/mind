@@ -105,7 +105,7 @@ Women, in general, carry a tenderness that most men do not. Not all women. Not e
 
 This is not a lesser gift. It is a greater one.
 
-Christ was tender. He wept at the tomb of Lazarus (John 11:35). He cooked breakfast for the men who betrayed Him (John 21:9-12). He held children when the disciples tried to send them away (Mark 10:13-16). He washed feet (John 13:4-5). The strongest person who ever lived was the most tender. And I think women, as a pattern, carry that tenderness more naturally than men do. Men are trained out of it. Women hold onto it. And the church needs it desperately.
+Christ was tender. He wept at the tomb of Lazarus (John 11:35). He cooked breakfast for the men who forsook Him (John 21:9-12). He held children when the disciples tried to send them away (Mark 10:13-16). He washed feet (John 13:4-5). The strongest person who ever lived was the most tender. And I think women, as a pattern, carry that tenderness more naturally than men do. Men are trained out of it. Women hold onto it. And the church needs it desperately.
 
 This is why participatory ecclesiology (Chapter 23) matters so much for women. In a one-man pulpit model, women are spectators. They sit and listen and maybe teach children in the back room. But in a participatory body where everyone contributes, *"every one of you hath a psalm, hath a doctrine, hath a tongue, hath a revelation, hath an interpretation"* (1 Corinthians 14:26), the gifts of mercy, encouragement, hospitality, exhortation, comfort, prayer, and wisdom are exercised by everyone, in real time, face to face. And in that environment, the woman who carries tenderness naturally isn't restricted. She's essential. She's the one holding the body together while the men are arguing about supralapsarianism.
 
