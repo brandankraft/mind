@@ -51,6 +51,10 @@ Wrap every new block in markers on their own lines:
 - A **new chapter-level section** needs no TOC work. chapters.json picks up
   the `##` headings, and the label transform flags the ones inside markers.
 
+**Check it first** (read-only): `python3 ~/inthemindofgod.com/scripts/check_edition2.py <last build-stamp commit>`.
+It compares every new Scripture quote with the KJV, confirms the verses are indexed, checks the Ed. 2
+index phrases and see-alsos, and lists files whose edits must be made by hand in the live page.
+
 ### 2. Build
 
 ```bash
