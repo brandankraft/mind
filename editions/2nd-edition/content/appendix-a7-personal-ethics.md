@@ -157,6 +157,34 @@ Come. Rest in Him. Offer yourself freely where the covenant is tender. Protect y
 
 **For further study:** Gen. 1:27; Gen. 2:18-24; Prov. 31:10-31; Matt. 20:25-28; Mark 10:42-45; John 13:4-17; 1 Cor. 7:1-16; 1 Cor. 11:3-12; Eph. 5:21-33; Col. 3:18-19; 1 Tim. 2:12-15; Tit. 2:4-5; 1 Pet. 3:1-7.
 
+<!-- ED2:START "On Women at Work and in the Church" section, added in the Second Edition, December 2026 -->
+
+## On Women at Work and in the Church
+
+*This section is new in the upcoming Second Edition.*
+
+*"There is neither male nor female: for ye are all one in Christ Jesus"* (Galatians 3:28).
+
+Men are generally stronger in body. Women are generally better at nurturing, and I've said already that I count their tenderness the greater gift (Chapter 24). But when it comes to intelligence, I don't believe there is any real difference between them.
+
+Scripture is full of strong, intelligent women. Abigail was *"a woman of good understanding"* married to a fool, and David thanked God for her advice (1 Samuel 25:3, 33). When the book of the law was found, King Josiah sent the high priest to inquire of the LORD, and he went to Huldah (2 Kings 22:14). Deborah judged Israel, and the people came up to her for judgment (Judges 4:4-5). The woman in Proverbs 31 *"considereth a field, and buyeth it"* (Proverbs 31:16). Lydia sold purple (Acts 16:14).
+
+So at work I see no difference in authority at all. Hire the one who can do the job, pay the same for the same work, and promote on ability. If a man's boss is a woman, he owes her the same respect he'd owe a man. The submission Paul asks of a wife is to her own husband, and I covered that in the section above. She doesn't owe it to the men in her office.
+
+In the church, women are equal priests. Peter calls the saints *"a royal priesthood"* (1 Peter 2:9), and he doesn't divide it by sex. A woman should have the same opportunity as a man to testify, lead in prayer, read the Scriptures and lead the singing. Paul speaks of women praying and prophesying in the church (1 Corinthians 11:5). Anna spoke of Christ in the temple *"to all them that looked for redemption in Jerusalem"* (Luke 2:38).
+
+She has full authority to teach women and children. Paul tells the older women to be *"teachers of good things"* (Titus 2:3), and Timothy had the faith of his grandmother and his mother before him (2 Timothy 1:5). She can teach a man privately too. Priscilla and her husband took Apollos aside, a man already *"mighty in the scriptures,"* and *"expounded unto him the way of God more perfectly"* (Acts 18:24-26).
+
+What's left is preaching and the office of elder (1 Timothy 3:2). Paul says, *"I suffer not a woman to teach, nor to usurp authority over the man"* (1 Timothy 2:12), and I take him at his word (Chapter 24). I'm about as close to egalitarian as a man can get and still be complementarian, and if it weren't for the words of Paul, I'd probably be one.
+
+Some men reach for what Paul says two verses later: *"Adam was not deceived, but the woman being deceived was in the transgression"* (1 Timothy 2:14). They take it to mean women are easier to fool. But if Eve was deceived, then Adam knew what he was doing and ate anyway. That's a strange verse for a man to brag about.
+
+Paul also says, *"Let your women keep silence in the churches"* (1 Corinthians 14:34). He can't mean she may never open her mouth, because three chapters earlier he told her how to pray and prophesy there. I read it alongside his word to Timothy.
+
+**For further study:** Ex. 15:20-21; Judg. 4:4-9; 1 Sam. 25:2-35; 2 Kings 22:14-20; Prov. 31:10-31; Luke 2:36-38; John 20:17-18; Acts 2:17-18; Acts 16:14-15; Acts 18:24-28; Rom. 16:1-7; 1 Cor. 11:5; 1 Cor. 14:34-35; Gal. 3:28; 1 Tim. 2:11-14; 1 Tim. 3:1-7; 2 Tim. 1:5; Tit. 1:5-9; Tit. 2:3-5; 1 Pet. 2:5-9; 1 Pet. 3:7.
+
+<!-- ED2:END -->
+
 ## On Homosexuality and God's Love
 
 God loves homosexuals. He also hates homosexuals. The difference is not the sin. The difference is the seed.

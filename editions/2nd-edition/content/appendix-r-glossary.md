@@ -273,6 +273,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Ecclesiology.** The doctrine of the church. The framework holds a participatory ecclesiology: the church is the gathered body exercising its gifts, not a one-man pulpit, and its ordinances are ceremonies that render an invisible substance. The visible church is mixed, the two seeds growing together until the harvest. See Participatory ecclesiology, Ekklesia, Sacrament, Two seeds, and Chapter 23 and Appendix A5.
 
+<!-- ED2:START -->
+
+**Ecumenism.** The attempt to build a visible unity among churches by agreeing to stop saying the things that divide them. Rejected, because the unity of the church is already made by the Spirit and the saints are told to keep it (Ephesians 4:3). Owning a man as a brother because he rests in Christ alone is a different thing, and it gives up no doctrine. See Gatekeeping and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Effectual calling.** In MCT, absorbed into regeneration. The means the Spirit uses to accomplish the firmware flash. Not a separate step but the means side of the same event. See Chapter 15.
 
 **Egalitarianism.** The position that men and women have identical roles in the church. Rejected on the basis of 1 Timothy 2:12-13. See Chapter 24.
@@ -294,6 +300,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Epistemology.** The branch of philosophy concerned with how we know what we know. The framework's epistemology is presuppositionalist: all knowledge is derivative, received from the Author. See Chapters 16 and 25.
 
 **Equal ultimacy.** The doctrine that God actively decreed both the election of the elect and the reprobation of the reprobate. Neither is passive. Both are authored. See Chapter 5.
+
+<!-- ED2:START -->
+
+**Equality of the sexes.** Men and women are equal before God, equal in intelligence, equal in authority at work, and equal priests in the church. Scripture reserves preaching to the gathered church and the office of elder for men (1 Timothy 2:12; 1 Timothy 3:2), and that assignment says nothing about who is more able. See Complementarianism, Egalitarianism, Chapter 24, and Appendix A7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Eschatological feast.** The marriage supper of the Lamb (Revelation 19:9). The central image of the higher resolution rendering in this book: bodies, food, wine, reunion, intimacy, worship, covenant. The framework reads it as the literal landing of the covenant renewed at higher resolution, not as a metaphor for disembodied spiritual bliss. See Chapters 28 and 29, and Appendix A6.
 
@@ -718,6 +730,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Quarantined.** The framework's term for the final state of demons and Satan. Not destroyed, not annihilated, but isolated, still existing in a contained environment, unable to affect the clean system. See Chapter 12 and Appendix A2.
 
 **Ra.** Hebrew word in Isaiah 45:7 translated "evil" in the KJV. God creates it. Newer translations soften it to "calamity" or "disaster," driven by Platonic assumptions, not the Hebrew. See Chapters 1 and 13.
+
+<!-- ED2:START -->
+
+**Racism.** Looking at what God authored and deciding one was authored better. Rejected. God made all nations of one blood (Acts 17:26), and Christ redeemed His people out of every one of them (Revelation 5:9). The two seeds are spiritual and have nothing to do with race: Jacob and Esau were twins. See Seed of the serpent / Seed of the woman, Chapter 12, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Ransom theory of atonement.** The patristic theory, dominant for a thousand years, that Christ's death was a ransom paid to the devil. Rejected as catastrophically wrong: it makes Satan a party to a transaction with God, as if the devil held rights God needed to satisfy. Satan is not an independent party; he is a tool in the hand of God. The framework also rejects the "second ransom" some two-seed teachers propose. Ransom as a real price is affirmed -- but paid to satisfy God's justice and lift the curse of the law, for the elect alone. See Christus Victor, Redemption, Particular redemption, Kinsman-Redeemer, and Chapters 12 and 13.
 

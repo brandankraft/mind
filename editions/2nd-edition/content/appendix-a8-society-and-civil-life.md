@@ -89,6 +89,34 @@ The state has its sword. You have yours. Use neither casually. Use both under th
 
 **For further study:** Gen. 9:5-6; Gen. 14:14-16; Ex. 22:2-3; Neh. 4:13-23; Ps. 82:4; Ps. 144:1; Prov. 24:10-12; Prov. 25:26; Luke 11:21-22; Luke 22:35-38; Luke 22:49-51; Rom. 12:19; Rom. 13:1-4; 1 Tim. 5:8; Matt. 5:38-42; Matt. 26:52.
 
+<!-- ED2:START "On Racism" section, added in the Second Edition, December 2026 -->
+
+## On Racism
+
+*This section is new in the upcoming Second Edition.*
+
+*"And hath made of one blood all nations of men for to dwell on all the face of the earth"* (Acts 17:26).
+
+I don't care what a man looks like. I don't give him preference because of his race, and I don't hold his race against him. What he says is true or it isn't, and the color of the man saying it has nothing to do with it. Peter had to be shown that in a vision before he could say it: *"Of a truth I perceive that God is no respecter of persons"* (Acts 10:34).
+
+Racism is a man looking at what God authored and deciding he was authored better. He had no more to do with the color of his skin than he did with his election. *"Who maketh thee to differ from another? and what hast thou that thou didst not receive?"* (1 Corinthians 4:7).
+
+I teach two seeds (Chapter 12), and there are people who teach a racial version of that and call it Christian. They say the serpent's seed is a bloodline. I reject it completely. Jacob and Esau had the same father, the same mother and the same womb, and God loved one and hated the other (Romans 9:10-13). If the seeds were a race, the twins would have been the same seed. The line between them runs through families, and no man can see it by looking at skin.
+
+The old proof texts don't hold up either. Noah's curse fell on Canaan (Genesis 9:25), and it says nothing about skin. God did scatter the nations at Babel, and at Pentecost He had the gospel preached in their languages (Acts 2:5-11).
+
+I believe in interracial marriage, and I don't mean that I put up with it. God did forbid Israel to marry the nations around them, and He gave the reason: *"For they will turn away thy son from following me, that they may serve other gods"* (Deuteronomy 7:4). The reason was their gods. Ruth was a Moabitess, and when she took the God of Israel for her own, Boaz married her, and Christ came through that marriage (Matthew 1:5). Moses married an Ethiopian woman, and when Miriam spoke against him because of her, the LORD's anger was kindled. Miriam came away leprous, *"white as snow"* (Numbers 12:1-10). The only marriage rule Paul gives the widow is *"only in the Lord"* (1 Corinthians 7:39).
+
+Men who preached sovereign grace have owned slaves and defended it from the pulpit. They had the doctrine right and their neighbor wrong. The law they quoted put the man who steals a man and sells him to death (Exodus 21:16), and Paul lists *"menstealers"* with the murderers (1 Timothy 1:9-10).
+
+A brother can be guilty of this. When Peter pulled away from the Gentiles' table, Paul withstood him to the face, because he *"walked not uprightly according to the truth of the gospel"* (Galatians 2:11-14). Paul treated it as a gospel matter, and he never stopped calling Peter an apostle.
+
+Christ redeemed His people *"out of every kindred, and tongue, and people, and nation"* (Revelation 5:9). When John saw them before the throne, he could still tell they were from all nations (Revelation 7:9). The resurrection doesn't bleach anybody. The man who despises a race is despising people Christ bought, and he's going to sit down at the table with them.
+
+**For further study:** Gen. 9:25; Ex. 21:16; Lev. 19:33-34; Num. 12:1-10; Deut. 7:3-4; Ruth 1:16; Matt. 1:5; Luke 10:30-37; John 4:9; Acts 2:5-11; Acts 10:28; Acts 10:34-35; Acts 17:26; Rom. 9:10-13; 1 Cor. 4:7; Gal. 2:11-14; Gal. 3:28; Eph. 2:14; Col. 3:11; 1 Tim. 1:9-10; James 2:1-9; Rev. 5:9; Rev. 7:9.
+
+<!-- ED2:END -->
+
 ## On Wealth and Poverty
 
 *"The LORD maketh poor, and maketh rich"* (1 Samuel 2:7).

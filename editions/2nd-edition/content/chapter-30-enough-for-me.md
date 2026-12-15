@@ -261,6 +261,18 @@ Grace is bigger than our tribe. And love is the thing that stays.
 
 I have followed it to its conclusion. The Gospel is that Christ saves His people by His work alone. If that is true, then conditioning salvation on correct *knowledge* of His work is the same error as conditioning salvation on correct *behavior*. You have swapped one human condition for another. The Arminian says you must choose correctly. The knowledge-Calvinist says you must *understand* correctly. Both are adding a human condition to what Christ accomplished alone. I am the one who has removed the human condition. You are the one who has kept it.
 
+<!-- ED2:START "You're just being ecumenical" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"You're just being ecumenical."**
+
+The ecumenist gets unity by subtraction. He finds a statement every man at the table can sign, and he agrees to stop saying the things that divide them. I haven't stopped saying any of them. Compromise is a change in what a man confesses. Unity has to do with whom he owns as family.
+
+Paul tells the Ephesians to be *"endeavouring to keep the unity of the Spirit in the bond of peace"* (Ephesians 4:3). He tells them to keep it because it already exists. The Lord prayed *"that they all may be one"* (John 17:21), and He also said to His Father, *"I knew that thou hearest me always"* (John 11:42). That prayer was answered. The ecumenist thinks the unity of the church is his to build, so he takes doctrine away. The gatekeeper thinks it's his to guard, so he adds requirements. Both of them believe they're in charge of the body, and neither of them is.
+
+<!-- ED2:END -->
+
 **"Galatians 1:8-9: Paul's anathema on a different gospel applies here, and you're ignoring it."**
 
 This is the verse the heresy hunters quote at me most often, and it deserves a clear answer. It also deserves to be turned around and pointed back where it actually belongs.
