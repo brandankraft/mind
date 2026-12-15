@@ -646,7 +646,7 @@ title: Table of Contents
 <div class="toc-sub-entry"><a href="#introduction">Introduction</a></div>
 <div class="toc-sub-entry"><a href="#part-i-plato-101----what-he-got-right-and-what-he-got-wrong">Part I: Plato 101</a></div>
 <div class="toc-sub-entry"><a href="#part-ii-how-the-errors-entered-christianity">Part II: How the Errors Entered Christianity</a></div>
-<div class="toc-sub-entry"><a href="#part-iii-the-costumes----the-catalogue-of-platonic-errors-in-modern-christianity">Part III: The Catalogue of 23 Costumes</a></div>
+<div class="toc-sub-entry"><a href="#part-iii-the-costumes----the-catalogue-of-platonic-errors-in-modern-christianity">Part III: The Catalogue of 24 Costumes</a></div>
 <div class="toc-sub-entry"><a href="#part-iv-the-floor-swap----operational-idealism-as-the-alternative">Part IV: The Floor Swap</a></div>
 <div class="toc-sub-entry"><a href="#part-v-the-mirror----test-your-own-framework">Part V: The Mirror</a></div>
 <div class="toc-entry"><a href="#appendix-o-the-floor-under-this-book---where-doctrine-actually-sits">O. The Floor Under This Book — Where Doctrine Actually Sits</a></div>

@@ -84,7 +84,7 @@ The Reformation cleared out some of the visible costumes (indulgences, Marian de
 
 What follows is the catalogue. Each entry has the same structure: the Christian appearance, the Platonic substrate, the damage, the framework's correction. The reader is invited to test his own theology against each entry. This is the mirror. The reflection belongs to the reader.
 
-**The twenty-three costumes at a glance.** Each is expounded in full below; this table is the map.
+**The twenty-four costumes at a glance.** Each is expounded in full below; this table is the map.
 
 | # | Costume | Wears the disguise of | The framework's answer |
 |---|---------|-----------------------|------------------------|
@@ -111,6 +111,16 @@ What follows is the catalogue. Each entry has the same structure: the Christian 
 | 21 | Eternal Generation as Plotinian Hierarchy | Confessing Nicaea, refuting Arianism | The Son is fully and eternally God -- without the Plotinian generation scaffolding |
 | 22 | The Vow That Dissolves at the Grave | "Till death do us part" | Scripture never says love expires at the grave; the covenant waits for higher resolution |
 | 23 | The One-Translation Form | Defending the reliability of Scripture | Every translation is a glass; no single one is THE Bible |
+
+<!-- ED2:START Costume 24 table row, added in the Second Edition, December 2026 -->
+
+*Costume 24 is new in the upcoming Second Edition.*
+
+| # | Costume | Wears the disguise of | The framework's answer |
+|---|---------|-----------------------|------------------------|
+| 24 | The Sexless Soul | "Neither male nor female in Christ" | He made them male and female, and He raises what He made |
+
+<!-- ED2:END -->
 
 ### Costume 1: Tradition Over Scripture (The Master Costume)
 
@@ -382,6 +392,22 @@ The mirror damage in the critical-text tribes is the same damage with the Form r
 
 *The Word is not the King James, and the King James is not the shadow of a higher King James. The Word is what the Author is thinking, rendered through every faithful translation at once, and the reader who walks around the renderings sees what the single-lens reader never quite sees.*
 
+<!-- ED2:START Costume 24, added in the Second Edition, December 2026 -->
+
+### Costume 24: The Sexless Soul ("Neither Male nor Female")
+
+*This costume is new in the upcoming Second Edition.*
+
+**Christian appearance:** Heavenly mindedness with two proof texts. Paul said there is *"neither male nor female"* in Christ (Galatians 3:28), and Jesus said the risen are *"as the angels of God in heaven"* (Matthew 22:30). Put the two together and the conclusion sounds like Scripture: in heaven nobody will be a man or a woman anymore.
+
+**Platonic substrate:** The true self is a mind, and a mind has no sex. Being a man or a woman belongs to the body, the lower part, and it comes off when the soul goes home. The clearest early case is Gregory of Nyssa in the fourth century. In *On the Making of Man* he sorted human nature into two parts. The rational part is like God and has no male or female in it. The part divided into male and female belongs with the animals. He quoted Galatians 3:28 to prove it, then quoted Luke 20 to say the resurrection returns us to a life like the angels'. The verses are Scripture, and the glue holding them together is Plato. Augustine, for all the Plato he carried into the church, saw through this one. He taught that both sexes will rise, and he pointed out that *given in marriage* is something said of women. The Western church mostly followed him on paper. The pews often never heard about it.
+
+**Damage:** The husband who has been told that the woman he meets in heaven won't be a woman. The wife who hears that the body she bore her children in was packaging. A risen Christ nobody quite pictures as a man, though Paul, writing after He ascended, calls Him *"the man Christ Jesus"* (1 Timothy 2:5). And a church with a weakened answer for its own generation, because the world now teaches that the real self is somewhere behind the body and the body can be wrong about it. A church that says manhood and womanhood fall off at the grave has already agreed with half of that.
+
+**Framework correction:** Appendix A6 answers the two verses. Paul was describing how men and women stand in Christ, and he said it to people who were still men and women. Jesus was answering a riddle about marrying. God made them male and female and called it very good, and that was His thought about them before it was ever rendered in flesh. Christ was born a man and raised a man, and our bodies will be *"fashioned like unto his glorious body"* (Philippians 3:21). For the saint who suffers over this in his own body, Appendix A12 speaks with the tenderness that suffering deserves. *When the floor swaps, the husband is raised a man, the wife is raised a woman, and neither one has lost a thing the Author called good.*
+
+<!-- ED2:END -->
+
 ## Part IV: The Floor Swap -- Operational Idealism as the Alternative
 
 The floor swap is the whole framework in one move. *Keep Plato's idealism. Reject Plato's anthropology and ethics. Name the Mind.* That is the alternative floor.
@@ -435,6 +461,14 @@ What follows is a self-test. The questions are diagnostic. Honest answers will r
 11. *When you hear the words* till death do us part *spoken at a Christian wedding, do they sound like gospel to you?* If yes, Plato is in your floor under Costume 22.
 
 12. *When someone calls the King James the only true Bible, or calls the critical text the only true Greek, what is your inner response?* If it is agreement, Plato is in your floor under Costume 23.
+
+<!-- ED2:START Costume 24 diagnostic question, added in the Second Edition, December 2026 -->
+
+*The next question is new in the upcoming Second Edition.*
+
+13. *When you picture the risen saints, are they still men and women?* If they've faded into something in between, Plato is in your floor under Costume 24.
+
+<!-- ED2:END -->
 
 The list could be longer. The principle is the same. *Where Plato lives, the test reveals.* Where the floor is operational idealism, the test produces no recoil.
 

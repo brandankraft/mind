@@ -48,6 +48,12 @@ Origen. *De Principiis* (On First Principles). Third century AD. The first to bu
 
 Augustine. *City of God* (De Civitate Dei). Books XI-XII. Fifth century AD. Systematized what Origen began. Developed the angelic-fall narrative theologically, named pride as the cause of Satan's rebellion, and gave the doctrine the gravitas of the Bishop of Hippo. Every Western theologian after Augustine inherited this framework.
 
+<!-- ED2:START -->
+
+Augustine. *City of God* (De Civitate Dei). Book XXII, chapter 17. Argues that both sexes will rise, and that *given in marriage* can only be said of women. Cited in Appendix N, Costume 24. In the same chapter he holds that marriage itself ends, which this book does not. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Pseudo-Dionysius. *The Celestial Hierarchy.* Circa 500 AD. The canonical codification of the nine angelic orders, the structure the medieval West built on. Referenced in Chapter 13.
 
 Gregory the Great. *Homilies on the Gospels* and other works. Sixth century AD. Fixed the nine choirs of angels in the Latin West and placed Lucifer at the top before his fall. The hierarchical angelology Milton later inherits is Gregory's bequest.
@@ -105,6 +111,12 @@ Gill, John. *A Body of Doctrinal Divinity.* London, 1769.
 Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forensic reading of "made sin" (2 Cor. 5:21) -- Christ "made sin" by imputation, "not really and actually a sinner" -- is cited in Appendix A1.
 
 Gregory of Nyssa. *On the Soul and the Resurrection.* Fourth century. With Isaac of Nineveh, a source for the Eastern "river of fire" reading of hell engaged in Chapter 28.
+
+<!-- ED2:START -->
+
+Gregory of Nyssa. *On the Making of Man.* Fourth century. Chapters XVI-XVII join Galatians 3:28 to Luke 20:35-36 and treat the division into male and female as a departure from the Prototype. The historical case behind Appendix N, Costume 24. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Grudem, Wayne. *Christian Ethics: An Introduction to Biblical Moral Reasoning.* Wheaton: Crossway, 2018. Grudem's termination-of-the-Mosaic-covenant framework and his Sabbath position; referenced in Appendix I.
 

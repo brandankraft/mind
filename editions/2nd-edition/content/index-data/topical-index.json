@@ -2723,6 +2723,11 @@
     "phrase": "the unchanging truths our minds discover must rest in something higher than our minds",
     "section": "Chapter 6",
     "edition": 2
+   },
+   {
+    "phrase": "for all the Plato he carried into the church",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "sub": "Neoplatonist who imported Plato's axiom",
@@ -21257,6 +21262,11 @@
    {
     "phrase": "Cappadocians (Basil, Gregory of Nyssa, Gregory Nazianzus) refined",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "The clearest early case is Gregory of Nyssa in the fourth century",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -21464,6 +21474,11 @@
    {
     "phrase": "Discernment versus judgment. Gender dysphoria",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "the real self is somewhere behind the body",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "sub": "located in fallen firmware",
@@ -30175,6 +30190,11 @@
    {
     "phrase": "Onan was commanded under levirate law to give his dead brother Er a son by his widow Tamar",
     "section": "Appendix A7"
+   },
+   {
+    "phrase": "Death made that marrying necessary",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -31490,6 +31510,11 @@
    {
     "phrase": "*No embarrassment. Sacrament without a priest.*",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "The marriage bed works the same way",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -36433,7 +36458,7 @@
     "section": "Chapter 13"
    },
    {
-    "phrase": "Twenty-three costumes of Platonic contamination cataloged across every domain",
+    "phrase": "Twenty-four costumes of Platonic contamination cataloged across every domain",
     "section": "Appendix B"
    },
    {
@@ -44041,6 +44066,11 @@
    {
     "phrase": "the resurrection body as the prototype of the higher resolution rendering",
     "section": "Chapter 19"
+   },
+   {
+    "phrase": "He ate in a body that could never die again",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "sub": "physical, with rendering constraints removed",
@@ -45053,6 +45083,11 @@
    {
     "phrase": "Remarriage counsel that treats the first covenant as formally ended rather than as waiting for higher resolution",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "the widow who buried one husband and married another",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "sub": "after death of a spouse permitted",
@@ -57544,7 +57579,7 @@
   ],
   "see_also": [
    "Aseity",
-   "Jehovah / YHWH"
+   "Jehovah (divine name)"
   ]
  },
  {
@@ -57575,7 +57610,70 @@
   ],
   "see_also": [
    "Aseity",
-   "Zero distance"
+   "Divine immanence"
+  ]
+ },
+ {
+  "term": "Male and female in the resurrection",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Neither one says the sexes disappear",
+    "section": "Appendix A6",
+    "edition": 2
+   },
+   {
+    "phrase": "We will be raised whole, as men and as women",
+    "section": "Appendix A6",
+    "edition": 2
+   },
+   {
+    "phrase": "the husband is raised a man, the wife is raised a woman",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Resurrection body",
+   "Physical union in the new creation",
+   "Sexless soul (Costume 24)"
+  ]
+ },
+ {
+  "term": "Physical union in the new creation",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "it stands on a foundation, and you ought to see the foundation",
+    "section": "Appendix A6",
+    "edition": 2
+   },
+   {
+    "phrase": "The physical union persists, and I hold that with an open hand",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Covenant companion (metaphor)",
+   "Marriage bed",
+   "Male and female in the resurrection"
+  ]
+ },
+ {
+  "term": "Sexless soul (Costume 24)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The true self is a mind, and a mind has no sex",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Male and female in the resurrection",
+   "Costume (metaphor)",
+   "Gregory of Nyssa"
   ]
  }
 ]

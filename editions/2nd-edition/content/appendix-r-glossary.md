@@ -189,7 +189,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Cosmology.** The doctrine of the created order and its origin. The framework reads creation as the Author rendering the first frame of the filmstrip: the Big Bang as a rendering event, not an autonomous origin, and the fine-tuning of the constants as the fingerprint of authorship rather than the luck of a multiverse. See Big Bang, Anthropic principle, Multiverse, Rendering, and Chapter 4 and Appendices A1 and A12.
 
-**Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues twenty-three costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
+**Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues twenty-four costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
 
 **Covenant.** In the framework, a personal promise of love, not a legal contract. A contract requires two independent parties negotiating terms. A covenant is a sovereign promise from the Author to His characters. See Chapter 7.
 
@@ -796,6 +796,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Semi-Pelagianism.** The softened view that man takes the first step toward God and grace then assists, rather than grace originating and completing salvation. Rejected. Salvation is monergistic: the Spirit flashes the firmware beneath awareness, and the will does not initiate but is rewritten. The drawing arrives at its destination because the drawing and the destination are the same work. See Monergism, Synergism, Irresistible grace, Firmware flash, Prevenient grace, and Chapters 16 and 25 and Appendix A3.
 
 **The sentence.** The foundational proposition of the entire framework: *"Everything that exists is a thought in the mind of God, sustained by His will, authored by His purpose, and held together by personal covenants of love."* Every chapter is a derivation of this sentence. See Chapter 1.
+
+<!-- ED2:START -->
+
+**Sexless soul.** The Platonic idea that the true self is a mind with no sex, so that being a man or a woman belongs only to the body and comes off in heaven. It usually arrives by running two verses together: *"neither male nor female"* (Galatians 3:28), where Paul describes how men and women stand in Christ, and *"as the angels of God in heaven"* (Matthew 22:30), where Jesus answers a riddle about marrying. Rejected. The saints are raised as men and women. Costume 24 in Appendix N. See Costume, Platonic floor, Levirate marriage, and Appendices A6 and N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Shibboleth.** A phrase that identifies group membership. Originally from Judges 12, where 42,000 men died over pronunciation. In the framework, the sovereign grace world uses theological vocabulary the same way. See Appendix A10.
 
