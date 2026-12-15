@@ -663,6 +663,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Original sin.** Traditionally, the guilt and corruption all humanity inherits from Adam's first transgression. The framework keeps the term and recasts it. Adam's fall was a revealing, not a manufacturing -- it disclosed the sinful nature the Author had already installed, *"in the day that thou eatest"* (Genesis 2:17), not *"if."* Read that way, original sin is the picture of how the *elect* fall: authored sinful, brought to the moment their sinfulness is revealed to them, and made to recognize that they are truly sinners who cannot save themselves -- *"for by the law is the knowledge of sin"* (Romans 3:20). The reprobate do not have original sin in this sense. They were authored in permanent sin, never revealed to themselves, never brought to recognize what they are, and never redeemed. One fall in Adam as the picture; two seeds underneath it. See Adam created sinful (not righteous), Inherited sin (original pollution), Inherited guilt, Two seeds, Firmware, and Chapters 11 and 12.
 
+<!-- ED2:START -->
+
+**Pacifism.** The refusal to use force. The framework rejects it as a universal rule, since a nation may go to war and a man may protect a life. The author counts himself a pacifist with that one exception: he would run first, would not fight over property, and leaves vengeance to God (Romans 12:19). See Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Paedobaptism.** Baptizing infants on the basis that water replaces circumcision. Rejected: the Spirit, not water, is the sign. See Chapter 22.
 
 **Panentheism.** The view that the world is part of God's being, or that God depends on the world to be fully God. Rejected, and carefully distinguished from the framework, because it is the charge the framework most anticipates. There are three categories, not two: identity (pantheism), extension (panentheism), and authorship (operational idealism). God does not become the creation and is not extended into it -- He *thinks* it. The Thinker is not the thought; the Author is not the novel. Aseity seals the line: panentheism requires divine dependence on creation, and authorship refuses it at the root. See Pantheism, Aseity, Operational idealism, Author, the, and Appendix J.

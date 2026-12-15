@@ -21795,6 +21795,11 @@
    {
     "phrase": "War. Gun control and self-defense. Wealth and poverty.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "I believe strongly in the Second Amendment for self-defense",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -29432,6 +29437,11 @@
    {
     "phrase": "Individual believers extend grace, not violence.",
     "section": "Appendix A8"
+   },
+   {
+    "phrase": "He may be a man Christ died for, and no truck is worth finding out too late",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -45351,6 +45361,11 @@
    {
     "phrase": "Vengeance is mine; I will repay, saith the Lord",
     "section": "Appendix A8"
+   },
+   {
+    "phrase": "Once the danger is over, so is my right to raise my hand",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "sub": "forbidden; vengeance is God's",
@@ -48993,7 +49008,7 @@
     "section": "Appendix A8"
    },
    {
-    "phrase": "At night, when intent is unclear, deadly force in defense of the home is permitted",
+    "phrase": "At night, when intent is unclear, deadly force in defense of the people inside is permitted",
     "section": "Appendix A8"
    },
    {
@@ -49003,6 +49018,11 @@
    {
     "phrase": "is about personal retaliation for insult, not defense against violent attack",
     "section": "Appendix A8"
+   },
+   {
+    "phrase": "I'd use force to protect a life",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "sub": "permitted, distinct from retaliation",
@@ -57381,6 +57401,11 @@
     "phrase": "If not enough men will volunteer for a war",
     "section": "Appendix A8",
     "edition": 2
+   },
+   {
+    "phrase": "A nation can go to war, and the section above says so",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "sub": "authored and used by God",
@@ -58498,6 +58523,56 @@
   "see_also": [
    "Civil government",
    "Racism"
+  ]
+ },
+ {
+  "term": "Pacifism",
+  "sub": "with one exception, to protect a life",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I'm a pacifist, with one exception",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "The brother who won't lift his hand at all",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Self-defense",
+   "Draft, military"
+  ]
+ },
+ {
+  "term": "Property, not defended by force",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I won't use force over my property",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pacifism",
+   "Self-defense"
+  ]
+ },
+ {
+  "term": "Fleeing danger",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Even then, I'd run first if I could",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pacifism"
   ]
  }
 ]

@@ -153,6 +153,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Samuel 2:8 - App. A1 (Ed. 2)
 - 1 Samuel 16:14 - Ch. 13
 - 1 Samuel 18:1-3 - App. A6
+- 1 Samuel 19:10 - App. A8 (Ed. 2)
 - 1 Samuel 25:3 - App. A7 (Ed. 2)
 
 **2 Samuel**
@@ -418,6 +419,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 7:23 - App. L, App. O
 - Matthew 9:12 - App. A7
 - Matthew 10:15 - App. A6
+- Matthew 10:23 - App. A8 (Ed. 2)
 - Matthew 10:28 - Ch. 28, App. A4
 - Matthew 10:29 - Ch. 5, App. A1
 - Matthew 11:12 - Ch. 27
@@ -494,6 +496,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 1:44 - App. E
 - Luke 2:21 - App. A6 (Ed. 2)
 - Luke 2:38 - App. A7 (Ed. 2)
+- Luke 6:29 - App. A8 (Ed. 2)
 - Luke 10:18 - Ch. 13, App. A2
 - Luke 10:19 - App. A2
 - Luke 12:47-48 - Ch. 28, App. A6
@@ -560,6 +563,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 8:44 - Ch. 12, Ch. 26, App. A8 (Ed. 2), App. A9, App. I
 - John 8:56 - Ch. 8, Ch. 9
 - John 8:58 - Ch. 6 (Ed. 2)
+- John 8:59 - App. A8 (Ed. 2)
 - John 9:6-7 - App. A1
 - John 9:16 - App. A1
 - John 10:11 - Ch. 25, App. N
@@ -624,6 +628,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 6:3-5 - App. A5 (Ed. 2)
 - Acts 8:1 - App. A8 (Ed. 2)
 - Acts 8:36 - App. O
+- Acts 9:25 - App. A8 (Ed. 2)
 - Acts 10:34 - App. A8 (Ed. 2)
 - Acts 10:41 - App. A6 (Ed. 2)
 - Acts 13:33 - App. A1, App. N
@@ -736,6 +741,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 11:36 - Ch. 6 (Ed. 2)
 - Romans 12:2 - Ch. 16, Ch. 17
 - Romans 12:15 - App. A10
+- Romans 12:18 - App. A8 (Ed. 2)
 - Romans 12:19 - App. A8
 - Romans 13:1 - App. A8
 - Romans 13:1-4 - App. A8
@@ -1036,6 +1042,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 10:18 - App. A6 (Ed. 2)
 - Hebrews 10:26-29 - App. A3
 - Hebrews 10:29 - Ch. 12, App. A6
+- Hebrews 10:34 - App. A8 (Ed. 2)
 - Hebrews 11:1 - Ch. 21
 - Hebrews 11:3 - Ch. 1, Ch. 3, Ch. 28, App. A1, App. A12, App. G, App. I, App. J, App. M, App. N, Preface
 - Hebrews 11:32 - App. A3

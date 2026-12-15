@@ -89,7 +89,37 @@ Someone will say the man who stays home is riding free on the man who goes. But 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Pacifism" section, added in the Second Edition, December 2026 -->
+
+## On Pacifism
+
+*This section is new in the upcoming Second Edition.*
+
+*"If it be possible, as much as lieth in you, live peaceably with all men"* (Romans 12:18).
+
+I'm a pacifist, with one exception. I'd use force to protect a life, whether it's mine, or someone I love, or a stranger who can't protect himself. A strict pacifist will tell me the exception means I'm not one. He may be right about the word. But I'm a lot closer to him than I am to the man who's hoping for a fight.
+
+Even then, I'd run first if I could. There's no shame in it. David ran from Saul (1 Samuel 19:10). Paul was let down the wall in a basket (Acts 9:25). When men picked up stones to throw at Jesus, He *"hid himself, and went out of the temple"* (John 8:59). He told His disciples, *"when they persecute you in this city, flee ye into another"* (Matthew 10:23). If my family and I can get out the back door, I've won.
+
+I won't use force over my property. Jesus said, *"him that taketh away thy cloke forbid not to take thy coat also"* (Luke 6:29). The Hebrew believers *"took joyfully the spoiling of"* their goods, because they had something better in heaven (Hebrews 10:34). A thief can have my truck. I'm not going to fight him over it. He may be a man Christ died for, and no truck is worth finding out too late.
+
+And never vengeance. *"Avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord"* (Romans 12:19). Once the danger is over, so is my right to raise my hand. What comes after that belongs to God.
+
+I'm talking about how a man conducts himself. A nation can go to war, and the section above says so. And I believe strongly in the Second Amendment for self-defense. I'd just rather never need it.
+
+The brother who won't lift his hand at all, even to save his own life, is still my brother.
+
+**For further study:** Gen. 14:14-16; 1 Sam. 19:10; 1 Sam. 24:12; Ps. 82:4; Matt. 5:38-48; Matt. 10:23; Matt. 26:52; Luke 6:27-36; Luke 22:35-38; John 8:59; Acts 9:23-25; Rom. 12:17-21; Heb. 10:34; 1 Pet. 2:21-23.
+
+<!-- ED2:END -->
+
 ## On Gun Control and Self-Defense
+
+<!-- ED2:START "On Gun Control and Self-Defense" corrections note, added in the Second Edition, December 2026 -->
+
+*Four passages in this section have been corrected in the upcoming Second Edition. The First Edition made the Law the foundation of self-defense, allowed deadly force in defense of the home itself, and was harder on the pacifist than I am.*
+
+<!-- ED2:END -->
 
 The church has been wrong in both directions on this question and usually for political reasons, not theological ones. The progressive tradition reads the Sermon on the Mount as a pacifist manifesto that forbids all force. The right-leaning evangelical world turns gun ownership into a cultural identity marker and confuses the Second Amendment with a biblical command. Both are wrong. The framework has a theological answer that is not reducible to either American political party.
 
@@ -97,13 +127,13 @@ The church has been wrong in both directions on this question and usually for po
 
 Scripture is not pacifist. It is also not militarist. It permits and in some cases requires the use of force in defense of self and family, and it forbids retaliation and vengeance.
 
-The foundational text on self-defense is the Law. *"If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him. If the sun be risen upon him, there shall be blood shed for him"* (Exodus 22:2-3). At night, when intent is unclear, deadly force in defense of the home is permitted. In daylight, when the intruder can be identified and managed otherwise, killing is not. Necessity, not preference.
+The oldest text on self-defense is in the Law. I'm not under that law (Chapter 20), but it shows how carefully God weighed a thief's life. *"If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him. If the sun be risen upon him, there shall be blood shed for him"* (Exodus 22:2-3). At night, when intent is unclear, deadly force in defense of the people inside is permitted. In daylight, when the intruder can be identified and managed otherwise, killing is not. Necessity, not preference.
 
 Nehemiah's builders rebuilt Jerusalem with weapons at their sides (Nehemiah 4:17). The theology of the moment was not "trust God and disarm." It was "trust God and arm yourselves against the threat." Both.
 
 Christ sent His disciples out armed. *"He that hath no sword, let him sell his garment, and buy one"* (Luke 22:36). When they produced two swords among them, He said *"It is enough"* (Luke 22:38). Later in Gethsemane, when Peter used that sword on Malchus, Christ rebuked him, but the rebuke was contextual. *"Put up again thy sword into his place"* (Matthew 26:52). Not "get rid of the sword." The rebuke was "sheath it here, because this is not the fight the Father has written." The sword was permitted for the disciples' ordinary lives. It was not permitted to stop what the Father was accomplishing through the arrest.
 
-And Paul is explicit. *"If any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel"* (1 Timothy 5:8). The provision is ordinarily read as financial, but it is not limited to that. A man who will not feed his household has denied the faith. So has a man who will not protect his household. Refusing to defend your wife and children because you have moralized yourself into pacifism is not holiness. It is abdication.
+And Paul is explicit. *"If any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel"* (1 Timothy 5:8). The provision is ordinarily read as financial, but it is not limited to that. A man who will not feed his household has denied the faith. So has a man who will not protect his household. If a man can protect his wife and children and he stands there and does nothing, I can't call that holiness.
 
 **The Matthew 5 question.**
 
@@ -117,7 +147,7 @@ The framework's institutional skepticism applies here as it applies everywhere e
 
 **What the framework refuses.**
 
-The framework refuses progressive pacifism as a universal rule. The texts above will not support it.
+The framework refuses any pacifism that forbids a man to protect a life. The texts above will not support it.
 
 The framework refuses the right-wing idolatry that turns the gun into an identity, a tribal totem, or a cultural weapon against other Christians. The gun is a tool. The Second Amendment is a legal framework. Neither is the gospel.
 
