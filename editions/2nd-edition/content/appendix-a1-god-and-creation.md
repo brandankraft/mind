@@ -459,6 +459,34 @@ The age of the earth, the days of creation, the gaps in the genealogies: these a
 
 **For further study:** Gen. 1:1; Gen. 5:1-32; Gen. 10:1-32; Gen. 11:10-32; 1 Chron. 1:1-54; Matt. 1:1-17; Luke 3:23-38; John 1:1-3; Acts 17:26; Rom. 1:20; Col. 1:16; Heb. 1:10; Heb. 11:3; 2 Pet. 3:8.
 
+<!-- ED2:START "On the Flat Earth" section, added in the Second Edition, December 2026 -->
+
+## On the Flat Earth
+
+*This section is new in the upcoming Second Edition.*
+
+*"He stretcheth out the north over the empty place, and hangeth the earth upon nothing"* (Job 26:7).
+
+The earth is round. I wouldn't have thought a book of theology needed to say so, but there are Christians who believe it's flat, and some of them say the Bible requires it. It doesn't.
+
+Their verses are real. The Bible speaks of *"the four corners of the earth"* (Revelation 7:1), of its pillars (1 Samuel 2:8), and of its foundations, *"that it should not be removed for ever"* (Psalm 104:5). But the Bible also says the LORD will cover you *"with his feathers"* (Psalm 91:4), and nobody thinks God is a bird. We still say the sun came up this morning. Scripture talks the way people talk, and it tells the truth when it does. I won't play the same game from the other side, either. *"The circle of the earth"* (Isaiah 40:22) doesn't prove a globe, because Isaiah wasn't teaching geometry. He was telling us who sits above it.
+
+A few early Christian writers believed the earth was flat, but it was never the settled faith of the church. A Greek named Eratosthenes measured the earth with shadows more than two hundred years before Christ was born. Thomas Aquinas used the roundness of the earth as an ordinary example on the first pages of his *Summa*. The flat earth movement we have now began in England in the 1800s.[^a1-flatearth]
+
+A careful reader will turn my own book on me here. I said the timeline of creation doesn't matter (Chapter 4), and I say the world is a rendering of God's thought. So why would the shape matter? Because a rendering is real, and it's consistent. Genesis uses a word for *day* that has range, and I left the question where the word leaves it. Nobody has to guess at the shape of the earth. Ships sail around it, pilots fly around it, and it throws a round shadow on the moon. God isn't playing tricks on the people He put here.
+
+I understand where the suspicion comes from. Institutions do lie, and I've spent a good part of this book saying so. But distrusting an institution doesn't make the opposite of everything it says true. To keep the earth flat, a man has to believe that pilots, sailors, surveyors and astronomers from every nation are all in on the same lie. The commandment against false witness covers them too (Exodus 20:16).
+
+What bothers me most is what it does to the gospel. A man tells his children that the Bible says the earth is flat, and that if the Bible is wrong about this, it can't be trusted about anything. Now he has tied the resurrection of Christ to a flat earth. When those children grow up and learn the earth is round, the only rule he gave them says Christ isn't risen either. The Lord will keep His own through it. But no father should put that in front of his child.
+
+Some of them go further and make it a requirement for fellowship. If you believe the earth is round, they say you don't believe the Bible, and they won't call you a brother. It's the same gate I wrote about in Chapter 30 with a stranger sign on it. Christ plus a flat earth is still Christ plus something.
+
+I won't do to them what they do to me. A flat earther who rests in Christ is my brother. He's wrong about the earth, and I'm surely wrong about something. Christ never asked either of us what shape it was.
+
+**For further study:** Gen. 1:6-10; Ex. 20:16; 1 Sam. 2:8; Job 26:7-14; Job 38:4-7; Ps. 19:1-6; Ps. 91:4; Ps. 104:5; Prov. 18:13; Prov. 18:17; Eccl. 1:5; Isa. 40:22; Rev. 7:1.
+
+<!-- ED2:END -->
+
 ## On the Tower of Babel
 
 *"And the LORD said, Behold, the people is one, and they have all one language; and this they begin to do: and now nothing will be restrained from them, which they have imagined to do. Go to, let us confuse their language, that they may not understand one another's speech."* (Genesis 11:6-7)
@@ -548,3 +576,5 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-prooriente]: The unofficial Pro Oriente consultations began in Vienna in 1971; the joint Christological agreement between the Eastern Orthodox and Oriental Orthodox churches was reached at the Anba Bishoy Monastery in 1989 and at Chambesy in 1990.
 
 [^a1-tyndale]: On Tyndale's share of the Authorized Version, see David Daniell, *William Tyndale: A Biography* (New Haven: Yale University Press, 1994); estimates of 80-90 percent are common in the literature.
+
+[^a1-flatearth]: Eratosthenes compared the noon shadows at Syene and Alexandria around 240 BC; his own account is lost, and the method survives in a later summary by Cleomedes. Aquinas, *Summa Theologiae* I, q. 1, a. 1, reply to objection 2: the astronomer and the physicist "both may prove the same conclusion: that the earth, for instance, is round." The modern movement traces to Samuel Birley Rowbotham, who wrote as "Parallax" and published *Zetetic Astronomy* as a pamphlet in 1849 and as a full book in 1865. *New in the upcoming Second Edition.*

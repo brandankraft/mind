@@ -779,6 +779,11 @@
    {
     "phrase": "Apparent age is not deception. It's storytelling",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "I left the question where the word leaves it",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "a rendering question, not substance",
@@ -7049,6 +7054,11 @@
     "phrase": "Unity has to do with whom he owns as family",
     "section": "Chapter 30",
     "edition": 2
+   },
+   {
+    "phrase": "A flat earther who rests in Christ is my brother",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "fellowship not a doctrinal exam",
@@ -9083,6 +9093,11 @@
    {
     "phrase": "consistent with each other and with the world God is sustaining, because God doesn't do sloppy work",
     "section": "Chapter 4"
+   },
+   {
+    "phrase": "Because a rendering is real, and it's consistent",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "God does not do sloppy work",
@@ -21043,6 +21058,11 @@
    {
     "phrase": "The gatekeeper thinks it's his to guard, so he adds requirements",
     "section": "Chapter 30",
+    "edition": 2
+   },
+   {
+    "phrase": "Some of them go further and make it a requirement for fellowship",
+    "section": "Appendix A1",
     "edition": 2
    }
   ],
@@ -58142,6 +58162,70 @@
   ],
   "see_also": [
    "Slavery"
+  ]
+ },
+ {
+  "term": "Aquinas, Thomas",
+  "sub": "on the round earth",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Thomas Aquinas used the roundness of the earth as an ordinary example",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Flat earth"
+  ]
+ },
+ {
+  "term": "Flat earth",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "there are Christians who believe it's flat",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Christ plus a flat earth is still Christ plus something",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Age of the earth",
+   "Gatekeeping",
+   "Figures of speech in Scripture"
+  ]
+ },
+ {
+  "term": "Figures of speech in Scripture",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Scripture talks the way people talk, and it tells the truth when it does",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Flat earth"
+  ]
+ },
+ {
+  "term": "Eratosthenes",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A Greek named Eratosthenes measured the earth with shadows",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Flat earth"
   ]
  }
 ]

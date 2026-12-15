@@ -363,6 +363,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Firstfruits.** The Old Testament offering of the first and best of the harvest, fulfilled in Christ. *"But now is Christ risen from the dead, and become the firstfruits of them that slept"* (1 Corinthians 15:20). The framework reads the firstfruits as the prototype of the higher resolution rendering: Christ's resurrection body is the first frame of the new creation rendered ahead of the rest, the guarantee that the same upgrade is coming for everyone who is His. The first sheaf is not a metaphor for the harvest; it is the harvest, rendered first. See Higher resolution rendering, Re-rendering, Glorification, and Chapters 28 and 29.
 
+<!-- ED2:START -->
+
+**Flat earth.** The belief that the earth is a flat plane, defended by some Christians as the teaching of the Bible. Rejected. The earth is round, and the verses about its corners, pillars and foundations are ordinary figures of speech. Making it a requirement for fellowship adds something to Christ. See Gatekeeping, Chapters 4 and 30, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Floor swap.** The book's master method. Find the doctrine under dispute. Find the realist or Platonic ontology holding the tradition's conclusion in place. Replace realism with operational idealism in the adjacent domain the doctrine depends on. Re-derive the doctrine on the new floor. The conclusion lands differently not because the exegesis changed but because the ontology under the exegesis changed. Marriage and eschatology is the book's cleanest worked example. See Appendix J (*The Method*) and Appendix N (*Part IV: The Floor Swap*).
 
 **Formal equivalence.** The translation philosophy that renders the original text word-for-word into the target language as far as the target language allows, preserving wording and syntax. Examples include the KJV and the NASB. The framework holds this philosophy as differently faithful, not more faithful, than dynamic equivalence, and commends reading both together. See Appendix A1.

@@ -81,6 +81,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 15:26 - App. A1
 - Exodus 17:15 - App. A1
 - Exodus 20:4 - App. A5
+- Exodus 20:16 - App. A1 (Ed. 2)
 - Exodus 21:16 - App. A8 (Ed. 2)
 - Exodus 22:2-3 - App. A8
 - Exodus 22:23 - Ch. 14
@@ -139,6 +140,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Samuel 2:6 - App. N
 - 1 Samuel 2:6-7 - Ch. 13
 - 1 Samuel 2:7 - App. A8
+- 1 Samuel 2:8 - App. A1 (Ed. 2)
 - 1 Samuel 16:14 - Ch. 13
 - 1 Samuel 18:1-3 - App. A6
 - 1 Samuel 25:3 - App. A7 (Ed. 2)
@@ -177,7 +179,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Job 15:14-16 - Ch. 14
 - Job 15:16 - App. A7
 - Job 23:13 - App. A3
-- Job 26:7 - Ch. 6 (Ed. 2)
+- Job 26:7 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Job 38:1 - App. A9
 
 **Psalm**
@@ -211,9 +213,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 68:5-6 - App. A7
 - Psalm 89:34 - Ch. 2
 - Psalm 90:2 - Ch. 2, Ch. 6 (Ed. 2), App. A1
+- Psalm 91:4 - App. A1 (Ed. 2)
 - Psalm 92:7 - Ch. 19, App. A3, App. I, App. M
 - Psalm 103:14 - App. A11
 - Psalm 104:4 - App. A2
+- Psalm 104:5 - App. A1 (Ed. 2)
 - Psalm 104:15 - Ch. 10, App. A7
 - Psalm 110:3 - Ch. 25
 - Psalm 111:9 - App. A5
@@ -278,6 +282,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 34:10 - Ch. 28
 - Isaiah 40:8 - App. A1
 - Isaiah 40:13-14 - Ch. 6 (Ed. 2)
+- Isaiah 40:22 - App. A1 (Ed. 2)
 - Isaiah 43:1 - Ch. 6 (Ed. 2)
 - Isaiah 43:10 - Ch. 6 (Ed. 2)
 - Isaiah 44:6 - Ch. 6 (Ed. 2)
@@ -1083,6 +1088,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 5:11-12 - App. A2
 - Revelation 5:13 - App. A1
 - Revelation 6:15-17 - Ch. 28
+- Revelation 7:1 - App. A1 (Ed. 2)
 - Revelation 7:9 - App. A8 (Ed. 2)
 - Revelation 9:21 - App. A7
 - Revelation 12:4 - Ch. 13, App. A2

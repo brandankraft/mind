@@ -214,6 +214,14 @@ Heisenberg, Werner. "Uber den anschaulichen Inhalt der quantentheoretischen Kine
 
 Pais, Abraham. "Einstein and the Quantum Theory." *Reviews of Modern Physics* 51 (1979): 863-914. Source of Einstein's "does the moon exist when no one is looking?"; referenced in Appendix H.
 
+<!-- ED2:START -->
+
+Aquinas, Thomas. *Summa Theologiae,* Prima Pars, Question 1, Article 1. Thirteenth century. Uses the roundness of the earth as an ordinary example of one conclusion proved by two sciences. Cited in Appendix A1, On the Flat Earth. *New in the upcoming Second Edition.*
+
+Rowbotham, Samuel Birley ("Parallax"). *Zetetic Astronomy: Earth Not a Globe.* London, 1865. Expanded from a pamphlet of 1849. The founding book of the modern flat earth movement, cited in Appendix A1 as a position this book rejects. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 ## Scholarship and Reference Works
 
 Modern biblical, historical, and lexical scholarship cited in the endnotes.
