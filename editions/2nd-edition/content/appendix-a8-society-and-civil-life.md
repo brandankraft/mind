@@ -45,13 +45,13 @@ This is one of the places where the framework supports both sides honestly, and 
 
 **The case for:** Genesis 9:6 is pre-law, pre-Sinai, given to Noah: *"Whoso sheddeth man's blood, by man shall his blood be shed: for in the image of God made he man."* Romans 13:4 says the government *"beareth not the sword in vain."* The sword is authorized. The state has a role in punishing evil. These verses are real and they say what they say.
 
-**The case against:** The wheat and tares grow together. *"Nay; lest while ye gather up the tares, ye root up also the wheat with them. Let both grow together until the harvest"* (Matthew 13:29-30). You can't know who is elect. If you execute someone whose firmware hasn't been flashed yet (someone the Spirit was going to reach next year, next decade), you've cut short a thought God was still rendering. That is man playing Author, interfering with God's timeline. And the rendering increased: *"Ye have heard that it hath been said, An eye for an eye, and a tooth for a tooth: But I say unto you, That ye resist not evil"* (Matthew 5:38-39). The old rendering included capital punishment. The new rendering moves toward grace.
+**The case against:** The wheat and tares grow together. *"Nay; lest while ye gather up the tares, ye root up also the wheat with them. Let both grow together until the harvest"* (Matthew 13:29-30). You can't know who is elect. The man you execute may be one the Spirit hasn't called yet, as far as you can tell. You won't cut short anything God decreed. Not one of His elect dies uncalled, and the thief on the cross was called with hours to live (Luke 23:43). But God's decree is His business, and it has never been an excuse for what a man does with his own hands. A man who can't tell wheat from tares ought to be slow to pull anything up. And the rendering increased: *"Ye have heard that it hath been said, An eye for an eye, and a tooth for a tooth: But I say unto you, That ye resist not evil"* (Matthew 5:38-39). The old rendering included capital punishment. The new rendering moves toward grace.
 
 **Where the framework lands:** It doesn't force a position. Both sides have scriptural weight. The framework derives the principles (the sanctity of life, the authority of government, the wheat and tares, the progressive rendering of ethics), but the application is a matter of conscience where believers may differ. And if your brother lands on the other side and is resting in Christ, that's enough (Chapter 30).
 
 <!-- ED2:START "Where I land" on capital punishment, added in the Second Edition, December 2026 -->
 
-*The next three paragraphs are new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition, and the case against has been corrected. The First Edition said an execution could interfere with God's timeline. Nothing can.*
 
 **Where I land.** I'm against it. I don't deny that Romans 13 gives the state a sword. But courts make mistakes, and about two hundred people sentenced to death in this country since 1973 have later been cleared.[^a8-exonerated] You can let a man out of prison. You can't let him out of the grave.
 

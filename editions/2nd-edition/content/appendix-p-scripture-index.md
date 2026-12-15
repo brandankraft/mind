@@ -519,7 +519,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 23:39-43 - App. A10
 - Luke 23:42 - Ch. 22, App. O
 - Luke 23:42-43 - Ch. 30
-- Luke 23:43 - Ch. 22, Ch. 23, Ch. 30, App. A3, App. A6
+- Luke 23:43 - Ch. 22, Ch. 23, Ch. 30, App. A3, App. A6, App. A8
 - Luke 23:46 - App. A6
 - Luke 24:4 - App. A2
 - Luke 24:15-16 - Ch. 29
