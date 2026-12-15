@@ -794,6 +794,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 7:32 - App. A7
 - 1 Corinthians 7:39 - App. A6, App. A8 (Ed. 2)
 - 1 Corinthians 8:3 - Ch. 6 (Ed. 2)
+- 1 Corinthians 8:13 - App. A7 (Ed. 2)
 - 1 Corinthians 9:14 - App. A5
 - 1 Corinthians 9:18 - App. A5
 - 1 Corinthians 10:4 - Ch. 9

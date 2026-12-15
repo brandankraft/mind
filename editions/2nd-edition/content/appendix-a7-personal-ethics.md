@@ -751,9 +751,11 @@ Jonathan Edwards took that kind of risk. Smallpox was near Princeton in 1758, an
 
 I'm against forcing any of it. I believe most people should be vaccinated for things like measles, and I'd tell you so if you asked me. I would never force it on you. I know the argument for herd immunity, that your shot protects your neighbor too. It's a good reason to choose the shot. It isn't a reason to hold a man down. God gave you your body, and you answer to Him for what you do with it (1 Corinthians 6:19-20). Somebody will say I just made the argument for abortion. I didn't. The child in the womb has a body of his own, and nobody asked him.
 
+Masks were the same fight. In my opinion the ones most of us wore did next to nothing.[^a7-masks] I wore one around my church anyway. Some of the people there were afraid, and it cost me nothing to cover my face so they could sit easy. I didn't do it for my health, and I didn't think it was doing anything for theirs. I did it because I love them. Paul was free to eat meat, and he said, *"if meat make my brother to offend, I will eat no flesh while the world standeth"* (1 Corinthians 8:13). I could wear a piece of cloth for an hour.
+
 So decide, and don't be afraid. Then leave your brother alone about it. *"Let every man be fully persuaded in his own mind"* (Romans 14:5). Churches split over this shot. One side called the other murderers, and the other side called them cowards and sheep. Christ never made a needle the test of anything.
 
-**For further study:** 2 Kings 20:1-7; 2 Chron. 16:12; Job 14:5; Prov. 14:15; Prov. 22:3; Matt. 9:12; Mark 5:25-34; Luke 10:34; Rom. 14:1-12; 1 Cor. 6:19-20; Col. 4:14; 1 Tim. 5:23; James 4:13-15.
+**For further study:** 2 Kings 20:1-7; 2 Chron. 16:12; Job 14:5; Prov. 14:15; Prov. 22:3; Matt. 9:12; Mark 5:25-34; Luke 10:34; Rom. 14:1-12; 1 Cor. 6:19-20; 1 Cor. 8:9-13; Col. 4:14; 1 Tim. 5:23; James 4:13-15.
 
 <!-- ED2:END -->
 
@@ -838,3 +840,5 @@ The body is authored. Every ethical question about the body resolves when the fr
 [^a7-covid]: John P. A. Ioannidis and others, "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024," *JAMA Health Forum* 6, no. 7 (2025): e252223. The study estimates about 2.5 million deaths averted worldwide, around 90 percent of them among people 60 and older. *New in the upcoming Second Edition.*
 
 [^a7-edwards]: Edwards was inoculated in February 1758, soon after becoming president of the College of New Jersey at Princeton, and died on March 22. This was inoculation with smallpox itself. Edward Jenner's vaccine came in 1796. The Boston figures are Zabdiel Boylston's, from the epidemic of 1721. *New in the upcoming Second Edition.*
+
+[^a7-masks]: A 2023 Cochrane review of the trials found that wearing masks in the community "probably makes little or no difference" to catching influenza or COVID. Cochrane's editor-in-chief later said the results were inconclusive and did not prove that masks don't work. *New in the upcoming Second Edition.*

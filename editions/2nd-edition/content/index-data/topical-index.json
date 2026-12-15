@@ -29372,6 +29372,11 @@
    {
     "phrase": "The engine that drives the obedience is love, not legislation.",
     "section": "Chapter 21"
+   },
+   {
+    "phrase": "I did it because I love them",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "sub": "engine of obedience over law",
@@ -58677,6 +58682,26 @@
   ],
   "see_also": [
    "Medication"
+  ]
+ },
+ {
+  "term": "Masks",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Masks were the same fight",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "I could wear a piece of cloth for an hour",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Vaccines",
+   "Conscience, liberty of"
   ]
  }
 ]
