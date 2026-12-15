@@ -496,9 +496,9 @@ I have answered most of these objections in continuous prose above. The reader w
 
 I gave the full answer above in *On the Covenant Companion in the New Creation* and again in the Harder Passages section on Luke 20. The short form. Jesus answered the Sadducees' levirate trap. The Greek verbs *gamousin* and *ekgamizontai* describe the act of contracting a new marriage. Jesus said no new marriages are contracted in the resurrection. He did not say existing covenants are dissolved. The tradition has read a wider universal pronouncement into a verse that was answering a riddle on the riddle's terms. That is the whole answer in one paragraph. The longer answer is above.
 
-<!-- ED2:START "No male or female in heaven" and "the physical union" objections, added in the Second Edition, December 2026 -->
+<!-- ED2:START "No male or female in heaven," "the physical union" and "only a picture" objections, added in the Second Edition, December 2026 -->
 
-*The next two objections are new in the upcoming Second Edition.*
+*The next three objections are new in the upcoming Second Edition.*
 
 **"Jesus said there will be no male or female in heaven."**
 
@@ -521,6 +521,18 @@ Anyone who wants to tell me I'm wrong has that to fight through. He has to expla
 The critic has verses too, and I won't hide them. Luke says *"equal unto the angels,"* and I worked through that above. Paul says, *"Meats for the belly, and the belly for meats: but God shall destroy both it and them"* (1 Corinthians 6:13), though he goes straight on to say the body is for the Lord and God will raise it. And I don't know how this works for the widow who buried one husband and married another. That was the Sadducees' question, and Jesus told them they erred, *"not knowing the scriptures, nor the power of God"* (Matthew 22:29). I would rather trust the power of God there than draw a chart He never gave me.
 
 So here is how tightly I hold each piece. The covenant persists, and I hold that with conviction. We will be male and female, and I hold that with conviction. The physical union persists, and I hold that with an open hand, because I believe it and can't prove it. If I'm wrong about the form, whatever He gives will not be less than what it pointed to.
+
+**"Marriage was only a picture, and now that we have Christ the picture is done away with."**
+
+Paul had Christ when he wrote about marriage. The Lord had died and risen, the Spirit had been poured out, and Paul still told husbands to love their wives *"even as Christ also loved the church, and gave himself for it"* (Ephesians 5:25). If having Christ did away with the picture, it was gone before Paul picked up the pen. And when he warned about men *"forbidding to marry,"* he traced their teaching to *"doctrines of devils"* (1 Timothy 4:1-3).
+
+Some pictures are done away with, and I've said so in this book. The lambs are gone, and so are the priesthood, the temple and the sabbath days. Paul called the sabbath days *"a shadow of things to come; but the body is of Christ"* (Colossians 2:17). Hebrews spends chapters taking those shadows down, and then the same letter says, *"Marriage is honourable in all, and the bed undefiled"* (Hebrews 13:4).
+
+The lambs ended because their work was finished. They were there on account of sin, and *"where remission of these is, there is no more offering for sin"* (Hebrews 10:18). Marriage was never there on account of sin. God joined the man to the woman in the garden before there was any sin to cover.
+
+A careful critic will say he means later, when Christ returns and the marriage supper of the Lamb arrives. That's the stronger form of the objection. But look at what Jesus does with the other picture He gave us. We keep the Lord's Supper *"till he come"* (1 Corinthians 11:26), and He said of that same cup that He would *"drink it new with you in my Father's kingdom"* (Matthew 26:29). When He comes, He makes the picture new. I don't expect Him to do less with a husband and wife.
+
+You can put a photograph away when the person walks through the door. But a photograph is only paper. My wife is a person Christ bought, He joined her to me, and He is going to raise us both.
 
 <!-- ED2:END -->
 

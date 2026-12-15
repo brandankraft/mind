@@ -426,7 +426,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 25:41 - Ch. 13, App. A2
 - Matthew 25:46 - App. A6
 - Matthew 26:24 - App. A9
-- Matthew 26:29 - Ch. 27
+- Matthew 26:29 - Ch. 27, App. A6 (Ed. 2)
 - Matthew 26:52 - App. A8
 - Matthew 27:3 - App. A1
 - Matthew 27:19 - App. A2
@@ -732,7 +732,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 11:3 - Ch. 24
 - 1 Corinthians 11:15 - Ch. 24
 - 1 Corinthians 11:16 - Ch. 24
-- 1 Corinthians 11:26 - Ch. 10, Ch. 27, App. N
+- 1 Corinthians 11:26 - Ch. 10, Ch. 27, App. A6 (Ed. 2), App. N
 - 1 Corinthians 12:11 - App. A1, App. A5
 - 1 Corinthians 12:12 - Ch. 23
 - 1 Corinthians 12:12-27 - App. A6
@@ -830,7 +830,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 5:18 - App. A4, App. A7
 - Ephesians 5:21 - App. A7
 - Ephesians 5:22 - App. A7
-- Ephesians 5:25 - Ch. 25, App. A3, App. A7
+- Ephesians 5:25 - Ch. 25, App. A3, App. A6 (Ed. 2), App. A7
 - Ephesians 5:31 - App. A6
 - Ephesians 5:31-32 - Ch. 10, Ch. 26, App. A6, App. A7, App. J, App. N
 - Ephesians 5:32 - Ch. 10
@@ -871,6 +871,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 2:11-12 - Ch. 22, App. B
 - Colossians 2:15 - App. A2
 - Colossians 2:16-17 - Ch. 21
+- Colossians 2:17 - App. A6 (Ed. 2)
 - Colossians 3:3 - Ch. 6 (Ed. 2)
 - Colossians 3:16 - App. A5
 
@@ -903,6 +904,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 3:3 - App. A7
 - 1 Timothy 3:6 - Ch. 13, App. A2
 - 1 Timothy 3:15 - Ch. 23
+- 1 Timothy 4:1-3 - App. A6 (Ed. 2)
 - 1 Timothy 4:2 - App. A4
 - 1 Timothy 5:8 - App. A8
 - 1 Timothy 5:17 - App. A5
@@ -951,6 +953,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 9:28 - Ch. 25, Ch. 27
 - Hebrews 10:1 - Ch. 9
 - Hebrews 10:14 - Ch. 18
+- Hebrews 10:18 - App. A6 (Ed. 2)
 - Hebrews 10:26-29 - App. A3
 - Hebrews 10:29 - Ch. 12, App. A6
 - Hebrews 11:1 - Ch. 21

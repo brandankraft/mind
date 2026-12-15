@@ -803,6 +803,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Shadow of things to come.** Paul's phrase in Colossians 2:17 for the holy days and sabbaths that pointed to Christ and ended in Him. Hebrews says the same of the priesthood, the tabernacle and the sacrifices. Marriage is also a picture of Christ and the church, but Scripture never calls it a shadow, and the framework holds that it is kept in the new creation and made new. See Type, Antitype, One-flesh union, Chapter 9, and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Shibboleth.** A phrase that identifies group membership. Originally from Judges 12, where 42,000 men died over pronunciation. In the framework, the sovereign grace world uses theological vocabulary the same way. See Appendix A10.
 
 **Simulation hypothesis.** The modern proposal that reality might be a computer simulation. In the framework, close but wrong: the Simulator is personal, sovereign, and the simulation is called creation. See Chapter 3.
