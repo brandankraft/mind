@@ -133,7 +133,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Cosmic Christ / Christ-consciousness (pantheist counterfeit wearing Christian words, rejected)** -- App. J, Afterword
 
-- **Costumes, the twenty-four (Platonic errors in modern Christianity)** -- App. N
+- **Costumes, the twenty-nine (Platonic errors in modern Christianity)** -- App. N
 
 - **Council of Trent (antilegomena debate buried)** -- App. A5
 
@@ -1405,7 +1405,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Plato** -- Ch. 1, Ch. 5, Ch. 7, Ch. 10, Ch. 13, Ch. 30, App. A11, App. I, App. N
 
-- **Platonic Floor, the (master diagnosis, 24 costumes, floor swap to operational idealism)** -- App. N; positive counterpart (the floor under this book) -- App. O, Preface
+- **Platonic Floor, the (master diagnosis, 29 costumes, floor swap to operational idealism)** -- App. N; positive counterpart (the floor under this book) -- App. O, Preface
 
 - **Plotinus (Neoplatonist, corrupted Plato's idealism into realist hierarchy)** -- Ch. 1, App. I, App. J, App. N
 

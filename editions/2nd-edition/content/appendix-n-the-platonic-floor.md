@@ -84,7 +84,7 @@ The Reformation cleared out some of the visible costumes (indulgences, Marian de
 
 What follows is the catalogue. Each entry has the same structure: the Christian appearance, the Platonic substrate, the damage, the framework's correction. The reader is invited to test his own theology against each entry. This is the mirror. The reflection belongs to the reader.
 
-**The twenty-four costumes at a glance.** Each is expounded in full below; this table is the map.
+**The twenty-nine costumes at a glance.** Each is expounded in full below; this table is the map.
 
 | # | Costume | Wears the disguise of | The framework's answer |
 |---|---------|-----------------------|------------------------|
@@ -112,13 +112,18 @@ What follows is the catalogue. Each entry has the same structure: the Christian 
 | 22 | The Vow That Dissolves at the Grave | "Till death do us part" | Scripture never says love expires at the grave; the covenant waits for higher resolution |
 | 23 | The One-Translation Form | Defending the reliability of Scripture | Every translation is a glass; no single one is THE Bible |
 
-<!-- ED2:START Costume 24 table row, added in the Second Edition, December 2026 -->
+<!-- ED2:START Costumes 24 through 29 table rows, added in the Second Edition, December 2026 -->
 
-*Costume 24 is new in the upcoming Second Edition.*
+*Costumes 24 through 29 are new in the upcoming Second Edition.*
 
 | # | Costume | Wears the disguise of | The framework's answer |
 |---|---------|-----------------------|------------------------|
 | 24 | The Sexless Soul | "Neither male nor female in Christ" | He made them male and female, and He raises what He made |
+| 25 | The Ladder | Growing in holiness | Christ is our sanctification, and He came down |
+| 26 | The Naturally Immortal Soul | Defending eternity | God only has immortality; whatever lasts, He keeps |
+| 27 | The Higher Calling | "Full-time Christian service" | There is no secular thought in the mind of God |
+| 28 | The Lesser Woman | Headship and order | The order is real, and so is the equal worth |
+| 29 | The Perfect Beginning | Defending the goodness of creation | The natural was first; the story was always going to Christ |
 
 <!-- ED2:END -->
 
@@ -225,6 +230,14 @@ What follows is the catalogue. Each entry has the same structure: the Christian 
 **Damage:** The cold sovereign grace world. The fence between sovereign grace Baptists who are otherwise brothers. The expulsion of thinkers like the writer of this book. The Free-Willer charge against any pastor who will not denounce specific names. The lonely thinkers walking out of the conferences with no place to land.
 
 **Framework correction:** Chapter 30. *Resting in Christ alone is the brother test.* Articulating the mechanism correctly is not the brother test. Many saints who would call themselves Arminian rest in Christ alone in their actual hour-by-hour spiritual life. Many saints who articulate Calvinism perfectly do not rest in Christ alone in their actual spiritual life. The articulation is downstream of the resting. The resting is what saves. When the floor swaps, the brother test reduces to its actual register, and many lines disappear that the tradition has spent five centuries policing.
+
+<!-- ED2:START "duty-knowledge form" of Costume 10, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+**The duty-knowledge form of the costume.** The sovereign grace camps rightly deny duty faith. A dead sinner has no duty to produce what only God can give. Then many of them turn around and lay a heavier duty on the living saint. He must know the gospel correctly and state it their way, or he isn't a brother. I call it *duty knowledge*. They threw duty faith out the front door, and it came back in through the back door wearing a better suit. The camps can't agree on what goes on the list, but they agree that there has to be one. John tried it once. He forbade a man who was casting out devils in Christ's name, *"because he followeth not us,"* and Jesus said, *"Forbid him not"* (Mark 9:38-39). *"If any man think that he knoweth any thing, he knoweth nothing yet as he ought to know. But if any man love God, the same is known of him"* (1 Corinthians 8:2-3).
+
+<!-- ED2:END -->
 
 ### Costume 11: Iconoclast Overreach
 
@@ -408,6 +421,88 @@ The mirror damage in the critical-text tribes is the same damage with the Form r
 
 <!-- ED2:END -->
 
+<!-- ED2:START Costume 25, The Ladder, added in the Second Edition, December 2026 -->
+
+### Costume 25: The Ladder
+
+*This costume is new in the upcoming Second Edition.*
+
+**Christian appearance:** Growing in holiness. Climbing higher with God. Being further along this year than last year.
+
+**Platonic substrate:** Plato's *Symposium* teaches the soul to climb. It starts with the beauties of earth and is told to *"mount upwards . . . using these as steps only"* until it reaches Beauty itself (211c, Jowett). The church learned the same climb. The writer known as Dionysius the Areopagite sorted it into purification, illumination and perfection. John Climacus wrote *The Ladder of Divine Ascent* for monks and gave it thirty steps.[^n-ladder] The Reformers threw out the monk's ladder and kept the climb. They called it progressive sanctification.
+
+**Damage:** The saint who checks every night to see which rung he's on. The proud one thinks he's high up, and the honest one thinks he's slipping. Both of them are looking at the ladder.
+
+**Framework correction:** Chapter 18. Christ *is* our sanctification (1 Corinthians 1:30), and He has no rungs. We do grow, in grace and in knowledge (2 Peter 3:18), and we grow as people who are already holy in Him. Scripture has one ladder. Jacob saw it, and Jesus said that it was Himself (Genesis 28:12; John 1:51). Nobody in either passage is told to climb it. *"Say not in thine heart, Who shall ascend into heaven? (that is, to bring Christ down from above)"* (Romans 10:6). *When the floor swaps, the saint quits climbing, because God came down.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START Costume 26, The Naturally Immortal Soul, added in the Second Edition, December 2026 -->
+
+### Costume 26: The Naturally Immortal Soul
+
+*This costume is new in the upcoming Second Edition.*
+
+**Christian appearance:** Defending eternity. Every soul lives forever somewhere.
+
+**Platonic substrate:** In the *Phaedo*, Socrates argues that the soul can't die because of what it is. It is *"in the very likeness of the divine, and immortal, and intellectual, and uniform, and indissoluble, and unchangeable"* (80b, Jowett). The fathers took it over, and Tertullian said so out loud: "I may use, therefore, the opinion of a Plato, when he declares, 'Every soul is immortal.'"[^n-tertullian]
+
+**Damage:** The resurrection becomes an extra. If the soul already lives forever by nature, the empty tomb only gets us our bodies back. Paul thought more was riding on it. If Christ isn't raised, he says, *"they also which are fallen asleep in Christ are perished"* (1 Corinthians 15:18). It also gives the creature something that belongs to God.
+
+**Framework correction:** God *"only hath immortality"* (1 Timothy 6:16), and *"this mortal must put on immortality"* (1 Corinthians 15:53). A man doesn't have to put on what he already has. Jesus said that men *"are not able to kill the soul,"* and in the same breath He said that God is able to destroy it (Matthew 10:28). Chapter 28 covers what God does instead. Whatever lasts, lasts because the Author keeps thinking it. *When the floor swaps, the soul stops being a little god, and every breath of eternity is a gift.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START Costume 27, The Higher Calling, added in the Second Edition, December 2026 -->
+
+### Costume 27: The Higher Calling
+
+*This costume is new in the upcoming Second Edition.*
+
+**Christian appearance:** "Full-time Christian service." Leaving a secular job to work for the Lord.
+
+**Platonic substrate:** Spirit ranks above matter, so work done with the soul ranks above work done with the hands. In the *Phaedrus* Plato ranks nine kinds of lives. The philosopher is first, and the craftsman and the farmer are seventh (248d-e). In the fourth century Eusebius baptized the ranking. He wrote that Christ gave His church *"two ways of life."* One is *"above nature,"* without marriage or property, and devoted to God alone. The other is *"more humble, more human,"* for people with families and farms and trades, and it earns them *"a kind of secondary grade of piety."*[^n-eusebius]
+
+**Damage:** The plumber who thinks that his week belongs to the world and only his Sunday belongs to God. The young man pushed toward a pulpit because nobody told him that he could serve Christ with a wrench.
+
+**Framework correction:** Luther saw this one and fought it, and the pews still believe it. The first man Scripture describes as filled with the Spirit of God was a craftsman, and he was filled to work in gold, stone and timber (Exodus 31:3-5). Jesus was called *"the carpenter"* (Mark 6:3). Paul made tents. *"Whatsoever ye do, do it heartily, as to the Lord, and not unto men"* (Colossians 3:23) was written to servants. I lead software developers for a living, and I preach. God thought of both. *When the floor swaps, there is no secular work, because there is no secular thought in the mind of God.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START Costume 28, The Lesser Woman, added in the Second Edition, December 2026 -->
+
+### Costume 28: The Lesser Woman
+
+*This costume is new in the upcoming Second Edition.*
+
+**Christian appearance:** Headship. Order in the home and in the church.
+
+**Platonic substrate:** In the *Timaeus*, a man who lives badly is punished in his next life, when he will *"pass into a woman"* (42b, Jowett). To be a woman is a demotion. Plato's defenders point to the *Republic*, where women may rule, and it's true that they may. But the same passage says that *"in all of them a woman is inferior to a man"* (V.455d). Augustine wrote that a woman together with her husband is the image of God, but that in her role as helper, "which regards the woman herself alone, then she is not the image of God."[^n-augustine-woman]
+
+**Damage:** The husband who thinks that God put him in charge because he's the better one. The wife who believes him. The church that hears a wise woman and is surprised.
+
+**Framework correction:** There is an order, and I hold to it (Chapter 24). An order tells us who does what. It doesn't tell us who is worth more. *"In the image of God created he him; male and female created he them"* (Genesis 1:27). Peter calls the wife *"the weaker vessel"* and in the same sentence tells her husband to honor her, because they are *"heirs together of the grace of life"* (1 Peter 3:7). When Christ rose, the first person He sent with the news was a woman (John 20:17). *When the floor swaps, the order stays, and nobody is the lesser.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START Costume 29, The Perfect Beginning, added in the Second Edition, December 2026 -->
+
+### Costume 29: The Perfect Beginning
+
+*This costume is new in the upcoming Second Edition.*
+
+**Christian appearance:** God made Adam perfectly righteous, and Adam ruined it. God made Lucifer the highest angel, and Lucifer ruined that.
+
+**Platonic substrate:** In the *Phaedrus* souls begin in heaven, *"perfect and fully winged."* Then they lose their wings and drop to the ground, into bodies (246c, 248c, Jowett). The story begins at the top, and the creature falls out of it. Origen brought that story into the church. He taught that God made all rational creatures *"equal and alike,"* and that their differences came *"not from the will or judgment of the Creator, but from the freedom of the individual will."*[^n-origen] The church later condemned his preexistent souls. It kept the outline, with a perfect creature, a free choice, and a God who had nothing to do with it. That's the law of Plato told as a story (Costume 13).
+
+I can show the outline in Plato, and I can show it in Origen. I won't claim that everyone who taught a perfect Adam was reading either one.
+
+**Damage:** The cross becomes a repair. God had a good plan, the creature broke it, and Christ was sent to get us back to Eden.
+
+**Framework correction:** Adam did sin, and the fall was real. What I deny is that he was perfectly righteous before it (Chapter 11). Satan never fell at all (Chapter 13). Paul gives us the order: *"that was not first which is spiritual, but that which is natural; and afterward that which is spiritual. The first man is of the earth, earthy: the second man is the Lord from heaven"* (1 Corinthians 15:46-47). Christ was *"foreordained before the foundation of the world"* (1 Peter 1:20). *When the floor swaps, the story doesn't go back to the garden. It was always going to Christ.*
+
+<!-- ED2:END -->
+
 ## Part IV: The Floor Swap -- Operational Idealism as the Alternative
 
 The floor swap is the whole framework in one move. *Keep Plato's idealism. Reject Plato's anthropology and ethics. Name the Mind.* That is the alternative floor.
@@ -462,11 +557,21 @@ What follows is a self-test. The questions are diagnostic. Honest answers will r
 
 12. *When someone calls the King James the only true Bible, or calls the critical text the only true Greek, what is your inner response?* If it is agreement, Plato is in your floor under Costume 23.
 
-<!-- ED2:START Costume 24 diagnostic question, added in the Second Edition, December 2026 -->
+<!-- ED2:START Costumes 24 through 29 diagnostic questions, added in the Second Edition, December 2026 -->
 
-*The next question is new in the upcoming Second Edition.*
+*The next six questions are new in the upcoming Second Edition.*
 
 13. *When you picture the risen saints, are they still men and women?* If they've faded into something in between, Plato is in your floor under Costume 24.
+
+14. *When you ask how you're doing with God, do you look at Christ or at your progress?* If you look at your progress, Plato is in your floor under Costume 25.
+
+15. *Why will you live forever?* If your answer is that souls can't die, Plato is in your floor under Costume 26.
+
+16. *Do you think your pastor's week matters more to God than yours?* If yes, Plato is in your floor under Costume 27.
+
+17. *When you hear the word* headship*, do you hear* better*?* If yes, Plato is in your floor under Costume 28.
+
+18. *Is heaven a return to Eden?* If yes, Plato is in your floor under Costume 29.
 
 <!-- ED2:END -->
 
@@ -499,5 +604,15 @@ This framework is not *the* recovery of something lost for sixteen hundred years
 **For further study:** Gen. 1:1-31; Gen. 2:7; Gen. 2:25; Job 1:21; Isa. 45:7; Isa. 25:6-8; Eccl. 9:7-10; Matt. 5:5; Matt. 22:30 (read in context); Matt. 25:31-46; Mark 12:18-27; Luke 24:39-43; John 1:14; John 6:51-56; Acts 17:28; Rom. 8:18-23; Rom. 11:36; 1 Cor. 6:19-20; 1 Cor. 12:12-27; 1 Cor. 15:35-58; 2 Cor. 5:1-10; 2 Cor. 5:21; Eph. 5:31-32; Col. 1:16-17; Col. 2:8; Col. 2:20-23; 1 Tim. 4:1-5; Heb. 11:3; Heb. 13:4; 1 Pet. 2:9; 1 John 4:2-3; Rev. 1:6; Rev. 5:9-10; Rev. 19:7-9; Rev. 21:1-7; Rev. 21:22-22:5.
 
 [^n-sacrament]: **On the word *sacrament*.** I am not a sacramentalist. I do not hold real presence, transubstantiation, consubstantiation, or the conveyance of grace through the elements. The water does not regenerate (Chapter 22). The bread does not save (Chapter 10). The Reformed are right that no physical element causes what it signifies. I use *sacrament* in the operational-idealism sense. A sacrament is a visible rendering at this resolution of an invisible substance that exists at the eternal resolution. The marriage bed renders the union of Christ and the church (Eph. 5:31-32). Pleasure rendered in covenant renders the joy of the marriage supper of the Lamb. The Lord's Supper renders the eschatological feast (Costume 15 in this appendix; Chapter 10). The sacrament does not BECOME the substance. The sacrament does not CAUSE the substance. The sacrament POINTS at it. The Roman and Lutheran error inflates the rendering into the substance. The bare-memorial error empties the rendering of its pointing function. The framework holds the middle: real rendering, no inflation. *Sacrament* in this book always means rendering. It never means causation.
+
+[^n-ladder]: Pseudo-Dionysius, *The Celestial Hierarchy* III, trans. John Parker, writing of the ranks of heaven and of those brought up through them. John Climacus, *The Ladder of Divine Ascent* (seventh century).
+
+[^n-tertullian]: Tertullian, *On the Resurrection of the Flesh* 3 (Ante-Nicene Fathers, vol. 3). The line he quotes is Plato's, *Phaedrus* 245c.
+
+[^n-eusebius]: Eusebius of Caesarea, *Demonstratio Evangelica* (The Proof of the Gospel) I.8, trans. W. J. Ferrar (1920).
+
+[^n-augustine-woman]: Augustine, *On the Trinity* XII.7.10 (Nicene and Post-Nicene Fathers, series 1, vol. 3). He was working from 1 Corinthians 11:7, where Paul calls the woman *"the glory of the man."* Paul doesn't say there that she isn't the image of God.
+
+[^n-origen]: Origen, *De Principiis* II.9.6 (Ante-Nicene Fathers, vol. 4).
 
 [^n-sacrament2]: On *sacrament*, see the fuller note at its first use earlier in this appendix -- it always means rendering, never causation.

@@ -219,7 +219,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Cosmology.** The doctrine of the created order and its origin. The framework reads creation as the Author rendering the first frame of the filmstrip: the Big Bang as a rendering event, not an autonomous origin, and the fine-tuning of the constants as the fingerprint of authorship rather than the luck of a multiverse. See Big Bang, Anthropic principle, Multiverse, Rendering, and Chapter 4 and Appendices A1 and A12.
 
-**Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues twenty-four costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
+**Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues twenty-nine costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
 
 **Covenant.** In the framework, a personal promise of love, not a legal contract. A contract requires two independent parties negotiating terms. A covenant is a sovereign promise from the Author to His characters. See Chapter 7.
 
@@ -296,6 +296,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Dualism.** The philosophical position that two independent forces (good and evil) exist in eternal conflict. Rejected. There is one Author who creates both. See Chapters 1 and 12.
 
 **Duty faith.** The doctrine (rejected in this book, a denial that sets MCT against most of the Reformed tradition) that all men have a duty to savingly believe the gospel. The framework holds that faith is a gift of the Spirit, not a duty imposed on the unregenerate. See Chapter 19.
+
+<!-- ED2:START -->
+
+**Duty knowledge.** The author's name for the rule that a true believer must know the gospel correctly and state it in the camp's own words before he may be called a brother. Rejected as duty faith moved from the heart to the head. Resting in Christ is the brother test. See Duty faith, Gatekeeping, Chapter 30, and Appendix N, Costume 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Dynamic equivalence.** The translation philosophy that renders the meaning of the original text in natural target-language idiom rather than matching the original word-for-word. Prioritizes comprehension. Examples include the NIV and the NLT. The framework holds this philosophy as differently faithful, not less faithful, than formal equivalence, and commends reading both together. See Appendix A1.
 
@@ -449,6 +455,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Hermeneutics.** The principles of interpreting Scripture. The framework's controlling principle is that substance precedes ceremony and the homologoumena interpret the antilegomena; it reads the Old Testament types as authored renderings of Christ, not as later allegory imposed on the text. See Exegesis, Eisegesis, Typology, Homologoumena, Self-authentication, and Chapters 9 and 26.
 
+<!-- ED2:START -->
+
+**Higher calling.** The belief that church work is holier than other work. The framework rejects it as a Platonic costume, because God authored the carpenter's bench and the pulpit alike. See Costume (Platonic) and Appendix N, Costume 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Higher resolution rendering.** The framework's term for the resurrection body and the new creation. Not escape from the physical, but an upgrade. More real, not less. Christ's resurrection body is the prototype. See Chapter 29.
 
 **Historic premillennialism.** The older, non-dispensational premillennialism that keeps one people of God but still expects a literal thousand-year reign of Christ on earth after His return. The framework respects the distinction from Darby's system and still declines the conclusion. It is amillennial: the thousand years of Revelation 20 is the present age, Christ reigning now from the right hand of the Father, not a future earthly interregnum. See Amillennialism, Premillennialism, Dispensational premillennialism, and Chapter 27 and Appendix A6.
@@ -486,6 +498,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Image of God.** In the framework, this belongs to the elect only, not to all humanity universally. The image of God is the authored spiritual reality that makes the elect actual reflections of the Author -- a matter of authorship, not architecture; the reprobate possess the same four-layer machine without bearing the image. The reprobate bear the image of the serpent. See Chapter 12.
 
 **Imminent.** In popular eschatology, the claim that Christ's return could occur at any moment, with no prophecy left to be fulfilled -- the engine of rapture date-watching. The framework declines the doctrine and keeps the posture. What Scripture teaches is not imminence but unknown timing: *"But of that day and hour knoweth no man"* (Matthew 24:36). The believer lives ready without setting dates, and every date-setter has been humiliated on schedule. See Second coming of Christ, Pretribulation rapture, Amillennialism, and Appendix A6.
+
+<!-- ED2:START -->
+
+**Immortality of the soul.** Plato's teaching that the soul cannot die because of what it is. The framework rejects it, since God *"only hath immortality"* (1 Timothy 6:16). Whatever lasts, lasts because the Author keeps thinking it. See Conditional immortality, Chapter 28, and Appendix N, Costume 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Immutability.** God's unchangeableness. He does not change because change requires a cause, and nothing causes God. The chain holds because the God behind it does not change. See Chapter 2.
 
@@ -536,6 +554,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Kinsman-Redeemer.** See *Goel*.
 
 **Kuriakon.** Greek word meaning "the Lord's house," from which "church" derives. Distinguished from ekklesia. See Chapter 23.
+
+<!-- ED2:START -->
+
+**Ladder, the.** The picture of holiness as a climb toward God, traced from Plato's *Symposium* to the monks and on to progressive sanctification. The framework rejects the climb, because Christ came down and is Himself the sanctification of His people. See Progressive sanctification, Chapter 18, and Appendix N, Costume 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Law of Plato.** The philosophical assumption, originating with Plato's *Republic*, that God must never be proposed as the author of evil. Plato's exact sentence: *"of the evils the causes are to be sought elsewhere, and not in him"* (Republic II.379c, Jowett). Plato then made it the law of his ideal city and forbade the alternative as *"suicidal, ruinous, impious"* (Republic II.380b). The prohibition was a philosophical prescription within the *kallipolis* Plato was constructing, never enacted as actual civic law in any historical state; the prescription nonetheless became the church's working assumption through Origen, Augustine, and the patristic inheritance. This assumption has infected all major systems of Christian theology since the Patristic era. The framework rejects it. See Chapters 1, 5, 7, 10, 13, and 18, and Appendix N Costume 13. The free-will mechanism Plato installs to relocate the cause of evil is at Republic X.617e (the prophet of Lachesis: *"the responsibility is with the chooser, God is justified"*); Augustine's *De Libero Arbitrio* is identified in Appendix N as that sentence in Christian dress.
 
@@ -682,6 +706,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Oriental Orthodox.** The communion of ancient non-Chalcedonian churches (Coptic Orthodox of Alexandria, Syriac Orthodox, Armenian Apostolic, Ethiopian Tewahedo, Eritrean Tewahedo, Indian Malankara Orthodox) that did not receive the Chalcedonian Definition in 451 and have held the miaphysite Christological formulation of Cyril of Alexandria ever since. Modern ecumenical dialogue (the 1971 Pro Oriente consultations, the 1989 Anba Bishoy declaration, the joint Christological statements with Rome and with the Eastern Orthodox) has confirmed that the Oriental Orthodox do not teach the heresy Chalcedon condemned. The framework honors them as holding the same Christ as the Chalcedonian tradition under different Greek vocabulary. See Cyril of Alexandria, Miaphysite Christology, and Appendix A1.
 
 **Origen.** Third-century Alexandrian theologian (*De Principiis*), the first to build the pre-temporal angelic fall into doctrine, welding Isaiah 14 to Ezekiel 28 (texts Tertullian had already applied to the devil in passing), and the one who cast the Son's relation to the Father in the emanationist language of that same Alexandrian Platonism. The proximate Christian source both of the Lucifer myth and of the Platonic structure the Cappadocians later refined into the Nicene formulation. The chain from Plato to the Christian errors runs through Origen first. See Lucifer myth, Plotinus / Neoplatonism, Chapter 13, and Appendix N.
+
+<!-- ED2:START -->
+
+**Original perfection.** The teaching that Adam was created perfectly righteous and then fell. Rejected. Paul says the natural came first and the spiritual afterward (1 Corinthians 15:46). See Original sin, Chapter 11, and Appendix N, Costume 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Original pollution.** See *Inherited sin (original pollution)*. The corrupt nature, authored directly in each person rather than inherited from Adam -- temporary firmware in the elect, permanent in the reprobate. See Inherited sin (original pollution), Original sin, Inherited guilt, and Chapters 11 and 12.
 

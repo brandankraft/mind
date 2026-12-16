@@ -209,7 +209,7 @@ The appendices are not ornaments. They are the framework applied to specific dom
 
 **Appendix M: A New Reformation.** The framework's claim that the Protestant Reformation did not finish the work. The five solas without the tradition. Scripture alone, actually meaning it. Faith alone, not faith plus vocabulary. Grace alone, not grace plus decision. Christ alone, not Christ plus the moral law. Soli Deo Gloria, including the hard parts. The appendix that situates the framework as reformation of the Platonic floor the sixteenth century did not touch.
 
-**Appendix N: The Platonic Floor.** The master diagnosis. Twenty-four costumes of Platonic contamination cataloged across every domain of Christian thought. The appendix that names the wrong floor, so Appendix O can name the right one. The longest appendix in the B-through-O series. The diagnostic backbone of the entire framework.
+**Appendix N: The Platonic Floor.** The master diagnosis. Twenty-nine costumes of Platonic contamination cataloged across every domain of Christian thought. The appendix that names the wrong floor, so Appendix O can name the right one. The longest appendix in the B-through-O series. The diagnostic backbone of the entire framework.
 
 **Appendix O: The Floor Under This Book.** The positive counterpart to Appendix N. Doctrine is not the substrate. The Author is. The framework's floor is ontological, not propositional. Fellowship stops being a doctrinal exam. The pastor becomes a gardener. The theologian becomes a worshipper. The structural case for Chapter 30's widest arms. The last appendix, because it is the floor under the whole book, named explicitly only after everything else has been said.
 

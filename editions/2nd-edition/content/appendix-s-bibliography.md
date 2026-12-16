@@ -54,6 +54,22 @@ Augustine. *City of God* (De Civitate Dei). Book XXII, chapter 17. Argues that b
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+Augustine. *On the Trinity* (De Trinitate). Book XII, chapter 7. Says that the woman, considered by herself as a helper, is not the image of God. Cited and rejected in Appendix N, Costume 28. *New in the upcoming Second Edition.*
+
+Eusebius of Caesarea. *Demonstratio Evangelica* (The Proof of the Gospel). Book I, chapter 8. Translated by W. J. Ferrar, 1920. https://www.tertullian.org/fathers/eusebius_de_03_book1.htm. The source of the "two ways of life." Cited in Appendix N, Costume 27. *New in the upcoming Second Edition.*
+
+John Climacus. *The Ladder of Divine Ascent.* Seventh century. Thirty steps of ascent, written for monks. Referenced in Appendix N, Costume 25. *New in the upcoming Second Edition.*
+
+Origen. *De Principiis* (On First Principles). Book II, chapter 9. Teaches that God made all rational creatures equal and alike and that their differences came from free will. Cited in Appendix N, Costume 29. *New in the upcoming Second Edition.*
+
+Pseudo-Dionysius. *The Celestial Hierarchy.* Chapter III, on purification, illumination and perfection. Translated by John Parker. Cited in Appendix N, Costume 25. *New in the upcoming Second Edition.*
+
+Tertullian. *On the Resurrection of the Flesh.* Chapter 3. Quotes Plato to prove the immortality of the soul. Cited in Appendix N, Costume 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Pseudo-Dionysius. *The Celestial Hierarchy.* Circa 500 AD. The canonical codification of the nine angelic orders, the structure the medieval West built on. Referenced in Chapter 13.
 
 Gregory the Great. *Homilies on the Gospels* and other works. Sixth century AD. Fixed the nine choirs of angels in the Latin West and placed Lucifer at the top before his fall. The hierarchical angelology Milton later inherits is Gregory's bequest.
@@ -309,6 +325,12 @@ Lindsey, Hal, with Carole C. Carlson. *The Late Great Planet Earth.* Grand Rapid
 Milton, John. *Paradise Lost.* 1667. Public-domain text via Project Gutenberg, https://www.gutenberg.org/ebooks/26. Direct citations in Chapter 13: Book I.24-26 (the theodicy mission statement, *"justify the ways of God to men"*), Book I.262-263 (*"Better to reign in Hell than serve in Heaven"*), Book V.659-666 (the inherited and elaborated cause of Satan's fall: envy at the Son's exaltation), Book V.710 (the *"third part of Heaven's host"* narrative read into Revelation 12:4). Milton stands at the end of a fourteen-century lineage that runs from Plato through Jewish apocryphal sources, Origen, Augustine, Gregory the Great, the Anglo-Saxon poets, and Aquinas. He did not invent the angelic-fall narrative. He gave it its dominant literary form. His stated mission to *"justify the ways of God to men"* is the law of Plato turned into iambic pentameter.
 
 Plato. *Republic.* Circa 380 BC. Translated by Benjamin Jowett (1871, public domain via Project Gutenberg, https://www.gutenberg.org/ebooks/1497). Direct citations in this book: Republic II.379c (the central "God is not the author of evil" sentence), II.380b (the prohibition: "suicidal, ruinous, impious"), II.380c (the rule of the city), VI.508e-509b (the Form of the Good as *epekeina tes ousias*, "beyond being"), X.617e (the Myth of Er and the prophet of Lachesis: "the responsibility is with the chooser, God is justified" -- *aitia helomenou theos anaitios*). The "law of Plato," that the deity must never be proposed as the author of evil, is critiqued throughout this book. Augustine's *De Libero Arbitrio* is identified in Appendix N as Republic X.617e in Christian dress.
+
+<!-- ED2:START -->
+
+Plato. *Symposium,* *Phaedo,* *Phaedrus,* and *Timaeus.* Translated by Benjamin Jowett. Public-domain texts via Project Gutenberg, https://www.gutenberg.org/ebooks/1600, /1658, /1636, and /1572. Cited in Appendix N, Costumes 25 through 29, along with *Republic* V.455d. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Pope Paul VI. *Humanae Vitae* (On the Regulation of Birth). Encyclical. Vatican City, 1968. Rome's prohibition of all artificial contraception, quoted and answered in Appendix A8.
 
