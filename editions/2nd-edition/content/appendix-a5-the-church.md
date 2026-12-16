@@ -257,6 +257,40 @@ We were strangers first, and Christ has a place for us at His table (Luke 22:30)
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Who May Come to the Table" section, added in the Second Edition, December 2026 -->
+
+## On Who May Come to the Table
+
+*This section is new in the upcoming Second Edition.*
+
+Some churches guard the Lord's Supper. One wants to see your membership. Another wants to know how you were baptized, and how old you were. I don't do it, and my reason is simple. It isn't our table to guard. Paul calls it *"the Lord's table"* (1 Corinthians 10:21).
+
+I've believed that for a long time. In 2004 I wrote on my old forum, *"I do not believe in withholding the Lord's Supper from anyone that professes belief in the Gospel."* I'd write it again today.
+
+Look at how the Lord ran His own table. He knew what Judas was, and He had known it for a long time (John 6:70). If anybody ever had the right to turn a man away, He did, and He let Judas sit down and eat. When He told them that one of them would betray Him, nobody pointed at Judas. They each asked, *"Lord, is it I?"* (Matthew 26:22). If the apostles couldn't pick him out, I don't expect a membership committee to do any better.
+
+Jesus also told a story about a king who gave a wedding feast for his son. The servants went out to the highways and *"gathered together all as many as they found, both bad and good"* (Matthew 22:10). One man came in without a wedding garment, and he was found *"when the king came in to see the guests"* (22:11). The servants were sent to bring people in. The king did the looking.
+
+Somebody will bring up the Passover, because *"no uncircumcised person shall eat thereof"* (Exodus 12:48). That's true, and I still hold to it. But the circumcision that counts now is *"made without hands"* (Colossians 2:11). The Spirit does it in the heart (Chapter 22), and no elder has ever been able to inspect it.
+
+Then there is Paul's warning. Whoever eats and drinks *"unworthily"* is *"guilty of the body and blood of the Lord"* (1 Corinthians 11:27). I'm afraid that verse has scared away some of the very people the Supper is for. At Corinth, the people who had food ate it before the others could get any, so that *"one is hungry, and another is drunken"* (11:21), and they were shaming *"them that have not"* (11:22). The word *unworthily* tells us how they were eating. It doesn't ask who is worthy to eat, because nobody is. They weren't *"discerning the Lord's body"* (11:29). They missed Him in the bread, and they missed Him in the poor man sitting across the room, after Paul had told them that *"we being many are one bread, and one body"* (10:17).
+
+Paul's cure is just as plain. He says, *"let a man examine himself"* (11:28), and he doesn't appoint anybody to do it for him. He finishes the sentence with *"and so let him eat."* So examine yourself. You're going to find a sinner, and that's who the bread was broken for. Then eat, and if your brother is running late, wait for him (11:33).
+
+I won't make the warning smaller than it is. *"For this cause many are weak and sickly among you, and many sleep"* (11:30). I believe that those people were impostors. They sat at the table and ate the bread with no faith in the One it shows, and Paul says that what they ate was *damnation* (11:29). That can't happen to a man who is resting in Christ, because *"there is therefore now no condemnation to them which are in Christ Jesus"* (Romans 8:1). Somebody will say that *sleep* is a word for dead saints, but Scripture uses it of Ahab too (1 Kings 22:40). Paul had already told the church that its divisions would come, *"that they which are approved may be made manifest among you"* (11:19). When he gets to the saints, he changes to *we*. *"We are chastened of the Lord, that we should not be condemned with the world"* (11:32). They saw what happened, and they were corrected by it. God dealt with the impostors Himself, and He never handed that job to the elders.
+
+The strongest verse against me is in the same letter. If a man who is called a brother is living in open sin, Paul says, *"with such an one no not to eat"* (5:11). I believe that verse too. The man at Corinth had his father's wife, everybody knew it, and the church was *"puffed up"* about it (5:1-2). Paul told the whole church to put him out. A man like that is told not to fellowship with us until he turns from it, and that takes in the Supper along with everything else. When he turns, he comes home. What looks like the same man, Paul later told them to forgive and comfort (2 Corinthians 2:7). That's discipline, and I've already said how it works. It deals with one man whose sin is out in the open. It doesn't put a guard at the table to question everybody else.
+
+The Supper is for people who are resting in Christ, and a preacher should say so plainly. If a man tells me to my face that he doesn't believe, I'd warn him. I'd tell him that he *"eateth and drinketh damnation to himself"* (11:29), and I'd tell him what happened at Corinth. If he still reaches for the bread, I'd let him. It's between him and Christ, and Christ will deal with it in His own way.
+
+If a brother was sprinkled as a baby, I think he's wrong about the water, and I'd still pass him the bread. John Bunyan thought the same. He called infant baptism a sin, and in 1673 other Baptists went after him because he would share the Supper with people who believed in it. He answered, "I will not let Water-baptism be the Rule, the Door, the Bolt, the Bar, the Wall of Division between the Righteous, & the Righteous."[^a5-bunyan] An Arminian who is resting in Christ alone is my brother too (Chapter 30). If I'm going to sit down with him at the marriage supper of the Lamb, I can sit down with him on Sunday morning.
+
+King David once asked whether anyone was left from the house of Saul, so that he could *"shew him kindness for Jonathan's sake"* (2 Samuel 9:1). They found Mephibosheth, who was lame and called himself a dead dog. David had made a covenant with his father, and that covenant got him a seat. *"He did eat continually at the king's table; and was lame on both his feet"* (9:13). Nobody in that house could send him away, because it wasn't their table.
+
+**For further study:** Ex. 12:43-49; 1 Sam. 20:14-17; 2 Sam. 9:1-13; Ps. 23:5; Isa. 25:6-8; Matt. 15:26-28; Matt. 22:1-14; Matt. 26:20-29; Luke 14:15-24; Luke 15:1-2; Luke 22:14-30; John 6:70-71; John 13:21-30; Rom. 8:1; Rom. 14:1-4; Rom. 15:7; 1 Cor. 5:1-13; 1 Cor. 10:16-21; 1 Cor. 11:17-34; 2 Cor. 2:5-11; Gal. 2:11-14; Col. 2:11; Heb. 12:5-11; Rev. 19:9.
+
+<!-- ED2:END -->
+
 ## On Evangelism and Soul Winning
 
 True evangelism means announcing good news. That's it. *Euangelion*, good news. The Gospel is the announcement that Christ *has already redeemed* His people. It is not an offer requiring acceptance. It is not an invitation requiring a response. It is a proclamation of accomplished salvation.
@@ -354,5 +388,7 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-hatch]: Edwin Hatch, *The Influence of Greek Ideas and Usages upon the Christian Church*, The Hibbert Lectures, 1888, ed. A. M. Fairbairn, Lecture IV, 108-111. The Chrysostom quotation is from his thirtieth homily on Acts, as Hatch gives it.
 
 [^a5-newton]: Quoted in Darryl Erkel, "Church Buildings or House-Churches?", library.pristinegrace.com. Erkel doesn't say where Newton wrote it.
+
+[^a5-bunyan]: John Bunyan, *Differences in Judgment about Water-Baptism, No Bar to Communion* (London: John Wilkins, 1673), 48.
 
 [^a5-altar]: David Bennett, *The Altar Call: Its Origins and Present Usage* (University Press of America, 2000) and *The Sinner's Prayer: Its Origins and Dangers* (Even Before Publishing, 2011), as summarized by Sam Emadi, "The Origins of the Altar Call and the Sinner's Prayer," 9Marks, September 3, 2024. See also Darryl Erkel, "Errors of the Invitation System," pristinegrace.org.

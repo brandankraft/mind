@@ -135,6 +135,16 @@ Making sex *separate* from theology cheapens the body. God designed the union. H
 
 Because the rendering is good. The ceremony doesn't create the substance, but it honors the substance by making it visible. The wedding doesn't create the marriage, but the wedding declares the marriage to the community. The bread and wine don't create the atonement, but they render the atonement for the saints. Water baptism doesn't create the regeneration, but it announces what the Spirit has already done. The ceremony matters. It just doesn't *cause*. And the moment you confuse honoring the substance with causing the substance, you've reversed the order and turned the ceremony into an idol. Honor the rendering. Don't worship it. Worship the thought behind it.
 
+<!-- ED2:START "Paul warns us about eating unworthily" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Paul tells us to examine ourselves, and he warns us about eating unworthily. That's why the table is quiet."**
+
+Read what he was correcting. At Corinth some people ate everything before the others got there, and *"one is hungry, and another is drunken"* (1 Corinthians 11:21). Paul didn't tell them to be gloomy. He told them to wait for each other (11:33). Examine yourself, by all means. But he goes on to say, *"and so let him eat"* (11:28), and a man who has just been reminded that Christ died for him has a reason to be glad. Appendix A5 says more about that warning, and about who may come.
+
+<!-- ED2:END -->
+
 ## For Further Study
 
 The following passages speak to the themes of this chapter and are commended to the reader for independent study.

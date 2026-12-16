@@ -126,6 +126,12 @@ Berkhof, Louis. *Systematic Theology.* Grand Rapids: Wm. B. Eerdmans, 1938. The 
 
 Bruce, F. F. *The Canon of Scripture.* Downers Grove: InterVarsity, 1988. On the Synod of Hippo (393) and Council of Carthage (397); referenced in Chapter 26.
 
+<!-- ED2:START -->
+
+Bunyan, John. *Differences in Judgment about Water-Baptism, No Bar to Communion.* London: John Wilkins, 1673. His answer to the Baptists who faulted him for sharing the Lord's Supper with believers who differed from him about baptism. Text at Early English Books Online, Text Creation Partnership (A30138). Quoted in Appendix A5, On Who May Come to the Table. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. III.25.12, on the final state, is referenced in Chapter 28.
 
 <!-- ED2:START -->

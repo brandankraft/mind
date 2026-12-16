@@ -5580,6 +5580,11 @@
    {
     "phrase": "She had joined a small Baptist congregation across town and sung in the choir",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "I can sit down with him on Sunday morning",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -7406,6 +7411,11 @@
     "phrase": "When a man had to be put out at Corinth, Paul didn't write to the elders",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "It deals with one man whose sin is out in the open",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -7487,6 +7497,11 @@
    {
     "phrase": "Accountability is relational, not organizational. And reducing it to a membership card cheapens it.",
     "section": "Chapter 23"
+   },
+   {
+    "phrase": "I don't expect a membership committee to do any better",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "a formality, not the means of entry",
@@ -7567,6 +7582,11 @@
    {
     "phrase": "Circumcised with the circumcision made without hands.",
     "section": "Chapter 22"
+   },
+   {
+    "phrase": "no elder has ever been able to inspect it",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -8374,6 +8394,11 @@
    {
     "phrase": "no transubstantiation, no consubstantiation, no infusion of grace",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "Some churches guard the Lord's Supper",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -21436,6 +21461,11 @@
     "phrase": "The camps can't agree on what goes on the list",
     "section": "Appendix N",
     "edition": 2
+   },
+   {
+    "phrase": "The servants were sent to bring people in. The king did the looking",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -26533,6 +26563,11 @@
    {
     "phrase": "Infant, sprinkling",
     "section": "Appendix I"
+   },
+   {
+    "phrase": "If a brother was sprinkled as a baby",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -28144,6 +28179,11 @@
     "phrase": "If Judas is in glory at the end",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "He let Judas sit down and eat",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -29487,6 +29527,16 @@
    {
     "phrase": "you can't take communion because you're not a member",
     "section": "Chapter 23"
+   },
+   {
+    "phrase": "It isn't our table to guard",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "The Supper is for people who are resting in Christ",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -29552,6 +29602,11 @@
    {
     "phrase": "The bread, the wine and the food belong on the same table",
     "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "has a reason to be glad",
+    "section": "Chapter 10",
     "edition": 2
    }
   ],
@@ -39444,6 +39499,11 @@
    {
     "phrase": "Passover renders the Mosaic.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "Somebody will bring up the Passover",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "as type of Christ",
@@ -61038,6 +61098,103 @@
   ],
   "see_also": [
    "Mars Hill sermon"
+  ]
+ },
+ {
+  "term": "Closed communion",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "It isn't our table to guard",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "he would share the Supper with people who believed in it",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Communion (Lord's Supper)",
+   "Gatekeeping",
+   "Church membership"
+  ]
+ },
+ {
+  "term": "Eating unworthily (1 Corinthians 11:27-29)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "tells us how they were eating",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "They missed Him in the bread",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "I believe that those people were impostors",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "Paul didn't tell them to be gloomy",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Lord's Supper",
+   "Self-examination"
+  ]
+ },
+ {
+  "term": "Bunyan, John",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Bunyan thought the same",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "sub": "on baptism and the Supper",
+  "see_also": [
+   "Closed communion",
+   "Infant baptism"
+  ]
+ },
+ {
+  "term": "Mephibosheth",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "They found Mephibosheth, who was lame",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Lord's Supper",
+   "Covenant"
+  ]
+ },
+ {
+  "term": "Wedding garment (parable)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "One man came in without a wedding garment",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gatekeeping",
+   "Marriage supper of the Lamb"
   ]
  }
 ]

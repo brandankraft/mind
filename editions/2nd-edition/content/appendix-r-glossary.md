@@ -199,6 +199,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Classical apologetics.** The apologetic method that claims to follow evidence from neutral ground to God. The framework rejects neutral ground and holds that classical apologetics is dishonest about its own presuppositions. See Chapter 25.
 
+<!-- ED2:START -->
+
+**Closed communion.** The practice of keeping believers from the Lord's Supper unless they belong to the right church or were baptized the right way. Rejected. It is the Lord's table, and it is not ours to guard. A preacher says plainly who the Supper is for, each man examines himself, and Christ deals with the impostor. Church discipline is a separate matter. See Gatekeeping, Agape feast, Chapter 10, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Collapse / Collapsed thought.** The process by which God's eternal, timeless thought is expressed in temporal, sequential experience. The invisible becoming visible. The eternal becoming temporal. The substance becoming the ceremony. See Chapter 2.
 
 **Common bounty.** The framework's replacement term for "common grace." God's provision to the wicked is not grace or love but the sustaining of the creation for the sake of the elect. Every day of the wicked man's provision is another day of accumulating judgment. See Chapter 19.
