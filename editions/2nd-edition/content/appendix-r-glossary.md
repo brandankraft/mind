@@ -43,6 +43,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Annihilationism.** The doctrine that the wicked are ultimately destroyed rather than tormented forever. Also called conditional immortality. Its strongest modern statement is Edward Fudge's *The Fire That Consumes,* which argues not from the immortality of the soul but from the destruction texts themselves -- *apollumi* ("destroy both soul and body," Matthew 10:28), *olethros* (2 Thessalonians 1:9), the consuming fire and carcases of Isaiah 66:24, and the Edom-smoke of Isaiah 34:10 behind Revelation 14:11. Rejected as a complete answer in this book, but the framework grants that the "destruction" language is real and shows it lands on the measured curse of the law and on the second death (the death-mechanism consumed) rather than on the authored thought, which only the Author can end and has said He will not. The framework resolves the debate by distinguishing two consequences: a measured curse that ends and an eternal shame that continues. See Conditional immortality, Two-consequences position, Second death, and Chapter 28.
 
+<!-- ED2:START -->
+
+**Anselm.** Archbishop of Canterbury (c. 1033-1109) and author of *Cur Deus Homo*. He taught that sin robs God of His honor and that the honor must be repaid or punishment must follow. The framework thanks him for denying that the cross was paid to the devil, and it parts with him where he reasons from what is fitting to what God may not do with His mercy. See Eternal law, Ontological argument, Ransom theory of atonement, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Anthropic principle.** The observation that the physical constants of the universe appear finely tuned for the existence of conscious observers. Secular science escapes the obvious conclusion by hypothesizing a multiverse, an infinite spray of unobservable universes in which ours is merely the one that permits life. In the framework the fine-tuning is expected: it is the fingerprint of authorship. One Mind, one thought, one rendering (Colossians 1:16). The multiverse is materialism trying to explain the fingerprint without the Fingerprint-maker. See Multiverse and Appendix A12.
 
 **Anthropology (theological).** The doctrine of man -- his origin, nature, and constitution. The framework reads man as an authored thought rendered in four layers (hardware, firmware, operating system, application), made sinful from the start, and bearing the image of God in the elect alone. See Four-layer model, Image of God, Adam created sinful (not righteous), Application layer, and Chapters 11 and 17.
@@ -219,7 +225,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Cosmology.** The doctrine of the created order and its origin. The framework reads creation as the Author rendering the first frame of the filmstrip: the Big Bang as a rendering event, not an autonomous origin, and the fine-tuning of the constants as the fingerprint of authorship rather than the luck of a multiverse. See Big Bang, Anthropic principle, Multiverse, Rendering, and Chapter 4 and Appendices A1 and A12.
 
-**Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues twenty-nine costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
+**Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues thirty costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
 
 **Covenant.** In the framework, a personal promise of love, not a legal contract. A contract requires two independent parties negotiating terms. A covenant is a sovereign promise from the Author to His characters. See Chapter 7.
 
@@ -351,6 +357,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Eternal generation.** The classical Nicene doctrine that the Son is eternally begotten of the Father within the divine essence. Rejected by the framework as a Plotinian hierarchical structure imported into the Godhead. The framework affirms the full deity of the Son and the eternal distinction of the persons but locates the distinction in eternal activities and relations, not in ontological derivation. See Appendix A1.
 
+<!-- ED2:START -->
+
+**Eternal law.** The idea that a standard of justice stands over God, and that He has to satisfy it before He can save. Rejected. God's justice is who He is, and the cross was necessary because He decreed it. Not to be confused with the law of Moses, which God gave and Christ fulfilled. See Anselm, Propitiation, Law of Plato, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Eternality.** God's eternity, read not as endless duration but as the absence of time. Eternity is not a quantity of time, not an infinite timeline God travels; time is His creation, not His environment. He is the Filmmaker who thinks the whole filmstrip at once, from within. This is why the elect were justified from eternity: their justification is not a frame in the film but the film itself. Asking when God justified His people is like asking when the Author wrote the story. See Filmstrip, Justification from eternity, Immutability, Collapse / Collapsed thought, and Chapters 2 and 4 and Appendix A1.
 
 **Eutyches.** Fifth-century Constantinopolitan archimandrite whose teaching that Christ's human nature was swallowed up and absorbed into the divine was condemned at Chalcedon as monophysite heresy. The framework distinguishes Eutyches' strict monophysitism from Cyril of Alexandria's miaphysite formulation, which the Oriental Orthodox have always held and which does not absorb the humanity into the divinity. The conflation of the two positions in older polemics has caused fifteen hundred years of avoidable rupture. See Monophysitism, Miaphysite Christology, and Appendix A1.
@@ -449,7 +461,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Great white throne judgment.** The judgment scene of Revelation 20:11-15, where the dead stand before God and are judged out of the books. The framework treats it as the final judgment under its biblical image and applies the same reading: real, universal, and degreed by light received, with the reprobate's names absent from the book of life. See Final judgment, Two-consequences position, Second death, and Chapter 28 and Appendix A6.
 
-**Hamartiology.** The doctrine of sin. The framework holds that man is authored sinful rather than fallen from a neutral start, that every sin stands the same infinite distance from God's glory (so there are no human tiers of greater and lesser sins before Him), and that sin is a real authored thing, not a mere privation. See Total inability, Adam created sinful (not righteous), Privation theory of evil, Mass of sin, and Chapters 11 and 14.
+**Hamartiology.** The doctrine of sin. The framework holds that man is authored sinful rather than fallen from a neutral start, that every sin stands the same distance from grace, though God weighs some heavier than others, and that sin is a real authored thing, not a mere privation. See Total inability, Adam created sinful (not righteous), Privation theory of evil, Mass of sin, and Chapters 11 and 14.
 
 **Hardware interrupt.** A moment when the Holy Spirit bypasses the normal firmware/OS pathway and communicates directly to the conscious mind. The "tug on the leash." One of three channels to the conscious mind. See Chapter 17.
 
@@ -523,7 +535,13 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Infant baptism.** See *Paedobaptism*. The framework rejects it: water baptism never replaced circumcision, because the sign of the covenant is the Spirit, not the water, so the argument for applying it to infants collapses before it begins. See Paedobaptism, Baptizo, Spirit baptism, Baptismal regeneration, and Chapter 22.
 
-**Infinity.** In the framework, God's infinity is read relationally and informationally rather than as a metaphysical magnitude. He is omnipresent not by spatial extension but because every atom is His thought; He is present wherever thought is. The other load-bearing use of "infinite" is moral: every sin stands the same infinite distance from God's glory, and so requires an infinite atonement, which flattens every human tier of greater and lesser sins. See Omnipresence, Aseity, Every sin same distance (Chapter 14), and Appendix A1.
+<!-- ED2:START -->
+
+**Infinite offense.** The argument that a sin against an infinite God is an infinite sin, because the rank of the one offended sets the weight of the offense. The framework rejects it as a Greek costume. Scripture weighs sin by measure, and God says what each one weighs. See Curse of the law, Hamartiology, Chapter 28, and Appendix N, Costume 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+**Infinity.** In the framework, God's infinity is read relationally and informationally rather than as a metaphysical magnitude. He is omnipresent not by spatial extension but because every atom is His thought; He is present wherever thought is. Scripture says that His understanding is infinite (Psalm 147:5). It never has God calling sin infinite, and the framework doesn't either (Appendix N, Costume 30). See Omnipresence, Aseity, and Appendix A1.
 
 **Information theory.** The study of information as a fundamental quantity. The framework affirms that reality is fundamentally informational and names the source a personal Mind: where Wheeler said "it from bit," the framework says bit from God. Information requires a processor, and a processor without agency is a contradiction; the regress ends in a mind or it never ends. Physics here is confirmation, not proof -- the theology was there first. See It from bit, Quantum mechanics, Rendering engine, Simulation hypothesis, and Chapter 3 and Appendix H.
 
@@ -1107,7 +1125,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Van Til, Cornelius.** Twentieth-century Dutch-American theologian, father of presuppositional apologetics. Credited gratefully but at arm's length: the author did not learn presuppositionalism from Van Til but arrived at it from Scripture and experience, then found that Van Til and Bahnsen had built an entire method on the same foundation and given it a vocabulary. See Bahnsen, Greg, Presuppositionalism, Classical apologetics, Boot parameters, and Chapter 25.
 
-**Venial sin.** In Roman Catholic theology, a lesser sin that wounds but does not destroy the life of grace, distinguished from mortal sin. The framework denies the gradation at the root. Every sin is the same infinite distance from a holy God, because the measure of an offense is the dignity of the One offended, not the size of the act: *"For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all"* (James 2:10). There are no small sins against an infinite God, and therefore no class of sin that grace can afford to overlook. See Hamartiology, Mass of sin, Curse of the law, and Chapter 14.
+**Venial sin.** In Roman Catholic theology, a lesser sin that wounds but does not destroy the life of grace, distinguished from mortal sin. The framework denies the distinction at the root. Some sins are greater than others (John 19:11), but every one of them makes a man a lawbreaker: *"For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all"* (James 2:10). No sin is small enough to leave a man in grace by his own standing, and none is so great that the blood of Christ doesn't cover it for His people. See Hamartiology, Mass of sin, Curse of the law, and Chapter 14.
 
 **Vessels of wrath and vessels of mercy.** The language of Romans 9:22-23 for the two ontological categories of humanity: *"the vessels of wrath fitted to destruction"* and *"the vessels of mercy, which he had afore prepared unto glory."* Not moral grades earned within a life but the nature each was authored to be. The framework reads them as the two seeds under another figure. See Seed of the serpent / Seed of the woman, Two seeds, Reprobation, Election, and Chapter 12.
 

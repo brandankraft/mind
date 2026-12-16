@@ -283,6 +283,34 @@ I will keep saying this is what the verse says. I have been called a heretic for
 
 **For further study:** Gen. 22:1-14; Ex. 12:1-13; Lev. 16:1-22; Num. 21:4-9; Ps. 22; Ps. 32:1-2; Ps. 38:4; Ps. 40:12; Ps. 69:1-21; Isa. 53; Zech. 13:7; Matt. 20:28; Matt. 26:36-46; Matt. 27:46; Mark 10:45; Mark 15:33-39; Luke 22:39-44; John 1:29; John 6:51; John 10:11-15; John 11:51-52; John 17:9; John 19:30; Acts 20:28; Rom. 3:21-26; Rom. 4:25; Rom. 5:6-11; Rom. 5:18-19; Rom. 8:3-4; Rom. 8:32-34; 1 Cor. 5:7; 1 Cor. 15:3; 2 Cor. 5:14-21; Gal. 1:4; Gal. 2:20; Gal. 3:13; Gal. 4:4-5; Eph. 1:7; Eph. 5:2; Eph. 5:25; Phil. 2:5-11; Col. 1:13-22; Col. 2:13-15; 1 Thess. 5:9-10; 1 Tim. 2:5-6; Titus 2:14; Heb. 1:3; Heb. 2:9-17; Heb. 7:25-27; Heb. 9:11-28; Heb. 10:1-18; Heb. 13:11-12; 1 Pet. 1:18-21; 1 Pet. 2:21-25; 1 Pet. 3:18; 1 John 1:7; 1 John 2:1-2; 1 John 4:10; Rev. 1:5; Rev. 5:9; Rev. 13:8.
 
+<!-- ED2:START "On Anselm and the Eternal Law" section, added in the Second Edition, December 2026 -->
+
+## On Anselm and the Eternal Law
+
+*This section is new in the upcoming Second Edition.*
+
+*"Yet it pleased the LORD to bruise him"* (Isaiah 53:10).
+
+Around 1098 an archbishop named Anselm finished a book called *Cur Deus Homo*, which means "Why God Became Man." For centuries much of the church had said that the cross was a ransom paid to the devil (Chapter 13). Anselm answered that the devil had no claim on anybody, and he was right. The church is in his debt for that.
+
+Then he explained who was owed. Sin robs God of His honor, he said, and *"the honor taken away must be repaid, or punishment must follow."* It wouldn't be fitting for God to forgive a man out of mercy alone.[^a1-anselm]
+
+I want to be fair to him. He never said that a law stands over God. He said that God's justice *"is nothing else but God himself,"* and that God's choice *"is subject to no necessity."* But he also worked out from his own sense of what is fitting what God may not do with His mercy. Plato did the same thing with evil. A man decides what is proper for God, and then he holds God to it.
+
+Others have gone further than Anselm did. I've heard men talk as though there were an eternal bar of justice somewhere, and God had to satisfy it before He was allowed to save us. If that were so, the bar would be God. But He said to Moses, *"I will have mercy on whom I will have mercy"* (Romans 9:15).
+
+In 2003 I asked on my old forum how Jesus could suffer an infinite amount of wrath in a finite amount of time. I said it was a tough one. The answer is that God was never working a sum. He is sovereign, and He decided what the salvation of His elect would cost. He chose to owe that price to Himself, and then He paid it Himself in Christ. Years later somebody asked whether Christ suffered the exact punishment we were due or only its equivalent, and I wrote, *"God was satisfied because that is what He determined would satisfy Him."* I still believe that.
+
+A careful reader will bring up Romans 3:26. Paul says that God set Christ forth *"that he might be just, and the justifier of him which believeth in Jesus."* Doesn't that mean God had to do it this way? It means the cross shows us that God is just. His justice isn't a rule that He looks up. It's who He is, and *"he cannot deny himself"* (2 Timothy 2:13). Anselm and I agree on that much. But we learn what His justice is by looking at what He did, and no man could have told Him beforehand what it required. In the garden Jesus prayed, *"If it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt"* (Matthew 26:39). The cup stayed because the Father willed it. The cross was necessary, and the decree of God is what made it necessary.
+
+I still say *debt* and *ransom*, because Scripture does. The wrath was real, the blood was real, and Christ stood in our place.
+
+That changes how a man rests. If the cross only satisfied a law, I could be legally safe and still wonder whether the Father wanted me. But nobody forced Him. He wanted His people, He named the price Himself, and it was His own Son.
+
+**For further study:** Ex. 33:19; Ps. 115:3; Ps. 135:6; Isa. 43:25; Isa. 53:10; Matt. 26:39-42; Acts 2:23; Acts 4:27-28; Rom. 3:24-26; Rom. 8:32; Rom. 9:15; Eph. 1:5-11; 2 Tim. 2:13; 1 Pet. 1:18-20; 1 John 4:10.
+
+<!-- ED2:END -->
+
 ## On the Inspiration and Authority of Scripture
 
 Chapter 26 addresses the canon, which books belong in the Bible and how they self-authenticate. This section addresses the prior question: how was Scripture produced?
@@ -632,3 +660,5 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-tyndale]: On Tyndale's share of the Authorized Version, see David Daniell, *William Tyndale: A Biography* (New Haven: Yale University Press, 1994); estimates of 80-90 percent are common in the literature.
 
 [^a1-flatearth]: Eratosthenes compared the noon shadows at Syene and Alexandria around 240 BC; his own account is lost, and the method survives in a later summary by Cleomedes. Aquinas, *Summa Theologiae* I, q. 1, a. 1, reply to objection 2: the astronomer and the physicist "both may prove the same conclusion: that the earth, for instance, is round." The modern movement traces to Samuel Birley Rowbotham, who wrote as "Parallax" and published *Zetetic Astronomy* as a pamphlet in 1849 and as a full book in 1865. *New in the upcoming Second Edition.*
+
+[^a1-anselm]: Anselm, *Cur Deus Homo*, trans. James Gardiner Vose (1854-1855): the devil's claim, I.7; mercy alone, I.12; honor and justice, I.13; necessity, II.18. *New in the upcoming Second Edition.*

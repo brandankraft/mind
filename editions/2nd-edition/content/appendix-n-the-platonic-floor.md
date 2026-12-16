@@ -84,7 +84,7 @@ The Reformation cleared out some of the visible costumes (indulgences, Marian de
 
 What follows is the catalogue. Each entry has the same structure: the Christian appearance, the Platonic substrate, the damage, the framework's correction. The reader is invited to test his own theology against each entry. This is the mirror. The reflection belongs to the reader.
 
-**The twenty-nine costumes at a glance.** Each is expounded in full below; this table is the map.
+**The thirty costumes at a glance.** Each is expounded in full below; this table is the map.
 
 | # | Costume | Wears the disguise of | The framework's answer |
 |---|---------|-----------------------|------------------------|
@@ -112,9 +112,9 @@ What follows is the catalogue. Each entry has the same structure: the Christian 
 | 22 | The Vow That Dissolves at the Grave | "Till death do us part" | Scripture never says love expires at the grave; the covenant waits for higher resolution |
 | 23 | The One-Translation Form | Defending the reliability of Scripture | Every translation is a glass; no single one is THE Bible |
 
-<!-- ED2:START Costumes 24 through 29 table rows, added in the Second Edition, December 2026 -->
+<!-- ED2:START Costumes 24 through 30 table rows, added in the Second Edition, December 2026 -->
 
-*Costumes 24 through 29 are new in the upcoming Second Edition.*
+*Costumes 24 through 30 are new in the upcoming Second Edition.*
 
 | # | Costume | Wears the disguise of | The framework's answer |
 |---|---------|-----------------------|------------------------|
@@ -124,6 +124,7 @@ What follows is the catalogue. Each entry has the same structure: the Christian 
 | 27 | The Higher Calling | "Full-time Christian service" | There is no secular thought in the mind of God |
 | 28 | The Lesser Woman | Headship and order | The order is real, and so is the equal worth |
 | 29 | The Perfect Beginning | Defending the goodness of creation | The natural was first; the story was always going to Christ |
+| 30 | The Infinite Offense | Taking sin seriously | God holds the scale, and He says what sin weighs |
 
 <!-- ED2:END -->
 
@@ -503,6 +504,22 @@ I can show the outline in Plato, and I can show it in Origen. I won't claim that
 
 <!-- ED2:END -->
 
+<!-- ED2:START Costume 30, The Infinite Offense, added in the Second Edition, December 2026 -->
+
+### Costume 30: The Infinite Offense
+
+*This costume is new in the upcoming Second Edition.*
+
+**Christian appearance:** Taking sin seriously. God is infinite, so even the smallest sin against Him is infinite.
+
+**Platonic substrate:** This one comes by way of Aristotle, Plato's student. He wrote that if a man wounds an official, *"he ought not to be wounded only but punished in addition."* The rank of the man who was offended adds to the weight of the offense. Aquinas said the same about God. A sin against Him *"has a kind of infinity from the infinity of the Divine majesty, because the greater the person we offend, the more grievous the offense."*[^n-offense] I can show the rule in both men. I won't claim that Aquinas got it from that page.
+
+**Damage:** Men do arithmetic with the cross. If every sin is infinite, then Christ had to suffer an infinite amount in a few hours, and somebody has to explain how the sum comes out. Scripture never works that sum. The rule also tells God how heavy a sin has to be.
+
+**Framework correction:** The King James calls sin infinite in one place, and the speaker is Eliphaz, accusing Job (Job 22:5). God told Eliphaz that he had not spoken *"the thing that is right"* (Job 42:7). When God weighs sin, He measures it. The guilty man was beaten *"according to his fault, by a certain number"* (Deuteronomy 25:2). One servant gets many stripes, and another gets few (Luke 12:47-48). Jesus told Pilate that another man had *"the greater sin"* (John 19:11). God is free to make a sin weigh whatever He pleases, but I can't find where He said infinite. How long the condemnation lasts is a different question, and Chapter 28 takes it up. None of this makes sin light. *"The wages of sin is death"* (Romans 6:23), and it took the blood of Christ to cover the least of mine. *When the floor swaps, God holds the scale, and He says what sin weighs.*
+
+<!-- ED2:END -->
+
 ## Part IV: The Floor Swap -- Operational Idealism as the Alternative
 
 The floor swap is the whole framework in one move. *Keep Plato's idealism. Reject Plato's anthropology and ethics. Name the Mind.* That is the alternative floor.
@@ -557,9 +574,9 @@ What follows is a self-test. The questions are diagnostic. Honest answers will r
 
 12. *When someone calls the King James the only true Bible, or calls the critical text the only true Greek, what is your inner response?* If it is agreement, Plato is in your floor under Costume 23.
 
-<!-- ED2:START Costumes 24 through 29 diagnostic questions, added in the Second Edition, December 2026 -->
+<!-- ED2:START Costumes 24 through 30 diagnostic questions, added in the Second Edition, December 2026 -->
 
-*The next six questions are new in the upcoming Second Edition.*
+*The next seven questions are new in the upcoming Second Edition.*
 
 13. *When you picture the risen saints, are they still men and women?* If they've faded into something in between, Plato is in your floor under Costume 24.
 
@@ -572,6 +589,8 @@ What follows is a self-test. The questions are diagnostic. Honest answers will r
 17. *When you hear the word* headship*, do you hear* better*?* If yes, Plato is in your floor under Costume 28.
 
 18. *Is heaven a return to Eden?* If yes, Plato is in your floor under Costume 29.
+
+19. *How do you know what a sin weighs?* If you worked it out from the rank of the One offended, the Greeks are in your floor under Costume 30.
 
 <!-- ED2:END -->
 
@@ -614,5 +633,7 @@ This framework is not *the* recovery of something lost for sixteen hundred years
 [^n-augustine-woman]: Augustine, *On the Trinity* XII.7.10 (Nicene and Post-Nicene Fathers, series 1, vol. 3). He was working from 1 Corinthians 11:7, where Paul calls the woman *"the glory of the man."* Paul doesn't say there that she isn't the image of God.
 
 [^n-origen]: Origen, *De Principiis* II.9.6 (Ante-Nicene Fathers, vol. 4).
+
+[^n-offense]: Aristotle, *Nicomachean Ethics* V.5, trans. W. D. Ross. Aquinas, *Summa Theologiae* III, q. 1, a. 2, reply to objection 2.
 
 [^n-sacrament2]: On *sacrament*, see the fuller note at its first use earlier in this appendix -- it always means rendering, never causation.

@@ -1796,6 +1796,11 @@
    {
     "phrase": "Calvin built on Augustine. Luther built on Augustine.",
     "section": "Appendix I"
+   },
+   {
+    "phrase": "Aquinas said the same about God",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "sub": "imported Aristotle's categories into theology",
@@ -1824,6 +1829,11 @@
    {
     "phrase": "those categories, inherited from Aristotle, have constrained Western philosophy for two thousand years",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "This one comes by way of Aristotle",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "sub": "vocabulary of substance and essence",
@@ -10763,6 +10773,11 @@
    {
     "phrase": "The cross is the equalizer.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "the decree of God is what made it necessary",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -10973,6 +10988,11 @@
    {
     "phrase": "The curse of the law is measured and proportional; Christ bore it fully for the elect.",
     "section": "Appendix I"
+   },
+   {
+    "phrase": "When God weighs sin, He measures it",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "sub": "measured, proportional, with a terminus",
@@ -12986,7 +13006,7 @@
   "term": "Degrees of punishment",
   "locations": [
    {
-    "phrase": "There are degrees of temporal punishment. There are degrees of responsibility",
+    "phrase": "There are degrees of punishment, now and in the day of judgment",
     "section": "Chapter 14"
    },
    {
@@ -13004,6 +13024,11 @@
    {
     "phrase": "the felt substance of eschatological judgment is degreed by the light received",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "One servant gets many stripes, and another gets few",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -16384,7 +16409,7 @@
   "term": "Equality of sin before God",
   "locations": [
    {
-    "phrase": "The distance between any sin and the glory of God is *infinite*",
+    "phrase": "There is no sin that is almost good enough",
     "section": "Chapter 14"
    },
    {
@@ -20569,11 +20594,11 @@
   "term": "Glory of God",
   "locations": [
    {
-    "phrase": "Every sin, without exception, falls infinitely short of God's glory",
+    "phrase": "Every sin, without exception, falls short of God's glory",
     "section": "Chapter 14"
    }
   ],
-  "sub": "infinite standard sin falls short of",
+  "sub": "standard every sin falls short of",
   "see_also": [
    "Equality of sin before God"
   ]
@@ -21535,6 +21560,11 @@
     "phrase": "trained in the Greek schools of rhetoric",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "the Greeks are in your floor under Costume 30",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "sub": "corrupting original Hebrew theology",
@@ -22083,6 +22113,11 @@
    {
     "phrase": "knelt in Gethsemane sweating drops as it were of blood",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "The cup stayed because the Father willed it",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "not my will but thine",
@@ -26388,20 +26423,6 @@
   ]
  },
  {
-  "term": "Infinite atonement",
-  "locations": [
-   {
-    "phrase": "every sin weighs the same: infinite, requiring infinite atonement",
-    "section": "Chapter 14"
-   }
-  ],
-  "sub": "every sin requires it equally",
-  "see_also": [
-   "Atonement",
-   "Equality of sin before God"
-  ]
- },
- {
   "term": "Infinite regress",
   "locations": [
    {
@@ -26435,10 +26456,6 @@
    {
     "phrase": "God's thought is infinite, continuous, undivided",
     "section": "Appendix H"
-   },
-   {
-    "phrase": "falls infinitely short of God's glory",
-    "section": "Chapter 14"
    }
   ],
   "see_also": [
@@ -27720,6 +27737,11 @@
    {
     "phrase": "Chapter 5 establishes equal ultimacy and the righteous destruction of the wicked",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "His justice isn't a rule that He looks up",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -27803,6 +27825,11 @@
    {
     "phrase": "a lot of it sounds like good theology",
     "section": "Chapter 26",
+    "edition": 2
+   },
+   {
+    "phrase": "and the speaker is Eliphaz, accusing Job",
+    "section": "Appendix N",
     "edition": 2
    }
   ],
@@ -30636,6 +30663,11 @@
    {
     "phrase": "Lachesis -- the Fate in Plato's myth who presides while each soul chooses its lot -- would have approved.",
     "section": "Chapter 13"
+   },
+   {
+    "phrase": "A man decides what is proper for God, and then he holds God to it",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "God cannot be the source of evil",
@@ -32771,6 +32803,11 @@
    },
    {
     "phrase": "and He said so Himself when He passed before Moses",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "for God to forgive a man out of mercy alone",
     "section": "Appendix A1",
     "edition": 2
    }
@@ -37046,7 +37083,7 @@
     "section": "Chapter 13"
    },
    {
-    "phrase": "Twenty-nine costumes of Platonic contamination cataloged across every domain",
+    "phrase": "Thirty costumes of Platonic contamination cataloged across every domain",
     "section": "Appendix B"
    },
    {
@@ -37064,6 +37101,11 @@
    {
     "phrase": "It was one fight. It was always one fight.",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "The rank of the man who was offended adds to the weight of the offense",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -39043,6 +39085,11 @@
    {
     "phrase": "Penal substitution, recapitulation, ransom, all integrated.",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "whether Christ suffered the exact punishment we were due",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -45122,6 +45169,11 @@
    {
     "phrase": "The ransom-to-the-devil theory of the atonement was the dominant view for a millennium",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "Anselm answered that the devil had no claim on anybody",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "ransom paid to the devil, rejected",
@@ -46386,6 +46438,11 @@
    {
     "phrase": "The sovereignty of God softened to fit Plato's ethical category.",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "He decided what the salvation of His elect would cost",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -47907,7 +47964,7 @@
     "section": "Appendix A11"
    },
    {
-    "phrase": "Every sin is the same infinite distance from God's glory",
+    "phrase": "Every sin is the same distance from grace, and every sin is equally covered",
     "section": "Appendix B"
    },
    {
@@ -47992,12 +48049,17 @@
     "section": "Chapter 14"
    },
    {
-    "phrase": "\"crying out to heaven\" describes God's temporal response, not the sin's eternal weight",
+    "phrase": "And some sins do weigh more than others",
     "section": "Chapter 14"
    },
    {
     "phrase": "Sins that cry out to heaven -- murder",
     "section": "Chapter 14"
+   },
+   {
+    "phrase": "Jesus told Pilate that another man had",
+    "section": "Appendix N",
+    "edition": 2
    }
   ],
   "sub": "degrees of punishment not degrees of grace",
@@ -48335,6 +48397,11 @@
    {
     "phrase": "Christ's substitutionary death is what satisfies the wrath of God",
     "section": "Chapter 30"
+   },
+   {
+    "phrase": "Sin robs God of His honor, he said",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "wrath satisfied at Calvary",
@@ -51828,7 +51895,7 @@
   "term": "Sins crying out to heaven",
   "locations": [
    {
-    "phrase": "\"crying out to heaven\" describes God's temporal response, not the sin's eternal weight",
+    "phrase": "And some sins do weigh more than others",
     "section": "Chapter 14"
    },
    {
@@ -53192,7 +53259,7 @@
     "section": "Chapter 30"
    },
    {
-    "phrase": "Every sin is the same infinite distance from the glory of God, which is no distance at all under the blood",
+    "phrase": "Every sin is the same distance from grace, which is no distance at all under the blood",
     "section": "Appendix A7"
    }
   ],
@@ -55211,7 +55278,7 @@
     "section": "Chapter 14"
    },
    {
-    "phrase": "Every sin is the same infinite distance from the glory of God, which is no distance at all under the blood",
+    "phrase": "Every sin is the same distance from grace, which is no distance at all under the blood",
     "section": "Appendix A7"
    }
   ],
@@ -60060,6 +60127,69 @@
   "see_also": [
    "Trinity",
    "Modalism"
+  ]
+ },
+ {
+  "term": "Anselm",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Around 1098 an archbishop named Anselm finished a book",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "He never said that a law stands over God",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Satisfaction (atonement)",
+   "Eternal law",
+   "Ransom theory of atonement"
+  ]
+ },
+ {
+  "term": "Eternal law",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "as though there were an eternal bar of justice somewhere",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "The cross was necessary, and the decree of God",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Anselm",
+   "Justice of God",
+   "Law of Plato (metaphor)"
+  ]
+ },
+ {
+  "term": "Infinite offense (Costume 30)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "even the smallest sin against Him is infinite",
+    "section": "Appendix N",
+    "edition": 2
+   },
+   {
+    "phrase": "God holds the scale, and He says what sin weighs.",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sin, gradation of",
+   "Degrees of punishment",
+   "Platonism"
   ]
  }
 ]

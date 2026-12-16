@@ -56,6 +56,12 @@ Augustine. *City of God* (De Civitate Dei). Book XXII, chapter 17. Argues that b
 
 <!-- ED2:START -->
 
+Anselm of Canterbury. *Cur Deus Homo* (Why God Became Man). Circa 1098. Translated by James Gardiner Vose, 1854-1855. Public-domain text via the Christian Classics Ethereal Library, https://www.ccel.org/ccel/anselm/basic_works.html. Cited in Appendix A1, On Anselm and the Eternal Law. *New in the upcoming Second Edition.*
+
+Aquinas, Thomas. *Summa Theologiae,* Third Part, Question 1, Article 2. Thirteenth century. Says that a sin against God has a kind of infinity because of the majesty of the One offended. Cited and rejected in Appendix N, Costume 30. *New in the upcoming Second Edition.*
+
+Aristotle. *Nicomachean Ethics.* Book V, chapter 5. Translated by W. D. Ross. https://classics.mit.edu/Aristotle/nicomachaen.html. Says that a man who wounds an official should be punished beyond being wounded in return. Cited in Appendix N, Costume 30. *New in the upcoming Second Edition.*
+
 Augustine. *On the Trinity* (De Trinitate). Book XII, chapter 7. Says that the woman, considered by herself as a helper, is not the image of God. Cited and rejected in Appendix N, Costume 28. *New in the upcoming Second Edition.*
 
 Eusebius of Caesarea. *Demonstratio Evangelica* (The Proof of the Gospel). Book I, chapter 8. Translated by W. J. Ferrar, 1920. https://www.tertullian.org/fathers/eusebius_de_03_book1.htm. The source of the "two ways of life." Cited in Appendix N, Costume 27. *New in the upcoming Second Edition.*

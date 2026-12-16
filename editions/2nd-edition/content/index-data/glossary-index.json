@@ -2367,10 +2367,6 @@
   "locations": [
    {
     "phrase": null,
-    "section": "Chapter 14"
-   },
-   {
-    "phrase": null,
     "section": "Appendix A1"
    }
   ]
@@ -5332,6 +5328,39 @@
    {
     "phrase": "God doesn't repent the way a man does",
     "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Anselm",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Around 1098 an archbishop named Anselm finished a book",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Eternal law",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "as though there were an eternal bar of justice somewhere",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Infinite offense",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "even the smallest sin against Him is infinite",
+    "section": "Appendix N",
     "edition": 2
    }
   ]

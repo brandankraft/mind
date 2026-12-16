@@ -26,7 +26,13 @@ And here is the leveling truth that every church needs to hear: if we all drink 
 
 *"For all have sinned, and come short of the glory of God."* (Romans 3:23)
 
-All. Not some more than others. Not the really bad sinners at 90% short and the decent churchgoers at 10% short. All have sinned and come short. The distance between any sin and the glory of God is *infinite*. There is no sin that is almost good enough. There is no sin that is close to the line. Every sin, without exception, falls infinitely short of God's glory. And an infinite shortfall is an infinite shortfall, whether you got there by murder or by pride.
+All. Not some more than others. Not the really bad sinners at 90% short and the decent churchgoers at 10% short. All have sinned and come short. There is no sin that is almost good enough. There is no sin that is close to the line. Every sin, without exception, falls short of God's glory, and no man can make up the difference, whether he got there by murder or by pride.
+
+<!-- ED2:START "Every Sin, Same Distance from Grace" corrections note, added in the Second Edition, December 2026 -->
+
+*Several lines in this chapter have been corrected in the upcoming Second Edition. The First Edition said that every sin is infinite and weighs the same. Scripture doesn't say that.*
+
+<!-- ED2:END -->
 
 ## The Cross as Equalizer
 
@@ -38,7 +44,7 @@ If the blood of Christ covers sin, it covers *all* sin equally. Not more blood f
 
 And here is what that means for the tier list: the cross destroyed it. At Calvary, every sin that Christ bore was borne equally. There was no hierarchy on the cross. God did not look at some sins and say, "These require extra payment." The payment was total. The coverage was complete. Every sin of every elect person, from the first to the last, from the mildest to the most horrific, was charged to Christ and paid in full. No remainder. No installment plan. No sliding scale.
 
-Every sin is ordained by a sovereign God, and charged to Christ for His elect. The one who stole a candy bar and the one who took a life stand in the same spot before the cross, not because their sins are morally equivalent in human terms, but because both sins are infinitely distant from the glory of God, and both are infinitely covered by the blood of Christ.
+Every sin is ordained by a sovereign God, and charged to Christ for His elect. The one who stole a candy bar and the one who took a life stand in the same spot before the cross, not because their sins are morally equivalent in human terms, but because both sins come short of the glory of God, and both are covered by the same blood of Christ.
 
 ## Degrees of Punishment, Not Degrees of Grace
 
@@ -48,9 +54,9 @@ Yes. He did.
 
 *"But I say unto you, That it shall be more tolerable for the land of Sodom in the day of judgment, than for thee."* (Matthew 11:24)
 
-There are degrees of temporal punishment and degrees of responsibility. Some sins cause more earthly damage than others. A murder is more destructive than a harsh word. A rape is more devastating than a lie. This is obvious, and I am not denying it.
+There are degrees of punishment, now and in the day of judgment (Chapter 28), and there are degrees of responsibility. Some sins cause more earthly damage than others. A murder is more destructive than a harsh word. A rape is more devastating than a lie. This is obvious, and I am not denying it.
 
-But degrees of punishment are not degrees of grace. The existence of a hierarchy in temporal consequences does not create a hierarchy in the distance between the sinner and God's mercy. The murderer doesn't need *more* of Christ's blood than the gossip. The blood covers all equally. The murderer may face more severe temporal consequences: imprisonment, execution, the destruction of lives around him. But before the cross, he stands exactly where the gossip stands. Both are infinitely short of God's glory. Both are covered, if they are elect, by the same blood.
+But degrees of punishment are not degrees of grace. The existence of a hierarchy in temporal consequences does not create a hierarchy in the distance between the sinner and God's mercy. The murderer doesn't need *more* of Christ's blood than the gossip. The blood covers all equally. The murderer may face more severe temporal consequences: imprisonment, execution, the destruction of lives around him. But before the cross, he stands exactly where the gossip stands. Both have come short of God's glory. Both are covered, if they are elect, by the same blood.
 
 This is the distinction the church consistently misses. They see degrees of punishment and assume degrees of grace. They see a hierarchy of earthly consequences and project it onto the heavenly economy. But the heavenly economy doesn't work that way. Grace is not a sliding scale. It is total or it is nothing. Christ either bore your sin or He didn't. And if He bore it, He bore *all* of it. No sin remaining. No partial coverage. No sin that is harder for Christ to atone for than another.
 
@@ -142,7 +148,7 @@ So we present the truth. We say what the Scripture says. We call sin sin. We hol
 
 **"Some sins are clearly worse than others. Jesus said Sodom would fare better than Capernaum."**
 
-I addressed this in the section on degrees of punishment above. The short version: degrees of temporal punishment are not degrees of grace. The blood covers all sin equally for the elect. The church has confused those two measurements for centuries.
+I addressed this in the section on degrees of punishment above. The short version: degrees of punishment are not degrees of grace. The blood covers all sin equally for the elect. The church has confused those two measurements for centuries.
 
 **"You're being soft on sin by saying it's all the same distance from grace."**
 
@@ -158,7 +164,7 @@ No. I'm trying to make everyone uncomfortable with their *self-righteousness*. T
 
 **"The Bible says some sins cry out to heaven. That makes them worse than others."**
 
-Sins that cry out to heaven, murder (Genesis 4:10), sodomy (Genesis 18:20), oppression of the poor (Exodus 22:23), provoke more visible temporal judgment. God responds to them more dramatically in history. But "crying out to heaven" describes God's temporal response, not the sin's eternal weight. Before the cross, every sin weighs the same: infinite, requiring infinite atonement, which Christ provided in full.
+Sins that cry out to heaven, murder (Genesis 4:10), sodomy (Genesis 18:20), oppression of the poor (Exodus 22:23), provoke more visible temporal judgment. God responds to them more dramatically in history. And some sins do weigh more than others. Jesus spoke of *"the greater sin"* (John 19:11), and God says what each one weighs (Chapter 28). But a heavier sin doesn't put a man further from grace. Christ bore the heavy ones and the light ones for His people, and *"by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14).
 
 ## For Further Study
 
