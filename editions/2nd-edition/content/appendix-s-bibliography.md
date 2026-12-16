@@ -98,6 +98,12 @@ Aquinas, Thomas. *Summa Theologiae,* Prima Pars, Questions 63-64. Thirteenth cen
 
 ## Theological Works
 
+<!-- ED2:START -->
+
+Athanasius. *Four Discourses Against the Arians.* Fourth century. In *Nicene and Post-Nicene Fathers*, series 2, vol. 4, edited by Philip Schaff and Henry Wace. Discourse III.43, on Mark 13:32, is quoted in Appendix A1, On the Day He Did Not Know. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Athenagoras of Athens. *On the Resurrection of the Dead.* Second century. An early marriage of the Platonic immortality of the soul to the Christian doctrine of bodily resurrection; engaged in Chapter 28's objections as a candidate for the "first dogmatizing" of eternal conscious torment.
 
 Augustine. *Confessions* (VII.12.18) and *Enchiridion* (11-14). Augustine, a Neoplatonist before his conversion, carried the Platonic axiom into Christian doctrine: evil has no substance of its own but is a privation of good (*privatio boni*). Engaged in Chapter 13. His *Homilies on the First Epistle of John* (Tractate 7.8, "Love, and do what you will") is quoted in Chapter 21.

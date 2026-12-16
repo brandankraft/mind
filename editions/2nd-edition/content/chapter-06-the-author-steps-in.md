@@ -584,6 +584,16 @@ No. The rendering is not less real than the thought. *"In him dwelleth all the f
 
 He didn't empty Himself of deity. He submitted to rendering constraints. The Author constrained Himself to the character's limitations without ceasing to be the Author. He didn't lose anything. He chose to experience the story from inside. The emptying was of reputation and privilege, not of nature.
 
+<!-- ED2:START "Jesus said He didn't know the day" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Jesus said He didn't know the day. God knows everything, so Jesus isn't God."**
+
+He said it as man (Mark 13:32). He took on a human mind along with a human body, and a human mind doesn't know everything. He slept in a boat too, and the God who keeps Israel never sleeps (Psalm 121:4). Both were true at once, in one Person. He gave up none of His divinity when He came. As God He knew the day the whole time, and as man He knows it now. Appendix A1 takes up the verse, and whether Christ could have sinned.
+
+<!-- ED2:END -->
+
 **"This framework has no place for the virgin birth."**
 
 The Author doesn't enter the story through the story's normal mechanisms. A character who arrives through the usual biology is just another character. The virgin birth is the Author's signature. It declares: this character has a different origin. He didn't come from the story. He came from the Author. The rendering constraints apply to the character's *experience*. But the *origin* is the Author's direct act, bypassing the mechanisms of the story He wrote.

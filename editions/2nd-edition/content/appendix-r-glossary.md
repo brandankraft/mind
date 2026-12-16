@@ -101,7 +101,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Assurance.** In the framework, assurance is not a separate experience from faith. Faith IS assurance (Hebrews 11:1). Doubt is a different thing at a different layer, produced by the old firmware sending competing signals. See Chapter 21.
 
-**Athanasius.** Fourth-century champion of the Son's full deity against Arius. The book does not engage him by name, but the framework's posture toward his era is consistent: it upholds the defense of the Son's deity without reservation while declining the eternal-generation language the Nicene settlement used to mount it, treating that structure as a Plotinian template rather than a Scriptural necessity. Honored for the fight; released from the borrowed scaffolding. See Arius / Arianism, Nicaea, Council of / Nicene Creed, Eternal generation, Cappadocian fathers, and Appendix A1.
+**Athanasius.** Fourth-century champion of the Son's full deity against Arius. The framework's posture toward his era is consistent: it upholds the defense of the Son's deity without reservation while declining the eternal-generation language the Nicene settlement used to mount it, treating that structure as a Plotinian template rather than a Scriptural necessity. Honored for the fight; released from the borrowed scaffolding. See Arius / Arianism, Nicaea, Council of / Nicene Creed, Eternal generation, Cappadocian fathers, and Appendix A1.
 
 **Atheism.** The worldview that there is no Author at all. The framework holds it structurally self-refuting -- materialism saws off the branch it sits on, unable to ground consciousness, information, or truth -- and strategically spent. For three hundred years the church built its whole defense around the atheist, and that war is nearly over. He is losing, and not to us. He is losing to the mystic. The atheist was a stranger at the door; the mystic is a forgery of the family portrait. See Materialism, Pantheism, Conscious Realism, and the Afterword.
 
@@ -548,6 +548,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Immutability.** God's unchangeableness. He does not change because change requires a cause, and nothing causes God. The chain holds because the God behind it does not change. See Chapter 2.
+
+<!-- ED2:START -->
+
+**Impeccability.** From the Latin for sin: not able to sin. It says more than that a person never did sin. The elect angels are impeccable because God made them that way, and Christ is impeccable because of who He is, one Person, fully God and fully man. His temptations were real, and there was nothing in Him for them to take hold of. See Posse peccare, Hypostatic union, Chapter 12, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Imputation.** The actual transfer of a legal and covenantal status from one party to another by sovereign decree. Hebrew *chashav,* Greek *logizomai.* Reckoned, not infused. Distinguished from Roman Catholic infused righteousness: the framework affirms the legal reckoning and rejects the metaphysical infusion. See Chapter 15 and Appendix A1.
 

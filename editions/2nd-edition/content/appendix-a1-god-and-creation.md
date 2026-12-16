@@ -199,6 +199,60 @@ What the framework releases is the borrowed Greek vocabulary that produced the r
 
 **For further study:** Matt. 4:2; Matt. 8:24-27; Mark 15:37; Luke 1:35; Luke 2:40; Luke 2:52; Luke 24:39; John 1:1-3; John 1:14; John 4:6; John 8:58; John 11:35; John 19:28; John 20:27-28; Acts 20:28; Rom. 1:3-4; Rom. 9:5; 1 Cor. 8:6; 2 Cor. 5:21; Gal. 4:4; Phil. 2:6-11; Col. 1:15-20; Col. 2:9; 1 Tim. 2:5; 1 Tim. 3:16; Heb. 1:3; Heb. 2:14-17; Heb. 4:15; Heb. 5:7-9; 1 John 4:2-3.
 
+<!-- ED2:START "On Whether Christ Could Have Sinned" section, added in the Second Edition, December 2026 -->
+
+## On Whether Christ Could Have Sinned
+
+*This section is new in the upcoming Second Edition.*
+
+Could Jesus have sinned? The old word for the answer is *impeccability*. It comes from the Latin for sin, and it means that He was not able to sin. That's a stronger claim than saying He never did. Every Christian says that Jesus didn't sin. Impeccability says that He couldn't have. Some good men deny it. They think that if He couldn't, then His temptations weren't real. I held to it on my old forum, and I still do.
+
+My reason is the same one I gave about Adam in Chapter 11. In 2008 I wrote, *"The ability to sin means one WILL sin."* If a man is able to sin, then something in him already leans that way. Something in Adam did. Nothing in Christ did. He said, *"the prince of this world cometh, and hath nothing in me"* (John 14:30). The devil came looking for something to take hold of, and there wasn't anything there. God creates the rest of us with a sin nature. But the angel told Mary that what would be born of her was *"that holy thing"* (Luke 1:35).
+
+The last section gives me a second reason. He is one Person. There was never a human Jesus off by himself who might have gone wrong while the Son of God looked on. If Jesus had sinned, God would have sinned. The elect angels can't sin either, because God made them that way (Chapter 12). Christ can't sin because of who He is.
+
+There is a third. He came to keep a covenant that was settled before the world began (Chapter 7). If He could have failed, then for thirty-three years the salvation of His people was a maybe. God doesn't deal in maybes. *"My counsel shall stand"* (Isaiah 46:10).
+
+Then was the temptation real? Hebrews says that He *"was in all points tempted like as we are, yet without sin"* (4:15). He had gone forty days without food when the devil told Him to turn the stones into bread (Matthew 4:2-3), and that hunger was as real as any you've ever had. What He didn't have was the other thing that works on us. James says that a man is tempted when he is *"drawn away of his own lust"* (James 1:14), and there was none in Him. Put gold in a furnace, and the fire is just as hot for the gold as it is for anything else. It doesn't burn, because it's gold, and the fire shows what it was all along.
+
+I think it was harder on Him than it is on me. I usually give in long before a temptation has done its worst. He never gave in, so He felt the whole weight of it. *"He himself hath suffered being tempted"* (Hebrews 2:18).
+
+James also says that *"God cannot be tempted with evil"* (James 1:13). As God, He can't be. As man, He was. It's the same two layers. The devil didn't understand whom he was talking to. I once wrote that he must have believed Christ could sin, and I added, *"What a blind fool."*
+
+This matters to me on the days when I've done badly. My righteousness is His obedience (Chapter 15), and His obedience was never once in danger. And a day is coming when I won't be able to sin, either (Chapter 28).
+
+**For further study:** Isa. 42:1-4; Isa. 53:9; Matt. 4:1-11; Matt. 7:17-18; Luke 1:35; John 5:19; John 8:29; John 8:46; John 14:30; 2 Cor. 5:21; Heb. 2:17-18; Heb. 4:15-16; Heb. 7:26; James 1:13-14; 1 Pet. 1:19; 1 Pet. 2:22; 1 John 3:5.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On the Day He Did Not Know" section, added in the Second Edition, December 2026 -->
+
+## On the Day He Did Not Know
+
+*This section is new in the upcoming Second Edition.*
+
+*"But of that day and that hour knoweth no man, no, not the angels which are in heaven, neither the Son, but the Father"* (Mark 13:32).
+
+People who deny that Jesus is God love this verse. God knows everything, they say, and Jesus didn't, so He isn't God.
+
+He didn't know it as man. When He took a human body He took a human mind along with it, and a human mind has to learn things. He *"increased in wisdom"* (Luke 2:52). He asked where they had laid Lazarus (John 11:34). Not knowing the day was one more of the constraints that He took on, like hunger and sleep (Chapter 6).
+
+As God He knew it, and He never stopped knowing it. One day He was asleep in a boat in the middle of a storm (Matthew 8:24), and the psalm says that *"he that keepeth Israel shall neither slumber nor sleep"* (Psalm 121:4). Both of those were true in that boat. The man was worn out, and He was holding up the sea that He was sleeping on. If He could sleep as man and keep watch as God, then He could be without that day as man and know it as God.
+
+I want to be careful here. There is a teaching called *kenosis*, from the Greek word behind *"made himself of no reputation"* in Philippians 2:7. It says that when the Son became man, He laid some of His divinity aside, and that knowing all things was part of what He laid down. I reject that (Chapter 6). As I wrote in 2008, *"God can't stop being God."* If the Son had put down His knowledge for thirty-three years, who was *"upholding all things by the word of his power"* (Hebrews 1:3)? He gave up nothing. He took something on. He added a human mind to everything that He already was, and it was the human mind that didn't have the day.
+
+The Author knows the last page, because He wrote it, and He never forgot a word of it. But when He stepped into the story, He lived it as a man, and as a man He knew what His Father gave Him to know. *"As my Father hath taught me, I speak these things"* (John 8:28). In His human mind He was given a great deal, and He wasn't given that day.
+
+I didn't come up with this. In the fourth century the Arians used this verse to prove that the Son was a creature, and Athanasius answered them that "as man He is ignorant of it, for ignorance is proper to man."[^a1-athanasius] Matthew's account says *"my Father only"* (Matthew 24:36). If *only* shuts out the Son as God, it shuts out the Holy Spirit too, and Paul says that *"the Spirit searcheth all things, yea, the deep things of God"* (1 Corinthians 2:10).
+
+He knows it now as man, too. As God He never had to learn it. The constraints came off when He rose (Chapter 6). Peter told the risen Christ, *"Lord, thou knowest all things"* (John 21:17). When the disciples asked Him about the time again, He didn't tell them that He didn't know. He told them, *"It is not for you to know the times or the seasons, which the Father hath put in his own power"* (Acts 1:7). That doesn't shut the Son out, because He had already told them, *"All things that the Father hath are mine"* (John 16:15). And in Revelation the Lamb takes the sealed book out of the hand of Him that sits on the throne, and He is worthy to open it (Revelation 5:7-9).
+
+Every so often a man announces that he has figured out the day. He's claiming to know more than Jesus did when He preached that sermon. Most of us have a smaller trouble. There's something that God hasn't told us, and we'd like to know how long, or why. Jesus lived with that too. He trusted His Father with the day, and He went on and did the next thing.
+
+**For further study:** Ps. 121:3-4; Dan. 12:8-9; Matt. 8:23-27; Matt. 11:27; Matt. 24:36-44; Mark 5:30-32; Mark 13:32-37; Luke 2:40; Luke 2:46-52; John 8:28; John 11:34; John 16:15; John 16:30; John 21:17; Acts 1:6-7; 1 Cor. 2:10-11; Phil. 2:6-8; Col. 2:3; Col. 2:9; Heb. 1:3; Heb. 5:8; Rev. 1:1; Rev. 5:1-9.
+
+<!-- ED2:END -->
+
 ## On the Substitutionary Work of Christ -- Made Sin and Imputation
 
 I have lived inside the made-sin controversy. I have been called a heretic for affirming what John Gill affirmed about 2 Corinthians 5:21. I have watched brothers split over how strongly the imputation can be stated without crossing into ontological confusion. I have written articles on it and watched the same accusations roll back. *And after all of it, I still hold the position I have always held.* The imputation is real. The bearing was real. The substitution went all the way to the body. And the man who reads the verse softly to protect Christ from the scandal of the cross has, in my opinion, missed the depth of what Paul actually said.
@@ -670,3 +724,5 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-flatearth]: Eratosthenes compared the noon shadows at Syene and Alexandria around 240 BC; his own account is lost, and the method survives in a later summary by Cleomedes. Aquinas, *Summa Theologiae* I, q. 1, a. 1, reply to objection 2: the astronomer and the physicist "both may prove the same conclusion: that the earth, for instance, is round." The modern movement traces to Samuel Birley Rowbotham, who wrote as "Parallax" and published *Zetetic Astronomy* as a pamphlet in 1849 and as a full book in 1865. *New in the upcoming Second Edition.*
 
 [^a1-anselm]: Anselm, *Cur Deus Homo*, trans. James Gardiner Vose (1854-1855): the devil's claim, I.7; mercy alone, I.12; honor and justice, I.13; necessity, II.18. *New in the upcoming Second Edition.*
+
+[^a1-athanasius]: Athanasius, *Against the Arians*, Discourse III.43 (*Nicene and Post-Nicene Fathers*, series 2, vol. 4). *New in the upcoming Second Edition.*

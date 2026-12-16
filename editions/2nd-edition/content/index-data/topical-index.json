@@ -1877,6 +1877,11 @@
    {
     "phrase": "The Cappadocian fight against Arius is honored.",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "In the fourth century the Arians used this verse",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -6662,6 +6667,11 @@
    {
     "phrase": "He experienced the rendering from the inside. Gravity applied",
     "section": "Appendix G"
+   },
+   {
+    "phrase": "If He could sleep as man and keep watch as God",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -13788,6 +13798,16 @@
    {
     "phrase": "On the deity of the coming Messiah",
     "section": "Appendix F"
+   },
+   {
+    "phrase": "People who deny that Jesus is God love this verse",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "God knows everything, so Jesus isn't God",
+    "section": "Chapter 6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -24245,6 +24265,11 @@
    {
     "phrase": "He experienced the rendering from the inside. Gravity applied. Hunger applied. Pain applied. Death applied.",
     "section": "Appendix G"
+   },
+   {
+    "phrase": "There was never a human Jesus off by himself",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "two natures in one person",
@@ -25981,6 +26006,11 @@
    {
     "phrase": "God knows how to create beings that don't sin. He created the elect angels that way",
     "section": "Chapter 12"
+   },
+   {
+    "phrase": "The elect angels can't sin either, because God made them that way",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -26396,6 +26426,11 @@
    {
     "phrase": "The One who made time had a birthday",
     "section": "Chapter 2",
+    "edition": 2
+   },
+   {
+    "phrase": "When He took a human body He took a human mind along with it",
+    "section": "Appendix A1",
     "edition": 2
    }
   ],
@@ -29268,6 +29303,16 @@
    {
     "phrase": "The emptying was of reputation and privilege, not of nature.",
     "section": "Chapter 6"
+   },
+   {
+    "phrase": "He gave up nothing. He took something on",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "He gave up none of His divinity when He came",
+    "section": "Chapter 6",
+    "edition": 2
    }
   ],
   "sub": "emptying of reputation, not of nature",
@@ -35788,6 +35833,11 @@
    {
     "phrase": "written by an Author who sees every frame of the story at once",
     "section": "Epilogue"
+   },
+   {
+    "phrase": "As God He knew it, and He never stopped knowing it",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -41446,6 +41496,11 @@
    {
     "phrase": "the concept of the *posse peccare* -- the ability to sin",
     "section": "Chapter 11"
+   },
+   {
+    "phrase": "If a man is able to sin, then something in him already leans that way",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -61355,6 +61410,92 @@
   "see_also": [
    "Polygamy",
    "David"
+  ]
+ },
+ {
+  "term": "Impeccability of Christ",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "it means that He was not able to sin",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "If Jesus had sinned, God would have sinned",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "His obedience was never once in danger",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Posse peccare",
+   "Impeccability of elect angels",
+   "Hypostatic union"
+  ]
+ },
+ {
+  "term": "Temptation of Christ",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Then was the temptation real?",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "He never gave in, so He felt the whole weight of it",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Impeccability of Christ"
+  ]
+ },
+ {
+  "term": "Mark 13:32 (neither the Son)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He didn't know it as man",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "He knows it now as man, too",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "As God He knew the day the whole time",
+    "section": "Chapter 6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Kenosis",
+   "Christ, two natures of",
+   "Omniscience, divine"
+  ]
+ },
+ {
+  "term": "Athanasius",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Athanasius answered them that",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Arianism",
+   "Deity of Christ"
   ]
  }
 ]
