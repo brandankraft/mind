@@ -516,7 +516,7 @@ I can show the outline in Plato, and I can show it in Origen. I won't claim that
 
 **Damage:** Men do arithmetic with the cross. If every sin is infinite, then Christ had to suffer an infinite amount in a few hours, and somebody has to explain how the sum comes out. Scripture never works that sum. The rule also tells God how heavy a sin has to be.
 
-**Framework correction:** The King James calls sin infinite in one place, and the speaker is Eliphaz, accusing Job (Job 22:5). God told Eliphaz that he had not spoken *"the thing that is right"* (Job 42:7). When God weighs sin, He measures it. The guilty man was beaten *"according to his fault, by a certain number"* (Deuteronomy 25:2). One servant gets many stripes, and another gets few (Luke 12:47-48). Jesus told Pilate that another man had *"the greater sin"* (John 19:11). God is free to make a sin weigh whatever He pleases, but I can't find where He said infinite. How long the condemnation lasts is a different question, and Chapter 28 takes it up. None of this makes sin light. *"The wages of sin is death"* (Romans 6:23), and it took the blood of Christ to cover the least of mine. *When the floor swaps, God holds the scale, and He says what sin weighs.*
+**Framework correction:** The King James calls sin infinite in one place, and the speaker is Eliphaz, accusing Job (Job 22:5). God told Eliphaz that he had not spoken *"the thing that is right"* (Job 42:7). When God weighs sin, He measures it. The guilty man was beaten *"according to his fault, by a certain number"* (Deuteronomy 25:2). One servant gets many stripes, and another gets few (Luke 12:47-48). Jesus told Pilate that another man had *"the greater sin"* (John 19:11). God is free to make a sin weigh whatever He pleases, but I can't find where He said infinite. A book credited to Samuel Richardson, a Particular Baptist, saw this in 1658. It says that to call sin infinite is *"to attribute too much to sin, and too little to God."*[^n-richardson] How long the condemnation lasts is a different question, and Chapter 28 takes it up. None of this makes sin light. *"The wages of sin is death"* (Romans 6:23), and it took the blood of Christ to cover the least of mine. *When the floor swaps, God holds the scale, and He says what sin weighs.*
 
 <!-- ED2:END -->
 
@@ -635,5 +635,7 @@ This framework is not *the* recovery of something lost for sixteen hundred years
 [^n-origen]: Origen, *De Principiis* II.9.6 (Ante-Nicene Fathers, vol. 4).
 
 [^n-offense]: Aristotle, *Nicomachean Ethics* V.5, trans. W. D. Ross. Aquinas, *Summa Theologiae* III, q. 1, a. 2, reply to objection 2.
+
+[^n-richardson]: Samuel Richardson, *A Discourse of the Torments of Hell* (London, 1658), quoted from the Boston reprint of 1833, 83. He went on from there to universalism, and I answer him in Appendix A3.
 
 [^n-sacrament2]: On *sacrament*, see the fuller note at its first use earlier in this appendix -- it always means rendering, never causation.

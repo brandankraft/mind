@@ -113,6 +113,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Baptizo.** Greek word translated "baptize." Its meaning is debated across traditions. In the framework, the mode of water baptism is a matter of conscience because the water is not the covenantal sign. The Spirit is. See Chapter 22.
 
+<!-- ED2:START -->
+
+**Barth, Karl.** Twentieth-century Swiss theologian who put Jesus Christ at the center of election and wrote that the only truly rejected man is God's own Son. He stopped short of teaching that everyone is saved. The framework agrees that grace has no conditions and parts with him where he takes election off of individual people. See Universalism, Election, Two seeds, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Beatific vision.** The classical hope of seeing God face to face in the final state. The framework affirms it and renders it concrete rather than abstract: *"now we see through a glass, darkly; but then face to face"* (1 Corinthians 13:12). It is the glass coming down permanently -- full sight and full exposure at once -- and for the elect, clothed in Christ, the unveiling is glory rather than shame. Not a disembodied soul contemplating an idea of God, but the covenant people seeing the Author at full resolution. See Glass, the, Higher resolution rendering, Re-rendering, and Chapters 28 and 29.
 
 **Bell's Theorem.** The 1964 proof by physicist John Stewart Bell that no theory can be simultaneously local (no faster-than-light influence), realist (particles carry definite properties independent of measurement), and measurement-independent (the experimenter's choice uncorrelated with the system). Bell-test experiments (Clauser, Aspect, and the loophole-free tests honored with the 2022 Nobel Prize) violate the inequality, ruling out local realism. The framework reads this as the death of materialism's home assumption, not its own: realism it never held, locality it dissolves through the no-gap (entangled particles are one thought rendered in two places), and measurement independence it denies because every "choice" is authored. The result is consonance with operational idealism, not proof of it. See Local realism, Entanglement, Observer effect, and Appendix H.
@@ -905,6 +911,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Revealed will.** A term used two ways, and the framework accepts only one. In its sound sense it names the preceptive will -- God's commands, revealed in Scripture, telling creatures their duty. In the "two wills" theory it names something else: God's supposed desire that all men be saved, set against the decretive will that saves only the elect. The framework rejects that second sense outright; it makes God a frustrated lover at war with Himself. God has one will, expressed at two levels (decree and precept), never two wills pulling in different directions. See Preceptive will / Will of precept, Decretive will / Will of decree, Permission / Permissive will, and Appendix A3 (On the Two Wills of God).
 
+<!-- ED2:START -->
+
+**Richardson, Samuel.** Particular Baptist who signed the First London Confession in 1644 and wrote *Justification by Christ Alone* (1647). *A Discourse of the Torments of Hell* (1658), long credited to him, denies that sin is infinite and argues that all men are in Christ because all men are in God. The framework agrees with the first and rejects the second. See Universalism, Infinite offense, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Root access.** The framework's term for the Spirit's exclusive ability to operate at the firmware level. No argument, no preacher, no therapist has root access. Only the Spirit can flash the firmware. See Chapter 16.
 
 **Sabellianism.** The third-century teaching that Father, Son, and Spirit are not distinct Persons but successive modes of one Person. Rejected. See Modalism, Trinity, and Appendix A1.
@@ -1115,7 +1127,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Universal atonement.** The doctrine (rejected) that Christ died for all people. An atonement that saves only some of its intended targets is a failure. See Chapters 12 and 15.
 
-**Universalism.** The belief that all people are finally saved. The framework rejects it as the denial of the two seeds. The elect were authored for mercy and the reprobate are *"the vessels of wrath fitted to destruction"* (Romans 9:22); the reprobate do not cease to exist and are not reconciled, but remain under shame and contempt in the presence they refused. Universalism is grace with no object -- a salvation that saves everyone saves no one in particular, and erases the very election that makes grace grace. See Two seeds, Reprobation / the reprobate, Vessels of wrath and vessels of mercy, Limited atonement, and Chapter 28.
+**Universalism.** The belief that all people are finally saved. The framework rejects it as the denial of the two seeds. The elect were authored for mercy and the reprobate are *"the vessels of wrath fitted to destruction"* (Romans 9:22); the reprobate do not cease to exist and are not reconciled, but remain under shame and contempt in the presence they refused. Universalism is grace with no object -- a salvation that saves everyone saves no one in particular, and erases the very election that makes grace grace. See Two seeds, Reprobation / the reprobate, Vessels of wrath and vessels of mercy, Limited atonement, Chapter 28, and Appendix A3.
 
 <!-- ED2:START -->
 

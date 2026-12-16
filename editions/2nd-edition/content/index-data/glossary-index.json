@@ -5035,6 +5035,11 @@
    {
     "phrase": null,
     "section": "Chapter 28"
+   },
+   {
+    "phrase": "Three statements can't all be true",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ]
  },
@@ -5361,6 +5366,28 @@
    {
     "phrase": "even the smallest sin against Him is infinite",
     "section": "Appendix N",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Barth, Karl",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Karl Barth is the greatest name near this error",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Richardson, Samuel",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "And long before them there was Samuel Richardson",
+    "section": "Appendix A3",
     "edition": 2
    }
   ]

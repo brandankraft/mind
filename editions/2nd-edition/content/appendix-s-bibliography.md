@@ -96,6 +96,22 @@ Augustine. *Confessions* (VII.12.18) and *Enchiridion* (11-14). Augustine, a Neo
 
 Aulen, Gustaf. *Christus Victor.* Translated by A. G. Hebert. London: SPCK, 1931. The classic study of the ransom ("Christus Victor") theory of the atonement and its patristic dominance; referenced in Chapter 13.
 
+<!-- ED2:START -->
+
+Barth, Karl. *Church Dogmatics* II/2, *The Doctrine of God.* Edited by G. W. Bromiley and T. F. Torrance. Edinburgh: T&T Clark. His doctrine of election, quoted through Olson and Koonz in Appendix A3, On Universalism. *New in the upcoming Second Edition.*
+
+Dorgan, Howard. *In the Hands of a Happy God: The "No-Hellers" of Central Appalachia.* Knoxville: University of Tennessee Press, 1997. A history of the Primitive Baptist Universalists. Cited in Appendix A3, On Universalism. *New in the upcoming Second Edition.*
+
+Koonz, Mark. "The Old Question of Barth's Universalism: An Examination with Reference to Tom Greggs and T. F. Torrance." *Theology in Scotland.* https://ojs.st-andrews.ac.uk/index.php/TIS/article/download/780/658. Cited in Appendix A3, On Universalism. *New in the upcoming Second Edition.*
+
+Olson, Roger E. "Was Karl Barth a Universalist? A New Look at an Old Question." Patheos. https://www.patheos.com/blogs/rogereolson/?p=1718. Cited in Appendix A3, On Universalism. *New in the upcoming Second Edition.*
+
+Richardson, Samuel. *A Discourse of the Torments of Hell.* London, 1658. Reprinted in *The Doctrine of Eternal Hell Torments Overthrown* (Boston, 1833). Answered in Appendix A3, On Universalism, and quoted in Appendix N, Costume 30. *New in the upcoming Second Edition.*
+
+Richardson, Samuel. *Justification by Christ Alone.* London, 1647. A modern edition is published by Sovereign Redeemer Books. Named in Appendix A3, On Universalism. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Beebe, Gilbert. Editorials in *Signs of the Times.* Old School (Primitive) Baptist periodical, founded New Vernon, New York, 1832; Beebe edited it until his death in 1881. His editorials are collected in *A Compilation of Editorial Articles Copied from the "Signs of the Times,"* 7 vols. (Salisbury, MD: Welsh Tract Publications). His reading of the "angels that sinned" (2 Peter 2:4, Jude 6) as false preachers is engaged in Appendix A2.
 
 Berkhof, Louis. *Systematic Theology.* Grand Rapids: Wm. B. Eerdmans, 1938. The standard infralapsarian Reformed systematic; charted against the framework in Appendix I.

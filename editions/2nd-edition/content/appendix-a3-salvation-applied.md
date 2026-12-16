@@ -219,6 +219,46 @@ God decreed the salvation of the elect. He decreed the reprobation of the rest. 
 
 **For further study:** Deut. 29:4; Ps. 115:3; Ps. 135:6; Prov. 16:9; Prov. 19:21; Prov. 21:1; Isa. 46:10; Isa. 55:11; Lam. 3:37-38; Amos 3:6; Rom. 9:11-13; Rom. 9:19-21; Eph. 1:5; Eph. 1:9; Eph. 1:11.
 
+<!-- ED2:START "On Universalism" section, added in the Second Edition, December 2026 -->
+
+## On Universalism
+
+*This section is new in the upcoming Second Edition.*
+
+*"For the children being not yet born, neither having done any good or evil, that the purpose of God according to election might stand, not of works, but of him that calleth"* (Romans 9:11).
+
+Three statements can't all be true. Christ died for every man. Everyone for whom Christ died is saved. Some men are lost. The Arminian gives up the second one, and the blood of Christ fails most of the people for whom it was shed. The universalist gives up the third. I give up the first, because Scripture does.
+
+The universalist I have in mind gets one thing right. He rests in the substitution of Christ alone. He believes that the cross saved somebody, and he doesn't ask a man to finish it with a decision. But he has to explain Jesus away when Jesus speaks about judgment.
+
+This error grew up in our own house. There are Primitive Baptist churches in eastern Kentucky, where I live, that teach it.[^a3-pbu] And long before them there was Samuel Richardson. He signed the First London Confession in 1644, and three years later he published *Justification by Christ Alone*. I called it a wonderful book in 2005. Then, in 1658, came *A Discourse of the Torments of Hell*, which has long been credited to him.[^a3-richardson]
+
+He was right about a good deal. He said that God decreed the fall. He said that sin can't be infinite, and I agree with him (Appendix N, Costume 30). Then he quoted Paul, *"in him we live, and move, and have our being"* (Acts 17:28), and drew this from it: *"If all men are in God, all men are in Christ."* He had called a witness just before that, and the witness was Plato.
+
+I have to answer him carefully, because my own sentence says that everything that exists is a thought in the mind of God. Every man is in God in that way. So was Judas. But to be thought by God is only to exist. To be in Christ is to be held by His covenant. Paul said that all men live and move in God, and he also said, *"if any man have not the Spirit of Christ, he is none of his"* (Romans 8:9). God told Israel, *"You only have I known of all the families of the earth"* (Amos 3:2), and He had made every family there was. The covenants of love hold the whole story together, because the story is about Christ and His bride. That doesn't put everybody in the story into the marriage.
+
+Karl Barth is the greatest name near this error. He put Jesus Christ at the center of election, and he wrote that the only truly rejected man is God's own Son. If that's so, then nobody else is rejected. Barth saw where that led, and he wouldn't say it. He said we can't claim that all must be saved, and we can't claim that they won't be. But he also refused to let the elect be a *"closed number."*[^a3-barth] Jesus closed it. *"I pray not for the world, but for them which thou hast given me"* (John 17:9).
+
+Grace has no conditions. That tells us why God saves a man. It doesn't tell us which man. Paul answers both questions at once. Jacob and Esau weren't born yet, and neither one had done anything good or evil, so there were no conditions to meet. And God said, *"Jacob have I loved, but Esau have I hated"* (Romans 9:13). The passage that takes away every condition is the same one that makes the distinction.
+
+Barth took election off of individual people and put it on Christ alone. I believe that we were chosen in Christ too, but Paul says that God chose *us* in Him (Ephesians 1:4). A covenant has names in it. If a husband says that he loves every woman the way he loves his wife, he hasn't made his love any bigger. He has told his wife that it was never about her.
+
+The Calvinist helped to make the universalist. He usually teaches that all men were one fallen mass, and that God picked some and passed by the rest. So the universalist asks why a loving God would pass by anybody, when they were all the same and grace has no conditions. It's a fair question. He also sees that the Calvinist reads *"all men"* in Romans 5:18 as everybody in the first half of the verse and as the elect in the second half. I agree with him that the words have to mean the same people both times. They mean the elect both times (Chapter 11). When Paul says that in Christ *all* shall be made alive, he tells us in the next verse who they are: *"they that are Christ's at his coming"* (1 Corinthians 15:23). There was never one mass. There were always two seeds (Chapter 12). God didn't walk past people who might have been His. Christ will say to them, *"I never knew you"* (Matthew 7:23).
+
+The other verses have answers too. Christ said that He would *"draw all men"* to Himself just after some Greeks had asked to see Him (John 12:20, 32). He meant the Gentiles along with the Jews. John says that Christ is the propitiation for *"the whole world"* (1 John 2:2), and he tells us in his Gospel whom he has in mind: *"the children of God that were scattered abroad"* (John 11:52). Paul says that Christ reconciles *"all things"* (Colossians 1:20), and in the same letter he says that *"the wrath of God cometh on the children of disobedience"* (Colossians 3:6).
+
+Their best verse is Philippians 2:10, where every knee bows and every tongue confesses. Paul is quoting Isaiah 45:23, and Isaiah has another verse after it: *"even to him shall men come; and all that are incensed against him shall be ashamed"* (Isaiah 45:24). Every knee bows, and some of them bow in shame. Daniel says how long the shame lasts (Daniel 12:2).
+
+Then there is Judas. Jesus said, *"it had been good for that man if he had not been born"* (Matthew 26:24). If Judas is in glory at the end, no matter how long it takes him to get there, then that sentence isn't true. And when Jesus spoke of *"everlasting punishment"* and *"life eternal"* (Matthew 25:46), He used the same Greek word for both.
+
+A man can rest in Christ and still be wrong about how many Christ saves. If he's resting in Him, he is my brother (Chapter 30). But what he teaches is dangerous, because it tells a man who has never trusted Christ that he's already safe. The gospel doesn't comfort a man for being human. It gives him Christ.
+
+I understand why people want it to be true. Most of us have buried somebody, or love somebody, who never said a word about Christ. I can't tell you that everyone is saved. I can tell you that Christ loses none of His own, and that He saves through more cracks than we can see. *"Shall not the Judge of all the earth do right?"* (Genesis 18:25).
+
+**For further study:** Gen. 18:25; Isa. 45:22-25; Dan. 12:2; Amos 3:2; Matt. 7:21-23; Matt. 25:31-46; Matt. 26:24; Luke 16:19-31; John 6:37-39; John 10:14-16; John 10:26-28; John 11:51-52; John 12:20-32; John 17:9; Acts 17:24-31; Rom. 5:18; Rom. 8:9; Rom. 9:10-23; 1 Cor. 15:22-23; Eph. 1:4; Phil. 2:10-11; Col. 1:20-22; Col. 3:6; 2 Thess. 1:6-10; 1 John 2:2.
+
+<!-- ED2:END -->
+
 ## On Permission and the Dog in the Street
 
 Chapter 5 addresses the language of "permission" in the decrees. This section extends the argument with a simple illustration that makes the absurdity of permission language impossible to dismiss.
@@ -252,3 +292,9 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-fortner1]: Don Fortner, *The Attributes of God* (Danville, KY: Grace Baptist Church of Danville).
 
 [^a3-fortner2]: Don Fortner, *Discovering Christ Day by Day* (Danville, KY: Grace Baptist Church of Danville).
+
+[^a3-pbu]: On the Primitive Baptist Universalists of central Appalachia, see Howard Dorgan, *In the Hands of a Happy God: The "No-Hellers" of Central Appalachia* (Knoxville: University of Tennessee Press, 1997). *New in the upcoming Second Edition.*
+
+[^a3-richardson]: Samuel Richardson, *A Discourse of the Torments of Hell* (London, 1658). The 1660 printing names "S. Richardson." Quoted from the reprint in *The Doctrine of Eternal Hell Torments Overthrown* (Boston, 1833), 90; on sin not being infinite, see 83. The book is old enough, and the name common enough, that its authorship has been questioned. *New in the upcoming Second Edition.*
+
+[^a3-barth]: Karl Barth, *Church Dogmatics* II/2, ed. G. W. Bromiley and T. F. Torrance (Edinburgh: T&T Clark): the only truly rejected man, 319; that all must or cannot be saved, 417-418; the closed number, 422. Quoted through Roger E. Olson, "Was Karl Barth a Universalist? A New Look at an Old Question," and Mark Koonz, "The Old Question of Barth's Universalism." *New in the upcoming Second Edition.*

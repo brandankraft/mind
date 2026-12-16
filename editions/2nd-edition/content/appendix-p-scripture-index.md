@@ -65,6 +65,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 17:14 - Ch. 22
 - Genesis 18:8 - App. A2
 - Genesis 18:20 - Ch. 14
+- Genesis 18:25 - App. A3 (Ed. 2)
 - Genesis 22:1 - Ch. 13 (Ed. 2)
 - Genesis 22:14 - App. A1
 - Genesis 24:58 - App. A7 (Ed. 2)
@@ -348,6 +349,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 44:6 - Ch. 6 (Ed. 2)
 - Isaiah 45:7 - Ch. 1, Ch. 5, Ch. 7, Ch. 11, Ch. 12, Ch. 13, App. A3, App. A9, App. D, App. I, App. J, App. M, App. N, App. O
 - Isaiah 45:9 - App. A7 (Ed. 2)
+- Isaiah 45:23 - App. A3 (Ed. 2)
+- Isaiah 45:24 - App. A3 (Ed. 2)
 - Isaiah 46:10 - Ch. 1, Ch. 5, Ch. 19 (Ed. 2), App. A11
 - Isaiah 47:3 - App. A6
 - Isaiah 49:15-16 - Ch. 6 (Ed. 2), App. A9
@@ -402,7 +405,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Daniel 4:35 - App. A3
 - Daniel 7:22 - App. I
-- Daniel 12:2 - Ch. 28, App. A1, App. A6, App. I
+- Daniel 12:2 - Ch. 28, App. A1, App. A3 (Ed. 2), App. A6, App. I
 
 **Hosea**
 
@@ -412,6 +415,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Amos**
 
+- Amos 3:2 - App. A3 (Ed. 2)
 - Amos 3:6 - Ch. 5, Ch. 13, App. N
 
 **Jonah**
@@ -474,7 +478,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 7:16-18 - Ch. 11
 - Matthew 7:18 - Ch. 13
 - Matthew 7:20 - Ch. 30, App. A10
-- Matthew 7:23 - App. L, App. O
+- Matthew 7:23 - App. A3 (Ed. 2), App. L, App. O
 - Matthew 9:12 - App. A7
 - Matthew 10:15 - App. A6
 - Matthew 10:23 - App. A8 (Ed. 2)
@@ -524,8 +528,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 25:34 - App. A2
 - Matthew 25:35 - App. A8 (Ed. 2)
 - Matthew 25:41 - Ch. 13, App. A2
-- Matthew 25:46 - App. A6
-- Matthew 26:24 - App. A9
+- Matthew 25:46 - App. A3 (Ed. 2), App. A6
+- Matthew 26:24 - App. A3 (Ed. 2), App. A9
 - Matthew 26:26 - App. A5 (Ed. 2)
 - Matthew 26:29 - Ch. 27, App. A6 (Ed. 2)
 - Matthew 26:39 - App. A1 (Ed. 2)
@@ -571,6 +575,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 14:15-24 - App. A7
 - Luke 15:20 - App. A1
 - Luke 16:22-23 - App. A3
+- Luke 16:26 - Ch. 28 (Ed. 2)
 - Luke 17:21 - Ch. 27
 - Luke 18:9-14 - App. A7
 - Luke 18:10-14 - Ch. 14
@@ -651,6 +656,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 11:33 - App. E
 - John 11:35 - Ch. 24, App. A1 (Ed. 2), App. A6, App. E
 - John 11:42 - Ch. 30 (Ed. 2)
+- John 11:52 - App. A3 (Ed. 2)
+- John 12:20 - App. A3 (Ed. 2)
 - John 12:31 - App. A2
 - John 13:4-5 - Ch. 24
 - John 13:35 - Ch. 30
@@ -665,7 +672,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 17:5 - Ch. 6 (Ed. 2)
 - John 17:6 - Ch. 25
 - John 17:6-24 - Ch. 25
-- John 17:9 - Ch. 25
+- John 17:9 - Ch. 25, App. A3 (Ed. 2)
 - John 17:17 - Ch. 6 (Ed. 2), App. A12
 - John 17:21 - Ch. 6 (Ed. 2), Ch. 30 (Ed. 2)
 - John 17:23 - Ch. 6 (Ed. 2)
@@ -723,7 +730,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:24 - App. A5 (Ed. 2)
 - Acts 17:25 - Ch. 6 (Ed. 2)
 - Acts 17:26 - App. A8 (Ed. 2)
-- Acts 17:28 - Ch. 1, Ch. 3, App. G (Ed. 2), App. I, App. J, App. M, App. N
+- Acts 17:28 - Ch. 1, Ch. 3, App. A3 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N
 - Acts 18:24-26 - App. A7 (Ed. 2)
 - Acts 18:26 - Ch. 24
 - Acts 20:7 - App. A5 (Ed. 2)
@@ -760,7 +767,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 5:12 - Ch. 7, Ch. 11
 - Romans 5:14 - Ch. 11
 - Romans 5:17-19 - Ch. 11
-- Romans 5:18 - Ch. 11
+- Romans 5:18 - Ch. 11, App. A3 (Ed. 2)
 - Romans 5:19 - Ch. 15, App. A1
 - Romans 5:20 - Ch. 11, Ch. 20, App. A1
 - Romans 6:7 - Ch. 20
@@ -775,6 +782,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:3 - Ch. 21
 - Romans 8:3-4 - Ch. 20
 - Romans 8:7-8 - Ch. 25
+- Romans 8:9 - App. A3 (Ed. 2)
 - Romans 8:15 - Ch. 15, App. A1
 - Romans 8:16 - Ch. 2, App. A1, App. A11, App. A3, App. E
 - Romans 8:18 - App. A9
@@ -798,9 +806,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:38-39 - Ch. 20, App. A3
 - Romans 9:6 - App. A8 (Ed. 2)
 - Romans 9:10-13 - App. A8 (Ed. 2)
+- Romans 9:11 - App. A3 (Ed. 2)
 - Romans 9:11-16 - Ch. 25
 - Romans 9:11-23 - App. N
-- Romans 9:13 - App. A11, App. N
+- Romans 9:13 - App. A11, App. A3 (Ed. 2), App. N
 - Romans 9:15 - App. A1 (Ed. 2), App. A10
 - Romans 9:16 - App. E
 - Romans 9:17 - App. A9
@@ -922,6 +931,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 15:18 - App. N (Ed. 2)
 - 1 Corinthians 15:19 - App. A6
 - 1 Corinthians 15:22 - Ch. 11
+- 1 Corinthians 15:23 - App. A3 (Ed. 2)
 - 1 Corinthians 15:26 - App. A6
 - 1 Corinthians 15:42-44 - Ch. 29
 - 1 Corinthians 15:46-47 - App. N (Ed. 2)
@@ -1029,7 +1039,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:5-7 - Ch. 6
 - Philippians 2:7 - Ch. 6
 - Philippians 2:9 - App. A1
-- Philippians 2:10 - App. A1
+- Philippians 2:10 - App. A1, App. A3 (Ed. 2)
 - Philippians 2:10-11 - Ch. 28
 - Philippians 2:12 - Ch. 18
 - Philippians 2:13 - Ch. 2, Ch. 16, Ch. 18, Ch. 21, Ch. 25, App. E, Epilogue
@@ -1048,6 +1058,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 1:16 - App. A12, App. A8
 - Colossians 1:16-17 - Ch. 1, App. H
 - Colossians 1:17 - Ch. 1, Ch. 3, Ch. 5, App. A1, App. I, App. J, App. M, App. N
+- Colossians 1:20 - App. A3 (Ed. 2)
 - Colossians 1:21-22 - App. A1
 - Colossians 1:26 - Ch. 6 (Ed. 2)
 - Colossians 2:8 - App. N
@@ -1058,6 +1069,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 2:16-17 - Ch. 21
 - Colossians 2:17 - App. A6 (Ed. 2)
 - Colossians 3:3 - Ch. 6 (Ed. 2)
+- Colossians 3:6 - App. A3 (Ed. 2)
 - Colossians 3:16 - App. A5
 - Colossians 3:23 - App. N (Ed. 2)
 - Colossians 4:14 - App. A7 (Ed. 2)
@@ -1216,7 +1228,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 1 John 1:5 - Ch. 13 (Ed. 2)
 - 1 John 1:7 - Ch. 14
-- 1 John 2:2 - App. A1
+- 1 John 2:2 - App. A1, App. A3 (Ed. 2)
 - 1 John 2:18 - App. A6
 - 1 John 2:27 - Ch. 20
 - 1 John 3:1 - App. A1

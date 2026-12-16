@@ -312,6 +312,16 @@ But the framework granted *destroy* long before this objection. The second death
 
 And the keystone turns back. *The worm does not die,* and the fire is *not* quenched; the prophet chose two images that refuse to end. The Edom smoke is a monument, and a monument must stand over something; an empty crater is not a monument. And *everlasting contempt* is a relation, not a death; it needs an object, and you cannot hold in contempt what is not there. The destruction texts land exactly where the framework built the floor to catch them: on the dying, the curse, the whole man undone. They never reach the authored thought. The fire consumes the curse and the covering the reprobate never had. What it does not consume is the one over which the smoke still rises.
 
+<!-- ED2:START "If the curse ends" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"If the curse ends when the debt is paid, God has no reason to keep them out. Your own chapter empties hell."**
+
+Paying a debt doesn't make a man a son. The curse of the law answers for what he did. When it's paid, his account is at zero, and zero isn't righteousness (Chapter 15). He still has no robe and no new heart, because Christ never bought them for him. The rich man in Luke 16 asks for water, and he asks for somebody to warn his brothers. He never asks to be with God. Abraham tells him that there is *"a great gulf fixed"* and that nobody crosses it (Luke 16:26). What's left after the curse is *"shame and everlasting contempt"* (Daniel 12:2), and *everlasting* is Daniel's word. The elect don't come into glory because their debt ran out. They come in because they belong to Christ. I take up universalism itself in Appendix A3.
+
+<!-- ED2:END -->
+
 **"Your reading of 'even as I am known' as bidirectional dissolution overreads the verse. The Greek καθὼς καί is comparative. Paul is calibrating the manner of his future knowing against the manner God already knows him, not announcing a coordinate event."**
 
 Granted on the primary grammatical sense. The καθὼς καί construction is comparative. Paul's first move in the verse is that his future knowing will match in manner the manner God already knows him. The bidirectional dissolution is the legitimate downstream implication of the comparative. If my future knowing matches the manner God already knows me, and the manner God knows me is full and un-curated, then the un-curated register is implied for the future state on both ends. The implication holds. The verse arrives at it by a step rather than by direct assertion.
