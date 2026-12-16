@@ -110,6 +110,10 @@ made by hand in the live page too, then `python3 scripts/build_search_index.py`.
 minor edits need no "new in the Second Edition" label; only new sections and entries do
 (Brandan, 2026-12-15).
 
+**Hand edits are checked (2026-12-16).** Any unmarked page may be edited by hand (Appendix B, the Preface, the
+Acknowledgments). Make the edit BEFORE running `sync_edition2.py`: it passes a hand-edited page only when its words are
+exactly the build's, and stops otherwise. `check_edition2.py` and the What's New pages cover `front-matter/` too.
+
 **Images (2026-12-15).** Put `NAME.jpg` and `NAME-web.jpg` beside the chapter. `sync_edition2.py` copies any image a
 synced page shows into the site's `book-content/images/` and prints `image: ...`; that folder is tracked there, so
 commit the file with the pages.
