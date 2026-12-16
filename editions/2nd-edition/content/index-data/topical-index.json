@@ -115,6 +115,11 @@
    {
     "phrase": "Grief, death of a child, abortion, not being able to have children",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "throws away his brothers and sisters, that is killing",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -12451,6 +12456,11 @@
    {
     "phrase": "DNA is a four-letter digital code.",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "men have now learned to edit it",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -13400,6 +13410,11 @@
    {
     "phrase": "not being able to have children, disability, struggling marriage",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "Jesus healed a man who was blind from his birth",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "sub": "a rendering constraint, not a flaw in the thought",
@@ -21651,6 +21666,11 @@
    {
     "phrase": "Genetic engineering is a means He uses, not a replacement for the authoring",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "a doctor can correct the gene that causes it",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "sub": "a means God uses, not a replacement for authoring",
@@ -32372,6 +32392,11 @@
     "phrase": "Moses faced down Pharaoh",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "Pharaoh's daughter drew Moses out of the water",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -38922,6 +38947,11 @@
    {
     "phrase": "the sovereignty of the Potter, not with comfort for the clay",
     "section": "Chapter 12"
+   },
+   {
+    "phrase": "Shall the clay say to him that fashioneth it",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "sub": "the clay has no standing to accuse",
@@ -53965,6 +53995,11 @@
     "phrase": "it is not passed through the genes",
     "section": "Chapter 12",
     "edition": 2
+   },
+   {
+    "phrase": "Sin isn't passed through the genes",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "sub": "rejected",
@@ -58494,6 +58529,11 @@
     "phrase": "When a husband and wife can't conceive",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "And there is adoption, and I would never call it second best",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -58514,6 +58554,11 @@
     "phrase": "A donor is harder",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "Adoption takes in a child God has already made",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -58527,6 +58572,11 @@
   "locations": [
    {
     "phrase": "An embryo in a freezer is somebody",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "Some couples adopt an embryo that was left in a freezer",
     "section": "Appendix A7",
     "edition": 2
    }
@@ -58924,6 +58974,86 @@
    "Simulation hypothesis",
    "Bostrom, Nick",
    "Neoplatonism"
+  ]
+ },
+ {
+  "term": "Adoption",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "And there is adoption, and I would never call it second best",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "Adoption takes in a child God has already made",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "sub": "of children",
+  "see_also": [
+   "Infertility",
+   "In vitro fertilization"
+  ]
+ },
+ {
+  "term": "Esther",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Mordecai took Esther",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Esther, Book of"
+  ]
+ },
+ {
+  "term": "Embryo adoption",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Some couples adopt an embryo that was left in a freezer",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "In vitro fertilization"
+  ]
+ },
+ {
+  "term": "Gene editing",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "men have now learned to edit it",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "Editing an embryo in a laboratory is harder",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "They'll want a taller son or a smarter daughter",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "Nobody will ever edit out what is really wrong with us",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Genetic engineering",
+   "DNA as authored code",
+   "In vitro fertilization"
   ]
  }
 ]

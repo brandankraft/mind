@@ -228,6 +228,10 @@ Rowbotham, Samuel Birley ("Parallax"). *Zetetic Astronomy: Earth Not a Globe.* L
 
 Ioannidis, John P. A., and others. "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024." *JAMA Health Forum* 6, no. 7 (2025): e252223. Cited in Appendix A7, On Vaccines and Disputed Medicine. *New in the upcoming Second Edition.*
 
+Cyranoski, David, and Heidi Ledford. "Genome-Edited Baby Claim Provokes International Outcry." *Nature* 563 (2018): 607-608. https://doi.org/10.1038/d41586-018-07545-0. Cited in Appendix A7, On Genetically Modifying Unborn Children. *New in the upcoming Second Edition.*
+
+Barnhart, Max. "Base Editing in Human Embryos Fixes Some Mutations and Creates Others." *Chemical & Engineering News,* June 9, 2026. https://doi.org/10.47287/cen.494700.newsarticle. Cited in Appendix A7, On Genetically Modifying Unborn Children. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 ## Scholarship and Reference Works

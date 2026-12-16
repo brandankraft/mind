@@ -74,13 +74,14 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Exodus**
 
+- Exodus 2:10 - App. A7 (Ed. 2)
 - Exodus 2:12 - App. A8 (Ed. 2)
 - Exodus 3:4 - Ch. 6
 - Exodus 3:7 - App. A8 (Ed. 2)
 - Exodus 3:13-14 - Ch. 6 (Ed. 2)
 - Exodus 3:14-15 - App. A1
 - Exodus 3:15 - Ch. 6 (Ed. 2), App. A1
-- Exodus 4:11 - Ch. 13, App. A11, App. N
+- Exodus 4:11 - Ch. 13, App. A11, App. A7 (Ed. 2), App. N
 - Exodus 7:3 - Ch. 13, App. A9
 - Exodus 12:13 - Ch. 9
 - Exodus 15:26 - App. A1
@@ -193,6 +194,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Nehemiah 4:17 - App. A8
 - Nehemiah 8:8 - App. A1
 
+**Esther**
+
+- Esther 2:7 - App. A7 (Ed. 2)
+
 **Job**
 
 - Job 1:8 - Ch. 11
@@ -252,6 +257,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 127:3 - App. A7
 - Psalm 139:7-8 - Ch. 28
 - Psalm 139:13-16 - App. A12
+- Psalm 139:14 - App. A7 (Ed. 2)
 - Psalm 139:16 - Ch. 2, Ch. 11, Ch. 14, Ch. 28, App. A1, App. A11, App. A12, App. A6, App. A7
 - Psalm 139:16-18 - Ch. 6 (Ed. 2)
 - Psalm 144:3 - Ch. 6 (Ed. 2)
@@ -313,6 +319,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 43:10 - Ch. 6 (Ed. 2)
 - Isaiah 44:6 - Ch. 6 (Ed. 2)
 - Isaiah 45:7 - Ch. 1, Ch. 5, Ch. 7, Ch. 11, Ch. 12, Ch. 13, App. A3, App. A9, App. D, App. I, App. J, App. M, App. N, App. O
+- Isaiah 45:9 - App. A7 (Ed. 2)
 - Isaiah 46:10 - Ch. 1, Ch. 5, Ch. 19 (Ed. 2), App. A11
 - Isaiah 47:3 - App. A6
 - Isaiah 49:15-16 - Ch. 6 (Ed. 2), App. A9
@@ -580,6 +587,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 8:56 - Ch. 8, Ch. 9
 - John 8:58 - Ch. 6 (Ed. 2)
 - John 8:59 - App. A8 (Ed. 2)
+- John 9:1-7 - App. A7 (Ed. 2)
 - John 9:6-7 - App. A1
 - John 9:16 - App. A1
 - John 10:11 - Ch. 25, App. N
@@ -902,7 +910,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 1:4 - Ch. 2, Ch. 12, Ch. 18, App. A3
 - Ephesians 1:4-5 - Ch. 7
 - Ephesians 1:4-6 - Ch. 25
-- Ephesians 1:5 - Ch. 15, App. A1
+- Ephesians 1:5 - Ch. 15, App. A1, App. A7 (Ed. 2)
 - Ephesians 1:9 - Ch. 6 (Ed. 2)
 - Ephesians 1:11 - Ch. 1, Ch. 6 (Ed. 2)
 - Ephesians 1:13-14 - Ch. 25

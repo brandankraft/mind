@@ -338,6 +338,11 @@
     "phrase": "I see nothing wrong with it",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "And there is adoption, and I would never call it second best",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ]
  },
@@ -1304,6 +1309,11 @@
    {
     "phrase": "DNA is authored code, as I argued in the previous chapter. I",
     "section": "Chapter 4"
+   },
+   {
+    "phrase": "men have now learned to edit it",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ]
  },
@@ -1949,6 +1959,17 @@
    {
     "phrase": "gematria equals 666. The medieval papacy, claiming for a man the titles",
     "section": "Appendix A6"
+   }
+  ]
+ },
+ {
+  "term": "Gene editing",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "men have now learned to edit it",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ]
  },
@@ -4839,6 +4860,11 @@
    {
     "phrase": "it is not passed through the genes",
     "section": "Chapter 12",
+    "edition": 2
+   },
+   {
+    "phrase": "Sin isn't passed through the genes",
+    "section": "Appendix A7",
     "edition": 2
    }
   ]

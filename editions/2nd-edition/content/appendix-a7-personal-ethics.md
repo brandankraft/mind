@@ -567,9 +567,37 @@ A donor is harder. He brings a third person into what belongs to two. Abraham an
 
 In vitro fertilization raises another question, because it often makes more embryos than will ever be carried. I've said that life begins at conception. An embryo in a freezer is somebody, and he shouldn't be thrown away. A couple who goes that road ought to make only the children they're willing to carry.
 
+And there is adoption, and I would never call it second best. It's how God got His own children: *"Having predestinated us unto the adoption of children by Jesus Christ to himself"* (Ephesians 1:5). Pharaoh's daughter drew Moses out of the water, *"and he became her son"* (Exodus 2:10). Mordecai took Esther *"for his own daughter"* when her father and mother were dead (Esther 2:7). Blood didn't make them family. Somebody's love did.
+
+Some couples adopt an embryo that was left in a freezer, and the wife carries the child herself. I think that's a mercy. A donor brings a third person into the making of a child. Adoption takes in a child God has already made.
+
 If your child came to you in any of these ways, he isn't a mistake. God wrote all his members in His book *"when as yet there was none of them"* (Psalm 139:16).
 
-**For further study:** Gen. 2:24; Gen. 16:1-6; Gen. 30:1-2; 1 Sam. 1:5-20; Job 31:15; Ps. 127:3; Ps. 139:13-16; Jer. 1:5; Luke 1:6-7; Rom. 14:22-23.
+**For further study:** Gen. 2:24; Gen. 16:1-6; Gen. 30:1-2; Ex. 2:1-10; 1 Sam. 1:5-20; Est. 2:7; Job 31:15; Ps. 68:5-6; Ps. 127:3; Ps. 139:13-16; Jer. 1:5; Luke 1:6-7; Rom. 8:15; Rom. 14:22-23; Eph. 1:5; James 1:27.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Genetically Modifying Unborn Children" section, added in the Second Edition, December 2026 -->
+
+## On Genetically Modifying Unborn Children
+
+*This section is new in the upcoming Second Edition.*
+
+*"I will praise thee; for I am fearfully and wonderfully made"* (Psalm 139:14).
+
+I've said that DNA is code, and men have now learned to edit it. In 2018 a scientist in China announced the birth of twin girls whose genes he had changed when they were embryos.[^a7-twins]
+
+I start with healing. If a child in the womb has a disease that will kill him or cripple him, and a doctor can correct the gene that causes it, I see it the way I see any other medicine. Jesus healed a man who was blind from his birth (John 9:1-7). God authored the blindness, and He authored the healing too. The risk has to be weighed, and the treatment has to be for that child's own good.
+
+Editing an embryo in a laboratory is harder. The work is learned on embryos that are thrown away, and I've said who an embryo is. The change can pass down to his children and to theirs, and none of them were asked. The tools also still make changes nobody meant to make.[^a7-editing] Any programmer knows what can happen when you change one line in a system you didn't write. I'd counsel against it.
+
+Some parents won't be treating a disease at all. They'll want a taller son or a smarter daughter, and I reject that completely. It's the pride I describe in Appendix A8 under "On Racism," a man looking at what God authored and deciding he could have done better. *"Shall the clay say to him that fashioneth it, What makest thou?"* (Isaiah 45:9). And when a couple keeps the embryo with the best numbers and throws away his brothers and sisters, that is killing.
+
+Nobody will ever edit out what is really wrong with us. Sin isn't passed through the genes (Chapter 12). You could correct every letter in a child's DNA, and he would still need a Saviour.
+
+And if a child has been edited, for a good reason or a bad one, he isn't a product. No laboratory got to him before God did. *"Who hath made man's mouth? or who maketh the dumb, or deaf, or the seeing, or the blind? have not I the LORD?"* (Exodus 4:11).
+
+**For further study:** Ex. 4:10-12; Job 10:8-12; Job 31:15; Ps. 100:3; Ps. 139:13-16; Eccl. 11:5; Isa. 45:9-12; Jer. 1:5; Matt. 9:12; John 9:1-7; Rom. 9:20-21; 1 Cor. 4:7.
 
 <!-- ED2:END -->
 
@@ -858,6 +886,10 @@ The body is authored. Every ethical question about the body resolves when the fr
 [^a7-humanaevitae]: Pope Paul VI, *Humanae Vitae* (1968), sec. 11: "each and every marriage act must remain open to the transmission of life."
 
 [^a7-spurgeon]: Spurgeon's defense of cigars followed an 1874 exchange at the Metropolitan Tabernacle with Dr. George F. Pentecost; he restated it in a letter to *The Daily Telegraph* (London, 1874): "I intend to smoke a good cigar to the glory of God."
+
+[^a7-twins]: He Jiankui announced the births in November 2018. See David Cyranoski and Heidi Ledford, "Genome-Edited Baby Claim Provokes International Outcry," *Nature* 563 (2018): 607-608. *New in the upcoming Second Edition.*
+
+[^a7-editing]: A team led by Dieter Egli of Columbia University reported in June 2026 that a newer method, base editing, could correct a chosen letter in an embryo's DNA and still left unintended changes, and left some embryos with a mix of edited and unedited cells. See Max Barnhart, "Base Editing in Human Embryos Fixes Some Mutations and Creates Others," *Chemical & Engineering News*, June 9, 2026. *New in the upcoming Second Edition.*
 
 [^a7-covid]: John P. A. Ioannidis and others, "Global Estimates of Lives and Life-Years Saved by COVID-19 Vaccination During 2020-2024," *JAMA Health Forum* 6, no. 7 (2025): e252223. The study estimates about 2.5 million deaths averted worldwide, around 90 percent of them among people 60 and older. *New in the upcoming Second Edition.*
 

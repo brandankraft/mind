@@ -73,7 +73,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Artificial insemination.** Medical help for a couple who cannot conceive. The framework sees nothing wrong with it between husband and wife, counsels against a donor, and holds that an embryo made by in vitro fertilization is a person who should not be thrown away. A child who came by any of these ways was authored by God. See Appendix A7. *New in the upcoming Second Edition.*
+**Artificial insemination.** Medical help for a couple who cannot conceive. The framework sees nothing wrong with it between husband and wife, counsels against a donor, and holds that an embryo made by in vitro fertilization is a person who should not be thrown away. It commends adoption, the adoption of embryos included, because adoption takes in a child God has already made. A child who came by any of these ways was authored by God. See Adoption and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -406,6 +406,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Gatekeeping.** The practice of standing at the door of fellowship and deciding who belongs to Christ based on doctrinal vocabulary rather than fruit. Distinguished from heresy hunting (which is offensive -- going out to find error) in that gatekeeping is defensive -- controlling who gets in. The framework rejects both. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. The Spirit has root access. The gatekeeper does not. See Chapter 30 and Appendix A10.
 
 **Gematria.** The Hebrew practice of summing the numerical values of the letters in a word or name. In the framework's historicist reading of Revelation 13:18, the beast's number 666 identifies a pattern rather than a single future individual: Nero's name in Hebrew gematria sums to 666, identifying the imperial cult that demanded worship of a man. The number names the recurring system that sets a man between God and His people. See Chapter 27 and Appendix A6.
+
+<!-- ED2:START -->
+
+**Gene editing.** Changing the DNA of a person, including a child not yet born. The framework welcomes it as medicine when it treats a sick child for his own good, counsels against editing embryos, and rejects choosing a child's traits. Sin is not passed through the genes, so it cannot be edited out. See DNA, Traducianism, Chapter 12, and Appendix A7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **General revelation.** What God discloses of Himself through creation, so that the reprobate are *"without excuse"* (Romans 1:20). The framework affirms the revelation and denies the neutrality usually attached to it. There is no neutral ground and no autonomous reason that reads nature to an honest verdict; the natural man suppresses the truth in unrighteousness. The evidence is the same evidence, the world the same world -- the difference is in the firmware, not the data. Knowledge starts ontologically, not epistemologically. See Special revelation, Presuppositionalism, Classical apologetics, Boot parameters, and Chapter 25 and Appendix I.
 
