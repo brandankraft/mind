@@ -114,6 +114,10 @@ minor edits need no "new in the Second Edition" label; only new sections and ent
 Acknowledgments). Make the edit BEFORE running `sync_edition2.py`: it passes a hand-edited page only when its words are
 exactly the build's, and stops otherwise. `check_edition2.py` and the What's New pages cover `front-matter/` too.
 
+**Songs (2026-12-16).** A song button hangs on a phrase of the text. If a rewording removes the phrase, the sync stops and
+says so: add the new wording to `MARKER_OVERRIDES` in itmog's `scripts/inject_song_chips.py` and run it again. (The same
+"marker not found" lines in the engine's own build log don't matter; the reader uses itmog's script.)
+
 **Images (2026-12-15).** Put `NAME.jpg` and `NAME-web.jpg` beside the chapter. `sync_edition2.py` copies any image a
 synced page shows into the site's `book-content/images/` and prints `image: ...`; that folder is tracked there, so
 commit the file with the pages.
