@@ -48,13 +48,23 @@ The simulation hypothesis gets several things exactly right:
 
 And here is where the simulation hypothesis fails. Not in its architecture. In its theology.
 
-**No person.** The simulation hypothesis proposes a machine, not a mind: a computer running code, not a consciousness thinking thoughts. But information requires a mind. Code requires a coder. A simulation requires a simulator. And a simulator is personal. A simulator has intent, purpose, will. The simulation hypothesis has all the architecture of theism and none of the Person. It is a cathedral with no God in it.
+**No person.** The simulation hypothesis by itself proposes a machine, not a mind: a computer running code, not a consciousness thinking thoughts. But information requires a mind. Code requires a coder. A simulation requires a simulator. And a simulator is personal. A simulator has intent, purpose, will. The simulation hypothesis has all the architecture of theism and none of the Person. It is a cathedral with no God in it.
 
-**No purpose.** Why would an advanced civilization run a simulation? Entertainment? Research? Boredom? The simulation hypothesis has no answer for WHY we exist. It can propose HOW (the rendering, the code, the parameters) but not WHY. The framework answers both. We exist because we are thoughts in the mind of God, authored by His purpose, held together by personal covenants of love. The WHY is love. And no simulation theory has ever proposed love as the reason for existence.
+**No purpose.** Why would an advanced civilization run a simulation? Entertainment? Research? Boredom? The simulation hypothesis by itself has no answer for WHY we exist. It can propose HOW (the rendering, the code, the parameters) but not WHY. The framework answers both. We exist because we are thoughts in the mind of God, authored by His purpose, held together by personal covenants of love. The WHY is love. And no simulation theory has ever proposed love as the reason for existence.
 
 **No entry.** No simulation theory predicts that the Programmer would enter the simulation as a character. But that is exactly what the incarnation is (Chapter 6). The Author stepped into His own story. The Programmer became a line of code. The Mind that thinks all things compressed itself into a human body and lived inside the rendering for thirty-three years. No secular simulation theory has ever imagined this, because no secular simulation theory has a Programmer who loves the characters enough to become one.
 
 **No redemption.** In a simulation, a corrupted process is deleted or reset. In the framework, a corrupted process is redeemed. The Programmer doesn't delete the corrupted characters. He rewrites their firmware. He gives them new code. He transforms them from the inside without destroying the person. That is not computation. That is grace. And grace is the one thing no simulation theory has ever proposed.
+
+<!-- ED2:START "The Simulation Argument Followed Down to God" paragraphs, added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+One philosopher did follow the hypothesis all the way down to God. In 2018 I read a paper by Eric Steinhart called "Theological Implications of the Simulation Argument." He reasons that an endless chain of simulators would still need a reason to exist, so he puts God beneath all of them, and he says God "would be a pure mind, a pure unity, whose self-directed thought processes generate all physical complexity." I could almost sign that sentence. But between that God and us he stacks an endless ladder of simulators, each one running the next, and by the end he says God is "analogous to a mind but God is not a mind." He is honest about where the ladder leads. "Simulationist theology is highly Neoplatonic," he writes, and that is the floor I take up in Appendix N.[^g-steinhart]
+
+He also offers a reason for our existence, which is that the simulators find us interesting. They are more likely to preserve the records of interesting people, so his counsel is, "Lead an interesting life!" That is salvation by works. God loved His people when there was nothing in them to interest Him. *"But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us"* (Romans 5:8). And there is no ladder between God and the world He is thinking. *"For in him we live, and move, and have our being"* (Acts 17:28).
+
+<!-- ED2:END -->
 
 ## The Framework as Simulation Theory Completed
 
@@ -116,5 +126,7 @@ Brandan
 [^g-bostrom]: Nick Bostrom, "Are You Living in a Computer Simulation?" *Philosophical Quarterly* 53, no. 211 (2003): 243-255.
 
 [^g-musk]: Elon Musk, remarks at the Code Conference (Recode), June 1, 2016.
+
+[^g-steinhart]: Eric Steinhart, "Theological Implications of the Simulation Argument," *Ars Disputandi* 10 (2010): 29, 34, 36.
 
 [^g-wheeler]: John Archibald Wheeler, "Information, Physics, Quantum: The Search for Links," in *Proceedings of the 3rd International Symposium on Foundations of Quantum Mechanics, Tokyo, 1989* (Tokyo: Physical Society of Japan, 1990), 354-368.

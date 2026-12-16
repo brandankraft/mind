@@ -296,6 +296,12 @@ Pope Paul VI. *Humanae Vitae* (On the Regulation of Birth). Encyclical. Vatican 
 
 Scofield, C. I., ed. *The Scofield Reference Bible.* New York: Oxford University Press, 1909. The annotated Bible that systematized and popularized dispensationalism, engaged in Chapter 27.
 
+<!-- ED2:START -->
+
+Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 ## Image Credits
 
 "Cosmic Cliffs" in the Carina Nebula (NGC 3324), Chapter 3. *Credit:* NASA, ESA, CSA, and STScI (James Webb Space Telescope). Released July 12, 2022; not under copyright, per NASA's media usage guidelines.

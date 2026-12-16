@@ -660,7 +660,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:11 - App. A12
 - Acts 17:25 - Ch. 6 (Ed. 2)
 - Acts 17:26 - App. A8 (Ed. 2)
-- Acts 17:28 - Ch. 1, Ch. 3, App. I, App. J, App. M, App. N
+- Acts 17:28 - Ch. 1, Ch. 3, App. G (Ed. 2), App. I, App. J, App. M, App. N
 - Acts 18:24-26 - App. A7 (Ed. 2)
 - Acts 18:26 - Ch. 24
 - Acts 20:28 - Ch. 6, Ch. 25
@@ -689,6 +689,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 4:8 - Ch. 2
 - Romans 4:17 - Ch. 6 (Ed. 2)
 - Romans 4:25 - Ch. 19
+- Romans 5:8 - App. G (Ed. 2)
 - Romans 5:10 - App. A1
 - Romans 5:12 - Ch. 7, Ch. 11
 - Romans 5:14 - Ch. 11

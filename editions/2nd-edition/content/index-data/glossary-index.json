@@ -3561,6 +3561,11 @@
    {
     "phrase": "Plotinus. Plato gave the world hierarchical realism. The Form of the Good",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "that is the floor I take up in Appendix N",
+    "section": "Appendix G",
+    "edition": 2
    }
   ]
  },
@@ -4209,6 +4214,11 @@
    {
     "phrase": "simulation hypothesis has become popular in recent years, especially among technologists and",
     "section": "Chapter 3"
+   },
+   {
+    "phrase": "One philosopher did follow the hypothesis all the way down to God",
+    "section": "Appendix G",
+    "edition": 2
    }
   ]
  },
@@ -5148,6 +5158,11 @@
    {
     "phrase": "A regress is a chain that runs outward forever and never lands",
     "section": "Chapter 6",
+    "edition": 2
+   },
+   {
+    "phrase": "an endless chain of simulators would still need a reason to exist",
+    "section": "Appendix G",
     "edition": 2
    }
   ]

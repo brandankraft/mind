@@ -26186,6 +26186,11 @@
     "phrase": "A regress is a chain that runs outward forever and never lands",
     "section": "Chapter 6",
     "edition": 2
+   },
+   {
+    "phrase": "an endless chain of simulators would still need a reason to exist",
+    "section": "Appendix G",
+    "edition": 2
    }
   ],
   "sub": "ends in a mind or never ends",
@@ -29333,6 +29338,11 @@
    {
     "phrase": "no love, for love requires an *other*, and pantheism abolished the other on the first page",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "God loved His people when there was nothing in them to interest Him",
+    "section": "Appendix G",
+    "edition": 2
    }
   ],
   "sub": "as the reason for existence",
@@ -33894,6 +33904,11 @@
    {
     "phrase": "bent the system into a hierarchical realism. The One sits at the top.",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "that is the floor I take up in Appendix N",
+    "section": "Appendix G",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -39769,7 +39784,7 @@
     "section": "Afterword"
    },
    {
-    "phrase": "The simulation hypothesis proposes a machine, not a mind.",
+    "phrase": "The simulation hypothesis by itself proposes a machine, not a mind",
     "section": "Appendix G"
    },
    {
@@ -48487,6 +48502,11 @@
    {
     "phrase": "The secular reader presupposes that reality is information (simulation theory)",
     "section": "Appendix I"
+   },
+   {
+    "phrase": "One philosopher did follow the hypothesis all the way down to God",
+    "section": "Appendix G",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -53287,7 +53307,7 @@
     "section": "Appendix D"
    },
    {
-    "phrase": "The simulation hypothesis has no answer for WHY we exist",
+    "phrase": "The simulation hypothesis by itself has no answer for WHY we exist",
     "section": "Appendix G"
    },
    {
@@ -56916,6 +56936,11 @@
    {
     "phrase": "every system that wants to smuggle human contribution back into salvation",
     "section": "Chapter 26"
+   },
+   {
+    "phrase": "That is salvation by works",
+    "section": "Appendix G",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -58878,6 +58903,27 @@
   "see_also": [
    "Two seeds",
    "Traducianism"
+  ]
+ },
+ {
+  "term": "Steinhart, Eric",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "In 2018 I read a paper by Eric Steinhart",
+    "section": "Appendix G",
+    "edition": 2
+   },
+   {
+    "phrase": "by the end he says God is",
+    "section": "Appendix G",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Simulation hypothesis",
+   "Bostrom, Nick",
+   "Neoplatonism"
   ]
  }
 ]
