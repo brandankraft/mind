@@ -625,6 +625,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Local realism.** The common-sense view that the physical world is made of independent objects carrying definite, mind-independent properties whether or not anyone observes them, with no influence traveling faster than light. The position Einstein defended and that Bell's Theorem, confirmed by experiment, ruled out. In the framework, local realism is materialism's floor, never the framework's: operational idealism denies independent matter from the outset, so Bell removes a foundation the framework never stood on. See Bell's Theorem, Realism (philosophical), and Appendix H.
 
+<!-- ED2:START -->
+
+**Logic.** In the framework, how God thinks. He did not create it, because He was never without it, and it was never over Him, because it is His own. Human reasoning is a created rendering of it, reliable and limited. The framework stops short of Gordon Clark's statement that God is logic, and holds the question with an open hand. See Clark, Gordon, Logos, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Logizomai.** Greek verb meaning "to reckon, to impute, to credit." Used across Romans, Galatians, and 2 Corinthians for the imputation of Christ's righteousness to the elect; the same reckoning runs the other direction in the sin laid on Christ -- *"he was numbered (elogisthe) with the transgressors"* (Isaiah 53:12 LXX; Luke 22:37). The Greek side of the imputation pair with Hebrew *chashav*. See Imputation and Chashav.
 
 **Logos.** Greek for "Word" (John 1:1). Information, language, mind. Before matter, there was the Word. Mind before molecules. See Chapter 1.

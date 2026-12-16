@@ -142,6 +142,12 @@ Clark, Gordon H. *Religion, Reason and Revelation.* Philadelphia: Presbyterian a
 
 Clark, Gordon H. *What Do Presbyterians Believe? The Westminster Confession: Yesterday and Today.* Philadelphia: Presbyterian and Reformed Publishing, 1965. Clark's exposition of Westminster theology and his historic-premillennial eschatology; referenced in Appendix I.
 
+<!-- ED2:START -->
+
+Clark, Gordon H. "God and Logic." *The Trinity Review,* November/December 1980. http://www.trinityfoundation.org/journal.php?id=16. Argues that the law of contradiction is neither prior to God nor subsequent to Him. Quoted in Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Douma, Douglas. *The Presbyterian Philosopher: The Authorized Biography of Gordon H. Clark.* Eugene, OR: Wipf and Stock, 2017. The documentation of Clark's life and thought, including his unpublished Berkeleyan metaphysics; referenced in Appendices I and J.
 
 Edwards, Jonathan. *Freedom of the Will.* 1754. Edwards' defense of the compatibility of moral necessity and moral agency. Referenced in Appendix A6.

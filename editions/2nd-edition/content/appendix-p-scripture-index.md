@@ -624,7 +624,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **John**
 
-- John 1:1 - Ch. 1, Ch. 6 (Ed. 2), App. A1, App. I
+- John 1:1 - Ch. 1, Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A1, App. I
 - John 1:1-3 - App. G
 - John 1:3 - App. A12
 - John 1:14 - Ch. 6, App. G, App. J, App. N
@@ -1148,7 +1148,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Timothy 1:12 - Ch. 25
 - 2 Timothy 1:15 - App. A6
 - 2 Timothy 2:2 - App. A5 (Ed. 2)
-- 2 Timothy 2:13 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
+- 2 Timothy 2:13 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A1 (Ed. 2)
 - 2 Timothy 2:14-18 - App. A6
 - 2 Timothy 2:16-18 - App. A6
 - 2 Timothy 2:19 - Ch. 6 (Ed. 2), App. O
@@ -1267,7 +1267,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 4:1 - App. A12
 - 1 John 4:4 - App. A2
 - 1 John 4:7-8 - Ch. 30
-- 1 John 4:8 - Ch. 6 (Ed. 2), App. A6
+- 1 John 4:8 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A6
 - 1 John 4:10 - App. A1
 - 1 John 4:19 - Ch. 6 (Ed. 2)
 - 1 John 4:20-21 - App. N (Ed. 2)

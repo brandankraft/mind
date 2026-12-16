@@ -176,6 +176,20 @@ I addressed this in the body of the chapter. The charge of "unfalsifiable" is it
 
 Yes. And the materialist is saying "you have to accept empiricism to evaluate claims," which is also circular. Every epistemology is circular at the foundation. The question is whether the circle accounts for reality. Ours does. Theirs doesn't. The difference is not in the circularity; it's in the comprehensiveness.
 
+<!-- ED2:START "Did God create logic?" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Did God create logic, or does He have to obey it?"**
+
+Good men have answered this differently. Some brothers I respect say that God created logic along with everything else. They're guarding something true. Nothing stands over God, and no man gets to overrule the Scripture with a syllogism. Gordon Clark went the other way. He translated John 1:1 as "In the beginning was Logic," and he meant it.[^c25-clark] He was guarding something true as well. God doesn't contradict Himself, so we can believe what He says.
+
+Clark also wrote, "The law is God thinking," and that's about where I land. Logic is how God thinks. He didn't make it, because He was never without it. It was never over Him, because it's His own. *"He cannot deny himself"* (2 Timothy 2:13). Our reasoning is the part He made. It's a rendering of His, so we can trust it, and it's a small one, so it runs out.
+
+I stop short of saying that God *is* logic. John also wrote that *"God is love"* (1 John 4:8), and no syllogism ever went to a cross. But I hold this one with an open hand, and I won't divide from a brother over it.
+
+<!-- ED2:END -->
+
 ## TULIP in the Framework
 
 The Reformed world will be looking for the five points. And I want them to know I have not abandoned a single one. I affirm all five petals of TULIP. What I reject is the framework they have been planted in, the realist ontology that treats them as independent doctrines to be defended rather than derived positions that flow from a single source. The five points are not wrong. They are *incomplete* without the ontology that explains *why* they are true.
@@ -217,4 +231,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **Irresistible Grace -- the flash always succeeds:** Ps. 110:3; Isa. 55:11; Jer. 31:33; Ezek. 11:19-20; Ezek. 36:26-27; Matt. 11:27; John 6:37; John 6:44-45; John 6:63; John 10:27-28; Acts 16:14; Rom. 8:30; 1 Cor. 1:23-24; 1 Cor. 2:10-12; 2 Cor. 4:6; Gal. 1:15-16; Eph. 2:4-5; Phil. 2:13; Col. 2:13; 1 Thess. 1:5; Tit. 3:4-7.
 
 **Perseverance of the Saints -- the flash is permanent:** Jer. 32:40; Matt. 24:24; John 6:39-40; John 10:27-29; John 17:11-12; John 17:15; Rom. 8:28-39; Rom. 11:29; 1 Cor. 1:8-9; 1 Cor. 10:13; 2 Cor. 4:14; Phil. 1:6; 1 Thess. 5:23-24; 2 Thess. 3:3; 2 Tim. 1:12; 2 Tim. 4:18; Heb. 7:25; Heb. 13:5; 1 Pet. 1:3-5; 1 John 2:19; 1 John 5:4; Jude 1; Jude 24-25.
+
+<!-- ED2:START "Logic is how God thinks" study group, added in the Second Edition, December 2026 -->
+
+**Logic is how God thinks (new in the upcoming Second Edition):** Num. 23:19; Isa. 1:18; Isa. 55:8-9; John 1:1; 1 Cor. 14:33; 2 Tim. 2:13; Tit. 1:2; Heb. 6:18; 1 John 4:8.
+
+<!-- ED2:END -->
+
+[^c25-clark]: Gordon H. Clark, "God and Logic," *The Trinity Review,* November/December 1980. *New in the upcoming Second Edition.*
 
