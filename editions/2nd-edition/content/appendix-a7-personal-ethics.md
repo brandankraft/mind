@@ -21,6 +21,40 @@ The framework doesn't produce a rigid legalism about divorce. It produces compas
 
 **For further study:** Gen. 2:24; Deut. 24:1-4; Mal. 2:14-16; Matt. 5:31-32; Matt. 19:3-12; Mark 10:2-12; Luke 16:18; Rom. 7:2-3; 1 Cor. 7:10-16; 1 Cor. 7:27-28; 1 Cor. 7:39; Eph. 5:22-33; Heb. 13:4.
 
+<!-- ED2:START "On Polygamy" section, added in the Second Edition, December 2026 -->
+
+## On Polygamy
+
+*This section is new in the upcoming Second Edition.*
+
+In December of 2004 a man came to my old forum to argue that a Christian may have several wives at once. I wasn't polite to him, but I'd still give him the same answer. I told him that a man's view of marriage reflects his view of Christ and the church. Marriage is a picture (Chapter 10), and Christ has one bride. He didn't die for anybody else, and He isn't looking for another. A man with two wives is telling people about a Christ with two churches.
+
+God has started the human race twice, and both times He did it with one wife to a man. When He made Eve, the whole earth was empty. If there was ever a time for a man to have several wives, that was it. But as I put it back then, *"it was Adam and Eve, not Adam and Eve and Cindy and Paulette."* At the flood He started over with Noah and his three sons, and every one of them had one wife (Genesis 7:13).
+
+Jesus does the counting for us. Genesis says, *"they shall be one flesh"* (Genesis 2:24). When Jesus quotes it, He says, *"they twain shall be one flesh"* (Matthew 19:5), and when Paul quotes it, he says *"they two"* (Ephesians 5:31). Jesus also says that a man who puts away his wife and marries another *"committeth adultery against her"* (Mark 10:11). If a man were allowed two wives, marrying the second one couldn't be adultery against the first. And Paul says that the husband *"hath not power of his own body, but the wife"* (1 Corinthians 7:4). It already belongs to her, so he can't go and give it to somebody else.
+
+Then what about Abraham, Jacob and David? The Bible records more than it approves (Chapter 26), and look at what it records. The first man with two wives is Lamech, and the only speech we have from him is the one where he tells them that he has killed a man (Genesis 4:19-23). Abraham took Hagar because the son God had promised hadn't come yet, and it ended with a mother and her boy sent out into the wilderness. Paul says that Hagar *"is mount Sinai"* (Galatians 4:25). The free woman in that house is the promise, and the second woman is the law. Jacob only wanted Rachel. Her father tricked him into marrying Leah first, and the two sisters spent years competing for one man. Leah asked Rachel, *"Is it a small matter that thou hast taken my husband?"* (Genesis 30:15). Rachel said, *"With great wrestlings have I wrestled with my sister"* (30:8). In David's house one son raped his half sister, and her brother had him killed for it (2 Samuel 13). Solomon had seven hundred wives, and they *"turned away his heart"* (1 Kings 11:3).
+
+It was sin, and I won't excuse it because I love the men who did it. We all drink iniquity like water (Chapter 14). Abraham, Jacob and David were saved by Christ, the same as I was. God wrote all of it, and He brought the twelve tribes out of Jacob's house, but ordained does not mean approved. The law of Moses put limits on the practice. A man who took a second wife couldn't cut back the first one's food or her clothes (Exodus 21:10). Moses put limits on divorce too, and Jesus said of that, *"from the beginning it was not so"* (Matthew 19:8). The beginning He pointed to was one man and one woman.
+
+The strongest verse against me is 2 Samuel 12:8. God tells David, *"I gave thee thy master's house, and thy master's wives into thy bosom."* The man on my forum leaned on it hard. Keep reading. Three verses later God says, *"I will take thy wives before thine eyes, and give them unto thy neighbour"* (12:11), and the neighbor turned out to be Absalom, David's own son (16:22). God gave in both verses. Nobody thinks that He approved of what Absalom did.
+
+He also brought up Jeremiah 3, where God speaks of Israel and Judah as two sisters, and He is married to them. But those were never two peoples. They were one nation that had split in half over sin, and God promised to put it back together: *"they shall be no more two nations"* (Ezekiel 37:22). Jesus says that there will be *"one fold, and one shepherd"* (John 10:16). When John is finally shown the bride, the angel calls her *"the Lamb's wife"* (Revelation 21:9), and there is only one of her.
+
+Somebody will bring up Deuteronomy 25:5. If a man in Israel died without a child, his brother was to marry the widow, so *"that his name be not put out of Israel"* (25:6). It doesn't say what happens if the brother already had a wife, and I won't make it say more than it does. It did let him refuse, though it shamed him for it (25:7-10), and Ruth's nearest kinsman refused to take her (Ruth 4:6). That law was about keeping a name and an inheritance alive in Israel. It ended with the rest of the law (Chapter 20), and it never told any man to go and collect wives.
+
+He may also quote 1 Kings 15:5, which says that David did right all his life, *"save only in the matter of Uriah the Hittite."* But David numbered the people too, and he said, *"I have sinned greatly in that I have done"* (2 Samuel 24:10). That verse was never meant to be a list of all his sins.
+
+Somebody who has read Appendix A6 will have a harder question, and I admit that it's very hard. I teach that real covenants last, and that a widow who remarried still has both of hers. If she can have two, why can't he? What I can say is that she never had two husbands at once. Paul says that if she marries another man *"while her husband liveth,"* she is an adulteress, and if her husband is dead, she isn't (Romans 7:3). Death freed her. Nothing has freed a man whose wife is asleep in the next room. Does Leah's marriage last the way the widow's does? I don't know. Jacob buried her beside Abraham and Sarah (Genesis 49:31), and God knows how He'll render that house at the feast. But I won't turn what I don't know into permission.
+
+What about a man who comes to Christ with several wives already? He keeps his first wife, and he is a husband to her alone. Somebody will say that I'm telling him to divorce the others, and Jesus said, *"What therefore God hath joined together, let not man put asunder"* (Matthew 19:6). But God joins two. While the first wife was living, there was no room for another, and ending what should never have started isn't divorce. Leaving the first one would be. This is different from a man who was divorced and has married again. His first marriage was broken, and grace can bless the new one (see On Divorce and Remarriage, above). But the polygamist can't just walk away from the other women. He made them promises, and some of them had no say in it. He owes them and their children support until those women marry or can provide for themselves. He can't be an elder while he's living with several, because an elder must be *"the husband of one wife"* (1 Timothy 3:2).
+
+The Song of Solomon mentions *"threescore queens, and fourscore concubines,"* and then the man says, *"My dove, my undefiled is but one"* (Song of Solomon 6:8-9). I know what he means. I wrote about Angie in that old thread, *"There isn't any more room in my heart for the addition of another woman."* Christ has loved His church that way since before the foundation of the world.
+
+**For further study:** Gen. 2:18-24; Gen. 4:19-24; Gen. 16:1-6; Gen. 21:9-14; Gen. 29:16-35; Gen. 30:1-24; Gen. 49:31; Ex. 21:10-11; Lev. 18:18; Deut. 17:17; Deut. 21:15-17; Deut. 25:5-10; Ruth 4:5-6; 2 Sam. 5:13; 2 Sam. 12:7-12; 2 Sam. 24:10; 1 Kings 11:1-8; 1 Kings 15:5; Prov. 5:15-19; Song 6:8-9; Jer. 3:6-18; Ezek. 37:15-28; Mal. 2:14-16; Matt. 19:3-9; Mark 10:2-12; Rom. 7:2-3; 1 Cor. 7:2-4; 2 Cor. 11:2; Gal. 4:21-31; Eph. 5:25-33; 1 Tim. 3:2; Rev. 19:7-9; Rev. 21:9.
+
+<!-- ED2:END -->
+
 ## On Marriage and Submission
 
 Let me address a verse that has been used to crush more women than almost any other verse in the Bible.
@@ -217,7 +251,7 @@ The Westboro theology, "God hates fags," fails because it refuses to distinguish
 
 In the framework: absolute predestination means the orientation was authored. It is not a "choice." It is not a "lifestyle decision." God creates each person with a sin nature according to His sovereign purpose (Chapter 11). The homosexual's nature was ordained the same way every person's nature was ordained. This position is too honest for most conservatives and too traditional for most progressives. But the framework doesn't bend for either audience.
 
-The answer is not condemnation, not celebration. The answer is Christ. *"We drink iniquity like water"* (Job 15:16). Every sin is the same distance from grace (Chapter 14). And the sharpest doctrine produces the widest arms (Chapter 30).
+The answer is not condemnation, not celebration. The answer is Christ. We drink iniquity like water (Job 15:16). Every sin is the same distance from grace (Chapter 14). And the sharpest doctrine produces the widest arms (Chapter 30).
 
 **For further study:** Gen. 19:1-13; Lev. 18:22; Lev. 20:13; Rom. 1:26-28; 1 Cor. 6:9-11; 1 Tim. 1:9-10; Jude 7; Matt. 9:10-13; Mark 2:17; Luke 7:36-50; Luke 15:1-2; John 3:16-17; Gal. 5:19-21; Rev. 21:8.
 

@@ -845,6 +845,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Pneumatology.** The doctrine of the Holy Spirit. The framework's distinctive is the Spirit's work as the firmware flash of regeneration -- changing the boot parameters beneath awareness so the will is rewritten, not overpowered -- and the Spirit, not the water, as the true sign of the covenant. See Regeneration, Firmware flash, Spirit baptism, Pneuma, Hardware interrupt, and Chapters 16 and 22 and Appendix A4.
 
+<!-- ED2:START -->
+
+**Polygamy.** Having more than one wife at once. Rejected. Marriage renders Christ and His one bride, and Jesus said that *"they twain"* shall be one flesh (Matthew 19:5). The patriarchs practiced it and God recorded it; He never approved of it. See One-flesh union, Remarriage after the death of a spouse, Chapter 10, and Appendix A7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Positional sanctification.** The believer's holiness is fixed and complete in Christ from eternity. Christ IS their sanctification. The position never changes. See Chapter 18.
 
 **Posse peccare.** Latin for "the ability to sin." The traditional teaching (rejected) that Adam was righteous but could sin. If an ability to sin exists, the nature is not perfect. See Chapter 11.
