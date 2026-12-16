@@ -231,7 +231,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Cosmology.** The doctrine of the created order and its origin. The framework reads creation as the Author rendering the first frame of the filmstrip: the Big Bang as a rendering event, not an autonomous origin, and the fine-tuning of the constants as the fingerprint of authorship rather than the luck of a multiverse. See Big Bang, Anthropic principle, Multiverse, Rendering, and Chapter 4 and Appendices A1 and A12.
 
-**Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues thirty costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
+**Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues thirty-one costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
 
 **Covenant.** In the framework, a personal promise of love, not a legal contract. A contract requires two independent parties negotiating terms. A covenant is a sovereign promise from the Author to His characters. See Chapter 7.
 
@@ -392,6 +392,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Faith.** In this book, faith, belief, and trust are the same thing. Faith is the application layer becoming aware that the firmware has been flashed. It is a fruit of the Spirit (Galatians 5:22), not a human contribution. It is the *experience* of salvation, not the *cause*. Saving faith is propositional and personal simultaneously: the Spirit testifies to the conscience that the gospel promises are for *you*. This personal assurance is what separates saving faith from mere intellectual assent. The words "faith," "belief," and "trust" are used interchangeably throughout this book because they describe the same reality at different registers -- faith is the theological term, belief is the common term, and trust is the pastoral term. All three mean: resting in Christ alone. See Chapters 15, 16, and 30.
 
 **Fasting.** Abstaining from food for a season for the sake of prayer and devotion. The framework treats it where it treats every such practice: as a matter of Christian liberty and conscience, never a meritorious work that moves God or earns standing. *"Let every man be fully persuaded in his own mind"* (Romans 14:5). The substance is the heart turned toward Christ; the empty stomach is only the ceremony, and the ceremony saves no one and impresses no one in heaven. See Liberty (Christian), Conscience, Ceremony, and Chapters 20 and 21.
+
+<!-- ED2:START -->
+
+**Fate.** The Stoic teaching that everything happens by a chain of causes inside nature. The framework rejects it. God isn't the order of the world. He made the world, and what He decreed for His people was adoption (Ephesians 1:5). See Providence, Chapter 5, and Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Fatherhood of God.** The first Person of the Trinity is named Father. Not as a metaphor borrowed from human fathers; the other way around. Human fatherhood is the rendering of the eternal substance at lower resolution (Ephesians 3:14-15). The Father is eternally Father by relation to the Son and adoption to the elect. See Appendix A1.
 
@@ -580,6 +586,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Justification from eternity.** The doctrine that God never viewed His people as condemned. Justification is not a moment in time but an eternal thought, collapsed into history at the cross, into experience at conversion, and into public declaration at the judgment. See Chapters 2 and 15.
 
 **Katakalupto.** Greek word in 1 Corinthians 11:5-6 for "covered." The framework holds Paul's argument resolves in verse 15: the hair is the covering. See Chapter 24.
+
+<!-- ED2:START -->
+
+**Justin Martyr.** Second-century apologist. In his *First Apology* he argued that men must have free choice, and he quoted Plato to support it: *"The blame is his who chooses, and God is blameless."* He believed that Plato had taken the line from Moses. The framework rejects the argument and traces the free-will gospel through him. See Law of Plato and Appendix N, Costume 13. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Kenosis.** From Philippians 2:7. Christ did not empty Himself of divine attributes but submitted to rendering constraints. The emptying was of reputation and privilege, not of nature. See Chapter 6.
 
@@ -816,6 +828,18 @@ This glossary defines the key terms used throughout this book, including both tr
 **Postmillennialism.** The position (rejected) that the gospel will progressively triumph until Christ returns to a Christianized world. Inconsistent with Scripture's description of perilous last days. See Chapter 27.
 
 **Posttribulational rapture.** The view that the church is caught up at the end of the tribulation, at Christ's visible return. The framework comes closest to this on the sequence -- one return, no separate secret coming -- but still rejects the apparatus, since it reads the tribulation as historicized rather than as a future seven-year period. The catching-up of 1 Thessalonians 4:17 is the resurrection at the last trump, the same event as the second coming, not a distinct rapture stage. See Pretribulation rapture, Midtribulation rapture, Second coming of Christ, Amillennialism, and Appendix A6.
+
+<!-- ED2:START -->
+
+**Practiced righteousness.** The teaching that a man becomes more righteous before God by doing righteous acts. It is Aristotle's account of virtue carried into the doctrine of justification. The framework rejects it. Righteousness is counted to the one *"that worketh not, but believeth"* (Romans 4:5), and Christ did the work. See Positional sanctification, Appendix N, Costume 31, and Chapter 15. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Pre-existence of souls.** The belief, found in Plato and Origen, that a soul lives before its body is born. The framework rejects it. God's thought of a person has no beginning, but the person does. God *"calleth those things which be not as though they were"* (Romans 4:17), and He *"formeth the spirit of man within him"* (Zechariah 12:1). Only Christ existed before He was born. See Origen, Eternality, and Chapter 2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Pre-propositional information.** Feelings. Information that arrives at the conscious mind before words can form. The amygdala fires before the reasoning cortex catches up. Feelings arrive before thoughts. Always. See Chapter 17.
 

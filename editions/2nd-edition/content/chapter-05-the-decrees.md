@@ -144,6 +144,20 @@ The charge assumes all humans are the same. They're not. The elect and reprobate
 
 Puppets don't have experiences. Characters in a novel do. The character's joy is real. The character's grief is real. The character's faith is real. The fact that the Author wrote it doesn't make it less real. It makes it *more* real, because it means the experience was intentional. God didn't accidentally give you that moment of assurance. He wrote it. On purpose. For you. He loves you.
 
+<!-- ED2:START "Predestination is just Greek fate" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Predestination is just Greek fate with a Bible verse on it."**
+
+The Stoics did teach fate, and Paul met some of them in Athens (Acts 17:18). Seneca put it this way: *"the willing soul Fate leads, but the unwilling drags along."*[^c5-seneca] They could even call it God. But their god was the order of the world itself, and nobody was ever loved by the order of the world.
+
+Calvin heard this same charge. He answered that the Stoics had a chain of causes inside nature, and that we have a God who decreed all things by His own wisdom.[^c5-calvin] Jesus said it more simply. Not one sparrow falls *"without your Father,"* and *"the very hairs of your head are all numbered"* (Matthew 10:29-30). Fate never counted anybody's hair.
+
+Some say that Augustine learned predestination from Plotinus. Maybe he got some of it there. Isaiah didn't. He heard God say, *"My counsel shall stand, and I will do all my pleasure"* (Isaiah 46:10). And God's pleasure was to predestinate us *"unto the adoption of children by Jesus Christ to himself"* (Ephesians 1:5). Fate has never adopted anyone.
+
+<!-- ED2:END -->
+
 ## For Further Study
 
 The following passages speak to the themes of this chapter and are commended to the reader for independent study.
@@ -158,9 +172,19 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **Providence as God's active sustaining and directing of all events:** Ps. 103:19; Ps. 104:27-30; Ps. 145:15-16; Prov. 16:1; Prov. 16:9; Prov. 16:33; Prov. 19:21; Prov. 20:24; Prov. 21:1; Jer. 10:23; Dan. 2:21; Dan. 4:25; Dan. 4:35; Matt. 6:26-30; Matt. 10:29; Luke 12:6-7; Acts 2:23; Acts 4:27-28; Acts 17:26; Phil. 2:13.
 
+<!-- ED2:START "A Father, not fate" study group, added in the Second Edition, December 2026 -->
+
+**A Father, not fate (new in the upcoming Second Edition):** Isa. 46:9-11; Matt. 6:8; Matt. 10:29-31; Luke 12:32; Acts 17:18; Rom. 8:15; Rom. 8:28-32; Eph. 1:3-6; Eph. 1:11.
+
+<!-- ED2:END -->
+
 
 [^c5-clark]: Gordon H. Clark, "Supralapsarianism" (pristinegrace.org); the point is developed in Clark, *Religion, Reason, and Revelation* (Philadelphia: Presbyterian and Reformed, 1961).
 
 [^c5-supra]: *Supralapsarian*: in the logical order of the decrees, the decree to elect and reprobate stands before (*supra*) the decree to permit the fall (*lapsus*). Not a claim about time -- God is outside time -- but about which purpose serves which.
 
 [^c5-dispens]: Dispensationalism divides redemptive history into eras with distinct programs for Israel and the church. The framework rejects the partition: God is outside time, and the covenant of grace is one and eternal -- one people, one unfolding sentence, no parenthesis.
+
+[^c5-seneca]: Seneca, *Moral Letters to Lucilius* 107.11, trans. Richard M. Gummere. *New in the upcoming Second Edition.*
+
+[^c5-calvin]: John Calvin, *Institutes of the Christian Religion* I.16.8, trans. Henry Beveridge. *New in the upcoming Second Edition.*

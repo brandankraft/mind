@@ -540,6 +540,18 @@ No. And I understand why this concerns you, because it concerns me too. The fram
 
 No, and here's the difference. Modalism says the Father *becomes* the Son, who *becomes* the Spirit. One person, three sequential roles. But that's not what Scripture describes. At the baptism of Jesus, the Father speaks from heaven, the Son stands in the water, and the Spirit descends like a dove. All three. Simultaneously. Not one person switching costumes. Three persons, present at the same moment, doing different things. The framework accounts for this: three simultaneous, eternal perspectives on one body of thought. The Father doesn't become the Son. The Son doesn't become the Spirit. They are three *at the same time*, and they are one *at the same time*. Modalism loses the simultaneity. The framework preserves it.
 
+<!-- ED2:START "The Trinity came from the Greeks" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"The Trinity came from the Greeks. You already said the begetting did."**
+
+I did say that about the begetting (Appendix N, Costume 21). Some of the words we use for the Trinity came later too. You won't find *Trinity* in the Bible. But you'll find the Son standing in the river, the Spirit coming down on Him like a dove, and the Father saying, *"This is my beloved Son"* (Matthew 3:16-17). Jesus told them to baptize *"in the name of the Father, and of the Son, and of the Holy Ghost"* (Matthew 28:19). That is one name and three who bear it.
+
+The Greek three that looks most like it belongs to Plotinus, and he was born more than a century after Matthew wrote. His three are also a staircase. The One is at the top, Mind is below it, and Soul is below that. Matthew has no stairs. The doctrine of the eternal begetting put a step between the Father and the Son, and I took it out because I couldn't find it in Scripture. I kept the three because I could.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "water, ice and steam" objection, added in the Second Edition, December 2026 -->
 
 *The next objection is new in the upcoming Second Edition.*

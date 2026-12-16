@@ -180,6 +180,20 @@ If you accept that, turn the page. Everything else follows.
 
 The Bible teaches it explicitly. *"In the beginning was the Word"* (John 1:1). *"Things which are seen were not made of things which do appear"* (Hebrews 11:3). *"By him all things consist"* (Colossians 1:17). The philosophy follows the Scripture, not the other way around.
 
+<!-- ED2:START "John borrowed the Word from the Greeks" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"John borrowed the Word from the Greeks."**
+
+The Greeks did use the word. *Logos* was a philosopher's term long before John, and a Jew named Philo was using it in Alexandria during the lifetime of Jesus. But look at how John begins. *"In the beginning"* is the first line of Genesis, and in Genesis God makes the world by speaking. *"By the word of the LORD were the heavens made"* (Psalm 33:6).
+
+Augustine takes some hard knocks in this book, but he is my best witness here. He had read the Platonists before he was converted, and he said that he found the Word in their books, with God in the beginning. Then he said, *"But that the Word was made flesh, and dwelt among us, I read not there."*[^c1-confessions]
+
+My favorite verse raises the same question. When Paul said, *"in him we live, and move, and have our being,"* he added, *"as certain also of your own poets have said, For we are also his offspring"* (Acts 17:28). The poet was Aratus, and he was writing about Zeus.[^c1-aratus] Paul took the line away from Zeus and gave it to the God who made the world. A Greek can say a true thing. Paul told them whose it was. Then he preached the resurrection, and some of them laughed.
+
+<!-- ED2:END -->
+
 **"If reality is just God's thought, the physical world isn't really real."**
 
 It IS real. But it's real the way a rendering is real. It has genuine substance, but the substance is derived from something more fundamental. Christ's resurrection body ate fish. Matter is real. It's just not fundamental.
@@ -211,4 +225,14 @@ The following passages speak to the themes of this chapter and are commended to 
 **Covenants of love, personal and unbreakable:** Deut. 7:6-9; Ps. 89:28-34; Ps. 105:8-10; Isa. 54:10; Jer. 32:40; Ezek. 16:60-62; Hos. 2:19-20; Mal. 2:14; Heb. 6:17-18; Heb. 8:10-12.
 
 **Plato's influence on theology (God not authoring evil -- a philosophical, not scriptural, position):** Prov. 16:4; Isa. 63:17; 2 Sam. 24:1; 1 Ki. 22:20-23; 2 Chr. 18:18-22; Ex. 4:21; Josh. 11:20; Judg. 9:23; 2 Sam. 16:10.
+
+<!-- ED2:START "The Word before the Greeks" study group, added in the Second Edition, December 2026 -->
+
+**The Word before the Greeks (new in the upcoming Second Edition):** Gen. 1:1-3; Ps. 33:6-9; Ps. 119:89; Isa. 55:10-11; John 1:1-3; John 1:14; Acts 17:22-32; Heb. 11:3; 2 Pet. 3:5.
+
+<!-- ED2:END -->
+
+[^c1-confessions]: Augustine, *Confessions* VII.9.13-14 (Nicene and Post-Nicene Fathers, series 1, vol. 1). *New in the upcoming Second Edition.*
+
+[^c1-aratus]: Aratus, *Phaenomena* 5, trans. G. R. Mair. The poem opens, "From Zeus let us begin." *New in the upcoming Second Edition.*
 

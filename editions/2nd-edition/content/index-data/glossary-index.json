@@ -5413,5 +5413,49 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Fate",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Stoics did teach fate, and Paul met some of them in Athens",
+    "section": "Chapter 5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Justin Martyr",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Justin Martyr carried Plato's sentence into the church",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Practiced righteousness",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "virtue is learned like a trade",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Pre-existence of souls",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "did I exist before I was born?",
+    "section": "Chapter 2",
+    "edition": 2
+   }
+  ]
  }
 ]

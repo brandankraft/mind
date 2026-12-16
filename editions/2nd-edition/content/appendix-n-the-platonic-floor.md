@@ -84,7 +84,7 @@ The Reformation cleared out some of the visible costumes (indulgences, Marian de
 
 What follows is the catalogue. Each entry has the same structure: the Christian appearance, the Platonic substrate, the damage, the framework's correction. The reader is invited to test his own theology against each entry. This is the mirror. The reflection belongs to the reader.
 
-**The thirty costumes at a glance.** Each is expounded in full below; this table is the map.
+**The thirty-one costumes at a glance.** Each is expounded in full below; this table is the map.
 
 | # | Costume | Wears the disguise of | The framework's answer |
 |---|---------|-----------------------|------------------------|
@@ -112,9 +112,9 @@ What follows is the catalogue. Each entry has the same structure: the Christian 
 | 22 | The Vow That Dissolves at the Grave | "Till death do us part" | Scripture never says love expires at the grave; the covenant waits for higher resolution |
 | 23 | The One-Translation Form | Defending the reliability of Scripture | Every translation is a glass; no single one is THE Bible |
 
-<!-- ED2:START Costumes 24 through 30 table rows, added in the Second Edition, December 2026 -->
+<!-- ED2:START Costumes 24 through 31 table rows, added in the Second Edition, December 2026 -->
 
-*Costumes 24 through 30 are new in the upcoming Second Edition.*
+*Costumes 24 through 31 are new in the upcoming Second Edition.*
 
 | # | Costume | Wears the disguise of | The framework's answer |
 |---|---------|-----------------------|------------------------|
@@ -125,6 +125,7 @@ What follows is the catalogue. Each entry has the same structure: the Christian 
 | 28 | The Lesser Woman | Headship and order | The order is real, and so is the equal worth |
 | 29 | The Perfect Beginning | Defending the goodness of creation | The natural was first; the story was always going to Christ |
 | 30 | The Infinite Offense | Taking sin seriously | God holds the scale, and He says what sin weighs |
+| 31 | The Practiced Righteousness | Growing more righteous by good works | Righteousness is counted, not practiced; Christ already did it |
 
 <!-- ED2:END -->
 
@@ -269,6 +270,14 @@ What follows is the catalogue. Each entry has the same structure: the Christian 
 The mechanism Plato installs to relocate the cause is *the chooser.* Republic Book X closes with the Myth of Er, where the prophet of Lachesis announces the law of the soul's choice: *"Virtue is free, and as a man honours or dishonours her he will have more or less of her; the responsibility is with the chooser -- God is justified"* (Republic X.617e, Jowett). That sentence is the founding text of the Christian free-will defense. Augustine's *De Libero Arbitrio* is Republic X.617e in Christian dress. *Aitia helomenou theos anaitios.* The chooser bears the cause. God is causeless of it. Sixteen centuries of theodicy have been Lachesis with a different name on the door.
 
 This is Plato's sentence, not Scripture's, and the Christian tradition has built its entire theodicy on a sentence Plato wrote rather than the sentence Isaiah wrote.
+
+<!-- ED2:START Justin Martyr paragraph of Costume 13, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Justin Martyr carried Plato's sentence into the church more than two hundred years before Augustine. He was arguing against fate, and he said that men can't be held accountable unless they have *"the power of avoiding evil and choosing good by free choice."* Then he quoted Plato to prove it: *"The blame is his who chooses, and God is blameless."*[^n-justin] He thought that Plato had borrowed the line from Moses. Moses never wrote it. Once the blame rests on the chooser, the credit does too, and a man who chose his way into sin can choose his way out of it. That is the free-will gospel, and it's a good deal older than Arminius. Paul wrote, *"So then it is not of him that willeth, nor of him that runneth, but of God that sheweth mercy"* (Romans 9:16). Plenty of people who believe in free will are resting in Christ alone, and they are my brothers (Chapter 30). They didn't get the idea from Him.
+
+<!-- ED2:END -->
 
 **Damage:** Permission language. Secondary causes. The whole apparatus of distancing God from His own decree. The watering down of Isaiah 45:7. The free-will defense in its various Christian forms. The sovereignty of God softened to fit Plato's ethical category.
 
@@ -520,6 +529,22 @@ I can show the outline in Plato, and I can show it in Origen. I won't claim that
 
 <!-- ED2:END -->
 
+<!-- ED2:START Costume 31, The Practiced Righteousness, added in the Second Edition, December 2026 -->
+
+### Costume 31: The Practiced Righteousness
+
+*This costume is new in the upcoming Second Edition.*
+
+**Christian appearance:** Growing more righteous before God by doing good works.
+
+**Platonic substrate:** This is Aristotle again. He taught that virtue is learned like a trade. Men become builders by building, and *"we become just by doing just acts."*[^n-practice] That's good advice for learning the lyre. Rome says that grace has to come first, and I'll give them that. But it also says that a man's righteousness is *"increased before God through good works,"* and it curses anybody who calls those works only the fruit.[^n-trent] Luther saw where that leads. The righteousness of God, he said, *"is not acquired by means of acts frequently repeated, as Aristotle taught."*[^n-heidelberg] Aristotle is in the Mass too. Aquinas used his categories to explain how bread could stop being bread and go on looking and tasting like it.[^n-accidents]
+
+**Damage:** Nobody can tell you when you've practiced enough. Protestants do this too, every time a man looks over his week to find out whether God is still pleased with him.
+
+**Framework correction:** *"To him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness"* (Romans 4:5). Somebody else did the just acts. *"By the obedience of one shall many be made righteous"* (Romans 5:19). Good works are fruit, and fruit has never made a tree. As for the bread, Jesus was holding it in His own hand when He said, *"This is my body"* (Luke 22:19). *When the floor swaps, the practicing is over, because Christ already did it.*
+
+<!-- ED2:END -->
+
 ## Part IV: The Floor Swap -- Operational Idealism as the Alternative
 
 The floor swap is the whole framework in one move. *Keep Plato's idealism. Reject Plato's anthropology and ethics. Name the Mind.* That is the alternative floor.
@@ -574,9 +599,9 @@ What follows is a self-test. The questions are diagnostic. Honest answers will r
 
 12. *When someone calls the King James the only true Bible, or calls the critical text the only true Greek, what is your inner response?* If it is agreement, Plato is in your floor under Costume 23.
 
-<!-- ED2:START Costumes 24 through 30 diagnostic questions, added in the Second Edition, December 2026 -->
+<!-- ED2:START Costumes 24 through 31 diagnostic questions, added in the Second Edition, December 2026 -->
 
-*The next seven questions are new in the upcoming Second Edition.*
+*The next eight questions are new in the upcoming Second Edition.*
 
 13. *When you picture the risen saints, are they still men and women?* If they've faded into something in between, Plato is in your floor under Costume 24.
 
@@ -592,6 +617,8 @@ What follows is a self-test. The questions are diagnostic. Honest answers will r
 
 19. *How do you know what a sin weighs?* If you worked it out from the rank of the One offended, the Greeks are in your floor under Costume 30.
 
+20. *Are you more righteous today than the day you first believed?* If you think so, the Greeks are in your floor under Costume 31.
+
 <!-- ED2:END -->
 
 The list could be longer. The principle is the same. *Where Plato lives, the test reveals.* Where the floor is operational idealism, the test produces no recoil.
@@ -603,6 +630,33 @@ The floor swap is not a doctrinal change. It is a metaphysical replacement. The 
 The framework does not promise immediate clarity. It promises a floor that does not collapse under the weight of Scripture's actual claims. Plato's floor collapsed under Isaiah 45:7. Plato's floor collapsed under the resurrection of the body. Plato's floor collapsed under the marriage supper of the Lamb. Plato's floor has been collapsing wherever Scripture has been read seriously, for centuries, and the saints who noticed the collapse usually had no alternative offered to them. *The framework is the alternative.*
 
 If the reader has come this far, the reader has heard the diagnosis under all the diagnoses. The work of the framework is to swap the floor. The work of the saint is to live on the new floor and let the costumes fall off as they will.
+
+<!-- ED2:START "An Objection and an Answer" section, added in the Second Edition, December 2026 -->
+
+## An Objection and an Answer
+
+*This section is new in the upcoming Second Edition.*
+
+**"You're poisoning the well. A doctrine isn't false because a pagan said it first."**
+
+That's right, and I'd be a hypocrite to argue. I condemned guilt by association in Costume 20, and I kept Plato's best idea for myself. If all I had shown is that Plato said a thing, I would have shown nothing.
+
+Scripture has to do the convicting. God says, *"I make peace, and create evil"* (Isaiah 45:7). The doctrine that He doesn't is false because of that verse, and it would be false if Plato had never been born. Plato answers a different question. When a doctrine is missing from the Bible and nearly everybody believes it, I want to know where they got it.
+
+So hold me to that order. If you find a costume in this appendix where I named the Greek and never gave you the Scripture, there or in the chapter it points to or in the list below, don't take my word for it.
+
+**Scripture for the costumes that cite little of their own:**
+
+- **Costume 1, Tradition Over Scripture:** Isa. 8:20; Mark 7:6-13; Acts 17:11; Col. 2:8.
+- **Costume 2, Phariseeism:** Matt. 23:23-28; Mark 2:27; Luke 18:9-14.
+- **Costume 3, Gospelism:** 1 Cor. 13:1-3; 1 John 4:20-21.
+- **Costume 5, Fence-Policing:** John 10:9; Rom. 14:4; Rom. 15:7.
+- **Costume 7, The Institutional Church Model:** Matt. 18:20; 1 Cor. 12:27; 1 Pet. 2:5.
+- **Costume 11, Iconoclast Overreach:** Ex. 20:4-5; John 10:11; John 15:1; Rev. 1:13-16.
+- **Costume 17, The Disembodied Atonement Theories:** Isa. 53:5-6; Col. 1:21-22; Heb. 10:5-10; 1 Pet. 2:24.
+- **Costume 20, The Platonic Method of Critique:** Prov. 18:13; John 7:24; John 7:51; 2 Tim. 2:24-25.
+
+<!-- ED2:END -->
 
 ## Closing Note
 
@@ -637,5 +691,15 @@ This framework is not *the* recovery of something lost for sixteen hundred years
 [^n-offense]: Aristotle, *Nicomachean Ethics* V.5, trans. W. D. Ross. Aquinas, *Summa Theologiae* III, q. 1, a. 2, reply to objection 2.
 
 [^n-richardson]: Samuel Richardson, *A Discourse of the Torments of Hell* (London, 1658), quoted from the Boston reprint of 1833, 83. He went on from there to universalism, and I answer him in Appendix A3.
+
+[^n-justin]: Justin Martyr, *First Apology* 43-44 (Ante-Nicene Fathers, vol. 1), quoting *Republic* X.617e.
+
+[^n-practice]: Aristotle, *Nicomachean Ethics* II.1, trans. W. D. Ross.
+
+[^n-trent]: Council of Trent, Session 6 (1547), Decree on Justification, Canon 24.
+
+[^n-heidelberg]: Martin Luther, *Heidelberg Disputation* (1518), proof of thesis 25.
+
+[^n-accidents]: Aquinas, *Summa Theologiae* III, qq. 75-77, on what he calls the substance of the bread and its accidents.
 
 [^n-sacrament2]: On *sacrament*, see the fuller note at its first use earlier in this appendix -- it always means rendering, never causation.

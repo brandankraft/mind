@@ -205,6 +205,20 @@ That leaves me with a question that I can't answer. How does God think a time th
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Did I exist before I was born?" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"If I've always been a thought in the mind of God, did I exist before I was born?"**
+
+No. God's thought of you never had a beginning, but you did. There was never a time when He didn't know you, and there was a time when you weren't. Paul says that God *"calleth those things which be not as though they were"* (Romans 4:17). A novelist can know a woman's whole life before he writes the first page, and she isn't sitting in a back room waiting for him to start. When I say that the thought is you, I mean that you are nothing apart from it.
+
+Plato went the other way. In the *Phaedo*, Socrates argues that if the ideas existed before we were born, *"then our souls must have existed before we were born."*[^c2-phaedo] Origen brought that into the church, and he used it on Jacob and Esau. He said that God loved Jacob *"according to the deserts of his previous life."*[^c2-origen] Paul had already shut that door: *"the children being not yet born, neither having done any good or evil"* (Romans 9:11). If you had lived before, God might have chosen you for something you did there.
+
+Some predestinarians have taught that the elect were alive in heaven before the world was made. I called that Gnostic in 2008, and I wouldn't allow it to be promoted on my website. God *"formeth the spirit of man within him"* (Zechariah 12:1). Only one man was ever somebody before He was born, and He said, *"Before Abraham was, I am"* (John 8:58).
+
+<!-- ED2:END -->
+
 > *"We are just God's eternal thoughts collapsed in a moment in time."*
 
 That's not a line in the system. That IS the system. Everything else is commentary.
@@ -233,6 +247,16 @@ The following passages speak to the themes of this chapter and are commended to 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Known before we were, made in time" study group, added in the Second Edition, December 2026 -->
+
+**Known before we were, made in time (new in the upcoming Second Edition):** Gen. 2:7; Job 33:4; Ps. 100:3; Ps. 139:15-16; Jer. 1:5; Zech. 12:1; John 3:13; John 8:58; Rom. 4:17; Rom. 9:11; 1 Cor. 15:46-47; Eph. 1:4.
+
+<!-- ED2:END -->
+
 [^c2-rendering]: *Rendering* is this book's working word for how the invisible becomes visible without becoming something else. A screen renders data into an image: the image is real, but it is not the data. So the physical world renders God's thought, the Supper renders the feast, the marriage bed renders the covenant. *Rendering* always means real expression, never a change of substance.
 
 [^c2-timaeus]: Plato, *Timaeus* 37c-38b, and on the eternal pattern, 28a-29b, trans. Benjamin Jowett. *New in the upcoming Second Edition.*
+
+[^c2-phaedo]: Plato, *Phaedo* 76e, trans. Benjamin Jowett. *New in the upcoming Second Edition.*
+
+[^c2-origen]: Origen, *De Principiis* II.9.7 (Ante-Nicene Fathers, vol. 4). *New in the upcoming Second Edition.*

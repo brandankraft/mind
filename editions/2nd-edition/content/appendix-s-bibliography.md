@@ -58,9 +58,13 @@ Augustine. *City of God* (De Civitate Dei). Book XXII, chapter 17. Argues that b
 
 Anselm of Canterbury. *Cur Deus Homo* (Why God Became Man). Circa 1098. Translated by James Gardiner Vose, 1854-1855. Public-domain text via the Christian Classics Ethereal Library, https://www.ccel.org/ccel/anselm/basic_works.html. Cited in Appendix A1, On Anselm and the Eternal Law. *New in the upcoming Second Edition.*
 
-Aquinas, Thomas. *Summa Theologiae,* Third Part, Question 1, Article 2. Thirteenth century. Says that a sin against God has a kind of infinity because of the majesty of the One offended. Cited and rejected in Appendix N, Costume 30. *New in the upcoming Second Edition.*
+Aquinas, Thomas. *Summa Theologiae,* Third Part, Question 1, Article 2. Thirteenth century. Says that a sin against God has a kind of infinity because of the majesty of the One offended. Cited and rejected in Appendix N, Costume 30. Questions 75-77, on the substance and the accidents of the bread, are cited and rejected in Costume 31. *New in the upcoming Second Edition.*
 
-Aristotle. *Nicomachean Ethics.* Book V, chapter 5. Translated by W. D. Ross. https://classics.mit.edu/Aristotle/nicomachaen.html. Says that a man who wounds an official should be punished beyond being wounded in return. Cited in Appendix N, Costume 30. *New in the upcoming Second Edition.*
+Aratus. *Phaenomena.* Third century BC. Translated by G. R. Mair, 1921. https://www.theoi.com/Text/AratusPhaenomena.html. The poem to Zeus that Paul quotes in Acts 17:28. Cited in Chapter 1. *New in the upcoming Second Edition.*
+
+Aristotle. *Nicomachean Ethics.* Book V, chapter 5. Translated by W. D. Ross. https://classics.mit.edu/Aristotle/nicomachaen.html. Says that a man who wounds an official should be punished beyond being wounded in return. Cited in Appendix N, Costume 30. Book II, chapter 1, on becoming just by doing just acts, is cited in Costume 31. *New in the upcoming Second Edition.*
+
+Augustine. *Confessions.* Book VII, chapter 9. Translated by J. G. Pilkington. https://www.newadvent.org/fathers/110107.htm. Tells what he found in the books of the Platonists, and what he didn't. Cited in Chapter 1. *New in the upcoming Second Edition.*
 
 Augustine. *On the Trinity* (De Trinitate). Book XII, chapter 7. Says that the woman, considered by herself as a helper, is not the image of God. Cited and rejected in Appendix N, Costume 28. *New in the upcoming Second Edition.*
 
@@ -68,9 +72,13 @@ Eusebius of Caesarea. *Demonstratio Evangelica* (The Proof of the Gospel). Book 
 
 John Climacus. *The Ladder of Divine Ascent.* Seventh century. Thirty steps of ascent, written for monks. Referenced in Appendix N, Costume 25. *New in the upcoming Second Edition.*
 
-Origen. *De Principiis* (On First Principles). Book II, chapter 9. Teaches that God made all rational creatures equal and alike and that their differences came from free will. Cited in Appendix N, Costume 29. *New in the upcoming Second Edition.*
+Justin Martyr. *First Apology.* Chapters 43-44. Circa AD 155. https://www.newadvent.org/fathers/0126.htm. Argues for free choice against fate and quotes Plato's *Republic* in support. Cited and rejected in Appendix N, Costume 13. *New in the upcoming Second Edition.*
+
+Origen. *De Principiis* (On First Principles). Book II, chapter 9. Teaches that God made all rational creatures equal and alike and that their differences came from free will. Cited in Appendix N, Costume 29, and in Chapter 2, where he explains God's love for Jacob by a previous life. *New in the upcoming Second Edition.*
 
 Pseudo-Dionysius. *The Celestial Hierarchy.* Chapter III, on purification, illumination and perfection. Translated by John Parker. Cited in Appendix N, Costume 25. *New in the upcoming Second Edition.*
+
+Seneca. *Moral Letters to Lucilius.* Letter 107. First century AD. Translated by Richard M. Gummere. https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_107. The Stoic teaching on fate. Cited in Chapter 5. *New in the upcoming Second Edition.*
 
 Tertullian. *On the Resurrection of the Flesh.* Chapter 3. Quotes Plato to prove the immortality of the soul. Cited in Appendix N, Costume 26. *New in the upcoming Second Edition.*
 
@@ -119,6 +127,14 @@ Berkhof, Louis. *Systematic Theology.* Grand Rapids: Wm. B. Eerdmans, 1938. The 
 Bruce, F. F. *The Canon of Scripture.* Downers Grove: InterVarsity, 1988. On the Synod of Hippo (393) and Council of Carthage (397); referenced in Chapter 26.
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. III.25.12, on the final state, is referenced in Chapter 28.
+
+<!-- ED2:START -->
+
+Calvin, John. *Institutes of the Christian Religion.* I.16.8, answering the charge that providence is the Stoics' fate. Cited in Chapter 5. *New in the upcoming Second Edition.*
+
+Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Cheung, Vincent. *The Author of Sin.* 2014. Essay collection by a Clarkian occasionalist; the one prior published affirmation that God is the author of sin without the author/cause hedge. Referenced in Appendix I.
 
@@ -175,6 +191,8 @@ Luther, Martin. *The Bondage of the Will.* 1525.
 Luther, Martin. *Preface to the New Testament.* 1522. The "right strawy epistle" (*eyn rechte stroern Epistel*) remark on James, dropped from later printings; in *Luther's Works,* vol. 35 (Philadelphia: Muhlenberg, 1960), 362. Referenced in Chapters 12 and 26.
 
 <!-- ED2:START -->
+
+Luther, Martin. *Heidelberg Disputation.* 1518. https://bookofconcord.org/other-resources/sources-and-context/heidelberg-disputation/. The proof of thesis 25, against Aristotle on righteousness, is quoted in Appendix N, Costume 31. *New in the upcoming Second Edition.*
 
 Luther, Martin. *On the Jews and Their Lies.* 1543. Advises rulers to burn the synagogues. Cited in Appendix A8, On the Jews and the State of Israel, as a wickedness this book condemns. *New in the upcoming Second Edition.*
 
@@ -356,7 +374,7 @@ Plato. *Republic.* Circa 380 BC. Translated by Benjamin Jowett (1871, public dom
 
 <!-- ED2:START -->
 
-Plato. *Symposium,* *Phaedo,* *Phaedrus,* and *Timaeus.* Translated by Benjamin Jowett. Public-domain texts via Project Gutenberg, https://www.gutenberg.org/ebooks/1600, /1658, /1636, and /1572. Cited in Appendix N, Costumes 25 through 29, along with *Republic* V.455d, and the *Timaeus* also in Chapter 2. *New in the upcoming Second Edition.*
+Plato. *Symposium,* *Phaedo,* *Phaedrus,* and *Timaeus.* Translated by Benjamin Jowett. Public-domain texts via Project Gutenberg, https://www.gutenberg.org/ebooks/1600, /1658, /1636, and /1572. Cited in Appendix N, Costumes 25 through 29, along with *Republic* V.455d, and the *Timaeus* and the *Phaedo* also in Chapter 2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
