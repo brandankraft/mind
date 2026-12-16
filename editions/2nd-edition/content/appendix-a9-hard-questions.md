@@ -35,6 +35,30 @@ And Isaiah 49:15-16 says: *"Can a woman forget her sucking child, that she shoul
 
 **For further study:** Gen. 50:20; Job 1:21; Job 2:10; Job 13:15; Job 42:1-6; Ps. 13:1-2; Ps. 119:71; Isa. 49:15-16; Isa. 53:5; Lam. 3:2; Lam. 3:21-23; Lam. 3:37-38; Amos 3:6; John 9:1-3; John 11:4; Rom. 5:3-5; Rom. 8:18; Rom. 8:28-29; 2 Cor. 4:17; Heb. 5:8; Heb. 12:5-11; James 1:2-4; 1 Pet. 1:6-7.
 
+<!-- ED2:START "On the Goodness of God" section, added in the Second Edition, December 2026 -->
+
+## On the Goodness of God
+
+*This section is new in the upcoming Second Edition.*
+
+If God authors evil, how is He good? A grieving mother will ask that before she asks anything else.
+
+Scripture doesn't dodge it. *"Thou art good, and doest good"* (Psalm 119:68). And Job said, *"Shall we receive good at the hand of God, and shall we not receive evil?"* (Job 2:10). It's the same hand.
+
+Good doesn't mean that God measures up to a standard. There's nothing over Him to measure Him by. *"There is none good but one, that is, God"* (Mark 10:18). He is the original, and whatever we call good is a copy of something in Him.
+
+The critic will say that *good* is now an empty word, and it means whatever God happens to do. It isn't empty. God showed us what is in it. He feeds sparrows. He keeps His promises. He *"spared not his own Son, but delivered him up for us all"* (Romans 8:32). He wrote the worst scene in the story, and then He walked into it and took the worst part Himself.
+
+His goodness also has an end in view, and it isn't always our comfort. *"All things work together for good to them that love God"* (Romans 8:28), and the next verse says what the good is: *"to be conformed to the image of his Son."* Joseph's brothers sold him, and he told them, *"ye thought evil against me; but God meant it unto good"* (Genesis 50:20). It was one act with two meanings in it. The evil meaning was theirs.
+
+*"The LORD is good to all"* (Psalm 145:9). He gives the reprobate rain and bread and years. I don't call that grace, and I don't call it love (Appendix A3). His goodness to His own people is another thing altogether, because it never ends in wrath.
+
+I can't tell a grieving mother why. I can tell her who. *"The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him"* (Nahum 1:7). Nahum wrote that line in the middle of a book about judgment.
+
+**For further study:** Gen. 50:20; Ex. 33:19; Ex. 34:6-7; Job 2:10; Ps. 34:8; Ps. 73:1; Ps. 73:16-28; Ps. 100:5; Ps. 119:68; Ps. 136:1; Ps. 145:9; Lam. 3:25-33; Nah. 1:7; Matt. 5:45; Mark 10:18; Rom. 2:4; Rom. 8:28-32; James 1:17.
+
+<!-- ED2:END -->
+
 ## On Natural Disasters
 
 Earthquakes, hurricanes, tsunamis, wildfires: not punishment for specific sins. Jesus addressed this directly:
@@ -176,6 +200,24 @@ The Lord's Prayer is a model, not a liturgy. Christ gave it as a pattern for pra
 *"For thine is the kingdom, and the power, and the glory, for ever"*: the sentence, compressed. Everything is His. The thought returns to the Thinker.
 
 **For further study:** 1 Chron. 29:11; Ps. 103:19; Matt. 6:5-8; Matt. 7:7-11; Luke 11:1-13; Luke 18:1-8; John 14:13-14; John 15:7; John 16:23-24; Rom. 8:26-27; Eph. 6:18; Phil. 4:6-7; Col. 4:2; 1 John 5:14-15.
+
+<!-- ED2:START "On Which Person We Pray To" section, added in the Second Edition, December 2026 -->
+
+## On Which Person We Pray To
+
+*This section is new in the upcoming Second Edition.*
+
+We pray to the Father, through the Son, in the Spirit. Paul puts all three in one verse: *"through him we both have access by one Spirit unto the Father"* (Ephesians 2:18). Jesus taught us to say *"Our Father"* (Matthew 6:9), and that's how I pray.
+
+Is it wrong to pray to Jesus? No. Stephen did it while he was dying: *"Lord Jesus, receive my spirit"* (Acts 7:59). Paul asked the Lord three times to take away his thorn (2 Corinthians 12:8-9). The Bible nearly ends with a prayer to Him: *"Even so, come, Lord Jesus"* (Revelation 22:20).
+
+I can't find a prayer in Scripture addressed to the Spirit. He is God, so I won't call it sin. But what Scripture shows Him doing is praying in us, *"with groanings which cannot be uttered"* (Romans 8:26).
+
+Nobody's prayer ever got lost because he addressed it to the wrong Person. There is one Mind, and He heard it before you said it.
+
+**For further study:** Isa. 65:24; Matt. 6:6-9; John 14:13-14; John 16:23-24; Acts 4:24-30; Acts 7:59-60; Rom. 8:15; Rom. 8:26-27; Rom. 8:34; 1 Cor. 1:2; 2 Cor. 12:8-9; Eph. 2:18; Eph. 3:14; Eph. 6:18; Heb. 4:14-16; Jude 20; Rev. 22:20.
+
+<!-- ED2:END -->
 
 ## A Final Word
 

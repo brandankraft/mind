@@ -21,6 +21,44 @@ The framework does not need a catalog. It needs the sentence. And from the sente
 
 **For further study:** Ex. 3:14; Ex. 34:6-7; Deut. 6:4; 1 Ki. 8:27; Job 11:7-9; Ps. 90:2; Ps. 139:1-12; Ps. 145:3; Isa. 6:3; Isa. 40:28; Isa. 46:9-10; Isa. 55:8-9; Jer. 23:24; Mal. 3:6; John 4:24; Rom. 11:33-36; 1 Tim. 1:17; 1 Tim. 6:15-16; James 1:17; 1 John 1:5; 1 John 4:8; Rev. 4:8.
 
+<!-- ED2:START two paragraphs on the attributes (wisdom, goodness, mercy, jealousy), added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+The list above isn't complete. God is **wise**; He made everything *"in wisdom"* (Psalm 104:24), and a story this size has no wasted scenes. He is **good**, and I take that up in Appendix A9. He is **merciful, longsuffering and true**, and He said so Himself when He passed before Moses (Exodus 34:6).
+
+And He is **jealous**. *"The LORD, whose name is Jealous, is a jealous God"* (Exodus 34:14). People stumble over that one, because they think jealousy means insecurity. I'm jealous for my wife, and she's jealous for me, and there isn't room in my heart for another woman. God calls Himself our husband (Isaiah 54:5), and a husband who didn't mind sharing his wife wouldn't love her. His jealousy is His covenant love when something tries to come between.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On the Verses Where God Repents" section, added in the Second Edition, December 2026 -->
+
+## On the Verses Where God Repents
+
+*This section is new in the upcoming Second Edition.*
+
+*"It repented the LORD that he had made man on the earth, and it grieved him at his heart"* (Genesis 6:6).
+
+Chapter 2 rests on a God who cannot change His mind, so I have to face this verse. The best place to start is 1 Samuel 15, because it says both things. The LORD says, *"It repenteth me that I have set up Saul to be king"* (1 Samuel 15:11). Then Samuel says that God *"will not lie nor repent: for he is not a man, that he should repent"* (1 Samuel 15:29). Then the chapter closes by saying that *"the LORD repented that he had made Saul king"* (1 Samuel 15:35). It's the same Hebrew word every time. The writer didn't lose his place in twenty-four verses. He meant both, and the middle verse tells us how to read the other two. God doesn't repent the way a man does.
+
+A man repents because he found something out. God didn't find anything out about Saul. He had promised the scepter to Judah centuries before (Genesis 49:10), and Saul was from Benjamin (1 Samuel 9:21).
+
+In 2005 a man on my forum asked why God regrets things in the Old Testament, and I gave him one word: *anthropomorphism*. It means that Scripture is describing God in human terms. The answer was right, and it was too short. It can leave a man thinking that God feels nothing and the Bible is only pretending that He does.
+
+He feels. He is *"angry with the wicked every day"* (Psalm 7:11). He joys over His people *"with singing"* (Zephaniah 3:17). He was grieved at His heart. Our feelings are the copy, and His are the original. The difference is that nothing ever surprises Him into one. Ours come at us from outside, and they come and go. His belong to the thought He has always been thinking. His love for the elect never started, and His hatred of sin never cools.
+
+And look at Jesus. He wept at a grave (John 11:35). He looked at the Pharisees *"with anger, being grieved for the hardness of their hearts"* (Mark 3:5). He *"rejoiced in spirit"* (Luke 10:21). A critic will say that it was only His human nature. But He told Philip, *"he that hath seen me hath seen the Father"* (John 14:9). Jesus wasn't showing us something that God isn't.
+
+The old theologians said that God is impassible. If they meant that nothing outside of God can reach in and change Him, I agree with them. If they meant that He is cold, they didn't get that from the Bible.
+
+So Genesis 6:6 shows us what God has always felt about sin, rendered in the frame where sin had filled the earth. God didn't change. The frame did. And when He turned away from the judgment He had spoken against Nineveh (Jonah 3:10), it was Nineveh that changed, and He had written that too. The warning was how He did it.
+
+This is good news for you. *"The gifts and calling of God are without repentance"* (Romans 11:29). He knew everything about you when He called you, and He will never find out something that makes Him sorry.
+
+**For further study:** Gen. 6:5-8; Ex. 32:14; Num. 23:19; 1 Sam. 15:11; 1 Sam. 15:29; 1 Sam. 15:35; Ps. 7:11; Ps. 106:45; Isa. 46:9-10; Isa. 63:9-10; Jer. 18:7-10; Hos. 11:8-9; Jonah 3:10; Jonah 4:2; Zeph. 3:17; Mal. 3:6; Mark 3:5; Luke 10:21; John 11:33-36; John 14:9; Rom. 11:29; Eph. 4:30; Heb. 13:8.
+
+<!-- ED2:END -->
+
 ## On the Divine Names
 
 The attributes are what God is. The names are how He chose to render Himself to His people. And the names are not labels. They are the substance disclosed in the language a covenant people could carry.
@@ -74,6 +112,22 @@ And to the elect, this Father is *Abba*. The Aramaic familiar form. The word a c
 The framework refuses to soften the Fatherhood with sentiment and refuses to harden it with distance. The Father is the Author who is eternally Father to the Son, eternally adopts the elect, sovereignly governs every frame of the filmstrip, gives good gifts to His children, disciplines them in love, and finally welcomes them home. *"Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God"* (1 John 3:1). What manner of love. The believer who carries the framework into the experience of Fatherhood gets to know that love by the substance, not by analogy from the man who happened to raise him.
 
 **For further study:** Deut. 32:6; 2 Sam. 7:14; Ps. 27:10; Ps. 68:5; Ps. 103:13; Isa. 9:6; Isa. 63:16; Isa. 64:8; Jer. 3:19; Mal. 1:6; Matt. 5:48; Matt. 6:6-9; Matt. 6:26-32; Matt. 7:11; Matt. 10:29-31; Matt. 11:25-27; Luke 11:13; Luke 15:11-32; John 1:14; John 1:18; John 3:16; John 5:17-23; John 14:6-11; John 17:1-26; John 20:17; Rom. 8:14-17; Rom. 8:32; 2 Cor. 6:18; Gal. 4:4-7; Eph. 1:3-6; Eph. 3:14-15; Eph. 4:6; Heb. 12:5-11; James 1:17; 1 John 3:1; 1 John 4:14-16.
+
+<!-- ED2:START "On Why We Call God He" section, added in the Second Edition, December 2026 -->
+
+## On Why We Call God "He"
+
+*This section is new in the upcoming Second Edition.*
+
+God is a Spirit (John 4:24). He doesn't have a male body, and men aren't more like Him than women are. We call Him *He* because that's how He introduced Himself. He calls Himself Father, Husband and King, and Jesus taught us to say *"Our Father"* (Matthew 6:9).
+
+He also compares Himself to a mother. *"As one whom his mother comforteth, so will I comfort you"* (Isaiah 66:13). I'm glad that's in there, and nobody should skip it. But it's a comparison, and Father is a name.
+
+There's a reason for it in the story. He is the one who comes for the bride, and every one of us is the bride, the men included. And the Son took on flesh as a man, and He's still one: *"the man Christ Jesus"* (1 Timothy 2:5). I call God what He calls Himself.
+
+**For further study:** Gen. 1:27; Ps. 47:7; Isa. 49:15; Isa. 54:5; Isa. 66:13; Hos. 2:19-20; Matt. 6:9; Matt. 23:37; John 4:24; 2 Cor. 11:2; Eph. 3:14-15; Eph. 5:31-32; 1 Tim. 2:5.
+
+<!-- ED2:END -->
 
 ## On Eternal Generation -- Why the Framework Does Not Affirm It
 
@@ -507,7 +561,7 @@ In the framework, Babel is the prototype of every human attempt to centralize po
 
 ## On the Flood
 
-The flood of Genesis 6-9 is one of the most dramatic rendering events in the entire filmstrip. God looked at the rendering and said it was corrupt. *"And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually"* (Genesis 6:5). And He wiped it, not in surprise, not in disappointment, not because the story had gone wrong, but because the decree required it. The flood was in the plan before the first drop of rain fell.
+The flood of Genesis 6-9 is one of the most dramatic rendering events in the entire filmstrip. God looked at the rendering and said it was corrupt. *"And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually"* (Genesis 6:5). And He wiped it, not in surprise, not because the story had gone wrong, but because the decree required it. The next verse says that it grieved Him, and I take that up in "On the Verses Where God Repents." The flood was in the plan before the first drop of rain fell.
 
 In the framework, the flood is the Author resetting the rendering, not starting over; the thought didn't change. Noah was preserved because Noah was always part of the thought. The ark was always in the plan. The eight souls who walked off that boat were the remnant the Author had decreed before the foundation of the world, carried through the judgment in a vessel the Author designed.
 

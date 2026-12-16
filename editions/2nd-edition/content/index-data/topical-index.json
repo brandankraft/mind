@@ -2670,6 +2670,11 @@
    {
     "phrase": "The sentence derives the attributes. It does not catalog them.",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "The list above isn't complete",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "derived from the sentence",
@@ -5350,6 +5355,11 @@
    {
     "phrase": "A husband who tells his wife he loves someone else too",
     "section": "Appendix M"
+   },
+   {
+    "phrase": "every one of us is the bride, the men included",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -8251,6 +8261,11 @@
    {
     "phrase": "Not evidence of past lives (which the framework explicitly rejects",
     "section": "Appendix A12"
+   },
+   {
+    "phrase": "He gives the reprobate rain and bread and years",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "denied",
@@ -16312,6 +16327,11 @@
    {
     "phrase": "That's not a flaw. That's engineering",
     "section": "Chapter 17"
+   },
+   {
+    "phrase": "Our feelings are the copy, and His are the original",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "feeling arrives before thought",
@@ -17110,6 +17130,11 @@
    {
     "phrase": "the Author is personal. Not a force. A Father.",
     "section": "Appendix A9"
+   },
+   {
+    "phrase": "But it's a comparison, and Father is a name",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -18546,6 +18571,11 @@
    {
     "phrase": "the flat earth, Babel, the flood, Augustinian inheritance",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "what God has always felt about sin, rendered in the frame where sin had filled the earth",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "resetting the rendering",
@@ -20777,6 +20807,11 @@
    {
     "phrase": "when the grief was the first thing you felt",
     "section": "Appendix A9"
+   },
+   {
+    "phrase": "I can't tell a grieving mother why",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -25581,6 +25616,11 @@
    {
     "phrase": "The framework has fixed truth because the Author doesn't change His mind.",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "Chapter 2 rests on a God who cannot change His mind",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -25644,6 +25684,11 @@
    {
     "phrase": "the rendering could ever coerce Him, exhaust Him, or complete Him",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "The old theologians said that God is impassible",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -28159,6 +28204,11 @@
    {
     "phrase": "Joseph was sold by his own brothers",
     "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "Joseph's brothers sold him",
+    "section": "Appendix A9",
     "edition": 2
    }
   ],
@@ -32718,6 +32768,11 @@
    {
     "phrase": "the gifts of mercy, encouragement, hospitality, exhortation, comfort, prayer",
     "section": "Chapter 24"
+   },
+   {
+    "phrase": "and He said so Himself when He passed before Moses",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -32847,6 +32902,11 @@
    {
     "phrase": "Eternal generation vs. modalism | Eternal relations without ontological derivation.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "A cup of water takes turns",
+    "section": "Chapter 6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -33957,7 +34017,7 @@
     "section": "Appendix A9"
    },
    {
-    "phrase": "Suffering and theodicy. Natural disasters.",
+    "phrase": "Natural disasters. Communication with the dead",
     "section": "Appendix B"
    }
   ],
@@ -38480,6 +38540,11 @@
    {
     "phrase": "She had come asking the pastor to pray for him.",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "We pray to the Father, through the Son, in the Spirit",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -44914,6 +44979,11 @@
    {
     "phrase": "neither the son of man, that he should repent",
     "section": "Chapter 7"
+   },
+   {
+    "phrase": "God doesn't repent the way a man does",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "God does not change His mind",
@@ -50096,6 +50166,11 @@
    {
     "phrase": "the evil spirit that troubled Saul? From the *Lord*",
     "section": "Chapter 13"
+   },
+   {
+    "phrase": "God didn't find anything out about Saul",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "the evil spirit from the Lord",
@@ -53448,6 +53523,11 @@
    {
     "phrase": "one God, three persons, no hierarchy within the Godhead.",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "Every picture from creation breaks somewhere",
+    "section": "Chapter 6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -53644,7 +53724,7 @@
     "section": "Appendix A9"
    },
    {
-    "phrase": "Suffering and theodicy. Natural disasters",
+    "phrase": "Suffering and theodicy. The goodness of God",
     "section": "Appendix B"
    },
    {
@@ -59837,6 +59917,149 @@
   ],
   "see_also": [
    "God as author of sin/evil"
+  ]
+ },
+ {
+  "term": "Jealousy of God",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "they think jealousy means insecurity",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "His jealousy is His covenant love",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Marriage",
+   "Bride of Christ"
+  ]
+ },
+ {
+  "term": "Wisdom of God",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "a story this size has no wasted scenes",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Attributes of God"
+  ]
+ },
+ {
+  "term": "Feelings of God",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "It can leave a man thinking that God feels nothing",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Jesus wasn't showing us something that God isn't",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Emotions",
+   "Impassibility, divine"
+  ]
+ },
+ {
+  "term": "Goodness of God",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Good doesn't mean that God measures up to a standard",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "God showed us what is in it",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "it isn't always our comfort",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Common grace",
+   "Attributes of God"
+  ]
+ },
+ {
+  "term": "Nineveh",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "it was Nineveh that changed, and He had written that too",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Repentance, divine (denied)"
+  ]
+ },
+ {
+  "term": "Pronoun for God",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "that's how He introduced Himself",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "He also compares Himself to a mother",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Fatherhood of God",
+   "Bride of Christ"
+  ]
+ },
+ {
+  "term": "Prayer to Jesus",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Is it wrong to pray to Jesus? No.",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Prayer",
+   "Trinity"
+  ]
+ },
+ {
+  "term": "Trinity, illustrations of the",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Every picture from creation breaks somewhere",
+    "section": "Chapter 6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Trinity",
+   "Modalism"
   ]
  }
 ]

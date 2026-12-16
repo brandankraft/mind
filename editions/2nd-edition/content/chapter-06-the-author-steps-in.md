@@ -540,6 +540,16 @@ No. And I understand why this concerns you, because it concerns me too. The fram
 
 No, and here's the difference. Modalism says the Father *becomes* the Son, who *becomes* the Spirit. One person, three sequential roles. But that's not what Scripture describes. At the baptism of Jesus, the Father speaks from heaven, the Son stands in the water, and the Spirit descends like a dove. All three. Simultaneously. Not one person switching costumes. Three persons, present at the same moment, doing different things. The framework accounts for this: three simultaneous, eternal perspectives on one body of thought. The Father doesn't become the Son. The Son doesn't become the Spirit. They are three *at the same time*, and they are one *at the same time*. Modalism loses the simultaneity. The framework preserves it.
 
+<!-- ED2:START "water, ice and steam" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Isn't the Trinity like water, ice and steam?"**
+
+Many of us learned that one in Sunday school, and it teaches the error I just answered. A cup of water takes turns. It's ice, then it's water, then it's steam. That's modalism. The egg has the opposite problem. The shell is only part of an egg, and the Son isn't part of God. Every picture from creation breaks somewhere, because nothing in creation is like Him. *"To whom then will ye liken God?"* (Isaiah 40:18).
+
+<!-- ED2:END -->
+
 **"Anyone who denies the Trinity should be cut off from fellowship."**
 
 Let me be very clear here, because this is where the drama lives, and I'm tired of it. A man's understanding of the internal relations of the Godhead is not the ground of his salvation. Christ is the ground of his salvation. I have a dear brother who denies the Trinity. I believe he is wrong. I believe the Scripture teaches three persons in one God, and I've just spent a section explaining why. But I also believe God saves His people *by His sovereign grace*, not by their ability to articulate Nicene theology. The thief on the cross didn't pass a Trinitarian exam. The infant who dies in the womb never heard the word "person." And my brother, who loves Christ, who trusts in the finished work, who rests in sovereign grace, who bears the fruit of the Spirit in his life, I will not cut him off because his vocabulary for the Godhead differs from mine.

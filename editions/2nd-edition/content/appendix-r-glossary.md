@@ -273,7 +273,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Divine attributes.** God's perfections -- aseity, immutability, omniscience, omnipotence, omnipresence, eternality, holiness, and the rest. In the framework they are not a list assembled from outside but a derivation of one sentence. Everything that exists is a thought in the Mind of God; from that, every attribute follows. One sentence, every attribute. See Aseity, Immutability, Omniscience, Omnipotence, Divine simplicity, and Appendix A1.
 
-**Divine impassibility.** The classical doctrine that God does not suffer. The framework holds it without surrendering the equally biblical claim that God purchased the church with His own blood (Acts 20:28). Both stand. The divine nature did not suffer at the level of the divine essence, but the Person who suffered IS God, and what is true of either nature can be predicated of the Person. The Son upheld all things by the word of His power (Hebrews 1:3) from within the body that was dying. The Trinity never broke; the rendering never paused; the forsakenness in the human layer was real, not theatrical. See Communicatio idiomatum, Hypostatic union, Kenosis, and Chapter 6 and Appendix A1.
+**Divine impassibility.** The classical doctrine that God does not suffer. The framework holds that nothing outside of God can reach in and change Him, and it denies that He is without feeling: He loves, He grieves, He is angry, and He rejoices, and none of it ever took Him by surprise (Appendix A1, "On the Verses Where God Repents"). The framework holds the doctrine without surrendering the equally biblical claim that God purchased the church with His own blood (Acts 20:28). Both stand. The divine nature did not suffer at the level of the divine essence, but the Person who suffered IS God, and what is true of either nature can be predicated of the Person. The Son upheld all things by the word of His power (Hebrews 1:3) from within the body that was dying. The Trinity never broke; the rendering never paused; the forsakenness in the human layer was real, not theatrical. See Communicatio idiomatum, Hypostatic union, Kenosis, and Chapter 6 and Appendix A1.
 
 **Divine names.** The names by which God revealed Himself to His covenant people. Not labels but renderings of the substance disclosed in language a covenant people could carry. Includes El, Elohim, El Shaddai, El Elyon, El Roi, Adonai, Jehovah/YHWH, and the compound Jehovah names (Jireh, Rapha, Nissi, Shalom, Ra-ah, Tsidkenu, Shammah). See Appendix A1.
 
@@ -435,6 +435,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Goel.** Hebrew for "kinsman-redeemer." The near relative who has the right and obligation to redeem his kinsman's lost inheritance, marry his widow, and avenge his blood. Boaz in the book of Ruth is the primary picture. Christ is the substance. See Chapter 9.
 
+<!-- ED2:START -->
+
+**Goodness of God.** God is the original, and whatever we call good is a copy of something in Him. He answers to no standard above Himself. His goodness is seen most clearly in the Son He did not spare, and it aims at making His people like that Son. See Theodicy, Common grace, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Great apostasy.** Not a future event on a prophecy chart but the progressive degradation of the rendering that began in the first century and has continued ever since (2 Thessalonians 2:3). Paul saw it; John named it. In the historicist framework the gospel of sovereign grace is buried under works, offers, duty faith, and institutional religion, recovered, and buried again across two millennia. Every century adds another layer of the law of Plato. See Apostasy, Historicism, Chapter 27, and Appendix A6.
 
 **Great Commission.** Christ's command to disciple the nations (Matthew 28:19). The framework keeps the command and strips the sales pitch. It is a commission to proclaim and to baptize, to announce accomplished redemption to every nation, not a mandate to manufacture decisions or persuade the unwilling across neutral ground. The nations are discipled because the elect are scattered through them, and the herald's job is to declare the finished work and leave the firmware flash to the Spirit. See Proclamation, Evangelism, Free offer, Election, and Chapter 19 and Appendix A5.
@@ -536,6 +542,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Isangeloi.** Greek *"equal unto the angels"* (Luke 20:36). The framework reads the equivalence at the specific predicates Luke names in the same verse: not dying any more, being children of God, being the children of the resurrection. The equivalence is at immortality and resurrection-sonship, not at total state-identity with angels. The saints remain embodied image-bearers, male and female, who were created very good and are perfected at the resurrection rather than unmade. See Appendix A6, *On Luke 20, Romans 7, and the Harder Passages.*
 
 **It from bit.** Physicist John Archibald Wheeler's proposal that reality is fundamentally information. The framework inverts this: "bit from God." See Chapter 3.
+
+<!-- ED2:START -->
+
+**Jealousy of God.** God's covenant love when something tries to come between Him and His people. *"The LORD, whose name is Jealous, is a jealous God"* (Exodus 34:14). It is the jealousy of a husband and has no insecurity in it. See Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Jehovah / YHWH.** The covenant name of God, formed from the tetragrammaton YHWH and traditionally vocalized (by later Christian convention) with the vowels of *Adonai*. Revealed to Moses in Exodus 3:14-15, *"I AM THAT I AM."* In the framework, this name names God as the self-existent Author whose being does not derive from anything outside Himself. Aseity in a single word. See Tetragrammaton, Divine names, and Appendix A1.
 
@@ -864,6 +876,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Rendering engine.** God's continuous act of expressing His thought as physical reality. Not a machine separate from God but God's will in action, translating the invisible thought into visible experience. The rendering engine has parameters (constraints) that determine what the output looks like. The fall degraded those parameters. The resurrection removes them. Miracles are the Author adjusting the parameters for a scene. See Chapter 3.
 
 **Renderingism / renderingist.** The framework's actual anthropology underneath the dichotomist label. There is one person, rendered. What the tradition calls "body" is the visible register; what it calls "soul" is the invisible register. They are two aspects of one rendered thought, not two substances joined together. The framework uses the dichotomist vocabulary as a translation for substance-trained readers, but the position underneath is anti-substantialist: there are no substances to count. Same person, two layers of one rendering. Dissolves the substance-dualist puzzles around the intermediate state and the resurrection body. See Appendix A4 (On Trichotomy vs. Dichotomy) and Substance dualism.
+
+<!-- ED2:START -->
+
+**Repentance of God.** Scripture's way of showing what God has always felt, rendered at the frame where it applies (Genesis 6:6; 1 Samuel 15:11). He does not repent the way a man does, because He never finds anything out. See Immutability, Anthropomorphism, Divine impassibility, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Reprobation / the reprobate.** The eternal decree of God to pass by certain individuals in His saving purpose and to author them for the display of His justice. In the framework, the reprobate bear the image of the serpent, operate on corrupt firmware without firmware flash, and are accountable for their sin though not responsible to believe a gospel never intended for them. Distinguished from damnation (the execution) and condemnation of the gospel (the eternal shame). See Equal ultimacy, Two seeds, Condemnation of the gospel, and Chapters 5 and 12.
 
