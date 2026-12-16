@@ -106,6 +106,38 @@ And if you fail (if the sin doesn't decrease, if the struggles persist, if you f
 
 Progressive sanctification produces Pharisees and broken people: pride in those who think they're succeeding, despair in those who know they're not. And both responses miss the Gospel entirely, because the Gospel says your holiness is *Christ*. Not your improvement. Not your track record. Not your upward trajectory. Christ. And Christ is finished.
 
+<!-- ED2:START "The Wretched Man" section, added in the Second Edition, December 2026 -->
+
+## The Wretched Man
+
+*This section is new in the upcoming Second Edition.*
+
+*"I find then a law, that, when I would do good, evil is present with me"* (Romans 7:21).
+
+I can be driving down the road, happy, thinking about the mercies of the Lord. Then somebody runs a red light, and one second later I'm wishing I had an app that would disable his car. I'm no better at the drive-thru, when I open the bag and find a chicken sandwich where my quarter pounder should be. I preach that God works all things for His own pleasure, and for that moment I don't believe it. I care more about my hamburger than I do about my Creator.
+
+I preached on this verse in June of 2023, and I told the people that it's more than doctrine to me. It's a mirror.
+
+Men have argued for centuries about who is talking in Romans 7. Some say that he's a lost man, or a Jew under the law who didn't have the Spirit. I leaned that way myself in 2002. Two verses pushed me there. He says, *"I am carnal, sold under sin"* (7:14), and he says that he's being brought *"into captivity"* (7:23). It sounded like defeat, and I didn't see how a Christian could say it. I believe now that the man is regenerate, and that he is Paul.
+
+Listen to what else he says. *"I delight in the law of God after the inward man"* (7:22). A lost man can't say that, and Paul tells us so in the next chapter: *"the carnal mind is enmity against God: for it is not subject to the law of God, neither indeed can be"* (8:7). This man hates the evil he does (7:15). He also changes his tense. When he talks about his old life he says, *"I was alive without the law once"* (7:9). Then he gets to the struggle, and from there on it's *I am* and *I do*.
+
+As for the captivity, a captive is a man who has been carried off by an enemy. Nobody calls him a captive if he wants to live there. The old firmware is still running (Chapter 16), and it drags Paul where the new man doesn't want to go. That's why he can say, *"it is no more I that do it, but sin that dwelleth in me"* (7:17). He isn't excusing himself, because a few verses later he calls himself wretched. He's telling us which one he is. The new man is Paul. Sin is what still lives in the house.
+
+Watch how the chapter ends. *"O wretched man that I am! who shall deliver me from the body of this death? I thank God through Jesus Christ our Lord."* You'd expect the war to be over after that. The same verse goes right on: *"So then with the mind I myself serve the law of God; but with the flesh the law of sin"* (7:24-25). Christ has already won it, and Paul is still in the fight. The body comes last, at the resurrection (Chapter 29). And the next thing he writes is, *"There is therefore now no condemnation to them which are in Christ Jesus"* (8:1). He says that with the wretched man still in the room.
+
+So I told the people to take comfort, and I'll tell you the same. I don't mean comfort in the sin. *"Shall we continue in sin, that grace may abound? God forbid"* (6:1-2). I confess mine, and I work to change what I'm enabled to change. The comfort is that there's a war at all, because a dead man doesn't fight. If you hate what you did this morning, the Spirit of God taught you to hate it. And don't be surprised if it gets louder. I'm more aware of mine now than I was when I first believed. Ask the saints in their eighties and nineties whether theirs ever stopped.
+
+I've met two men on this road who would have been embarrassed by that chapter, and I'll name them the way John Bunyan would. Mr. Pious was my pastor. He came to dinner once, sat in my living room, and asked me, "How's your piety been lately?" I told him that it was pretty good. I wasn't being honest with him, or with myself, or with God. I should have said, "Not very good. How's yours?"
+
+Mr. Cleaner told me to my face that if I wanted to be holy before the Lord, I had to stop watching TV. I came home from one of his sermons, and there was Angie, watching TV. I unplugged it. It was not a nice night in the Kraft household. She was angry with me, and she was right. There was a war going on inside my soul, and I was trying to win it by unplugging a television.
+
+Preaching like that made me miserable, because it kept me watching my own progress. If any man ever had progress to report, it was Paul. He wrote, *"O wretched man that I am,"* and then he thanked God through Jesus Christ.
+
+**For further study:** Ps. 32:1-5; Ps. 51:1-12; Prov. 24:16; Rom. 6:1-14; Rom. 7:7-25; Rom. 8:1-11; Rom. 8:23; 1 Cor. 2:14; Gal. 5:16-17; Phil. 3:12-14; 1 Tim. 1:15; 1 John 1:8-10.
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"Hebrews 12:14 commands believers to pursue holiness, proving sanctification is progressive."**

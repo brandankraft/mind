@@ -18656,6 +18656,11 @@
    {
     "phrase": "Not a demon. The flesh.",
     "section": "Appendix A2"
+   },
+   {
+    "phrase": "The comfort is that there's a war at all, because a dead man doesn't fight",
+    "section": "Chapter 18",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -36268,6 +36273,11 @@
    {
     "phrase": "the old man's corruption runs through the OS and surfaces at the application layer",
     "section": "Appendix A12"
+   },
+   {
+    "phrase": "it drags Paul where the new man doesn't want to go",
+    "section": "Chapter 18",
+    "edition": 2
    }
   ],
   "sub": "old firmware running in parallel",
@@ -41059,6 +41069,11 @@
    {
     "phrase": "*The sharpest doctrine produces the widest arms*",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "How's your piety been lately?",
+    "section": "Chapter 18",
+    "edition": 2
    }
   ],
   "sub": "produced by progressive sanctification",
@@ -60870,6 +60885,46 @@
   ],
   "see_also": [
    "All, in Scripture"
+  ]
+ },
+ {
+  "term": "Romans 7, the wretched man of",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I believe now that the man is regenerate, and that he is Paul",
+    "section": "Chapter 18",
+    "edition": 2
+   },
+   {
+    "phrase": "a captive is a man who has been carried off by an enemy",
+    "section": "Chapter 18",
+    "edition": 2
+   },
+   {
+    "phrase": "He says that with the wretched man still in the room",
+    "section": "Chapter 18",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Flesh and Spirit, conflict of",
+   "Old man / new man",
+   "Chief of sinners"
+  ]
+ },
+ {
+  "term": "Television",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I was trying to win it by unplugging a television",
+    "section": "Chapter 18",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Romans 7, the wretched man of"
   ]
  }
 ]

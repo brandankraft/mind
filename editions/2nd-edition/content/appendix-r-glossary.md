@@ -1199,5 +1199,11 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Worship.** In the framework, the whole life oriented toward the Author. Not a Sunday activity, not a musical genre, not a posture. Worship is every frame of the filmstrip lived as thought-inside-thought with the Thinker. The gathered ordinance participates in worship; it does not exhaust it. The sharpest doctrine produces the freest worship. See Chapter 10, Chapter 23, and Appendix A5.
 
+<!-- ED2:START -->
+
+**Wretched man, the.** The speaker of Romans 7:14-25. The framework holds that he is Paul, and regenerate. He delights in the law of God in the inward man and is dragged where he doesn't want to go by the old firmware still running. His war is evidence of life, and *"no condemnation"* (Romans 8:1) is the next thing Paul writes. See Firmware, Positional sanctification, and Chapter 18. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Yom.** Hebrew word translated "day" in Genesis 1. Can mean a literal day or a period of unspecified length. The ambiguity is intentional: the point is the Author, not the clock. See Chapter 4.
 </div>

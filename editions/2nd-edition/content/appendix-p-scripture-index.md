@@ -808,6 +808,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 7:2 - App. A6
 - Romans 7:4 - Ch. 20, App. M
 - Romans 7:7 - Ch. 20
+- Romans 7:21 - Ch. 18 (Ed. 2)
 - Romans 8:1 - App. A11, App. A7
 - Romans 8:2 - Ch. 20
 - Romans 8:3 - Ch. 21
