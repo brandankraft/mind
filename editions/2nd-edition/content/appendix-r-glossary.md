@@ -1099,6 +1099,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Traducianism.** The view that the soul is propagated from the parents along with the body, passed down the generations like a biological inheritance. The framework rejects it, as it rejects every inheritance mechanism for the soul. Each person is authored directly -- a specific thought in the Mind of God, *"shapen in iniquity"* (Psalm 51:5) by the Author, not handed a corrupted substance by Adam through the bloodline. The sinful nature is installed, not inherited. See Federal headship, Inherited guilt, Adam created sinful (not righteous), Four-layer model, and Chapter 11.
 
+<!-- ED2:START -->
+
+**Transhumanism.** The belief that mankind can use technology to rise above its own limits, aging and death included. Julian Huxley made the name popular in 1957. The framework welcomes the medicine and rejects the hope. It is the serpent's promise, *"Ye shall not surely die"* (Genesis 3:4), and God has already barred fallen man from living forever as he is (Genesis 3:22-24). Whether a copied mind could ever be the same man is up to God. The answer to death is the resurrection. See Higher resolution rendering, Appendix A9, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Transubstantiation.** The doctrine (rejected) that communion bread literally becomes Christ's body. Making the ceremony the substance. See Chapter 10.
 
 **Tribulation, the.** The popular name, in dispensational eschatology, for a future seven-year period of distress preceding Christ's return. The framework denies the construct: there is no scheduled seven-year tribulation on the calendar. The distress Jesus foretold in Matthew 24 fell on Jerusalem in AD 70, and what remains is the ordinary tribulation of the church between the comings -- *"In the world ye shall have tribulation"* (John 16:33). See Great tribulation, Partial preterism, Pretribulation rapture, and Appendix A6.

@@ -286,6 +286,12 @@ Cyranoski, David, and Heidi Ledford. "Genome-Edited Baby Claim Provokes Internat
 
 Barnhart, Max. "Base Editing in Human Embryos Fixes Some Mutations and Creates Others." *Chemical & Engineering News,* June 9, 2026. https://doi.org/10.47287/cen.494700.newsarticle. Cited in Appendix A7, On Genetically Modifying Unborn Children. *New in the upcoming Second Edition.*
 
+Hamzelou, Jessica. "Bryan Johnson Wants to Start a New Religion in Which 'the Body Is God.'" *MIT Technology Review,* May 5, 2025. https://www.technologyreview.com/2025/05/05/1116090/bryan-johnson-new-religion-body-is-god/. Cited in Appendix A9, On Transhumanism and the Escape from Death. *New in the upcoming Second Edition.*
+
+Huxley, Julian. "Transhumanism." In *New Bottles for New Wine,* 13-17. London: Chatto & Windus, 1957. The essay that made the name popular. Cited in Appendix A9, On Transhumanism and the Escape from Death, as a belief this book rejects. *New in the upcoming Second Edition.*
+
+Kushner, David. "How A.I. Could Reincarnate Your Dead Grandparents -- or Wipe Out Your Kids." *Rolling Stone,* September 2023. Reprinted at https://davidkushner.com/?p=1102. The source of Ray Kurzweil's words about his father in Appendix A9, On Transhumanism and the Escape from Death. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 ## Scholarship and Reference Works

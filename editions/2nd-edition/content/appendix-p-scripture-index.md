@@ -24,7 +24,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 2:19 - App. A1
 - Genesis 2:24 - Ch. 10, Ch. 29, App. A11 (Ed. 2), App. A6, App. A7, App. N
 - Genesis 2:25 - Ch. 3, Ch. 28, App. A6
-- Genesis 3:5 - App. J
+- Genesis 3:4 - App. A9 (Ed. 2)
+- Genesis 3:5 - App. A9 (Ed. 2), App. J
 - Genesis 3:6 - Ch. 13
 - Genesis 3:7 - Ch. 28, App. A6
 - Genesis 3:8 - Ch. 28
@@ -35,10 +36,13 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 3:17-18 - Ch. 3
 - Genesis 3:19 - Ch. 3, App. A11
 - Genesis 3:21 - App. A1, App. A6
-- Genesis 3:22 - Ch. 11, App. A1
+- Genesis 3:22 - Ch. 11, App. A1, App. A9 (Ed. 2)
+- Genesis 3:24 - App. A9 (Ed. 2)
 - Genesis 4:1 - Ch. 12 (Ed. 2)
 - Genesis 4:10 - Ch. 14
 - Genesis 4:25 - Ch. 12 (Ed. 2)
+- Genesis 5:27 - App. A9 (Ed. 2)
+- Genesis 5:32 - App. A9 (Ed. 2)
 - Genesis 6:2 - App. A2
 - Genesis 6:4 - App. A2
 - Genesis 6:5 - Ch. 13, Ch. 25, App. A1
@@ -226,7 +230,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Job 2:10 - Ch. 13, App. A9 (Ed. 2), App. N
 - Job 2:13 - App. A10
 - Job 11:7 - Ch. 6 (Ed. 2)
-- Job 14:5 - App. A7
+- Job 14:5 - App. A7, App. A9 (Ed. 2)
 - Job 15:14-16 - Ch. 14
 - Job 15:16 - App. A7
 - Job 22:5 - App. N (Ed. 2)
@@ -440,6 +444,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Zechariah**
 
 - Zechariah 11:12 - Ch. 26
+- Zechariah 13:7 - App. A9 (Ed. 2)
 
 **Malachi**
 
@@ -655,6 +660,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 10:27-28 - Ch. 30, App. A3
 - John 10:27-29 - Ch. 25
 - John 11:11 - App. A3
+- John 11:26 - App. A9 (Ed. 2)
 - John 11:33 - App. E
 - John 11:35 - Ch. 24, App. A1 (Ed. 2), App. A6, App. E
 - John 11:42 - Ch. 30 (Ed. 2)
@@ -732,7 +738,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:24 - App. A5 (Ed. 2)
 - Acts 17:25 - Ch. 6 (Ed. 2)
 - Acts 17:26 - App. A8 (Ed. 2)
-- Acts 17:28 - Ch. 1, Ch. 3, App. A3 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N
+- Acts 17:28 - Ch. 1, Ch. 3, App. A3 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N
 - Acts 18:24-26 - App. A7 (Ed. 2)
 - Acts 18:26 - Ch. 24
 - Acts 20:7 - App. A5 (Ed. 2)
@@ -934,7 +940,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 15:19 - App. A6
 - 1 Corinthians 15:22 - Ch. 11
 - 1 Corinthians 15:23 - App. A3 (Ed. 2)
-- 1 Corinthians 15:26 - App. A6
+- 1 Corinthians 15:26 - App. A6, App. A9 (Ed. 2)
 - 1 Corinthians 15:42-44 - Ch. 29
 - 1 Corinthians 15:46-47 - App. N (Ed. 2)
 - 1 Corinthians 15:51-52 - App. A6
@@ -1155,6 +1161,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 1:3 - Ch. 1, Ch. 6, App. A1, App. J
 - Hebrews 1:5 - App. A1, App. N
 - Hebrews 1:14 - App. A2, App. A8
+- Hebrews 2:14-15 - App. A9 (Ed. 2)
 - Hebrews 2:14-17 - Ch. 9
 - Hebrews 2:17 - App. A1
 - Hebrews 4:3 - App. A1
@@ -1257,6 +1264,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Revelation 1:6 - App. N
 - Revelation 1:8 - Ch. 6 (Ed. 2)
+- Revelation 1:18 - App. A9 (Ed. 2)
 - Revelation 1:20 - Ch. 13, App. A2
 - Revelation 3:12 - App. A1
 - Revelation 3:18 - App. A6

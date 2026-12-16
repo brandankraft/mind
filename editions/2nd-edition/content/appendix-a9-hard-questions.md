@@ -179,6 +179,36 @@ Christianity will survive the age of AI for the same reason it survived the age 
 
 **For further study:** Gen. 11:1-9; Ps. 127:1; Ps. 139:7-12; Eccl. 1:9; Isa. 29:16; Isa. 44:9-20; Isa. 45:9; Jer. 17:5; Dan. 2:21; Matt. 24:24; John 3:8; John 6:63; John 15:5; Acts 17:28-29; Rom. 1:21-25; 1 Cor. 1:19-21; 1 Cor. 2:14; Col. 1:17; Col. 2:8; 1 Tim. 6:20; 2 Tim. 3:5; Rev. 13:14-15.
 
+<!-- ED2:START "On Transhumanism and the Escape from Death" section, added in the Second Edition, December 2026 -->
+
+## On Transhumanism and the Escape from Death
+
+*This section is new in the upcoming Second Edition.*
+
+*"And the serpent said unto the woman, Ye shall not surely die"* (Genesis 3:4).
+
+In 1957 the biologist Julian Huxley wrote that the human species can transcend itself. "We need a name for this new belief," he said. "Perhaps transhumanism will serve."[^a9-huxley] He called it a belief, and he was right. Some of the people who hold it want to stop the body from aging. Some have arranged to be frozen when they die, in the hope that somebody will learn how to wake them. Some expect to have their minds copied into a machine. One of them is gathering a following under the name Don't Die. A reporter asked him if that meant there was no God in it, and he said, "We're playing with the idea that the body is God."[^a9-johnson]
+
+Eve heard the same offer. The serpent told her she wouldn't die, and in the next breath he told her, *"ye shall be as gods"* (Genesis 3:5).
+
+They are right that death is an enemy. People say at funerals that death is just a part of life, but Paul called it *"the last enemy"* (1 Corinthians 15:26), and Jesus wept at a grave. A man who hates death is seeing something true.
+
+I'm not against the medicine either. If a chip in a paralyzed man's head lets him work a computer by thinking, I thank God for it. If somebody finds a pill that slows down aging, I see nothing wrong with taking it. A man could live to be two hundred, and Noah was five hundred before he had his sons (Genesis 5:32). Methuselah lived nine hundred sixty and nine years, *"and he died"* (Genesis 5:27). No pill can keep a man going indefinitely, because *"his days are determined"* (Job 14:5). God had the number first.
+
+But God has already ruled on living forever as we are. After Adam sinned, the LORD said, *"and now, lest he put forth his hand, and take also of the tree of life, and eat, and live for ever"* (Genesis 3:22). Then He drove the man out, and He set cherubim and a flaming sword in front of that tree. For His people that was mercy. Adam would have gone on forever as he was that afternoon, ashamed and hiding from God. That is what this movement is asking for. It wants this life, with this heart, and no end to it. You could repair every cell in a man's body, and he would still need a Saviour.
+
+The copied mind comes closer to my own book. I say that a man is a thought, and that his body is the rendering. They say that a man is a pattern of information, and that the pattern can run on any machine. It sounds like the same idea until you ask whose mind he's in. Their pattern would sit on a computer that somebody owns, and it would last as long as somebody paid the electric bill. I am kept by God. *"In him we live, and move, and have our being"* (Acts 17:28). I can't see how copying a man would be possible. A copy of everything I ever said would be a very good recording. But even if it is possible, it's up to God whether the man in the machine is the man who went in (Appendix J).
+
+One of the best-known men in the movement is an inventor who lost his father when he was young. He kept his father's papers, and he had a computer built that could answer him in his father's words. He asked it what the meaning of life was, and it said, "Love." He said it "felt a lot like talking to him."[^a9-kurzweil] I can't laugh at that. He wants his father back. He is asking for the resurrection, and he's asking a machine for it.
+
+Christ didn't look for a way around death. He took on flesh and blood so *"that through death he might destroy him that had the power of death, that is, the devil; And deliver them who through fear of death were all their lifetime subject to bondage"* (Hebrews 2:14-15). There was a sword in front of the tree of life, and the LORD said, *"Awake, O sword, against my shepherd"* (Zechariah 13:7). It fell on Him. He came out the other side and said, *"I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death"* (Revelation 1:18).
+
+The tree is still there. God set a guard to *"keep the way"* of it (Genesis 3:24), and He kept it for His people. On the last page of the Bible it's growing by the river, and there is no sword. We'll eat from it in bodies that He raised, with hearts that He made new, and living forever will finally be good. Jesus said it on the road to a tomb: *"whosoever liveth and believeth in me shall never die"* (John 11:26).
+
+**For further study:** Gen. 3:4-5; Gen. 3:19-24; Gen. 5:5; Gen. 5:27; Gen. 5:32; Job 14:5; Ps. 49:6-15; Ps. 90:10-12; Eccl. 3:11; Zech. 13:7; Matt. 6:27; Matt. 26:31; Luke 12:16-21; John 11:25-26; Acts 17:28; 1 Cor. 15:26; 1 Cor. 15:50-57; Phil. 3:20-21; 1 Tim. 6:16; Heb. 2:14-15; Rev. 1:18; Rev. 2:7; Rev. 22:1-2.
+
+<!-- ED2:END -->
+
 ## On the Lord's Prayer
 
 *"After this manner therefore pray ye"* (Matthew 6:9).
@@ -222,3 +252,9 @@ Nobody's prayer ever got lost because he addressed it to the wrong Person. There
 ## A Final Word
 
 Hard questions are hard because the framework is honest. Where the sentence gives a sharp answer, it gives one. Where the framework reaches the edge of revelation, it says so. The reader who came to this appendix looking for a system that never wavers will not find one. The reader who came looking for a framework that tells the truth about what Scripture reveals and where Scripture is silent has found the right book.
+
+[^a9-huxley]: Julian Huxley, "Transhumanism," in *New Bottles for New Wine* (London: Chatto & Windus, 1957), 13-17. *New in the upcoming Second Edition.*
+
+[^a9-johnson]: Bryan Johnson, interviewed by Jessica Hamzelou, "Bryan Johnson Wants to Start a New Religion in Which 'the Body Is God,'" *MIT Technology Review,* May 5, 2025. *New in the upcoming Second Edition.*
+
+[^a9-kurzweil]: Ray Kurzweil, quoted in David Kushner, "How A.I. Could Reincarnate Your Dead Grandparents -- or Wipe Out Your Kids," *Rolling Stone,* September 2023. *New in the upcoming Second Edition.*

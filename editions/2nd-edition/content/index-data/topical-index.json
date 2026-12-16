@@ -823,6 +823,11 @@
    {
     "phrase": "prayer, retirement, aging, fear of death",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "If somebody finds a pill that slows down aging",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "increasing rendering constraints",
@@ -12694,6 +12699,11 @@
    {
     "phrase": "Seeing his days are determined, the number of his months are with thee",
     "section": "Appendix A7"
+   },
+   {
+    "phrase": "No pill can keep a man going indefinitely",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -17268,6 +17278,11 @@
    {
     "phrase": "retirement, aging, fear of death.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "Christ didn't look for a way around death",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "thoughts do not end when the hardware stops",
@@ -30941,7 +30956,7 @@
     "section": "Appendix A9"
    },
    {
-    "phrase": "Christianity in the age of AI. The Lord's Prayer",
+    "phrase": "Transhumanism. The Lord's Prayer",
     "section": "Appendix B"
    }
   ],
@@ -32416,6 +32431,11 @@
    {
     "phrase": "Identity is in the Author's continuous rendering.",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "I can't see how copying a man would be possible",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -42297,6 +42317,11 @@
    {
     "phrase": "No Ship of Theseus problem because the framework was never staked on the substrate",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "it's up to God whether the man in the machine is the man who went in",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "continuity across the seam; located in the Author's rendering",
@@ -42366,6 +42391,11 @@
    {
     "phrase": "No Ship of Theseus problem because the framework was never staked on the substrate",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "If a chip in a paralyzed man's head lets him work a computer",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "framework not staked on substrate",
@@ -48292,6 +48322,11 @@
    {
     "phrase": "It is the serpent preaching his very first sermon over again",
     "section": "Afterword"
+   },
+   {
+    "phrase": "The serpent told her she wouldn't die",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "placed in the garden by God",
@@ -55367,6 +55402,11 @@
    {
     "phrase": "the tree of life bearing fruit every month with leaves for the healing of the nations",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "On the last page of the Bible it's growing by the river",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "for the healing of the nations",
@@ -59435,6 +59475,11 @@
     "phrase": "The doctor is a man",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "I'm not against the medicine either",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -60370,6 +60415,82 @@
   "see_also": [
    "Universalism",
    "Infinite offense (Costume 30)"
+  ]
+ },
+ {
+  "term": "Transhumanism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "We need a name for this new belief",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "It wants this life, with this heart, and no end to it",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "The copied mind comes closer to my own book",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Mind uploading",
+   "Posthuman augmentation",
+   "Artificial intelligence",
+   "Fear of death",
+   "Tree of life"
+  ]
+ },
+ {
+  "term": "Huxley, Julian",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "In 1957 the biologist Julian Huxley wrote",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Transhumanism"
+  ]
+ },
+ {
+  "term": "Methuselah",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Methuselah lived nine hundred sixty and nine years",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Aging"
+  ]
+ },
+ {
+  "term": "Sword at the gate of Eden",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He set cherubim and a flaming sword in front of that tree",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "There was a sword in front of the tree of life",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Tree of life",
+   "Types and shadows"
   ]
  }
 ]
