@@ -504,9 +504,9 @@ I gave the full answer above in *On the Covenant Companion in the New Creation* 
 
 He never said it. I had it in my own memory that way until I went back and read the verse. Two passages get run together. Jesus said that in the resurrection *"they neither marry, nor are given in marriage"* (Matthew 22:30). Paul said *"there is neither male nor female: for ye are all one in Christ Jesus"* (Galatians 3:28), and he said it in the present tense, to men and women who were still men and women when they heard it. Paul was telling them how they stand in Christ. Jesus was answering a riddle about marrying. Neither one says the sexes disappear. Christ was born a man, He was raised in the same body, and our bodies will be *"fashioned like unto his glorious body"* (Philippians 3:21). He made them male and female, and He called it very good.
 
-**"Are you saying the physical union of marriage continues too?"**
+**"You're saying the physical union of marriage continues too. Scripture never says that."**
 
-I believe it does. I can't tell you for certain, and I can't tell you how it will all be worked out. Scripture never says it in so many words, which is why I left the form at the feast open above. So this is speculation, and I'm labeling it that way. But it stands on a foundation, and you ought to see the foundation before you dismiss it.
+I do believe it continues. I can't tell you for certain, and I can't tell you how it will all be worked out. Scripture never says it in so many words, which is why I left the form at the feast open above. So this is speculation, and I'm labeling it that way. But it stands on a foundation, and you ought to see the foundation before you dismiss it.
 
 Start with Christ, because His risen body is the prototype (Chapter 29). The body that went into the tomb is the body that came out. It was a man's body, circumcised on the eighth day (Luke 2:21), and it came out with even the wounds still in it (John 20:27). Ours will be *"fashioned like unto his glorious body"* (Philippians 3:21). We will be raised whole, as men and as women.
 
