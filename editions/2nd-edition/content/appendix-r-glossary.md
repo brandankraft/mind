@@ -467,6 +467,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Homologoumena.** The "undisputed" books of the Bible, those that self-authenticate clearly. Romans, Genesis, John, Isaiah, Psalms. The homologoumena interpret the antilegomena, not the other way around. See Chapter 26.
 
+<!-- ED2:START -->
+
+**Hospitality.** Love of strangers, from the Greek *philoxenia*. Scripture commands it of every believer (Romans 12:13) and requires it of an elder (1 Timothy 3:2). The framework puts the bread, the wine and the meal on one table. See Agape feast and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Humiliation of Christ.** The first of Christ's two states: His self-subjection to the constraints of His own rendering -- born, hungering, weeping, dying -- without ceasing for one instant to be God. *"But made himself of no reputation, and took upon him the form of a servant"* (Philippians 2:7). The framework reads the humiliation not as a subtraction of deity but as the Author voluntarily binding Himself to the rendering constraints He authored, the divine nature sustaining the universe from inside the body that was dying. The lowness was real; the deity never dimmed. See States of Christ (humiliation and exaltation), Kenosis, Communicatio idiomatum, Rendering constraints, and Chapter 6.
 
 **Hyper-Calvinism.** A label applied by critics (notably Phil Johnson in 2005 against Pristine Grace) to theological systems that hold divine sovereignty at its sharpest: equal ultimacy, denial of the well-meant offer, denial of duty faith. The author's response when the label was pinned on him was, *"Hyper-Calvinism is the Truth!"* The framework owns the label when it names sharp sovereignty and rejects it when it is weaponized to dismiss the system without engagement. Scripture teaches what the label caricatures. See Chapter 19 and Appendix K.
@@ -868,6 +874,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Semi-Pelagianism.** The softened view that man takes the first step toward God and grace then assists, rather than grace originating and completing salvation. Rejected. Salvation is monergistic: the Spirit flashes the firmware beneath awareness, and the will does not initiate but is rewritten. The drawing arrives at its destination because the drawing and the destination are the same work. See Monergism, Synergism, Irresistible grace, Firmware flash, Prevenient grace, and Chapters 16 and 25 and Appendix A3.
 
 **The sentence.** The foundational proposition of the entire framework: *"Everything that exists is a thought in the mind of God, sustained by His will, authored by His purpose, and held together by personal covenants of love."* Every chapter is a derivation of this sentence. See Chapter 1.
+
+<!-- ED2:START -->
+
+**Sermon.** A message spoken to the gathered church. The framework believes in preaching, and it traces the polished speech that nobody may answer to the Greek schools of rhetoric. At the very least a preacher should invite questions, even if people bring them to him privately. See Participatory ecclesiology and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 

@@ -501,6 +501,28 @@ Steward the gift you have been given. Trust the Author with the gift you have no
 
 **For further study:** Gen. 2:18; Isa. 56:3-5; Jer. 16:1-4; Matt. 19:10-12; Matt. 22:30; Luke 2:36-38; Acts 21:9; Acts 26:10; 1 Cor. 7:1-9; 1 Cor. 7:25-40; 1 Cor. 7:32-35; 2 Cor. 11:2; Eph. 5:31-32; Phil. 4:11-13; 1 Tim. 5:5; Heb. 13:5; Rev. 14:4; Rev. 19:7-9; Ps. 68:5-6.
 
+<!-- ED2:START "On Choosing a Husband or a Wife" section, added in the Second Edition, December 2026 -->
+
+## On Choosing a Husband or a Wife
+
+*This section is new in the upcoming Second Edition.*
+
+Paul gives a widow a lot of room. She may marry *"whom she will; only in the Lord"* (1 Corinthians 7:39). There's one fence, and a wide field inside it.
+
+The fence matters. Marriage makes two people one flesh, and it's hard to be one with somebody who can't share what you love most. Don't marry a person you plan to convert. That's the Spirit's work, and He never promised to do it on your schedule. If you're already married to an unbeliever, this isn't a word against your marriage. Paul tells you to stay if your spouse is willing (1 Corinthians 7:12-13).
+
+But *in the Lord* doesn't mean that he can recite the five points. It means that he's resting in Christ (Chapter 30). I'd take a kind woman with a few things wrong in her theology over a hard one who has it all right.
+
+Inside the fence, look at character. *"Favour is deceitful, and beauty is vain"* (Proverbs 31:30). Watch how he treats people who can't do anything for him. Ask the people who have known her for years. Boaz already knew about Ruth, because *"all the city of my people doth know that thou art a virtuous woman"* (Ruth 3:11). And nobody should be pushed into it. They asked Rebekah, *"Wilt thou go with this man?"* and she said, *"I will go"* (Genesis 24:58).
+
+I'm not much of an expert on dating. Angie is the only woman I ever dated, and we were together almost six years before the wedding. That's my story, and I wouldn't make a rule out of it.
+
+And if you think you chose badly, you haven't fallen out of God's plan. He authored the marriage you're in, and Appendix A11 has a word for you if it's struggling. If you aren't safe in it, read the section above called "Abuse Voids the Claim."
+
+**For further study:** Gen. 2:18; Gen. 24:1-67; Ruth 3:10-11; Prov. 12:4; Prov. 18:22; Prov. 19:14; Prov. 31:10-31; Amos 3:3; 1 Cor. 7:12-16; 1 Cor. 7:39; 2 Cor. 6:14; Eph. 5:21-33; 1 Pet. 3:1-7.
+
+<!-- ED2:END -->
+
 ## On Birth Control
 
 The church has gotten this question wrong in at least three different directions. Rome has held for more than half a century that all contraception is sin, on the grounds that every sex act must be "open to the transmission of life" (Humanae Vitae, 1968).[^a7-humanaevitae] The Quiverfull movement in Protestant evangelicalism has held that believers should take no deliberate action to limit family size at all, because "be fruitful and multiply" is read as a command every married couple must obey without restriction. And the bulk of modern evangelicalism has said nothing at all, leaving believers to muddle through on their own. The framework has an answer that differs from all three.

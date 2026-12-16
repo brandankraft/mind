@@ -98,6 +98,22 @@ I choose the second option. And Luther chose the same. And the Reformation was b
 
 This principle is not just academic. It was applied in Chapter 12 of this book, when James 3:9, *"men, which are made after the similitude of God,"* was cited as an objection to the framework's position that the image of God belongs only to the elect. And I noted there that the strongest counterargument to that framework comes from the antilegomenon. From the book in the canon that self-authenticates least clearly and has been most weaponized by works-based systems. Using the weakest book to override a framework derived from the homologoumena (Romans 9, Genesis 3:15, John 8:44) is poor hermeneutics. The clearest revelation controls the less clear. And the less clear must be read *in light of* the more clear, not the other way around.
 
+<!-- ED2:START "The Bible Records More Than It Approves" section, added in the Second Edition, December 2026 -->
+
+## The Bible Records More Than It Approves
+
+*This section is new in the upcoming Second Edition.*
+
+Here is another rule that saves a lot of trouble. The Bible reports many things that God never told anybody to do.
+
+Jephthah vowed to offer up whatever came out of his door to meet him, and his daughter came out (Judges 11:30-34). The chapter never stops to say that he was wrong. But the book ends with *"every man did that which was right in his own eyes"* (Judges 21:25), and a careful reader can work it out from there.
+
+The same is true of words. Job's friends talk for chapters, and a lot of it sounds like good theology. Then God tells Eliphaz, *"ye have not spoken of me the thing that is right"* (Job 42:7). Anybody who quotes Eliphaz had better find out whether God agreed with him.
+
+This doesn't take anything away from God's authorship. He wrote Jephthah into the story, vow and all. But ordaining something isn't the same as approving it (Chapter 14). So before we copy what somebody did in the Bible, we ought to ask whether God commanded it, or the apostles taught it to the churches, or the rest of Scripture commends it.
+
+<!-- ED2:END -->
+
 ## Esther
 
 Esther is the only book in the canon that never mentions God. Not once. Not by name, not by title, not by implication that uses the word. The providence is there: the timing of Mordecai's discovery of the assassination plot, Esther's placement in the palace, Haman's downfall at the exact moment of his greatest triumph, all of it screams divine orchestration. But the explicit authorship that is present everywhere else in Scripture is absent.
@@ -229,6 +245,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **The Word of God as living and powerful:** Heb. 4:12-13; Jer. 23:29; Acts 19:20; 1 Thess. 2:13; 1 Pet. 1:23; Isa. 55:10-11; John 6:63; John 6:68.
 
 **The clear interpreting the unclear -- hermeneutical principle:** Isa. 8:20; Luke 24:27; Luke 24:44-45; Acts 17:11; Acts 26:22-23; Rom. 4:5; James 2:17; 2 Pet. 1:19; 2 Pet. 3:16; Neh. 8:8.
+
+<!-- ED2:START "What the Bible records and what it approves" study group, added in the Second Edition, December 2026 -->
+
+**What the Bible records and what it approves (new in the upcoming Second Edition):** Judg. 11:30-40; Judg. 17:6; Judg. 21:25; 2 Sam. 11:27; Job 42:7-8; Acts 5:34-39; Rom. 15:4; 1 Cor. 10:6-11.
+
+<!-- ED2:END -->
 
 **The Bible not depending on the church for its authority:** 1 Thess. 2:13; Gal. 1:11-12; 2 Tim. 3:15; John 5:39; Deut. 4:2; Josh. 1:8; Matt. 22:29; Col. 4:16; 2 Pet. 3:15-16.
 

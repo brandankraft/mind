@@ -174,13 +174,15 @@ Erkel, Darryl. Various articles on participatory ecclesiology. pristinegrace.org
 
 <!-- ED2:START -->
 
-Erkel, Darryl. "Should Apostolic Church Practices Be Normative?"; "Church Buildings or House-Churches?"; "Should One Man Be the Dominant Focal-Point of a Church Service?"; "The Pastoral Search Committee"; "Are Seminaries Legitimate?"; and "Errors of the Invitation System." pristinegrace.org. The articles behind the Second Edition additions to Chapter 23 and Appendix A5. *New in the upcoming Second Edition.*
+Erkel, Darryl. "Should Apostolic Church Practices Be Normative?"; "Church Buildings or House-Churches?"; "Should One Man Be the Dominant Focal-Point of a Church Service?"; "The Pastoral Search Committee"; "Are Seminaries Legitimate?"; "Problems and Limitations of the Traditional Sermon Concept"; "Is My Church Really a New Testament Church?"; "Hermeneutics - A Guide to Basic Bible Interpretation"; "Qualities To Look For - Or Avoid - In A Potential Mate"; and "Errors of the Invitation System." library.pristinegrace.com. The articles behind the Second Edition additions to Chapters 23 and 26 and Appendices A5 and A7. *New in the upcoming Second Edition.*
 
 Bennett, David. *The Altar Call: Its Origins and Present Usage.* University Press of America, 2000. Cited through Emadi in Appendix A5, On the Altar Call. *New in the upcoming Second Edition.*
 
 Bennett, David Malcolm. *The Sinner's Prayer: Its Origins and Dangers.* Even Before Publishing, 2011. Cited through Emadi in Appendix A5, On the Altar Call. *New in the upcoming Second Edition.*
 
 Emadi, Sam. "The Origins of the Altar Call and the Sinner's Prayer." 9Marks, September 3, 2024. https://www.9marks.org/review/the-origins-of-the-altar-call-and-the-sinners-prayer/. A summary of Bennett's two books. Cited in Appendix A5, On the Altar Call. *New in the upcoming Second Edition.*
+
+Hatch, Edwin. *The Influence of Greek Ideas and Usages upon the Christian Church.* The Hibbert Lectures, 1888. Edited by A. M. Fairbairn. https://www.gutenberg.org/ebooks/72255. Lecture IV traces the sermon to the Greek schools of rhetoric. Cited in Appendix A5, On the Sermon. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

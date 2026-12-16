@@ -142,6 +142,20 @@ Yes, it does. And the word translated "rule" is *hegeomai*, which means to lead,
 
 The church in 1 Corinthians 14 had order without a one-man pulpit. Paul gives detailed instructions for how a participatory meeting should work: speak in turn, let others judge, let women ask their husbands at home, let all things be done decently and in order. None of those instructions require a senior pastor. They require maturity, mutual submission, and the Spirit's guidance. The assumption that chaos is the default without institutional control says more about your view of the Spirit's power than about the structure of the church.
 
+<!-- ED2:START "everybody's ignorance" and "more than one teacher" objections, added in the Second Edition, December 2026 -->
+
+*The next two objections are new in the upcoming Second Edition.*
+
+**"If everybody gets to talk, you'll just hear everybody's ignorance."**
+
+Sometimes you will. I've heard some from pulpits, too. But Paul told the ordinary saints at Rome that they were *"full of goodness, filled with all knowledge, able also to admonish one another"* (Romans 15:14). He trusted the Spirit in them. And when somebody does say something wrong, the meeting has a remedy, because the others are there to judge it (1 Corinthians 14:29). When only one man talks, nobody gets to correct him.
+
+**"More than one teacher will confuse the people."**
+
+The Bereans heard Paul himself, and they *"searched the scriptures daily, whether those things were so"* (Acts 17:11). They were called noble for it. *"Prove all things; hold fast that which is good"* (1 Thessalonians 5:21) was written to a whole church. People who hear only one man never have to prove anything. They learn to agree with him, and the day he goes wrong, they go with him.
+
+<!-- ED2:END -->
+
 **"Without church membership, there's no real accountability."**
 
 The Spirit holds me accountable. And the brethren I walk with hold me accountable through relationship, not through institutional authority. Accountability doesn't require a membership roll. It requires love, honesty, and the willingness to speak truth to one another. I have that in both churches and outside of both churches. Accountability is relational, not organizational. And reducing it to a membership card cheapens it.

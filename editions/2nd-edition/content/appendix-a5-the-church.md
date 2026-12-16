@@ -29,6 +29,14 @@ The New Testament knows nothing of a single pastor leading a church. Nothing. Ev
 
 *"Let the elders that rule well be counted worthy of double honour, especially they who labour in the word and doctrine"* (1 Timothy 5:17). Elders. Plural. Some labor in the word. Some rule. But the structure is always plural.
 
+<!-- ED2:START "pastor, elder and bishop" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+And pastor, elder and bishop are three names for the same man. Paul sent for *"the elders of the church"* (Acts 20:17). He told them that the Holy Ghost had made them *"overseers,"* which is the word translated *bishop* in other places, and he charged them *"to feed the church of God"* (Acts 20:28), which is a shepherd's work, and *pastor* means shepherd. So there is no bishop over the elders, and no pastor over them either. Every one of them ought to be *"apt to teach"* (1 Timothy 3:2), though some labor at it more than others.
+
+<!-- ED2:END -->
+
 The single-pastor model is an institutional invention. It has no precedent in Scripture and no mandate from Christ. It consolidates authority in one man, which is exactly what Christ said not to do (Matthew 23:8-11). It creates a clergy-laity divide that the New Testament never intended. And it produces the one-man pulpit problem described in Chapter 23, the ball hog who does all the speaking while the rest of the body sits mute.
 
 In the framework, plural eldership follows directly from the participatory ecclesiology of Chapter 23. The church is a body, not a business. A body doesn't have one organ that does everything while the others watch. It has many members, each contributing, each functioning, each necessary. Elders are the mature members who shepherd by example (1 Peter 5:1-3), not by hierarchical authority. They are among the flock, not above it. And there are always more than one, because no one man should carry the weight of a body alone, and no one man should be trusted with unchecked authority over the souls of others.
@@ -72,6 +80,8 @@ Paul wanted that settled first. An elder can't be *"a novice"* (1 Timothy 3:6), 
 An elder ought to be trained, and Paul told Timothy how: *"the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also"* (2 Timothy 2:2). One man teaches another in the church, where everybody can watch how he lives. A school can sharpen a gift, but only the Spirit can give one.
 
 The critic will say that Titus was sent to Crete from somewhere else, and he was. But he was sent to set elders in place there, and then Paul called him away (Titus 3:12).
+
+A church without a pastor is still a church. Paul and Barnabas came back through cities where the disciples were already gathered, and then they ordained elders for them (Acts 14:21-23). The church came first.
 
 So before a church sends off for a stranger, it ought to look down its own rows. And if nobody is ready yet, it can start teaching the faithful men it has.
 
@@ -118,6 +128,24 @@ In the participatory model (Chapter 23), every believer contributes. No one man 
 The truth is free. This book is free. Paul's tent-making was the prototype. And the man who gives the gospel away without charge is the man whose conscience is freest to say what the gospel actually teaches.
 
 **For further study:** Acts 18:3; Acts 20:33-35; 1 Cor. 9:1-18; 2 Cor. 11:7-9; 2 Cor. 12:14; 1 Thess. 2:9; 2 Thess. 3:7-9; 1 Tim. 5:17-18; 1 Pet. 5:2; John 10:12-13; Matt. 10:8.
+
+<!-- ED2:START "On the Sermon" section, added in the Second Edition, December 2026 -->
+
+## On the Sermon
+
+*This section is new in the upcoming Second Edition.*
+
+I preach, and I believe in preaching. *"Preach the word"* (2 Timothy 4:2) is still in the Bible. But the polished speech that nobody may answer isn't the only way Scripture shows us, and it has a history.
+
+Paul *"reasoned with them out of the scriptures"* (Acts 17:2). When Luke says that Paul *preached* at Troas until midnight (Acts 20:7), he uses that same Greek word, the one that gives us *dialogue*. The word can also mean a plain address, so I won't build a doctrine on it. But the church at Corinth was told to judge what the prophets said (1 Corinthians 14:29), and people can't do that if they're never allowed to speak. When Jesus was twelve, they found Him among the teachers, *"both hearing them, and asking them questions"* (Luke 2:46).
+
+The change came later. Edwin Hatch traced it in his lectures of 1888. The great preachers of the fourth century had been trained in the Greek schools of rhetoric, and he said of the sermon that "its form came from the sophists." The crowds applauded. Chrysostom was one of the best of those preachers, and he complained that people wanted sermons "that will delight your ears with their intonation and the structure of their phrases, just as if you were listening to singers and lute-players."[^a5-hatch] Paul had come to Corinth *"not with excellency of speech"* (1 Corinthians 2:1).
+
+At a fellowship I used to attend in St. Louis, the pastor taught, and then anyone could ask a question or make a comment. I wrote at the time that it was wonderful. Not every church will do that. But at the very least, a preacher should invite questions, even if people bring them to him privately. A sermon ought to be able to survive a question.
+
+**For further study:** Neh. 8:8; Luke 2:46-47; Acts 17:2-3; Acts 17:11; Acts 18:4; Acts 19:8-10; Acts 20:7-11; 1 Cor. 1:17; 1 Cor. 2:1-5; 1 Cor. 14:26-33; 1 Thess. 5:19-21; 2 Tim. 4:2; 1 John 4:1.
+
+<!-- ED2:END -->
 
 ## On Church Discipline
 
@@ -188,6 +216,46 @@ I say this carefully, because many believers I love worship in traditions where 
 The question is not "is it sin to own an icon?" The question is "does the icon lead you to Christ, or does it stop your eyes before you get there?" Conscience decides. But the invisible is always more real than the visible. And the Christ who said *"God is a Spirit: and they that worship him must worship him in spirit and in truth"* (John 4:24) did not leave a portrait.
 
 **For further study:** Ex. 20:4-5; Ex. 32:1-6; Deut. 4:15-19; Deut. 27:15; 1 Kings 8:27; Ps. 50:8-15; Ps. 115:4-8; Isa. 1:11-17; Isa. 40:18; Isa. 44:9-20; Isa. 66:1-2; Jer. 7:4; Matt. 15:8-9; John 4:21-24; Acts 7:48-50; Acts 17:24-25; Acts 17:29; Col. 2:20-23; Heb. 8:1-5; Heb. 9:11-14; Heb. 10:1.
+
+<!-- ED2:START "On Church Buildings" section, added in the Second Edition, December 2026 -->
+
+## On Church Buildings
+
+*This section is new in the upcoming Second Edition.*
+
+Paul told the Corinthians, *"ye are God's building"* (1 Corinthians 3:9), and he was talking to people. The first Christians met in homes. Paul greeted *"the church that is in their house"* (Romans 16:5), and he never told them to put up something bigger.
+
+A building isn't a sin. I go to church in one. But a room teaches people what to do in it. In 2001 I wrote a letter to my elders, and I asked them, "How can you mutually edify one another if you're staring at the back of everyone's head?" I'd still ask it. Pews that all face one man tell everybody else to be quiet.
+
+A building also costs money. When Paul went up to Jerusalem, the apostles there asked him for one thing, *"that we should remember the poor"* (Galatians 2:10). A church that can pay for a room it uses a few hours a week, and can't help a widow sitting in it, has its order backward.
+
+Darryl Erkel quotes a line from John Newton: "Let not him who worships under a steeple condemn him who worships under a chimney."[^a5-newton] I'd add that the man under the chimney shouldn't condemn the man under the steeple, either.
+
+God *"dwelleth not in temples made with hands"* (Acts 17:24). The temple was the shadow, and His people are the substance. If the building burned down tonight, the church would still be there in the morning.
+
+**For further study:** John 4:20-24; Acts 2:46; Acts 5:42; Acts 7:48-50; Acts 17:24; Acts 20:20; Rom. 16:5; 1 Cor. 3:9-17; 1 Cor. 16:19; Gal. 2:10; Eph. 2:19-22; Col. 4:15; Philem. 1:2; Heb. 11:8-10; 1 Pet. 2:5.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Hospitality" section, added in the Second Edition, December 2026 -->
+
+## On Hospitality
+
+*This section is new in the upcoming Second Edition.*
+
+In October of 2002 I visited a small fellowship in St. Louis for the first time. I'd had bad experiences at my last church, and I was so afraid of these new people that I turned the car around and sat in a McDonald's parking lot to pray. Then I went in. There was teaching and singing, and then we all moved into the kitchen. We filled paper plates, sat down together at one large table, and had the bread and the wine. I wrote afterward that I thought I had found a new home.
+
+They kept the bread and the wine separate from the meal, and I think it ought to be one meal. Jesus took the bread *"as they were eating"* (Matthew 26:26). The bread, the wine and the food belong on the same table, with everybody celebrating (Chapter 10). *"For we being many are one bread, and one body"* (1 Corinthians 10:17).
+
+What those people did for me that day is hospitality. Paul says to be *"given to hospitality"* (Romans 12:13). Peter says to do it *"without grudging"* (1 Peter 4:9), because he knew us. The Greek word means love of strangers, so it's more than having your friends over. *"Be not forgetful to entertain strangers: for thereby some have entertained angels unawares"* (Hebrews 13:2).
+
+It's required of an elder too, and it sits right beside *"apt to teach"* (1 Timothy 3:2). Churches ask a man what he believes. They ought to ask who has eaten at his table.
+
+We were strangers first, and Christ has a place for us at His table (Luke 22:30). Nobody needs a nice house to show that to somebody else. Paper plates will do.
+
+**For further study:** Gen. 18:1-8; Lev. 19:34; Isa. 58:7; Matt. 25:35-40; Matt. 26:26-29; Luke 14:12-14; Acts 2:46; Acts 16:15; Acts 28:7; Rom. 12:13; 1 Cor. 10:16-17; 1 Cor. 11:20-34; Eph. 2:19; 1 Tim. 3:2; 1 Tim. 5:10; Titus 1:8; Heb. 13:2; 1 Pet. 4:9; 3 John 5-8.
+
+<!-- ED2:END -->
 
 ## On Evangelism and Soul Winning
 
@@ -282,5 +350,9 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-trent]: Council of Trent, Fourth Session (8 April 1546), *Decretum de canonicis scripturis*, which received the books "with equal devotion and reverence" (*pari pietatis affectu*), deuterocanon included, with an anathema on dissenters. No Protestant delegates participated.
 
 [^a5-calvin1559]: The French (Gallican) Confession of 1559, drafted on Calvin's model, is the first Reformed confession to enumerate the sixty-six-book canon and exclude the Apocrypha (Arts. III-IV); the Belgic Confession (1561, Arts. 4-6) and the Westminster Confession (1646, 1.2-3) followed. Andreas Karlstadt's *De canonicis scripturis* (1520) had earlier demoted the Apocrypha but without a binding confessional list.
+
+[^a5-hatch]: Edwin Hatch, *The Influence of Greek Ideas and Usages upon the Christian Church*, The Hibbert Lectures, 1888, ed. A. M. Fairbairn, Lecture IV, 108-111. The Chrysostom quotation is from his thirtieth homily on Acts, as Hatch gives it.
+
+[^a5-newton]: Quoted in Darryl Erkel, "Church Buildings or House-Churches?", library.pristinegrace.com. Erkel doesn't say where Newton wrote it.
 
 [^a5-altar]: David Bennett, *The Altar Call: Its Origins and Present Usage* (University Press of America, 2000) and *The Sinner's Prayer: Its Origins and Dangers* (Even Before Publishing, 2011), as summarized by Sam Emadi, "The Origins of the Altar Call and the Sinner's Prayer," 9Marks, September 3, 2024. See also Darryl Erkel, "Errors of the Invitation System," pristinegrace.org.
