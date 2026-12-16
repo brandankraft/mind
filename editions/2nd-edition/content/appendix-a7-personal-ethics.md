@@ -185,6 +185,28 @@ Paul also says, *"Let your women keep silence in the churches"* (1 Corinthians 1
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Being a Man" section, added in the Second Edition, December 2026 -->
+
+## On Being a Man
+
+*This section is new in the upcoming Second Edition.*
+
+*"Watch ye, stand fast in the faith, quit you like men, be strong. Let all your things be done with charity"* (1 Corinthians 16:13-14).
+
+Paul put both halves in one breath. Most men have only been told the first one.
+
+I can't stand the strut. The conservatives have one and so do the liberals, and I think both are fear. A man who has to be seen as strong is worried that he isn't. Moses faced down Pharaoh, and he was *"very meek, above all the men which were upon the face of the earth"* (Numbers 12:3). And when the Lord described His own heart, He said, *"I am meek and lowly in heart"* (Matthew 11:29).
+
+Strength is for covering people. A good man goes first into the hard thing and takes the smaller piece. He says he's sorry. He can be gentle all day, and when somebody has to stand in the door, he stands in it, and then he goes back to being gentle.
+
+Men are also lonelier than they'll tell you. David and Jonathan *"wept one with another"* (1 Samuel 20:41), and nobody thought less of them. Elijah was so worn out that he asked to die, and God didn't lecture him. He let him sleep, and He fed him (1 Kings 19:4-6). If you're carrying something, tell one man you trust. *"Woe to him that is alone when he falleth"* (Ecclesiastes 4:10).
+
+I've said hard things to men in this book, and I meant them. But if you're the man who gets up tired, goes to work, comes home and is kind, and nobody has thanked you in a while, then thank you. You look more like Christ than the loud ones do.
+
+**For further study:** Num. 12:3; 1 Sam. 18:1-4; 1 Sam. 20:41-42; 1 Kings 19:1-8; Prov. 27:17; Eccl. 4:9-12; Matt. 11:28-30; John 11:33-36; John 13:1-17; 1 Cor. 16:13-14; Eph. 5:25-29; Eph. 6:4; 1 Thess. 2:7-11.
+
+<!-- ED2:END -->
+
 ## On Homosexuality and God's Love
 
 God loves homosexuals. He also hates homosexuals. The difference is not the sin. The difference is the seed.

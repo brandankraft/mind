@@ -551,6 +551,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Marriage supper of the Lamb.** See *Eschatological feast*.
 
+<!-- ED2:START -->
+
+**Masculinity.** In the framework, strength that covers other people and has nothing to prove. Its pattern is Christ, who said, *"I am meek and lowly in heart"* (Matthew 11:29). The strut, in any political color, is fear dressed as strength. See Appendix A7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Mass of sin.** John Gill's expression in his commentary on 2 Corinthians 5:21. Christ "was treated by the justice of God as if he had been not only a sinner, but a mass of sin; for to be made sin is a stronger expression than to be made a sinner." Defended in the framework as the depth Paul's verse actually requires. See Appendix A1.
 
 **Materialism.** The ontological position that matter is fundamental and mind is emergent. Rejected throughout the framework. See Chapters 1, 17, 25, and Appendix J.

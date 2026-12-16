@@ -100,6 +100,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Numbers 1:3 - App. A8 (Ed. 2)
 - Numbers 12:1-10 - App. A8 (Ed. 2)
+- Numbers 12:3 - App. A7 (Ed. 2)
 - Numbers 21:4-9 - Ch. 9
 - Numbers 21:8 - Ch. 9
 - Numbers 22:28 - App. A9
@@ -154,12 +155,17 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Samuel 16:14 - Ch. 13
 - 1 Samuel 18:1-3 - App. A6
 - 1 Samuel 19:10 - App. A8 (Ed. 2)
+- 1 Samuel 20:41 - App. A7 (Ed. 2)
 - 1 Samuel 25:3 - App. A7 (Ed. 2)
 
 **2 Samuel**
 
 - 2 Samuel 11:15 - App. A8 (Ed. 2)
 - 2 Samuel 12:23 - App. A12, App. A3
+
+**1 Kings**
+
+- 1 Kings 19:4-6 - App. A7 (Ed. 2)
 
 **2 Kings**
 
@@ -269,6 +275,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Ecclesiastes 1:2 - Ch. 26
 - Ecclesiastes 3:11 - Ch. 4, Ch. 6 (Ed. 2), App. A3
+- Ecclesiastes 4:10 - App. A7 (Ed. 2)
 - Ecclesiastes 7:29 - Ch. 11
 
 **Song of Solomon**
@@ -429,6 +436,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 11:24 - Ch. 14
 - Matthew 11:25 - Ch. 6 (Ed. 2)
 - Matthew 11:27 - Ch. 6 (Ed. 2)
+- Matthew 11:29 - App. A7 (Ed. 2)
 - Matthew 12:8 - App. A1
 - Matthew 12:31 - App. A3
 - Matthew 12:34 - App. E
@@ -827,6 +835,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 15:26 - App. A6
 - 1 Corinthians 15:42-44 - Ch. 29
 - 1 Corinthians 15:51-52 - App. A6
+- 1 Corinthians 16:13-14 - App. A7 (Ed. 2)
 
 **2 Corinthians**
 

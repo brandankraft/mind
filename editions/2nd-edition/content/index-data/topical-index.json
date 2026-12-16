@@ -6598,6 +6598,11 @@
    {
     "phrase": "occasionally he would laugh out loud and touch the shoulder of whoever had spoken",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "when the Lord described His own heart",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -16038,6 +16043,11 @@
    {
     "phrase": "Moses and Elijah were recognized at the Transfiguration (Matthew 17:3)",
     "section": "Appendix A12"
+   },
+   {
+    "phrase": "Elijah was so worn out that he asked to die",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -30722,6 +30732,11 @@
    {
     "phrase": "being hurt by the church, loneliness, doubt, assurance",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "Men are also lonelier than they'll tell you",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ],
   "sub": "being a specific thought individually thought",
@@ -32336,6 +32351,11 @@
    {
     "phrase": "Moses married an Ethiopian woman",
     "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "Moses faced down Pharaoh",
+    "section": "Appendix A7",
     "edition": 2
    }
   ],
@@ -58702,6 +58722,62 @@
   "see_also": [
    "Vaccines",
    "Conscience, liberty of"
+  ]
+ },
+ {
+  "term": "Masculinity",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I can't stand the strut",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "Strength is for covering people",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Tenderness",
+   "Headship",
+   "Meekness"
+  ]
+ },
+ {
+  "term": "Meekness",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Moses faced down Pharaoh",
+    "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "when the Lord described His own heart",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Masculinity",
+   "Meekness in correction"
+  ]
+ },
+ {
+  "term": "Friendship between men",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "If you're carrying something, tell one man you trust",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "David and Jonathan",
+   "Loneliness"
   ]
  }
 ]
