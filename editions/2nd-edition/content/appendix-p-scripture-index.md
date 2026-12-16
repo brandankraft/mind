@@ -530,6 +530,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 17:21 - Ch. 27
 - Luke 18:9-14 - App. A7
 - Luke 18:10-14 - Ch. 14
+- Luke 18:13 - App. A5 (Ed. 2)
 - Luke 19:41-42 - App. A6
 - Luke 20:34-36 - App. A6
 - Luke 20:36 - App. A6 (Ed. 2)
@@ -639,10 +640,12 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 1:7 - App. A6
 - Acts 1:9 - Ch. 29
 - Acts 1:11 - Ch. 27, App. A6
+- Acts 1:26 - Ch. 23 (Ed. 2)
 - Acts 2:5-11 - App. A8 (Ed. 2)
 - Acts 2:6-8 - App. A4
 - Acts 2:23 - Ch. 5, Ch. 14, App. A9
 - Acts 2:36 - Ch. 19
+- Acts 2:37 - App. A5 (Ed. 2)
 - Acts 2:38 - Ch. 9
 - Acts 3:1 - Ch. 9
 - Acts 4:27-28 - Ch. 13, App. N
@@ -797,6 +800,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 3:7 - App. A5
 - 1 Corinthians 3:12-15 - App. A3
 - 1 Corinthians 4:7 - Ch. 30, App. A10, App. A8 (Ed. 2)
+- 1 Corinthians 4:17 - Ch. 23 (Ed. 2)
 - 1 Corinthians 5:4 - App. A5 (Ed. 2)
 - 1 Corinthians 5:7 - Ch. 9
 - 1 Corinthians 6:2-3 - Ch. 28, App. I
@@ -821,6 +825,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 9:18 - App. A5
 - 1 Corinthians 10:4 - Ch. 9
 - 1 Corinthians 10:31 - App. N
+- 1 Corinthians 11:2 - Ch. 23 (Ed. 2)
 - 1 Corinthians 11:3 - Ch. 24
 - 1 Corinthians 11:5 - App. A7 (Ed. 2)
 - 1 Corinthians 11:15 - Ch. 24
@@ -840,6 +845,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 14:26 - Ch. 23, Ch. 24
 - 1 Corinthians 14:27 - App. A4
 - 1 Corinthians 14:34 - App. A7 (Ed. 2)
+- 1 Corinthians 14:37 - Ch. 23 (Ed. 2)
 - 1 Corinthians 14:40 - Ch. 23
 - 1 Corinthians 15:1 - Ch. 19
 - 1 Corinthians 15:1-4 - Ch. 19
@@ -995,6 +1001,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Thessalonians 1:9 - Ch. 28
 - 2 Thessalonians 2:3 - App. A6
 - 2 Thessalonians 2:11 - Ch. 13, App. A2
+- 2 Thessalonians 2:15 - Ch. 23 (Ed. 2)
 - 2 Thessalonians 3:8 - App. A5
 
 **1 Timothy**
@@ -1010,7 +1017,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 2:14 - App. A7 (Ed. 2)
 - 1 Timothy 3:2 - App. A7 (Ed. 2)
 - 1 Timothy 3:3 - App. A7
-- 1 Timothy 3:6 - Ch. 13, App. A2
+- 1 Timothy 3:6 - Ch. 13, App. A2, App. A5 (Ed. 2)
+- 1 Timothy 3:10 - App. A5 (Ed. 2)
 - 1 Timothy 3:15 - Ch. 23
 - 1 Timothy 4:1-3 - App. A6 (Ed. 2)
 - 1 Timothy 4:2 - App. A4
@@ -1024,6 +1032,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Timothy 1:9 - Ch. 2, Ch. 11, Ch. 19, Ch. 25, App. M
 - 2 Timothy 1:12 - Ch. 25
 - 2 Timothy 1:15 - App. A6
+- 2 Timothy 2:2 - App. A5 (Ed. 2)
 - 2 Timothy 2:13 - Ch. 6 (Ed. 2)
 - 2 Timothy 2:14-18 - App. A6
 - 2 Timothy 2:16-18 - App. A6
@@ -1042,6 +1051,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Titus 2:3 - App. A7 (Ed. 2)
 - Titus 2:13 - Ch. 27
 - Titus 3:4-7 - Ch. 25
+- Titus 3:12 - App. A5 (Ed. 2)
 
 **Philemon**
 
@@ -1150,6 +1160,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 1:20 - Ch. 13, App. A2
 - Revelation 3:12 - App. A1
 - Revelation 3:18 - App. A6
+- Revelation 3:20 - App. A5 (Ed. 2)
 - Revelation 4:11 - Ch. 6 (Ed. 2)
 - Revelation 5:8-9 - App. A12
 - Revelation 5:9 - Ch. 25, App. A1, App. A6, App. A8 (Ed. 2)

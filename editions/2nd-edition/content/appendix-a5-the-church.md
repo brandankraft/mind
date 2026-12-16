@@ -59,6 +59,26 @@ So what do elders do? They teach, they guide, and they go first. When Paul speak
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Raising Up Elders" section, added in the Second Edition, December 2026 -->
+
+## On Raising Up Elders
+
+*This section is new in the upcoming Second Edition.*
+
+When a church loses its pastor today, it usually forms a committee. The committee collects résumés, listens to a few sermons, and recommends a man most of the people have never met. Then everybody waits to find out what he's like.
+
+Paul wanted that settled first. An elder can't be *"a novice"* (1 Timothy 3:6), and of the deacons he says, *"let these also first be proved"* (1 Timothy 3:10). A résumé won't tell you how a man treats his wife or what he does when somebody crosses him. The people who have sat beside him for ten years already know.
+
+An elder ought to be trained, and Paul told Timothy how: *"the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also"* (2 Timothy 2:2). One man teaches another in the church, where everybody can watch how he lives. A school can sharpen a gift, but only the Spirit can give one.
+
+The critic will say that Titus was sent to Crete from somewhere else, and he was. But he was sent to set elders in place there, and then Paul called him away (Titus 3:12).
+
+So before a church sends off for a stranger, it ought to look down its own rows. And if nobody is ready yet, it can start teaching the faithful men it has.
+
+**For further study:** Acts 4:13; Acts 6:3; Acts 11:25-26; Acts 14:21-23; Acts 20:17; Acts 20:28; 1 Cor. 12:11; Eph. 4:11-12; 1 Thess. 5:12-13; 1 Tim. 3:1-10; 1 Tim. 5:22; 2 Tim. 2:2; Titus 1:5-9; 1 Pet. 5:1-3.
+
+<!-- ED2:END -->
+
 ## On Clerical Titles
 
 *"Holy and reverend is his name"* (Psalm 111:9).
@@ -183,6 +203,28 @@ The charge against me has always been that I'm "anti-evangelical." The charge is
 
 **For further study:** Ps. 110:3; Isa. 55:1-3; Matt. 11:28; John 6:37; John 6:44; John 10:27; Acts 2:39; Acts 13:48; Acts 16:14; Rom. 1:16; Rom. 8:30; 1 Cor. 1:23-24; 2 Cor. 2:14-16; 2 Tim. 2:10.
 
+<!-- ED2:START "On the Altar Call" section, added in the Second Edition, December 2026 -->
+
+## On the Altar Call
+
+*This section is new in the upcoming Second Edition.*
+
+I walked that aisle. I was ten or eleven years old, at Vacation Bible School in a Southern Baptist church, when the preacher called us up to the front. I was taken to a back room, I prayed the prayer, and I was told that my sins were forgiven. I had a piece of the gospel and not much more than that.
+
+I see nothing wrong with a preacher asking anyone who wants to talk to come and see him. That's close to how the altar call began. The historian David Bennett traces the first one to 1741, when Eleazar Wheelock's hearers were so distressed that he couldn't finish his sermon, and he asked them to come down front where he could talk with them.
+
+But it turned into a show. The camp meetings made it a regular practice, Charles Finney made it popular, and in the twentieth century the sinner's prayer was added to the end of it.[^a5-altar] Now the music plays, the preacher pleads, and the walk itself becomes the point. A man comes down with a question, and he's sent home with the announcement that he's saved because he came.
+
+No apostle ever did that. At Pentecost the hearers *"were pricked in their heart,"* and they were the ones who asked, *"what shall we do?"* (Acts 2:37). The verse most often quoted at the altar, *"Behold, I stand at the door, and knock"* (Revelation 3:20), was written to a church.
+
+I have nothing against a sinner praying, either. The publican said, *"God be merciful to me a sinner"* (Luke 18:13), and nobody had to give him the words.
+
+God has saved people who walked an aisle. I'd never tell a man he isn't saved because he did. I'd tell him that the aisle didn't do it.
+
+**For further study:** Ps. 110:3; Jonah 2:9; Luke 18:9-14; Luke 23:39-43; John 1:12-13; John 6:37; John 6:44; Acts 2:37-41; Acts 13:48; Acts 16:14; Rom. 8:16; Rom. 9:16; Rom. 10:9-10; Eph. 2:8-9; Rev. 3:14-20.
+
+<!-- ED2:END -->
+
 ## On the Great Commission and Itinerant Preaching
 
 *"Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you"* (Matthew 28:19-20).
@@ -240,3 +282,5 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-trent]: Council of Trent, Fourth Session (8 April 1546), *Decretum de canonicis scripturis*, which received the books "with equal devotion and reverence" (*pari pietatis affectu*), deuterocanon included, with an anathema on dissenters. No Protestant delegates participated.
 
 [^a5-calvin1559]: The French (Gallican) Confession of 1559, drafted on Calvin's model, is the first Reformed confession to enumerate the sixty-six-book canon and exclude the Apocrypha (Arts. III-IV); the Belgic Confession (1561, Arts. 4-6) and the Westminster Confession (1646, 1.2-3) followed. Andreas Karlstadt's *De canonicis scripturis* (1520) had earlier demoted the Apocrypha but without a binding confessional list.
+
+[^a5-altar]: David Bennett, *The Altar Call: Its Origins and Present Usage* (University Press of America, 2000) and *The Sinner's Prayer: Its Origins and Dangers* (Even Before Publishing, 2011), as summarized by Sam Emadi, "The Origins of the Altar Call and the Sinner's Prayer," 9Marks, September 3, 2024. See also Darryl Erkel, "Errors of the Invitation System," pristinegrace.org.

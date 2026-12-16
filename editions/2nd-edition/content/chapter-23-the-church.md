@@ -50,7 +50,7 @@ The critique is of the structure, not of every man stewarding it. The faithful p
 
 This is the ecclesiology that Darryl Erkel articulated and that Jon Zens has labored over for decades in his magazine *Searching Together*, and it is the ecclesiology I have held for twenty-six years. It's called participatory ecclesiology. And the New Testament shows it on nearly every page.
 
-The one-man pulpit developed gradually over the centuries as the church adopted institutional structures borrowed from Roman government and Greek philosophy. The bishop became a position of authority rather than a function of service. The pastor became a professional rather than a gifted brother among equals. The congregation became an audience rather than a body. And by the time the Reformation happened, the one-man pulpit was so entrenched that even the Reformers never questioned it. Luther changed the theology but kept the structure. Calvin changed the doctrines but kept the hierarchy. And here we are, five hundred years later, with a model of church that looks more like a Roman senate hearing than a first-century house church.
+The one-man pulpit developed gradually over the centuries as the church adopted institutional structures borrowed from Roman government and Greek philosophy. The bishop became a position of authority rather than a function of service. The pastor became a professional rather than a gifted brother among equals. The congregation became an audience rather than a body. And by the time the Reformation happened, the one-man pulpit was so entrenched that the Reformers left it standing. Luther did imagine something closer to the New Testament. In 1526 he wrote that those who wanted to be Christians in earnest "should register their names and assemble by themselves in some house to pray, to read, to baptize and to receive the sacrament." But he wouldn't start it. "I have not the requisite persons for it," he said.[^c23-luther] So Luther changed the theology but kept the structure. Calvin changed the doctrines but kept the hierarchy. And here we are, five hundred years later, with a model of church that looks more like a Roman senate hearing than a first-century house church.
 
 ## Everyone Participates
 
@@ -116,6 +116,24 @@ I'm not naive about this. I know that house churches can have problems too. Wher
 
 ## Objections and Answers
 
+<!-- ED2:START "The New Testament never commands it" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"You're describing what the early church did. The New Testament never commands it."**
+
+Some of what they did belonged to their own time. Nobody thinks we have to cast lots to fill an office because the apostles did it once (Acts 1:26). So it's fair to ask how we can tell a custom from a pattern.
+
+Paul tells us. He sent Timothy to remind the Corinthians of *"my ways which be in Christ, as I teach every where in every church"* (1 Corinthians 4:17). He praised them because they *"keep the ordinances, as I delivered them to you"* (1 Corinthians 11:2). He told the Thessalonians to *"hold the traditions which ye have been taught, whether by word, or our epistle"* (2 Thessalonians 2:15). If Paul taught it in every church and expected every church to keep it, it was more than a local custom.
+
+And the participatory meeting has more behind it than an example. At the end of 1 Corinthians 14, after Paul has told them how everyone contributes, he says, *"the things that I write unto you are the commandments of the Lord"* (1 Corinthians 14:37).
+
+The practice also grows out of the doctrine. In chapter 12 Paul teaches that the church is one body with many members, and in chapter 14 he shows us that body meeting. If we believe the first chapter, the second one ought to look familiar.
+
+I'd ask the critic to hold his own church to the same rule. The New Testament has no command for the one-man pulpit, and it has no example of one either. If a pattern without a command isn't enough for me, then a practice with neither one shouldn't be enough for him.
+
+<!-- ED2:END -->
+
 **"Hebrews 13:17 says 'obey them that have the rule over you.'"**
 
 Yes, it does. And the word translated "rule" is *hegeomai*, which means to lead, to go before, to guide. It doesn't mean to command, to legislate, or to exercise institutional authority. In a participatory model, there are leaders. Elders. Gifted men who have the Spirit's anointing to teach, exhort, and guide. They lead by spiritual gift and by example (1 Peter 5:3). They don't lead by hierarchical authority or institutional title. The passage is about recognizing and following spiritual leadership, not about submitting to an organizational flowchart.
@@ -153,4 +171,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **Membership in the body by the Spirit, not by institutional process:** 1 Cor. 12:13; 1 Cor. 12:18; Eph. 2:19-22; Eph. 4:4; Col. 1:18; Col. 1:24; Heb. 12:22-24; John 10:16; John 11:52.
 
 **"Where two or three are gathered" -- the simplicity of the assembly:** Matt. 18:20; Acts 2:42; Acts 2:46-47; 1 Cor. 11:17-18; Heb. 10:25.
+
+<!-- ED2:START "The apostolic pattern taught in every church" study group, added in the Second Edition, December 2026 -->
+
+**The apostolic pattern taught in every church (new in the upcoming Second Edition):** 1 Cor. 4:16-17; 1 Cor. 7:17; 1 Cor. 11:1-2; 1 Cor. 14:33; 1 Cor. 14:37; Phil. 3:17; Phil. 4:9; 1 Thess. 1:6-7; 2 Thess. 2:15.
+
+<!-- ED2:END -->
+
+[^c23-luther]: Martin Luther, preface to *The German Mass and Order of Divine Service* (January 1526), in B. J. Kidd, ed., *Documents Illustrative of the Continental Reformation* (Oxford: Clarendon Press, 1911), 193-202. Darryl Erkel quotes the same passage, in a later translation, in his work on house churches.
 

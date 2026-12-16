@@ -31,6 +31,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Age of accountability.** The popular belief that children below a certain age are not held guilty before God and are automatically saved if they die. The framework affirms the pastoral conclusion -- those who die in infancy are among the elect -- while rejecting the mechanism. There is no magic birthday at which guilt switches on. Condemnation operates through the application layer: a soul that cannot yet think about thinking cannot suppress the truth in unrighteousness (Romans 1:18), so the machinery of condemnation simply does not engage. The ground of the infant's salvation is election and the blood of Christ, not innocence and not an age. See Application layer, Election, Total inability, and Appendix A3.
 
+<!-- ED2:START -->
+
+**Altar call.** The practice of calling people to the front at the end of a sermon to be saved. The framework sees nothing wrong with a preacher inviting anyone who wants to talk to come and see him, and it rejects the show in which the walk becomes the point and a man is told he is saved because he came. God has saved people who walked an aisle, and the aisle did not do it. See Evangelism, Free offer, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Amillennialism.** The eschatological position that the "thousand years" of Revelation 20 is symbolic for the entire period between Christ's first and second comings. Christ is reigning now, spiritually, from the right hand of the Father. See Chapter 27.
 
 **Angelology.** The branch of theology concerned with angels, and by extension the demonic. The framework's treatment holds that the spirit world is real and wholly under the Author's hand: demons are not God's enemies but His instruments, and Satan is a tool, not a rival. See Demonology, Seed of the serpent / Seed of the woman, Quarantined, and Appendix A2.

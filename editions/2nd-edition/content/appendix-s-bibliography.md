@@ -140,6 +140,8 @@ Luther, Martin. *Preface to the New Testament.* 1522. The "right strawy epistle"
 
 Luther, Martin. *On the Jews and Their Lies.* 1543. Advises rulers to burn the synagogues. Cited in Appendix A8, On the Jews and the State of Israel, as a wickedness this book condemns. *New in the upcoming Second Edition.*
 
+Luther, Martin. Preface to *The German Mass and Order of Divine Service.* January 1526. In B. J. Kidd, ed., *Documents Illustrative of the Continental Reformation* (Oxford: Clarendon Press, 1911), 193-202. Luther's description of Christians meeting in a house, quoted in Chapter 23. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Mahan, Henry T. *Bible Class Commentary.* Multi-volume New Testament series. Darlington, England: Evangelical Press. Sovereign-grace preacher quoted in Chapters 6 and 30.
@@ -169,6 +171,18 @@ Douma, Douglas. "On Clark's Millennial Arguments." douglasdouma.com, June 2, 201
 Douma, Douglas. "Notes on Ronald H. Nash's Lecture Series: History of Philosophy and Christian Thought." douglasdouma.com, April 1, 2019. Nash's testimony that Clark's own metaphysics was Berkeleyan idealism ("in his own system of metaphysics Gordon Clark was an Idealist very much in the Berkeleyian camp," lecture 26); quoted in Appendices I and J.
 
 Erkel, Darryl. Various articles on participatory ecclesiology. pristinegrace.org. Erkel's work shaped the ecclesiology of Chapter 23 and has been the author's held position for twenty-six years.
+
+<!-- ED2:START -->
+
+Erkel, Darryl. "Should Apostolic Church Practices Be Normative?"; "Church Buildings or House-Churches?"; "Should One Man Be the Dominant Focal-Point of a Church Service?"; "The Pastoral Search Committee"; "Are Seminaries Legitimate?"; and "Errors of the Invitation System." pristinegrace.org. The articles behind the Second Edition additions to Chapter 23 and Appendix A5. *New in the upcoming Second Edition.*
+
+Bennett, David. *The Altar Call: Its Origins and Present Usage.* University Press of America, 2000. Cited through Emadi in Appendix A5, On the Altar Call. *New in the upcoming Second Edition.*
+
+Bennett, David Malcolm. *The Sinner's Prayer: Its Origins and Dangers.* Even Before Publishing, 2011. Cited through Emadi in Appendix A5, On the Altar Call. *New in the upcoming Second Edition.*
+
+Emadi, Sam. "The Origins of the Altar Call and the Sinner's Prayer." 9Marks, September 3, 2024. https://www.9marks.org/review/the-origins-of-the-altar-call-and-the-sinners-prayer/. A summary of Bennett's two books. Cited in Appendix A5, On the Altar Call. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Zens, Jon, ed. *Searching Together.* Periodical (formerly *Baptist Reformation Review*). Zens's decades of work on the participatory ekklesia and the New Testament church walked alongside Erkel's in shaping the ecclesiology of Chapter 23.
 
