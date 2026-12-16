@@ -999,6 +999,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Teleology.** The study of purpose or final ends. The framework is relentlessly teleological: everything that exists is authored by His purpose, and the fine-tuning of the world is purpose showing through, not accident surviving. Nothing is for nothing, because the Author wrote it all toward an end. See Anthropic principle, Sovereignty, Providence, Authorship, and Chapter 1 and Appendix A12.
 
+<!-- ED2:START -->
+
+**Temptation.** An enticement to sin, or a trial that shows what is in a man. Scripture uses the same Greek word for both. The framework holds that God authors every temptation and is never the tempter (James 1:13). The devil does that work, and so does a man's own lust. See Authorship, Secondary causes, and Chapter 13. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Tertullian.** Late second- and early third-century North African theologian, the first major Latin Christian writer. Applied both Ezekiel 28 (*Against Marcion* II.10) and Isaiah 14 (V.11, 17) to the devil in passing, a decade and more before Origen built the texts into the systematic angelic-fall story the church inherited. Coined much of the Latin theological vocabulary the West still uses, including *trinitas*. See Origen, Lucifer myth, and Chapter 13.
 
 **Tetelestai.** Greek for "It is finished" (John 19:30). The work of salvation is accomplished, complete, with nothing remaining. See Chapter 15.

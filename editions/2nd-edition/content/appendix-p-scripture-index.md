@@ -64,6 +64,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 17:14 - Ch. 22
 - Genesis 18:8 - App. A2
 - Genesis 18:20 - Ch. 14
+- Genesis 22:1 - Ch. 13 (Ed. 2)
 - Genesis 22:14 - App. A1
 - Genesis 24:58 - App. A7 (Ed. 2)
 - Genesis 24:67 - Ch. 10, App. A7
@@ -171,10 +172,13 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 2 Samuel 11:15 - App. A8 (Ed. 2)
 - 2 Samuel 12:23 - App. A12, App. A3
+- 2 Samuel 24:1 - Ch. 13 (Ed. 2)
+- 2 Samuel 24:10 - Ch. 13 (Ed. 2)
 
 **1 Kings**
 
 - 1 Kings 19:4-6 - App. A7 (Ed. 2)
+- 1 Kings 22:22 - Ch. 13 (Ed. 2)
 
 **2 Kings**
 
@@ -189,6 +193,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **1 Chronicles**
 
 - 1 Chronicles 10:13-14 - App. A9
+- 1 Chronicles 21:1 - Ch. 13 (Ed. 2)
 
 **2 Chronicles**
 
@@ -423,6 +428,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 1:21 - Ch. 25
 - Matthew 2:13-14 - App. A8 (Ed. 2)
 - Matthew 3:17 - Ch. 6 (Ed. 2)
+- Matthew 4:1 - Ch. 13 (Ed. 2)
 - Matthew 4:2 - App. A1
 - Matthew 5:4 - App. A10
 - Matthew 5:12 - App. A3
@@ -438,6 +444,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 6:6 - Ch. 21
 - Matthew 6:8 - Ch. 21, App. A11
 - Matthew 6:9 - App. A9
+- Matthew 6:13 - Ch. 13 (Ed. 2)
 - Matthew 6:26 - App. A1
 - Matthew 7:1-2 - Ch. 30
 - Matthew 7:12 - App. A8 (Ed. 2)
@@ -850,6 +857,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 9:14 - App. A5
 - 1 Corinthians 9:18 - App. A5
 - 1 Corinthians 10:4 - Ch. 9
+- 1 Corinthians 10:13 - Ch. 13 (Ed. 2)
 - 1 Corinthians 10:17 - App. A5 (Ed. 2)
 - 1 Corinthians 10:31 - App. N
 - 1 Corinthians 11:2 - Ch. 23 (Ed. 2)
@@ -1119,6 +1127,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 10:34 - App. A8 (Ed. 2)
 - Hebrews 11:1 - Ch. 21
 - Hebrews 11:3 - Ch. 1, Ch. 3, Ch. 28, App. A1, App. A12, App. G, App. I, App. J, App. M, App. N, Preface
+- Hebrews 11:17 - Ch. 13 (Ed. 2)
 - Hebrews 11:32 - App. A3
 - Hebrews 12:2 - Ch. 6, Ch. 9, App. A1, App. A6
 - Hebrews 12:5-11 - App. A1
@@ -1133,6 +1142,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **James**
 
+- James 1:13 - Ch. 13 (Ed. 2)
+- James 1:14 - Ch. 13 (Ed. 2)
 - James 1:17 - Ch. 6 (Ed. 2)
 - James 1:18 - App. E
 - James 2:17 - Ch. 21, Ch. 26
@@ -1169,6 +1180,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **1 John**
 
+- 1 John 1:5 - Ch. 13 (Ed. 2)
 - 1 John 1:7 - Ch. 14
 - 1 John 2:2 - App. A1
 - 1 John 2:18 - App. A6

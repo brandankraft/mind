@@ -117,7 +117,7 @@ One sentence. Every domain. The sentence is the center and every domain is a spo
 
 **Chapter 12: The Two Seeds.** "Authored by His purpose" means the elect and the reprobate are different thoughts in the same Mind. Different seeds. Different purposes. Different destinations. The image of God belongs to the elect because the Author authored them to bear it. Derives from the purpose clause applied to anthropology.
 
-**Chapter 13: Satan.** "Everything that exists is a thought in the mind of God" includes Satan. "Authored by His purpose" means Satan was created evil, not fallen. He is a thought God is thinking for a purpose. Isaiah 14 is about Babylon, not a cosmic rebellion. Derives from the universal clause and the purpose clause refusing to exempt the adversary.
+**Chapter 13: Satan.** "Everything that exists is a thought in the mind of God" includes Satan. "Authored by His purpose" means Satan was created evil, not fallen. He is a thought God is thinking for a purpose. Isaiah 14 is about Babylon, not a cosmic rebellion. God authors the temptation, and He is not the tempter. Derives from the universal clause and the purpose clause refusing to exempt the adversary.
 
 **Chapter 14: Every Sin, Same Distance from Grace.** "Everything that exists" includes sin. "Authored by His purpose" means sin serves the Author's plan. Every sin is the same infinite distance from God's glory, and every sin is equally covered by the blood for the elect. The tier list is destroyed. The cross is the equalizer. The church that obsesses over one sin while ignoring its own pride is the Pharisee in Luke 18. Ordained does not mean approved. Derives from the universal and purpose clauses applied to hamartiology and ethics.
 
