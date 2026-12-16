@@ -254,6 +254,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 16:5 - App. A3
 - Psalm 16:11 - App. A6
 - Psalm 19:1 - Ch. 4
+- Psalm 22:24 - App. A1 (Ed. 2)
 - Psalm 23:4 - App. A7
 - Psalm 30:5 - App. A7
 - Psalm 32:2 - Ch. 8, Ch. 15, App. A1
@@ -612,7 +613,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 23:42 - Ch. 22, App. O
 - Luke 23:42-43 - Ch. 30
 - Luke 23:43 - Ch. 22, Ch. 23, Ch. 30, App. A3, App. A6, App. A8
-- Luke 23:46 - App. A6
+- Luke 23:46 - App. A1 (Ed. 2), App. A6
 - Luke 24:4 - App. A2
 - Luke 24:15-16 - Ch. 29
 - Luke 24:30-31 - Ch. 29

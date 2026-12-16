@@ -247,6 +247,14 @@ This is not Roman Catholicism. Roman Catholicism teaches infused righteousness, 
 
 The framework's anti-Platonism is at stake here. Platonism would prefer a clean, abstract, legal-only transaction in which the eternal Son remained metaphysically unscathed by what happened at the cross. *"He just bore the legal verdict, He was not really touched by it."* That reading protects Christ from the scandal of the cross by sanitizing the substance into a category. The framework refuses the sanitization. The body really bore. The forsakenness in the cry *"My God, my God, why hast thou forsaken me?"* (Matthew 27:46) was real forsakenness in the substance, not theatrical forsakenness for the sake of the elect's psychological encouragement. The Father turned His face. The Son bore the wrath. *The cross was not a play. It was the substance.*
 
+<!-- ED2:START Psalm 22:24 paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Somebody will point me to the same psalm. *"Neither hath he hid his face from him; but when he cried unto him, he heard"* (Psalm 22:24). I used to quote that verse to say that the Father never turned away at all. But the psalm has both verses in it, and I have to let it say both. The first verse is the cry from under the wrath. The twenty-fourth looks back after the cry was answered. The forsaking was real, and it ended. Before He died He was saying *Father* again: *"Father, into thy hands I commend my spirit"* (Luke 23:46).
+
+<!-- ED2:END -->
+
 The believer who softens 2 Corinthians 5:21 to protect Christ from the scandal has not protected anything. He has stripped the gospel of what makes it gospel. *Romans 8:32 holds the depth: He that spared not his own Son, but delivered him up for us all.* Spared not. Delivered up. The Father's love is most clearly seen in what He did not spare His Son from for the sake of the elect. The cross is the disclosure of how far the Father will go. The bearing is what makes the love unmistakable.
 
 ### Particular Redemption -- For Whom?
