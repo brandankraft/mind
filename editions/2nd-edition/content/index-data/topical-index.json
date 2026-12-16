@@ -280,6 +280,11 @@
    {
     "phrase": "the weaponization of Ephesians 5:22 against abused wives has gone on for centuries",
     "section": "Appendix A7"
+   },
+   {
+    "phrase": "A woman who is hiding from a man who beats her",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "sub": "voids the claim to submission",
@@ -6866,6 +6871,11 @@
    {
     "phrase": "Christ is the rule, not the law. The love of Christ constrains",
     "section": "Appendix M"
+   },
+   {
+    "phrase": "love can tell one case from another",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -13663,6 +13673,11 @@
    {
     "phrase": "The person in the bed is still a thought God is thinking. The Author has not closed the frame.",
     "section": "Appendix A7"
+   },
+   {
+    "phrase": "nobody has to make her lose him again every afternoon",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "sub": "the person still a thought God thinks",
@@ -22219,7 +22234,7 @@
     "section": "Appendix A8"
    },
    {
-    "phrase": "Pacifism. Gun control and self-defense. Racism.",
+    "phrase": "Pacifism. Gun control and self-defense. Rahab's lie",
     "section": "Appendix B"
    },
    {
@@ -28763,6 +28778,11 @@
    {
     "phrase": "the tribes of Israel nearly went to war with the children of Reuben, Gad",
     "section": "Chapter 30"
+   },
+   {
+    "phrase": "an ambush is a lie told with soldiers",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -38773,6 +38793,11 @@
    },
    {
     "phrase": "When Peter pulled away from the Gentiles' table",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "Peter told it three times in a courtyard",
     "section": "Appendix A8",
     "edition": 2
    }
@@ -50039,6 +50064,11 @@
    },
    {
     "phrase": "I'd use force to protect a life",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "I'd lie to him before I'd lay a hand on him",
     "section": "Appendix A8",
     "edition": 2
    }
@@ -61496,6 +61526,126 @@
   "see_also": [
    "Arianism",
    "Deity of Christ"
+  ]
+ },
+ {
+  "term": "Lying",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "several friends told me that a lie is always a sin",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "A lie is a sin when it does my neighbor wrong",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "She didn't commit a small sin to keep off a bigger one",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "A lie told for gain is stealing",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "there is one lie that I may not tell even to save my life",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Rahab",
+   "Self-defense"
+  ]
+ },
+ {
+  "term": "Rahab",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The king of Jericho sent men to Rahab's door",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "Rahab had a pile of flax",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "Rahab put her own skin at risk",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Lying"
+  ]
+ },
+ {
+  "term": "Midwives, Hebrew",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Pharaoh ordered the midwives to kill the Hebrew boys",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Lying",
+   "Rahab"
+  ]
+ },
+ {
+  "term": "Kant, Immanuel",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Kant went further",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "sub": "the murderer at the door",
+  "see_also": [
+   "Lying"
+  ]
+ },
+ {
+  "term": "Augustine of Hippo",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Augustine wanted to praise her for hiding the men",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "sub": "on lying",
+  "see_also": [
+   "Lying",
+   "Rahab"
+  ]
+ },
+ {
+  "term": "Constant, Benjamin",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Frenchman he was arguing with, Benjamin Constant, had it right",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Kant, Immanuel",
+   "Lying"
   ]
  }
 ]

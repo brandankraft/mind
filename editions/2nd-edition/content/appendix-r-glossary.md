@@ -661,6 +661,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Lucifer myth.** The narrative (rejected) that Satan was a beautiful angel who fell through pride. Built on decontextualized readings of Isaiah 14 and Ezekiel 28. See Chapter 13.
 
+<!-- ED2:START -->
+
+**Lying.** A sin when it wrongs a neighbor: a lie told for gain, to look better than one is, or to put somebody else in danger. Rahab's lie saved two lives, and God commended her. Kant and Augustine taught that a lie is never allowed, and the framework rejects that. The one lie no Christian may tell, even to save his life, is to deny Christ. See Pacifism, Liberty (Christian), and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **MacArthur, John.** Prominent American pastor of Grace Community Church and Grace to You. He appears in the book only as the ministry leader Phil Johnson served under; he never personally engaged or criticized the author, and the framework makes no claim that he did. See Johnson, Phil, and the Prologue and Appendix K.
 
 **Made sin.** The framework reading of 2 Corinthians 5:21, drawing on John Gill: Christ was treated by the justice of God as if He had been the totality of elect sin. Not actually a sinner. Not in His person made sinful. But the imputation was so real, so complete, so total, that the body of the Son bore the consequences in real flesh. Stronger than "made a sinner." See Chapter 15 and Appendix A1.

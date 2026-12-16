@@ -368,6 +368,12 @@ Koehler, Ludwig, and Walter Baumgartner. *The Hebrew and Aramaic Lexicon of the 
 
 ## Works Referenced in Contrast
 
+<!-- ED2:START -->
+
+Augustine. *To Consentius, Against Lying* (Contra Mendacium). Circa 420. https://www.newadvent.org/fathers/1313.htm. Section 32 says that God rewarded the midwives and Rahab for their kindness and not for their lie. Answered in Appendix A8, On Rahab's Lie. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Berkeley, George. *A Treatise Concerning the Principles of Human Knowledge.* 1710. Berkeley's subjective idealism (*esse est percipi*) is distinguished from operational idealism in Appendix J. Perception is passive. Authorship is intentional.
 
 Bostrom, Nick. "Are You Living in a Computer Simulation?" *Philosophical Quarterly*, Vol. 53, No. 211, 2003. The secular simulation hypothesis is engaged in Appendix G and contrasted with operational idealism in Appendix J.
@@ -385,6 +391,12 @@ Horton, Michael S. "Panentheism and Jonathan Edwards." *Modern Reformation*, Apr
 Hynek, J. Allen. *The UFO Experience: A Scientific Inquiry.* Chicago: Henry Regnery, 1972. The founding astronomer of serious UFO study, whose later interdimensional turn is engaged in Appendix A8.
 
 Johnson, Phil. Correspondence regarding pristinegrace.org and the charge of "hyper-Calvinism." See Appendix K.
+
+<!-- ED2:START -->
+
+Kant, Immanuel. "On a Supposed Right to Tell Lies from Benevolent Motives." 1797. In *Kant's Critique of Practical Reason and Other Works on the Theory of Ethics*, translated by Thomas Kingsmill Abbott. Written against Benjamin Constant, whom it quotes. Rejected in Appendix A8, On Rahab's Lie. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Keel, John A. *UFOs: Operation Trojan Horse.* New York: G. P. Putnam's Sons, 1970; and *The Mothman Prophecies.* New York: Saturday Review Press, 1975. Keel's "ultraterrestrials" hypothesis is engaged in Appendix A8.
 

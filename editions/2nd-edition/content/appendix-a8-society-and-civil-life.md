@@ -165,6 +165,40 @@ The state has its sword. You have yours. Use neither casually. Use both under th
 
 **For further study:** Gen. 9:5-6; Gen. 14:14-16; Ex. 22:2-3; Neh. 4:13-23; Ps. 82:4; Ps. 144:1; Prov. 24:10-12; Prov. 25:26; Luke 11:21-22; Luke 22:35-38; Luke 22:49-51; Rom. 12:19; Rom. 13:1-4; 1 Tim. 5:8; Matt. 5:38-42; Matt. 26:52.
 
+<!-- ED2:START "On Rahab's Lie" section, added in the Second Edition, December 2026 -->
+
+## On Rahab's Lie
+
+*This section is new in the upcoming Second Edition.*
+
+The king of Jericho sent men to Rahab's door to find two Israelite spies. She had them up on the roof, hidden under some flax. She told the king's men, *"whither the men went I wot not: pursue after them quickly; for ye shall overtake them"* (Joshua 2:5). She was lying, and she did it well.
+
+Was it a sin? We had that argument on my old forum in 2006, and several friends told me that a lie is always a sin. I told them, *"What Rahab did was honorable."* I still think so.
+
+My friends had some famous company. Augustine said that God rewarded Rahab for "not their deceit, but their benevolence," speaking of her and the Hebrew midwives together.[^a8-augustine] Kant went further. In 1797 he took up the case of a murderer who comes to your door and asks whether your friend is hiding inside, and he said that you have to tell the man the truth. He called it "a sacred unconditional command of reason."[^a8-kant] I think he was wrong, and I think most people know it as soon as they imagine the knock. The Frenchman he was arguing with, Benjamin Constant, had it right: "no man has a right to a truth that injures others."
+
+I've already said that I would use force to protect a life (see On Pacifism, above). If I may use force on the man at my door, then I may tell him that nobody's home. I'd run first if I could, and I'd lie to him before I'd lay a hand on him. Of those three, the fight is the one I'd want to avoid.
+
+Scripture is plainer about this than people expect. Pharaoh ordered the midwives to kill the Hebrew boys, and they let them live. When he asked them why, they told him a story, and the very next words are, *"Therefore God dealt well with the midwives"* (Exodus 1:19-20). When Samuel was afraid that Saul would kill him for anointing a new king, the LORD gave him something to say: *"Take an heifer with thee, and say, I am come to sacrifice to the LORD"* (1 Samuel 16:2). It was true, and it was meant to keep Saul from learning the rest. God told Joshua to *"lay thee an ambush"* behind the city of Ai (Joshua 8:2), and an ambush is a lie told with soldiers.
+
+Then James praises Rahab because she *"had received the messengers, and had sent them out another way"* (James 2:25). Augustine wanted to praise her for hiding the men and blame her for what she said at the door. I don't see how you pull those apart. The flax on the roof was telling the same lie that she was.
+
+I believe the verses on the other side. *"Lying lips are abomination to the LORD"* (Proverbs 12:22). *"Lie not one to another"* (Colossians 3:9). I also believe *"Thou shalt not kill"* (Exodus 20:13), and it has never covered every killing. The commandment about lying says, *"Thou shalt not bear false witness against thy neighbour"* (Exodus 20:16), and the word to look at is *against*. Paul tells us to speak the truth to our neighbor, *"for we are members one of another"* (Ephesians 4:25), and he says that *"love worketh no ill to his neighbour"* (Romans 13:10). A lie is a sin when it does my neighbor wrong. Rahab was loving hers. If she had told the truth at that door, that would have been the sin.
+
+Paul condemns the man who says, *"Let us do evil, that good may come"* (Romans 3:8). I agree with him, and I'm not saying it. As I told my friends in 2006, *"This is not a matter of choosing between the lesser of evils."* She didn't commit a small sin to keep off a bigger one. She did right.
+
+Somebody will say that God *"cannot lie"* (Titus 1:2), and that we should be like Him. God never needs to. He can strike an army blind (2 Kings 6:18). Rahab had a pile of flax.
+
+So you have to be practical. Christ is our rule (Chapter 20), and love can tell one case from another. A woman who is hiding from a man who beats her doesn't owe him her address, and neither does the friend who opens the door. If an old woman with dementia asks where her husband is, and he has been dead for ten years, nobody has to make her lose him again every afternoon. And you're allowed to keep a surprise party a surprise.
+
+That isn't permission to lie whenever it helps me. A lie told for gain is stealing. Ananias lied so that he would look better than he was (Acts 5:1-4). Abraham said that Sarah was his sister to save his own skin, and she ended up in Pharaoh's house for it (Genesis 12:11-19). And there is one lie that I may not tell even to save my life. Peter told it three times in a courtyard, and then he went out and wept.
+
+Rahab put her own skin at risk. If those men had gone up to the roof, she would have died with the spies. That same night she told them that the LORD is *"God in heaven above, and in earth beneath"* (Joshua 2:11). When Jericho fell, she and her family walked out alive. Matthew puts her name in the family line of Jesus Christ (Matthew 1:5).
+
+**For further study:** Ex. 1:15-21; Ex. 20:16; Josh. 2:1-21; Josh. 6:17; Josh. 6:22-25; Josh. 8:1-8; 1 Sam. 16:1-3; 2 Sam. 17:17-21; 2 Kings 6:18-20; Prov. 6:16-19; Prov. 24:11-12; Jer. 38:24-27; Matt. 1:5; Matt. 10:32-33; Luke 22:54-62; Acts 5:1-11; Rom. 13:8-10; Eph. 4:25; Heb. 11:31; James 2:25; 1 John 3:16; Rev. 21:8.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Racism" section, added in the Second Edition, December 2026 -->
 
 ## On Racism
@@ -338,3 +372,7 @@ The polity is authored. Government, justice, and war are each a frame. The Chris
 [^a8-exonerated]: The Death Penalty Information Center counted 204 people sentenced to death in the United States since 1973 and later exonerated, as of December 2026 (deathpenaltyinfo.org, "Innocence"). *New in the upcoming Second Edition.*
 
 [^a8-luther]: Martin Luther, *On the Jews and Their Lies* (1543). His first piece of advice is "to set fire to their synagogues or schools." *New in the upcoming Second Edition.*
+
+[^a8-augustine]: Augustine, *To Consentius, Against Lying*, 32. *New in the upcoming Second Edition.*
+
+[^a8-kant]: Immanuel Kant, "On a Supposed Right to Tell Lies from Benevolent Motives" (1797), trans. Thomas Kingsmill Abbott. Constant is quoted there. *New in the upcoming Second Edition.*

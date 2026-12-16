@@ -62,6 +62,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 11:4 - App. A1
 - Genesis 11:6-7 - App. A1
 - Genesis 12:3 - App. A8 (Ed. 2)
+- Genesis 12:11-19 - App. A8 (Ed. 2)
 - Genesis 14:22 - App. A1
 - Genesis 16:1-6 - App. A7 (Ed. 2)
 - Genesis 16:10 - Ch. 6, App. A2
@@ -88,6 +89,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Exodus**
 
+- Exodus 1:19-20 - App. A8 (Ed. 2)
 - Exodus 2:10 - App. A7 (Ed. 2)
 - Exodus 2:12 - App. A8 (Ed. 2)
 - Exodus 3:4 - Ch. 6
@@ -104,7 +106,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 17:15 - App. A1
 - Exodus 20:4 - App. A5
 - Exodus 20:4-5 - App. N (Ed. 2)
-- Exodus 20:16 - App. A1 (Ed. 2)
+- Exodus 20:13 - App. A8 (Ed. 2)
+- Exodus 20:16 - App. A1 (Ed. 2), App. A8 (Ed. 2)
 - Exodus 21:10 - App. A7 (Ed. 2)
 - Exodus 21:16 - App. A8 (Ed. 2)
 - Exodus 22:2-3 - App. A8
@@ -153,6 +156,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Joshua**
 
+- Joshua 2:5 - App. A8 (Ed. 2)
+- Joshua 2:11 - App. A8 (Ed. 2)
+- Joshua 8:2 - App. A8 (Ed. 2)
 - Joshua 11:20 - App. A3
 
 **Judges**
@@ -187,6 +193,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Samuel 15:11 - App. A1 (Ed. 2)
 - 1 Samuel 15:29 - App. A1 (Ed. 2)
 - 1 Samuel 15:35 - App. A1 (Ed. 2)
+- 1 Samuel 16:2 - App. A8 (Ed. 2)
 - 1 Samuel 16:14 - Ch. 13
 - 1 Samuel 18:1-3 - App. A6
 - 1 Samuel 19:10 - App. A8 (Ed. 2)
@@ -212,6 +219,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **2 Kings**
 
+- 2 Kings 6:18 - App. A8 (Ed. 2)
 - 2 Kings 14:6 - Ch. 11
 - 2 Kings 20:7 - App. A7 (Ed. 2)
 - 2 Kings 21:20-24 - Ch. 12 (Ed. 2)
@@ -322,6 +330,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Proverbs 4:18 - Ch. 9
 - Proverbs 5:18-19 - App. A7
 - Proverbs 12:10 - App. A1
+- Proverbs 12:22 - App. A8 (Ed. 2)
 - Proverbs 13:24 - App. A7
 - Proverbs 14:10 - App. E
 - Proverbs 14:15 - App. A7 (Ed. 2)
@@ -770,6 +779,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 3:1 - Ch. 9
 - Acts 4:24 - App. A3 (Ed. 2)
 - Acts 4:27-28 - Ch. 13, App. N
+- Acts 5:1-4 - App. A8 (Ed. 2)
 - Acts 5:3 - App. A1
 - Acts 5:29 - App. A8
 - Acts 5:31 - Ch. 19 (Ed. 2), App. A1
@@ -822,6 +832,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 2:5-9 - Ch. 28
 - Romans 2:15 - App. A4
 - Romans 2:28-29 - Ch. 22
+- Romans 3:8 - App. A8 (Ed. 2)
 - Romans 3:10 - Ch. 7
 - Romans 3:10-12 - Ch. 25
 - Romans 3:23 - Ch. 14
@@ -916,6 +927,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 13:1 - App. A8
 - Romans 13:1-4 - App. A8
 - Romans 13:4 - App. A8
+- Romans 13:10 - App. A8 (Ed. 2)
 - Romans 14:4 - Ch. 30, App. A10, App. N (Ed. 2)
 - Romans 14:5 - App. A7
 - Romans 14:5-6 - Ch. 21
@@ -1101,6 +1113,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 2:18 - App. A9 (Ed. 2)
 - Ephesians 3:14-15 - App. A1
 - Ephesians 4:3 - Ch. 30 (Ed. 2)
+- Ephesians 4:25 - App. A8 (Ed. 2)
 - Ephesians 4:30 - App. A1
 - Ephesians 5:18 - App. A4, App. A7
 - Ephesians 5:21 - App. A7
@@ -1155,6 +1168,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 2:17 - App. A6 (Ed. 2)
 - Colossians 3:3 - Ch. 6 (Ed. 2)
 - Colossians 3:6 - App. A3 (Ed. 2)
+- Colossians 3:9 - App. A8 (Ed. 2)
 - Colossians 3:16 - App. A5
 - Colossians 3:23 - App. N (Ed. 2)
 - Colossians 4:14 - App. A7 (Ed. 2)
@@ -1223,7 +1237,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Titus**
 
-- Titus 1:2 - Ch. 6 (Ed. 2)
+- Titus 1:2 - Ch. 6 (Ed. 2), App. A8 (Ed. 2)
 - Titus 1:5 - App. A5
 - Titus 2:3 - App. A7 (Ed. 2)
 - Titus 2:11 - App. A3 (Ed. 2)
@@ -1286,6 +1300,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 1:18 - App. E
 - James 2:17 - Ch. 21, Ch. 26
 - James 2:19 - Ch. 16
+- James 2:25 - App. A8 (Ed. 2)
 - James 3:9 - Ch. 12, Ch. 26
 - James 5:7 - App. A10
 
