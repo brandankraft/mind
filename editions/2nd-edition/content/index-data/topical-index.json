@@ -305,6 +305,11 @@
    {
     "phrase": "You can't dismiss it as cultural without dismissing the creation account itself",
     "section": "Chapter 24"
+   },
+   {
+    "phrase": "That's what I mean when I say that men are accountable",
+    "section": "Chapter 19",
+    "edition": 2
    }
   ],
   "sub": "answerable but not duty-bound",
@@ -13778,6 +13783,11 @@
    {
     "phrase": "A dead sinner has no duty to produce what only God can give",
     "section": "Appendix N",
+    "edition": 2
+   },
+   {
+    "phrase": "But nobody is responsible to have a gift",
+    "section": "Chapter 19",
     "edition": 2
    }
   ],
@@ -45260,6 +45270,11 @@
    {
     "phrase": "the turning of the whole person from false religion toward Christ",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "A man can throw his idols in the river and still be lost",
+    "section": "Chapter 19",
+    "edition": 2
    }
   ],
   "sub": "legal versus evangelical",
@@ -45278,6 +45293,11 @@
    {
     "phrase": "if God peradventure will give them repentance",
     "section": "Appendix A10"
+   },
+   {
+    "phrase": "It is given, and it is granted",
+    "section": "Chapter 19",
+    "edition": 2
    }
   ],
   "sub": "a gift, not a condition",
@@ -60969,6 +60989,55 @@
   ],
   "see_also": [
    "Love of enemies"
+  ]
+ },
+ {
+  "term": "Acts 17:30 (commandeth all men to repent)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "They are every nation, where it used to be one",
+    "section": "Chapter 19",
+    "edition": 2
+   },
+   {
+    "phrase": "A command tells a man what is right",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Duty faith",
+   "Repentance",
+   "Mars Hill sermon"
+  ]
+ },
+ {
+  "term": "Lazarus",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "nobody there thought that the dead man had it in him",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Repentance"
+  ]
+ },
+ {
+  "term": "Damaris",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "so did a woman named Damaris",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Mars Hill sermon"
   ]
  }
 ]

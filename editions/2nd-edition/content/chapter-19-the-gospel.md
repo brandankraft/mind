@@ -190,6 +190,24 @@ Because we don't know who is elect. The wheat and the tares grow together. The g
 
 As I argued above, sinners are *accountable* but not *duty-bound*. The distinction between accountability and responsibility carries the full weight here. The reprobate are condemned for their sin, their disobedience, their rebellion against the God they know exists (Romans 1:20). Not for failing to believe a gospel that was never intended for them.
 
+<!-- ED2:START "Acts 17:30" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"God 'commandeth all men every where to repent' (Acts 17:30). If He commands it, it's a duty."**
+
+Look at where Paul was standing. He was in Athens, and the city was *"wholly given to idolatry"* (17:16). The sentence right before this one is about idols: *"we ought not to think that the Godhead is like unto gold, or silver, or stone"* (17:29). For ages God had sent prophets to Israel and had *"suffered all nations to walk in their own ways"* (Acts 14:16). Paul says that time is over. The message has come to the Gentiles too, and that's who the *all men every where* are. They are every nation, where it used to be one.
+
+And what were they told to turn from? They were told to turn from their idols. I have no trouble saying that every man ought to do that. God made him, and a man who bows down to a piece of silver is robbing his Maker. He'll answer for it, and Paul says that the day is already set (17:31). That's what I mean when I say that men are accountable.
+
+Now look at what Paul didn't tell them. He never told that crowd that Christ had died for every one of them, and he never commanded them to believe it. That is the duty I deny. A man can't be bound to believe something that may not be true of him.
+
+There are also two kinds of repentance (Appendix A1). A man can throw his idols in the river and still be lost. The repentance that comes with faith is another thing, and the book of Acts tells us where it comes from. Christ was exalted *"to give repentance to Israel"* (Acts 5:31), and God has *"also to the Gentiles granted repentance unto life"* (Acts 11:18). It is given, and it is granted. Men should turn from their sin, because they shouldn't be sinning. But nobody is responsible to have a gift.
+
+Then why command it? A command tells a man what is right. It doesn't tell him that he's able. Jesus stood in front of a tomb and said, *"Lazarus, come forth"* (John 11:43), and nobody there thought that the dead man had it in him. The life came with the word. The same thing happened in Athens. They all heard one command, and some of them mocked. *"Howbeit certain men clave unto him, and believed"* (17:34), and so did a woman named Damaris.
+
+<!-- ED2:END -->
+
 **"You deny common grace. You're saying God doesn't love the reprobate at all."**
 
 Psalm 92:7 already answered this. The prosperity of the wicked is the accumulation of their judgment, not the expression of God's love. God's provision to the reprobate is common bounty, the sustaining of the creation for the sake of the elect who live in it. The stage must be maintained for the story to continue. But the maintenance of the stage is not love for the stagehands who will be fired when the show is over. It's love for the play. And the play is about the elect.

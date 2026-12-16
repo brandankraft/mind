@@ -687,6 +687,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 11:33 - App. E
 - John 11:35 - Ch. 24, App. A1 (Ed. 2), App. A6, App. E
 - John 11:42 - Ch. 30 (Ed. 2)
+- John 11:43 - Ch. 19 (Ed. 2)
 - John 11:52 - App. A3 (Ed. 2)
 - John 12:19 - App. A3 (Ed. 2)
 - John 12:20 - App. A3 (Ed. 2)
@@ -741,7 +742,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 4:27-28 - Ch. 13, App. N
 - Acts 5:3 - App. A1
 - Acts 5:29 - App. A8
-- Acts 5:31 - App. A1
+- Acts 5:31 - Ch. 19 (Ed. 2), App. A1
 - Acts 6:3-5 - App. A5 (Ed. 2)
 - Acts 7:59 - App. A9 (Ed. 2)
 - Acts 7:60 - App. A10 (Ed. 2)
@@ -750,8 +751,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 9:25 - App. A8 (Ed. 2)
 - Acts 10:34 - App. A8 (Ed. 2)
 - Acts 10:41 - App. A6 (Ed. 2)
+- Acts 11:18 - Ch. 19 (Ed. 2)
 - Acts 13:33 - App. A1, App. N
 - Acts 13:48 - Ch. 25
+- Acts 14:16 - Ch. 19 (Ed. 2)
 - Acts 14:21-23 - App. A5 (Ed. 2)
 - Acts 14:23 - App. A5
 - Acts 15:6 - App. A5 (Ed. 2)
@@ -768,6 +771,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:25 - Ch. 6 (Ed. 2)
 - Acts 17:26 - App. A8 (Ed. 2)
 - Acts 17:28 - Ch. 1, Ch. 3, App. A3 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N
+- Acts 17:30 - Ch. 19 (Ed. 2)
 - Acts 18:24-26 - App. A7 (Ed. 2)
 - Acts 18:26 - Ch. 24
 - Acts 20:7 - App. A5 (Ed. 2)
