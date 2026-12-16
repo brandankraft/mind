@@ -641,6 +641,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Logos.** Greek for "Word" (John 1:1). Information, language, mind. Before matter, there was the Word. Mind before molecules. See Chapter 1.
 
+<!-- ED2:START -->
+
+**Love of enemies.** Christ's command in Matthew 5:44. God hates the reprobate and knows who they are. The believer doesn't know, so he does good to every man as though he may be one of God's elect. It requires kindness. It doesn't require him to tell a man that God loves him, or to trust a man who harms him. See Common bounty, Reprobation / the reprobate, Appendix A10, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Lucifer myth.** The narrative (rejected) that Satan was a beautiful angel who fell through pride. Built on decontextualized readings of Isaiah 14 and Ezekiel 28. See Chapter 13.
 
 **MacArthur, John.** Prominent American pastor of Grace Community Church and Grace to You. He appears in the book only as the ministry leader Phil Johnson served under; he never personally engaged or criticized the author, and the framework makes no claim that he did. See Johnson, Phil, and the Prologue and Appendix K.

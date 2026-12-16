@@ -264,6 +264,38 @@ And lest anyone mistake tenderness for weakness, remember what Jesus did in the 
 
 **For further study:** Matt. 7:1-5; Matt. 21:12-14; Matt. 23:13; Luke 9:49-50; Luke 18:9-14; John 2:14-16; John 10:16; John 10:27-29; Acts 10:34-35; Acts 11:17; Acts 15:10; Rom. 2:1; Rom. 14:1-4; Rom. 14:10-13; Rom. 15:7; 1 Cor. 4:5; Gal. 2:6; James 2:1-4; James 4:11-12.
 
+<!-- ED2:START "On Loving Your Enemies" section, added in the Second Edition, December 2026 -->
+
+## On Loving Your Enemies
+
+*This section is new in the upcoming Second Edition.*
+
+*"Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you"* (Matthew 5:44).
+
+I teach that God hates the reprobate. It's a fair question, then, whether I'm allowed to hate them too. Some men in my own camp have acted as though they were.
+
+I answered it on my old forum in 2005, and I'd still answer it this way: *"Since I cannot discern the distinction, I love them as if they were God's chosen people."*
+
+Look at the day they killed Stephen. While the stones were hitting him he prayed, *"Lord, lay not this sin to their charge"* (Acts 7:60). The men throwing them had laid their coats at the feet of a young man named Saul, and Saul was glad to see him die. If Stephen had looked over that crowd for somebody to write off, he would have started with the apostle Paul.
+
+God hates the reprobate, and He has never once been wrong about who they are. I can't read that list. *"The Lord knoweth them that are his"* (2 Timothy 2:19), and He hasn't told me. When the servants wanted to pull up the tares, the owner said, *"Nay; lest while ye gather up the tares, ye root up also the wheat with them"* (Matthew 13:29). If I hate a man on God's behalf, I may be hating a man Christ died for.
+
+Somebody will say that Jesus proves too much. He tells us to love our enemies so that we'll be like our Father, who *"maketh his sun to rise on the evil and on the good"* (Matthew 5:45). Doesn't that mean God loves everybody? It means that He feeds everybody. I call that bounty (Appendix A3). Jesus tells us to copy what our Father does with the sun and the rain. He doesn't tell us to copy the decree, and we couldn't if we tried.
+
+So love him the way the rain does. *"If thine enemy hunger, feed him; if he thirst, give him drink"* (Romans 12:20). Paul says that it heaps coals of fire on his head, and what those coals do to him is God's business. Love doesn't require me to lie to the man. I won't tell him that God loves him, because I don't know that (Chapter 19). I can tell him about Christ, and I can bring him supper.
+
+Then there is David. *"Do not I hate them, O LORD, that hate thee?"* he asks, and he answers, *"I hate them with perfect hatred"* (Psalm 139:21-22). David was a prophet, and the Spirit gave him those words. He hated those men because they hated God. Most of the time I hate a man because he hurt me, and that isn't the same psalm. David also didn't stop there. The next thing he said was, *"Search me, O God, and know my heart"* (139:23). And when his own enemies were sick, he put on sackcloth and fasted for them (Psalm 35:13).
+
+I can hate what a man teaches. I can hate what he did. I can lock my door, and I can keep him away from my family. Loving him doesn't mean that I have to trust him.
+
+A day is coming when the saints will say *Alleluia* over the judgment of God, and we'll be right to say it (Chapter 28). We'll have new hearts then, and we'll see what He sees. I don't have those eyes yet. James and John thought they did. They wanted to call down fire on a village, and Jesus told them, *"Ye know not what manner of spirit ye are of"* (Luke 9:55).
+
+There's one more enemy to think about, and I know his name. *"When we were enemies, we were reconciled to God by the death of his Son"* (Romans 5:10). I was one. God loved me while I was still His enemy, and He had loved me from before the foundation of the world. Nobody looking at me then could have told.
+
+**For further study:** 1 Sam. 24:16-19; Job 31:29-30; Ps. 35:11-14; Ps. 139:19-24; Prov. 24:17-18; Prov. 25:21-22; Matt. 5:43-48; Matt. 13:24-30; Luke 6:27-36; Luke 9:51-56; Luke 23:34; Acts 7:57-60; Acts 8:1; Rom. 5:6-10; Rom. 12:14-21; Eph. 2:1-5; 2 Tim. 2:19; 2 Tim. 2:24-26; Titus 3:1-5.
+
+<!-- ED2:END -->
+
 ## The Render Walked In
 
 I walked out onto the deck and the trees looked different.
