@@ -110,6 +110,10 @@ made by hand in the live page too, then `python3 scripts/build_search_index.py`.
 minor edits need no "new in the Second Edition" label; only new sections and entries do
 (Brandan, 2026-12-15).
 
+**Images (2026-12-15).** Put `NAME.jpg` and `NAME-web.jpg` beside the chapter. `sync_edition2.py` copies any image a
+synced page shows into the site's `book-content/images/` and prints `image: ...`; that folder is tracked there, so
+commit the file with the pages.
+
 **Rewording a sentence can break an older index entry (2026-12-15).** Index phrases must match the text word for
 word, and Appendix B's section lists are quoted by many of them, so adding "Pacifism." to a list breaks the entries
 for its neighbors. `check_edition2.py` now flags these ("an edit reworded this index phrase"); update the phrase in
