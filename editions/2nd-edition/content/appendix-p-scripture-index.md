@@ -85,6 +85,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 3:4 - Ch. 6
 - Exodus 3:7 - App. A8 (Ed. 2)
 - Exodus 3:13-14 - Ch. 6 (Ed. 2)
+- Exodus 3:14 - Ch. 2 (Ed. 2)
 - Exodus 3:14-15 - App. A1
 - Exodus 3:15 - Ch. 6 (Ed. 2), App. A1
 - Exodus 4:11 - Ch. 13, App. A11, App. A7 (Ed. 2), App. N
@@ -289,6 +290,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 144:3 - Ch. 6 (Ed. 2)
 - Psalm 145:9 - App. A9 (Ed. 2)
 - Psalm 147:4 - Ch. 4
+- Psalm 147:4-5 - Ch. 2 (Ed. 2)
 - Psalm 148:2 - App. A8
 
 **Proverbs**
@@ -636,7 +638,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 8:37 - App. A8 (Ed. 2)
 - John 8:44 - Ch. 12, Ch. 26, App. A8 (Ed. 2), App. A9, App. I
 - John 8:56 - Ch. 8, Ch. 9
-- John 8:58 - Ch. 6 (Ed. 2)
+- John 8:58 - Ch. 2 (Ed. 2), Ch. 6 (Ed. 2)
 - John 8:59 - App. A8 (Ed. 2)
 - John 9:1-7 - App. A7 (Ed. 2)
 - John 9:6-7 - App. A1
@@ -803,7 +805,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:30 - Ch. 15, Ch. 25, App. A1
 - Romans 8:32 - App. A1, App. A9 (Ed. 2)
 - Romans 8:33 - Ch. 2
-- Romans 8:38-39 - Ch. 20, App. A3
+- Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 20, App. A3
 - Romans 9:6 - App. A8 (Ed. 2)
 - Romans 9:10-13 - App. A8 (Ed. 2)
 - Romans 9:11 - App. A3 (Ed. 2)
@@ -981,6 +983,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:28 - Ch. 24, App. A6, App. A7 (Ed. 2), App. N (Ed. 2)
 - Galatians 3:28-29 - Ch. 27, App. A6
 - Galatians 3:29 - App. A8 (Ed. 2)
+- Galatians 4:4 - Ch. 2 (Ed. 2)
 - Galatians 4:5 - App. A1
 - Galatians 4:6 - Ch. 15
 - Galatians 4:9 - Ch. 6 (Ed. 2), Ch. 21, App. O
@@ -1297,6 +1300,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 21:2 - App. A12
 - Revelation 21:4 - Ch. 28, App. A6
 - Revelation 21:24 - App. A12
+- Revelation 22:2 - Ch. 2 (Ed. 2)
 - Revelation 22:3 - App. A6
 - Revelation 22:9 - Ch. 6, App. A2
 - Revelation 22:18-19 - App. A12

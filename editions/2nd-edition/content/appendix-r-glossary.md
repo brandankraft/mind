@@ -1087,6 +1087,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Till death do us part.** The phrase in the Christian wedding vow that the framework diagnoses as a Platonic smuggle. Inherited from the Sarum Use (where *depart* meant *separate*) through Cranmer's 1549 Book of Common Prayer to the 1662 rewording. Encodes the medieval sacramental theology that treats marriage as a temporal sign dissolving at the grave once the eternal reality it pointed to arrives. The framework holds that the ontological one-flesh covenant persists into the new creation and that the legal binding ends at death only in the legal register (Rom 7:2; 1 Cor 7:39). See Appendix N Costume 22 and Appendix A6.
 
+<!-- ED2:START -->
+
+**Time as a creature.** The teaching that time belongs to creation and not to God. Paul puts *"things present"* and *"things to come"* on a list that ends with *"any other creature"* (Romans 8:38-39). God made time and is not in it, though the Son entered it when He was *"made of a woman"* (Galatians 4:4). For the saints, time goes on in the new creation and does not run out. How far its present constraints will still apply there, the framework does not say. See Eternality, Filmstrip, Rendering constraints, and Chapters 2 and 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Total depravity.** See *Total inability*. The classic "T" of TULIP -- sin has corrupted every faculty, so the natural man cannot turn to God. The framework develops it as total inability at the firmware level. See Total inability, TULIP, Noetic effects of sin, and Chapters 16 and 25.
 
 **Total inability.** The framework's preferred name for total depravity: the natural man *cannot* (not merely *will not*) receive the things of the Spirit (1 Corinthians 2:14). The capacity is absent, not just the willingness -- the boot parameters do not support it. No argument at the application layer can rewrite firmware-level settings; reason cannot rewrite its own operating system. This is why apologetics clears the ground but cannot plant the seed: only the Spirit has root access. See Boot parameters, Root access, Firmware flash, TULIP, and Chapters 16 and 25.

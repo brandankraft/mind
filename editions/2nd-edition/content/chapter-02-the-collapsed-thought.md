@@ -187,6 +187,24 @@ Because you're inside the filmstrip. The resolution is real from God's perspecti
 
 The cross didn't create the justification. It *rendered* it. The cross made visible in time what was always true in eternity. And God determined to display His justice and mercy in blood, in history, in a frame the characters could see and touch and remember. The thought was always complete. But the Author chose to render it in the most dramatic frame the filmstrip contains, because the characters needed to see it. The cross is not less important because the thought preceded it. The cross is the thought's most important rendering. Chapter 15 develops this fully.
 
+<!-- ED2:START "Timeless eternity is Plato's idea" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Timeless eternity is Plato's idea. You go after the Greeks in Appendix N, and you built Chapter 2 on one of them."**
+
+Plato did say it. In the *Timaeus* he calls time *"a moving image of eternity,"* and he says that only *is* can properly be said of the eternal, never *was* or *will be*.[^c2-timaeus] I grant all of it. He got that right, the same way he got it right that the invisible comes before the visible (Chapter 1). A thing isn't false because Plato said it. It's false when Scripture says otherwise, and Scripture said this one first. God told Moses that His name is *I AM* (Exodus 3:14), centuries before there was a Plato.
+
+I don't rest this on the word *everlasting*, because in Hebrew and in Greek that word can simply mean a very long time. I rest it on what Scripture says about time itself. Paul makes a list of created things that can't separate us from the love of God. He puts *"things present"* and *"things to come"* on it, and he ends it with *"any other creature"* (Romans 8:38-39). The present and the future are creatures. Paul also says that grace was given to us in Christ *"before the world began"* (2 Timothy 1:9), and his Greek says *before the times of the ages*. If God gave it before there were times, then He isn't in them. And Jesus said, *"Before Abraham was, I am"* (John 8:58). He didn't say *I was*.
+
+Plato and I part ways after that. His maker looks up at an eternal pattern and copies it, so there is something over him. My God has nothing over Him. The thought is His own. And Plato's eternal stays where it is. Mine came down. *"When the fulness of the time was come, God sent forth his Son, made of a woman"* (Galatians 4:4). The One who made time had a birthday.
+
+There is a Greek idea about eternity that I do reject. It says that we'll be saved out of our bodies and out of time, into something that has neither one. Only God is timeless. We will always be creatures, with bodies, on a new earth where the tree of life bears its fruit *"every month"* (Revelation 22:2). Time goes on for us, and it won't run out. I don't know whether it will bind us the way it does now, because a good many of these constraints come off in the resurrection (Chapter 29).
+
+That leaves me with a question that I can't answer. How does God think a time that never ends, and think it whole? A filmstrip with no last frame won't lie flat on anybody's table, and my picture runs out there. But counting is how a creature gets through a thing. God doesn't have to reach the end of it to know all of it. *"He telleth the number of the stars; he calleth them all by their names,"* the psalm says, and the next verse says that *"his understanding is infinite"* (Psalm 147:4-5). In the Hebrew it says that there is no number to it. I can't tell you how He does it. I've just stopped expecting Him to count.
+
+<!-- ED2:END -->
+
 > *"We are just God's eternal thoughts collapsed in a moment in time."*
 
 That's not a line in the system. That IS the system. Everything else is commentary.
@@ -209,5 +227,12 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **Progressive revelation as timelessness decompressing into time:** Isa. 28:10; Matt. 13:17; Luke 10:24; 1 Pet. 1:10-12; Heb. 1:1-2; Eph. 3:4-5; Col. 1:26.
 
+<!-- ED2:START "Time is a creature" study group, added in the Second Edition, December 2026 -->
+
+**Time is a creature, and it goes on for us (new in the upcoming Second Edition):** Ps. 147:4-5; John 8:58; Rom. 8:38-39; Gal. 4:4; 2 Tim. 1:9; Tit. 1:2; Rev. 22:2.
+
+<!-- ED2:END -->
 
 [^c2-rendering]: *Rendering* is this book's working word for how the invisible becomes visible without becoming something else. A screen renders data into an image: the image is real, but it is not the data. So the physical world renders God's thought, the Supper renders the feast, the marriage bed renders the covenant. *Rendering* always means real expression, never a change of substance.
+
+[^c2-timaeus]: Plato, *Timaeus* 37c-38b, and on the eternal pattern, 28a-29b, trans. Benjamin Jowett. *New in the upcoming Second Edition.*

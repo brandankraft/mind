@@ -350,7 +350,7 @@ Plato. *Republic.* Circa 380 BC. Translated by Benjamin Jowett (1871, public dom
 
 <!-- ED2:START -->
 
-Plato. *Symposium,* *Phaedo,* *Phaedrus,* and *Timaeus.* Translated by Benjamin Jowett. Public-domain texts via Project Gutenberg, https://www.gutenberg.org/ebooks/1600, /1658, /1636, and /1572. Cited in Appendix N, Costumes 25 through 29, along with *Republic* V.455d. *New in the upcoming Second Edition.*
+Plato. *Symposium,* *Phaedo,* *Phaedrus,* and *Timaeus.* Translated by Benjamin Jowett. Public-domain texts via Project Gutenberg, https://www.gutenberg.org/ebooks/1600, /1658, /1636, and /1572. Cited in Appendix N, Costumes 25 through 29, along with *Republic* V.455d, and the *Timaeus* also in Chapter 2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
