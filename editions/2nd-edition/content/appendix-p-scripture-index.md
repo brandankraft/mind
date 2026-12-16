@@ -36,7 +36,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 3:19 - Ch. 3, App. A11
 - Genesis 3:21 - App. A1, App. A6
 - Genesis 3:22 - Ch. 11, App. A1
+- Genesis 4:1 - Ch. 12 (Ed. 2)
 - Genesis 4:10 - Ch. 14
+- Genesis 4:25 - Ch. 12 (Ed. 2)
 - Genesis 6:2 - App. A2
 - Genesis 6:4 - App. A2
 - Genesis 6:5 - Ch. 13, Ch. 25, App. A1
@@ -171,8 +173,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 2 Kings 14:6 - Ch. 11
 - 2 Kings 20:7 - App. A7 (Ed. 2)
+- 2 Kings 21:20-24 - Ch. 12 (Ed. 2)
+- 2 Kings 22:1-2 - Ch. 12 (Ed. 2)
 - 2 Kings 22:14 - App. A7 (Ed. 2)
 - 2 Kings 23:10 - App. A6
+- 2 Kings 23:34-37 - Ch. 12 (Ed. 2)
 
 **1 Chronicles**
 
@@ -1112,6 +1117,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 2:27 - Ch. 20
 - 1 John 3:1 - App. A1
 - 1 John 3:2 - Ch. 6 (Ed. 2)
+- 1 John 3:12 - Ch. 12 (Ed. 2)
 - 1 John 3:14 - Ch. 30
 - 1 John 4:1 - App. A12
 - 1 John 4:4 - App. A2

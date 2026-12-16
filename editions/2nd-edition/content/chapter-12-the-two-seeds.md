@@ -22,6 +22,21 @@ And notice the language: *thy seed* and *her seed*. Seed is lineage. Offspring. 
 
 Bob Higby used to put it this way, and it's the clearest statement I've ever heard on the subject: the difference between the elect and the reprobate is not a difference of degree. It is a difference of *kind*. "As a rock differs from an apple." Not two variations of the same thing. Two entirely different things wearing the same biological suit.
 
+<!-- ED2:START "The Seed Does Not Follow the Bloodline" paragraphs and the 2005 chart, added in the Second Edition, December 2026 -->
+
+*The next two paragraphs and the chart are new in the upcoming Second Edition.*
+
+And the seed does not follow the bloodline. In 2005 I drew this out by hand for the old forum, with lines marked *physical* running from Adam down to Cain and Abel. Adam was Cain's natural father: *"And Adam knew Eve his wife; and she conceived, and bare Cain"* (Genesis 4:1). Yet John says Cain *"was of that wicked one, and slew his brother"* (1 John 3:12). The same verse calls his brother's works righteous, and the two of them had the same father and the same mother. So the lineage God announced in the garden is a spiritual one, and it is not passed through the genes. The elect can be born to the reprobate, and the reprobate can be born to the elect. Wicked Amon was the father of Josiah, who did right in the sight of the LORD, and Josiah was the father of Jehoiakim, who did evil (2 Kings 21:20-24; 2 Kings 22:1-2; 2 Kings 23:34-37). You will never find the seeds by tracing a family tree, and you will never find them in a race. Appendix A8 answers that last error under "On Racism."
+
+<figure class="book-figure-center">
+<img src="two-seeds-chart.jpg" alt="A hand-drawn chart in blue ink. At the top: Prop 1, God creates sin directly in each of His creatures. Prop 2, Sin is something that is not passed through the genes. Below, a box marked God has two lines marked directly created, one to Satan, eternal sinner, and one to Adam, temporal sinner. Two lines marked physical run from Adam to Cain, reprobate, eternal sinner, and to Abel, elect, temporal sinner. A curved line from Adam to Abel reads, seen as righteous in Christ. Cain and Abel each have two lines below them, one to elect and one to reprobate. At the bottom: Christ only died for Adam's spiritual seed. The seed of Satan were never intended to be redeemed, therefore it was not possible for them to be." />
+<figcaption>My two seeds chart, drawn by hand in 2005.</figcaption>
+</figure>
+
+I made one mistake in it. The chart gives Abel descendants, and Scripture never mentions any. After Cain killed him, Eve said God had appointed her *"another seed instead of Abel, whom Cain slew"* (Genesis 4:25), and that seed was Seth. So the line I drew down from Abel belongs under Seth. I have left the chart the way I drew it, because it is part of the record of how this book came to be.
+
+<!-- ED2:END -->
+
 | | Seed of the Woman (elect) | Seed of the Serpent (reprobate) |
 |---|---|---|
 | Spiritual father | God | The devil (John 8:44) |

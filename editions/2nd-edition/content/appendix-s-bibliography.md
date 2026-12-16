@@ -334,4 +334,10 @@ Brandan Kraft (b. 1975), photograph, Appendix I. *Credit:* Author's photograph; 
 
 Brandan Kraft, early in his programming career, Preface. *Credit:* Author's photograph; courtesy of the author.
 
+<!-- ED2:START -->
+
+Two seeds chart, hand-drawn (2005), Chapter 12. *Credit:* Drawn by the author; courtesy of the author. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 </div>
