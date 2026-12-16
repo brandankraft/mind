@@ -219,6 +219,42 @@ God decreed the salvation of the elect. He decreed the reprobation of the rest. 
 
 **For further study:** Deut. 29:4; Ps. 115:3; Ps. 135:6; Prov. 16:9; Prov. 19:21; Prov. 21:1; Isa. 46:10; Isa. 55:11; Lam. 3:37-38; Amos 3:6; Rom. 9:11-13; Rom. 9:19-21; Eph. 1:5; Eph. 1:9; Eph. 1:11.
 
+<!-- ED2:START "On the Verses That Say All" section, added in the Second Edition, December 2026 -->
+
+## On the Verses That Say "All"
+
+*This section is new in the upcoming Second Edition.*
+
+*"There went out a decree from Caesar Augustus, that all the world should be taxed"* (Luke 2:1).
+
+Nobody taxed the Chinese. Luke wrote *all the world*, and every reader knows that he meant the world Caesar ruled. When the Pharisees complained about Jesus, they said, *"the world is gone after him"* (John 12:19), and they hadn't gone anywhere. We read words like that every day without any trouble. The trouble starts when the subject is salvation, and then *all* has to mean every man who ever lived.
+
+I don't get to shrink a word because it suits me. I do get to ask the sentence who it's talking about, and then I have to keep the same people all the way through it. I held the Calvinist to that rule in Romans 5:18 (Chapter 11), so I'm under it too.
+
+John Gill's *The Cause of God and Truth* helped me a great deal when I was coming out of freewillism and into sovereign grace. He takes up the freewiller's verses one at a time, and much of what follows I learned from him.
+
+**John 3:16.** *"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."* Jesus said this to a ruler of the Jews, and the news in it was that God's love reached past the Jews. John uses the word *world* in more than one way. The world hates Christ's people (John 15:19), and Jesus said of it, *"I pray not for the world"* (John 17:9). If the world in John 3:16 is everybody, then He loved people enough to die for them and wouldn't say a prayer for them. And *whosoever believeth* tells us who has everlasting life. It doesn't tell us that every man is able to believe. Jesus had just told Nicodemus that a man can't even see the kingdom of God unless he is born again (John 3:3).
+
+**2 Peter 3:9.** Most people start quoting in the middle: *"not willing that any should perish."* Back up a few words. The Lord is *"longsuffering to us-ward."* The *any* and the *all* belong to the *us*, and Peter has told us who they are. They are the *"beloved"* (3:8), the ones who *"have obtained like precious faith with us"* (1:1). Scoffers were saying that Christ wasn't coming. Peter says that He is waiting because He won't lose one of His own. If He were waiting for a day when nobody would perish, He could never come at all.
+
+**1 Timothy 2:4-6.** Paul asks for prayer *"for all men,"* and he explains himself in the next breath: *"For kings, and for all that are in authority"* (2:1-2). He means all kinds of men, even that kind. Then he calls himself *"a teacher of the Gentiles"* (2:7). God *"will have all men to be saved,"* and what God wills, He does (Job 23:13). If that meant every man, every man would be saved. Paul says that Christ *"gave himself a ransom for all,"* and when a ransom has been paid, the prisoner goes free. The saints in heaven sing about who went free: *"out of every kindred, and tongue, and people, and nation"* (Revelation 5:9).
+
+**1 Timothy 4:10.** God is *"the Saviour of all men, specially of those that believe."* If that means saved from sin, then everybody is saved, and the universalist has his verse. But Paul is talking about the living God who keeps men alive. He had suffered for the gospel, and he trusted God to keep him. David said, *"O LORD, thou preservest man and beast"* (Psalm 36:6). I don't call that grace (see *On Common Grace* above). It's His bounty. He keeps every man breathing, and He keeps His own forever.
+
+**Titus 2:11.** *"For the grace of God that bringeth salvation hath appeared to all men."* Look at who comes before that word *for*. Paul has been giving instructions to old men, old women, young women, young men and servants. Grace had appeared to all of them, down to the slave. I wrote in 2002 that it means all men *"without distinction of age, sex, race, or social standing,"* and I still read it that way. Three verses later Paul says what Christ bought: *"a peculiar people"* (2:14).
+
+**Hebrews 2:9.** Christ tasted death *"for every man."* The word *man* isn't in the Greek. It says *for every one*, and the verses that follow tell us every one of whom. They are the *"many sons"* He brings to glory (2:10), the *"brethren"* He isn't ashamed of (2:11), and *"the children which God hath given me"* (2:13).
+
+**2 Peter 2:1.** This is the hardest one. False teachers will come, *"even denying the Lord that bought them,"* and they will be destroyed. Did Christ buy men and then lose them? Peter doesn't mention the blood or the cross here, and he doesn't use the common word for *Lord*. He uses the word for a master, the same one that Simeon and the early church used when they prayed to God (Luke 2:29; Acts 4:24). I believe that Peter is echoing Moses, who said to a crooked generation, *"is not he thy father that hath bought thee?"* (Deuteronomy 32:6). God bought Israel out of Egypt, and a great many of them died in unbelief. These teachers belonged to God's people the way those men did, on the outside.
+
+People tell me that I'm making the cross smaller. I think they are. A Christ who died for everybody, and lost most of them, didn't save anyone by dying. He only made it possible, and then He left it up to us. The angel told Joseph, *"he shall save his people from their sins"* (Matthew 1:21). He did.
+
+The man who quotes these verses to me usually loves them because he wants sinners to come to Christ. So do I. I'll preach Him to anybody who will stand still. I can't tell a man that Christ died for him, because I don't know that yet. I can tell him that whosoever believeth in Him shall not perish, and John 3:16 says so.
+
+**For further study:** Deut. 32:5-6; Job 23:13; Ps. 36:6; Matt. 1:21; Luke 2:1; John 3:1-18; John 6:37-39; John 10:11; John 10:26-28; John 12:19; John 15:19; John 17:9; Rom. 5:18; Gal. 2:20; 1 Tim. 2:1-7; 1 Tim. 4:10; Titus 2:1-14; Heb. 2:9-16; 2 Pet. 1:1; 2 Pet. 2:1; 2 Pet. 3:3-15; Rev. 5:9.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Universalism" section, added in the Second Edition, December 2026 -->
 
 ## On Universalism

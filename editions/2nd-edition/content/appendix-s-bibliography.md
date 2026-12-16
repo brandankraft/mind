@@ -170,6 +170,12 @@ Gill, John. *A Body of Doctrinal Divinity.* London, 1769.
 
 Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forensic reading of "made sin" (2 Cor. 5:21) -- Christ "made sin" by imputation, "not really and actually a sinner" -- is cited in Appendix A1.
 
+<!-- ED2:START -->
+
+Gill, John. *The Cause of God and Truth.* London, 1735-38. Part I takes up, one at a time, the texts the Arminians used. A help to the author when he was coming out of freewillism, and the source of much of Appendix A3, On the Verses That Say "All." *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Gregory of Nyssa. *On the Soul and the Resurrection.* Fourth century. With Isaac of Nineveh, a source for the Eastern "river of fire" reading of hell engaged in Chapter 28.
 
 <!-- ED2:START -->
