@@ -117,6 +117,32 @@ As I walked through above, *"made without hands"* means not done by human beings
 
 Yes, and I believe Christians should be baptized in water. But the command is *general*, not *covenantal*. There are no sanctions for failure. There's no prescribed mode on which the entire church agrees. And the *meaning* of baptism, the thing the water points to, is the Spirit's work. The water is the rendering. The Spirit is the substance. Follow the apostles' example. Be baptized. But don't confuse the ceremony with the covenant.
 
+<!-- ED2:START "Wash away thy sins" (Acts 22:16), 1 Peter 3:21 and Mark 16:16 objections, added in the Second Edition, December 2026 -->
+
+*The next three objections are new in the upcoming Second Edition.*
+
+**"Ananias told Paul, 'be baptized, and wash away thy sins.' That's water washing away sin."**
+
+Look at the man he said it to. Three days earlier Paul had met the risen Christ on the road and called Him Lord. God had already told Ananias, *"he is a chosen vessel unto me"* (Acts 9:15), and when Ananias walked into the room, the first thing he said was *"Brother Saul"* (22:13). Paul was a brother while he was still dry.
+
+Then look at how the verse ends. *"Arise, and be baptized, and wash away thy sins, calling on the name of the Lord"* (Acts 22:16). Peter had preached at Pentecost that *"whosoever shall call on the name of the Lord shall be saved"* (Acts 2:21), and Paul says the same thing in Romans 10:13 without a drop of water in the chapter. The water was a picture of the washing, and Ananias called the picture by the name of the real thing. Jesus did that too, when He held up a piece of bread and said, *"this is my body"* (Matthew 26:26).
+
+Maybe Ananias tied the two together more tightly than that. He was *"a devout man according to the law"* (Acts 22:12), and he had grown up with washings. Peter sounded the same way at Pentecost (2:38), and God was patient with both of them (Chapter 9). But watch what God did at the house of Cornelius. The Holy Ghost fell on those people before anybody had gone looking for water, and Peter had to ask, *"Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?"* (10:47). The Spirit came first, and the water came after.
+
+And listen to the man who was baptized that day in Damascus. *"Christ sent me not to baptize, but to preach the gospel"* (1 Corinthians 1:17). If the water washed away sins, that would be like a doctor saying he hadn't been sent to give anybody the medicine. When Paul reminded the same church what had washed them, he said that it was *"in the name of the Lord Jesus, and by the Spirit of our God"* (6:11).
+
+**"1 Peter 3:21 says that baptism saves us."**
+
+It does say that, and Peter explains himself before he finishes the sentence. *"The like figure whereunto even baptism doth also now save us (not the putting away of the filth of the flesh, but the answer of a good conscience toward God,) by the resurrection of Jesus Christ."* He calls it a figure. He says that he doesn't mean what water does to a body. And he tells us what does the saving, which is the resurrection of Christ.
+
+He had been talking about Noah. Eight souls *"were saved by water"* (1 Peter 3:20), he says, and think about where they were. They were in the ark. The people who were in the water drowned. I was baptized, and I'm glad I was, but I'm not counting on the water. I'm counting on being in the ark.
+
+**"Jesus said, 'He that believeth and is baptized shall be saved.'"**
+
+He did, and He went on: *"but he that believeth not shall be damned"* (Mark 16:16). The only thing He names that condemns a man is not believing. He never says that a believer who hasn't been baptized will be lost. A few weeks earlier He had told one of them, *"To day shalt thou be with me in paradise"* (Luke 23:43).
+
+<!-- ED2:END -->
+
 **"Without baptism, there's no way to join a church."**
 
 Church membership is a formality. You're in the body of Christ by regeneration, not by water or church vote. The thief on the cross was in the body of Christ with no baptism, no church membership, no pastor, no congregation, and no formality of any kind. He was in the body because the Spirit put him there. And that's how every believer enters: through the invisible work of God, not through the visible procedures of men.
@@ -146,6 +172,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **Spirit baptism as the real baptism, water as the rendering:** Matt. 3:11; Mark 1:8; Luke 3:16; John 1:33; Acts 1:5; Acts 11:16; 1 Cor. 12:13; Eph. 4:5; Tit. 3:5.
 
 **Against baptismal regeneration -- the thief on the cross and salvation without ceremony:** Luke 23:42-43; John 4:2; John 3:5-8; Acts 10:44-47; Acts 15:8-9; Rom. 4:9-12; 1 Cor. 1:14-17; 1 Cor. 4:15.
+
+<!-- ED2:START "verses that seem to make the water save" study group, added in the Second Edition, December 2026 -->
+
+**The verses that seem to make the water save (new in the upcoming Second Edition):** Mark 16:16; Acts 2:38; Acts 9:10-18; Acts 10:44-48; Acts 22:12-16; Acts 26:15-18; Rom. 10:13; 1 Cor. 1:14-17; 1 Cor. 6:11; Titus 3:5; Heb. 9:13-14; 1 Pet. 3:20-21; Rev. 1:5.
+
+<!-- ED2:END -->
 
 **No prescribed sanctions for failing to receive water baptism:** Gen. 17:14 (sanctions for non-circumcision under the Abrahamic covenant; compare with the absence of any equivalent penalty in New Testament texts on water baptism).
 

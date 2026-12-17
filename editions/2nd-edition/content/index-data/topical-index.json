@@ -3891,6 +3891,11 @@
    {
     "phrase": "The sign of the New Covenant is the Holy Spirit, not water baptism",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "The Holy Ghost fell on those people before anybody had gone looking for water",
+    "section": "Chapter 22",
+    "edition": 2
    }
   ],
   "sub": "Spirit precedes water",
@@ -3913,6 +3918,11 @@
    {
     "phrase": "The water does not regenerate (Chapter 22)",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "He never says that a believer who hasn't been baptized will be lost",
+    "section": "Chapter 22",
+    "edition": 2
    }
   ],
   "sub": "not required for salvation",
@@ -3983,6 +3993,11 @@
    {
     "phrase": "I can't charge them with the old error in its plain form",
     "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "The Spirit came first, and the water came after",
+    "section": "Chapter 22",
     "edition": 2
    }
   ],
@@ -9707,6 +9722,11 @@
    {
     "phrase": "Cornelius, the Samaritan at the well, the centurion at the cross: every first-contact",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "But watch what God did at the house of Cornelius",
+    "section": "Chapter 22",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -35535,6 +35555,11 @@
     "phrase": "The first is that He preached through Noah",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "The people who were in the water drowned",
+    "section": "Chapter 22",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -54846,6 +54871,11 @@
     "phrase": "The other one had Christ and no water",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "A few weeks earlier He had told one of them",
+    "section": "Chapter 22",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -62736,6 +62766,70 @@
   ],
   "see_also": [
    "Conditional time salvation"
+  ]
+ },
+ {
+  "term": "Acts 22:16 (wash away thy sins)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Paul was a brother while he was still dry",
+    "section": "Chapter 22",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Baptismal regeneration",
+   "Ananias of Damascus"
+  ]
+ },
+ {
+  "term": "Ananias of Damascus",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Ananias called the picture by the name of the real thing",
+    "section": "Chapter 22",
+    "edition": 2
+   },
+   {
+    "phrase": "The man who laid hands on him in Damascus was Ananias",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Baptismal regeneration",
+   "Apostolic succession"
+  ]
+ },
+ {
+  "term": "1 Peter 3:21 (baptism doth also now save us)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He calls it a figure",
+    "section": "Chapter 22",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Baptismal regeneration",
+   "Noah"
+  ]
+ },
+ {
+  "term": "Mark 16:16 (believeth and is baptized)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The only thing He names that condemns a man is not believing",
+    "section": "Chapter 22",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Baptismal regeneration"
   ]
  }
 ]
