@@ -1213,6 +1213,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Systematic theology.** The discipline that organizes the whole of biblical teaching into a coherent body of doctrine. The framework offers one, but reverses the usual order: Scripture first, theology derived, philosophy generated -- every doctrine a derivation of one sentence rather than a topic assembled from outside. The appendices are its systematic statement. See Biblical theology, Historical theology, Metaphysics, Framework, and Appendices A1 through A12.
 
+<!-- ED2:START -->
+
+**Tattoos.** A matter of liberty. The author doesn't care for them and judges nobody for having one. The law against printing marks on the body (Leviticus 19:28) ended with the rest of Israel's law, but its principle still teaches, because the Gentiles marked themselves to show which idol they served. A believer is already marked as God's own by the seal of the Holy Spirit (Ephesians 1:13). See Conscience, Liberty (Christian), and Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Teacher of Righteousness.** The anonymous figure behind the predestinarian theology of the Dead Sea Scrolls, dated by mainstream Qumran scholarship to the mid-second century BC -- the generation of the Maccabean high-priesthood conflict. See Prologue and Chapter 9.
 
 **Teleological argument.** The argument from design: the order and fine-tuning of the universe point to a designer. The framework affirms the evidence and reframes the inference. The intelligibility and fine-tuning are real -- they are the fingerprint of authorship -- but they are not a neutral proof that carries an autonomous reasoner to God. And the framework presses past design itself: God is not a designer who builds a machine that then runs on its own, He is an Author who thinks the thing into being moment by moment. Intelligent design still reasons inside the mechanistic box; the framework leaves the box. See Authorship, Anthropic principle, Presuppositionalism, Evolution, and Chapters 3 and 25.

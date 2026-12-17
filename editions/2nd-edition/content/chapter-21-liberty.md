@@ -214,6 +214,30 @@ The church that turns modesty into a dress code has made the same error this boo
 
 Conscience decides. The same principle that governs head coverings (Chapter 24), holy days, and every other matter of liberty governs what you wear. If your conscience says "this draws attention to me instead of to Christ," then change. If your conscience is clear, then dress as the Spirit leads and let no man judge you.
 
+<!-- ED2:START "On Tattoos" section, added in the Second Edition, December 2026 -->
+
+## On Tattoos
+
+*This section is new in the upcoming Second Edition.*
+
+I think tattoos look awful, and I want nothing to do with them. That's only my opinion, and I don't judge anybody for having one.
+
+The verse people bring up is Leviticus 19:28: *"Ye shall not make any cuttings in your flesh for the dead, nor print any marks upon you: I am the LORD."* That was part of Israel's law, and the law ended with Christ, all of it (Chapter 20). The verse right before it tells a man not to mar the corners of his beard. If you're going to preach the one, you ought to grow the other.
+
+But a law can end and still have something to teach us. Paul said that we're dead to the law, and he still went back to the rule about not muzzling an ox and told the Corinthians, *"For our sakes, no doubt, this is written"* (1 Corinthians 9:10). So what does this one teach? John Gill quotes an old Jewish commentator who said that the Gentiles used to print "the mark of an idol" on themselves, "to show that they were his servants."[^c21-gill-marks] Israel already belonged to Somebody, and the verse ends by saying who it is. The principle is about whose you are, and that still matters.
+
+In 2002 somebody on my old forum asked me if Christians should have tattoos. This person already had several, and had just gotten the evil ones covered up. I gave my opinion, which was no. Then I said, *"What's done is done,"* and, *"If those tattoos are evil, let them be a reminder to you what you were like before God saved you. If not, wear them to God's glory!"*
+
+Three days later I got an answer. The big tattoo had been the f-word, and now it was a black cross. An evil skull had been turned into a tiger, and a friend said to call it the Lion of Judah. But somebody in a chat room had said to wrap both arms in elastic bandages, even over the new ones, because anyone who saw them would think this was an evil person, and you couldn't serve Jesus like that. That was the last post in the thread, so I'll answer it now. Take off the bandages. If you're resting in Christ, then I know whose arms those are.
+
+A few years later somebody else told us that the body is the temple of the Holy Ghost, so a tattoo is *"equal to spray painting graffiti on the church building."* I asked about makeup and earrings. Paul did say that about the body, but he was telling the Corinthians to stay away from harlots (1 Corinthians 6:15-19).
+
+I had my own bad argument. In 2005 I said that Gospel believers would probably shy away from tattoos, because they don't want to bring attention to themselves *"in displays of pride."* Some people do get one to be looked at, and some people buy a suit for the same reason. I can't read hearts, so I can't tell you which ones. In Egypt, most Coptic Christians have a small cross tattooed on the wrist, in a country where being known as a Christian can cost them. A reporter in Cairo called it "an indelible, and defiant, mark of their faith."[^c21-copts] I won't judge them for it.
+
+I still don't want one, and I already have a mark. Revelation has two of them. The beast's mark is the allegiance a man gives to a human system (Appendix A6), and it doesn't take ink or a computer chip. The other mark belongs to the Lamb. God's servants are sealed *"in their foreheads"* while they're still on this earth (Revelation 7:3), and at the end of the book they see His face, *"and his name shall be in their foreheads"* (Revelation 22:4). Don Fortner says it means that we'll be "publicly owned, gloriously owned, delightfully owned, and eternally owned."[^c21-fortner] The seal is the Holy Spirit (Ephesians 1:13), so every believer has it now, and one day everybody will be able to tell. I didn't pick mine out, and nobody can cover it up.
+
+<!-- ED2:END -->
+
 ## Study to Be Quiet
 
 There's a verse in 1 Thessalonians that doesn't get preached very often. And I think the reason it doesn't get preached is that it undermines everything on which the modern church is built.
@@ -272,6 +296,12 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **Modesty as heart posture, not dress code:** 1 Tim. 2:9-10; 1 Pet. 3:3-4; 1 Sam. 16:7; Prov. 31:30; Isa. 3:16-24; Matt. 23:25-28.
 
+<!-- ED2:START "Marks on the body, and the seal of God" study group, added in the Second Edition, December 2026 -->
+
+**Marks on the body, and the seal of God (new in the upcoming Second Edition):** Ex. 21:5-6; Lev. 19:27-28; Deut. 14:1-2; 1 Sam. 16:7; Isa. 44:5; Isa. 49:15-16; Rom. 14:4; 1 Cor. 6:15-20; 1 Cor. 9:9-10; Gal. 6:17; Eph. 1:13-14; Rev. 7:2-3; Rev. 13:16-17; Rev. 14:1; Rev. 22:3-4.
+
+<!-- ED2:END -->
+
 **Study to be quiet -- humility and the posture of the Spirit-led life:** 1 Thess. 4:11-12; Matt. 6:1-6; Matt. 23:5-7; Prov. 17:28; Prov. 27:2; Mic. 6:8; 1 Pet. 3:15; 1 Pet. 5:5-6; Phil. 2:3-4; Col. 3:12; James 3:13.
 
 **Against imposing human regulations on believers:** Matt. 15:9; Matt. 23:4; Mark 7:7-8; Col. 2:8; Col. 2:16; Col. 2:20-22; Tit. 1:14; 1 Tim. 4:1-5; Gal. 1:6-9; Gal. 4:9-11; Acts 15:10; Acts 15:28-29.
@@ -284,3 +314,9 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c21-augustine]: Augustine, *Homilies on the First Epistle of John* (*In Epistolam Ioannis ad Parthos tractatus*), Tractate 7.8: "Dilige, et quod vis fac" -- "Love, and do what you will."
 
 [^c21-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the author's forum on July 27, 2005. *New in the upcoming Second Edition.*
+
+[^c21-gill-marks]: John Gill, *An Exposition of the Old Testament*, on Leviticus, chapter 19, verse 28. He is quoting Ben Gersom. *New in the upcoming Second Edition.*
+
+[^c21-copts]: Inés San Martín, "Tattoos aren't just a fashion statement for Egypt's Copts," *Crux*, June 27, 2015. *New in the upcoming Second Edition.*
+
+[^c21-fortner]: Don Fortner, *Discovering Christ in Revelation* (Danville, KY, 2007), 358. *New in the upcoming Second Edition.*

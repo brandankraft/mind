@@ -200,6 +200,12 @@ Fortner, Don. *Basic Bible Doctrine.* Grace Baptist Church of Danville. Sovereig
 
 Fortner, Don. *Discovering Christ Day by Day.* Grace Baptist Church of Danville. Contains Fortner's explicit two-part formulation of prevenient grace (providential grace and preparatory grace). Quoted in Appendix A3.
 
+<!-- ED2:START -->
+
+Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the seven visions of Revelation as each covering the whole gospel age, from the first coming of Christ to the second. Quoted in Chapter 21, On Tattoos, on the name in the foreheads of God's servants. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Fudge, Edward William. *The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment.* 3rd ed. Eugene, OR: Cascade Books, 2011. The standard modern statement of conditional immortality (annihilationism), arguing from the *apollumi* and *olethros* destruction texts, the consuming fire of Isaiah 66:24, and the Edom-smoke of Isaiah 34:10 behind Revelation 14:11 that the final punishment is the irreversible destruction of the whole person rather than unending conscious torment. His exegetical case is engaged in Chapter 28's objections.
 
 Gill, John. *A Body of Doctrinal Divinity.* London, 1769.
@@ -208,7 +214,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 
@@ -505,6 +511,8 @@ Pope Paul VI. *Humanae Vitae* (On the Regulation of Birth). Encyclical. Vatican 
 Scofield, C. I., ed. *The Scofield Reference Bible.* New York: Oxford University Press, 1909. The annotated Bible that systematized and popularized dispensationalism, engaged in Chapter 27.
 
 <!-- ED2:START -->
+
+San Martín, Inés. "Tattoos aren't just a fashion statement for Egypt's Copts." *Crux*, June 27, 2015. https://cruxnow.com/faith/2015/06/tattoos-arent-just-a-fashion-statement-for-egypts-copts. On the small cross that Coptic Christians wear on the wrist. Quoted in Chapter 21, On Tattoos. *New in the upcoming Second Edition.*
 
 Seventh-day Adventist Church. *28 Fundamental Beliefs.* Belief 24, "Christ's Ministry in the Heavenly Sanctuary." https://www.nadadventist.org/beliefs/christs-ministry-in-the-heavenly-sanctuary/. The church's own statement of the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
 
