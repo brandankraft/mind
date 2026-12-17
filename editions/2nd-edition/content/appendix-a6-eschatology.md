@@ -21,6 +21,16 @@ The Jerusalem council failed to fully condemn the radical Judaizers, and the her
 
 The apostles themselves rejected dispensationalism. They held it early, corrected it progressively, and abandoned it in their later writings. Modern dispensationalism is a resurrection of what the apostles left behind. And the framework's rejection of it in Chapter 27 is not a novel position. It is the apostolic position, recovered.
 
+<!-- ED2:START "where the rapture came from" paragraphs in "On the Origins of Dispensationalism," added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+Darby didn't invent the rapture, either. In 1788, twelve years before he was born, a Baptist preacher named Morgan Edwards printed an essay in Philadelphia. He said that Christ would appear in the air, raise the dead saints, change the living ones, and take them all out of sight "about three years and a half before the millennium."[^a6-edwards] In September of 1830 something closer to the modern version turned up in *The Morning Watch,* the prophecy journal of Edward Irving's friends (Appendix A1). The writer said that the faithful church would be "caught up to meet him" and "kept from the hour of temptation," and that the lukewarm church after it would see the great tribulation.[^a6-fidus]
+
+Did Darby get it from them? One of the early Plymouth Brethren, S. P. Tregelles, said that he knew of no definite teaching of a secret rapture until it "was given forth as an 'utterance' in Mr. Irving's Church."[^a6-tregelles] William Kelly, who edited Darby's works, called that story slander and said that Darby got it from reading 2 Thessalonians.[^a6-kelly] I don't know who's right. What Darby did was build a system around it, and that's how it got to nearly everybody. But wherever it started, the apostles didn't teach it. Paul says that *"the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God"* (1 Thessalonians 4:16). That would be a strange way to keep a secret.
+
+<!-- ED2:END -->
+
 **For further study:** Acts 1:6-8; Acts 10:34-35; Acts 11:17-18; Acts 15:1-29; Rom. 2:28-29; Rom. 4:11-12; Rom. 9:6-8; Rom. 11:17-24; Gal. 2:11-14; Gal. 3:7-9; Gal. 3:16; Gal. 3:28-29; Gal. 6:16; Eph. 2:11-16; Eph. 3:6; Phil. 3:3; Heb. 8:8-13; 1 Pet. 2:9-10.
 
 <!-- ED2:START "On All Israel Shall Be Saved" section, added in the Second Edition, December 2026 -->
@@ -671,3 +681,11 @@ The last things are authored the same way the first things are authored. The mil
 [^a6-gill-israel]: John Gill, *An Exposition of the New Testament*, on Romans, chapter 11, verse 26. *New in the upcoming Second Edition.*
 
 [^a6-calvin-israel]: John Calvin, *Commentary on Romans*, on chapter 11, verse 26. *New in the upcoming Second Edition.*
+
+[^a6-edwards]: Morgan Edwards, *Two Academical Exercises on Subjects Bearing the Following Titles; Millennium, Last-Novelties* (Philadelphia, 1788), 7. *New in the upcoming Second Edition.*
+
+[^a6-fidus]: "Fidus," "Commentary on the Epistles to the Seven Churches in the Apocalypse," *The Morning Watch* 2 (September 1830): 514. *New in the upcoming Second Edition.*
+
+[^a6-tregelles]: Samuel Prideaux Tregelles, *The Hope of Christ's Second Coming* (London, 1864), chapter 9, in a note. *New in the upcoming Second Edition.*
+
+[^a6-kelly]: William Kelly, "The Rapture of the Saints: Who Suggested It, or Rather on What Scripture?" He answers the same words as he found them in another man's booklet, without naming Tregelles. *New in the upcoming Second Edition.*

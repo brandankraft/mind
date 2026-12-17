@@ -1289,6 +1289,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Thessalonians 4:11 - App. A10
 - 1 Thessalonians 4:11-12 - Ch. 21
 - 1 Thessalonians 4:13 - App. A6
+- 1 Thessalonians 4:16 - App. A6 (Ed. 2)
 - 1 Thessalonians 4:17 - App. A6
 - 1 Thessalonians 5:21 - Ch. 23 (Ed. 2), App. A12, App. A5
 - 1 Thessalonians 5:23 - App. N

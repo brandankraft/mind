@@ -432,7 +432,13 @@ Bostrom, Nick. "Are You Living in a Computer Simulation?" *Philosophical Quarter
 
 Cranmer, Thomas. *The Book of Common Prayer.* London, 1549; revised 1662. Drawing on the medieval *Sarum Use.* Its marriage-vow language ("till death us do part") is critiqued in Chapter 29 and Appendix N as carrying a Platonic devaluation of the body into the English-speaking wedding.
 
-Darby, John Nelson. *The Collected Writings of J. N. Darby.* Edited by William Kelly. 34 vols. London: G. Morrish, 1867-1900. The originator of modern dispensationalism and the pretribulational rapture, engaged in Chapter 27 and Appendix A6.
+Darby, John Nelson. *The Collected Writings of J. N. Darby.* Edited by William Kelly. 34 vols. London: G. Morrish, 1867-1900. The originator of modern dispensationalism, who spread the pretribulational rapture, engaged in Chapter 27 and Appendix A6.
+
+<!-- ED2:START -->
+
+Edwards, Morgan. *Two Academical Exercises on Subjects Bearing the Following Titles; Millennium, Last-Novelties.* Philadelphia, 1788. Text at https://pre-trib.org. A Baptist who put the rapture three and a half years before the millennium. Quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Hegel, Georg Wilhelm Friedrich. *Phenomenology of Spirit.* 1807. Hegel's absolute idealism became the foundation of liberal Protestant theology and the reason the Reformed world rejected idealism entirely. See Appendix J.
 
@@ -460,11 +466,23 @@ Kant, Immanuel. "On a Supposed Right to Tell Lies from Benevolent Motives." 1797
 
 Keel, John A. *UFOs: Operation Trojan Horse.* New York: G. P. Putnam's Sons, 1970; and *The Mothman Prophecies.* New York: Saturday Review Press, 1975. Keel's "ultraterrestrials" hypothesis is engaged in Appendix A8.
 
+<!-- ED2:START -->
+
+Kelly, William. "The Rapture of the Saints: Who Suggested It, or Rather on What Scripture?" https://plymouthbrethren.org/node/3810. Denies that Darby had the rapture from Irving's people. Cited in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 LaHaye, Tim, and Jerry B. Jenkins. *Left Behind: A Novel of the Earth's Last Days.* Wheaton: Tyndale House, 1995. First of the *Left Behind* series; the pop-culture face of the pretribulational rapture, engaged in Chapter 27.
 
 Lindsey, Hal, with Carole C. Carlson. *The Late Great Planet Earth.* Grand Rapids: Zondervan, 1970. The bestseller that took dispensational end-times speculation mainstream, engaged in Chapter 27.
 
 Milton, John. *Paradise Lost.* 1667. Public-domain text via Project Gutenberg, https://www.gutenberg.org/ebooks/26. Direct citations in Chapter 13: Book I.24-26 (the theodicy mission statement, *"justify the ways of God to men"*), Book I.262-263 (*"Better to reign in Hell than serve in Heaven"*), Book V.659-666 (the inherited and elaborated cause of Satan's fall: envy at the Son's exaltation), Book V.710 (the *"third part of Heaven's host"* narrative read into Revelation 12:4). Milton stands at the end of a fourteen-century lineage that runs from Plato through Jewish apocryphal sources, Origen, Augustine, Gregory the Great, the Anglo-Saxon poets, and Aquinas. He did not invent the angelic-fall narrative. He gave it its dominant literary form. His stated mission to *"justify the ways of God to men"* is the law of Plato turned into iambic pentameter.
+
+<!-- ED2:START -->
+
+*Morning Watch, The; or, Quarterly Journal on Prophecy, and Theological Review.* Vol. 2. London, 1830. https://archive.org/details/1830-morning-watch-v-2. The prophecy journal of Edward Irving's circle. The September issue, page 514, is quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Plato. *Republic.* Circa 380 BC. Translated by Benjamin Jowett (1871, public domain via Project Gutenberg, https://www.gutenberg.org/ebooks/1497). Direct citations in this book: Republic II.379c (the central "God is not the author of evil" sentence), II.380b (the prohibition: "suicidal, ruinous, impious"), II.380c (the rule of the city), VI.508e-509b (the Form of the Good as *epekeina tes ousias*, "beyond being"), X.617e (the Myth of Er and the prophet of Lachesis: "the responsibility is with the chooser, God is justified" -- *aitia helomenou theos anaitios*). The "law of Plato," that the deity must never be proposed as the author of evil, is critiqued throughout this book. Augustine's *De Libero Arbitrio* is identified in Appendix N as Republic X.617e in Christian dress.
 
@@ -487,6 +505,8 @@ Seventh-day Adventist Church. *28 Fundamental Beliefs.* Belief 24, "Christ's Min
 Simpson, A. B. *The Gospel of Healing.* Late nineteenth century. https://online.ambrose.edu/alliancestudies/simpson/gosheal1.htm. Teaches that Christ bore His people's sicknesses as He bore their sins, so that healing may be claimed now. Answered in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
 
 Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
+
+Tregelles, Samuel Prideaux. *The Hope of Christ's Second Coming.* London, 1864. http://www.theologue.org/TheHope-Tregelles.html. Chapter 9 says that the secret rapture came from an utterance in Irving's church. Quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
 
 Wesley, John. *Explanatory Notes upon the New Testament.* London, 1755. https://www.biblestudytools.com/commentaries/wesleys-explanatory-notes/acts/acts-10.html. On Acts 10:4, where he calls Cornelius an unbeliever whose prayers God accepted. Answered in Appendix A9, On the Prayers of the Lost. *New in the upcoming Second Edition.*
 

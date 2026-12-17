@@ -12492,7 +12492,7 @@
     "section": "Chapter 27"
    },
    {
-    "phrase": "divided God's program for Israel from God's program for the church, and introduced the pretribulational rapture",
+    "phrase": "divided God's program for Israel from God's program for the church, and built the pretribulational rapture into it",
     "section": "Chapter 27"
    },
    {
@@ -12554,6 +12554,11 @@
    {
     "phrase": "traces its modern form to John Nelson Darby in the 1830s",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "Darby didn't invent the rapture, either",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -42122,6 +42127,11 @@
    {
     "phrase": "originated in Acts 15, not in Plymouth Brethren",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "One of the early Plymouth Brethren, S. P. Tregelles",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -43018,9 +43028,14 @@
    {
     "phrase": "the rebuilt temple, the pretribulational rapture, the distinction between Israel and the church",
     "section": "Chapter 27"
+   },
+   {
+    "phrase": "wherever it started, the apostles didn't teach it",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
-  "sub": "a Darbyite innovation",
+  "sub": "spread by Darby, not taught by the apostles",
   "see_also": [
    "Dispensationalism",
    "Darby, John Nelson"
@@ -63494,6 +63509,11 @@
     "phrase": "Edward Irving was a Scottish preacher",
     "section": "Appendix A1",
     "edition": 2
+   },
+   {
+    "phrase": "the prophecy journal of Edward Irving's friends",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -63527,6 +63547,48 @@
   ],
   "see_also": [
    "Human nature of Christ, not fallen"
+  ]
+ },
+ {
+  "term": "Edwards, Morgan",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "a Baptist preacher named Morgan Edwards printed an essay",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pretribulational rapture"
+  ]
+ },
+ {
+  "term": "Tregelles, S. P.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "said that he knew of no definite teaching of a secret rapture",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pretribulational rapture"
+  ]
+ },
+ {
+  "term": "Kelly, William",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "William Kelly, who edited Darby's works",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pretribulational rapture"
   ]
  }
 ]
