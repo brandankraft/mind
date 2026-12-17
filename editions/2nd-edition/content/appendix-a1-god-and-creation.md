@@ -45,7 +45,7 @@ A man repents because he found something out. God didn't find anything out about
 
 In 2005 a man on my forum asked why God regrets things in the Old Testament, and I gave him one word: *anthropomorphism*. It means that Scripture is describing God in human terms. The answer was right, and it was too short. It can leave a man thinking that God feels nothing and the Bible is only pretending that He does.
 
-He feels. He is *"angry with the wicked every day"* (Psalm 7:11). He joys over His people *"with singing"* (Zephaniah 3:17). He was grieved at His heart. Our feelings are the copy, and His are the original. The difference is that nothing ever surprises Him into one. Ours come at us from outside, and they come and go. His belong to the thought He has always been thinking. His love for the elect never started, and His hatred of sin never cools.
+He feels. He is *"angry with the wicked every day"* (Psalm 7:11). He joys over His people *"with singing"* (Zephaniah 3:17). He was grieved at His heart. Ours are a rendering of His. The difference is that nothing ever surprises Him into one. Ours come at us from outside, and they come and go. His belong to the thought He has always been thinking. His love for the elect never started, and His hatred of sin never cools.
 
 And look at Jesus. He wept at a grave (John 11:35). He looked at the Pharisees *"with anger, being grieved for the hardness of their hearts"* (Mark 3:5). He *"rejoiced in spirit"* (Luke 10:21). A critic will say that it was only His human nature. But He told Philip, *"he that hath seen me hath seen the Father"* (John 14:9). Jesus wasn't showing us something that God isn't.
 
@@ -119,7 +119,7 @@ The framework refuses to soften the Fatherhood with sentiment and refuses to har
 
 *This section is new in the upcoming Second Edition.*
 
-God is a Spirit (John 4:24). He doesn't have a male body, and men aren't more like Him than women are. We call Him *He* because that's how He introduced Himself. He calls Himself Father, Husband and King, and Jesus taught us to say *"Our Father"* (Matthew 6:9).
+God is a Spirit (John 4:24). Being male isn't what He is, and men aren't more like Him than women are. We call Him *He* because that's how He introduced Himself. He calls Himself Father, Husband and King, and Jesus taught us to say *"Our Father"* (Matthew 6:9).
 
 He also compares Himself to a mother. *"As one whom his mother comforteth, so will I comfort you"* (Isaiah 66:13). I'm glad that's in there, and nobody should skip it. But it's a comparison, and Father is a name.
 
@@ -217,7 +217,7 @@ Then was the temptation real? Hebrews says that He *"was in all points tempted l
 
 I think it was harder on Him than it is on me. I usually give in long before a temptation has done its worst. He never gave in, so He felt the whole weight of it. *"He himself hath suffered being tempted"* (Hebrews 2:18).
 
-James also says that *"God cannot be tempted with evil"* (James 1:13). As God, He can't be. As man, He was. It's the same two layers. The devil didn't understand whom he was talking to. I once wrote that he must have believed Christ could sin, and I added, *"What a blind fool."*
+James also says that *"God cannot be tempted with evil"* (James 1:13). As God, He can't be. As man, He was. It's the same two layers. The devil didn't understand who was standing in front of him. I once wrote that he must have believed Christ could sin, and I added, *"What a blind fool."*
 
 This matters to me on the days when I've done badly. My righteousness is His obedience (Chapter 15), and His obedience was never once in danger. And a day is coming when I won't be able to sin, either (Chapter 28).
 
@@ -231,7 +231,7 @@ This matters to me on the days when I've done badly. My righteousness is His obe
 
 *This section is new in the upcoming Second Edition.*
 
-Edward Irving was a Scottish preacher who drew great crowds in London in the 1820s. In 1833 the Church of Scotland put him out of the ministry. He had been teaching that when the Son of God became a man, He took the same fallen nature that the rest of us are born with.
+Edward Irving was a Scottish preacher who drew great crowds in London in the 1820s. In 1833 the Church of Scotland put him out of the ministry. He had been teaching that when the Son of God became a man, He took the same fallen nature that the rest of us have from birth.
 
 Irving never said that Jesus sinned. He said that "if He sinned, atonement and reconciliation are made void for ever." He thought that the Spirit held that nature down all of Jesus' life, and that He won because He never once gave in to it. He was trying to keep Jesus close to us. I understand that, but I think he was badly wrong.
 
@@ -243,7 +243,7 @@ Irving leaned on Romans 8:3, where Paul says that God sent *"his own Son in the 
 
 Somebody will say that He can't have been a real man, then. Hebrews says that *"in all things it behoved him to be made like unto his brethren"* (Hebrews 2:17). He was made like us in everything that makes a man a man, and sin isn't on that list. I'll still be a man when my old nature is gone (Chapter 29). I'll be more of one.
 
-A lot hangs on this. The lamb had to be *"without blemish and without spot"* (1 Peter 1:19). If Christ had a fallen nature of His own, then He had something of His own to put right, and He'd have needed a priest too. *"For such an high priest became us, who is holy, harmless, undefiled, separate from sinners"* (Hebrews 7:26). There was sin on Him at the cross, and it was all mine. He didn't bring any with Him.
+A lot hangs on this. The lamb had to be *"without blemish and without spot"* (1 Peter 1:19). If Christ had a fallen nature of His own, then He had something of His own to put right, and He'd have needed a priest too. *"For such an high priest became us, who is holy, harmless, undefiled, separate from sinners"* (Hebrews 7:26). There was sin on Him at the cross, and it was all ours. He didn't bring any with Him.
 
 **For further study:** Ex. 12:5; Num. 21:4-9; Ps. 22:9-10; Isa. 7:14; Isa. 53:9; Luke 1:26-38; Luke 1:46-47; John 1:14; John 3:14-15; John 14:30; Rom. 8:3; 2 Cor. 5:21; Gal. 4:4; Phil. 2:5-8; Heb. 2:14-18; Heb. 4:15; Heb. 7:26-27; Heb. 10:5; 1 Pet. 1:18-19; 1 Pet. 2:22-24; 1 John 3:5.
 
@@ -261,7 +261,7 @@ People who deny that Jesus is God love this verse. God knows everything, they sa
 
 He didn't know it as man. When He took a human body He took a human mind along with it, and a human mind has to learn things. He *"increased in wisdom"* (Luke 2:52). He asked where they had laid Lazarus (John 11:34). Not knowing the day was one more of the constraints that He took on, like hunger and sleep (Chapter 6).
 
-As God He knew it, and He never stopped knowing it. One day He was asleep in a boat in the middle of a storm (Matthew 8:24), and the psalm says that *"he that keepeth Israel shall neither slumber nor sleep"* (Psalm 121:4). Both of those were true in that boat. The man was worn out, and He was holding up the sea that He was sleeping on. If He could sleep as man and keep watch as God, then He could be without that day as man and know it as God.
+As God He knew it, and He never stopped knowing it. One day He was asleep in a boat in the middle of a storm (Matthew 8:24), and the psalm says that *"he that keepeth Israel shall neither slumber nor sleep"* (Psalm 121:4). Both of those were true in that boat. The man was worn out, and He was holding up the sea under that boat. If He could sleep as man and keep watch as God, then He could be without that day as man and know it as God.
 
 I want to be careful here. There is a teaching called *kenosis*, from the Greek word behind *"made himself of no reputation"* in Philippians 2:7. It says that when the Son became man, He laid some of His divinity aside, and that knowing all things was part of what He laid down. I reject that (Chapter 6). As I wrote in 2008, *"God can't stop being God."* If the Son had put down His knowledge for thirty-three years, who was *"upholding all things by the word of his power"* (Hebrews 1:3)? He gave up nothing. He took something on. He added a human mind to everything that He already was, and it was the human mind that didn't have the day.
 
@@ -329,7 +329,7 @@ The framework's anti-Platonism is at stake here. Platonism would prefer a clean,
 
 *The next paragraph is new in the upcoming Second Edition.*
 
-Somebody will point me to the same psalm. *"Neither hath he hid his face from him; but when he cried unto him, he heard"* (Psalm 22:24). I used to quote that verse to say that the Father never turned away at all. But the psalm has both verses in it, and I have to let it say both. The first verse is the cry from under the wrath. The twenty-fourth looks back after the cry was answered. The forsaking was real, and it ended. Before He died He was saying *Father* again: *"Father, into thy hands I commend my spirit"* (Luke 23:46).
+Somebody will point me to the same psalm. *"Neither hath he hid his face from him; but when he cried unto him, he heard"* (Psalm 22:24). I used to quote that verse to say that the Father never turned away at all. But the psalm has both verses in it, and I have to let it say both. The first verse is the cry from under the wrath. The twenty-fourth looks back after the cry was answered. The forsaking was real, and it ended. Before He died He was saying *Father* again: *"Father, into thy hands I commend my spirit"* (Luke 23:46). Appendix A3 says what that turning was.
 
 <!-- ED2:END -->
 
@@ -443,7 +443,7 @@ Chapter 11 establishes that Adam was created sinful, not righteous, not mutable,
 
 But the event itself matters. Genesis 3 is not merely a theological proposition. It is a frame in the filmstrip, and it is the frame where everything changed in the rendering.
 
-The serpent was placed in the garden by the same God who placed Adam there (Chapter 13). The temptation was authored. Eve's response was authored. Adam's sin was authored. And the consequences were immediate: shame, hiding, blame, and the first death, the animal whose skin clothed their nakedness (Genesis 3:21). The first rendering of substitutionary atonement in Scripture. An innocent creature dying to cover the guilt of the sinners. The gospel in miniature, before the word "gospel" existed.
+The serpent was placed in the garden by the same God who placed Adam there (Chapter 13). The temptation was authored. Eve's response was authored. Adam's sin was authored. And the consequences were immediate: shame, hiding, blame, and the first death in Scripture, the animal whose skin clothed their nakedness (Genesis 3:21). The first rendering of substitutionary atonement in Scripture. An innocent creature dying to cover the guilt of the sinners. The gospel in miniature, before the word "gospel" existed.
 
 The curses pronounced in Genesis 3 are the framework for everything that follows: the serpent cursed (3:14-15), the woman's pain in childbirth and the marriage dynamic (3:16), the ground cursed for man's sake (3:17-19), and death (3:19). But the protoevangelium, *"I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel"* (Genesis 3:15), is the announcement of the two seeds (Chapter 12), the first promise of redemption, and the thesis statement of the entire Bible.
 
@@ -571,15 +571,15 @@ The timeline has five states:
 
 *Pre-Fall (Genesis 1:30):* All herbivores. No fear. No predation. Adam names them (Genesis 2:19). The full rendering.
 
-*Post-Fall, Pre-Flood (Genesis 3:14-21):* The ground is cursed. The serpent is cursed *"above all cattle"* (Genesis 3:14), implying some degree of curse on all animals, but less than the serpent. God makes coats of skins (Genesis 3:21), the first animal death, initiated by God Himself. But the animal diet doesn't change. They're still herbivores.
+*Post-Fall, Pre-Flood (Genesis 3:14-21):* The ground is cursed. The serpent is cursed *"above all cattle"* (Genesis 3:14), implying some degree of curse on all animals, but less than the serpent. God makes coats of skins (Genesis 3:21), the first animal death in Scripture, initiated by God Himself. Scripture doesn't say whether the animals' diet changed here.
 
-*Post-Flood (Genesis 9:2-3):* The dramatic shift. *"The fear of you and the dread of you shall be upon every beast of the earth"* (Genesis 9:2). *"Every moving thing that liveth shall be meat for you; even as the green herb have I given you all things"* (Genesis 9:3). Fear. Carnivores. Predation. A second rendering degradation. And immediately, God establishes a covenant WITH the animals: *"I establish my covenant with you, and with your seed after you; and with every living creature that is with you"* (Genesis 9:9-10). The animals are covenant creatures. The sentence says "held together by personal covenants of love." God holds the animals in His thought by covenant.
+*Post-Flood (Genesis 9:2-3):* The dramatic shift. *"The fear of you and the dread of you shall be upon every beast of the earth"* (Genesis 9:2). *"Every moving thing that liveth shall be meat for you; even as the green herb have I given you all things"* (Genesis 9:3). Now the animals fear man, and man may eat them. That's a second rendering degradation. Genesis doesn't say when the animals began to eat each other. And immediately, God establishes a covenant WITH the animals: *"I establish my covenant with you, and with your seed after you; and with every living creature that is with you"* (Genesis 9:9-10). The animals are covenant creatures. The sentence says "held together by personal covenants of love." God holds the animals in His thought by covenant.
 
 *The Current Age (Romans 8:19-22):* *"The creature was made subject to vanity, not willingly, but by reason of him who hath subjected the same in hope"* (Romans 8:20). Three things: the animals were subjected (rendering changed around them), not willingly (they have no application layer, no capacity to consent or resist), and in hope (the degradation was always temporary). *"Because the creature itself also shall be delivered from the bondage of corruption into the glorious liberty of the children of God"* (Romans 8:21). Delivered. The creature itself. Not a replacement. The same creature.
 
-*The New Creation (Isaiah 11:6-9):* *"The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them... and the lion shall eat straw like the ox."* The rendering restored. Herbivores again. No predation. No fear. And Revelation 5:13: *"And every creature which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them, heard I saying, Blessing, and honour, and glory, and power, be unto him that sitteth upon the throne."* Every creature. Praising.
+*The New Creation (Isaiah 11:6-9):* *"The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them... and the lion shall eat straw like the ox."* The rendering upgraded, past anything Eden had. Herbivores again. No predation. No fear. And Revelation 5:13: *"And every creature which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them, heard I saying, Blessing, and honour, and glory, and power, be unto him that sitteth upon the throne."* Every creature. Praising.
 
-**Animals are a fourth category** alongside the three groups in Chapter 12. Elect angels: never corrupted. Elect humans: corrupted then overwritten. Reprobate: corrupted, never overwritten. Animals: don't have the kind of firmware that corrupts. Need only the rendering restored.
+**Animals are a fourth category** alongside the three groups in Chapter 12. Elect angels: never corrupted. Elect humans: corrupted then overwritten. Reprobate: corrupted, never overwritten. Animals: don't have the kind of firmware that corrupts. Need only the rendering upgraded.
 
 **Will specific animals be in the new creation?** The framework leans toward yes, not from sentiment but from derived logic. God doesn't annihilate thoughts (even the reprobate persist). Romans 8:21 says the creature *itself* will be delivered. Revelation 5:13 says *every* creature. The Noahic covenant is perpetual (Genesis 9:12). And God thinks in specifics, not categories (Matthew 10:29). But the framework can't deliver certainty. The experiential content of the new creation exceeds what the current firmware can process (1 Corinthians 2:9). The framework leans. It cannot derive.
 
@@ -641,7 +641,7 @@ Some of those bones have tooth marks on them. In the beginning God gave the anim
 
 What about behemoth and leviathan? I don't know that either. God says, *"Behold now behemoth"* (Job 40:15), and that sounds like something Job could have gone and seen. Some people think that they were the hippopotamus and the crocodile. The King James translators weren't sure, and they put "the Elephant, as some think" in the margin. But behemoth *"moveth his tail like a cedar"* (Job 40:17), and a hippo's tail is nothing like a cedar, so other people think that he was a dinosaur.
 
-So why dinosaurs? This is the part I'm surest of. They're for God. *"Thou hast created all things, and for thy pleasure they are and were created"* (Revelation 4:11). Psalm 104:26 says that He made leviathan *"to play"* in the sea. He asks Job who makes it rain *"on the earth, where no man is"* (Job 38:26). God has made a lot of things that none of us ever saw, and He enjoys them anyway. Isaiah says He formed the earth *"to be inhabited"* (Isaiah 45:18), so He had us in mind too. Maybe that's why He let us dig them up.
+So why dinosaurs? Here I'm on firmer ground. They're for God. *"Thou hast created all things, and for thy pleasure they are and were created"* (Revelation 4:11). Psalm 104:26 says that He made leviathan *"to play"* in the sea. He asks Job who makes it rain *"on the earth, where no man is"* (Job 38:26). God has made a lot of things that none of us ever saw, and He enjoys them anyway. Isaiah says He formed the earth *"to be inhabited"* (Isaiah 45:18), so He had us in mind too. Maybe that's why He let us dig them up.
 
 Stabby couldn't see what any of it had to do with Christ. Paul says that *"all things were created by him, and for him"* (Colossians 1:16). That covers the Tyrannosaurus, little arms and all.
 
@@ -665,13 +665,13 @@ A few early Christian writers believed the earth was flat, but it was never the 
 
 A careful reader will turn my own book on me here. I said the timeline of creation doesn't matter (Chapter 4), and I say the world is a rendering of God's thought. So why would the shape matter? Because a rendering is real, and it's consistent. Genesis uses a word for *day* that has range, and I left the question where the word leaves it. Nobody has to guess at the shape of the earth. Ships sail around it, pilots fly around it, and it throws a round shadow on the moon. God isn't playing tricks on the people He put here.
 
-I understand where the suspicion comes from. Institutions do lie, and I've spent a good part of this book saying so. But distrusting an institution doesn't make the opposite of everything it says true. To keep the earth flat, a man has to believe that pilots, sailors, surveyors and astronomers from every nation are all in on the same lie. The commandment against false witness covers them too (Exodus 20:16).
+I understand where the suspicion comes from. Institutions do lie, and I've spent a good part of this book saying so. But distrusting an institution doesn't make the opposite of everything it says true. To keep the earth flat, a man has to believe that pilots, sailors, surveyors and astronomers from every nation are all in on the same lie. Paul told us to put away lying and *"speak every man truth with his neighbour"* (Ephesians 4:25), and those men are our neighbours too.
 
 What bothers me most is what it does to the gospel. A man tells his children that the Bible says the earth is flat, and that if the Bible is wrong about this, it can't be trusted about anything. Now he has tied the resurrection of Christ to a flat earth. When those children grow up and learn the earth is round, the only rule he gave them says Christ isn't risen either. The Lord will keep His own through it. But no father should put that in front of his child.
 
 Some of them go further and make it a requirement for fellowship. If you believe the earth is round, they say you don't believe the Bible, and they won't call you a brother. It's the same gate I wrote about in Chapter 30 with a stranger sign on it. Christ plus a flat earth is still Christ plus something.
 
-I won't do to them what they do to me. A flat earther who rests in Christ is my brother. He's wrong about the earth, and I'm surely wrong about something. Christ never asked either of us what shape it was.
+I won't do to them what they do to the rest of us. A flat earther who rests in Christ is my brother. He's wrong about the earth, and I'm surely wrong about something. Christ never asked either of us what shape it was.
 
 **For further study:** Gen. 1:6-10; Ex. 20:16; 1 Sam. 2:8; Job 26:7-14; Job 38:4-7; Ps. 19:1-6; Ps. 91:4; Ps. 104:5; Prov. 18:13; Prov. 18:17; Eccl. 1:5; Isa. 40:22; Rev. 7:1.
 
@@ -705,7 +705,7 @@ And the rendering changed again after the flood. Genesis 9 introduces the second
 
 *"And the fear of you and the dread of you shall be upon every beast of the earth, and upon every fowl of the air, upon all that moveth upon the earth, and upon all the fishes of the sea; into your hand are they delivered. Every moving thing that liveth shall be meat for you; even as the green herb have I given you all things."* (Genesis 9:2-3)
 
-Fear. Carnivores. Predation. Before the flood, the animals had no fear of man and the diet was herbivorous (Genesis 1:30). After the flood, the rendering parameters changed. The relationship between man and animal was degraded further. The rendering caught up to what the fall had already revealed. This is the timeline developed in the animals section of this appendix, five rendering states from Eden to the new creation, and the flood marks the sharpest downgrade.
+Before the flood the animals had no fear of man, and in the beginning God had given the green herb to man and beast alike (Genesis 1:29-30). After the flood, the rendering parameters changed. The relationship between man and animal was degraded further. The rendering caught up to what the fall had already revealed. This is the timeline developed in the animals section of this appendix, five rendering states from Eden to the new creation, and the flood marks the sharpest downgrade.
 
 But the flood also produced one of the most important covenants in Scripture. *"And I will establish my covenant with you; neither shall all flesh be cut off any more by the waters of a flood; neither shall there any more be a flood to destroy the earth"* (Genesis 9:11). God promised not to destroy the world by water again, not because He regretted the judgment, but because the story wasn't finished. The rendering needs to continue until the last frame plays. The Noahic covenant is God preserving the stage on which redemption unfolds.
 

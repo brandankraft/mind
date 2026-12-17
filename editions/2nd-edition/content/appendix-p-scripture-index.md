@@ -15,7 +15,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 1:26 - Ch. 12, Ch. 17
 - Genesis 1:27 - App. A12, App. A6, App. N (Ed. 2)
 - Genesis 1:28 - App. A7
-- Genesis 1:30 - App. A1
+- Genesis 1:29-30 - App. A1
+- Genesis 1:30 - Ch. 3, App. A1
 - Genesis 1:31 - Ch. 11, App. J
 - Genesis 2:2 - App. A1
 - Genesis 2:7 - App. A4
@@ -113,7 +114,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 20:4 - App. A5
 - Exodus 20:4-5 - App. N (Ed. 2)
 - Exodus 20:13 - App. A8 (Ed. 2)
-- Exodus 20:16 - App. A1 (Ed. 2), App. A8 (Ed. 2)
+- Exodus 20:16 - App. A8 (Ed. 2)
 - Exodus 21:10 - App. A7 (Ed. 2)
 - Exodus 21:16 - App. A8 (Ed. 2)
 - Exodus 22:2-3 - App. A8
@@ -1250,7 +1251,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 2:20 - App. A5 (Ed. 2)
 - Ephesians 3:14-15 - App. A1
 - Ephesians 4:3 - Ch. 30 (Ed. 2)
-- Ephesians 4:25 - App. A8 (Ed. 2)
+- Ephesians 4:25 - App. A1 (Ed. 2), App. A8 (Ed. 2)
 - Ephesians 4:30 - App. A1
 - Ephesians 5:18 - App. A4, App. A7
 - Ephesians 5:21 - App. A7
@@ -1554,7 +1555,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 12:7-9 - Ch. 13, App. A2
 - Revelation 12:9 - App. A2
 - Revelation 12:10-11 - App. A2
-- Revelation 13:8 - Ch. 5, Ch. 6, Ch. 11, Ch. 15, Ch. 25, App. A1, App. D
+- Revelation 13:8 - Ch. 3, Ch. 5, Ch. 6, Ch. 11, Ch. 15, Ch. 25, App. A1, App. D
 - Revelation 13:17 - Ch. 27, App. A6
 - Revelation 13:18 - App. A6
 - Revelation 14:10 - Ch. 28, App. A2, App. I, App. J
