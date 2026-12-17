@@ -23,6 +23,36 @@ The apostles themselves rejected dispensationalism. They held it early, correcte
 
 **For further study:** Acts 1:6-8; Acts 10:34-35; Acts 11:17-18; Acts 15:1-29; Rom. 2:28-29; Rom. 4:11-12; Rom. 9:6-8; Rom. 11:17-24; Gal. 2:11-14; Gal. 3:7-9; Gal. 3:16; Gal. 3:28-29; Gal. 6:16; Eph. 2:11-16; Eph. 3:6; Phil. 3:3; Heb. 8:8-13; 1 Pet. 2:9-10.
 
+<!-- ED2:START "On All Israel Shall Be Saved" section, added in the Second Edition, December 2026 -->
+
+## On "All Israel Shall Be Saved"
+
+*This section is new in the upcoming Second Edition.*
+
+A lot of Christians read the news from Jerusalem with one verse in mind. Paul says that *"blindness in part is happened to Israel, until the fulness of the Gentiles be come in. And so all Israel shall be saved"* (Romans 11:25-26). They take it to mean that the nation will turn to Christ at the end, and some of them have a timeline worked out.
+
+It can't mean every Jew who ever lived. Paul had *"great heaviness and continual sorrow"* in his heart over his own kinsmen (Romans 9:2-3), and he hoped that his preaching *"might save some of them"* (11:14). A man doesn't grieve like that over people he knows are all going to be saved.
+
+Good men have read it three ways. Some say that it means the Jewish nation as a whole, in the last days. John Gill held that. He said that it means "the people of the Jews, the generality of them, the body of that nation."[^a6-gill-israel] Others say that it means the elect Jews of every generation, added up. And others say that it means all of God's elect, Jews and Gentiles together. Calvin read it that way: "I extend the word Israel to all the people of God."[^a6-calvin-israel] I've learned a great deal from Gill, but I'm with Calvin here. In 2001 I wrote that Christ will return *"after all the sheep are in the fold (all Israel being saved),"* and I still think so.
+
+Paul told us how he was using the word before he ever got to this verse. He started the whole discussion with, *"They are not all Israel, which are of Israel"* (9:6). There's an Israel by blood, and there's an Israel that God chose out of it. Then he brings the Gentiles in. God has called His vessels of mercy *"not of the Jews only, but also of the Gentiles"* (9:24).
+
+Then he shows us a tree (11:17-24). Some of the natural branches are broken off, and wild ones are grafted in among the rest. There is one tree, with one root. God never planted a second one for the Gentiles, and He isn't going to dig up the first one and start over with the Jews. If I'm in Christ, I'm in that tree, and the tree is Israel.
+
+Look at the little word *so*. Paul doesn't say, "And then all Israel shall be saved." He says *"and so."* The Greek scholars argue about how much weight it can carry, but I think it means what it sounds like. This is how it happens. Part of Israel is blinded, the gospel goes out to the nations, the Gentiles come in alongside the Jews who believe, and in that way every last one of God's people is saved.
+
+The best argument against me is that Paul has been talking about the Jews by blood, and in verse 25 he uses *Israel* for them. It would be strange for him to change the meaning of a word from one sentence to the next. But he had already done it inside of one sentence, when he said that they are not all *Israel* which are of *Israel*. If somebody still thinks that he means the elect among the Jews, I won't argue very hard. Every one of them will be saved, and by the same Christ.
+
+What I won't give up is that there's only one way in. God doesn't have a second plan for the Jews, with a temple and a sacrifice in it (Chapter 27). Christ has *"made both one, and hath broken down the middle wall of partition"* (Ephesians 2:14), and nobody is going to put it back up.
+
+And God isn't finished with the Jews. Paul asks whether God has cast away His people, and he offers himself as the answer: *"God forbid. For I also am an Israelite"* (Romans 11:1). As long as the gospel is preached, some of them will hear it, because *"God is able to graff them in again"* (11:23). Paul prayed for them (10:1), and so should we.
+
+*"Other sheep I have,"* Jesus said, *"which are not of this fold: them also I must bring, and they shall hear my voice; and there shall be one fold, and one shepherd"* (John 10:16). He was a Jew talking to Jews, and He was talking about people like me. When the last of us is in, Jew or Gentile, the count will be exactly what it was before the world began. Nobody will be missing. That's all Israel.
+
+**For further study:** Isa. 49:5-6; Isa. 59:20-21; Jer. 31:31-34; Hos. 1:10; Hos. 2:23; John 10:14-16; John 11:51-52; Acts 15:14-18; Rom. 2:28-29; Rom. 4:11-17; Rom. 9:1-8; Rom. 9:22-26; Rom. 10:1; Rom. 10:12-13; Rom. 11:1-36; Gal. 3:26-29; Gal. 6:15-16; Eph. 2:11-22; Eph. 3:6; Rev. 7:4-10.
+
+<!-- ED2:END -->
+
 ## On Full Preterism -- The Error of Hymenaeus and Philetus
 
 Full preterism teaches that all biblical prophecy, including the resurrection of the dead, was fulfilled by AD 70. No future resurrection. No future return of Christ. No new bodies. No new earth. Everything has already happened. And Paul called this exact position cancer.
@@ -637,3 +667,7 @@ The last things are authored the same way the first things are authored. The mil
 [^a6-josephus]: Josephus, *The Jewish War* VI.420 reports roughly 1.1 million dead in the siege of AD 70. Modern historians regard the figure as inflated.
 
 [^a6-gehenna]: The identification of Gehenna with a burning municipal rubbish dump is a late tradition, usually traced to Rabbi David Kimhi (c. 1200); there is no first-century attestation. Its grounding in Scripture is the child-sacrifice in the Valley of Hinnom (2 Chronicles 28:3; 2 Kings 23:10).
+
+[^a6-gill-israel]: John Gill, *An Exposition of the New Testament*, on Romans, chapter 11, verse 26. *New in the upcoming Second Edition.*
+
+[^a6-calvin-israel]: John Calvin, *Commentary on Romans*, on chapter 11, verse 26. *New in the upcoming Second Edition.*

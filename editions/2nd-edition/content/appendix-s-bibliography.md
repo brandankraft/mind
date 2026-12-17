@@ -152,6 +152,8 @@ Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveri
 
 <!-- ED2:START -->
 
+Calvin, John. *Commentary on Romans.* https://biblehub.com/commentaries/calvin/romans/11.htm. On Romans 11:26, where he extends *Israel* to all the people of God. Quoted in Appendix A6, On "All Israel Shall Be Saved." *New in the upcoming Second Edition.*
+
 Calvin, John. *Institutes of the Christian Religion.* I.16.8, answering the charge that providence is the Stoics' fate. Cited in Chapter 5. *New in the upcoming Second Edition.*
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. II.16.10, on the creed's descent into hell. Quoted in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
@@ -200,7 +202,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." *New in the upcoming Second Edition.*
 
 Gill, John. *The Cause of God and Truth.* London, 1735-38. Part I takes up, one at a time, the texts the Arminians used. A help to the author when he was coming out of freewillism, and the source of much of Appendix A3, On the Verses That Say "All." *New in the upcoming Second Edition.*
 

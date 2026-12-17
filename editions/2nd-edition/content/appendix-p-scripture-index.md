@@ -738,7 +738,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 10:14 - Ch. 6 (Ed. 2), App. O
 - John 10:14-15 - Ch. 25
 - John 10:15 - Ch. 6 (Ed. 2), Ch. 15, Ch. 19, App. A1
-- John 10:16 - App. A10, App. A7 (Ed. 2)
+- John 10:16 - App. A10, App. A6 (Ed. 2), App. A7 (Ed. 2)
 - John 10:26-28 - Ch. 25
 - John 10:26-29 - Ch. 25
 - John 10:27 - App. O
@@ -931,6 +931,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:32 - App. A1, App. A9 (Ed. 2)
 - Romans 8:33 - Ch. 2
 - Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 20, App. A3
+- Romans 9:2-3 - App. A6 (Ed. 2)
 - Romans 9:6 - App. A3 (Ed. 2), App. A8 (Ed. 2)
 - Romans 9:10-13 - App. A8 (Ed. 2)
 - Romans 9:11 - Ch. 2 (Ed. 2), App. A3 (Ed. 2)
@@ -953,9 +954,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 10:9 - Ch. 30
 - Romans 10:14 - Ch. 30, App. A3, App. O
 - Romans 10:17 - Ch. 25, Ch. 30, App. E, App. O
+- Romans 11:1 - App. A6 (Ed. 2)
 - Romans 11:2-5 - App. A5 (Ed. 2)
 - Romans 11:5 - App. A6
 - Romans 11:18 - App. A8 (Ed. 2)
+- Romans 11:25-26 - App. A6 (Ed. 2)
 - Romans 11:29 - App. A1 (Ed. 2)
 - Romans 11:33-34 - Ch. 6 (Ed. 2)
 - Romans 11:33-36 - App. A12
@@ -1160,6 +1163,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 2:8-9 - Ch. 19, Ch. 21
 - Ephesians 2:10 - Ch. 18
 - Ephesians 2:12 - App. A8 (Ed. 2)
+- Ephesians 2:14 - App. A6 (Ed. 2)
 - Ephesians 2:18 - App. A9 (Ed. 2)
 - Ephesians 2:20 - App. A5 (Ed. 2)
 - Ephesians 3:14-15 - App. A1

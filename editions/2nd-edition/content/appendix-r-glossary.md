@@ -35,6 +35,8 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **All (in Scripture).** A word that takes its size from the sentence it stands in. *"All the world"* was taxed in Luke 2:1, and that meant Caesar's world. The framework asks who the *all* are and keeps the same people through the whole sentence. In the verses about redemption they are the elect, out of every nation and every kind of men. See Particular redemption, Free offer, Universalism, Appendix A3, and Chapter 11. *New in the upcoming Second Edition.*
 
+**All Israel.** The phrase in Romans 11:26, *"And so all Israel shall be saved."* The book reads it with Calvin as all of God's elect, Jews and Gentiles in one tree, and not as a promise that the Jewish nation will be converted at the end. God still calls Jews by the gospel, and there is no second plan for them apart from Christ. See Dispensationalism, All (in Scripture), Chapter 27, and Appendix A6. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 <!-- ED2:START -->

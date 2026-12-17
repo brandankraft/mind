@@ -5847,6 +5847,11 @@
     "phrase": "Calvin read the creed this way too",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "I've learned a great deal from Gill, but I'm with Calvin here",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -12461,6 +12466,11 @@
     "phrase": "Dispensational theology has made Israel into far more than it is",
     "section": "Appendix A8",
     "edition": 2
+   },
+   {
+    "phrase": "A lot of Christians read the news from Jerusalem with one verse in mind",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -16108,6 +16118,11 @@
    {
     "phrase": "the elect chosen for glory, creation as the stage",
     "section": "Appendix C"
+   },
+   {
+    "phrase": "Nobody will be missing",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -20394,6 +20409,11 @@
     "phrase": "Gill pictured Jesus pointing to Himself when He answered",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "John Gill held that",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -22532,6 +22552,11 @@
    {
     "phrase": "Gentiles included on exactly the same terms as Jews",
     "section": "Chapter 9"
+   },
+   {
+    "phrase": "If I'm in Christ, I'm in that tree, and the tree is Israel",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "sub": "on same terms as Jews",
@@ -27772,6 +27797,11 @@
    {
     "phrase": "There was never a second people",
     "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "There is one tree, with one root",
+    "section": "Appendix A6",
     "edition": 2
    }
   ],
@@ -62600,6 +62630,46 @@
   "see_also": [
    "Old man / new man",
    "Romans 7, the wretched man of"
+  ]
+ },
+ {
+  "term": "All Israel (Romans 11:26)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "It can't mean every Jew who ever lived",
+    "section": "Appendix A6",
+    "edition": 2
+   },
+   {
+    "phrase": "Good men have read it three ways",
+    "section": "Appendix A6",
+    "edition": 2
+   },
+   {
+    "phrase": "the count will be exactly what it was before the world began",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Israel and the church",
+   "Dispensationalism",
+   "Elect, the"
+  ]
+ },
+ {
+  "term": "Olive tree (Romans 11)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Then he shows us a tree",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "All Israel (Romans 11:26)"
   ]
  }
 ]
