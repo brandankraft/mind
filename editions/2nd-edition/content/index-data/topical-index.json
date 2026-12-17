@@ -396,6 +396,11 @@
     "phrase": "There has only ever been one doer of the law",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "He kept every word He ever gave to His Father",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -20337,6 +20342,11 @@
    },
    {
     "phrase": "helped me a great deal when I was coming out of freewillism",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "I told him that I'd stick with John Gill",
     "section": "Appendix A3",
     "edition": 2
    }
@@ -62184,6 +62194,46 @@
   "sub": "on the spirits in prison",
   "see_also": [
    "Spirits in prison (1 Peter 3:19)"
+  ]
+ },
+ {
+  "term": "Faith of Christ",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "about Christ's own faithfulness",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "My faith is in Christ, and Christ was faithful",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "Christ's faithfulness is why I'm righteous, and my faith is how I know it",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Faith",
+   "Saving faith",
+   "Active obedience of Christ"
+  ]
+ },
+ {
+  "term": "Who Loved Me (song)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "And His faith has carried mine",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Faith of Christ"
   ]
  }
 ]

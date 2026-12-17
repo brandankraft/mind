@@ -194,6 +194,8 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." *New in the upcoming Second Edition.*
+
 Gill, John. *The Cause of God and Truth.* London, 1735-38. Part I takes up, one at a time, the texts the Arminians used. A help to the author when he was coming out of freewillism, and the source of much of Appendix A3, On the Verses That Say "All." *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

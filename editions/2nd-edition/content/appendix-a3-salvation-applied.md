@@ -385,6 +385,36 @@ If one of these men is resting in Christ, I'll call him brother (Chapter 30), an
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Faith of Christ" section, added in the Second Edition, December 2026 -->
+
+## On "The Faith of Christ"
+
+*This section is new in the upcoming Second Edition.*
+
+Open a King James Bible to Galatians 2:16 and it says that a man is justified *"by the faith of Jesus Christ."* Most of the newer Bibles say "faith in Jesus Christ." The same thing happens in Romans 3:22 and Philippians 3:9. It's a small word, and it raises a fair question. Is Paul talking about my faith in Christ, or about Christ's own faithfulness?
+
+The Greek won't settle it. Paul's words are simply "faith of Christ," and that can go either way. When he writes *"the faith of Abraham"* (Romans 4:16), he means the faith that Abraham had. But when Jesus says, *"Have faith in God"* (Mark 11:22), the Greek is "faith of God," and the King James translators put that in their margin. The word for faith can also mean faithfulness. Earlier in the same chapter of Romans, Paul asks whether our unbelief will *"make the faith of God without effect"* (3:3), and he means that God keeps His word.
+
+I've been on both sides of this. In 2005 a man on my old forum said that Romans 3:22 was about Christ's own faith, and I told him that I'd stick with John Gill. Gill says it is "that faith of which he is the object, author, and finisher."[^a3-gill-faith] That's the faith God gives to His people. This year I told a friend that the other reading was closer to what I teach about justification. Today I could go either way.
+
+The case for Christ's faithfulness is that our believing is already in those verses. The righteousness of God is *"by faith of Jesus Christ unto all and upon all them that believe"* (Romans 3:22). Paul tells the Galatians, *"even we have believed in Jesus Christ, that we might be justified by the faith of Christ"* (2:16). He tells the Philippians that his righteousness is *"through the faith of Christ, the righteousness which is of God by faith"* (Philippians 3:9). If both halves are about my faith, then Paul said the same thing twice in all three places.
+
+The case for our faith in Him is just as good. Paul does repeat himself when a thing matters to him. He also spends all of Romans 4 on Abraham's believing, and he never says in plain words that Christ believed. And at Romans 3:26, where the Greek has "faith of Jesus," the King James itself says *"him which believeth in Jesus."*
+
+I'm not dogmatic about it, because both things are true whichever one Paul meant in a given verse. My faith is in Christ, and Christ was faithful. Gill read the phrase as our faith, and he still said that what obtained our justification was "the obedience and bloodshed of Christ." That's what I mean by His faithfulness. He *"became obedient unto death, even the death of the cross"* (Philippians 2:8), and *"by the obedience of one shall many be made righteous"* (Romans 5:19). He kept every word He ever gave to His Father, and in the mind of God it was settled before there was a world (Chapter 15).
+
+People get hurt when they lose one half or the other. Some men give up on their works and then go to work on their faith. They want to know if they believed hard enough, or if it was the right kind. I wrote in 2005, *"my faith is so weak. Oh, if I had to look to it for my justification, I would be devastated."* It hasn't gotten any stronger to lean on. Faith was never meant to be looked at.
+
+Other men are so taken with the faithfulness of Christ that they have no use for faith in Him. I argued with some of them in 2007, and I said, *"We will be left with no assurance if we go down that road."* I still think so. Christ's faithfulness is why I'm righteous, and my faith is how I know it (Chapter 16). And a few turn His faithfulness into a pattern, so that a man is saved by how well he copies it. That's only the law again, with a better example.
+
+Peter had both kinds of faith in front of him in one night. He promised that he would go to prison and to death, and before morning he had sworn that he never knew the Man. But Jesus had already told him, *"I have prayed for thee, that thy faith fail not"* (Luke 22:32). Peter's faith came through that night because somebody else was faithful.
+
+So even the faith that I call mine came from Him. He is *"the author and finisher of our faith"* (Hebrews 12:2). I have a song called "Who Loved Me," from the verse where Paul says, *"I live by the faith of the Son of God, who loved me, and gave himself for me"* (Galatians 2:20). One line of it says, "And His faith has carried mine." There are nights when a believer can't find much faith in himself at all. *"If we believe not, yet he abideth faithful"* (2 Timothy 2:13).
+
+**For further study:** Ps. 40:7-10; Ps. 89:1-2; Ps. 143:1-2; Isa. 11:5; Hab. 2:4; Mark 9:24; Mark 11:22; Luke 22:31-34; Acts 3:16; Rom. 1:17; Rom. 3:3-4; Rom. 3:21-28; Rom. 4:16-25; Rom. 5:19; Gal. 2:15-21; Gal. 3:22-26; Eph. 2:8; Eph. 3:11-12; Phil. 1:29; Phil. 2:8; Phil. 3:8-9; 2 Tim. 2:13; Heb. 2:17; Heb. 3:1-2; Heb. 12:2; James 2:1; Rev. 14:12; Rev. 19:11.
+
+<!-- ED2:END -->
+
 ## On Permission and the Dog in the Street
 
 Chapter 5 addresses the language of "permission" in the decrees. This section extends the argument with a simple illustration that makes the absurdity of permission language impossible to dismiss.
@@ -436,3 +466,5 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-calvin-creed]: John Calvin, *Institutes of the Christian Religion*, II.16.10, trans. Henry Beveridge. *New in the upcoming Second Edition.*
 
 [^a3-evodius]: Augustine, Letter 164, to Evodius. *New in the upcoming Second Edition.*
+
+[^a3-gill-faith]: John Gill, *An Exposition of the New Testament*, on Galatians, chapter 2, verse 16. The second quotation is from the same comment. *New in the upcoming Second Edition.*

@@ -409,6 +409,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Faith.** In this book, faith, belief, and trust are the same thing. Faith is the application layer becoming aware that the firmware has been flashed. It is a fruit of the Spirit (Galatians 5:22), not a human contribution. It is the *experience* of salvation, not the *cause*. Saving faith is propositional and personal simultaneously: the Spirit testifies to the conscience that the gospel promises are for *you*. This personal assurance is what separates saving faith from mere intellectual assent. The words "faith," "belief," and "trust" are used interchangeably throughout this book because they describe the same reality at different registers -- faith is the theological term, belief is the common term, and trust is the pastoral term. All three mean: resting in Christ alone. See Chapters 15, 16, and 30.
 
+<!-- ED2:START -->
+
+**Faith of Christ.** The King James wording of a phrase Paul uses in Romans 3:22, Galatians 2:16, and Philippians 3:9. The Greek can mean our faith in Christ or Christ's own faithfulness. The book leaves the translation open and holds both truths: our faith is in Christ, and Christ was faithful. His obedience is why His people are righteous, and their faith is how they know it. See Active obedience, Faith, Chapters 15 and 16, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Fasting.** Abstaining from food for a season for the sake of prayer and devotion. The framework treats it where it treats every such practice: as a matter of Christian liberty and conscience, never a meritorious work that moves God or earns standing. *"Let every man be fully persuaded in his own mind"* (Romans 14:5). The substance is the heart turned toward Christ; the empty stomach is only the ceremony, and the ceremony saves no one and impresses no one in heaven. See Liberty (Christian), Conscience, Ceremony, and Chapters 20 and 21.
 
 <!-- ED2:START -->

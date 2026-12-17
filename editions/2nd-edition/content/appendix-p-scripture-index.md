@@ -619,6 +619,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Mark 10:11 - App. A7 (Ed. 2)
 - Mark 10:13-16 - Ch. 24
 - Mark 10:18 - App. A9 (Ed. 2)
+- Mark 11:22 - App. A3 (Ed. 2)
 - Mark 13:32 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Mark 15:37 - App. A1
 - Mark 15:39 - App. A1
@@ -661,6 +662,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 22:19 - Ch. 10, App. N (Ed. 2)
 - Luke 22:26 - App. A5 (Ed. 2)
 - Luke 22:30 - App. A5 (Ed. 2), App. A6 (Ed. 2)
+- Luke 22:32 - App. A3 (Ed. 2)
 - Luke 22:36 - App. A8
 - Luke 22:38 - App. A8
 - Luke 22:42 - App. A1
@@ -855,13 +857,15 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 3:10 - Ch. 7
 - Romans 3:10-12 - Ch. 25
 - Romans 3:20 - App. A3 (Ed. 2)
+- Romans 3:22 - App. A3 (Ed. 2)
 - Romans 3:23 - Ch. 14
 - Romans 3:25 - App. A1
-- Romans 3:26 - App. A1 (Ed. 2)
+- Romans 3:26 - App. A1 (Ed. 2), App. A3 (Ed. 2)
 - Romans 4:3 - Ch. 8
 - Romans 4:5 - Ch. 21, Ch. 26, App. N (Ed. 2)
 - Romans 4:6-8 - Ch. 8, Ch. 9
 - Romans 4:8 - Ch. 2
+- Romans 4:16 - App. A3 (Ed. 2)
 - Romans 4:17 - Ch. 2 (Ed. 2), Ch. 6 (Ed. 2)
 - Romans 4:25 - Ch. 19
 - Romans 5:8 - App. G (Ed. 2)
@@ -1085,7 +1089,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 1:15 - App. A3
 - Galatians 2:10 - App. A5 (Ed. 2)
 - Galatians 2:11-14 - App. A6, App. A8 (Ed. 2)
-- Galatians 2:16 - Ch. 9
+- Galatians 2:16 - Ch. 9, App. A3 (Ed. 2)
+- Galatians 2:20 - App. A3 (Ed. 2)
 - Galatians 3:8 - App. A8 (Ed. 2)
 - Galatians 3:10 - Ch. 8, Ch. 12
 - Galatians 3:13 - Ch. 8, Ch. 12, Ch. 20, App. A1
@@ -1157,6 +1162,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:2 - App. A5 (Ed. 2)
 - Philippians 2:5-7 - Ch. 6
 - Philippians 2:7 - Ch. 6, App. A1 (Ed. 2)
+- Philippians 2:8 - App. A3 (Ed. 2)
 - Philippians 2:9 - App. A1
 - Philippians 2:10 - App. A1, App. A3 (Ed. 2)
 - Philippians 2:10-11 - Ch. 28
@@ -1246,7 +1252,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Timothy 1:12 - Ch. 25
 - 2 Timothy 1:15 - App. A6
 - 2 Timothy 2:2 - App. A5 (Ed. 2)
-- 2 Timothy 2:13 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A1 (Ed. 2)
+- 2 Timothy 2:13 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A1 (Ed. 2), App. A3 (Ed. 2)
 - 2 Timothy 2:14-18 - App. A6
 - 2 Timothy 2:16-18 - App. A6
 - 2 Timothy 2:19 - Ch. 6 (Ed. 2), App. A10 (Ed. 2), App. O
@@ -1307,7 +1313,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 11:3 - Ch. 1, Ch. 3, Ch. 28, App. A1, App. A12, App. G, App. I, App. J, App. M, App. N, Preface
 - Hebrews 11:17 - Ch. 13 (Ed. 2)
 - Hebrews 11:32 - App. A3
-- Hebrews 12:2 - Ch. 6, Ch. 9, App. A1, App. A6
+- Hebrews 12:2 - Ch. 6, Ch. 9, App. A1, App. A3 (Ed. 2), App. A6
 - Hebrews 12:5-11 - App. A1
 - Hebrews 12:6 - App. A7
 - Hebrews 12:14 - Ch. 18
