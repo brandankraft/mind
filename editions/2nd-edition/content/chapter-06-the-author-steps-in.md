@@ -58,9 +58,9 @@ And it did not satisfy me. It didn't satisfy me at eight, and it doesn't satisfy
 
 That is the ultimate question, and it is worth noticing why. *"Why do I exist?"* has an answer, and the answer is God. But that answer only works if God Himself is not one more thing that needs explaining. If God needs a maker, then the answer to the first question was never really an answer. It was a hand-off. And a child can feel a hand-off even when he doesn't have the words for it.
 
-Plenty of children ask that question and are taught to stop asking it. They are told it has no answer, or that it is irreverent, or that it is the kind of thing only philosophers worry about. And the question goes quiet. It doesn't die. It waits underneath the busy years until something wakes it up again: a funeral, a diagnosis, a sleepless night, a child of your own asking you the same thing you asked your mother.
+Plenty of children ask that question and are taught to stop asking it. They are told it has no answer, or that it is irreverent, or that it is a question for philosophers. And the question goes quiet. It doesn't die. It waits underneath the busy years until something wakes it up again: a funeral, a diagnosis, a sleepless night, a child of your own asking you the same thing you asked your mother.
 
-I have spent most of my adult life building a theology from a single sentence, the one this book opened with in Chapter 1, and I am going to set it down here again because everything in this section turns on it:
+I spent thirty years gathering the pieces of a theology, and a single sentence finally pulled them together. It's the one this book opened with in Chapter 1, and I am going to set it down here again because everything in this section turns on it:
 
 > *"Everything that exists is a thought in the mind of God, sustained by His will, authored by His purpose, and held together by personal covenants of love."*
 
@@ -72,9 +72,7 @@ If you are a believer, this section is for you. If you are not, it is for you to
 
 ## Two Questions That Are Really One
 
-There are two questions here, and they look different, but they aren't.
-
-The first question is the one a child asks about himself. *Why do I exist?* Why am I here, in this body, in this family, in this year, instead of not being here at all? The second question is the one the philosophers ask about everything. *Why is there something rather than nothing?* Why is there a universe, and why is there a God, instead of a great blank with no one in it to notice the blank?
+There are two questions here, and they look different, but they aren't. The first question is the one a child asks about himself. *Why do I exist?* Why am I here, in this body, in this family, in this year, instead of not being here at all? The second question is the one the philosophers ask about everything. *Why is there something rather than nothing?* Why is there a universe, and why is there a God, instead of a great blank with no one in it to notice the blank?
 
 And the reason they turn out to be one question is that every answer to the first one runs into the second. You exist because your parents had you. Your parents exist because their parents had them. The earth exists because of the sun and the dust and the long history of the heavens. And every answer pushes the question back one step without ever answering it. You can push it back a thousand steps, or a billion years, and the question is still standing at the end of the line, waiting. Why is there anything at all? And if there is a God behind it all, why is *He* there?
 
@@ -90,9 +88,7 @@ And this is the first thing the sentence tells us, before we derive anything. Th
 
 ## Where the Pastor Stopped
 
-I don't want to be unfair to the answer I was given, because there is something true in it.
-
-Scripture does tell us that some things are not ours to know. *"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever"* (Deuteronomy 29:29). And Zophar asked Job a question that every honest thinker has to sit with: *"Canst thou by searching find out God? canst thou find out the Almighty unto perfection?"* (Job 11:7). And Paul, at the end of the hardest three chapters he ever wrote, threw up his hands in worship:
+I don't want to be unfair to the answer I was given, because there is something true in it. Scripture does tell us that some things are not ours to know. *"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever"* (Deuteronomy 29:29). And Zophar asked Job a question that every honest thinker has to sit with: *"Canst thou by searching find out God? canst thou find out the Almighty unto perfection?"* (Job 11:7). And Paul, at the end of the hardest three chapters he ever wrote, threw up his hands in worship:
 
 *"O the depth of the riches both of the wisdom and knowledge of God! how unsearchable are his judgments, and his ways past finding out! For who hath known the mind of the Lord? or who hath been his counsellor?"* (Romans 11:33-34)
 
@@ -108,11 +104,9 @@ So we are going to take the steps. And when we reach the edge, and we will, I'll
 
 *"Who made God?"* That was my question at eight, and it is the same question a skeptic will ask as if it ends the conversation. If everything needs a cause, then God needs a cause, and if God doesn't need a cause, then why does the universe?
 
-But the question has a flaw built into it, and I want you to see it clearly, because once you see it, the whole problem changes shape.
+But the question has a flaw built into it, and the whole problem changes shape when you find it. I walked through the filmstrip in Chapter 2, and I am going to walk through it again here, because this question can't be answered without it. A filmmaker can lay a whole strip of film out on a table and see every frame at once, the beginning, the middle, and the end. The characters inside the film can only live one frame at a time. To them, every frame comes after the frame before it. Every event has an earlier event that led to it. And so, from inside the film, the rule seems absolute: *everything has something before it.*
 
-I walked through the filmstrip in Chapter 2, and I am going to walk through it again here, because this question can't be answered without it. A filmmaker can lay a whole strip of film out on a table and see every frame at once, the beginning, the middle, and the end. The characters inside the film can only live one frame at a time. To them, every frame comes after the frame before it. Every event has an earlier event that led to it. And so, from inside the film, the rule seems absolute: *everything has something before it.*
-
-The question *"who made God?"* takes that rule, which is true of every frame inside the strip, and applies it to the One who is holding the strip. It asks for the frame before the first frame. And there is no such frame, because the Author is not in the strip. He is not the earliest moment in the story. He is the One the whole story is happening in.
+The question *"who made God?"* takes that rule, which is true of every frame inside the strip, and applies it to the One who is holding the strip. It asks for the frame before the first frame. And there is no such frame, because the Author is not in the strip. He is not the earliest moment in the story. The whole story is happening in Him.
 
 *"Before the mountains were brought forth, or ever thou hadst formed the earth and the world, even from everlasting to everlasting, thou art God."* (Psalm 90:2)
 
@@ -124,7 +118,7 @@ But that only clears the ground. It tells us the question was asked wrong. It do
 
 The materialist says the chain ends at matter, or energy, or the laws of physics, or the quantum vacuum. But when you ask him why *those* exist, he has nothing to say. They are simply there. Philosophers call that a *brute fact*, a thing that exists with no reason at all. The materialist's universe rests, at the bottom, on a shrug.
 
-The simulation theorist is a little more interesting. He looks at the informational structure of reality and says we may be living in a simulation. And as I said in Chapter 1, he is asking the right question with the wrong answer. But he has a worse problem than the materialist. In Chapter 3 I wrote it this way: *"The simulation theorist has an agent but infinite regress, who simulates the simulator? The sentence has an agent with no regress. God is self-existent. He doesn't need a cause. He IS the Mind."* The simulation theorist's chain never ends at all. Every simulator needs a simulator, forever, and nobody is ever home at the bottom.
+The simulation theorist is a little more interesting. He looks at the informational structure of reality and says we may be living in a simulation. And as I said in Chapter 1, he is asking the right question with the wrong answer. But he has a worse problem than the materialist. In Chapter 3 I wrote it this way: *"The simulation theorist has an agent but infinite regress, who simulates the simulator? The sentence has an agent with no regress. God is self-existent. He doesn't need a cause. He IS the Mind."* By itself, the simulation theorist's chain never ends at all. Every simulator needs a simulator, forever, and nobody is ever home at the bottom. One philosopher saw the problem and put God under the whole chain, and I answer him in Appendix G.
 
 So the materialist's chain ends in a shrug, and the simulation theorist's chain never ends. Chapter 3 ended with *bit from God*. The boy I was at eight would have asked the next question: *then God from what?* The question for us is whether the sentence can do better. Can it end the chain at something that is not a shrug, something that is its own reason?
 
@@ -144,9 +138,9 @@ Now ask what truth is. A rock is not true or false. A star is not true or false.
 
 That is the sentence. *Everything that exists is a thought in the mind of God.* Truth exists, so truth is a thought, and a thought needs a mind to think it.
 
-Now go back to nothing. Imagine, if you can, that there is nothing at all. No world, no God, no minds, no atoms, nothing. If that were the situation, then one thing would be true about it: *there is nothing.* But a truth needs a mind to be true in. So in the very situation where there is nothing, there would have to be a mind holding the truth that there is nothing, and then there would not be nothing after all. Total nothingness refutes itself the same way *"nothing is true"* refutes itself. It cannot be the case, because it would have to be true, and truth is already something.
+Now go back to nothing. Imagine, if you can, that there is nothing at all: no world, no God, no minds, no atoms. If that were the situation, then one thing would be true about it: *there is nothing.* But a truth needs a mind to hold it. So in the very situation where there is nothing, there would have to be a mind holding the truth that there is nothing, and then there would not be nothing after all. Total nothingness refutes itself the same way *"nothing is true"* refutes itself. It cannot be the case, because it would have to be true, and truth is already something.
 
-So nothing was never the default. Nothing was never even a possibility. There was never a cosmic blank that God had to overcome, or that the universe had to climb out of. Job says that God *"stretcheth out the north over the empty place, and hangeth the earth upon nothing"* (Job 26:7). The nothing in that verse is not a thing the earth is resting on. It is the absence of any support except God Himself. And Paul says God *"calleth those things which be not as though they were"* (Romans 4:17). The things that are not have no power to be. Only the One who calls them has that.
+So nothing was never the default. Nothing was never even a possibility. There was never a cosmic blank for God to overcome, and the universe never had to climb out of one. Job says that God *"stretcheth out the north over the empty place, and hangeth the earth upon nothing"* (Job 26:7). Job means that the earth has no support except God Himself. And Paul says God *"calleth those things which be not as though they were"* (Romans 4:17). The things that are not have no power to be. Only the One who calls them has that.
 
 And this means something remarkable. If there must always be truth, and truth must always be in a mind, then there must always be a Mind. It can't be a human mind, because human minds come and go, and they learn and forget and change. Truths like *two and two are four* don't come and go. They don't wait for a mathematician to be born before they become true. They are eternal and unchangeable. So the Mind that holds them must be eternal and unchangeable too.
 
@@ -158,9 +152,7 @@ And this is also exactly where the man I have spent so much of my life arguing w
 
 And Jesus said it in the plainest words that have ever been spoken: *"I am the way, the truth, and the life"* (John 14:6). Truth is not a Form. Truth is a Person. *"Thy word is truth"* (John 17:17).
 
-So here is where we are. Something is true. Truth is a thought. Nothing could never have been. There has always been an eternal Mind. That is as far as most arguments for God go, and it is a long way. But it still doesn't answer the boy. The boy will ask, and he should ask: *All right, but why does that Mind exist?*
-
-And now we turn the sentence around.
+So here is where we are. Something is true. Truth is a thought. Nothing could never have been. There has always been an eternal Mind. That is as far as most arguments for God go, and it is a long way. But it still doesn't answer the boy. The boy will ask, and he should ask: *All right, but why does that Mind exist?* And now we turn the sentence around.
 
 ## The Sentence Turned Back on God
 
@@ -174,11 +166,9 @@ That sounds strange at first, and it should. But stay with it, because it is the
 
 What does it mean for God to be a thought in the mind of God? It means God knows Himself. The Mind that thinks every star and every sparrow and every hair on your head also thinks *Himself*. He is fully present to His own understanding. There is nothing in God that God does not know. And His existence is not something handed to Him from outside, the way your existence was handed to you. His existence *is* His knowing of Himself.
 
-Now look at the difference between you and Him, because this is where everything opens up.
+Now look at the difference between you and Him, because this is where everything opens up. You are a thought in the mind of God. But you are not the One thinking you. There are two in your existence: the Thinker, and the thought. God thinks you, and you are not God. In Chapter 1 I wrote it this way: *"The thought is not the Thinker. But the thought cannot exist without the Thinker."* That twoness is what it means to be a creature. You depend on a Mind that is not yours. If that Mind stopped thinking you, you would not die. You would cease.
 
-You are a thought in the mind of God. But you are not the One thinking you. There are two in your existence: the Thinker, and the thought. God thinks you, and you are not God. In Chapter 1 I wrote it this way: *"The thought is not the Thinker. But the thought cannot exist without the Thinker."* That twoness is what it means to be a creature. You depend on a Mind that is not yours. If that Mind stopped thinking you, you would not die. You would cease.
-
-God is also a thought in the mind of God. But in His case, the Thinker and the thought are the same. He is the One thinking, and He is the One being thought. There is no second party in His existence, no other mind holding Him up, nothing outside Him that He leans on. He thinks Himself, and He *is* what He thinks.
+God is also a thought in the mind of God. But in His case, the Thinker and the thought are the same. He is the One thinking, and He is the One being thought. There is no second party in His existence, and no other mind holding Him up, and He leans on nothing outside Himself. He thinks Himself, and He *is* what He thinks.
 
 That is what the old theologians called *aseity*, from the Latin *a se*, meaning *from himself*. God is self-existent. And now the sentence has told us what self-existence actually is. **Self-existent means self-known.** God exists because God knows God, and there is nothing beneath that knowing for it to stand on, because it is the bottom of everything.
 
@@ -198,15 +188,13 @@ So when the boy asks, *"Who made God?"*, the answer is not a shrug, and it is no
 
 ## I AM THAT I AM
 
-And God answered the question Himself.
-
-Moses was standing in front of a bush that burned and did not burn up, and God had just told him to go to Egypt and bring Israel out. And Moses asked the most natural question in the world. *Who should I say sent me?*
+And God answered the question Himself. Moses was standing in front of a bush that burned and did not burn up, and God had just told him to go to Egypt and bring Israel out. And Moses asked the most natural question in the world. *Who should I say sent me?*
 
 *"And Moses said unto God, Behold, when I come unto the children of Israel, and shall say unto them, The God of your fathers hath sent me unto you; and they shall say to me, What is his name? what shall I say unto them? And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you."* (Exodus 3:13-14)
 
 Moses asked for a name. And God gave him the reason He exists.
 
-Every other name in the world points to something outside the one who carries it. My name points back to my parents, who gave it to me. The name of a town points to the man it was named after. Even the names of God in the rest of the Old Testament often point to something He did: *Jehovah-Jireh*, the Lord will provide, named on the mountain where He provided the ram. But this name points to nothing outside of God at all. *I AM THAT I AM.* The name is defined by itself. It refers back to the One who speaks it, and it stops there, because there is nothing further back to refer to.
+Every other name in the world points to something outside the one who carries it. My name points back to my parents, who gave it to me. The name of a town points to the man it was named after. Even the names of God in the rest of the Old Testament often point to something He did: *Jehovah-Jireh*, the Lord will provide, named on the mountain where He provided the ram. But this name points to nothing outside of God at all. *I AM THAT I AM.* The name is defined by itself. It refers back to the One who speaks it, and it stops there, because there is nothing further back.
 
 And notice that it is spoken in the first person. God did not say *"HE IS THAT HE IS,"* as if someone else were describing Him from the outside. He said *I AM*. It is a Mind speaking its own knowledge of itself. It is the sentence turned back on God, said out loud, by God, in His own voice. Self-existent means self-known, and here is the Self-known telling Moses so.
 
@@ -222,15 +210,11 @@ And the last book of the Bible signs off with the same name, written into the Al
 
 This is the difference between a brute fact and God. A brute fact is something that exists with no reason at all. It just is, and that's that, and don't ask. The materialist's universe rests on that kind of thing. But God is not a brute fact. God is not something that exists *for no reason*. God is His own reason. He knows why He exists, and the reason is Himself, and He told us so in a name.
 
-Scripture shows us this in a dozen small places once we have eyes for it. *"For when God made promise to Abraham, because he could swear by no greater, he sware by himself"* (Hebrews 6:13). When a man swears an oath, he swears by something greater than himself, something that guarantees his word. God had nothing greater to swear by. So He swore by Himself, because He is the guarantee at the bottom of every guarantee. *"If we believe not, yet he abideth faithful: he cannot deny himself"* (2 Timothy 2:13). He *cannot* deny Himself. He cannot un-know Himself. And He is *"God, that cannot lie"* (Titus 1:2), because the truth is His own thought of Himself, and He cannot think against His own thought.
+Scripture shows us this in small places too. *"For when God made promise to Abraham, because he could swear by no greater, he sware by himself"* (Hebrews 6:13). When a man swears an oath, he swears by something greater than himself, something that guarantees his word. God had nothing greater, so He swore by Himself, because He is the guarantee at the bottom of every guarantee. *"If we believe not, yet he abideth faithful: he cannot deny himself"* (2 Timothy 2:13). He *cannot* deny Himself. He cannot un-know Himself. And He is *"God, that cannot lie"* (Titus 1:2), because the truth is His own thought of Himself, and He cannot think against His own thought.
 
 ## Recursion, Not Regress
 
-I have been a programmer since I was ten years old, and I want to say this next part in the language I think in, because I believe it is the clearest way I know to see why the boy's question finally has an answer.
-
-There is a difference between a *regress* and *recursion*.
-
-A regress is a chain that runs outward forever and never lands. *Who made the universe? Something before it. Who made that? Something before it. Who made that?* Each answer points past itself to something else, and the pointing never stops. The simulation theorist lives in a regress: every simulator needs a simulator. A regress never explains anything, because the explanation is always one more step away.
+I have been a programmer since I was ten years old, and I want to say this next part in the language I think in, because I believe it is the clearest way I know to see why the boy's question finally has an answer. There is a difference between a *regress* and *recursion*. A regress is a chain that runs outward forever and never lands. *Who made the universe? Something before it. Who made that? Something before it. Who made that?* Each answer points past itself to something else, and the pointing never stops. The simulation theorist lives in a regress: every simulator needs a simulator. A regress never explains anything, because the explanation is always one more step away.
 
 Recursion is different. In programming, a recursive function is one that refers to itself. Instead of reaching outward to something else, it turns inward and calls on its own definition. And programmers love to make jokes about it, recursive acronyms whose first letter stands for the acronym itself, definitions that loop back on their own name.
 
@@ -238,9 +222,7 @@ Recursion is different. In programming, a recursive function is one that refers 
 
 And here is the thing about recursion that matters for us. In a finite machine, a recursive call that never stops will crash. Every time the function calls itself, the machine has to set aside a little memory, a new frame on what programmers call the stack, and wait for the inner call to finish before the outer one can. Run it without an end, and the frames pile up until the machine runs out of room. Programmers call that a stack overflow. That is what happens to a finite mind that tries to think about itself thinking about itself thinking about itself. Try it. You'll feel your own stack fill up in about three levels.
 
-But God has no stack.
-
-The stack exists because the machine does things one at a time, in order, each step waiting on the next. It is a creature of time. And God is not in time. As Chapter 2 showed, God sees the whole filmstrip at once, every frame, not because He is watching from a distance, but because He thinks it whole. And He knows Himself the same way. Every level of His self-knowledge, His knowing, and His knowing that He knows, all the way down without end, is held in one timeless act. The recursion that would overflow any finite mind is not even *running* in God. It is simply complete. It always was.
+But God has no stack. The stack exists because the machine does things one at a time, in order, each step waiting on the next. It is a creature of time. And God is not in time. As Chapter 2 showed, God sees the whole filmstrip at once, every frame, not because He is watching from a distance, but because He thinks it whole. And He knows Himself the same way. Every level of His self-knowledge, His knowing, and His knowing that He knows, all the way down without end, is held in one timeless act. The recursion that would overflow any finite mind is not even *running* in God. It is simply complete. It always was.
 
 So *"who made God?"* asks for a regress. It wants one more step outward. And the answer is recursion. God is the one place where the chain of *why* turns inward and closes on itself, complete, with nothing missing and nothing outside.
 
@@ -252,21 +234,15 @@ And the critics will say what they always say about this kind of thing. *"That's
 
 ## Necessary and Free
 
-There is a danger right here, and I want to walk around it carefully, because it is the first place a careful reader could stumble.
+There is a danger right here, and I want to walk around it carefully, because it is the first place a careful reader could stumble. If God exists because He knows Himself, and knowing is simply what a Mind does, then someone might say: well then, thinking the *world* is also just what a Mind does. God had to create. He couldn't help it. The universe flows out of Him the way light flows out of a lamp. And if that were true, then God would need the world. He would be incomplete without it. The world would be part of what makes Him God.
 
-If God exists because He knows Himself, and knowing is simply what a Mind does, then someone might say: well then, thinking the *world* is also just what a Mind does. God had to create. He couldn't help it. The universe flows out of Him the way light flows out of a lamp. And if that were true, then God would need the world. He would be incomplete without it. The world would be part of what makes Him God.
-
-That is wrong, and the sentence itself tells us why.
-
-Look at the second clause of the sentence: *"sustained by His will."* The world is held in being by God's *will*. That means God chose to think it, and Chapter 5 showed that His decrees are His own free counsel. The glossary at the back of this book puts it as plainly as I know how: *"He could have not thought the rendering; He thought it out of love, not necessity."* The world is a thought God freely decided to think. And Appendix J puts it this way: *"The Author does not need the rendering to be the Author. He was who He was before the first frame was thought, and He would be who He was if the rendering had never been thought at all."*
+That is wrong, and the sentence itself tells us why. Look at the second clause of the sentence: *"sustained by His will."* The world is held in being by God's *will*. That means God chose to think it, and Chapter 5 showed that His decrees are His own free counsel. The glossary at the back of this book puts it as plainly as I know how: *"He could have not thought the rendering; He thought it out of love, not necessity."* The world is a thought God freely decided to think. And Appendix J puts it this way: *"The Author does not need the rendering to be the Author. He was who He was before the first frame was thought, and He would be who He was if the rendering had never been thought at all."*
 
 But God's knowledge of Himself is not like that. God did not *decide* to know Himself. He could not have done otherwise. A Mind that knows everything cannot fail to know Himself, any more than He can deny Himself or lie. His existence is not a choice He made. It is what He is.
 
-So there are two kinds of thoughts in the mind of God, and the whole difference between God and the world is the difference between them.
+So there are two kinds of thoughts in the mind of God, and the whole difference between God and the world is the difference between them. There is the thought God *cannot* not think: Himself. That thought is necessary. It is eternal, unchangeable, and it does not depend on anything. Truths like *two and two are four* belong here too, because they are how He thinks (Chapter 25). *"For I am the LORD, I change not"* (Malachi 3:6). *"The Father of lights, with whom is no variableness, neither shadow of turning"* (James 1:17).
 
-There is the thought God *cannot* not think: Himself. That thought is necessary. It is eternal, unchangeable, and it does not depend on anything. *"For I am the LORD, I change not"* (Malachi 3:6). *"The Father of lights, with whom is no variableness, neither shadow of turning"* (James 1:17).
-
-And there are the thoughts God *chose* to think: everything else. The stars, the angels, the sparrows, the history of the world, and you. Those thoughts are free. *"But our God is in the heavens: he hath done whatsoever he hath pleased"* (Psalm 115:3). He *"worketh all things after the counsel of his own will"* (Ephesians 1:11).
+And there are the thoughts God *chose* to think: everything He made. The stars, the angels, the sparrows, the history of the world, and you. Those thoughts are free. *"But our God is in the heavens: he hath done whatsoever he hath pleased"* (Psalm 115:3). He *"worketh all things after the counsel of his own will"* (Ephesians 1:11).
 
 And this is why it matters for the boy. If God had to create, then the boy exists by accident of God's nature, the way a spark exists because a fire is hot. Nobody loves a spark. But if God did not have to create, if He was complete in Himself and lacked nothing, and He thought you anyway, then your existence is not a spark. It is a gift. Nobody owed it to you. Nothing forced it. A God who needed nothing thought you because He wanted to.
 
@@ -290,7 +266,7 @@ And this is where the sentence turns out to be even richer than it looked. We sa
 
 *"For the Spirit searcheth all things, yea, the deep things of God. For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God."* (1 Corinthians 2:10-11)
 
-I said this at the start of the chapter, and it bears saying again here. God is one. *"Hear, O Israel: The LORD our God is one LORD"* (Deuteronomy 6:4). He is one Mind, one body of knowledge, one God. And within that one Mind there are three Persons, distinguished, as I put it above, *"not by what they know but by how they relate to what they know."* I also said above that I can't explain the Trinity all the way down, and I meant it. But I can see this much. God's self-knowledge is not a monologue. It is a fellowship. The Father knows the Son and loves Him. The Son knows the Father and loves Him. The Spirit searches the deep things of God. That is what God's existence *is*.
+I said this at the start of the chapter, and it bears saying again here. God is one. *"Hear, O Israel: The LORD our God is one LORD"* (Deuteronomy 6:4). He is one Mind, one body of knowledge, one God. And within that one Mind there are three Persons, distinguished, as I put it above, *"not by what they know but by how they relate to what they know."* I also said above that I can't explain the Trinity all the way down, and I meant it. But I can see this much. God's self-knowledge is a fellowship. The Father knows the Son and loves Him. The Son knows the Father and loves Him. The Spirit searches the deep things of God. That is what God's existence *is*.
 
 And if the recursion we talked about was a function calling itself, then this is something even more beautiful. Programmers call it *mutual recursion*, where two functions each call the other. Jesus said it out loud:
 
@@ -300,21 +276,19 @@ And if the recursion we talked about was a function calling itself, then this is
 
 That is why John could write one of the shortest sentences about God in the whole Bible: *"God is love"* (1 John 4:8). He doesn't say God *has* love, or that God *started* loving when He made something to love. He says God *is* love. Love needs someone to love. And God never lacked someone to love, because the Father has always loved the Son. At the Jordan, the voice from heaven said it for everyone to hear: *"This is my beloved Son, in whom I am well pleased"* (Matthew 3:17).
 
-Now look at the last clause of the sentence: *"held together by personal covenants of love."* That clause is about God's covenant with His people, the promise that holds the elect across every frame of the story. But the covenant love that clause describes was in God before it was in anything He made. The Father, the Son, and the Spirit agreed together, within one Mind, on one plan, before the foundation of the world. The next chapter takes up that covenant of redemption. It was not God reaching out of loneliness. It was the overflow of a love that was already full.
+Now look at the last clause of the sentence: *"held together by personal covenants of love."* That clause is about God's covenant with His people, the promise that holds the elect across every frame of the story. But the covenant love that clause describes was in God before it was in anything He made. The Father, the Son, and the Spirit agreed together, within one Mind, on one plan, before the foundation of the world. The next chapter takes up that covenant of redemption. God made that covenant out of a love that was already full.
 
-So God did not make you because He was lonely. He did not make you because He was missing something. He made you because a love that was already complete chose to make room at the table.
+So God did not make us because He was lonely. He did not make us because He was missing something. He made His people because a love that was already complete chose to make room at the table.
 
 ## Where the Road Ends
 
-I promised I would show you where the sentence stops, and here it is.
-
-Everything up to this point, a careful thinker can follow with nothing but his mind and the sentence. Something is true. Truth is a thought. Nothing could never have been. There must be an eternal Mind. That Mind exists because He knows Himself. His self-knowledge is necessary, and His creation is free.
+I promised I would show you where the sentence stops, and here it is. Except for what I just said about the Father, the Son, and the Spirit, a careful thinker can follow all of this with nothing but his mind and the sentence. Something is true. Truth is a thought. Nothing could never have been. There must be an eternal Mind. That Mind exists because He knows Himself. His self-knowledge is necessary, and His creation is free.
 
 But reason, on its own, cannot climb the rest of the way. It cannot tell you that the eternal Mind is a Father, a Son, and a Spirit. It cannot tell you His name is Jesus. It cannot tell you that He loved a people before the foundation of the world. Those things are known for one reason only: He told us.
 
-Look at the last line of Matthew 11:27 again. *"Neither knoweth any man the Father, save the Son, and he to whomsoever the Son will reveal him."* The circle of knowing inside God is closed to every creature, with one exception. The Son opens it to whomever He chooses. And Paul says the same: *"But God hath revealed them unto us by his Spirit"* (1 Corinthians 2:10). Reason can prove that there is a door. Only the One inside can open it.
+Look at the last line of Matthew 11:27 again. *"Neither knoweth any man the Father, save the Son, and he to whomsoever the Son will reveal him."* The circle of knowing inside God is closed to every creature, with one exception. The Son opens it to whomever He chooses. And Paul says the same: *"But God hath revealed them unto us by his Spirit"* (1 Corinthians 2:10). Reason that starts from the sentence can show you that there is a door. Only the One inside can open it.
 
-And then there is the second edge, and it is the one my pastor was closest to. Why did God choose to think *this* world, with *these* people, and *this* story, instead of some other one, or none at all? Scripture's answer is that there is nothing behind His choice except His own good pleasure:
+And then there is the second edge, and my pastor came closest to this one. Why did God choose to think *this* world, with *these* people, and *this* story, instead of some other one, or none at all? Scripture's answer is that there is nothing behind His choice except His own good pleasure:
 
 *"Having made known unto us the mystery of his will, according to his good pleasure which he hath purposed in himself."* (Ephesians 1:9)
 
@@ -326,13 +300,9 @@ So yes, the road ends. But it doesn't end where I was told it ended when I was e
 
 ## So Why Do I Exist?
 
-Now we can go back to the first question, the one that got the one-word answer, and finally hear the answer the way it was meant.
+Now we can go back to the first question, the one that got the one-word answer, and finally hear the answer the way it was meant. Why do I exist? *God.* That answer was right all along. It only sounded like a hand-off because nobody could say why God exists. But now we can. God exists because He knows Himself, and He could never have failed to exist. He is not one more link in the chain. He is the place the chain was always fastened. So when the answer to *"why do I exist?"* is *God*, the answer actually lands. It lands on the One who needs no other answer.
 
-Why do I exist? *God.* That answer was right all along. It only sounded like a hand-off because nobody could say why God exists. But now we can. God exists because He knows Himself, and nothing could ever have been otherwise. He is not one more link in the chain. He is the place the chain was always fastened. So when the answer to *"why do I exist?"* is *God*, the answer actually lands. It lands on the One who needs no other answer.
-
-And it lands warm, because of the kind of thought you are.
-
-God's knowledge of Himself is necessary. He couldn't not have it. But you are not that kind of thought. You are the other kind, the kind He chose. You did not have to exist. Nobody and nothing required it. God, who lacked nothing, who was already full of the love of the Father and the Son and the Spirit, thought you anyway.
+And it lands warm, because of the kind of thought you are. God's knowledge of Himself is necessary. He couldn't not have it. But you are not that kind of thought. You are the other kind, the kind He chose. You did not have to exist. Nobody and nothing required it. God, who lacked nothing, who was already full of the love of the Father and the Son and the Spirit, thought you anyway.
 
 *"Thine eyes did see my substance, yet being unperfect; and in thy book all my members were written, which in continuance were fashioned, when as yet there was none of them. How precious also are thy thoughts unto me, O God! how great is the sum of them! If I should count them, they are more in number than the sand: when I awake, I am still with thee."* (Psalm 139:16-18)
 
@@ -342,7 +312,7 @@ God's knowledge of Himself is necessary. He couldn't not have it. But you are no
 
 *"For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."* (Jeremiah 29:11)
 
-*The thoughts that I think toward you.* God says it in the same language as the sentence. You are a thought God thinks toward someone.
+*The thoughts that I think toward you.* God says it in the same language as the sentence. Jeremiah was writing to captives in Babylon, and God wanted them to know that He was thinking about them.
 
 *"Many, O LORD my God, are thy wonderful works which thou hast done, and thy thoughts which are to us-ward: they cannot be reckoned up in order unto thee: if I would declare and speak of them, they are more than can be numbered."* (Psalm 40:5)
 
@@ -368,7 +338,7 @@ And then Jesus prayed this:
 
 *"And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them."* (John 17:26)
 
-And Jesus defined eternal life itself in the same terms: *"And this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent"* (John 17:3). Eternal life is not mainly a very long time. Eternal life is being brought inside the knowing that God's own existence is made of.
+And Jesus defined eternal life itself in the same terms: *"And this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent"* (John 17:3). Eternal life is more than a very long time. It's being brought inside God's own knowing of Himself. We don't become God there. The thought never becomes the Thinker.
 
 And notice who starts the knowing. Paul was writing to the Galatians, and he caught himself in the middle of a sentence:
 
@@ -404,7 +374,7 @@ So if I could sit down with that boy, I would tell him what nobody could tell me
 
 *"For of him, and through him, and to him, are all things: to whom be glory for ever. Amen."* (Romans 11:36)
 
-And the circle opened because the Son did the thing no philosophy could ever predict. The I AM of the burning bush stepped into His own story and took on flesh.
+And when the time came, the Son did the thing no philosophy could ever predict. The I AM of the burning bush stepped into His own story and took on flesh.
 
 <!-- ED2:END -->
 
@@ -558,7 +528,7 @@ The Greek three that looks most like it belongs to Plotinus, and he was born mor
 
 **"Isn't the Trinity like water, ice and steam?"**
 
-Many of us learned that one in Sunday school, and it teaches the error I just answered. A cup of water takes turns. It's ice, then it's water, then it's steam. That's modalism. The egg has the opposite problem. The shell is only part of an egg, and the Son isn't part of God. Every picture from creation breaks somewhere, because nothing in creation is like Him. *"To whom then will ye liken God?"* (Isaiah 40:18).
+Many of us learned that one in Sunday school, and it teaches an error I answered above. A cup of water takes turns. It's ice, then it's water, then it's steam. That's modalism. Others use an egg, with its shell, its white and its yolk, and that has the opposite problem. The shell is only part of an egg, and the Son isn't part of God. Every picture from creation breaks somewhere, because nothing in creation is like Him. *"To whom then will ye liken God?"* (Isaiah 40:18).
 
 <!-- ED2:END -->
 
