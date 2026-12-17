@@ -394,6 +394,8 @@ Johnson, Phil. Correspondence regarding pristinegrace.org and the charge of "hyp
 
 <!-- ED2:START -->
 
+*Joint Federal Vision Profession, A.* 2007. Signed by John Barach, Randy Booth, Tim Gallant, Mark Horne, James Jordan, Peter Leithart, Rich Lusk, Jeff Meyers, Ralph Smith, Steve Wilkins and Douglas Wilson. https://archive.org/details/ajointfederalvisionprofession. Answered in Appendix A3, On the Federal Vision. *New in the upcoming Second Edition.*
+
 Kant, Immanuel. "On a Supposed Right to Tell Lies from Benevolent Motives." 1797. In *Kant's Critique of Practical Reason and Other Works on the Theory of Ethics*, translated by Thomas Kingsmill Abbott. Written against Benjamin Constant, whom it quotes. Rejected in Appendix A8, On Rahab's Lie. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

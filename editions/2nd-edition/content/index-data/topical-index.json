@@ -1606,6 +1606,11 @@
    {
     "phrase": "He has set aside the fence that Paul built with his own blood",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "because the life of the vine was never in it",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "the elect cannot finally fall away",
@@ -3959,6 +3964,11 @@
    {
     "phrase": "Baptismal regeneration is materialism applied to salvation",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "I can't charge them with the old error in its plain form",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -3986,6 +3996,11 @@
    {
     "phrase": "This is not a prayer meeting where you receive a \"second blessing.\"",
     "section": "Appendix A4"
+   },
+   {
+    "phrase": "That is the Spirit's baptism",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -10146,6 +10161,11 @@
    {
     "phrase": "this is a contract, not a covenant",
     "section": "Chapter 11"
+   },
+   {
+    "phrase": "He keeps both ends of it",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "personal promise not legal contract",
@@ -28294,6 +28314,11 @@
     "phrase": "He let Judas sit down and eat",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "A branch had just come off",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -39399,6 +39424,11 @@
    {
     "phrase": "The figure said, *\"I never left.\"*",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "God made a better covenant than that",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -54521,6 +54551,11 @@
    {
     "phrase": "The thief on the cross knew almost nothing",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "The other one had Christ and no water",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -61779,6 +61814,72 @@
   "see_also": [
    "New Perspective on Paul",
    "Works-righteousness"
+  ]
+ },
+ {
+  "term": "Federal Vision",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the teaching that came out of it troubled Reformed churches for years",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "everyone who has been baptized is united to Christ in the covenant",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "The covenant of grace is what God decreed",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "It tells a man who has only been wet that he has been in Christ",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Baptismal regeneration",
+   "Covenant of grace",
+   "Apostasy"
+  ]
+ },
+ {
+  "term": "John 15 (the vine and the branches)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Their best verse is in John 15",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "because the life of the vine was never in it",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Judas Iscariot",
+   "Federal Vision"
+  ]
+ },
+ {
+  "term": "Simon the sorcerer",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Simon the sorcerer believed, after a fashion",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Baptism",
+   "Federal Vision"
   ]
  }
 ]

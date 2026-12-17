@@ -417,7 +417,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Jeremiah 31:3 - App. A7
 - Jeremiah 31:29-30 - Ch. 11
 - Jeremiah 31:33 - Ch. 1, Ch. 6 (Ed. 2), Ch. 7, Ch. 21, Ch. 25, Ch. 28, App. E
-- Jeremiah 32:40 - Ch. 25
+- Jeremiah 32:40 - Ch. 25, App. A3 (Ed. 2)
 
 **Lamentations**
 
@@ -788,6 +788,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 7:59 - App. A9 (Ed. 2)
 - Acts 7:60 - App. A10 (Ed. 2)
 - Acts 8:1 - App. A8 (Ed. 2)
+- Acts 8:13 - App. A3 (Ed. 2)
 - Acts 8:36 - App. O
 - Acts 9:25 - App. A8 (Ed. 2)
 - Acts 10:34 - App. A8 (Ed. 2)
@@ -891,7 +892,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:32 - App. A1, App. A9 (Ed. 2)
 - Romans 8:33 - Ch. 2
 - Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 20, App. A3
-- Romans 9:6 - App. A8 (Ed. 2)
+- Romans 9:6 - App. A3 (Ed. 2), App. A8 (Ed. 2)
 - Romans 9:10-13 - App. A8 (Ed. 2)
 - Romans 9:11 - Ch. 2 (Ed. 2), App. A3 (Ed. 2)
 - Romans 9:11-16 - Ch. 25
@@ -1005,7 +1006,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 12:11 - App. A1, App. A5
 - 1 Corinthians 12:12 - Ch. 23
 - 1 Corinthians 12:12-27 - App. A6
-- 1 Corinthians 12:13 - Ch. 23, App. A4
+- 1 Corinthians 12:13 - Ch. 23, App. A3 (Ed. 2), App. A4
 - 1 Corinthians 12:21 - Ch. 23
 - 1 Corinthians 12:27 - App. N (Ed. 2)
 - 1 Corinthians 13:1-2 - Ch. 30
@@ -1076,6 +1077,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:19 - Ch. 8, Ch. 20
 - Galatians 3:24 - Ch. 8, Ch. 20
 - Galatians 3:25 - Ch. 20
+- Galatians 3:27 - App. A3 (Ed. 2)
 - Galatians 3:28 - Ch. 24, App. A6, App. A7 (Ed. 2), App. N (Ed. 2)
 - Galatians 3:28-29 - Ch. 27, App. A6
 - Galatians 3:29 - App. A8 (Ed. 2)
@@ -1345,6 +1347,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 1:7 - Ch. 14
 - 1 John 2:2 - App. A1, App. A3 (Ed. 2)
 - 1 John 2:18 - App. A6
+- 1 John 2:19 - App. A3 (Ed. 2)
 - 1 John 2:27 - Ch. 20
 - 1 John 3:1 - App. A1
 - 1 John 3:2 - Ch. 6 (Ed. 2)

@@ -415,6 +415,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Federal headship.** The doctrine (rejected in this book) that Adam served as the legal representative of all humanity, so that his sin is imputed to all his descendants. The framework holds that God creates each person sinful directly, without intermediary. See Chapters 7 and 11.
 
+<!-- ED2:START -->
+
+**Federal Vision.** A teaching among some Presbyterian and Reformed ministers, named for a 2002 conference in Monroe, Louisiana, and set out in a joint statement in 2007. It says that baptism unites every baptized person to Christ in the covenant, and that some of them fall away from a real union and are lost. Rejected. The covenant of grace is what God decreed, the Spirit's baptism is the one that joins a man to Christ, and Christ never says that He used to know anyone. See Covenant of grace, Apostasy, Baptismal regeneration, Chapter 22, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Filioque.** The Western Church's addition to the Nicene Creed asserting that the Spirit proceeds from the Father AND the Son, rather than from the Father only. The 1054 East-West split turned partly on this question. The framework treats the entire controversy as downstream of the Plotinian template that should not have been imported in the first place. See Appendix A1.
 
 **Filmstrip.** An analogy for the relationship between eternity and time. God is the Filmmaker who sees every frame simultaneously. The characters experience the story one frame at a time. Time is the filmstrip. Eternity is the Director's perspective. See Chapter 2.

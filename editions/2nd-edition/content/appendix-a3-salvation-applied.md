@@ -323,6 +323,32 @@ I think Wright is inconsistent, and in his case I'm glad of it. At the end of th
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Federal Vision" section, added in the Second Edition, December 2026 -->
+
+## On the Federal Vision
+
+*This section is new in the upcoming Second Edition.*
+
+The word *federal* here means covenant. In 2002 a Presbyterian church in Monroe, Louisiana held a pastors' conference called "The Federal Vision," and the teaching that came out of it troubled Reformed churches for years. In 2006 I wrote on my old forum that it ended up in baptismal regeneration, and I lumped it in with Rome. In 2007 eleven of its ministers signed a statement of what they believe.[^a3-fv] I'm going to go by that, because a man ought to be judged by what he put his name to.
+
+They are better than I gave them credit for. They confess that God chose His people before the world began, and that not one of those people can be lost. They say that justification is by faith alone. They deny that the new birth is "automatically wrought in the one baptized," so I can't charge them with the old error in its plain form. And there's one line in it that I wish I had written. They deny "that correct formulations of the doctrine of sola fide can be substituted for genuine faith in Jesus." That's Chapter 30.
+
+Here is the trouble. They teach that "God formally unites a person to Christ and to His covenant people through baptism." So everyone who has been baptized is united to Christ in the covenant, and that includes the babies. Some of those people will fall away and be lost. And when that happens, they say, "the connection that an apostate had to Christ was not merely external." He had hold of something real in Christ, and he lost it.
+
+Chapter 22 says the opposite, and the book of Acts bears it out. Simon the sorcerer believed, after a fashion, and he was baptized (Acts 8:13). Peter looked at him and said, *"Thou hast neither part nor lot in this matter"* (8:21). The thief on the cross never touched the water, and he was in paradise that same day. One of them had the water and no part in Christ. The other one had Christ and no water. Somebody will quote Paul: *"as many of you as have been baptized into Christ have put on Christ"* (Galatians 3:27). That is the Spirit's baptism (1 Corinthians 12:13), and nobody who has been given it ever had to give it back.
+
+Under that mistake there's a bigger one. They deny "that the decrees 'trump' the covenant," as though the decree and the covenant were two things that had to be kept from fighting. The covenant of grace *is* what God decreed (Chapter 8). He doesn't have a people He chose, and then a larger people He has joined to His Son for a while. *"They are not all Israel, which are of Israel"* (Romans 9:6). When the lost stand in front of Christ on the last day, He isn't going to say, "I used to know you." He'll say, *"I never knew you"* (Matthew 7:23).
+
+Their best verse is in John 15. *"If a man abide not in me, he is cast forth as a branch, and is withered"* (15:6). Remember what night it was. At supper Jesus had told them, *"ye are clean, but not all"* (13:10), because He knew who would betray Him. Then Judas went out the door. Now Jesus looks at the ones who are left and says, *"Now ye are clean"* (15:3). A branch had just come off, and for years everybody had taken it for a live one. It never bore fruit, because the life of the vine was never in it. John was sitting there that night, and he tells us how to think about a man like that: *"They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us"* (1 John 2:19).
+
+I think about what this does to ordinary people. Their statement says that baptism "obligates such a one to lifelong covenant loyalty." That's a contract, and Chapter 7 was written against it. If I have to look back at my baptism and ask whether I've been loyal enough to stay joined to Christ, I'm finished. God made a better covenant than that, and He keeps both ends of it: *"I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me"* (Jeremiah 32:40).
+
+If one of these men is resting in Christ, I'll call him brother (Chapter 30), and I'm easier on them now than I was in 2006. But the teaching is dangerous. It tells a man who has only been wet that he has been in Christ, and it tells a man who is in Christ that people like him have been cut off.
+
+**For further study:** Jer. 31:31-34; Jer. 32:38-41; Matt. 7:21-23; Matt. 13:24-30; Luke 23:42-43; John 6:37-39; John 10:27-29; John 13:10-11; John 13:18-30; John 15:1-8; Acts 8:9-24; Acts 10:44-48; Rom. 2:28-29; Rom. 8:28-30; Rom. 9:6-8; 1 Cor. 12:13; Gal. 3:26-27; Eph. 1:13-14; Phil. 1:6; 2 Tim. 2:19; Heb. 6:4-9; Heb. 10:14; 1 John 2:19.
+
+<!-- ED2:END -->
+
 ## On Permission and the Dog in the Street
 
 Chapter 5 addresses the language of "permission" in the decrees. This section extends the argument with a simple illustration that makes the absurdity of permission language impossible to dismiss.
@@ -366,3 +392,5 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-wright-jets]: N. T. Wright, "Justification: Yesterday, Today, and Forever," *Journal of the Evangelical Theological Society* 54.1 (March 2011): 49-63. The hymn and the other 2011 quotations are from the same paper. *New in the upcoming Second Edition.*
 
 [^a3-wright-edinburgh]: N. T. Wright, "New Perspectives on Paul," Tenth Edinburgh Dogmatics Conference, August 2003, ntwrightpage.com. The other 2003 quotations are from the same lecture. *New in the upcoming Second Edition.*
+
+[^a3-fv]: *A Joint Federal Vision Profession* (2007), signed by John Barach, Randy Booth, Tim Gallant, Mark Horne, James Jordan, Peter Leithart, Rich Lusk, Jeff Meyers, Ralph Smith, Steve Wilkins and Douglas Wilson. Copy at archive.org. *New in the upcoming Second Edition.*
