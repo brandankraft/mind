@@ -89,6 +89,36 @@ If you have it, you know. If you're seeking it, the seeking itself may be the ev
 
 **For further study:** Ps. 23:4; Ps. 27:1; John 5:24; John 6:37; John 10:28-29; Rom. 5:1; Rom. 8:1; Rom. 8:33-34; 2 Cor. 5:17; Eph. 1:13-14; 2 Tim. 1:12; Heb. 6:11; Heb. 10:22; 2 Pet. 1:10; 1 John 3:14; 1 John 4:13.
 
+<!-- ED2:START "On Conditional Time Salvation" section, added in the Second Edition, December 2026 -->
+
+## On Conditional Time Salvation
+
+*This section is new in the upcoming Second Edition.*
+
+In the fall of 2004 Angie and I visited a Primitive Baptist church near St. Louis. The preachers preached eternal grace, I loved hearing it, and I was thinking about joining. Then one Sunday something in the sermon didn't sit right with me, and I asked an elder about what some of them call "time salvation." He believed in it, and he told me that I could lose it. I went home and wrote about it on my old forum, and the first word I typed was *"ICK!"*
+
+Here is the idea. A confession that some Primitive Baptists put their names to at Fulton, Kentucky in 1900 says that there is "a time salvation received by the heirs of God distinct from eternal salvation, which does depend upon their obedience."[^a3-fulton] So heaven is all of grace, and nothing can undo it. But the salvation that a man enjoys down here, his peace and his assurance, depends on how well he obeys. Some of them say that one of God's elect might never come to faith in this life at all, and they point to babies who die. I've already answered that one in this appendix.
+
+Not all Primitive Baptists believe it. Many of the ones people call Absoluters have fought it, and on God's decrees I'm closer to them than I am to almost anybody.
+
+The men who teach it have noticed some things that are true. *Save* doesn't always mean going to heaven. Peter told the crowd at Pentecost, *"Save yourselves from this untoward generation"* (Acts 2:40). And sin does cost a man something in this life. If I lie to my wife, I'm going to have a miserable week, and the Lord chastens the sons He loves (Hebrews 12:6). It's better to obey Him than not to. I've never met a Christian who thought otherwise.
+
+But they've cut salvation in two and handed me the half that I can lose. Paul knows of one salvation. God has *"saved us, and called us with an holy calling, not according to our works, but according to his own purpose and grace, which was given us in Christ Jesus before the world began"* (2 Timothy 1:9). The purpose was before the world, and the calling comes in time, and neither one of them is according to our works. I said it on the forum that summer: *"I believe all of salvation is ETERNAL! And that what happens in time is the actual working out of the details."* It's one thought in the mind of God, and I'm living through it a day at a time (Chapter 2).
+
+They'll bring Philippians 2:12, *"work out your own salvation with fear and trembling."* The next verse says who is doing the work: *"For it is God which worketh in you both to will and to do of his good pleasure"* (2:13). My obedience isn't a condition that I meet. We are *"created in Christ Jesus unto good works, which God hath before ordained that we should walk in them"* (Ephesians 2:10). If He ordained the works, then He isn't waiting to see whether I'll do them.
+
+Paul asked the Galatians, *"having begun in the Spirit, are ye now made perfect by the flesh?"* (Galatians 3:3). That's my question for the elder. If grace was enough to get me to heaven, why isn't it enough to get me through the week?
+
+I wrote him a letter. I told him, *"if I had to depend upon what I think God is doing in me for my time salvation I'd be a lost man in time."* That's still true. The people this teaching hurts most are the tender ones. They look inside to see if they've obeyed enough to be at peace, and they find what I always find. Then they decide that the peace must be for somebody else. But the peace was never wages. *"Being justified by faith, we have peace with God through our Lord Jesus Christ"* (Romans 5:1).
+
+I closed the letter with something John Gill wrote to a friend when he was near death. It's my favorite thing he ever said. He depended on "the free, sovereign, eternal, unchangeable and everlasting love of God" for "my whole salvation: and not upon any righteousness of my own, nor any thing in me, or done by me under the influences of the holy Spirit."[^a3-gill-letter] He said *whole*. Even what the Spirit had done in him wasn't what he was leaning on.
+
+I also sent the elder a psalm: *"He only is my rock and my salvation"* (Psalm 62:2). David doesn't say which salvation he means. He only had the one.
+
+**For further study:** Ps. 37:23-24; Ps. 62:1-7; Ps. 89:30-34; Jonah 2:9; Acts 2:40; Rom. 5:1-5; Rom. 8:28-39; 1 Cor. 1:30-31; Gal. 3:1-5; Gal. 5:22-23; Eph. 1:13-14; Eph. 2:4-10; Phil. 1:6; Phil. 2:12-13; 1 Thess. 5:23-24; 2 Tim. 1:9; Titus 3:4-7; Heb. 12:2; Heb. 12:5-11; Heb. 13:20-21; 1 Pet. 1:3-9.
+
+<!-- ED2:END -->
+
 ## On Apostasy and Perseverance
 
 The elect cannot apostatize. If justification is from eternity (Chapter 15), and if God never viewed His people as condemned, then there was never a moment when they could be lost. The preservation of the saints is the justification of the saints applied to time. They cannot fall away because they were never in danger.
@@ -468,3 +498,7 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-evodius]: Augustine, Letter 164, to Evodius. *New in the upcoming Second Edition.*
 
 [^a3-gill-faith]: John Gill, *An Exposition of the New Testament*, on Galatians, chapter 2, verse 16. The second quotation is from the same comment. *New in the upcoming Second Edition.*
+
+[^a3-fulton]: Fulton Confession of Faith (1900), quoted in Benjamin Winslett, "Temporal Salvation Through the Centuries," marchtozion.com. *New in the upcoming Second Edition.*
+
+[^a3-gill-letter]: John Gill, letter to a friend, written near his death in 1771. Quoted as I gave it in 2004; the wording varies a little from one printing to another. *New in the upcoming Second Edition.*

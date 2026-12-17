@@ -307,6 +307,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 51:11 - App. J (Ed. 2)
 - Psalm 51:12 - App. A10 (Ed. 2)
 - Psalm 59:10 - App. A3
+- Psalm 62:2 - App. A3 (Ed. 2)
 - Psalm 68:5-6 - App. A7
 - Psalm 89:34 - Ch. 2
 - Psalm 90:2 - Ch. 2, Ch. 6 (Ed. 2), App. A1
@@ -810,6 +811,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 2:36 - Ch. 19
 - Acts 2:37 - App. A5 (Ed. 2)
 - Acts 2:38 - Ch. 9
+- Acts 2:40 - App. A3 (Ed. 2)
 - Acts 3:1 - Ch. 9
 - Acts 4:24 - App. A3 (Ed. 2)
 - Acts 4:27-28 - Ch. 13, App. N
@@ -886,6 +888,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 4:16 - App. A3 (Ed. 2)
 - Romans 4:17 - Ch. 2 (Ed. 2), Ch. 6 (Ed. 2)
 - Romans 4:25 - Ch. 19
+- Romans 5:1 - App. A3 (Ed. 2)
 - Romans 5:8 - App. G (Ed. 2)
 - Romans 5:10 - App. A1, App. A10 (Ed. 2)
 - Romans 5:12 - Ch. 7, Ch. 11
@@ -1117,6 +1120,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 2:11-14 - App. A6, App. A8 (Ed. 2)
 - Galatians 2:16 - Ch. 9, App. A3 (Ed. 2)
 - Galatians 2:20 - App. A3 (Ed. 2)
+- Galatians 3:3 - App. A3 (Ed. 2)
 - Galatians 3:8 - App. A8 (Ed. 2)
 - Galatians 3:10 - Ch. 8, Ch. 12
 - Galatians 3:13 - Ch. 8, Ch. 12, Ch. 20, App. A1
@@ -1161,7 +1165,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 2:4-5 - Ch. 25
 - Ephesians 2:8 - Ch. 16, App. M
 - Ephesians 2:8-9 - Ch. 19, Ch. 21
-- Ephesians 2:10 - Ch. 18
+- Ephesians 2:10 - Ch. 18, App. A3 (Ed. 2)
 - Ephesians 2:12 - App. A8 (Ed. 2)
 - Ephesians 2:14 - App. A6 (Ed. 2)
 - Ephesians 2:18 - App. A9 (Ed. 2)
@@ -1194,7 +1198,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:9 - App. A1
 - Philippians 2:10 - App. A1, App. A3 (Ed. 2)
 - Philippians 2:10-11 - Ch. 28
-- Philippians 2:12 - Ch. 18
+- Philippians 2:12 - Ch. 18, App. A3 (Ed. 2)
 - Philippians 2:13 - Ch. 2, Ch. 16, Ch. 18, Ch. 21, Ch. 25, App. E, Epilogue
 - Philippians 3:9 - App. A3 (Ed. 2)
 - Philippians 3:19 - App. A7
@@ -1277,7 +1281,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **2 Timothy**
 
 - 2 Timothy 1:5 - App. A7 (Ed. 2)
-- 2 Timothy 1:9 - Ch. 2, Ch. 11, Ch. 19, Ch. 25, App. M
+- 2 Timothy 1:9 - Ch. 2, Ch. 11, Ch. 19, Ch. 25, App. A3 (Ed. 2), App. M
 - 2 Timothy 1:12 - Ch. 25
 - 2 Timothy 1:15 - App. A6
 - 2 Timothy 2:2 - App. A5 (Ed. 2)
@@ -1344,7 +1348,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 11:32 - App. A3
 - Hebrews 12:2 - Ch. 6, Ch. 9, App. A1, App. A3 (Ed. 2), App. A6
 - Hebrews 12:5-11 - App. A1
-- Hebrews 12:6 - App. A10 (Ed. 2), App. A7
+- Hebrews 12:6 - App. A10 (Ed. 2), App. A3 (Ed. 2), App. A7
 - Hebrews 12:14 - Ch. 18
 - Hebrews 12:22 - Ch. 28
 - Hebrews 13:2 - App. A5 (Ed. 2)

@@ -235,6 +235,8 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Conditional time salvation.** The teaching of some Primitive Baptists that eternal salvation is all of grace, and that there is a second salvation in this life, with its peace and assurance, that depends on a believer's obedience and can be lost. Rejected. There is one salvation, settled in eternity and lived out in time, and God ordained the good works in it (Ephesians 2:10). Sin brings a Father's chastening, and it does not put peace with God up for wages. See Assurance, Justification from eternity, and Appendix A3. *New in the upcoming Second Edition.*
+
 **Confession of sin.** Saying the same thing about my sin that God has already said. It does not change God's verdict or bring His people back into His favor, because He never reckoned their sins to them (Psalm 32:2). The sinner confesses, and he hears in time what was settled in eternity. No priest is needed. See Justification from eternity, Keys of the kingdom, Chapter 15, and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

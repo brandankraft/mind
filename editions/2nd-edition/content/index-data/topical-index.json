@@ -2342,6 +2342,11 @@
     "phrase": "The saint who checks every night to see which rung",
     "section": "Appendix N",
     "edition": 2
+   },
+   {
+    "phrase": "But the peace was never wages",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "rests on Christ's finished work, not on works or doctrinal completeness",
@@ -8876,6 +8881,11 @@
    {
     "phrase": "She did not know the difference between a condition and a consequence.",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "My obedience isn't a condition that I meet",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "rejected",
@@ -20414,6 +20424,11 @@
     "phrase": "John Gill held that",
     "section": "Appendix A6",
     "edition": 2
+   },
+   {
+    "phrase": "I closed the letter with something John Gill wrote to a friend when he was near death",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -21603,6 +21618,11 @@
    {
     "phrase": "which God hath before ordained that we should walk in them",
     "section": "Chapter 18"
+   },
+   {
+    "phrase": "If He ordained the works, then He isn't waiting to see whether I'll do them",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "fruit not root, foreordained",
@@ -48262,6 +48282,11 @@
    {
     "phrase": "rain on the wicked is the increase of wrath, not grace (Ps 92:7)",
     "section": "Appendix I"
+   },
+   {
+    "phrase": "Paul knows of one salvation",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -62670,6 +62695,47 @@
   ],
   "see_also": [
    "All Israel (Romans 11:26)"
+  ]
+ },
+ {
+  "term": "Conditional time salvation",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I could lose it",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "But they've cut salvation in two and handed me the half that I can lose",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "why isn't it enough to get me through the week",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Conditional salvation",
+   "Conditionalism",
+   "Primitive Baptists"
+  ]
+ },
+ {
+  "term": "Primitive Baptists",
+  "sub": "divided over time salvation",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Many of the ones people call Absoluters have fought it",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Conditional time salvation"
   ]
  }
 ]

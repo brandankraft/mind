@@ -204,6 +204,8 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." *New in the upcoming Second Edition.*
 
+Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
+
 Gill, John. *The Cause of God and Truth.* London, 1735-38. Part I takes up, one at a time, the texts the Arminians used. A help to the author when he was coming out of freewillism, and the source of much of Appendix A3, On the Verses That Say "All." *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -463,6 +465,8 @@ Scofield, C. I., ed. *The Scofield Reference Bible.* New York: Oxford University
 <!-- ED2:START -->
 
 Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
+
+Winslett, Benjamin. "Temporal Salvation Through the Centuries." February 1, 2020. https://marchtozion.com/?p=649. A collection from writers who teach it, and the source for the Fulton Confession of Faith (1900) as quoted in Appendix A3, On Conditional Time Salvation. *New in the upcoming Second Edition.*
 
 Wright, N. T. "Justification: Yesterday, Today, and Forever." *Journal of the Evangelical Theological Society* 54, no. 1 (March 2011): 49-63. Clears up what he meant by a final justification "on the basis of" works. Answered in Appendix A3, On the New Perspective on Paul. *New in the upcoming Second Edition.*
 
