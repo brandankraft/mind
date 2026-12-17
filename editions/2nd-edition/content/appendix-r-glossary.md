@@ -233,6 +233,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Confession of sin.** Saying the same thing about my sin that God has already said. It does not change God's verdict or bring His people back into His favor, because He never reckoned their sins to them (Psalm 32:2). The sinner confesses, and he hears in time what was settled in eternity. No priest is needed. See Justification from eternity, Keys of the kingdom, Chapter 15, and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Congregational consensus.** The whole church, men and women alike, deciding a matter together by talking, praying and listening until it can move as one. The framework holds that decision-making authority resides in the congregation, and that elders lead by teaching and example. Distinguished from rule by one man or a few, and from majority vote. See Ekklesia, Participatory ecclesiology, Chapters 23 and 24, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

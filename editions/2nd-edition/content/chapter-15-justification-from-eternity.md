@@ -171,6 +171,16 @@ I understand why this verse trips people up. It's strong language. And if you st
 
 The elect experienced the *consequences* of being in a fallen world: ignorance of God, bondage to sin, the weight of guilt. For a time, before conversion, they lived under the same temporal conditions as the reprobate. But God's wrath never actually rested on them. "Children of wrath" describes temporal experience, not eternal standing. The same way the prodigal son was in the pig pen (really there, really suffering, really miserable) but never ceased being a son. And verse 4 is the Father running down the road.
 
+<!-- ED2:START "Why confess my sins" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"If God never condemned me, why does 1 John 1:9 tell me to confess my sins and be forgiven?"**
+
+Look at the psalm this chapter started with. *"Blessed is the man unto whom the LORD imputeth not iniquity"* is Psalm 32:2. Three verses later the same man says, *"I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin"* (32:5). David put both of them in one song, and he didn't see a problem. The verdict was settled before the world began, and when he confessed, he heard it. Appendix A10 takes this up in "On Confessing Our Sins."
+
+<!-- ED2:END -->
+
 **"Romans 8:30 says 'whom he justified' in the past tense. That implies a point in time when justification occurred."**
 
 The golden chain (predestinated, called, justified, glorified) describes one thought rendered in sequence for our experience. The aorist tense in Greek describes a completed action. But completed from whose perspective? From God's. The Author sees the whole filmstrip at once (Chapter 2). Every link in the chain is already finished in His mind. Paul is not describing a temporal sequence. He is describing an eternal thought that the character experiences sequentially. The predestinating, the calling, the justifying, and the glorifying are one act seen from four angles, the same way justification is one thought expressed in three frames (Chapter 2). The past tense is the Author's past tense. Not the character's.

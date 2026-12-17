@@ -13013,6 +13013,11 @@
     "phrase": "He had every badge a Jew could have",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "David put both of them in one song",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ],
   "sub": "justified by faith before Christ",
@@ -13433,7 +13438,7 @@
     "section": "Appendix A11"
    },
    {
-    "phrase": "Doubt and assurance. Grief and lament.",
+    "phrase": "Doubt and assurance. Confessing our sins.",
     "section": "Appendix B"
    }
   ],
@@ -36683,6 +36688,11 @@
     "phrase": "it drags Paul where the new man doesn't want to go",
     "section": "Chapter 18",
     "edition": 2
+   },
+   {
+    "phrase": "The new man is who I am, and the old firmware is still running in the house",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ],
   "sub": "old firmware running in parallel",
@@ -41541,6 +41551,11 @@
    {
     "phrase": "the One who runs to the prodigal while the prodigal is still a great way off",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "The prodigal son had his confession memorized",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ],
   "sub": "realizing he is still a son",
@@ -45742,6 +45757,11 @@
    {
     "phrase": "It is given, and it is granted",
     "section": "Chapter 19",
+    "edition": 2
+   },
+   {
+    "phrase": "If I had to be sorry enough, I'd never know when I got there",
+    "section": "Appendix A10",
     "edition": 2
    }
   ],
@@ -61470,6 +61490,11 @@
     "phrase": "He says that with the wretched man still in the room",
     "section": "Chapter 18",
     "edition": 2
+   },
+   {
+    "phrase": "He can, and Paul wrote about his own sin in the present tense",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -62518,6 +62543,63 @@
   ],
   "see_also": [
    "Apostolic succession"
+  ]
+ },
+ {
+  "term": "Confession of sin",
+  "sub": "saying the same thing God says",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The verdict was settled before the world began, and when he confessed, he heard it",
+    "section": "Chapter 15",
+    "edition": 2
+   },
+   {
+    "phrase": "When I confess it, I quit arguing with Him",
+    "section": "Appendix A10",
+    "edition": 2
+   },
+   {
+    "phrase": "I go to Christ with them, and I don't need a priest to do it",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Justification",
+   "Forgiveness",
+   "Repentance"
+  ]
+ },
+ {
+  "term": "Forgiveness",
+  "sub": "settled in eternity, heard in time",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "God settled it in eternity, and I hear it on a Tuesday",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Confession of sin"
+  ]
+ },
+ {
+  "term": "1 John 3:9 (cannot sin)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I think now that John means just what he says about the one who is born of God",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Old man / new man",
+   "Romans 7, the wretched man of"
   ]
  }
 ]

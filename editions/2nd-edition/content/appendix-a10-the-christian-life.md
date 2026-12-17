@@ -101,6 +101,36 @@ That is the most honest prayer in the Bible. And the Lord honored it.
 
 **For further study:** Ps. 73:1-17; Ps. 77:1-12; Ps. 94:19; Ps. 119:25; Ps. 119:28; Ps. 119:49-50; Ps. 119:81-83; Ps. 119:92; Isa. 40:31; Isa. 41:10; Matt. 11:2-6; Matt. 14:31; Luke 7:19-23; John 20:24-29; Rom. 4:20-21; 2 Cor. 4:8-9; Heb. 11:1; James 1:6-8; 1 John 5:13; Jude 1:22.
 
+<!-- ED2:START "On Confessing Our Sins" section, added in the Second Edition, December 2026 -->
+
+## On Confessing Our Sins
+
+*This section is new in the upcoming Second Edition.*
+
+In 2007 a woman on my old forum asked a question that I had answered two years earlier, in another thread. She had been reading, *"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness"* (1 John 1:9). If our sins were already forgiven at the cross, she said, then why does anybody have to confess them? And what about the ones she forgot, or didn't know about? Does our justification depend on confessing every sin?
+
+It's an even better question to ask me, because I say that God never held those sins against His people at all (Chapter 15). The answer to her last part is no. If my justification depended on confessing every sin, I'd be lost, because I could never finish the list. David couldn't either. *"Who can understand his errors?"* he asks. *"Cleanse thou me from secret faults"* (Psalm 19:12).
+
+The word John uses for *confess* means to say the same thing. God has already said what my sin is. When I confess it, I quit arguing with Him. I'm not giving Him any news, and I'm not changing His mind. In that other thread I wrote that Christians are forgiven *"before the foundation of the world,"* and that a believer *"still confesses his sins in prayer and daily experiences forgiveness of his sins."* Both of those are true. God settled it in eternity, and I hear it on a Tuesday.
+
+David knew what it was like not to confess. *"When I kept silence, my bones waxed old through my roaring all the day long. For day and night thy hand was heavy upon me"* (Psalm 32:3-4). That heavy hand belonged to his Father, and *"whom the Lord loveth he chasteneth"* (Hebrews 12:6). When he finally said, *"I have sinned against the LORD,"* the prophet Nathan had his answer ready: *"The LORD also hath put away thy sin"* (2 Samuel 12:13). It was already done. And when David wrote his prayer about it, he didn't ask God to save him again. He asked, *"Restore unto me the joy of thy salvation"* (Psalm 51:12). The joy was what he had lost.
+
+John chose an odd word, too. You'd expect him to say that God is faithful and *merciful* to forgive us. He says *just*. Christ paid for those sins, and it wouldn't be just to bring them up again. A few lines later John says why: *"if any man sin, we have an advocate with the Father, Jesus Christ the righteous"* (1 John 2:1).
+
+The prodigal son had his confession memorized. He was going to say that he had sinned, and that he wasn't worthy to be called a son, and then he was going to ask for a job. But his father saw him *"a great way off,"* and ran, and fell on his neck, and kissed him (Luke 15:20). The boy did confess. He did it with his father's arms around him. And he never got to the part about the job, because his father was already calling for the robe (15:21-22).
+
+That's how I confess mine. I go to Christ with them, and I don't need a priest to do it. No man can absolve me (Appendix A5). If I've wronged somebody, I ought to go and tell him so (Matthew 5:23-24), and James says, *"Confess your faults one to another, and pray one for another"* (James 5:16). That's what brothers do for each other, and nobody in the room is handing out pardons. My tears don't buy anything, either. If I had to be sorry enough, I'd never know when I got there.
+
+There's a verse later in the same letter that scares people worse than this one. *"Whosoever is born of God doth not commit sin; for his seed remaineth in him: and he cannot sin, because he is born of God"* (1 John 3:9). John can't mean that Christians never sin. He had just written, *"If we say that we have no sin, we deceive ourselves"* (1:8). Some Bibles make it say that a Christian doesn't make a practice of sinning, and I used to read it that way myself. In 2002 I wrote that he *"cannot continue sinning."* I was wrong. He can, and Paul wrote about his own sin in the present tense. And how many times makes a practice? A man with a tender conscience will count, and he'll lose.
+
+I think now that John means just what he says about the one who is born of God. What God put in me doesn't sin, and it can't, because it came from Him. Paul said the same thing from the inside: *"it is no more I that do it, but sin that dwelleth in me"* (Romans 7:17). The new man is who I am, and the old firmware is still running in the house (Chapter 18). The new man is also the one who hates it and tells God so. Nobody else in there would ever confess.
+
+So if you did it again last night, go and say so. You won't be telling Him anything He didn't know when He chose you. He put it away before you were born. He tells you so in His Word, and He'd like you to hear it.
+
+**For further study:** Num. 23:21; 2 Sam. 12:1-14; Ps. 19:12-14; Ps. 32:1-7; Ps. 51:1-17; Ps. 103:8-14; Prov. 28:13; Isa. 43:25; Mic. 7:18-19; Matt. 5:23-24; Matt. 6:12; Luke 15:11-24; Luke 18:9-14; John 13:8-10; Rom. 7:14-25; Rom. 8:1; Rom. 8:33-34; Gal. 5:17; Heb. 4:14-16; Heb. 10:17-22; Heb. 12:5-8; James 5:16; 1 John 1:5-10; 1 John 2:1-2; 1 John 3:1-10; 1 John 5:16-18.
+
+<!-- ED2:END -->
+
 ## On Grief and Lament
 
 The Psalms are full of grief. David cried out to God in anguish. Job cursed the day he was born. Jeremiah wept over Jerusalem. The Bible does not sanitize suffering. It puts it on the page, raw and unedited, and calls it Scripture.
