@@ -51,7 +51,7 @@ Paul's instructions in 1 Corinthians 14 confirm this. *"If any man speak in an u
 
 *This section is new in the upcoming Second Edition.*
 
-In 2003 a man on my old forum asked me where I stood on healing. I told him, *"If I'm sick I ask God to heal me; I will ask my church to pray for me."* That's still where I stand. In 2008 Angie had a stomach bug, and I asked the whole forum to pray for her.
+When I'm sick, I ask God to heal me. A man on my old forum asked me in 2003 where I stood on healing, and I told him, *"If I'm sick I ask God to heal me; I will ask my church to pray for me."* That's still where I stand. In 2008 Angie had a stomach bug, and I asked the whole forum to pray for her.
 
 James tells us to do it. *"Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord: And the prayer of faith shall save the sick, and the Lord shall raise him up"* (James 5:14-15). The sick man sends for them, and they come to him. Nobody is standing in line to see a man on a stage. I said back then that if the faith healers want to show off the gift, *"they should go to the hospitals and relieve some of the doctors of their duties."*
 

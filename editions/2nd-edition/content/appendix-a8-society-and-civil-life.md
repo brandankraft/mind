@@ -171,7 +171,7 @@ The state has its sword. You have yours. Use neither casually. Use both under th
 
 The king of Jericho sent men to Rahab's door to find two Israelite spies. She had them up on the roof, hidden under some flax. She told the king's men, *"whither the men went I wot not: pursue after them quickly; for ye shall overtake them"* (Joshua 2:5). She was lying, and she did it well.
 
-Was it a sin? We had that argument on my old forum in 2006, and several friends told me that a lie is always a sin. I told them, *"What Rahab did was honorable."* I still think so.
+Was it a sin? We had that argument on my old forum in 2006, and several friends told me that a lie is always a sin. I told them, *"What Rahab did was honorable,"* and twenty years later I'd say it the same way.
 
 My friends had some famous company. Augustine said that God rewarded Rahab for "not their deceit, but their benevolence," speaking of her and the Hebrew midwives together.[^a8-augustine] Kant went further. In 1797 he took up the case of a murderer who comes to your door and asks whether your friend is hiding inside, and he said that you have to tell the man the truth. He called it "a sacred unconditional command of reason."[^a8-kant] I think he was wrong, and I think most people know it as soon as they imagine the knock. The Frenchman he was arguing with, Benjamin Constant, had it right: "no man has a right to a truth that injures others."
 

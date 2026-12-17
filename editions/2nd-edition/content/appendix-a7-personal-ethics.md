@@ -27,7 +27,7 @@ The framework doesn't produce a rigid legalism about divorce. It produces compas
 
 *This section is new in the upcoming Second Edition.*
 
-In December of 2004 a man came to my old forum to argue that a Christian may have several wives at once. I wasn't polite to him, but I'd still give him the same answer. I told him that a man's view of marriage reflects his view of Christ and the church. Marriage is a picture (Chapter 10), and Christ has one bride. He didn't die for anybody else, and He isn't looking for another. A man with two wives is telling people about a Christ with two churches.
+In December of 2004 a man came to my old forum to argue that a Christian may have several wives at once. I wasn't polite to him, but the answer I gave him hasn't changed. I told him that a man's view of marriage reflects his view of Christ and the church. Marriage is a picture (Chapter 10), and Christ has one bride. He didn't die for anybody else, and He isn't looking for another. A man with two wives is telling people about a Christ with two churches.
 
 God has started the human race twice, and both times He did it with one wife to a man. When He made Eve, the whole earth was empty. If there was ever a time for a man to have several wives, that was it. But as I put it back then, *"it was Adam and Eve, not Adam and Eve and Cindy and Paulette."* At the flood He started over with Noah and his three sons, and every one of them had one wife (Genesis 7:13).
 
@@ -853,7 +853,7 @@ Medicine can also fail. Mark tells us about a woman who *"had suffered many thin
 
 The COVID vaccine is a fair example. It was oversold. People were told it would keep them from catching the disease and passing it on, and it didn't. It gave a small number of young men inflamed hearts. It also kept a great many old people alive, and it did very little for the young, who were in little danger to begin with.[^a7-covid] A grandmother and a healthy boy of twenty could look at the same shot and both be wise to answer differently. The weight loss drugs are the same kind of question (see *On Obesity* above). They help some people a great deal, they make others sick, and the weight often comes back when the drug stops.
 
-Jonathan Edwards took that kind of risk. Smallpox was near Princeton in 1758, and he had himself inoculated. They did it then by giving a man a mild case on purpose. In Boston a generation earlier it had killed about two in a hundred, and smallpox itself had killed about fourteen.[^a7-edwards] He weighed it soberly, took the safer road, and died of it. He wasn't a fool, and God wasn't caught off guard. *"His days are determined"* (Job 14:5). You can make a wise decision and still die of it, because the outcome was never in your hands.
+Jonathan Edwards took that kind of risk. Smallpox was near Princeton in 1758, and he had himself inoculated. They did it then by giving a man a mild case on purpose. In Boston a generation earlier it had killed about two in a hundred, and smallpox itself had killed about fourteen.[^a7-edwards] He weighed it soberly, took the safer road, and died of it. He wasn't a fool, and God wasn't caught off guard. *"My times are in thy hand"* (Psalm 31:15). You can make a wise decision and still die of it, because the outcome was never in your hands.
 
 I'm against forcing any of it. I believe most people should be vaccinated for things like measles, and I'd tell you so if you asked me. I would never force it on you. I know the argument for herd immunity, that your shot protects your neighbor too. It's a good reason to choose the shot. It isn't a reason to hold a man down. God gave you your body, and you answer to Him for what you do with it (1 Corinthians 6:19-20). Somebody will say I just made the argument for abortion. I didn't. The child in the womb has a body of his own, and nobody asked him.
 
@@ -861,7 +861,7 @@ Masks were the same fight. In my opinion the ones most of us wore did next to no
 
 So decide, and don't be afraid. Then leave your brother alone about it. *"Let every man be fully persuaded in his own mind"* (Romans 14:5). Churches split over this shot. One side called the other murderers, and the other side called them cowards and sheep. Christ never made a needle the test of anything.
 
-**For further study:** 2 Kings 20:1-7; 2 Chron. 16:12; Job 14:5; Prov. 14:15; Prov. 22:3; Matt. 9:12; Mark 5:25-34; Luke 10:34; Rom. 14:1-12; 1 Cor. 6:19-20; 1 Cor. 8:9-13; Col. 4:14; 1 Tim. 5:23; James 4:13-15.
+**For further study:** 2 Kings 20:1-7; 2 Chron. 16:12; Ps. 31:15; Prov. 14:15; Prov. 22:3; Matt. 9:12; Mark 5:25-34; Luke 10:34; Rom. 14:1-12; 1 Cor. 6:19-20; 1 Cor. 8:9-13; Col. 4:14; 1 Tim. 5:23; James 4:13-15.
 
 <!-- ED2:END -->
 

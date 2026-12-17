@@ -195,7 +195,7 @@ The second is that after He was raised, He announced to the lost of Noah's day t
 
 Augustine had the same trouble. A friend wrote to ask him about this verse, and he went through the difficulties and said that they "prevent me from pronouncing any definite opinion on the subject."[^a3-evodius] If he could leave it open, then I can.
 
-I am sure of what it doesn't mean. Nobody was offered a second chance. If it was Noah's preaching, they had already refused it. If it was the risen Christ, then what they heard was a verdict. Abraham told the rich man, *"between us and you there is a great gulf fixed"* (Luke 16:26). That gulf can't be miles, because they were close enough to talk. It lies between two kinds of men (Chapter 12), and no sermon has ever carried anybody across it.
+I am sure of what it doesn't mean. Nobody was offered a second chance. If it was Noah's preaching, they had already refused it. If it was the risen Christ, then what they heard was a verdict. Abraham told the rich man, *"between us and you there is a great gulf fixed"* (Luke 16:26). They were close enough to talk, so the gulf isn't a distance (Chapter 28). It lies between two kinds of men (Chapter 12), and no sermon has ever carried anybody across it.
 
 So if your church says the creed, go ahead and say it. Christ stood in that fire with nothing to cover Him, so that His people could stand in the same presence, covered, and call it heaven.
 
@@ -383,7 +383,7 @@ Our works will be there. Paul says that we'll all appear before the judgment sea
 
 Somebody will quote Romans 2:13, *"the doers of the law shall be justified."* Paul wrote it, and a few lines later he tells us how many of them he found: *"There is none righteous, no, not one"* (3:10). There has only ever been one doer of the law. He did it in the place of His people, and I am in Him.
 
-I think Wright is inconsistent, and in his case I'm glad of it. At the end of that same paper he quotes the old hymn, "The vilest offender who truly believes, that moment from Jesus a pardon receives," and he says, "You can bet your life on it." A man who talks like that is resting in Christ, and I'll call him brother (Chapter 30). But his teaching is dangerous. He tells a sinner to bet his life on the pardon, and then he tells him that the direction of his life will be the evidence. Sooner or later that sinner is going to look down at his own feet to see which way he's going. Peter did that on the water. He'd be safer looking at the robe.
+I think Wright is inconsistent, and in his case I'm glad of it. At the end of that same paper he quotes the old hymn, "The vilest offender who truly believes, that moment from Jesus a pardon receives," and he says, "You can bet your life on it." A man who talks like that is resting in Christ, and I'll call him brother. But his teaching is dangerous. He tells a sinner to bet his life on the pardon, and then he tells him that the direction of his life will be the evidence. Sooner or later that sinner is going to look down at his own feet to see which way he's going. Peter did that on the water. He'd be safer looking at the robe.
 
 **For further study:** Gen. 15:6; Ps. 32:1-2; Isa. 61:10; Jer. 23:6; Zech. 3:1-5; Matt. 14:28-31; Matt. 22:11-12; Matt. 25:31-46; Luke 18:9-14; John 5:24; Acts 15:1-11; Rom. 2:1-16; Rom. 3:9-28; Rom. 4:1-8; Rom. 5:15-19; Rom. 8:30-34; Rom. 9:30-33; Rom. 10:1-4; 1 Cor. 1:30; 2 Cor. 5:10; 2 Cor. 5:21; Gal. 2:11-21; Gal. 3:10-14; Eph. 2:8-16; Phil. 3:3-9; Titus 3:4-7.
 
@@ -409,7 +409,7 @@ Their best verse is in John 15. *"If a man abide not in me, he is cast forth as 
 
 I think about what this does to ordinary people. Their statement says that baptism "obligates such a one to lifelong covenant loyalty." That's a contract, and Chapter 7 was written against it. If I have to look back at my baptism and ask whether I've been loyal enough to stay joined to Christ, I'm finished. God made a better covenant than that, and He keeps both ends of it: *"I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me"* (Jeremiah 32:40).
 
-Some of these men rest in Christ, and they're my brothers (Chapter 30). But I won't soften what the teaching does. It tells a man who has only been wet that he has been in Christ, and it tells a man who is in Christ that people like him have been cut off.
+Some of these men rest in Christ, and they're my brothers. But I won't soften what the teaching does. It tells a man who has only been wet that he has been in Christ, and it tells a man who is in Christ that people like him have been cut off.
 
 **For further study:** Jer. 31:31-34; Jer. 32:38-41; Matt. 7:21-23; Matt. 13:24-30; Luke 23:42-43; John 6:37-39; John 10:27-29; John 13:10-11; John 13:18-30; John 15:1-8; Acts 8:9-24; Acts 10:44-48; Rom. 2:28-29; Rom. 8:28-30; Rom. 9:6-8; 1 Cor. 12:13; Gal. 3:26-27; Eph. 1:13-14; Phil. 1:6; 2 Tim. 2:19; Heb. 6:4-9; Heb. 10:14; 1 John 2:19.
 

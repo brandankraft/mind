@@ -178,7 +178,7 @@ Is there a line? Yes, and I won't draw it for you. If I did, somebody would have
 
 *This section is new in the upcoming Second Edition.*
 
-In 2001 Harry Potter came up on my old forum. I said that I had never read it, and that from what godly people told me, I needed to stay away from it. By 2005 I had loosened up. I wrote, *"I leave this to the liberty of the believer,"* and *"I won't tell people what to see and what not to see."* Then I had a boy who was old enough for it, and I read Harry Potter out loud to him. We loved it.
+I read Harry Potter out loud to my son, and we loved it. I didn't start out there. When it came up on my old forum in 2001, I said that I had never read it, and that from what godly people told me, I needed to stay away from it. By 2005 I had loosened up. I wrote, *"I leave this to the liberty of the believer,"* and *"I won't tell people what to see and what not to see."*
 
 For some people the trouble goes deeper than which story it is. In 2005 somebody also brought us an article by Richard Smit, a Protestant Reformed minister. He said that the root issue "is not the evil of the sinful content of drama, but the form of drama itself."[^c21-smit] An actor pretends to be somebody he isn't, so all of it has to go. I answered that I watched a lot of baseball and *Leave It to Beaver.*
 

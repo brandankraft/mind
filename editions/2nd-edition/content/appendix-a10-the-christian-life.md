@@ -308,7 +308,7 @@ And lest anyone mistake tenderness for weakness, remember what Jesus did in the 
 
 I teach that God hates the reprobate. It's a fair question, then, whether I'm allowed to hate them too. Some men who preach sovereign grace have acted as though they were.
 
-I answered it on my old forum in 2005, and I'd still answer it this way: *"Since I cannot discern the distinction, I love them as if they were God's chosen people."*
+I answered it on my old forum in 2005, and the answer holds: *"Since I cannot discern the distinction, I love them as if they were God's chosen people."*
 
 Look at the day they killed Stephen. While the stones were hitting him he prayed, *"Lord, lay not this sin to their charge"* (Acts 7:60). The men throwing them had laid their coats at the feet of a young man named Saul, and Saul was glad to see him die. If Stephen had looked over that crowd for somebody to write off, he would have started with the apostle Paul.
 

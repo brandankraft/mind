@@ -77,7 +77,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 18:4 - App. A5 (Ed. 2)
 - Genesis 18:8 - App. A2
 - Genesis 18:20 - Ch. 14
-- Genesis 18:25 - App. A3 (Ed. 2)
+- Genesis 18:25 - App. A1 (Ed. 2), App. A3 (Ed. 2)
 - Genesis 22:1 - Ch. 13 (Ed. 2)
 - Genesis 22:14 - App. A1
 - Genesis 24:58 - App. A7 (Ed. 2)
@@ -310,6 +310,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 22:24 - App. A1 (Ed. 2)
 - Psalm 23:4 - App. A7
 - Psalm 30:5 - App. A7
+- Psalm 31:15 - App. A7 (Ed. 2)
 - Psalm 32:2 - Ch. 8, Ch. 15, App. A1
 - Psalm 32:3 - App. E
 - Psalm 32:3-4 - App. A10 (Ed. 2)
@@ -1367,7 +1368,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Timothy 1:12 - Ch. 25
 - 2 Timothy 1:15 - App. A6
 - 2 Timothy 2:2 - App. A5 (Ed. 2)
-- 2 Timothy 2:13 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A1 (Ed. 2), App. A3 (Ed. 2)
+- 2 Timothy 2:13 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A3 (Ed. 2)
 - 2 Timothy 2:14-18 - App. A6
 - 2 Timothy 2:16-18 - App. A6
 - 2 Timothy 2:19 - Ch. 6 (Ed. 2), App. A10 (Ed. 2), App. O
