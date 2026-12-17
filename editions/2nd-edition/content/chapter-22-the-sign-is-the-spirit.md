@@ -123,7 +123,7 @@ Yes, and I believe Christians should be baptized in water. But the command is *g
 
 **"Ananias told Paul, 'be baptized, and wash away thy sins.' That's water washing away sin."**
 
-Look at the man he said it to. Three days earlier Paul had met the risen Christ on the road and called Him Lord. God had already told Ananias, *"he is a chosen vessel unto me"* (Acts 9:15), and when Ananias walked into the room, the first thing he said was *"Brother Saul"* (22:13). Paul was a brother while he was still dry.
+Look at the man who heard it. Three days earlier Paul had met the risen Christ on the road and called Him Lord. God had already told Ananias, *"he is a chosen vessel unto me"* (Acts 9:15), and when Ananias walked into the room, the first thing he said was *"Brother Saul"* (22:13). Paul was a brother while he was still dry.
 
 Then look at how the verse ends. *"Arise, and be baptized, and wash away thy sins, calling on the name of the Lord"* (Acts 22:16). Peter had preached at Pentecost that *"whosoever shall call on the name of the Lord shall be saved"* (Acts 2:21), and Paul says the same thing in Romans 10:13 without a drop of water in the chapter. The water was a picture of the washing, and Ananias called the picture by the name of the real thing. Jesus did that too, when He held up a piece of bread and said, *"this is my body"* (Matthew 26:26).
 

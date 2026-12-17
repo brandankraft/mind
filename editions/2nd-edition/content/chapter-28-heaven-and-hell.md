@@ -318,7 +318,7 @@ And the keystone turns back. *The worm does not die,* and the fire is *not* quen
 
 **"If the curse ends when the debt is paid, God has no reason to keep them out. Your own chapter empties hell."**
 
-Paying a debt doesn't make a man a son. The curse of the law answers for what he did. When it's paid, his account is at zero, and zero isn't righteousness (Chapter 15). He still has no robe and no new heart, because Christ never bought them for him. The rich man in Luke 16 asks for water, and he asks for somebody to warn his brothers. He never asks to be with God. Abraham tells him that there is *"a great gulf fixed"* and that nobody crosses it (Luke 16:26). What's left after the curse is *"shame and everlasting contempt"* (Daniel 12:2), and *everlasting* is Daniel's word. The elect don't come into glory because their debt ran out. They come in because they belong to Christ. I take up universalism itself in Appendix A3.
+Paying a debt doesn't make a man a son. The curse of the law answers for what he did. When it's paid, his account is at zero, and zero isn't righteousness (Chapter 15). He still has no robe and no new heart, because Christ never bought them for him. The rich man in Luke 16 asks for water, and he asks for somebody to warn his brothers. He never asks to be with God. Abraham tells him that there is *"a great gulf fixed"* and that nobody crosses it (Luke 16:26). That gulf isn't miles. It lies between two kinds of men (Chapter 12). What's left after the curse is *"shame and everlasting contempt"* (Daniel 12:2), and *everlasting* is Daniel's word. The elect don't come into glory because their debt ran out. They come in because they belong to Christ. I take up universalism itself in Appendix A3.
 
 <!-- ED2:END -->
 

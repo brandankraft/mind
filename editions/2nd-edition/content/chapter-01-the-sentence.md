@@ -190,7 +190,7 @@ The Greeks did use the word. *Logos* was a philosopher's term long before John, 
 
 Augustine takes some hard knocks in this book, but he is my best witness here. He had read the Platonists before he was converted, and he said that he found the Word in their books, with God in the beginning. Then he said, *"But that the Word was made flesh, and dwelt among us, I read not there."*[^c1-confessions]
 
-My favorite verse raises the same question. When Paul said, *"in him we live, and move, and have our being,"* he added, *"as certain also of your own poets have said, For we are also his offspring"* (Acts 17:28). The poet was Aratus, and he was writing about Zeus.[^c1-aratus] Paul took the line away from Zeus and gave it to the God who made the world. A Greek can say a true thing. Paul told them whose it was. Then he preached the resurrection, and some of them laughed.
+A verse I lean on all through this book raises the same question. When Paul said, *"in him we live, and move, and have our being,"* he added, *"as certain also of your own poets have said, For we are also his offspring"* (Acts 17:28). The poet was Aratus, and he was writing about Zeus.[^c1-aratus] Paul took the line away from Zeus and gave it to the God who made the world. A Greek can say a true thing. Paul told them whose it was. Then he preached the resurrection, and some of them laughed.
 
 <!-- ED2:END -->
 

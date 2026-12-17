@@ -177,7 +177,7 @@ The elect experienced the *consequences* of being in a fallen world: ignorance o
 
 **"If God never condemned me, why does 1 John 1:9 tell me to confess my sins and be forgiven?"**
 
-Look at the psalm this chapter started with. *"Blessed is the man unto whom the LORD imputeth not iniquity"* is Psalm 32:2. Three verses later the same man says, *"I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin"* (32:5). David put both of them in one song, and he didn't see a problem. The verdict was settled before the world began, and when he confessed, he heard it. Appendix A10 takes this up in "On Confessing Our Sins."
+Look at the first psalm I quoted in this chapter. *"Blessed is the man unto whom the LORD imputeth not iniquity"* is Psalm 32:2. Three verses later the same man says, *"I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin"* (32:5). David put both of them in one song, and he didn't see a problem. The verdict was settled before the world began, and when he confessed, he heard it. Appendix A10 takes this up in "On Confessing Our Sins."
 
 <!-- ED2:END -->
 

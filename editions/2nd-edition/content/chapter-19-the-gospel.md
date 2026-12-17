@@ -174,7 +174,7 @@ Read the context. Paul is writing to the saints at Corinth. *To the saints.* He'
 
 **"Ezekiel 33:11 says God has no pleasure in the death of the wicked. That's a sincere offer to everybody."**
 
-Read who He's talking to. God is speaking to the house of Israel, a nation already under judgment and pining away in its sins (Ezekiel 33:10). They've accused Him of being unfair: *"The way of the Lord is not equal"* (Ezekiel 33:17). He's answering that charge. The death in view is the death that was falling on that nation in this life.
+Look at who is listening. God is speaking to the house of Israel, a nation already under judgment and pining away in its sins (Ezekiel 33:10). They've accused Him of being unfair: *"The way of the Lord is not equal"* (Ezekiel 33:17). He's answering that charge. The death in view is the death that was falling on that nation in this life.
 
 Then read the terms. *"Walk in the statutes of life, without committing iniquity; he shall surely live"* (Ezekiel 33:15). That's law. If this is a gospel offer, then the gospel is to keep the statutes and live. And the righteous man who turns away *"shall even die thereby"* (Ezekiel 33:18), so a saved man could be lost. The Calvinist who quotes verse 11 as a free offer believes neither one. He lifts one verse and leaves the rest of the chapter behind.
 
@@ -196,9 +196,9 @@ As I argued above, sinners are *accountable* but not *duty-bound*. The distincti
 
 **"God 'commandeth all men every where to repent' (Acts 17:30). If He commands it, it's a duty."**
 
-Look at where Paul was standing. He was in Athens, and the city was *"wholly given to idolatry"* (17:16). The sentence right before this one is about idols: *"we ought not to think that the Godhead is like unto gold, or silver, or stone"* (17:29). For ages God had sent prophets to Israel and had *"suffered all nations to walk in their own ways"* (Acts 14:16). Paul says that time is over. The message has come to the Gentiles too, and that's who the *all men every where* are. They are every nation, where it used to be one.
+Look at where Paul was standing. He was in Athens, and the city was *"wholly given to idolatry"* (17:16). The sentence right before this one is about idols: *"we ought not to think that the Godhead is like unto gold, or silver, or stone"* (17:29). For ages God had sent His prophets to Israel. Jonah went to Nineveh, but for the most part God had *"suffered all nations to walk in their own ways"* (Acts 14:16). Paul says that time is over. The message has come to the Gentiles too, and that's who the *all men every where* are. They are every nation, where it used to be one.
 
-And what were they told to turn from? They were told to turn from their idols. I have no trouble saying that every man ought to do that. God made him, and a man who bows down to a piece of silver is robbing his Maker. He'll answer for it, and Paul says that the day is already set (17:31). That's what I mean when I say that men are accountable.
+And what was Paul telling them to do? He was telling them to turn from their idols. I have no trouble saying that every man ought to do that. God made him, and a man who bows down to a piece of silver is robbing his Maker. He'll answer for it, and Paul says that the day is already set (17:31). That's what I mean when I say that men are accountable.
 
 Now look at what Paul didn't tell them. He never told that crowd that Christ had died for every one of them, and he never commanded them to believe it. That is the duty I deny. A man can't be bound to believe something that may not be true of him.
 

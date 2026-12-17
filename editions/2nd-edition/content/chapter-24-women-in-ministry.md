@@ -58,7 +58,7 @@ The modern debate has been warped by the modern structure. When you have a one-m
 
 *The next paragraph is new in the upcoming Second Edition. The First Edition used the word "governance" in this chapter where this edition says "the office of elder."*
 
-I changed that word because it said more than I believe. Elders are men, and they lead by teaching and by example. But no elder governs the church by himself, and the elders don't govern it as a group either. The decisions belong to the whole congregation, and women have full authority in making them, the same as the men (Appendix A5). A woman can also lead in prayer, read the Scriptures, lead the singing, teach women and children, and teach a man privately the way Priscilla did (Appendix A7).
+I changed that word because it said more than I believe. Elders are men, and they lead by teaching and by example. But no elder governs the church by himself, and the elders don't govern it as a group either. The decisions belong to the whole congregation, and women have full authority in making them, the same as the men (Appendix A5). That doesn't cross Paul. The authority he keeps for men is teaching men and serving as an elder. Nobody in the church gets to decide for everybody else, so a woman who helps decide isn't usurping anybody. A woman can also lead in prayer, read the Scriptures, lead the singing, teach women and children, and teach a man privately the way Priscilla did (Appendix A7).
 
 <!-- ED2:END -->
 

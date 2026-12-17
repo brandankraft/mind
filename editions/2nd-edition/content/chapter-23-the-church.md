@@ -124,9 +124,9 @@ I'm not naive about this. I know that house churches can have problems too. Wher
 
 Some of what they did belonged to their own time. Nobody thinks we have to cast lots to fill an office because the apostles did it once (Acts 1:26). So it's fair to ask how we can tell a custom from a pattern.
 
-Paul tells us. He sent Timothy to remind the Corinthians of *"my ways which be in Christ, as I teach every where in every church"* (1 Corinthians 4:17). He praised them because they *"keep the ordinances, as I delivered them to you"* (1 Corinthians 11:2). He told the Thessalonians to *"hold the traditions which ye have been taught, whether by word, or our epistle"* (2 Thessalonians 2:15). If Paul taught it in every church and expected every church to keep it, it was more than a local custom.
+Paul tells us. He sent Timothy to remind the Corinthians of *"my ways which be in Christ, as I teach every where in every church"* (1 Corinthians 4:17). He told the Thessalonians to *"hold the traditions which ye have been taught, whether by word, or our epistle"* (2 Thessalonians 2:15). If Paul taught it in every church and expected every church to keep it, it was more than a local custom.
 
-And the participatory meeting has more behind it than an example. At the end of 1 Corinthians 14, after Paul has told them how everyone contributes, he says, *"the things that I write unto you are the commandments of the Lord"* (1 Corinthians 14:37).
+And the participatory meeting has more behind it than an example. At the end of 1 Corinthians 14, after Paul has told them how everyone contributes, he says, *"the things that I write unto you are the commandments of the Lord"* (1 Corinthians 14:37). That covers what he says about women a few verses earlier too, and I take it up in Appendix A7.
 
 The practice also grows out of the doctrine. In chapter 12 Paul teaches that the church is one body with many members, and in chapter 14 he shows us that body meeting. If we believe the first chapter, the second one ought to look familiar.
 

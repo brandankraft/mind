@@ -275,6 +275,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Job 1:8 - Ch. 11
 - Job 2:10 - Ch. 13, App. A9 (Ed. 2), App. N
 - Job 2:13 - App. A10
+- Job 5:13 - Ch. 26 (Ed. 2)
 - Job 11:7 - Ch. 6 (Ed. 2)
 - Job 14:5 - App. A7, App. A9 (Ed. 2)
 - Job 15:14-16 - Ch. 14
@@ -937,7 +938,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 2:15 - App. A4
 - Romans 2:28-29 - Ch. 22
 - Romans 3:8 - App. A8 (Ed. 2)
-- Romans 3:10 - Ch. 7
+- Romans 3:10 - Ch. 7, Ch. 26 (Ed. 2)
 - Romans 3:10-12 - Ch. 25
 - Romans 3:18 - App. A9 (Ed. 2)
 - Romans 3:20 - App. A3 (Ed. 2)
@@ -1077,6 +1078,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 3:9 - App. A5 (Ed. 2)
 - 1 Corinthians 3:11 - App. A5 (Ed. 2)
 - 1 Corinthians 3:12-15 - App. A3
+- 1 Corinthians 3:19 - Ch. 26 (Ed. 2)
 - 1 Corinthians 4:7 - Ch. 30, App. A10, App. A8 (Ed. 2)
 - 1 Corinthians 4:17 - Ch. 23 (Ed. 2)
 - 1 Corinthians 5:4 - App. A5 (Ed. 2)
@@ -1112,7 +1114,6 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 10:17 - App. A5 (Ed. 2)
 - 1 Corinthians 10:21 - App. A5 (Ed. 2)
 - 1 Corinthians 10:31 - Ch. 21 (Ed. 2), App. N
-- 1 Corinthians 11:2 - Ch. 23 (Ed. 2)
 - 1 Corinthians 11:3 - Ch. 24
 - 1 Corinthians 11:5 - App. A7 (Ed. 2)
 - 1 Corinthians 11:7 - App. N

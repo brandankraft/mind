@@ -180,7 +180,7 @@ Is there a line? Yes, and I won't draw it for you. If I did, somebody would have
 
 In 2001 Harry Potter came up on my old forum. I said that I had never read it, and that from what godly people told me, I needed to stay away from it. By 2005 I had loosened up. I wrote, *"I leave this to the liberty of the believer,"* and *"I won't tell people what to see and what not to see."* Then I had a boy who was old enough for it, and I read Harry Potter out loud to him. We loved it.
 
-For some people the trouble goes deeper than which story it is. That same year somebody brought us an article by Richard Smit, a Protestant Reformed minister. He said that the root issue "is not the evil of the sinful content of drama, but the form of drama itself."[^c21-smit] An actor pretends to be somebody he isn't, so all of it has to go. I answered that I watched a lot of baseball and *Leave It to Beaver.*
+For some people the trouble goes deeper than which story it is. In 2005 somebody also brought us an article by Richard Smit, a Protestant Reformed minister. He said that the root issue "is not the evil of the sinful content of drama, but the form of drama itself."[^c21-smit] An actor pretends to be somebody he isn't, so all of it has to go. I answered that I watched a lot of baseball and *Leave It to Beaver.*
 
 I have a better answer now, and it's that God tells stories. David took another man's wife and had the man killed, and God sent the prophet Nathan to him with a story about a rich man and a poor man's lamb. David was furious at a man who never existed. Then Nathan said, *"Thou art the man"* (2 Samuel 12:7). Jesus taught the crowds that way, and *"without a parable spake he not unto them"* (Matthew 13:34). And I've said all along that the whole world is a story God is telling (Chapter 2). I don't think He minds the form.
 
@@ -190,7 +190,7 @@ I didn't clean up the hotel rooms, and some Christians won't like that. The Bibl
 
 I don't have all of this worked out. In 2004 I was hard on *The Passion of the Christ,* because I said that it made Mary a co-redeemer. But I watched it, and it made me faint, and I nearly threw up. I've never settled that with my theology. I only know that it showed me the wickedness and the cruelty and the shame of the cross, and I thought of my Lord dying for my shame.
 
-Is there a line? It's the same answer as Halloween, except that I'll tell you one thing that's over it. Pornography is. It simulates the intimacy that God made for a husband and a wife (Appendix A7). As for the rest, Paul gives us a list of what to think about, and the first thing on it is *"whatsoever things are true"* (Philippians 4:8). Some true things are hard to look at. Believe in Jesus, and read what you please.
+Is there a line? It's the same answer as Halloween, except that I'll tell you one thing that's over it. Pornography is. It simulates the intimacy that God made for a husband and a wife (Appendix A7). As for the rest, Paul gives us a list of what to think about, and the first thing on it is *"whatsoever things are true"* (Philippians 4:8). Some true things are hard to see. Believe in Jesus, and read what you please.
 
 <!-- ED2:END -->
 

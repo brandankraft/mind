@@ -154,7 +154,7 @@ The Stoics did teach fate, and Paul met some of them in Athens (Acts 17:18). Sen
 
 Calvin heard this same charge. He answered that the Stoics had a chain of causes inside nature, and that we have a God who decreed all things by His own wisdom.[^c5-calvin] Jesus said it more simply. Not one sparrow falls *"without your Father,"* and *"the very hairs of your head are all numbered"* (Matthew 10:29-30). Fate never counted anybody's hair.
 
-Some say that Augustine learned predestination from Plotinus. Maybe he got some of it there. Isaiah didn't. He heard God say, *"My counsel shall stand, and I will do all my pleasure"* (Isaiah 46:10). And God's pleasure was to predestinate us *"unto the adoption of children by Jesus Christ to himself"* (Ephesians 1:5). Fate has never adopted anyone.
+Some say that Augustine learned predestination from Plotinus. Maybe he got some of it there. Isaiah didn't. He heard God say, *"My counsel shall stand, and I will do all my pleasure"* (Isaiah 46:10). And God's pleasure was to predestinate us *"unto the adoption of children by Jesus Christ to himself"* (Ephesians 1:5).
 
 <!-- ED2:END -->
 

@@ -108,7 +108,7 @@ Here is another rule that saves a lot of trouble. The Bible reports many things 
 
 Jephthah vowed to offer up whatever came out of his door to meet him, and his daughter came out (Judges 11:30-34). The chapter never stops to say that he was wrong. But the book ends with *"every man did that which was right in his own eyes"* (Judges 21:25), and a careful reader can work it out from there.
 
-The same is true of words. Job's friends talk for chapters, and a lot of it sounds like good theology. Then God tells Eliphaz, *"ye have not spoken of me the thing that is right"* (Job 42:7). Anybody who quotes Eliphaz had better find out whether God agreed with him.
+The same is true of words. Job's friends talk for chapters, and a lot of it sounds like good theology. Then God tells Eliphaz, *"ye have not spoken of me the thing that is right"* (Job 42:7). Anybody who quotes Eliphaz had better find out whether God agreed with him. I quoted him myself in Chapter 14, where he says that man drinks iniquity like water. That line holds up, because Paul says the same thing: *"There is none righteous, no, not one"* (Romans 3:10). Paul even quoted Eliphaz once as Scripture: *"He taketh the wise in their own craftiness"* (1 Corinthians 3:19; Job 5:13).
 
 This doesn't take anything away from God's authorship. He wrote Jephthah into the story, vow and all. But ordaining something isn't the same as approving it (Chapter 14). So before we copy what somebody did in the Bible, we ought to ask whether God commanded it, or the apostles taught it to the churches, or the rest of Scripture commends it.
 
