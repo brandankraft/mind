@@ -333,6 +333,41 @@ And in the end, the ontology is not about arguments. It is about what the ontolo
 
 In. Not near. Not alongside. Not across a gap. IN. That one word contains the whole peace of operational idealism. And every other ontology puts you somewhere other than IN, and somewhere other than IN is somewhere the peace leaks out.
 
+<!-- ED2:START "How the Spirit Works When There Is No Distance" section, added in the Second Edition, December 2026 -->
+
+## How the Spirit Works When There Is No Distance
+
+*This section is new in the upcoming Second Edition.*
+
+If there is no distance between God and me, then what does it mean to say that the Holy Spirit came into my heart? Where was He before that?
+
+The realist has an easy picture and a hard problem. God is over there and I am over here, so the Spirit comes from there to here. Then he has to say how. Rome says that grace is poured in through the sacraments. Others say that it rides in on the preached Word, and churches have split over it (Appendix A3). A good Reformed realist knows better than the picture. He'll tell me that God is everywhere, and that the Spirit is nearer to me than my own breath. He believes it because the Bible says it. His ontology just can't help him explain it, because there I am still a thing that exists outside of God.
+
+In this ontology I'm a thought that God is thinking. Nothing has to be carried across to me.
+
+| | **Realism** | **Operational Idealism** |
+|---|---|---|
+| **How does the Spirit reach a man?** | He comes from outside, to a creature that has an existence of its own. | The man already lives in the Mind that is thinking him. |
+| **What is regeneration?** | God acts on the soul and changes it. | The Author writes the frame where the man wakes up. |
+| **What does preaching do?** | It's the channel that brings grace to the soul. | The Author wrote the sermon and the hearing into the same scene. The Spirit is the cause. |
+| **Why can't the elect finally resist Him?** | His power is greater than their will. | He is writing the will, and a man wakes up wanting Christ. |
+
+Now for the hard question. If every man lives in God that way, what is different about a Christian? I put it to myself years ago, in an article that I posted again on my old forum in 2019: *"So if the Holy Spirit is everywhere, how is it that He is able to indwell believers?"* I had just pointed out that whether or not you're one of His chosen people, the Holy Spirit is *"actively holding your eyeballs in your sockets."* He did that much for Judas.
+
+My answer was that He indwells His people by what He makes known to them, and I still say so (Chapter 16). One of the apostles asked Jesus nearly the same question: *"Lord, how is it that thou wilt manifest thyself unto us, and not unto the world?"* (John 14:22). Jesus said that He and His Father would come to the man who loves Him, *"and make our abode with him"* (14:23). He had just said of the Spirit that the world *"seeth him not, neither knoweth him: but ye know him; for he dwelleth with you, and shall be in you"* (14:17). The Spirit fills the world, and the world doesn't know Him. We do.
+
+That kind of knowing is more than having the facts. It's the way a husband knows his wife. Earlier in this appendix I used the word *indwelling* for the way that all things live in God. This is something more. Every man lives in God, but God lives in His people. *"If any man have not the Spirit of Christ, he is none of his"* (Romans 8:9). To be thought by God is to exist. To have His Spirit is to be loved by Him and to be told so: *"The Spirit itself beareth witness with our spirit, that we are the children of God"* (8:16).
+
+Somebody will say that the Bible talks about the Spirit being sent, and poured out, and falling on people. It does, and so do I. *"God hath sent forth the Spirit of his Son into your hearts"* (Galatians 4:6). But the same Bible asks, *"Whither shall I go from thy spirit?"* (Psalm 139:7), and the answer is nowhere. When God sends His Spirit into a man's heart, He isn't moving Him from one place to another. He is making Himself known where He already was. At Pentecost the wind filled a house that had never been empty of God.
+
+My own picture has a weak spot here. *Root access* and the *firmware flash* can sound like a technician logging in to a machine that was running along without him. The Spirit is thinking the machine. And nothing in Him changes when He regenerates a man (Chapter 2). It was always in the script, and one day the man comes to that frame.
+
+This helps me when He seems far away. I wrote in 2020 that His presence *"is felt in my own life in varying degrees,"* and that I long for it. David did too. He begged God, *"take not thy holy spirit from me"* (Psalm 51:11). But what comes and goes is my sense of Him. I have never been any farther from Him than a thought is from the mind that is thinking it.
+
+**For further study:** Job 33:4; Ps. 51:10-12; Ps. 104:29-30; Ps. 139:7-12; Jer. 23:23-24; Ezek. 36:26-27; Amos 3:2; John 3:5-8; John 14:15-26; Acts 2:1-4; Acts 17:27-28; Rom. 5:5; Rom. 8:9-16; 1 Cor. 2:10-16; 1 Cor. 6:19; 2 Cor. 4:6; Gal. 4:6; Eph. 1:13-14; Eph. 3:16-19; Phil. 2:13; 1 John 4:13.
+
+<!-- ED2:END -->
+
 ## Future-Readiness -- The Floor That Holds the Coming Questions
 
 The arguments above are about the floor as it stands now. There is one more test, and it is the test that will matter most over the next century. The questions that are coming are not the questions theology has been asked before. They are technological, cosmological, and identity-altering: artificial intelligence and personhood, mind uploading, transporter scenarios, genetic engineering, posthuman augmentation, contact with extraterrestrial intelligence, the simulation hypothesis, quantum consciousness. Each will test every metaphysical floor that purports to handle reality. Most are coming. Some are already here. The question this appendix presses is: which floor survives the test?

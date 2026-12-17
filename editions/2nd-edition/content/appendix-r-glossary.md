@@ -565,6 +565,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Incarnation.** The permanent entry of the Author into His own story. Information becoming matter. Distinguished from theophanies, which were temporary. See Chapter 6.
 
+<!-- ED2:START -->
+
+**Indwelling of the Spirit.** The Spirit making Himself known in a believer, as a husband is known by his wife. It is not a move from one place to another, because every man already lives in God (Acts 17:28). The Spirit sustains everybody, and He indwells only His own, by covenant: *"if any man have not the Spirit of Christ, he is none of his"* (Romans 8:9). See Root access, Regeneration, Chapter 16, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Inerrancy.** The doctrine that Scripture, in the original autographs, contains no error of any kind. The framework affirms it and grounds it where it actually rests: not in the reliability of copyists but in the identity of the Author. Scripture is the Author's own speech about His rendering, and the Author does not misdescribe what He Himself is thinking. *"Thy word is true from the beginning"* (Psalm 119:160). The framework prefers the language of self-authentication to the modern apparatus of qualifications, but it denies nothing inerrancy was built to protect. See Self-authentication, Infallibility, Theopneustos, Authority of Scripture, and Chapter 26.
 
 **Infallibility.** The doctrine that Scripture cannot fail or deceive in what it teaches. The framework holds it inseparable from inerrancy and traces both to one root: the Word is *theopneustos*, God-breathed, and a God-breathed text cannot lead the trusting reader astray. Where inerrancy denies error in the text, infallibility denies failure in its purpose, and both stand because the Author stands behind the Book. See Inerrancy, Theopneustos, Self-authentication, Bibliology, and Chapter 26.

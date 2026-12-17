@@ -293,6 +293,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 42:2 - App. E
 - Psalm 51:5 - Ch. 11
 - Psalm 51:6 - App. E
+- Psalm 51:11 - App. J (Ed. 2)
 - Psalm 59:10 - App. A3
 - Psalm 68:5-6 - App. A7
 - Psalm 89:34 - Ch. 2
@@ -313,6 +314,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 119:160 - App. A12
 - Psalm 121:4 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Psalm 127:3 - App. A7
+- Psalm 139:7 - App. J (Ed. 2)
 - Psalm 139:7-8 - Ch. 28
 - Psalm 139:13-16 - App. A12
 - Psalm 139:14 - App. A7 (Ed. 2)
@@ -734,6 +736,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 14:6 - Ch. 6 (Ed. 2)
 - John 14:9 - App. A1 (Ed. 2)
 - John 14:10-11 - Ch. 6 (Ed. 2)
+- John 14:22 - App. J (Ed. 2)
 - John 14:30 - App. A1 (Ed. 2)
 - John 15:1 - App. N (Ed. 2)
 - John 15:13 - Ch. 25
@@ -870,7 +873,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:3 - Ch. 21
 - Romans 8:3-4 - Ch. 20
 - Romans 8:7-8 - Ch. 25
-- Romans 8:9 - App. A3 (Ed. 2)
+- Romans 8:9 - App. A3 (Ed. 2), App. J (Ed. 2)
 - Romans 8:15 - Ch. 15, App. A1
 - Romans 8:16 - Ch. 2, App. A1, App. A11, App. A3, App. E
 - Romans 8:18 - App. A9
@@ -1083,7 +1086,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:29 - App. A8 (Ed. 2)
 - Galatians 4:4 - Ch. 2 (Ed. 2)
 - Galatians 4:5 - App. A1
-- Galatians 4:6 - Ch. 15
+- Galatians 4:6 - Ch. 15, App. J (Ed. 2)
 - Galatians 4:9 - Ch. 6 (Ed. 2), Ch. 21, App. O
 - Galatians 4:19 - Ch. 30
 - Galatians 4:25 - App. A7 (Ed. 2)
