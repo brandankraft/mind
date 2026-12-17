@@ -471,6 +471,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Floor swap.** The book's master method. Find the doctrine under dispute. Find the realist or Platonic ontology holding the tradition's conclusion in place. Replace realism with operational idealism in the adjacent domain the doctrine depends on. Re-derive the doctrine on the new floor. The conclusion lands differently not because the exegesis changed but because the ontology under the exegesis changed. Marriage and eschatology is the book's cleanest worked example. See Appendix J (*The Method*) and Appendix N (*Part IV: The Floor Swap*).
 
+<!-- ED2:START -->
+
+**Foot washing.** What Jesus did for His disciples the night before He died (John 13:1-17). Some churches keep it as an ordinance. The framework takes it as an example of lowly service, because no apostle ever handed it down to the churches the way Paul handed down the Supper. The washing that gives a man a part with Christ is the one that Christ does Himself. A church is free to do it, and nobody may make a law of it. See Hospitality, Liberty (Christian), and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Formal equivalence.** The translation philosophy that renders the original text word-for-word into the target language as far as the target language allows, preserving wording and syntax. Examples include the KJV and the NASB. The framework holds this philosophy as differently faithful, not more faithful, than dynamic equivalence, and commends reading both together. See Appendix A1.
 
 **Four-layer model.** The framework's model of the human mind: (1) hardware (brain), (2) firmware (boot parameters/presuppositions beneath awareness), (3) operating system (the subconscious mind, which generates feelings and pre-propositional information), (4) application layer (conscious mind/thinking about thinking). See Chapter 17.

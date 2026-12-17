@@ -72,6 +72,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 17:1 - App. A1
 - Genesis 17:7 - Ch. 1, Ch. 8
 - Genesis 17:14 - Ch. 22
+- Genesis 18:4 - App. A5 (Ed. 2)
 - Genesis 18:8 - App. A2
 - Genesis 18:20 - Ch. 14
 - Genesis 18:25 - App. A3 (Ed. 2)
@@ -681,6 +682,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 20:36 - App. A6 (Ed. 2)
 - Luke 22:18 - Ch. 10, App. A7, App. N
 - Luke 22:19 - Ch. 10, App. N (Ed. 2)
+- Luke 22:24 - App. A5 (Ed. 2)
 - Luke 22:26 - App. A5 (Ed. 2)
 - Luke 22:30 - App. A5 (Ed. 2), App. A6 (Ed. 2)
 - Luke 22:32 - App. A3 (Ed. 2)
@@ -768,6 +770,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 12:20 - App. A3 (Ed. 2)
 - John 12:31 - App. A2
 - John 13:4-5 - Ch. 24
+- John 13:7 - App. A5 (Ed. 2)
+- John 13:8 - App. A5 (Ed. 2)
+- John 13:11 - App. A5 (Ed. 2)
+- John 13:14-15 - App. A5 (Ed. 2)
+- John 13:17 - App. A5 (Ed. 2)
 - John 13:35 - Ch. 30
 - John 14:6 - Ch. 6 (Ed. 2)
 - John 14:9 - App. A1 (Ed. 2)
@@ -1074,6 +1081,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 11:15 - Ch. 24
 - 1 Corinthians 11:16 - Ch. 24
 - 1 Corinthians 11:21 - Ch. 10 (Ed. 2)
+- 1 Corinthians 11:23 - App. A5 (Ed. 2)
 - 1 Corinthians 11:26 - Ch. 10, Ch. 27, App. A6 (Ed. 2), App. N
 - 1 Corinthians 11:27 - App. A5 (Ed. 2)
 - 1 Corinthians 12:11 - App. A1, App. A5
@@ -1302,6 +1310,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 4:10 - App. A3 (Ed. 2)
 - 1 Timothy 4:14 - App. A5 (Ed. 2)
 - 1 Timothy 5:8 - App. A8
+- 1 Timothy 5:10 - App. A5 (Ed. 2)
 - 1 Timothy 5:17 - App. A5
 - 1 Timothy 5:23 - App. A4 (Ed. 2), App. A7
 - 1 Timothy 6:16 - App. N (Ed. 2)

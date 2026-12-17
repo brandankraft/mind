@@ -138,6 +138,12 @@ Richardson, Samuel. *Justification by Christ Alone.* London, 1647. A modern edit
 
 Beebe, Gilbert. Editorials in *Signs of the Times.* Old School (Primitive) Baptist periodical, founded New Vernon, New York, 1832; Beebe edited it until his death in 1881. His editorials are collected in *A Compilation of Editorial Articles Copied from the "Signs of the Times,"* 7 vols. (Salisbury, MD: Welsh Tract Publications). His reading of the "angels that sinned" (2 Peter 2:4, Jude 6) as false preachers is engaged in Appendix A2.
 
+<!-- ED2:START -->
+
+Beebe, Gilbert. "Washing the Saints' Feet." Middletown, New York, October 15, 1858. https://www.bibleportal.com/sermon/Gilbert-Beebe/washing-the-saints-feet. Takes the washing as an example of service and leaves the literal practice to each church. Quoted in Appendix A5, On Washing Feet. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Berkhof, Louis. *Systematic Theology.* Grand Rapids: Wm. B. Eerdmans, 1938. The standard infralapsarian Reformed systematic; charted against the framework in Appendix I.
 
 Bruce, F. F. *The Canon of Scripture.* Downers Grove: InterVarsity, 1988. On the Synod of Hippo (393) and Council of Carthage (397); referenced in Chapter 26.
@@ -202,7 +208,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, and his comment on John 13:14 is quoted in Appendix A5, On Washing Feet. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 

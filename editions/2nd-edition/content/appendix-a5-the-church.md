@@ -357,6 +357,32 @@ King David once asked whether anyone was left from the house of Saul, so that he
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Washing Feet" section, added in the Second Edition, December 2026 -->
+
+## On Washing Feet
+
+*This section is new in the upcoming Second Edition.*
+
+Before I ever visited that little fellowship with the paper plates, I got one of their elders on the phone and practically interrogated him. I kept score. Number sixteen was whether they thought that washing feet was an ordinance, like baptism and the Lord's Supper. He said no, and I gave them a point. Two years later Angie and I visited the Primitive Baptist church I told about in Appendix A3, and there it was an official ordinance.
+
+They have a good argument. Jesus said, *"ye also ought to wash one another's feet. For I have given you an example, that ye should do as I have done to you"* (John 13:14-15). Gilbert Beebe, an Old School Baptist, wrote in 1858 that those words would settle it for him "beyond all cavil or contradiction" if the Lord hadn't said anything else that night.[^a5-beebe-feet]
+
+But He did. He told Peter, *"What I do thou knowest not now; but thou shalt know hereafter"* (John 13:7). Peter knew all about washing feet. People had been doing it for company since Abraham (Genesis 18:4). Jesus was showing him something more than that. Peter told Him, *"Thou shalt never wash my feet,"* and He answered, *"If I wash thee not, thou hast no part with me"* (John 13:8). Christ has to do that washing, and nobody can do it for me with a basin. Judas had his feet washed that night too, and Jesus said, *"Ye are not all clean"* (John 13:11).
+
+Beebe noticed that none of the men in that room ever told a church to keep it up. Paul hands down the Supper as something he had *"received of the Lord"* (1 Corinthians 11:23), and he never says that about the basin. He mentions washing feet once, in a list of a widow's good works. It comes right after *"if she have lodged strangers"* (1 Timothy 5:10). It was something you did for a guest.
+
+So what did Jesus mean by an example? Roads were dusty, and washing feet was a servant's job. Luke says that the disciples argued at that supper about *"which of them should be accounted the greatest"* (Luke 22:24). The One who made them got up from the table and took the towel. John Gill says that He didn't mean "barely, that they should perform this single action." He meant "every kind and good office."[^a5-gill-feet]
+
+In 2006 it came up on my old forum, and I said, *"Nobody needs to wash my feet especially when I shower at least once per day."* I still say so. But I went back and read what the man had written before I answered him. He had been very sick when he was a boy, and his stepfather, a carpenter, sat with him and talked softly to him until he got well. I was talking about showers, and he was talking about that. I think the carpenter was washing feet.
+
+Somebody in your church needs it done this week. It may be a ride to the doctor, or a bathroom that hasn't been cleaned since the surgery. It'll be a job that nobody is fighting over.
+
+If a church wants to get out the basin, I won't quarrel with them, as long as they don't make a law of it. Beebe said that the Baptists in the South mostly did it, and the ones in the North mostly didn't, and they stayed in fellowship. "We see no reason why one should fall out with another on the subject." I don't either. Jesus said, *"If ye know these things, happy are ye if ye do them"* (John 13:17), and there's more than one way to do them.
+
+**For further study:** Gen. 18:1-8; 1 Sam. 25:41; Matt. 20:25-28; Mark 10:42-45; Luke 7:36-50; Luke 22:24-27; John 13:1-17; John 13:34-35; Rom. 14:5; Rom. 16:16; 1 Cor. 11:23-26; Gal. 5:13; Phil. 2:3-8; 1 Tim. 5:9-10; 1 John 3:16-18.
+
+<!-- ED2:END -->
+
 ## On Evangelism and Soul Winning
 
 True evangelism means announcing good news. That's it. *Euangelion*, good news. The Gospel is the announcement that Christ *has already redeemed* His people. It is not an offer requiring acceptance. It is not an invitation requiring a response. It is a proclamation of accomplished salvation.
@@ -472,3 +498,7 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-irenaeus]: Irenaeus, *Against Heresies*, III.3.1, trans. Alexander Roberts and William Rambaut.
 
 [^a5-spurgeon-line]: Charles H. Spurgeon, "Public Meeting of Our London Baptist Brethren," April 2, 1861, *Metropolitan Tabernacle Pulpit*, vol. 7, no. 376.
+
+[^a5-beebe-feet]: Gilbert Beebe, "Washing the Saints' Feet," Middletown, New York, October 15, 1858. The later quotation is from the same article. *New in the upcoming Second Edition.*
+
+[^a5-gill-feet]: John Gill, *An Exposition of the New Testament*, on John, chapter 13, verse 14. *New in the upcoming Second Edition.*

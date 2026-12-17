@@ -4284,6 +4284,11 @@
    {
     "phrase": "Gilbert Beebe, writing in the Signs of the Times, saw it clearly",
     "section": "Appendix A2"
+   },
+   {
+    "phrase": "Beebe noticed that none of the men in that room ever told a church to keep it up",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -7223,6 +7228,11 @@
    {
     "phrase": "the believer's behavior flows from the new nature, not from external commandments",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "I won't quarrel with them, as long as they don't make a law of it",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -20479,6 +20489,11 @@
     "phrase": "Gill leaned toward another answer, a gift of healing that has ceased",
     "section": "Appendix A4",
     "edition": 2
+   },
+   {
+    "phrase": "John Gill says that He didn't mean",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -25333,6 +25348,11 @@
     "phrase": "The Greek word means love of strangers",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "It was something you did for a guest",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -28552,6 +28572,11 @@
    },
    {
     "phrase": "The first is Matthias, who took the place of Judas",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "Judas had his feet washed that night too",
     "section": "Appendix A5",
     "edition": 2
    }
@@ -36861,6 +36886,11 @@
     "phrase": "keep the ordinances, as I delivered them to you",
     "section": "Chapter 23",
     "edition": 2
+   },
+   {
+    "phrase": "whether they thought that washing feet was an ordinance",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -39071,6 +39101,11 @@
    },
    {
     "phrase": "He never says a word about being the rock",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "Peter knew all about washing feet",
     "section": "Appendix A5",
     "edition": 2
    }
@@ -53233,6 +53268,11 @@
     "phrase": "he that is chief, as he that doth serve",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "The One who made them got up from the table and took the towel",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "the greatest shall be servant",
@@ -59028,6 +59068,11 @@
    {
     "phrase": "a judge of the widows, is God in his holy habitation",
     "section": "Appendix A7"
+   },
+   {
+    "phrase": "in a list of a widow's good works",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -63109,6 +63154,52 @@
   ],
   "see_also": [
    "Sick, praying for the"
+  ]
+ },
+ {
+  "term": "Foot washing",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "there it was an official ordinance",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "So what did Jesus mean by an example",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "I think the carpenter was washing feet",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "If a church wants to get out the basin",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Ordinances",
+   "Hospitality",
+   "Servant leadership"
+  ]
+ },
+ {
+  "term": "Primitive Baptists",
+  "sub": "on foot washing",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the Baptists in the South mostly did it",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Foot washing"
   ]
  }
 ]
