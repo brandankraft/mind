@@ -101,13 +101,11 @@ I'm a pacifist, with one exception. I'd use force to protect a life, whether it'
 
 Even then, I'd run first if I could. There's no shame in it. David ran from Saul (1 Samuel 19:10). Paul was let down the wall in a basket (Acts 9:25). When men picked up stones to throw at Jesus, He *"hid himself, and went out of the temple"* (John 8:59). He told His disciples, *"when they persecute you in this city, flee ye into another"* (Matthew 10:23). If my family and I can get out the back door, I've won.
 
-I won't use force over my property. Jesus said, *"him that taketh away thy cloke forbid not to take thy coat also"* (Luke 6:29). The Hebrew believers *"took joyfully the spoiling of"* their goods, because they had something better in heaven (Hebrews 10:34). A thief can have my truck. I'm not going to fight him over it. He may be a man Christ died for, and no truck is worth finding out too late.
+I won't use force over my property. Jesus said, *"him that taketh away thy cloke forbid not to take thy coat also"* (Luke 6:29). The Hebrew believers *"took joyfully the spoiling of"* their goods, because they had something better in heaven (Hebrews 10:34). A thief can have my truck. I'm not going to fight him over it. He may be one of God's elect, and no truck is worth finding out too late.
 
 And never vengeance. *"Avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord"* (Romans 12:19). Once the danger is over, so is my right to raise my hand. What comes after that belongs to God.
 
-I'm talking about how a man conducts himself. A nation can go to war, and the section above says so. And I believe strongly in the Second Amendment for self-defense. I'd just rather never need it.
-
-The brother who won't lift his hand at all, even to save his own life, is still my brother.
+I'm talking about how a man conducts himself. A nation can go to war, and the section above says so. And I believe strongly in the Second Amendment for self-defense. I'd just rather never need it. The brother who won't lift his hand at all, even to save his own life, is still my brother.
 
 **For further study:** Gen. 14:14-16; 1 Sam. 19:10; 1 Sam. 24:12; Ps. 82:4; Matt. 5:38-48; Matt. 10:23; Matt. 26:52; Luke 6:27-36; Luke 22:35-38; John 8:59; Acts 9:23-25; Rom. 12:17-21; Heb. 10:34; 1 Pet. 2:21-23.
 
@@ -217,7 +215,7 @@ The old proof texts don't hold up either. Noah's curse fell on Canaan (Genesis 9
 
 I believe in interracial marriage, and I don't mean that I put up with it. God did forbid Israel to marry the nations around them, and He gave the reason: *"For they will turn away thy son from following me, that they may serve other gods"* (Deuteronomy 7:4). The reason was their gods. Ruth was a Moabitess, and when she took the God of Israel for her own, Boaz married her, and Christ came through that marriage (Matthew 1:5). Moses married an Ethiopian woman, and when Miriam spoke against him because of her, the LORD's anger was kindled. Miriam came away leprous, *"white as snow"* (Numbers 12:1-10). The only marriage rule Paul gives the widow is *"only in the Lord"* (1 Corinthians 7:39).
 
-Men who preached sovereign grace have owned slaves and defended it from the pulpit. They had the doctrine right and their neighbor wrong. The law they quoted put the man who steals a man and sells him to death (Exodus 21:16), and Paul lists *"menstealers"* with the murderers (1 Timothy 1:9-10).
+Men who preached sovereign grace have owned slaves and defended it from the pulpit. They had the doctrine right and their neighbor wrong, and Paul lists *"menstealers"* with the murderers (1 Timothy 1:9-10). I say more about it in the next section.
 
 A brother can be guilty of this. When Peter pulled away from the Gentiles' table, Paul withstood him to the face, because he *"walked not uprightly according to the truth of the gospel"* (Galatians 2:11-14). Paul treated it as a gospel matter, and he never stopped calling Peter an apostle.
 
@@ -263,7 +261,7 @@ Christ bought people too, and He paid with His own blood. *"Ye are bought with a
 
 *"They are not all Israel, which are of Israel"* (Romans 9:6).
 
-Dispensational theology has made Israel into far more than it is. It gave her a separate program, a separate future and a rebuilt temple (Chapter 27), and it has taught millions of Christians to watch a government in the Middle East as if it were the center of God's plan. Christ is the center of God's plan. The promises were made to Abraham and his seed, and Paul says that seed *"is Christ"* (Galatians 3:16). If you belong to Him, you're *"Abraham's seed, and heirs according to the promise"* (Galatians 3:29), whatever blood you have. There was never a second people.
+Dispensational theology has made Israel into far more than it is. It gave her a separate program, a separate future and a rebuilt temple (Chapter 27), and it has taught millions of Christians to watch a government in the Middle East as if it were the center of God's plan. Christ is the center of God's plan. The promises were made to Abraham and his seed, and Paul says that seed *"is Christ"* (Galatians 3:16). If you belong to Him, you're *"Abraham's seed, and heirs according to the promise"* (Galatians 3:29), whatever blood you have. There was never a second people (Appendix A6).
 
 The verse they'll bring is *"I will bless them that bless thee"* (Genesis 12:3). Paul quotes the end of that same verse, *"In thee shall all nations be blessed,"* and calls it the gospel (Galatians 3:8). God was promising Abraham a Savior. He wasn't writing foreign policy.
 
@@ -283,7 +281,7 @@ Martin Luther recovered justification by faith, and he also told rulers to set f
 
 Nations have borders and laws, and God ordained governments to keep order. But the man who crossed the border is a man. Some came legally and some didn't. Breaking that law makes him a lawbreaker, and so am I (Chapter 14). It doesn't make him an animal, and nobody has the right to treat him like one.
 
-Moses told Israel that God *"loveth the stranger, in giving him food and raiment"* (Deuteronomy 10:18). I'm not under Moses (Chapter 20), but that verse tells me who God loves, and He hasn't changed. Malachi says the LORD is *"a swift witness"* against those who *"turn aside the stranger from his right"* (Malachi 3:5). Christ Himself was carried into Egypt at night because a king wanted Him dead (Matthew 2:13-14).
+Moses told Israel that God *"loveth the stranger, in giving him food and raiment"* (Deuteronomy 10:18). He still feeds and clothes the stranger. That's His bounty (Appendix A3), and I don't want to be stingier than He is. Malachi says the LORD is *"a swift witness"* against those who *"turn aside the stranger from his right"* (Malachi 3:5). Christ Himself was carried into Egypt at night because a king wanted Him dead (Matthew 2:13-14).
 
 If a government has to send a man home, it can do it without cruelty. It can feed him, treat him when he's sick, hear his case, and keep his children with him. Those are the least of what we'd want done for us (Matthew 7:12). Christians can disagree about the law. But when a Christian laughs at a frightened family, something has gone wrong in him that has nothing to do with politics. We were all *"strangers from the covenants of promise"* once (Ephesians 2:12), and Christ brought us in.
 
@@ -311,7 +309,7 @@ Pay people for their work, pay them generously, and don't try to cheat them. If 
 
 Wages aren't a favor. Paul says, *"Now to him that worketh is the reward not reckoned of grace, but of debt"* (Romans 4:4). He's making a point about justification, and it only works because everybody already knew that a man who did the work is owed the money. James wrote to rich men who had kept back their workers' pay, and he said that the cries of those workers had *"entered into the ears of the Lord of sabaoth"* (James 5:4). The man you hired is a thought in the mind of God, the same as you are, and God knows what you owe him.
 
-You can cheat a man without ever breaking the law. Laban changed Jacob's wages ten times (Genesis 31:7), and I imagine he had a reason every time. You can pay late. You can talk somebody down because you know he's desperate. You can wait until the job is finished and then find something wrong with it. Moses told Israel to pay a poor man before the sun went down, *"for he is poor, and setteth his heart upon it"* (Deuteronomy 24:15). I'm not under Moses (Chapter 20), but that verse knows what a man is thinking about on payday. He's trying to live and provide for his family, and he has all kinds of expenses that you'll never hear about.
+You can cheat a man without ever breaking the law. Laban changed Jacob's wages ten times (Genesis 31:7), and I imagine he had a reason every time. You can pay late. You can talk somebody down because you know he's desperate. You can wait until the job is finished and then find something wrong with it. Moses told Israel to pay a poor man before the sun went down, *"for he is poor, and setteth his heart upon it"* (Deuteronomy 24:15). Moses knew what a man thinks about on payday. He's trying to live and provide for his family, and he has all kinds of expenses that you'll never hear about.
 
 Then there's generous. Jesus told about a man who hired workers for his vineyard all day long, and he paid the ones who came at the last hour the same as the ones who came in the morning. Nobody was cheated. The first ones got what they had agreed to, and they were still mad about it. He asked them, *"Is thine eye evil, because I am good?"* (Matthew 20:15). And when Ruth was picking up leftover barley in a field that belonged to Boaz, he told his men to *"let fall also some of the handfuls of purpose for her"* (Ruth 2:16). That's the closest thing to a tip that I know of in the Bible.
 

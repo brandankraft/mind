@@ -459,7 +459,7 @@ The mirror damage in the critical-text tribes is the same damage with the Form r
 
 **Damage:** The resurrection becomes an extra. If the soul already lives forever by nature, the empty tomb only gets us our bodies back. Paul thought more was riding on it. If Christ isn't raised, he says, *"they also which are fallen asleep in Christ are perished"* (1 Corinthians 15:18). It also gives the creature something that belongs to God.
 
-**Framework correction:** God *"only hath immortality"* (1 Timothy 6:16), and *"this mortal must put on immortality"* (1 Corinthians 15:53). A man doesn't have to put on what he already has. Jesus said that men *"are not able to kill the soul,"* and in the same breath He said that God is able to destroy it (Matthew 10:28). Chapter 28 covers what God does instead. Whatever lasts, lasts because the Author keeps thinking it. *When the floor swaps, the soul stops being a little god, and every breath of eternity is a gift.*
+**Framework correction:** God *"only hath immortality"* (1 Timothy 6:16), and *"this mortal must put on immortality"* (1 Corinthians 15:53). A man doesn't have to put on what he already has. Jesus said that men *"are not able to kill the soul,"* and in the same breath He said that God is able to destroy it (Matthew 10:28). Chapter 28 covers what He does with the lost. Whatever lasts, lasts because the Author keeps thinking it. *When the floor swaps, the soul stops being a little god, and every breath of eternity is a gift.*
 
 <!-- ED2:END -->
 
@@ -521,7 +521,7 @@ I can show the outline in Plato, and I can show it in Origen. I won't claim that
 
 **Christian appearance:** Taking sin seriously. God is infinite, so even the smallest sin against Him is infinite.
 
-**Platonic substrate:** This one comes by way of Aristotle, Plato's student. He wrote that if a man wounds an official, *"he ought not to be wounded only but punished in addition."* The rank of the man who was offended adds to the weight of the offense. Aquinas said the same about God. A sin against Him *"has a kind of infinity from the infinity of the Divine majesty, because the greater the person we offend, the more grievous the offense."*[^n-offense] I can show the rule in both men. I won't claim that Aquinas got it from that page.
+**Platonic substrate:** This one comes by way of Aristotle, Plato's student. He wrote that if a man wounds an official, *"he ought not to be wounded only but punished in addition."* The rank of the man who was offended adds to the weight of the offense. Aquinas said the same about God. A sin against Him *"has a kind of infinity from the infinity of the Divine majesty, because the greater the person we offend, the more grievous the offense."*[^n-offense] I can show the rule in both men. Whether Aquinas got it from that page, I can't say.
 
 **Damage:** Men do arithmetic with the cross. If every sin is infinite, then Christ had to suffer an infinite amount in a few hours, and somebody has to explain how the sum comes out. Scripture never works that sum. The rule also tells God how heavy a sin has to be.
 

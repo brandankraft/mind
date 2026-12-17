@@ -453,7 +453,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Fate.** The Stoic teaching that everything happens by a chain of causes inside nature. The framework rejects it. God isn't the order of the world. He made the world, and what He decreed for His people was adoption (Ephesians 1:5). See Providence, Chapter 5, and Chapter 21. *New in the upcoming Second Edition.*
+**Fate.** The Stoic teaching that everything happens by a chain of causes inside nature. The framework rejects it. God isn't the order of the world. He made the world, and what He decreed for His people was adoption (Ephesians 1:5). See Providence and Chapter 5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -515,7 +515,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Gene editing.** Changing the DNA of a person, including a child not yet born. The framework welcomes it as medicine when it treats a sick child for his own good, counsels against editing embryos, and rejects choosing a child's traits. Sin is not passed through the genes, so it cannot be edited out. See DNA, Traducianism, Chapter 12, and Appendix A7. *New in the upcoming Second Edition.*
+**Gene editing.** Changing the DNA of a person, including a child not yet born. The framework welcomes it as medicine when it treats a sick child for his own good, counsels against editing embryos, and rejects choosing a child's traits. Sin is not passed through the genes, so it cannot be edited out. See DNA, Traducianism, Chapter 11, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -531,7 +531,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Goodness of God.** God is the original, and whatever we call good is a copy of something in Him. He answers to no standard above Himself. His goodness is seen most clearly in the Son He did not spare, and it aims at making His people like that Son. See Theodicy, Common grace, and Appendix A9. *New in the upcoming Second Edition.*
+**Goodness of God.** God is the original, and whatever we call good is a rendering of something in Him. He answers to no standard above Himself. His goodness is seen most clearly in the Son He did not spare, and it aims at making His people like that Son. See Theodicy, Common grace, and Appendix A9. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1069,7 +1069,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Regress.** A chain of explanation that runs outward forever and never lands: who made the universe, who made that, who made that. The question *"who made God?"* asks for one more outward step, and the answer is recursion, not regress. The simulation hypothesis lives in a regress, because every simulator needs a simulator (Chapter 3). See Recursion, Brute fact, and Chapter 6. *New in the upcoming Second Edition.*
+**Regress.** A chain of explanation that runs outward forever and never lands: who made the universe, who made that, who made that. The question *"who made God?"* asks for one more outward step, and the answer is recursion, not regress. The simulation hypothesis by itself lives in a regress, because every simulator needs a simulator (Chapter 3). See Recursion, Brute fact, and Chapter 6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
