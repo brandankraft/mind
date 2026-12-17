@@ -223,7 +223,7 @@ Do not say *"she has gone to a better place"* as if she has evaporated into an a
 
 And to the dying saint who is approaching the seam: the hand of the Author is on the frame on this side and on the frame on the other side. The rendering is His work. The seam is His edge. The paradise is His presence. The body will come back under His hand. Nothing in the handoff is outside His control. The believer does not cross the seam alone. The One who authored the first frame is authoring the next.
 
-*"The last enemy that shall be destroyed is death"* (1 Corinthians 15:26). And the destruction of death is not its erasure. It is the completion of the rendering past the seam.
+*"The last enemy that shall be destroyed is death"* (1 Corinthians 15:26). Death is still an enemy, and calling it a seam doesn't make it a friend (Appendix A9). Christ will destroy it, and on that day the rendering will be finished on the other side of the seam.
 
 **For further study:** Gen. 5:24; Ps. 16:10-11; Ps. 23:4; Ps. 73:23-26; Ps. 116:15; Ps. 139:16; Eccl. 12:7; Isa. 57:1-2; Luke 16:19-31; Luke 23:42-43; Luke 23:46; John 11:25-26; John 11:35; John 14:1-3; Acts 7:55-60; Rom. 8:38-39; Rom. 14:7-9; 1 Cor. 15:26; 1 Cor. 15:51-57; 2 Cor. 5:1-10; Phil. 1:21-23; 1 Thess. 4:13-18; 2 Tim. 4:6-8; Heb. 9:27; Heb. 11:13-16; Rev. 14:13; Rev. 20:11-15; Rev. 21:4.
 
@@ -566,13 +566,13 @@ I gave the full answer above in *On the Covenant Companion in the New Creation* 
 
 **"Jesus said there will be no male or female in heaven."**
 
-He never said it. I had it in my own memory that way until I went back and read the verse. Two passages get run together. Jesus said that in the resurrection *"they neither marry, nor are given in marriage"* (Matthew 22:30). Paul said *"there is neither male nor female: for ye are all one in Christ Jesus"* (Galatians 3:28), and he said it in the present tense, to men and women who were still men and women when they heard it. Paul was telling them how they stand in Christ. Jesus was answering a riddle about marrying. Neither one says the sexes disappear. Christ was born a man, He was raised in the same body, and our bodies will be *"fashioned like unto his glorious body"* (Philippians 3:21). He made them male and female, and He called it very good.
+He never said it. I had it in my own memory that way until I went back and read the verse. Two passages get run together. Jesus said that in the resurrection *"they neither marry, nor are given in marriage"* (Matthew 22:30). Paul said *"there is neither male nor female: for ye are all one in Christ Jesus"* (Galatians 3:28), and he said it in the present tense, to men and women who were still men and women when they heard it. Paul was telling them how they stand in Christ. Jesus was answering a riddle about marrying. Neither one says the sexes disappear. Christ was born a man, He was raised in the same body, and our bodies will be *"fashioned like unto his glorious body"* (Philippians 3:21).
 
 **"You're saying the physical union of marriage continues too. Scripture never says that."**
 
 I do believe it continues. I can't tell you for certain, and I can't tell you how it will all be worked out. Scripture never says it in so many words, which is why I left the form at the feast open above. So this is speculation, and I'm labeling it that way. But it stands on a foundation, and you ought to see the foundation before you dismiss it.
 
-Start with Christ, because His risen body is the prototype (Chapter 29). The body that went into the tomb is the body that came out. It was a man's body, circumcised on the eighth day (Luke 2:21), and it came out with even the wounds still in it (John 20:27). Ours will be *"fashioned like unto his glorious body"* (Philippians 3:21). We will be raised whole, as men and as women.
+Start with Christ, because His risen body is the prototype (Chapter 29). The body that went into the tomb is the body that came out. It was a man's body, circumcised on the eighth day (Luke 2:21), and it came out with even the wounds still in it (John 20:27). Ours will be like His (Philippians 3:21), and we will be raised whole, as men and as women.
 
 Then go back to the garden. God looked at the man and said, *"It is not good that the man should be alone"* (Genesis 2:18). He made them male and female, He joined them as one flesh, and He called it very good. All of that was in place before anyone had ever died. When Jesus explains why they no longer marry in the resurrection, He points at death: *"Neither can they die any more"* (Luke 20:36). The Sadducees' riddle depended on a law that existed because men died without sons (Deuteronomy 25:5-6). Death made that marrying necessary. Death did not make the one flesh.
 
@@ -584,7 +584,7 @@ Anyone who wants to tell me I'm wrong has that to fight through. He has to expla
 
 The critic has verses too, and I won't hide them. Luke says *"equal unto the angels,"* and I worked through that above. Paul says, *"Meats for the belly, and the belly for meats: but God shall destroy both it and them"* (1 Corinthians 6:13), though he goes straight on to say the body is for the Lord and God will raise it. And I don't know how this works for the widow who buried one husband and married another. That was the Sadducees' question, and Jesus told them they erred, *"not knowing the scriptures, nor the power of God"* (Matthew 22:29). I would rather trust the power of God there than draw a chart He never gave me.
 
-So here is how tightly I hold each piece. The covenant persists, and I hold that with conviction. We will be male and female, and I hold that with conviction. The physical union persists, and I hold that with an open hand, because I believe it and can't prove it. If I'm wrong about the form, whatever He gives will not be less than what it pointed to.
+So here is how tightly I hold each piece. The covenant persists, and I hold that with conviction. We will be male and female, and I hold that with conviction. The physical union persists, and I hold that with an open hand, because I believe it and can't prove it. If I'm wrong about the form, whatever He gives will be no less than the picture promised.
 
 **"Marriage was only a picture, and now that we have Christ the picture is done away with."**
 

@@ -45,7 +45,7 @@ Somebody will bring up Deuteronomy 25:5. If a man in Israel died without a child
 
 He may also quote 1 Kings 15:5, which says that David did right all his life, *"save only in the matter of Uriah the Hittite."* But David numbered the people too, and he said, *"I have sinned greatly in that I have done"* (2 Samuel 24:10). That verse was never meant to be a list of all his sins.
 
-Somebody who has read Appendix A6 will have a harder question, and I admit that it's very hard. I teach that real covenants last, and that a widow who remarried still has both of hers. If she can have two, why can't he? What I can say is that she never had two husbands at once. Paul says that if she marries another man *"while her husband liveth,"* she is an adulteress, and if her husband is dead, she isn't (Romans 7:3). Death freed her. Nothing has freed a man whose wife is asleep in the next room. Does Leah's marriage last the way the widow's does? I don't know. Jacob buried her beside Abraham and Sarah (Genesis 49:31), and God knows how He'll render that house at the feast. But I won't turn what I don't know into permission.
+Somebody who has read Appendix A6 will have a harder question, and I admit that it's very hard. I teach that real covenants last, and that a widow who remarried still has both of hers. If she can have two, why can't he? What I can say is that she never had two husbands at once. Paul says that if she marries another man *"while her husband liveth,"* she is an adulteress, and if her husband is dead, she isn't (Romans 7:3). Death freed her. Nothing has freed a man whose wife is asleep in the next room. Does Rachel's marriage last the way the widow's does? I don't know. Leah was his first wife, and Jacob buried her beside Abraham and Sarah (Genesis 49:31). God knows how He'll render that house at the feast. But I won't turn what I don't know into permission.
 
 What about a man who comes to Christ with several wives already? He keeps his first wife, and he is a husband to her alone. Somebody will say that I'm telling him to divorce the others, and Jesus said, *"What therefore God hath joined together, let not man put asunder"* (Matthew 19:6). But God joins two. While the first wife was living, there was no room for another, and ending what should never have started isn't divorce. Leaving the first one would be. This is different from a man who was divorced and has married again. His first marriage was broken, and grace can bless the new one (see On Divorce and Remarriage, above). But the polygamist can't just walk away from the other women. He made them promises, and some of them had no say in it. He owes them and their children support until those women marry or can provide for themselves. He can't be an elder while he's living with several, because an elder must be *"the husband of one wife"* (1 Timothy 3:2).
 
@@ -211,7 +211,7 @@ She has full authority to teach women and children. Paul tells the older women t
 
 What's left is preaching and the office of elder (1 Timothy 3:2). Paul says, *"I suffer not a woman to teach, nor to usurp authority over the man"* (1 Timothy 2:12), and I take him at his word (Chapter 24). I'm about as close to egalitarian as a man can get and still be complementarian, and if it weren't for the words of Paul, I'd probably be one.
 
-Some men reach for what Paul says two verses later: *"Adam was not deceived, but the woman being deceived was in the transgression"* (1 Timothy 2:14). They take it to mean women are easier to fool. But if Eve was deceived, then Adam knew what he was doing and ate anyway. That's a strange verse for a man to brag about.
+Some men reach for what Paul says two verses later: *"Adam was not deceived, but the woman being deceived was in the transgression"* (1 Timothy 2:14). They take it to mean women are easier to fool. But if Eve was deceived, then Adam knew what he was doing and ate anyway. A man has no reason to brag about that verse.
 
 Paul also says, *"Let your women keep silence in the churches"* (1 Corinthians 14:34). He can't mean she may never open her mouth, because three chapters earlier he told her how to pray and prophesy there. I read it alongside his word to Timothy.
 
@@ -605,7 +605,7 @@ If you are a married couple discerning whether to use contraception, the answer 
 
 If you have used a method you now suspect was abortifacient and you are grieving, the blood covers this the same as every other sin. Chapter 14 applies. The cross did not skip this row. Do not carry what Christ has already carried for you.
 
-If you have chosen to have many children, God bless you. If you have chosen to have few, God bless you. If you cannot have any, the same God who closed Hannah's womb for a season opens it in His time, and the God who withheld a son from Hannah until Samuel is still writing the story. *"Weeping may endure for a night, but joy cometh in the morning"* (Psalm 30:5).
+If you have chosen to have many children, God bless you. If you have chosen to have few, God bless you. If you cannot have any, the same God who shut up Hannah's womb is holding yours, and He is still writing your story (Appendix A11). *"Weeping may endure for a night, but joy cometh in the morning"* (Psalm 30:5).
 
 The Author authored your family. You are a steward, not a god. Steward faithfully. Rest in Him. The roster is His, not yours.
 
@@ -647,9 +647,9 @@ I start with healing. If a child in the womb has a disease that will kill him or
 
 Editing an embryo in a laboratory is harder. The work is learned on embryos that are thrown away, and I've said who an embryo is. The change can pass down to his children and to theirs, and none of them were asked. The tools also still make changes nobody meant to make.[^a7-editing] Any programmer knows what can happen when you change one line in a system you didn't write. I'd counsel against it.
 
-Some parents won't be treating a disease at all. They'll want a taller son or a smarter daughter, and I reject that completely. It's the pride I describe in Appendix A8 under "On Racism," a man looking at what God authored and deciding he could have done better. *"Shall the clay say to him that fashioneth it, What makest thou?"* (Isaiah 45:9). And when a couple keeps the embryo with the best numbers and throws away his brothers and sisters, that is killing.
+Some parents won't be treating a disease at all. They'll want a taller son or a smarter daughter, and I reject that completely. It's a man looking at what God authored and deciding he could have done better. *"Shall the clay say to him that fashioneth it, What makest thou?"* (Isaiah 45:9). And when a couple keeps the embryo with the best numbers and throws away his brothers and sisters, that is killing.
 
-Nobody will ever edit out what is really wrong with us. Sin isn't passed through the genes (Chapter 12). You could correct every letter in a child's DNA, and he would still need a Saviour.
+Nobody will ever edit out what is really wrong with us. Sin isn't passed through the genes (Chapter 11). It's in the heart, and *"the heart is deceitful above all things"* (Jeremiah 17:9).
 
 And if a child has been edited, for a good reason or a bad one, he isn't a product. No laboratory got to him before God did. *"Who hath made man's mouth? or who maketh the dumb, or deaf, or the seeing, or the blind? have not I the LORD?"* (Exodus 4:11).
 

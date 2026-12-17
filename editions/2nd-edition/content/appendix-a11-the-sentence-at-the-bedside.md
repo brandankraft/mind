@@ -35,7 +35,7 @@ Every sin is the same distance from grace, which is no distance at all. The bloo
 
 **"Why won't God give us a child?"**
 
-I don't know why, and anyone who tells you he knows is guessing. I do know whose hand it's in. Scripture says of Hannah that *"the LORD had shut up her womb"* (1 Samuel 1:5). I won't soften that, because the alternative is worse. If God didn't do it, then your grief is an accident and nobody is holding it.
+I don't know why, and anyone who tells you he knows is guessing. I do know that it's in God's hand. Scripture says of Hannah that *"the LORD had shut up her womb"* (1 Samuel 1:5). I won't soften that, because the alternative is worse. If God didn't do it, then your grief is an accident and nobody is holding it.
 
 It isn't a punishment. Zacharias and Elisabeth *"were both righteous before God,"* and the next verse says *"they had no child"* (Luke 1:6-7). Hannah *"wept sore"* (1 Samuel 1:10), and God never scolded her for it. Her husband asked, *"am not I better to thee than ten sons?"* (1 Samuel 1:8). He loved her and he meant well, and it didn't help. People will say things like that to you. You're allowed to cry anyway.
 

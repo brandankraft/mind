@@ -107,7 +107,7 @@ That is the most honest prayer in the Bible. And the Lord honored it.
 
 *This section is new in the upcoming Second Edition.*
 
-In 2007 a woman on my old forum asked a question that I had answered two years earlier, in another thread. She had been reading, *"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness"* (1 John 1:9). If our sins were already forgiven at the cross, she said, then why does anybody have to confess them? And what about the ones she forgot, or didn't know about? Does our justification depend on confessing every sin?
+In 2007 a woman on my old forum asked a question that I had answered two years earlier, in another thread. She had been reading, *"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness"* (1 John 1:9). If our sins were already forgiven at the cross, she said, then why does anybody have to confess them? And what about the ones she forgot, or never knew she had done? Does our justification depend on confessing every sin?
 
 It's an even better question to ask me, because I say that God never held those sins against His people at all (Chapter 15). The answer to her last part is no. If my justification depended on confessing every sin, I'd be lost, because I could never finish the list. David couldn't either. *"Who can understand his errors?"* he asks. *"Cleanse thou me from secret faults"* (Psalm 19:12).
 
@@ -125,7 +125,7 @@ What about confessing to each other? If I've wronged somebody, I ought to go and
 
 I've seen what it does. In 2005 a man came to the forum with a long list of his sins, and he wanted to know how he could be God's child and still do those things. I told him that I could *"testify to committing a very bad sin over and over and over and over and over again - even as a Christian."* Another man told him that he wasn't alone. He wrote back that we had made him *"more at peace,"* and that it was God who gave it to him. None of us had pardoned him. A brother can't do that. He can pray for me, and he can tell me what God has already said, the way Nathan told David. I'd pick him carefully, though. *"A talebearer revealeth secrets: but he that is of a faithful spirit concealeth the matter"* (Proverbs 11:13).
 
-There's a verse later in John's letter that scares people worse than the one that woman asked about. *"Whosoever is born of God doth not commit sin; for his seed remaineth in him: and he cannot sin, because he is born of God"* (1 John 3:9). John can't mean that Christians never sin. He had just written, *"If we say that we have no sin, we deceive ourselves"* (1:8). Some Bibles make it say that a Christian doesn't make a practice of sinning, and I used to read it that way myself. In 2002 I wrote that he *"cannot continue sinning."* I was wrong. He can, and Paul wrote about his own sin in the present tense. And how many times makes a practice? A man with a tender conscience will count, and he'll lose.
+There's a verse later in John's letter that scares people worse than the verse that troubled that woman. *"Whosoever is born of God doth not commit sin; for his seed remaineth in him: and he cannot sin, because he is born of God"* (1 John 3:9). John can't mean that Christians never sin. He had just written, *"If we say that we have no sin, we deceive ourselves"* (1:8). Some Bibles make it say that a Christian doesn't make a practice of sinning, and I used to read it that way myself. In 2002 I wrote that he *"cannot continue sinning."* I was wrong. He can, and Paul wrote about his own sin in the present tense. And how many times makes a practice? A man with a tender conscience will count, and he'll lose.
 
 I think now that John means just what he says about the one who is born of God. What God put in me doesn't sin, and it can't, because it came from Him. Paul said the same thing from the inside: *"it is no more I that do it, but sin that dwelleth in me"* (Romans 7:17). The new man is who I am, and the old firmware is still running in the house (Chapter 18). The new man is also the one who hates it and tells God so. Nobody else in there would ever confess.
 
@@ -306,13 +306,13 @@ And lest anyone mistake tenderness for weakness, remember what Jesus did in the 
 
 *"Love your enemies, bless them that curse you, do good to them that hate you, and pray for them which despitefully use you, and persecute you"* (Matthew 5:44).
 
-I teach that God hates the reprobate. It's a fair question, then, whether I'm allowed to hate them too. Some men in my own camp have acted as though they were.
+I teach that God hates the reprobate. It's a fair question, then, whether I'm allowed to hate them too. Some men who preach sovereign grace have acted as though they were.
 
 I answered it on my old forum in 2005, and I'd still answer it this way: *"Since I cannot discern the distinction, I love them as if they were God's chosen people."*
 
 Look at the day they killed Stephen. While the stones were hitting him he prayed, *"Lord, lay not this sin to their charge"* (Acts 7:60). The men throwing them had laid their coats at the feet of a young man named Saul, and Saul was glad to see him die. If Stephen had looked over that crowd for somebody to write off, he would have started with the apostle Paul.
 
-God hates the reprobate, and He has never once been wrong about who they are. I can't read that list. *"The Lord knoweth them that are his"* (2 Timothy 2:19), and He hasn't told me. When the servants wanted to pull up the tares, the owner said, *"Nay; lest while ye gather up the tares, ye root up also the wheat with them"* (Matthew 13:29). If I hate a man on God's behalf, I may be hating a man Christ died for.
+God hates the reprobate, and He has never once been wrong about who they are. I can't read that list. *"The Lord knoweth them that are his"* (2 Timothy 2:19), and He hasn't told me. When the servants wanted to pull up the tares, the owner said, *"Nay; lest while ye gather up the tares, ye root up also the wheat with them"* (Matthew 13:29). If I hate a man on God's behalf, I may be hating a man Christ died to save.
 
 Somebody will say that Jesus proves too much. He tells us to love our enemies so that we'll be like our Father, who *"maketh his sun to rise on the evil and on the good"* (Matthew 5:45). Doesn't that mean God loves everybody? It means that He feeds everybody. I call that bounty (Appendix A3). Jesus tells us to copy what our Father does with the sun and the rain. He doesn't tell us to copy the decree, and we couldn't if we tried.
 

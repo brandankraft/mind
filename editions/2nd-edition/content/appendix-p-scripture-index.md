@@ -455,7 +455,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Jeremiah 13:23 - Ch. 25
 - Jeremiah 13:26 - App. A6
 - Jeremiah 16:2 - App. A7
-- Jeremiah 17:9 - Ch. 17, Ch. 25
+- Jeremiah 17:9 - Ch. 17, Ch. 25, App. A7 (Ed. 2)
 - Jeremiah 23:6 - Ch. 15, App. A1
 - Jeremiah 29:11 - Ch. 6 (Ed. 2)
 - Jeremiah 31:3 - App. A7
