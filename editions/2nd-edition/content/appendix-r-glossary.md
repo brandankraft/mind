@@ -749,6 +749,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **New heavens and new earth.** The renewed creation of the final state (Revelation 21:1). The framework reads it not as the annihilation of this world and the manufacture of a replacement, but as the re-rendering of the same creation at full resolution -- the curse lifted, the constraints removed, the rendering engine upgraded while the Author's thought continues unbroken. Bodies, earth, feast, and reunion, not disembodied bliss. See Re-rendering, Higher resolution rendering, Eschatological feast, Marriage supper of the Lamb, and Chapters 28 and 29.
 
+<!-- ED2:START -->
+
+**New Perspective on Paul.** The reading of Paul taught since about 1977 by E. P. Sanders, James Dunn, N. T. Wright and others: that *works of the law* means mainly the marks that set Jews apart, and that justification is God's announcement of who belongs to Abraham's family. The framework grants that Galatians 2 is about a divided table, and it rejects the denial that Christ's righteousness is imputed to His people. See Imputation, Active obedience, Chapter 15, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Nicaea, Council of / Nicene Creed.** The first ecumenical council (325) and the creed associated with it and its Constantinopolitan revision (381), which confessed the full deity of the Son against Arius. The framework upholds what Nicaea defended -- one God, three persons, the Son fully and eternally divine -- while declining the eternal-generation language at the technical level as a Plotinian structure the Cappadocians borrowed. *This costs me Nicene language at the technical level. It does not cost me the Trinity.* See Arius / Arianism, Eternal generation, Cappadocian fathers, and Appendix A1.
 
 **Noahic covenant.** God's promise to preserve the stage on which redemption unfolds (Genesis 9). The rainbow is a sign of continuity, not of salvation: God will not flood the world again because the story is not finished and the rendering must continue. It sustains the rendering rather than rendering saving grace directly, but it belongs to the gracious family, not to the Sinai curse. See Covenant of grace, Rendering, and Chapter 8.

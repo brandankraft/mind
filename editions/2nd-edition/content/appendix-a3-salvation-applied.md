@@ -295,6 +295,34 @@ I understand why people want it to be true. Most of us have buried somebody, or 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the New Perspective on Paul" section, added in the Second Edition, December 2026 -->
+
+## On the New Perspective on Paul
+
+*This section is new in the upcoming Second Edition.*
+
+For about fifty years now, a number of scholars have said that the Reformers misread Paul. E. P. Sanders began it in 1977, when he argued that the Jews of Paul's day weren't trying to earn their salvation. James Dunn made the name stick a few years later, and N. T. Wright became the best-known teacher of it. They don't agree with each other on everything, so I'll deal mostly with Wright, and I'll let him speak for himself. I argued against this teaching on my old forum in 2003 and 2004, and I was hard on the men. I'm easier on them now, and I still think that the teaching is dangerous.
+
+It goes like this. When Paul says that nobody is justified by the works of the law, he isn't talking mainly about earning salvation. He means the things that set a Jew apart from his neighbors, like circumcision, the food laws and the Sabbath. Justification is God's announcement that a person belongs to the one family He promised to Abraham. It's announced now, over faith, and it will be announced again on the last day.
+
+They've seen some things that are really there. Galatians 2 is about a table. Peter stopped eating with the Gentiles, and Paul treated it as a gospel matter (Appendix A8). My own camp has built plenty of fences like that (Chapter 30). And not every Jew was trying to earn his way. A man at Qumran wrote, *"Surely justification is of God"* (Appendix F). Wright even says that justification isn't "how someone becomes a Christian," and I can agree with him, though not for his reason. God justified His people before the world began (Chapter 15).
+
+But Paul won't stay inside their definition. He says that by the deeds of the law no flesh will be justified, and he gives the reason: *"for by the law is the knowledge of sin"* (Romans 3:20). That reaches a good deal further than the food laws. Then he brings in David as the man *"unto whom God imputeth righteousness without works"* (4:6). David was circumcised. He kept the Sabbath. He had every badge a Jew could have, and what he needed forgiven was adultery and murder. Paul tells Titus that God saved us, *"not by works of righteousness which we have done"* (Titus 3:5), and that covers everything.
+
+Here is where I part with Wright completely. He says that when a judge finds in a man's favor, the man hasn't been "granted or imputed a 'righteousness' which belongs to someone else."[^a3-wright-jets] He says, "Paul does not say that he sees us clothed with the earned merits of Christ."[^a3-wright-edinburgh] I say that's the only thing I have to wear. Paul wanted to be found in Christ, *"not having mine own righteousness"* (Philippians 3:9). He said that *"by the obedience of one shall many be made righteous"* (Romans 5:19). Isaiah sang about it: *"he hath covered me with the robe of righteousness"* (Isaiah 61:10). A pardon by itself leaves me with an empty ledger. I need the righteousness of Somebody else.
+
+Then there is the last day. Wright said in 2003 that the final verdict will be given "on the basis of the entire life a person has led in the power of the Spirit." People took him to mean that we're saved by our works in the end, and I said so too. In 2011 he answered that, and it's only fair to repeat it. He never meant a basis apart from "the finished work of Christ," he said, and Paul doesn't teach that we earn it. I take him at his word. But he still says that the evidence offered on that day will be "the tenor and direction of the life that has been lived." I know the tenor and direction of mine. If that is the evidence, then I'm going back to lying awake at night.
+
+Our works will be there. Paul says that we'll all appear before the judgment seat (2 Corinthians 5:10). But look at the sheep in Matthew 25. The King calls them blessed, and He gives them a kingdom prepared for them *"from the foundation of the world"* (25:34), and only after that does He bring up what they did. They can't even remember doing it. *"Lord, when saw we thee an hungred, and fed thee?"* (25:37). Nobody in that line is offering evidence.
+
+Somebody will quote Romans 2:13, *"the doers of the law shall be justified."* Paul wrote it, and a few lines later he tells us how many of them he found: *"There is none righteous, no, not one"* (3:10). There has only ever been one doer of the law. He did it in the place of His people, and I am in Him.
+
+I think Wright is inconsistent, and in his case I'm glad of it. At the end of that same paper he quotes the old hymn, "The vilest offender who truly believes, that moment from Jesus a pardon receives," and he says, "You can bet your life on it." A man who talks like that is resting in Christ, and I'll call him brother (Chapter 30). But his teaching is dangerous. He tells a sinner to bet his life on the pardon, and then he tells him that the direction of his life will be the evidence. Sooner or later that sinner is going to look down at his own feet to see which way he's going. Peter did that on the water. He'd be safer looking at the robe.
+
+**For further study:** Gen. 15:6; Ps. 32:1-2; Isa. 61:10; Jer. 23:6; Zech. 3:1-5; Matt. 14:28-31; Matt. 22:11-12; Matt. 25:31-46; Luke 18:9-14; John 5:24; Acts 15:1-11; Rom. 2:1-16; Rom. 3:9-28; Rom. 4:1-8; Rom. 5:15-19; Rom. 8:30-34; Rom. 9:30-33; Rom. 10:1-4; 1 Cor. 1:30; 2 Cor. 5:10; 2 Cor. 5:21; Gal. 2:11-21; Gal. 3:10-14; Eph. 2:8-16; Phil. 3:3-9; Titus 3:4-7.
+
+<!-- ED2:END -->
+
 ## On Permission and the Dog in the Street
 
 Chapter 5 addresses the language of "permission" in the decrees. This section extends the argument with a simple illustration that makes the absurdity of permission language impossible to dismiss.
@@ -334,3 +362,7 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-richardson]: Samuel Richardson, *A Discourse of the Torments of Hell* (London, 1658). The 1660 printing names "S. Richardson." Quoted from the reprint in *The Doctrine of Eternal Hell Torments Overthrown* (Boston, 1833), 90; on sin not being infinite, see 83. The book is old enough, and the name common enough, that its authorship has been questioned. *New in the upcoming Second Edition.*
 
 [^a3-barth]: Karl Barth, *Church Dogmatics* II/2, ed. G. W. Bromiley and T. F. Torrance (Edinburgh: T&T Clark): the only truly rejected man, 319; that all must or cannot be saved, 417-418; the closed number, 422. Quoted through Roger E. Olson, "Was Karl Barth a Universalist? A New Look at an Old Question," and Mark Koonz, "The Old Question of Barth's Universalism." *New in the upcoming Second Edition.*
+
+[^a3-wright-jets]: N. T. Wright, "Justification: Yesterday, Today, and Forever," *Journal of the Evangelical Theological Society* 54.1 (March 2011): 49-63. The hymn and the other 2011 quotations are from the same paper. *New in the upcoming Second Edition.*
+
+[^a3-wright-edinburgh]: N. T. Wright, "New Perspectives on Paul," Tenth Edinburgh Dogmatics Conference, August 2003, ntwrightpage.com. The other 2003 quotations are from the same lecture. *New in the upcoming Second Edition.*

@@ -400,6 +400,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 55:11 - Ch. 25
 - Isaiah 56:5 - App. A11 (Ed. 2)
 - Isaiah 57:15 - Ch. 6 (Ed. 2)
+- Isaiah 61:10 - App. A3 (Ed. 2)
 - Isaiah 64:6 - Ch. 21, App. A3
 - Isaiah 66:13 - App. A1 (Ed. 2)
 - Isaiah 66:24 - Ch. 28, App. A6
@@ -830,11 +831,13 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 2:1 - Ch. 14
 - Romans 2:4 - Ch. 30
 - Romans 2:5-9 - Ch. 28
+- Romans 2:13 - App. A3 (Ed. 2)
 - Romans 2:15 - App. A4
 - Romans 2:28-29 - Ch. 22
 - Romans 3:8 - App. A8 (Ed. 2)
 - Romans 3:10 - Ch. 7
 - Romans 3:10-12 - Ch. 25
+- Romans 3:20 - App. A3 (Ed. 2)
 - Romans 3:23 - Ch. 14
 - Romans 3:25 - App. A1
 - Romans 3:26 - App. A1 (Ed. 2)
@@ -850,7 +853,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 5:14 - Ch. 11
 - Romans 5:17-19 - Ch. 11
 - Romans 5:18 - Ch. 11, App. A3 (Ed. 2)
-- Romans 5:19 - Ch. 15, App. A1, App. N (Ed. 2)
+- Romans 5:19 - Ch. 15, App. A1, App. A3 (Ed. 2), App. N (Ed. 2)
 - Romans 5:20 - Ch. 11, Ch. 20, App. A1
 - Romans 6:7 - Ch. 20
 - Romans 6:14 - Ch. 20, App. A11
@@ -1042,6 +1045,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 4:6 - Ch. 25
 - 2 Corinthians 4:16 - App. A11
 - 2 Corinthians 5:8 - App. A11, App. A3, App. A6
+- 2 Corinthians 5:10 - App. A3 (Ed. 2)
 - 2 Corinthians 5:14 - Ch. 20, App. A6, App. M
 - 2 Corinthians 5:18-19 - App. A1
 - 2 Corinthians 5:20 - Ch. 19
@@ -1140,6 +1144,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:10-11 - Ch. 28
 - Philippians 2:12 - Ch. 18
 - Philippians 2:13 - Ch. 2, Ch. 16, Ch. 18, Ch. 21, Ch. 25, App. E, Epilogue
+- Philippians 3:9 - App. A3 (Ed. 2)
 - Philippians 3:19 - App. A7
 - Philippians 3:20 - App. A8 (Ed. 2)
 - Philippians 3:20-21 - Ch. 27, Ch. 29
@@ -1243,6 +1248,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Titus 2:11 - App. A3 (Ed. 2)
 - Titus 2:13 - Ch. 27
 - Titus 3:4-7 - Ch. 25
+- Titus 3:5 - App. A3 (Ed. 2)
 - Titus 3:12 - App. A5 (Ed. 2)
 
 **Philemon**

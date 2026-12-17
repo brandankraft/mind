@@ -386,6 +386,11 @@
    {
     "phrase": "the active-passive obedience of Christ, the ordo salutis",
     "section": "Appendix A10"
+   },
+   {
+    "phrase": "There has only ever been one doer of the law",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -5604,6 +5609,11 @@
    {
     "phrase": "I can sit down with him on Sunday morning",
     "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "A man who talks like that is resting in Christ",
+    "section": "Appendix A3",
     "edition": 2
    }
   ],
@@ -12933,6 +12943,11 @@
    {
     "phrase": "David's language about his own sin is the",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "He had every badge a Jew could have",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "justified by faith before Christ",
@@ -18067,6 +18082,11 @@
    {
     "phrase": "Judgment is the public declaration of it",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "Nobody in that line is offering evidence",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "public declaration of justification",
@@ -26283,6 +26303,11 @@
    {
     "phrase": "Christ's righteousness is not imputed to everyone",
     "section": "Chapter 11"
+   },
+   {
+    "phrase": "I say that's the only thing I have to wear",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "imputed, not infused",
@@ -27953,6 +27978,11 @@
    {
     "phrase": "the less clear does not override the more clear",
     "section": "Chapter 26"
+   },
+   {
+    "phrase": "People took him to mean that we're saved by our works in the end",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "error of reversing the order (by works)",
@@ -45710,6 +45740,11 @@
     "phrase": "Somebody else did the just acts",
     "section": "Appendix N",
     "edition": 2
+   },
+   {
+    "phrase": "I need the righteousness of Somebody else",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "imputed, not infused",
@@ -61646,6 +61681,104 @@
   "see_also": [
    "Kant, Immanuel",
    "Lying"
+  ]
+ },
+ {
+  "term": "New Perspective on Paul",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "a number of scholars have said that the Reformers misread Paul",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "But Paul won't stay inside their definition",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "Then there is the last day",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "I think Wright is inconsistent",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Imputation",
+   "Justification",
+   "Righteousness of Christ"
+  ]
+ },
+ {
+  "term": "Wright, N. T.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "N. T. Wright became the best-known teacher of it",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "Here is where I part with Wright completely",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "New Perspective on Paul"
+  ]
+ },
+ {
+  "term": "Sanders, E. P.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "E. P. Sanders began it in 1977",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "New Perspective on Paul"
+  ]
+ },
+ {
+  "term": "Dunn, James",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "James Dunn made the name stick",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "New Perspective on Paul"
+  ]
+ },
+ {
+  "term": "Works of the law",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He means the things that set a Jew apart from his neighbors",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "That reaches a good deal further than the food laws",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "New Perspective on Paul",
+   "Works-righteousness"
   ]
  }
 ]

@@ -424,6 +424,10 @@ Scofield, C. I., ed. *The Scofield Reference Bible.* New York: Oxford University
 
 Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
 
+Wright, N. T. "Justification: Yesterday, Today, and Forever." *Journal of the Evangelical Theological Society* 54, no. 1 (March 2011): 49-63. Clears up what he meant by a final justification "on the basis of" works. Answered in Appendix A3, On the New Perspective on Paul. *New in the upcoming Second Edition.*
+
+Wright, N. T. "New Perspectives on Paul." Lecture at the Tenth Edinburgh Dogmatics Conference, August 2003. https://ntwrightpage.com/2016/07/12/new-perspectives-on-paul/. Answered in Appendix A3, On the New Perspective on Paul. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 ## Image Credits
