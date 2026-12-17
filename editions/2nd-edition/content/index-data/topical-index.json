@@ -5837,6 +5837,11 @@
     "phrase": "Calvin heard this same charge",
     "section": "Chapter 5",
     "edition": 2
+   },
+   {
+    "phrase": "Calvin read the creed this way too",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -10817,6 +10822,11 @@
    {
     "phrase": "It is opposed to the elevation of confessions to the status of substrate",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "So if your church says the creed, go ahead and say it",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "function like the magisterium",
@@ -11063,6 +11073,11 @@
    {
     "phrase": "The twenty-fourth looks back after the cry was answered",
     "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "The favor was gone, but God wasn't",
+    "section": "Appendix A3",
     "edition": 2
    }
   ],
@@ -15714,6 +15729,11 @@
    {
     "phrase": "the same divine presence is experienced differently by the saints and the damned",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "The churches of the East teach that He went down to the dead and emptied the place",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "river of fire; same reality, different response",
@@ -18759,6 +18779,11 @@
    {
     "phrase": "The fixedness of it was more real than anything he had ever preached from any pulpit",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "That gulf can't be miles, because they were close enough to talk",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "irreversibility of judgment",
@@ -20916,6 +20941,11 @@
    {
     "phrase": "It first came down at Calvary, on the Son, in the place of the elect",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "Christ descended into hell without ever leaving the hill",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "came down on the Son at Calvary",
@@ -22911,6 +22941,11 @@
    {
     "phrase": "the torment happens in the presence of the Lamb",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "He had all of the presence and none of the smile",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "not separation from God but His full presence as torment",
@@ -23023,6 +23058,11 @@
    {
     "phrase": "the suffering of innocents, the damnation of the wicked",
     "section": "Chapter 1"
+   },
+   {
+    "phrase": "Hell isn't a cellar under the world",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "same reality through different firmware (re-rendering, not relocation)",
@@ -35375,6 +35415,11 @@
     "phrase": "At the flood He started over with Noah and his three sons",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "The first is that He preached through Noah",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -46560,6 +46605,11 @@
    {
     "phrase": "the rich man was conscious after death. He saw. He spoke. He felt torment.",
     "section": "Appendix A3"
+   },
+   {
+    "phrase": "he can see Abraham, and he can talk to him",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "conscious after death",
@@ -62034,6 +62084,106 @@
   ],
   "see_also": [
    "Melchizedek"
+  ]
+ },
+ {
+  "term": "Descent into hell",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Sooner or later a child in the pew asks what He was doing down there",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "And He was finished with it before He died",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "He didn't go anywhere after that to suffer",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Heaven and hell",
+   "Cry of dereliction",
+   "Spirits in prison (1 Peter 3:19)"
+  ]
+ },
+ {
+  "term": "Spirits in prison (1 Peter 3:19)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That leaves the hardest verse",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "I know of two good ways to read it",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "Nobody was offered a second chance",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Descent into hell",
+   "Noah"
+  ]
+ },
+ {
+  "term": "Apostles' Creed",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A lot of churches say it every Sunday",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "The line came late",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Descent into hell",
+   "Creeds and confessions"
+  ]
+ },
+ {
+  "term": "Face of God (favor)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "in the Bible God's face is His favor",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Cry of dereliction"
+  ]
+ },
+ {
+  "term": "Augustine of Hippo",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Augustine had the same trouble",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "sub": "on the spirits in prison",
+  "see_also": [
+   "Spirits in prison (1 Peter 3:19)"
   ]
  }
 ]

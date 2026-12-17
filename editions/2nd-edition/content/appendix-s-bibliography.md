@@ -108,6 +108,8 @@ Aquinas, Thomas. *Summa Theologiae,* Prima Pars, Questions 63-64. Thirteenth cen
 
 Athanasius. *Four Discourses Against the Arians.* Fourth century. In *Nicene and Post-Nicene Fathers*, series 2, vol. 4, edited by Philip Schaff and Henry Wace. Discourse III.43, on Mark 13:32, is quoted in Appendix A1, On the Day He Did Not Know. *New in the upcoming Second Edition.*
 
+Augustine. Letter 164, to Evodius. Early fifth century. https://www.newadvent.org/fathers/1102164.htm. On 1 Peter 3:19, which he leaves open. Quoted in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Athenagoras of Athens. *On the Resurrection of the Dead.* Second century. An early marriage of the Platonic immortality of the soul to the Christian doctrine of bodily resurrection; engaged in Chapter 28's objections as a candidate for the "first dogmatizing" of eternal conscious torment.
@@ -149,6 +151,8 @@ Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveri
 <!-- ED2:START -->
 
 Calvin, John. *Institutes of the Christian Religion.* I.16.8, answering the charge that providence is the Stoics' fate. Cited in Chapter 5. *New in the upcoming Second Edition.*
+
+Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. II.16.10, on the creed's descent into hell. Quoted in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
 
 Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. *New in the upcoming Second Edition.*
 
@@ -233,6 +237,12 @@ Luther, Martin. Preface to *The German Mass and Order of Divine Service.* Januar
 Mahan, Henry T. *Bible Class Commentary.* Multi-volume New Testament series. Darlington, England: Evangelical Press. Sovereign-grace preacher quoted in Chapters 6 and 30.
 
 Poythress, Vern S. *In the Beginning Was the Word: Language -- A God-Centered Approach.* Wheaton: Crossway, 2009. The closest contemporary Reformed thinker to operational idealism, though Poythress never commits to the idealist position. See Appendix J.
+
+<!-- ED2:START -->
+
+Rufinus of Aquileia. *Commentary on the Apostles' Creed.* Circa 400. https://www.newadvent.org/fathers/2711.htm. Section 18 says that the descent into hell was not in the creed of Rome or the creeds of the East. Cited in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Spurgeon, Charles H. Sermons and occasional writings, including his 1874 public defense of smoking in *The Daily Telegraph* (London). Spurgeon's posture toward Christian liberty and toward the doctrines of grace is engaged in Chapters 27, 28, and 30 and in Appendix A7.
 

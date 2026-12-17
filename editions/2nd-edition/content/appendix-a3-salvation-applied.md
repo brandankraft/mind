@@ -137,6 +137,42 @@ For the reprobate, the intermediate state is conscious torment. The rich man's e
 
 **For further study:** Gen. 25:8; 1 Sam. 28:15-19; Eccl. 12:7; Luke 16:19-31; Luke 23:43; John 14:2-3; Acts 7:59; 2 Cor. 5:1-10; Phil. 1:21-24; Heb. 12:23; Rev. 6:9-11; Rev. 14:13.
 
+<!-- ED2:START "On He Descended into Hell" section, added in the Second Edition, December 2026 -->
+
+## On "He Descended into Hell"
+
+*This section is new in the upcoming Second Edition.*
+
+A lot of churches say it every Sunday. The Apostles' Creed says that Christ was "crucified, dead, and buried," and that "he descended into hell." Sooner or later a child in the pew asks what He was doing down there.
+
+The line came late. Around the year 400 a man named Rufinus wrote a commentary on the creed, and he said that this clause wasn't in the creed of the Roman church or in the creeds of the East. He thought it was already "implied" by the words "He was buried."[^a3-rufinus] So a man can leave it out and still be a Christian.
+
+I believe that Christ went through hell, but I have to say what I mean by that. Hell isn't a cellar under the world. Heaven and hell are the same reality (Chapter 28), and the fire is the presence of God, met by somebody who has nothing to cover him. That came upon Christ at the cross. For three hours of darkness He stood in front of His Father with our sins reckoned to Him and no covering at all (Chapter 6), and He cried, *"My God, my God, why hast thou forsaken me?"* (Matthew 27:46).
+
+The forsaking was real. The Father turned His face (Appendix A1), and in the Bible God's face is His favor: *"The LORD make his face shine upon thee, and be gracious unto thee"* (Numbers 6:25). The favor was gone, but God wasn't. Jesus had said the night before, *"I am not alone, because the Father is with me"* (John 16:32). He had all of the presence and none of the smile, and that was the fire. Christ descended into hell without ever leaving the hill.
+
+And He was finished with it before He died. Calvin read the creed this way too. He said that it first tells us what men could see, and then "adds the invisible and incomprehensible judgment which he endured before God."[^a3-calvin-creed] When it was over, He said, *"It is finished"* (John 19:30).
+
+He didn't go anywhere after that to suffer. He told the thief, *"To day shalt thou be with me in paradise"* (Luke 23:43), and He told His Father, *"into thy hands I commend my spirit"* (23:46). Some preachers on television have taught that Satan tortured Him in hell while His body lay in the tomb. If that were true, then the cross didn't finish anything, and it was the devil who got paid. Peter does quote the psalm, *"thou wilt not leave my soul in hell"* (Acts 2:27), and he tells us in the same breath that it was about the resurrection (2:31). Christ was really dead, and He didn't stay that way.
+
+The churches of the East teach that He went down to the dead and emptied the place. They paint it, and it's a beautiful picture. Christ is standing on the broken gates, and He is pulling Adam up by the wrist. He does have *"the keys of hell and of death"* (Revelation 1:18). I also owe those churches something, because they were teaching that heaven and hell are one presence long before I saw it (Chapter 28). But if that's so, then there was no cellar to empty, and I don't believe that Abraham was waiting in the dark. God had justified him before the world began (Chapter 15). Look at the rich man. He lifts up his eyes in torment, and he can see Abraham, and he can talk to him (Luke 16:23-24). One of them is comforted and the other one is in the fire.
+
+That leaves the hardest verse. Peter says that Christ was *"quickened by the Spirit: by which also he went and preached unto the spirits in prison; which sometime were disobedient, when once the longsuffering of God waited in the days of Noah"* (1 Peter 3:18-20). I know of two good ways to read it, and I'm not sure which one is right.
+
+The first is that He preached through Noah. Christ went by His Spirit while the ark was being built, and He preached to men who were alive then and are in prison now. Peter calls Noah *"a preacher of righteousness"* (2 Peter 2:5), and he says that *"the Spirit of Christ"* was in the prophets (1 Peter 1:11). The trouble with it is the word *went*. Three verses later Peter uses the same Greek word for Christ going into heaven, and there it means that He went.
+
+The second is that after He was raised, He announced to the lost of Noah's day that He had won and that their doom was sealed. The word for *preached* can mean the kind of announcement that a herald makes for a king. He wouldn't have needed to climb down into a dungeon to do it, because the lost are already in front of Him. The trouble with this one is that Peter only mentions the people of Noah's day. It's hard to see why He would speak to them and pass by everybody else.
+
+Augustine had the same trouble. A friend wrote to ask him about this verse, and he went through the difficulties and said that they "prevent me from pronouncing any definite opinion on the subject."[^a3-evodius] If he could leave it open, then I can.
+
+I am sure of what it doesn't mean. Nobody was offered a second chance. If it was Noah's preaching, they had already refused it. If it was the risen Christ, then what they heard was a verdict. Abraham told the rich man, *"between us and you there is a great gulf fixed"* (Luke 16:26). That gulf can't be miles, because they were close enough to talk. It lies between two kinds of men (Chapter 12), and no sermon has ever carried anybody across it.
+
+So if your church says the creed, go ahead and say it. Christ stood in that fire with nothing to cover Him, so that His people could stand in the same presence, covered, and call it heaven.
+
+**For further study:** Num. 6:24-26; Ps. 16:8-11; Ps. 22:1-24; Ps. 139:7-8; Matt. 12:40; Matt. 27:45-50; Luke 16:19-31; Luke 23:42-46; John 10:17; John 16:32; John 19:28-30; Acts 2:24-32; Rom. 10:6-9; Eph. 4:8-10; Col. 2:13-15; Heb. 2:14-15; Heb. 10:12-14; Heb. 12:2; 1 Pet. 1:10-12; 1 Pet. 3:12-22; 1 Pet. 4:6; 2 Pet. 2:4-9; Rev. 1:17-18; Rev. 6:16; Rev. 14:10.
+
+<!-- ED2:END -->
+
 ## On Degrees of Reward in Heaven
 
 Many theologians teach that believers will receive different levels of reward in heaven based on their faithfulness, their obedience, or their service in this life. They cite the parables of the talents (Matthew 25:14-30), Paul's "gold, silver, precious stones" passage (1 Corinthians 3:12-15), and Christ's "great is your reward in heaven" (Matthew 5:12) as evidence of a tiered system of eternal compensation.
@@ -394,3 +430,9 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-wright-edinburgh]: N. T. Wright, "New Perspectives on Paul," Tenth Edinburgh Dogmatics Conference, August 2003, ntwrightpage.com. The other 2003 quotations are from the same lecture. *New in the upcoming Second Edition.*
 
 [^a3-fv]: *A Joint Federal Vision Profession* (2007), signed by John Barach, Randy Booth, Tim Gallant, Mark Horne, James Jordan, Peter Leithart, Rich Lusk, Jeff Meyers, Ralph Smith, Steve Wilkins and Douglas Wilson. Copy at archive.org. *New in the upcoming Second Edition.*
+
+[^a3-rufinus]: Rufinus, *Commentary on the Apostles' Creed*, 18. *New in the upcoming Second Edition.*
+
+[^a3-calvin-creed]: John Calvin, *Institutes of the Christian Religion*, II.16.10, trans. Henry Beveridge. *New in the upcoming Second Edition.*
+
+[^a3-evodius]: Augustine, Letter 164, to Evodius. *New in the upcoming Second Edition.*

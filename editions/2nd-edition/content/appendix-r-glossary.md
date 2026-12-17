@@ -281,6 +281,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Demonology.** The doctrine of evil spirits. The framework holds the demonic real but never independent: demons are not God's enemies but His instruments, malware quarantined and used, never a rival kingdom God must defeat in a fair fight. Satan is a tool in the hand of God, not a party with rights. See Angelology, Seed of the serpent / Seed of the woman, Quarantined, Ransom theory of atonement, and Appendix A2.
 
+<!-- ED2:START -->
+
+**Descent into hell.** The line in the Apostles' Creed, *"he descended into hell."* Hell is not a place below. It is the presence of God met without a covering, and Christ met it on the cross, in the three hours of darkness, before He died. He was in paradise that same day. The book leaves open what Peter means by *"the spirits in prison"* (1 Peter 3:19), and denies that anyone was offered a second chance. See Glass, the, Soul sleep, Chapters 6 and 28, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Determinate counsel.** The phrase of Acts 2:23: *"Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain."* Determined. Planned. Authored. The wicked hands at the cross were part of the decree, not an interruption of it. The framework reads the determinate counsel as authorship from the end to the beginning, not permission of what God merely foresaw. See Decree, Supralapsarianism, and Chapter 5.
 
 **Determinism.** The view that every event is fixed by prior causes. The framework affirms that every atom, event, sin, and grace is settled by God, and denies that this is mechanical determinism. Determinism imagines a machine or a clock running on its own; authorship is a Mind continuously and intentionally thinking the story. Lawful physics rests on His immutability, not on a mechanism, and not on human autonomy. The novelist writes the murderer without committing the murder; God authors every frame, including evil, for His purposes, without being evil. See Sovereignty, Authorship, Compatibilism, Secondary causes, and Chapters 4 and 5 and Appendix J.
