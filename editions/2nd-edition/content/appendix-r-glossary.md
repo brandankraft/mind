@@ -703,6 +703,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Mediator.** The one Person who stands between God and man and joins them, because He is both. *"For there is one God, and one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5). The framework needs no go-between in the sense of a third party negotiating across a gap, because the Author did not send a delegate -- He stepped into the rendering Himself. The Mediator is the Author as character, the single point where the infinite Mind and the finite creature meet in one Person. See Christology, Incarnation, Hypostatic union, Solus Christus, and Chapter 6.
 
+<!-- ED2:START -->
+
+**Melchizedek.** The king of Salem and priest of the most high God who met Abraham with bread and wine (Genesis 14:18-20). The framework takes him as a real man and a picture of Christ. Genesis gives him no parents, no birth and no death, and Hebrews 7 reads that silence as the Author's design: a priest *"made like unto the Son of God."* His priesthood is older than the law, and so the change of priesthood means a change of the law. See Theophany, Chapters 6 and 20, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Memorialism.** Zwingli's view that communion elements are mere reminders. Rejected: the bread renders Christ without becoming Him or being empty of Him. See Chapter 10.
 
 **Metacognition.** Thinking about thinking. The capacity of the application layer to examine its own processes. Universal to all humans. Not the image of God. See Chapter 17.

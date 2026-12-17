@@ -309,6 +309,14 @@ Tithing was part of the Sinai covenant, the law of works (Chapter 8). Christ is 
 
 As he purposeth in his heart. Not ten percent. Not a mandated formula. Purposeful, cheerful, voluntary giving, directed by the Spirit, not by a percentage. The church that demands a tithe has reimposed the law that Christ fulfilled. Give freely. Give generously. Give as the Spirit leads. But give because you want to, not because someone told you God requires exactly ten percent.
 
+<!-- ED2:START "older than the law" paragraph in "On Tithing," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Somebody will say that tithing is older than the law, because Abraham gave a tenth to Melchizedek (Genesis 14:20). He did it once, out of the spoils of a war, and nobody commanded it. Appendix A9 says more about that, and about who Melchizedek was.
+
+<!-- ED2:END -->
+
 **For further study:** Gen. 14:20; Gen. 28:22; Lev. 27:30; Num. 18:21; Deut. 14:22-29; Mal. 3:8-10; Matt. 23:23; Luke 6:38; Luke 21:1-4; Acts 2:44-45; Acts 4:32-35; Rom. 12:8; 1 Cor. 16:2; 2 Cor. 8:1-5; 2 Cor. 9:6-8.
 
 ## On UFOs and Aliens from Another Planet

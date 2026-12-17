@@ -166,6 +166,11 @@
     "phrase": "Abraham took Hagar because the son God had promised hadn't come yet",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "Abraham gave a tenth of the spoils",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -11709,6 +11714,11 @@
    {
     "phrase": "*\"All that is now and ever shall be originates with the God of knowledge\"* (1QS 3.15-17",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "The people who hid the Dead Sea Scrolls were waiting for him to come back",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -39741,6 +39751,11 @@
    {
     "phrase": "As Priest, Christ renders the atonement in blood.",
     "section": "Chapter 6"
+   },
+   {
+    "phrase": "But my Priest doesn't hold His office by a family record",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -54841,6 +54856,16 @@
    {
     "phrase": "Wealth and poverty. Tithing. UFOs and aliens",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "He also comes up whenever a church wants ten percent",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "Somebody will say that tithing is older than the law",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "sub": "not binding on believers",
@@ -55095,6 +55120,11 @@
    {
     "phrase": "Theophanies as Author-insertions",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "visiting Abraham before Bethlehem",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "the Author rendered into the scene",
@@ -55183,6 +55213,11 @@
    {
     "phrase": "Some pictures are done away with",
     "section": "Appendix A6",
+    "edition": 2
+   },
+   {
+    "phrase": "An author can say something with a blank",
+    "section": "Appendix A9",
     "edition": 2
    }
   ],
@@ -61940,6 +61975,65 @@
   "see_also": [
    "Indwelling of the Spirit",
    "Omnipresence, divine"
+  ]
+ },
+ {
+  "term": "Melchizedek",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He walks into Genesis with no introduction",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "I believe that he was a man with a city to run",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "He was a king and a priest at the same time",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "because Abraham gave a tenth to Melchizedek",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Priestly office of Christ",
+   "Types and shadows",
+   "Tithing"
+  ]
+ },
+ {
+  "term": "Uzziah, king",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "King Uzziah tried it",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Melchizedek"
+  ]
+ },
+ {
+  "term": "Without Descent (song)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I have a song about him called",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Melchizedek"
   ]
  }
 ]

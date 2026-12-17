@@ -16,6 +16,12 @@ The following works were referenced, cited, or influential in the development of
 
 ## Dead Sea Scrolls Translations
 
+<!-- ED2:START -->
+
+Notley, R. Steven. "11Q13 (Melch)." Translation and notes, Nyack College, New York. Column 2 of the Melchizedek scroll is quoted in Appendix A9, On Melchizedek. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Vermes, Geza. *The Complete Dead Sea Scrolls in English.* London: Penguin Books, 1997.
 
 Wise, Michael, Martin Abegg Jr., and Edward Cook. *The Dead Sea Scrolls: A New Translation.* New York: HarperSanFrancisco, 1996.

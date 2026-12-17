@@ -63,6 +63,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 11:6-7 - App. A1
 - Genesis 12:3 - App. A8 (Ed. 2)
 - Genesis 12:11-19 - App. A8 (Ed. 2)
+- Genesis 14:18 - App. A9 (Ed. 2)
+- Genesis 14:20 - App. A8 (Ed. 2)
 - Genesis 14:22 - App. A1
 - Genesis 16:1-6 - App. A7 (Ed. 2)
 - Genesis 16:10 - Ch. 6, App. A2
@@ -236,7 +238,12 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **2 Chronicles**
 
 - 2 Chronicles 25:4 - Ch. 11
+- 2 Chronicles 26:16-21 - App. A9 (Ed. 2)
 - 2 Chronicles 28:3 - App. A6
+
+**Ezra**
+
+- Ezra 2:62 - App. A9 (Ed. 2)
 
 **Nehemiah**
 
@@ -306,6 +313,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 104:15 - Ch. 10, App. A7
 - Psalm 104:24 - App. A1 (Ed. 2)
 - Psalm 110:3 - Ch. 25
+- Psalm 110:4 - App. A9 (Ed. 2)
 - Psalm 111:9 - App. A5
 - Psalm 115:3 - Ch. 6 (Ed. 2), App. A3
 - Psalm 119:68 - App. A9 (Ed. 2)
@@ -628,6 +636,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 2:38 - App. A7 (Ed. 2)
 - Luke 2:46 - App. A5 (Ed. 2)
 - Luke 2:52 - App. A1 (Ed. 2)
+- Luke 4:21 - App. A9 (Ed. 2)
 - Luke 6:29 - App. A8 (Ed. 2)
 - Luke 9:55 - App. A10 (Ed. 2)
 - Luke 10:18 - Ch. 13, App. A2
@@ -1277,6 +1286,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 6:4-6 - App. A3
 - Hebrews 6:13 - Ch. 6 (Ed. 2)
 - Hebrews 6:18 - Ch. 9
+- Hebrews 7:3 - App. A9 (Ed. 2)
+- Hebrews 7:21 - App. A9 (Ed. 2)
 - Hebrews 7:25 - Ch. 25
 - Hebrews 8:10 - Ch. 20
 - Hebrews 9:12 - Ch. 2, Ch. 6, Ch. 15, Ch. 25

@@ -133,6 +133,32 @@ This is the Author's prerogative. He can render any part of His thought at any r
 
 **For further study:** Num. 22:21-35; Num. 31:16; Deut. 23:4-5; Josh. 13:22; Neh. 13:2; 2 Pet. 2:15-16; Jude 11; Rev. 2:14.
 
+<!-- ED2:START "On Melchizedek" section, added in the Second Edition, December 2026 -->
+
+## On Melchizedek
+
+*This section is new in the upcoming Second Edition.*
+
+He walks into Genesis with no introduction, and three verses later he's gone. Abraham was on his way home from a battle, and *"Melchizedek king of Salem brought forth bread and wine: and he was the priest of the most high God"* (Genesis 14:18). He blessed Abraham, Abraham gave him a tenth of everything, and Moses never mentions him again. David does, once (Psalm 110:4). Then Hebrews spends most of a chapter on him.
+
+I have a song about him called "Without Descent." A records clerk is handed a cold case, and there's almost nothing in the folder. Hebrews says that Melchizedek was *"without father, without mother, without descent, having neither beginning of days, nor end of life"* (Hebrews 7:3). In Israel that would have finished him. When some of the priests came home from Babylon and couldn't find their family records, they were *"put from the priesthood"* (Ezra 2:62).
+
+So who was he? Some good men say that he was Christ Himself, visiting Abraham before Bethlehem. I believe in those visits (Chapter 6), but I don't think this was one of them. Hebrews says that he was *"made like unto the Son of God"* (7:3), and nobody is made like himself. It calls Christ *"another priest,"* who comes *"after the similitude of Melchisedec"* (7:15). I believe that he was a man with a city to run. He had a father and a mother, and he was born, and he died. Genesis leaves all of that out, and it was left out on purpose. An author can say something with a blank. As the song puts it, "The Holy Ghost left the boxes blank so a picture could form." When Hebrews says it is *"witnessed that he liveth"* (7:8), that's the witness. The record never says that he died.
+
+Look at the picture. He was a king and a priest at the same time, and Israel never allowed that. King Uzziah tried it, and he was a leper until the day he died (2 Chronicles 26:16-21). His name means *"King of righteousness, and after that also King of Salem, which is, King of peace"* (7:2), and it has to come in that order. And he met a tired man with bread and wine. About two thousand years later another King took bread and wine in His hands, on the night that He was betrayed (Chapter 10).
+
+Hebrews gets something else out of him. Melchizedek was God's priest before there was a Levi, and before there was a law. By the law of Moses, Jesus couldn't have been a priest at all, because He came from Judah (7:14). So either He isn't my priest, or that law isn't over me. *"For the priesthood being changed, there is made of necessity a change also of the law"* (7:12). That's Chapter 20 in one verse.
+
+He also comes up whenever a church wants ten percent. In 2001 the leaders of my church asked me why I had stopped tithing, and one of them said that tithing is older than the law. I said, *"Ah, you mean Abraham and Melchizedek? How do we know that was a moral commandment and not a one time event?"* I'd still like to know. Abraham gave a tenth of the spoils (7:4) from one war, one time, and nobody told him to. Hebrews doesn't bring it up to get a tenth out of us. It brings it up to show how great the man was who received it.
+
+The people who hid the Dead Sea Scrolls were waiting for him to come back. One of their scrolls, badly torn, says that Melchizedek will come at the end of days and "proclaim to them liberty," and that he will release his people from their iniquities.[^a9-11q13] They were reading Isaiah 61 when they wrote it. They had the work right and the man wrong. One Sabbath in Nazareth, Jesus stood up and read from that same chapter, and He said, *"This day is this scripture fulfilled in your ears"* (Luke 4:21).
+
+My own file isn't empty. It's long, and parts of it are ugly. But my Priest doesn't hold His office by a family record. He holds it by an oath: *"The Lord sware and will not repent, Thou art a priest for ever"* (Hebrews 7:21). He *"ever liveth to make intercession"* (7:25), and He has my file.
+
+**For further study:** Gen. 14:17-24; 2 Chron. 26:16-21; Ezra 2:61-63; Ps. 110:1-7; Isa. 61:1-3; Zech. 6:12-13; Matt. 22:41-46; Luke 4:16-21; John 8:56-58; Heb. 4:14-16; Heb. 5:1-11; Heb. 6:17-20; Heb. 7:1-28; Rev. 1:6.
+
+<!-- ED2:END -->
+
 ## On AI Consciousness
 
 This is the newest question the framework generates, and the one most people will think I shouldn't include. But a systematic theology written in 2026 that doesn't address artificial intelligence is already incomplete.
@@ -258,3 +284,5 @@ Hard questions are hard because the framework is honest. Where the sentence give
 [^a9-johnson]: Bryan Johnson, interviewed by Jessica Hamzelou, "Bryan Johnson Wants to Start a New Religion in Which 'the Body Is God,'" *MIT Technology Review,* May 5, 2025. *New in the upcoming Second Edition.*
 
 [^a9-kurzweil]: Ray Kurzweil, quoted in David Kushner, "How A.I. Could Reincarnate Your Dead Grandparents -- or Wipe Out Your Kids," *Rolling Stone,* September 2023. *New in the upcoming Second Edition.*
+
+[^a9-11q13]: 11Q13 (11QMelchizedek), col. 2, trans. R. Steven Notley. *New in the upcoming Second Edition.*
