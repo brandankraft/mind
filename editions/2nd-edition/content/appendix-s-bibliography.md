@@ -208,7 +208,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, and his comment on John 13:14 is quoted in Appendix A5, On Washing Feet. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 
@@ -227,6 +227,12 @@ Gregory of Nyssa. *On the Making of Man.* Fourth century. Chapters XVI-XVII join
 Grudem, Wayne. *Christian Ethics: An Introduction to Biblical Moral Reasoning.* Wheaton: Crossway, 2018. Grudem's termination-of-the-Mosaic-covenant framework and his Sabbath position; referenced in Appendix I.
 
 Grudem, Wayne. *Systematic Theology: An Introduction to Biblical Doctrine.* Grand Rapids: Zondervan; Leicester: Inter-Varsity Press, 1994. The most widely used contemporary evangelical systematic; charted against the framework in Appendix I and referenced in Chapter 28.
+
+<!-- ED2:START -->
+
+Henry, Matthew. *Commentary on the Whole Bible.* London, 1708-10. https://biblehub.com/commentaries/mhcw/acts/5.htm. On Acts 5:1-11, where he leaves open whether Ananias and Sapphira were saved. Quoted in Appendix A9, On Ananias and Sapphira. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Hodge, Charles. *Systematic Theology.* 3 vols. New York: Charles Scribner, 1871-73. The standard nineteenth-century Princeton systematic. His warning that he could not discern "a hair's breadth" between pantheism and Edwards's idealism (cited via Horton) is answered in Appendix J; his affirmation of common grace is engaged in Chapter 19.
 
@@ -475,6 +481,8 @@ Simpson, A. B. *The Gospel of Healing.* Late nineteenth century. https://online.
 Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
 
 Wesley, John. *Explanatory Notes upon the New Testament.* London, 1755. https://www.biblestudytools.com/commentaries/wesleys-explanatory-notes/acts/acts-10.html. On Acts 10:4, where he calls Cornelius an unbeliever whose prayers God accepted. Answered in Appendix A9, On the Prayers of the Lost. *New in the upcoming Second Edition.*
+
+White, Ellen G. *The Acts of the Apostles.* Mountain View, CA: Pacific Press, 1911. https://m.egwwritings.org/en/book/127.300. Uses the story of Ananias and Sapphira to teach the tithe. Answered in Appendix A9, On Ananias and Sapphira. *New in the upcoming Second Edition.*
 
 Winslett, Benjamin. "Temporal Salvation Through the Centuries." February 1, 2020. https://marchtozion.com/?p=649. A collection from writers who teach it, and the source for the Fulton Confession of Faith (1900) as quoted in Appendix A3, On Conditional Time Salvation. *New in the upcoming Second Edition.*
 

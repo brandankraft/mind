@@ -159,6 +159,32 @@ My own file isn't empty. It's long, and parts of it are ugly. But my Priest does
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Ananias and Sapphira" section, added in the Second Edition, December 2026 -->
+
+## On Ananias and Sapphira
+
+*This section is new in the upcoming Second Edition.*
+
+A man sold some land. He kept part of the money, brought the rest to the apostles, and let everybody think it was all of it. Peter asked him about it, and he fell down dead. About three hours later his wife told the same lie, and they buried her beside him (Acts 5:1-10).
+
+In 2002 I asked my old forum whether the two of them were born again. I said, *"This one is a toughie folks!"* and it took me a month to lean one way. First I thought that God might have killed them so that they would be saved. By November I thought they were tares. *"My first inclination,"* I wrote, *"is to believe these people were not believers."* It still is.
+
+My reason back then was Peter's question: *"why hath Satan filled thine heart to lie to the Holy Ghost?"* (Acts 5:3). I didn't see how Satan could do that to a believer. I don't put as much weight on it now. Jesus called Peter himself *"Satan"* (Matthew 16:23), and Peter lied three times in a courtyard and lived to preach at Pentecost.
+
+What persuades me now is how Luke tells it. He says that the believers *"were of one heart and of one soul"* (Acts 4:32), and that Barnabas sold some land and brought the money (4:36-37). Then he says, *"But a certain man named Ananias"* (5:1). Four chapters later there's another man with the same name, and Luke calls that one *"a certain disciple"* (9:10). He never says it about this one. John Gill called him "a graceless person," and I think he was right.[^a9-gill-ananias] It isn't proof. Luke calls Cornelius *"a certain man"* too (10:1), and I believe that Cornelius already belonged to God, as I'll say later in this appendix.
+
+What if I'm wrong, and they were believers? Then they went home. Christ had already been punished for that lie, and God doesn't collect twice. *"Precious in the sight of the LORD is the death of his saints"* (Psalm 116:15) would be true even of those two.
+
+There's a hard verse on the other side of that. Paul told the Corinthians, *"when we are judged, we are chastened of the Lord, that we should not be condemned with the world"* (1 Corinthians 11:32). Plenty of good people take it to mean that God will sometimes cut a believer's life short to discipline him. But a father chastens his son to bring him up, and the people Paul says were chastened were still there to read the letter. I've said that I think the ones who died at Corinth were impostors (Appendix A5). And God doesn't cut anybody's life short. He wrote all of our days in His book before there were any (Psalm 139:16). Matthew Henry came to this same question about Ananias, and he left it with "secret things belong not to us."[^a9-henry]
+
+This story also gets used to raise money. Ellen White, the Seventh-day Adventist prophetess, wrote that God claims "the tenth" of what a man has. On the next page she said that "like Ananias and Sapphira," people "are tempted to withhold part of the price, while pretending to fulfill God's requirements."[^a9-white] She saw the pretending, and she was right about that. But Peter never says a word about a tenth. He says, *"Whiles it remained, was it not thine own? and after it was sold, was it not in thine own power?"* (Acts 5:4). Ananias didn't have to sell the land. Once he sold it, he didn't have to bring a dime. He could have said, "Here's half, and we're keeping the rest," and nobody would have been buried that day.
+
+He died for pretending. He had watched everybody love Barnabas, and he wanted some of that without paying for it. Luke says that *"great fear came upon all the church"* (Acts 5:11), and I understand why. I've been in a lot of churches, and I've never seen one without some pretending in it. I'd like to sit in one where a man can say, "I kept some of it back," and the people are glad that he told them.
+
+**For further study:** Josh. 7:1-26; Ps. 116:15; Ps. 139:16; Prov. 12:22; Matt. 13:24-30; Matt. 16:21-23; Matt. 23:27-28; Luke 12:1-3; Luke 22:31-34; Acts 4:32-37; Acts 5:1-14; Acts 8:9-24; Acts 9:10; Rom. 8:1; 1 Cor. 11:27-34; 2 Cor. 8:12; 2 Cor. 9:7; Heb. 12:5-11; 1 John 2:19.
+
+<!-- ED2:END -->
+
 ## On AI Consciousness
 
 This is the newest question the framework generates, and the one most people will think I shouldn't include. But a systematic theology written in 2026 that doesn't address artificial intelligence is already incomplete.
@@ -318,3 +344,9 @@ Hard questions are hard because the framework is honest. Where the sentence give
 [^a9-11q13]: 11Q13 (11QMelchizedek), col. 2, trans. R. Steven Notley. *New in the upcoming Second Edition.*
 
 [^a9-wesley]: John Wesley, *Explanatory Notes upon the New Testament* (1755), on Acts, chapter 10, verse 4. *New in the upcoming Second Edition.*
+
+[^a9-gill-ananias]: John Gill, *An Exposition of the New Testament*, on Acts, chapter 5, verse 1. *New in the upcoming Second Edition.*
+
+[^a9-henry]: Matthew Henry, *Commentary on the Whole Bible*, on Acts, chapter 5, verses 1-11. *New in the upcoming Second Edition.*
+
+[^a9-white]: Ellen G. White, *The Acts of the Apostles* (Mountain View, CA: Pacific Press, 1911), 74-75. *New in the upcoming Second Edition.*

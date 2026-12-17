@@ -326,6 +326,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 110:4 - App. A9 (Ed. 2)
 - Psalm 111:9 - App. A5
 - Psalm 115:3 - Ch. 6 (Ed. 2), App. A3
+- Psalm 116:15 - App. A9 (Ed. 2)
 - Psalm 119:68 - App. A9 (Ed. 2)
 - Psalm 119:93 - App. A3
 - Psalm 119:130 - Ch. 26
@@ -336,7 +337,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 139:7-8 - Ch. 28
 - Psalm 139:13-16 - App. A12
 - Psalm 139:14 - App. A7 (Ed. 2)
-- Psalm 139:16 - Ch. 2, Ch. 11, Ch. 14, Ch. 28, App. A1, App. A11, App. A12, App. A6, App. A7
+- Psalm 139:16 - Ch. 2, Ch. 11, Ch. 14, Ch. 28, App. A1, App. A11, App. A12, App. A6, App. A7, App. A9 (Ed. 2)
 - Psalm 139:16-18 - Ch. 6 (Ed. 2)
 - Psalm 139:21-22 - App. A10 (Ed. 2)
 - Psalm 144:3 - Ch. 6 (Ed. 2)
@@ -574,7 +575,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 13:55 - App. A3
 - Matthew 16:18 - App. A5 (Ed. 2)
 - Matthew 16:19 - App. A5 (Ed. 2)
-- Matthew 16:23 - App. A5 (Ed. 2)
+- Matthew 16:23 - App. A5 (Ed. 2), App. A9 (Ed. 2)
 - Matthew 17:3 - App. A12
 - Matthew 18:10 - App. A12
 - Matthew 18:15 - App. A10, App. A5
@@ -834,8 +835,12 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 3:1 - Ch. 9
 - Acts 4:24 - App. A3 (Ed. 2)
 - Acts 4:27-28 - Ch. 13, App. N
+- Acts 4:32 - App. A9 (Ed. 2)
+- Acts 5:1-10 - App. A9 (Ed. 2)
 - Acts 5:1-4 - App. A8 (Ed. 2)
-- Acts 5:3 - App. A1
+- Acts 5:3 - App. A1, App. A9 (Ed. 2)
+- Acts 5:4 - App. A9 (Ed. 2)
+- Acts 5:11 - App. A9 (Ed. 2)
 - Acts 5:29 - App. A8
 - Acts 5:31 - Ch. 19 (Ed. 2), App. A1
 - Acts 6:3-5 - App. A5 (Ed. 2)
@@ -1084,6 +1089,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 11:23 - App. A5 (Ed. 2)
 - 1 Corinthians 11:26 - Ch. 10, Ch. 27, App. A6 (Ed. 2), App. N
 - 1 Corinthians 11:27 - App. A5 (Ed. 2)
+- 1 Corinthians 11:32 - App. A9 (Ed. 2)
 - 1 Corinthians 12:11 - App. A1, App. A5
 - 1 Corinthians 12:12 - Ch. 23
 - 1 Corinthians 12:12-27 - App. A6

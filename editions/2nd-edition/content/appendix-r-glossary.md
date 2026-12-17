@@ -47,6 +47,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Amillennialism.** The eschatological position that the "thousand years" of Revelation 20 is symbolic for the entire period between Christ's first and second comings. Christ is reigning now, spiritually, from the right hand of the Father. See Chapter 27.
 
+<!-- ED2:START -->
+
+**Ananias and Sapphira.** The husband and wife in Acts 5:1-11 who fell dead after they lied to the church about a gift. The framework leans toward their being tares, though Luke never says so outright. If they were believers, Christ had already borne that lie and they went to be with Him. Peter told Ananias that the money was his to keep, so the sin was the pretending, and the story doesn't teach a tithe. See Lying and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Angelology.** The branch of theology concerned with angels, and by extension the demonic. The framework's treatment holds that the spirit world is real and wholly under the Author's hand: demons are not God's enemies but His instruments, and Satan is a tool, not a rival. See Demonology, Seed of the serpent / Seed of the woman, Quarantined, and Appendix A2.
 
 **Annihilationism.** The doctrine that the wicked are ultimately destroyed rather than tormented forever. Also called conditional immortality. Its strongest modern statement is Edward Fudge's *The Fire That Consumes,* which argues not from the immortality of the soul but from the destruction texts themselves -- *apollumi* ("destroy both soul and body," Matthew 10:28), *olethros* (2 Thessalonians 1:9), the consuming fire and carcases of Isaiah 66:24, and the Edom-smoke of Isaiah 34:10 behind Revelation 14:11. Rejected as a complete answer in this book, but the framework grants that the "destruction" language is real and shows it lands on the measured curse of the law and on the second death (the death-mechanism consumed) rather than on the authored thought, which only the Author can end and has said He will not. The framework resolves the debate by distinguishing two consequences: a measured curse that ends and an eternal shame that continues. See Conditional immortality, Two-consequences position, Second death, and Chapter 28.

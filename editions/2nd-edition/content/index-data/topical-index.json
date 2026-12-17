@@ -20494,6 +20494,11 @@
     "phrase": "John Gill says that He didn't mean",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "John Gill called him",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -24692,6 +24697,11 @@
    {
     "phrase": "the relief of being proven right by the Lord Himself was the relief he had imagined for forty years",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "He died for pretending",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -39107,6 +39117,11 @@
    {
     "phrase": "Peter knew all about washing feet",
     "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "lied three times in a courtyard and lived to preach at Pentecost",
+    "section": "Appendix A9",
     "edition": 2
    }
   ],
@@ -55206,6 +55221,11 @@
     "phrase": "Somebody will say that tithing is older than the law",
     "section": "Appendix A8",
     "edition": 2
+   },
+   {
+    "phrase": "But Peter never says a word about a tenth",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "not binding on believers",
@@ -58752,6 +58772,11 @@
     "phrase": "When the servants wanted to pull up the tares",
     "section": "Appendix A10",
     "edition": 2
+   },
+   {
+    "phrase": "By November I thought they were tares",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -62066,6 +62091,11 @@
     "phrase": "there is one lie that I may not tell even to save my life",
     "section": "Appendix A8",
     "edition": 2
+   },
+   {
+    "phrase": "About three hours later his wife told the same lie",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -63200,6 +63230,95 @@
   ],
   "see_also": [
    "Foot washing"
+  ]
+ },
+ {
+  "term": "Ananias and Sapphira",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A man sold some land",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "What persuades me now is how Luke tells it",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "What if I'm wrong, and they were believers",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "This story also gets used to raise money",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Lying",
+   "Wheat and tares",
+   "Ananias of Damascus"
+  ]
+ },
+ {
+  "term": "Barnabas",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Barnabas sold some land and brought the money",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Ananias and Sapphira"
+  ]
+ },
+ {
+  "term": "Chastening",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "But a father chastens his son to bring him up",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Ananias and Sapphira",
+   "Eating unworthily (1 Corinthians 11:27-29)"
+  ]
+ },
+ {
+  "term": "Henry, Matthew",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Matthew Henry came to this same question about Ananias",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Ananias and Sapphira"
+  ]
+ },
+ {
+  "term": "White, Ellen G.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Ellen White, the Seventh-day Adventist prophetess",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Ananias and Sapphira",
+   "Tithing"
   ]
  }
 ]
