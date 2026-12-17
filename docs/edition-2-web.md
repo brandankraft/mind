@@ -140,7 +140,8 @@ glossary's name for the same thing ("Jehovah (divine name)", not "Jehovah / YHWH
 kept by hand: additions come from the ED2 markers, corrections from comparing the First Edition's text with the
 Second's (so the old wording shows beside the new), dates from git. So: commit the writing before syncing, keep
 `editions/1st-edition/content` frozen, and give every marker a title (`<!-- ED2:START "On X" section, added in the
-Second Edition, December 2026 -->`). After a hand edit to a live page, run `build_second_edition.py` and then
+Second Edition, December 2026 -->`). The first view is one list in book order with each entry's date beside it (the latest day in gold); a switch turns to the by-date
+view (Brandan, 2026-12-16). After a hand edit to a live page, run `build_second_edition.py` and then
 `build_search_index.py` again. Commit `second-edition/` and `book-content/web-html/second-edition.html` too.
 
 ### 4. Review, commit explicit paths, deploy
