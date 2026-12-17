@@ -1028,7 +1028,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 14:5-6 - Ch. 21
 - Romans 14:9 - Ch. 19
 - Romans 14:17 - Ch. 21
-- Romans 14:23 - App. A7
+- Romans 14:23 - Ch. 21 (Ed. 2), App. A7
 - Romans 15:7 - App. N (Ed. 2)
 - Romans 15:14 - Ch. 23 (Ed. 2)
 - Romans 16:1 - Ch. 24
@@ -1079,6 +1079,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 7:39 - App. A6, App. A7 (Ed. 2), App. A8 (Ed. 2)
 - 1 Corinthians 8:2-3 - App. N (Ed. 2)
 - 1 Corinthians 8:3 - Ch. 6 (Ed. 2)
+- 1 Corinthians 8:4 - Ch. 21 (Ed. 2)
 - 1 Corinthians 8:13 - App. A7 (Ed. 2)
 - 1 Corinthians 9:14 - App. A5
 - 1 Corinthians 9:18 - App. A5
@@ -1086,7 +1087,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 10:13 - Ch. 13 (Ed. 2)
 - 1 Corinthians 10:17 - App. A5 (Ed. 2)
 - 1 Corinthians 10:21 - App. A5 (Ed. 2)
-- 1 Corinthians 10:31 - App. N
+- 1 Corinthians 10:31 - Ch. 21 (Ed. 2), App. N
 - 1 Corinthians 11:2 - Ch. 23 (Ed. 2)
 - 1 Corinthians 11:3 - Ch. 24
 - 1 Corinthians 11:5 - App. A7 (Ed. 2)

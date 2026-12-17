@@ -531,6 +531,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Great white throne judgment.** The judgment scene of Revelation 20:11-15, where the dead stand before God and are judged out of the books. The framework treats it as the final judgment under its biblical image and applies the same reading: real, universal, and degreed by light received, with the reprobate's names absent from the book of life. See Final judgment, Two-consequences position, Second death, and Chapter 28 and Appendix A6.
 
+<!-- ED2:START -->
+
+**Halloween.** A matter of liberty, like Christmas and Easter. Paul let the Corinthians eat meat that had been offered to idols, *"for the earth is the Lord's"* (1 Corinthians 10:26), and the devil doesn't own a night of the calendar. The same goes for Santa Claus, the tooth fairy, and the Easter bunny. A believer whose conscience objects is free to leave them alone, and nobody may make a law of it either way. See Conscience, Liberty (Christian), Lying, and Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Hamartiology.** The doctrine of sin. The framework holds that man is authored sinful rather than fallen from a neutral start, that every sin stands the same distance from grace, though God weighs some heavier than others, and that sin is a real authored thing, not a mere privation. See Total inability, Adam created sinful (not righteous), Privation theory of evil, Mass of sin, and Chapters 11 and 14.
 
 **Hardware interrupt.** A moment when the Holy Spirit bypasses the normal firmware/OS pathway and communicates directly to the conscious mind. The "tug on the leash." One of three channels to the conscious mind. See Chapter 17.

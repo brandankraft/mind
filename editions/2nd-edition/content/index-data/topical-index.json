@@ -7248,6 +7248,11 @@
     "phrase": "I won't quarrel with them, as long as they don't make a law of it",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "Yes, and I won't draw it for you",
+    "section": "Chapter 21",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -7337,6 +7342,11 @@
    {
     "phrase": "Holy Days and the Christian Calendar",
     "section": "Chapter 21"
+   },
+   {
+    "phrase": "Christmas has a pagan history",
+    "section": "Chapter 21",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -8225,6 +8235,11 @@
    {
     "phrase": "This book is for you. Not just the theology. Not just the framework",
     "section": "Epilogue"
+   },
+   {
+    "phrase": "Cole was born in 2004",
+    "section": "Chapter 21",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -9242,6 +9257,11 @@
    {
     "phrase": "Then leave your brother alone about it",
     "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "If any of this bothers you, then don't do it",
+    "section": "Chapter 21",
     "edition": 2
    }
   ],
@@ -24897,6 +24917,11 @@
    {
     "phrase": "What is NOT liberty is making holy days a test of fellowship",
     "section": "Chapter 21"
+   },
+   {
+    "phrase": "The devil doesn't own the last night of October",
+    "section": "Chapter 21",
+    "edition": 2
    }
   ],
   "sub": "matters of conscience, not commandment; shadows fulfilled in Christ",
@@ -62181,6 +62206,11 @@
     "phrase": "About three hours later his wife told the same lie",
     "section": "Appendix A9",
     "edition": 2
+   },
+   {
+    "phrase": "you're allowed to keep a surprise party a surprise",
+    "section": "Chapter 21",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -63589,6 +63619,77 @@
   ],
   "see_also": [
    "Pretribulational rapture"
+  ]
+ },
+ {
+  "term": "Halloween",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "In 2002 I came down hard on Halloween",
+    "section": "Chapter 21",
+    "edition": 2
+   },
+   {
+    "phrase": "A little boy dressed up as a sponge",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Holy days",
+   "Christian liberty",
+   "Santa Claus"
+  ]
+ },
+ {
+  "term": "Santa Claus",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Santa gave me more trouble than Halloween did",
+    "section": "Chapter 21",
+    "edition": 2
+   },
+   {
+    "phrase": "He got the presents, and Santa got the credit",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Christmas",
+   "Lying",
+   "Halloween"
+  ]
+ },
+ {
+  "term": "Easter bunny and tooth fairy",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "with Santa and the tooth fairy and the Easter bunny",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Santa Claus"
+  ]
+ },
+ {
+  "term": "Meat offered to idols",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "But Paul was talking about meat",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Christian liberty",
+   "Conscience, liberty of"
   ]
  }
 ]

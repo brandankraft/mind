@@ -148,6 +148,30 @@ What is NOT liberty is making holy days a test of fellowship. The Puritan who co
 
 The Christian calendar is a rendering. Christ is the substance. Celebrate or don't celebrate. But don't judge the brother who makes a different choice than you. That's the same liberty that says "believe in Jesus and do as you please," applied to the calendar.
 
+<!-- ED2:START "On Halloween and Santa Claus" section, added in the Second Edition, December 2026 -->
+
+## On Halloween and Santa Claus
+
+*This section is new in the upcoming Second Edition.*
+
+In 2002 I came down hard on Halloween. Somebody on my old forum, a parent, had said that it was harmless to let your kids dress up and collect some candy. I asked how that could glorify God. I said that it teaches children *"that it's good to go around TAKING candy from the lost."* Then I finished with this: *"I wonder what's next? Will we teach our children about Santa Clause also?"*
+
+I didn't have any children when I wrote that. Cole was born in 2004, and when he was big enough, he went trick-or-treating. We never did any of the gory stuff. He wore cute little costumes, like SpongeBob. And yes, we taught him about Santa Claus also.
+
+I'd asked a fair question, though, and Paul answers it. *"Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God"* (1 Corinthians 10:31). I've heard that verse used to take all sorts of things away from people. But Paul was talking about meat, and some of the meat in that market had been offered to idols. He told them to buy it and eat it, *"asking no question for conscience sake: For the earth is the Lord's, and the fulness thereof"* (10:25-26).
+
+Somebody will say that Halloween has pagan roots. Maybe some of it does. So did the meat, and Paul says that *"an idol is nothing in the world"* (1 Corinthians 8:4). So does the calendar. I said it on the forum in 2004: *"Christmas has a pagan history - but so does Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, and Saturday!"* The devil doesn't own the last night of October. He doesn't own anything. God made him, and God made that night (Chapter 13). A little boy dressed up as a sponge isn't worshipping anybody.
+
+Santa gave me more trouble than Halloween did. In 2005 I wrote, *"I don't like the idea of lying to children,"* and I still don't. But I had forgotten something. When I was a boy I knew that Santa was make-believe, and I still liked to play along. Nobody was fooling me. It was a game, and I was in on it. I've said that a lie is a sin when it does my neighbor wrong, and that you're allowed to keep a surprise party a surprise (Appendix A8). Santa is that kind of secret.
+
+So we played along at our house, with Santa and the tooth fairy and the Easter bunny. We told Cole that most of his gifts were from Santa. He got the presents, and Santa got the credit. When he was old enough to ask if Santa was pretend, we told him the truth, and he figured out the rest of them for himself. He never felt like we had lied to him. Back in 2002 I had said that Halloween turns into sin *"when that activity takes their eyes off of Christ."* That was a good test, and I was wrong about how it would come out. None of it ever took his eyes off Jesus. It was harmless fun.
+
+If any of this bothers you, then don't do it. Turn off the porch light, sign your own name on the presents, and have a clear conscience. Paul says that a man who eats while he doubts isn't eating in faith (Romans 14:23). Just don't tell the family across the street that they're sinning. I did that, more or less, and they knew more about it than I did. And ask your kids not to break the news about Santa to the rest of the second grade.
+
+Is there a line? Yes, and I won't draw it for you. If I did, somebody would have it made into a law by next October. Scripture has already spoken about trying to reach the dead (Appendix A9). As for the rest of it, believe in Jesus and do as you please. His Spirit lives in you, and He can show you where the line is without any help from me.
+
+<!-- ED2:END -->
+
 ## Modesty
 
 I've been in churches where the dress code was stricter than the theology. Where hemlines were policed more carefully than doctrine. Where a woman's spiritual maturity was measured by the length of her skirt rather than the depth of her faith. And I've watched it do exactly what the law always does: produce external conformity while crushing the heart underneath.
@@ -215,6 +239,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **The Spirit writing commandments on the heart -- inside-out obedience:** Jer. 31:33-34; Ezek. 11:19-20; Ezek. 36:26-27; Heb. 8:10-12; Heb. 10:16; 2 Cor. 3:3; Rom. 2:15; Rom. 5:5.
 
 **Holy days as matters of conscience, not commandment:** Rom. 14:5-6; Rom. 14:10-13; Col. 2:16-17; Gal. 4:9-11.
+
+<!-- ED2:START "Meat offered to idols, and days like Halloween" study group, added in the Second Edition, December 2026 -->
+
+**Meat offered to idols, and days like Halloween (new in the upcoming Second Edition):** Deut. 18:10-12; Rom. 14:5-6; Rom. 14:13-23; 1 Cor. 8:1-13; 1 Cor. 10:23-33; Gal. 5:1; Eph. 4:25; Col. 2:16-17; Titus 1:15.
+
+<!-- ED2:END -->
 
 **Modesty as heart posture, not dress code:** 1 Tim. 2:9-10; 1 Pet. 3:3-4; 1 Sam. 16:7; Prov. 31:30; Isa. 3:16-24; Matt. 23:25-28.
 
