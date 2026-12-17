@@ -110,9 +110,10 @@ made by hand in the live page too, then `python3 scripts/build_search_index.py`.
 minor edits need no "new in the Second Edition" label; only new sections and entries do
 (Brandan, 2026-12-15).
 
-**Hand edits are checked (2026-12-16).** Any unmarked page may be edited by hand (Appendix B, the Preface, the
-Acknowledgments). Make the edit BEFORE running `sync_edition2.py`: it passes a hand-edited page only when its words are
-exactly the build's, and stops otherwise. `check_edition2.py` and the What's New pages cover `front-matter/` too.
+**Small edits are made by the sync (2026-12-16).** A reworded line in a page with no Ed. 2 markers (Appendix B, the
+Preface, the Acknowledgments) is carried into the live page word by word by `sync_edition2.py`, which prints `small edit
+in ...`. It leaves an edit that touches markup (italics, a link, a new paragraph) for a person and says `make this edit by
+hand`; do that and run it again. Either way the page passes only when its words are exactly the build's.
 
 **Songs (2026-12-16).** A song button hangs on a phrase of the text. If a rewording removes the phrase, the sync stops and
 says so: add the new wording to `MARKER_OVERRIDES` in itmog's `scripts/inject_song_chips.py` and run it again. (The same
