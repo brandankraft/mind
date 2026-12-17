@@ -637,6 +637,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Kenosis.** From Philippians 2:7. Christ did not empty Himself of divine attributes but submitted to rendering constraints. The emptying was of reputation and privilege, not of nature. See Chapter 6.
 
+<!-- ED2:START -->
+
+**Keys of the kingdom.** What Christ promised to Peter in Matthew 16:19. The keys are the gospel, and every believer who tells it has them. Binding and loosing announce on earth what God has already settled, so a church can get its verdict wrong. The rock in the verse before is Christ, whom Peter had just confessed. Rome's claim that the keys and the rock passed to the popes is rejected. See Gatekeeping, Ekklesia, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **King James Only (KJV-Onlyism).** The position (rejected by this framework) that the 1611 Authorized Version is the only true Bible and that all other translations are inferior or corrupt. The framework diagnoses this as a Platonic costume: a particular historical rendering elevated to the status of a Form. The author prefers the KJV as a primary reading instrument without holding it as THE Bible. See Appendix A1 and Appendix N Costume 23.
 
 **Kingdom of God / Kingdom of heaven.** God's present, spiritual reign from the right hand of the Father, not a future earthly regime. The framework is amillennial: the thousand years of Revelation 20 is the current church age, and the binding of Satan a rendering constraint on his power to deceive the nations, not his inactivity. In the believer's experience the kingdom is *"righteousness, and peace, and joy in the Holy Ghost"* (Romans 14:17) -- a party, not a treadmill. The kingdom is not a democracy; the kingdom is a reign, and the Ruler has already been chosen. See Amillennialism, Historicism, Liberty (Christian), and Chapter 27 and Appendix A6.

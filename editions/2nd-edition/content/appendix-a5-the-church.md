@@ -157,6 +157,38 @@ This process works in a participatory model. You don't need a pastor to execute 
 
 **For further study:** Lev. 19:17; Prov. 27:5-6; Matt. 18:15-20; Luke 17:3; 1 Cor. 5:1-13; 2 Cor. 2:5-11; Gal. 6:1-2; 2 Thess. 3:6; 2 Thess. 3:14-15; 1 Tim. 5:19-20; Titus 3:10-11; James 5:19-20.
 
+<!-- ED2:START "On the Keys and the Rock" section, added in the Second Edition, December 2026 -->
+
+## On the Keys and the Rock
+
+*This section is new in the upcoming Second Edition.*
+
+In all the jokes, Peter stands at the gate of heaven with a ring of keys, and he decides who gets in. The picture comes from something that Jesus really said to him: *"And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven"* (Matthew 16:19). A lot of men have claimed those keys since then, and they weren't joking.
+
+The keys are the gospel. John Gill said that they are "abilities to open and explain the Gospel truths, and a mission and commission from Christ to make use of them."[^a5-gill-keys] Jesus used the same picture when He told the lawyers, *"ye have taken away the key of knowledge: ye entered not in yourselves, and them that were entering in ye hindered"* (Luke 11:52). Then He gave the key to a fisherman, and you can watch him use it. At Pentecost Peter stood up and preached Christ to the Jews (Acts 2:14-36). Later he walked into a Gentile's house and preached Him there, and the Holy Ghost fell on them before he had finished talking (10:44). Peter said afterward that God had chosen *"that the Gentiles by my mouth should hear the word of the gospel, and believe"* (15:7).
+
+He used them first, but they were never only his. Two chapters later Jesus says the same thing about binding and loosing to all of the disciples (Matthew 18:18). And when persecution scattered the church at Jerusalem, the apostles were the ones who stayed behind (Acts 8:1). It was the ordinary people who *"went every where preaching the word"* (8:4). Nobody had to hold an office. A grandmother who tells a child about Jesus at the kitchen table has the keys of the kingdom in her hand.
+
+So what does it mean to bind and to loose? The rabbis used those words for forbidding a thing and allowing it, and Gill thought that Jesus meant only that. But in Matthew 18 He says it right after He tells the church what to do with a brother who won't listen, so I believe it covers discipline too. Either way, I want to know who goes first. The Greek can be read "shall have been bound in heaven," and some translations have it that way. I believe that's the sense. Heaven doesn't wait to hear how the church voted. God settled who His people are before the world began (Chapter 15), and the church says on earth what is already so.
+
+That's also how I read what Jesus told them after He rose: *"Whose soever sins ye remit, they are remitted unto them; and whose soever sins ye retain, they are retained"* (John 20:23). We're heralds, and the amnesty has already been signed. Nobody made us the clerks who decide who gets one.
+
+It also means that a church can get it wrong. Diotrephes loved to be first, and he was throwing brethren *"out of the church"* (3 John 9-10). He had the building, and I suppose he had the votes. But they were still brethren when they got home. When a church puts out a man who won't turn from open sin, it's agreeing with God. When it puts out a saint because he used the wrong words, nothing has been bound but the church.
+
+Then there is the rock. Just before He promised the keys, Jesus said, *"thou art Peter, and upon this rock I will build my church"* (Matthew 16:18). I believe that the rock is Christ. Peter had just told Him, *"Thou art the Christ, the Son of the living God"* (16:16), and Gill pictured Jesus pointing to Himself when He answered. Other men say that the rock is Peter's confession. I said so in 2002, and it comes out in nearly the same place, because what Peter confessed was Christ. Others say that it's Peter, as the first of the apostles, with no popes after him. They have a verse for it. The church is *"built upon the foundation of the apostles and prophets"* (Ephesians 2:20). But Paul ends that sentence with *"Jesus Christ himself being the chief corner stone,"* and he told the Corinthians, *"other foundation can no man lay than that is laid, which is Jesus Christ"* (1 Corinthians 3:11).
+
+Rome goes a good deal further. Her catechism says that the Lord "made Simon alone, whom he named Peter, the 'rock' of his Church," and that binding and loosing includes the "authority to absolve sins."[^a5-ccc] The First Vatican Council said that Peter still "lives and presides and exercises judgment in his successors the bishops of the holy Roman see."[^a5-vatican1] The best argument for it is his name. Peter means a stone, and in the Aramaic that Jesus probably spoke, *Peter* and *rock* would have been the same word.
+
+Suppose I gave them that. It still wouldn't get anybody to Rome. Jesus says nothing in that chapter about a successor, or a bishop, or a city in Italy. Four verses after He promises Peter the keys, He calls him Satan (Matthew 16:23). When Samaria believed, the apostles *sent* Peter there (Acts 8:14), and nobody sends a pope. When the church met at Jerusalem, Peter spoke, and James gave the sentence (15:19). When Peter was wrong at Antioch, Paul *"withstood him to the face"* (Galatians 2:11). Even Augustine, who had once written that the church was built on Peter, came to explain the rock as Christ. Near the end of his life he wrote, "let the reader decide which of these two opinions is the more probable."[^a5-retractations] A man doesn't talk that way about something that the whole church is standing on.
+
+I'd rather ask Peter. He had about thirty years to think over what Jesus said to him that day, and then he wrote a letter. He calls Christ the *"living stone,"* and he quotes Isaiah: *"Behold, I lay in Sion a chief corner stone"* (1 Peter 2:4-6). He tells ordinary believers that they are *"lively stones"* too, built up into the same house (2:5). He never says a word about being the rock.
+
+Christ still has *"the key of David,"* and when He opens a door, *"no man shutteth"* (Revelation 3:7). John saw the city at the end, and he says that its gates *"shall not be shut at all by day: for there shall be no night there"* (21:25). Peter isn't standing there with a ring of keys. The gates aren't even locked.
+
+**For further study:** Isa. 22:20-23; Isa. 28:16; Matt. 16:13-23; Matt. 18:15-20; Matt. 23:13; Matt. 28:18-20; Luke 11:52; John 10:7-9; John 20:21-23; Acts 2:14-41; Acts 4:10-12; Acts 8:1-4; Acts 10:34-48; Acts 14:27; Acts 15:7-19; Rom. 9:33; 1 Cor. 3:10-11; 1 Cor. 10:4; 2 Cor. 2:14-16; 2 Cor. 5:18-20; Gal. 2:11-14; Eph. 2:19-22; 1 Pet. 2:4-8; 1 Pet. 5:1-4; 3 John 9-10; Rev. 1:18; Rev. 3:7-8; Rev. 21:14; Rev. 21:25-27.
+
+<!-- ED2:END -->
+
 ## On Creeds and Confessions
 
 I don't sign confessions. That's the campless identity (Preface), not because confessions are worthless; they're not. The Westminster Confession, the London Baptist Confession, the Heidelberg Catechism: these are serious, careful theological work. I respect them.
@@ -392,3 +424,11 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-bunyan]: John Bunyan, *Differences in Judgment about Water-Baptism, No Bar to Communion* (London: John Wilkins, 1673), 48.
 
 [^a5-altar]: David Bennett, *The Altar Call: Its Origins and Present Usage* (University Press of America, 2000) and *The Sinner's Prayer: Its Origins and Dangers* (Even Before Publishing, 2011), as summarized by Sam Emadi, "The Origins of the Altar Call and the Sinner's Prayer," 9Marks, September 3, 2024. See also Darryl Erkel, "Errors of the Invitation System," pristinegrace.org.
+
+[^a5-gill-keys]: John Gill, *An Exposition of the New Testament*, on Matthew, chapter 16, verse 19. On the rock and on Christ pointing to Himself, see his comment on verse 18.
+
+[^a5-ccc]: *Catechism of the Catholic Church*, 881 and 553. Paragraph 424 also says that Christ built His church "on the rock of this faith confessed by St. Peter."
+
+[^a5-vatican1]: First Vatican Council, *Pastor Aeternus* (1870), chapter 2.
+
+[^a5-retractations]: Augustine, *The Retractations*, 20.1, in *The Fathers of the Church* (Washington, D.C.: Catholic University of America Press, 1968).

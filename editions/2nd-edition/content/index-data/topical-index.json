@@ -7486,6 +7486,11 @@
     "phrase": "It deals with one man whose sin is out in the open",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "so I believe it covers discipline too",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -7507,6 +7512,11 @@
    {
     "phrase": "when I wouldn't submit to their authority on the matter, they showed me the door",
     "section": "Chapter 23"
+   },
+   {
+    "phrase": "It also means that a church can get it wrong",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -11281,6 +11291,11 @@
    {
     "phrase": "whether Gentiles needed to become Jews to be saved (Acts 15)",
     "section": "Chapter 9"
+   },
+   {
+    "phrase": "Peter spoke, and James gave the sentence",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "Gentile inclusion debated",
@@ -14063,6 +14078,11 @@
    {
     "phrase": "who loveth to have the preeminence among them... prating against us with malicious words",
     "section": "Chapter 30"
+   },
+   {
+    "phrase": "Diotrephes loved to be first",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "loved preeminence",
@@ -15920,6 +15940,11 @@
    {
     "phrase": "it is also a dead end for evangelism. The unbeliever hears \"accept my axiom or go away\" and goes away",
     "section": "Appendix I"
+   },
+   {
+    "phrase": "A grandmother who tells a child about Jesus at the kitchen table",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -20348,6 +20373,11 @@
    {
     "phrase": "I told him that I'd stick with John Gill",
     "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "Gill pictured Jesus pointing to Himself when He answered",
+    "section": "Appendix A5",
     "edition": 2
    }
   ],
@@ -38888,6 +38918,11 @@
    {
     "phrase": "Peter was a fisherman. Paul was a tentmaker",
     "section": "Appendix A12"
+   },
+   {
+    "phrase": "He never says a word about being the rock",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -42143,6 +42178,11 @@
     "phrase": "In the church, women are equal priests",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "Nobody had to hold an office",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -43258,6 +43298,11 @@
    {
     "phrase": "does not need Rome, does not need the pope",
     "section": "Appendix M"
+   },
+   {
+    "phrase": "nobody sends a pope",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -44111,6 +44156,11 @@
    {
     "phrase": "Paul borrowed legal vocabulary from Rome.",
     "section": "Appendix E"
+   },
+   {
+    "phrase": "Rome goes a good deal further",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "tradition and magisterium over Scripture",
@@ -62234,6 +62284,89 @@
   ],
   "see_also": [
    "Faith of Christ"
+  ]
+ },
+ {
+  "term": "Augustine of Hippo",
+  "sub": "on the rock of Matthew 16:18",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "came to explain the rock as Christ",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Rock, the (Matthew 16:18)"
+  ]
+ },
+ {
+  "term": "Binding and loosing",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So what does it mean to bind and to loose",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "Heaven doesn't wait to hear how the church voted",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Keys of the kingdom",
+   "Church discipline"
+  ]
+ },
+ {
+  "term": "Keys of the kingdom",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The keys are the gospel",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "He used them first, but they were never only his",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "We're heralds, and the amnesty has already been signed",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Binding and loosing",
+   "Rock, the (Matthew 16:18)",
+   "Gatekeeping",
+   "Gospel"
+  ]
+ },
+ {
+  "term": "Rock, the (Matthew 16:18)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I believe that the rock is Christ",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "It still wouldn't get anybody to Rome",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Keys of the kingdom",
+   "Peter, the Apostle",
+   "Pope"
   ]
  }
 ]

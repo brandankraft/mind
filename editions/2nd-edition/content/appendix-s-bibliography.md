@@ -110,6 +110,8 @@ Athanasius. *Four Discourses Against the Arians.* Fourth century. In *Nicene and
 
 Augustine. Letter 164, to Evodius. Early fifth century. https://www.newadvent.org/fathers/1102164.htm. On 1 Peter 3:19, which he leaves open. Quoted in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
 
+Augustine. *The Retractations.* Circa 427. In *The Fathers of the Church.* Washington, D.C.: Catholic University of America Press, 1968. Section 20.1, where he goes from explaining the rock of Matthew 16:18 as Peter to explaining it as Christ, and lets the reader decide. Quoted in Appendix A5, On the Keys and the Rock. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Athenagoras of Athens. *On the Resurrection of the Dead.* Second century. An early marriage of the Platonic immortality of the soul to the Christian doctrine of bodily resurrection; engaged in Chapter 28's objections as a candidate for the "first dogmatizing" of eternal conscious torment.
@@ -154,7 +156,11 @@ Calvin, John. *Institutes of the Christian Religion.* I.16.8, answering the char
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. II.16.10, on the creed's descent into hell. Quoted in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
 
+*Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. *New in the upcoming Second Edition.*
+
 Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. *New in the upcoming Second Edition.*
+
+First Vatican Council. *Pastor Aeternus.* July 18, 1870. https://www.papalencyclicals.net/councils/ecum20.htm. Chapter 2, on Peter living and judging in the bishops of Rome, is quoted and answered in Appendix A5, On the Keys and the Rock. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -194,7 +200,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. *New in the upcoming Second Edition.*
 
 Gill, John. *The Cause of God and Truth.* London, 1735-38. Part I takes up, one at a time, the texts the Arminians used. A help to the author when he was coming out of freewillism, and the source of much of Appendix A3, On the Verses That Say "All." *New in the upcoming Second Edition.*
 
