@@ -156,7 +156,7 @@ Calvin, John. *Institutes of the Christian Religion.* I.16.8, answering the char
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. II.16.10, on the creed's descent into hell. Quoted in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
 
-*Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. *New in the upcoming Second Edition.*
+*Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. Paragraphs 77 and 860, on bishops as the apostles' successors and on what cannot be transmitted, are quoted in On Apostolic Succession. *New in the upcoming Second Edition.*
 
 Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. *New in the upcoming Second Edition.*
 
@@ -221,6 +221,12 @@ Grudem, Wayne. *Systematic Theology: An Introduction to Biblical Doctrine.* Gran
 Hodge, Charles. *Systematic Theology.* 3 vols. New York: Charles Scribner, 1871-73. The standard nineteenth-century Princeton systematic. His warning that he could not discern "a hair's breadth" between pantheism and Edwards's idealism (cited via Horton) is answered in Appendix J; his affirmation of common grace is engaged in Chapter 19.
 
 Hoeksema, Herman. *Reformed Dogmatics.* Grand Rapids: Reformed Free Publishing Association, 1966. Protestant Reformed and supralapsarian, rejecting common grace and the well-meant offer; charted against the framework in Appendix I.
+
+<!-- ED2:START -->
+
+Irenaeus of Lyons. *Against Heresies.* Circa 180. Translated by Alexander Roberts and William Rambaut. https://www.newadvent.org/fathers/0103303.htm. Book III, chapter 3, where he answers the secret teaching of the heretics with the lists of bishops. Quoted in Appendix A5, On Apostolic Succession. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Isaac of Nineveh (Isaac the Syrian). *The Ascetical Homilies.* Seventh century. The Eastern reading of the divine fire as one presence experienced as glory by the saved and torment by the lost; engaged in Chapter 28.
 

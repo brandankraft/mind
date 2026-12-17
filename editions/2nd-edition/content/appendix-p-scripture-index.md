@@ -506,6 +506,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 1:20 - App. A2
 - Matthew 1:21 - Ch. 25, App. A3 (Ed. 2)
 - Matthew 2:13-14 - App. A8 (Ed. 2)
+- Matthew 3:9 - App. A5 (Ed. 2)
 - Matthew 3:16-17 - Ch. 6 (Ed. 2)
 - Matthew 3:17 - Ch. 6 (Ed. 2)
 - Matthew 4:1 - Ch. 13 (Ed. 2)
@@ -770,6 +771,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 17:6-24 - Ch. 25
 - John 17:9 - Ch. 25, App. A3 (Ed. 2)
 - John 17:17 - Ch. 6 (Ed. 2), App. A12
+- John 17:20 - App. A5 (Ed. 2)
 - John 17:21 - Ch. 6 (Ed. 2), Ch. 30 (Ed. 2)
 - John 17:23 - Ch. 6 (Ed. 2)
 - John 17:24 - Ch. 6 (Ed. 2)
@@ -793,6 +795,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 1:7 - App. A1 (Ed. 2), App. A6
 - Acts 1:9 - Ch. 29
 - Acts 1:11 - Ch. 27, App. A6
+- Acts 1:20-26 - App. A5 (Ed. 2)
 - Acts 1:26 - Ch. 23 (Ed. 2)
 - Acts 2:5-11 - App. A8 (Ed. 2)
 - Acts 2:6-8 - App. A4
@@ -816,6 +819,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 8:13 - App. A3 (Ed. 2)
 - Acts 8:14 - App. A5 (Ed. 2)
 - Acts 8:36 - App. O
+- Acts 9:10 - App. A5 (Ed. 2)
 - Acts 9:25 - App. A8 (Ed. 2)
 - Acts 10:34 - App. A8 (Ed. 2)
 - Acts 10:41 - App. A6 (Ed. 2)
@@ -845,6 +849,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 20:7 - App. A5 (Ed. 2)
 - Acts 20:17 - App. A5 (Ed. 2)
 - Acts 20:28 - Ch. 6, Ch. 25, App. A5 (Ed. 2)
+- Acts 20:28-30 - App. A5 (Ed. 2)
 - Acts 20:33-34 - App. A5
 - Acts 21:9 - Ch. 24
 - Acts 26:10 - App. A7
@@ -942,6 +947,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 10:9 - Ch. 30
 - Romans 10:14 - Ch. 30, App. A3, App. O
 - Romans 10:17 - Ch. 25, Ch. 30, App. E, App. O
+- Romans 11:2-5 - App. A5 (Ed. 2)
 - Romans 11:5 - App. A6
 - Romans 11:18 - App. A8 (Ed. 2)
 - Romans 11:29 - App. A1 (Ed. 2)
@@ -1090,6 +1096,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Galatians**
 
+- Galatians 1:1 - App. A5 (Ed. 2)
 - Galatians 1:6 - Ch. 21
 - Galatians 1:6-7 - Ch. 9
 - Galatians 1:8 - Ch. 21, App. A2, App. L
@@ -1251,6 +1258,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 4:1-3 - App. A6 (Ed. 2)
 - 1 Timothy 4:2 - App. A4
 - 1 Timothy 4:10 - App. A3 (Ed. 2)
+- 1 Timothy 4:14 - App. A5 (Ed. 2)
 - 1 Timothy 5:8 - App. A8
 - 1 Timothy 5:17 - App. A5
 - 1 Timothy 5:23 - App. A7

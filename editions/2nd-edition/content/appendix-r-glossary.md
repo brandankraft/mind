@@ -77,6 +77,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Apostasy.** The visible departure from Christian profession. In the framework, those who truly fall away were never of the elect (1 John 2:19). The elect persevere because the Author does not abandon the thoughts He has begun to think (Phil 1:6). What looks like apostasy in the professing church is the separation of the seed of the woman from the seed of the serpent under the pressure of truth. See Chapters 12 and 30, and Appendix A3.
 
+<!-- ED2:START -->
+
+**Apostolic succession.** The teaching that the apostles' authority has come down through an unbroken line of bishops, each ordained by the one before, and that a church outside the line has no true ministry. Rejected. What Paul handed on was what he had taught (2 Timothy 2:2), and the church still has it in the apostles' word. Christ made Paul an apostle without any man in between. God keeps a remnant Himself, and every believer is as near to Him as Peter was. The Baptist form of the same idea, a line of true churches back to the beginning, is rejected too. See Apostle, Keys of the kingdom, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Apostle.** The foundational office of the New Testament church: the men personally commissioned by the risen Christ and given to lay the foundation once, not a standing office repeated in every generation. *"And are built upon the foundation of the apostles and prophets, Jesus Christ himself being the chief corner stone"* (Ephesians 2:20). The framework reads the office as load-bearing and closed -- a foundation is laid one time, and the church that keeps trying to re-lay it has misread what a foundation is. Their authority survives them in the canon, which is why the apostolic writings self-authenticate as Scripture. See Canon, Self-authentication, Bibliology, and Chapter 26.
 
 **Application layer.** The fourth and highest layer of the human mind in the framework's four-layer model. The capacity to think about thinking. The conscious mind. In the framework, the application layer is what separates humans from animals, and it is possessed by elect and reprobate alike. It is not the image of God: the model describes the machine; the image describes whose likeness the machine was authored to bear. See Image of God and Chapter 17.

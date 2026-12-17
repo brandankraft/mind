@@ -189,6 +189,40 @@ Christ still has *"the key of David,"* and when He opens a door, *"no man shutte
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Apostolic Succession" section, added in the Second Edition, December 2026 -->
+
+## On Apostolic Succession
+
+*This section is new in the upcoming Second Edition.*
+
+In 2003 a Catholic man on my old forum told me that he could point to two thousand years of apostolic succession. The idea is that the apostles laid their hands on bishops, and those bishops laid their hands on others, and so on down to today. Rome's catechism says that the apostles did this so that the gospel "might always be preserved in the Church," and that they gave the bishops "their own position of teaching authority."[^a5-ccc-succession] The churches of the East claim a line too. If they're right, then a church without that line doesn't have a real ministry. I asked him to prove it from the Bible. He wrote me a long answer, and I wasn't convinced.
+
+The best argument for it is an old one. Around the year 180, Irenaeus was dealing with teachers who said that the apostles had left them a secret gospel. He answered that the churches could name their bishops all the way back to the apostles, and that those men "neither taught nor knew of anything like what these [heretics] rave about."[^a5-irenaeus] That's a good argument, and I'd have used it myself. If the apostles had a secret, they would have told the men they trusted. But look at what the list was good for. It was evidence of what the apostles had taught, and it was only worth something as long as the men on it were still teaching it.
+
+People go to the Bible for it in two places. The first is Matthias, who took the place of Judas (Acts 1:20-26). Peter said what kind of man they needed. He had to have been with them from the baptism of John, and he had to be a witness of the resurrection (1:21-22). Nobody has met that requirement for a very long time. And when Herod killed the apostle James (12:2), they didn't cast lots for anybody. Even Rome's catechism says that being a witness of the resurrection "cannot be transmitted."
+
+The second is what Paul told Timothy: *"the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also"* (2 Timothy 2:2). Something is being handed down there, and Paul says what it is. It's the things Timothy had heard. He did lay his hands on Timothy (1:6), and so did the elders (1 Timothy 4:14). I've already said what I think that does. It recognizes a gift that God gave.
+
+If a man had to be in the line, then Paul wasn't. He calls himself *"an apostle, (not of men, neither by man, but by Jesus Christ)"* (Galatians 1:1). After God called him, he didn't go up to Jerusalem to see the men who were apostles before him (1:17). When he finally sat down with them, he says that they *"added nothing to me"* (2:6). The man who laid hands on him in Damascus was Ananias, and all that Luke calls him is *"a certain disciple"* (Acts 9:10). I asked that Catholic man, *"who ordained Paul? Christ Himself or His preestablished Roman Catholic institution?"*
+
+A line of men can't keep the truth safe anyway. Paul told the elders at Ephesus that the Holy Ghost had made them overseers, and then he told them, *"of your own selves shall men arise, speaking perverse things"* (Acts 20:28-30). That was the first link in the chain, and the apostle himself said that some of it would go bad. He didn't leave them to a bishop. He said, *"I commend you to God, and to the word of his grace"* (20:32). A thousand years later Rome and Constantinople both had their lists, and they put each other out of the church. *"What was a poor soul to do during the great schism?"*
+
+John the Baptist had already met men with a better line than any of them. The Pharisees could say, *"We have Abraham to our father,"* and it was true. John told them that *"God is able of these stones to raise up children unto Abraham"* (Matthew 3:9).
+
+My own people do this too. There's a Baptist booklet called *The Trail of Blood* that runs a line of churches all the way back to the beginning, and I've known people who held to it. I wrote in 2004, *"Successionism is just another path towards popery if you ask me."* Other Baptists would laugh at a list of bishops, and then they won't let a man teach until somebody who was ordained has laid his hands on him. That is apostolic succession. They do the Roman thing and deny the Roman word. John Bunyan sat in Bedford jail for twelve years because he preached without permission, and his books are on the shelf in churches that would ask him who authorized him.
+
+And then there are men today who call themselves apostles. I didn't rule that out when I was younger, and in 2002 I was calling missionaries apostles with a little *a*. The word does mean somebody who is sent, so I won't fight over that. But the church is *"built upon the foundation of the apostles and prophets"* (Ephesians 2:20), and nobody pours a foundation twice. I told the Catholic man, *"my apostle today is the Apostle Paul."* I can open his letters any time I want to.
+
+Elijah looked around for the line once, and he thought that he was the end of it. God told him that He had seven thousand men who had never bowed to Baal. Paul says that it's the same now: *"there is a remnant according to the election of grace"* (Romans 11:2-5). Elijah didn't have their names. God had never lost track of one.
+
+That's how He keeps His church. He doesn't have to reach me through a row of dead bishops, because I'm a thought that He is thinking (Appendix J). Every one of His people is as near to Him as Peter was. As I once put it on the forum, *"there are no Grandchildren in God's family."* There are people in those old churches who are resting in Christ, and they're my brothers (Chapter 30). We have the same Father, and neither one of us got Him from a bishop.
+
+The night before He died, Jesus prayed for His apostles, and then He prayed *"for them also which shall believe on me through their word"* (John 17:20). He was praying for you. You have their word, and that's all the succession anybody ever needed.
+
+**For further study:** 1 Kings 19:14-18; Matt. 3:7-10; Matt. 23:8-10; John 8:33-44; John 17:14-21; Acts 1:15-26; Acts 9:10-18; Acts 12:1-2; Acts 13:1-3; Acts 17:11; Acts 20:17-32; Rom. 11:1-6; 1 Cor. 9:1-2; 1 Cor. 15:3-10; 2 Cor. 11:13-15; Gal. 1:1-24; Gal. 2:1-10; Eph. 2:19-22; Eph. 4:11-13; 1 Tim. 4:14; 2 Tim. 1:6; 2 Tim. 2:2; 2 Tim. 3:14-17; Heb. 7:23-25; Jude 3; Rev. 2:2; Rev. 21:14.
+
+<!-- ED2:END -->
+
 ## On Creeds and Confessions
 
 I don't sign confessions. That's the campless identity (Preface), not because confessions are worthless; they're not. The Westminster Confession, the London Baptist Confession, the Heidelberg Catechism: these are serious, careful theological work. I respect them.
@@ -432,3 +466,7 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-vatican1]: First Vatican Council, *Pastor Aeternus* (1870), chapter 2.
 
 [^a5-retractations]: Augustine, *The Retractations*, 20.1, in *The Fathers of the Church* (Washington, D.C.: Catholic University of America Press, 1968).
+
+[^a5-ccc-succession]: *Catechism of the Catholic Church*, 77. On what cannot be transmitted, see 860.
+
+[^a5-irenaeus]: Irenaeus, *Against Heresies*, III.3.1, trans. Alexander Roberts and William Rambaut.

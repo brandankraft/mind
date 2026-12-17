@@ -15724,6 +15724,11 @@
    {
     "phrase": "Eastern Orthodoxy has its own Platonic floor, perhaps even more thoroughly absorbed",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "The churches of the East claim a line too",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -16462,6 +16467,11 @@
    {
     "phrase": "Elijah was so worn out that he asked to die",
     "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "Elijah looked around for the line once",
+    "section": "Appendix A5",
     "edition": 2
    }
   ],
@@ -28434,6 +28444,11 @@
     "phrase": "A branch had just come off",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "The first is Matthias, who took the place of Judas",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -34196,6 +34211,11 @@
    {
     "phrase": "Creeds that function exactly like the magisterium they rejected",
     "section": "Appendix M"
+   },
+   {
+    "phrase": "Other Baptists would laugh at a list of bishops",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "confession functioning as",
@@ -37004,6 +37024,11 @@
     "phrase": "A school can sharpen a gift",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "It recognizes a gift that God gave",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "recognition not sacrament",
@@ -38746,6 +38771,11 @@
    {
     "phrase": "it was the clearest rendering of the eternal covenant that had been given up to that point",
     "section": "Chapter 9"
+   },
+   {
+    "phrase": "If a man had to be in the line, then Paul wasn't",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "received revelation directly; clearest rendering",
@@ -44161,6 +44191,11 @@
     "phrase": "Rome goes a good deal further",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "two thousand years of apostolic succession",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "tradition and magisterium over Scripture",
@@ -46223,6 +46258,11 @@
    {
     "phrase": "always scattered, always accused of being heretics",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "God had never lost track of one",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "according to the election of grace",
@@ -62367,6 +62407,112 @@
    "Keys of the kingdom",
    "Peter, the Apostle",
    "Pope"
+  ]
+ },
+ {
+  "term": "Apostles",
+  "sub": "no successors in the office",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Nobody has met that requirement for a very long time",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "nobody pours a foundation twice",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apostolic succession"
+  ]
+ },
+ {
+  "term": "Apostolic succession",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the apostles laid their hands on bishops",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "A line of men can't keep the truth safe anyway",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "He doesn't have to reach me through a row of dead bishops",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apostles",
+   "Keys of the kingdom",
+   "Ordination",
+   "Remnant"
+  ]
+ },
+ {
+  "term": "Bunyan, John",
+  "sub": "jailed for preaching without permission",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Bunyan sat in Bedford jail for twelve years",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apostolic succession"
+  ]
+ },
+ {
+  "term": "Great Schism (1054)",
+  "sub": "two lines of bishops, each putting the other out",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "they put each other out of the church",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apostolic succession"
+  ]
+ },
+ {
+  "term": "Irenaeus",
+  "sub": "on the lists of bishops",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Irenaeus was dealing with teachers who said",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apostolic succession"
+  ]
+ },
+ {
+  "term": "Trail of Blood, The",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "runs a line of churches all the way back to the beginning",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apostolic succession"
   ]
  }
 ]
