@@ -112,8 +112,8 @@ minor edits need no "new in the Second Edition" label; only new sections and ent
 
 **Small edits are made by the sync (2026-12-16).** A reworded line in a page with no Ed. 2 markers (Appendix B, the
 Preface, the Acknowledgments) is carried into the live page word by word by `sync_edition2.py`, which prints `small edit
-in ...`. It leaves an edit that touches markup (italics, a link, a new paragraph) for a person and says `make this edit by
-hand`; do that and run it again. Either way the page passes only when its words are exactly the build's.
+in ...`. An edit that touches markup (a new italic quote, a link) brings the book's whole paragraph, with its anchors; only
+what it can't place says `make this edit by hand`. Touched-up sections show on What's New as Revised. Either way the page passes only when its words are exactly the build's.
 
 **Related Appendices (2026-12-17).** The list that ends each chapter is made by the build from what the appendices cite.
 The sync puts the build's list into every chapter, so a chapter with nothing new of its own still links to new sections.
