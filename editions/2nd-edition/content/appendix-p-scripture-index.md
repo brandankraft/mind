@@ -348,6 +348,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Proverbs 4:18 - Ch. 9
 - Proverbs 5:18-19 - App. A7
+- Proverbs 11:13 - App. A10 (Ed. 2)
 - Proverbs 12:10 - App. A1
 - Proverbs 12:22 - App. A8 (Ed. 2)
 - Proverbs 13:24 - App. A7
