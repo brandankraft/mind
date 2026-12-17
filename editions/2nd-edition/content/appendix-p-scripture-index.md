@@ -11,6 +11,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Genesis 1:1 - Ch. 4, App. A1, App. N
 - Genesis 1:3 - Ch. 3
+- Genesis 1:21 - App. A1 (Ed. 2)
 - Genesis 1:26 - Ch. 12, Ch. 17
 - Genesis 1:27 - App. A12, App. A6, App. N (Ed. 2)
 - Genesis 1:28 - App. A7
@@ -279,6 +280,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Job 23:13 - App. A3
 - Job 26:7 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Job 38:1 - App. A9
+- Job 38:26 - App. A1 (Ed. 2)
+- Job 38:39 - App. A1 (Ed. 2)
+- Job 40:15 - App. A1 (Ed. 2)
+- Job 40:17 - App. A1 (Ed. 2)
 - Job 42:7 - Ch. 26 (Ed. 2), App. N (Ed. 2)
 
 **Psalm**
@@ -329,6 +334,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 104:5 - App. A1 (Ed. 2)
 - Psalm 104:15 - Ch. 10, App. A7
 - Psalm 104:24 - App. A1 (Ed. 2)
+- Psalm 104:26 - App. A1 (Ed. 2)
 - Psalm 106:15 - App. A9 (Ed. 2)
 - Psalm 110:3 - Ch. 25
 - Psalm 110:4 - App. A9 (Ed. 2)
@@ -418,6 +424,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 44:6 - Ch. 6 (Ed. 2)
 - Isaiah 45:7 - Ch. 1, Ch. 5, Ch. 7, Ch. 11, Ch. 12, Ch. 13, App. A3, App. A9, App. D, App. I, App. J, App. M, App. N, App. O
 - Isaiah 45:9 - App. A7 (Ed. 2)
+- Isaiah 45:18 - App. A1 (Ed. 2)
 - Isaiah 45:23 - App. A3 (Ed. 2)
 - Isaiah 45:24 - App. A3 (Ed. 2)
 - Isaiah 46:10 - Ch. 1, Ch. 5, Ch. 19 (Ed. 2), App. A1 (Ed. 2), App. A11
@@ -1278,7 +1285,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Colossians**
 
 - Colossians 1:15 - Ch. 6
-- Colossians 1:16 - App. A12, App. A8
+- Colossians 1:16 - App. A1 (Ed. 2), App. A12, App. A8
 - Colossians 1:16-17 - Ch. 1, App. H
 - Colossians 1:17 - Ch. 1, Ch. 3, Ch. 5, App. A1, App. I, App. J, App. M, App. N
 - Colossians 1:20 - App. A3 (Ed. 2)
@@ -1367,7 +1374,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Titus**
 
-- Titus 1:2 - Ch. 6 (Ed. 2), App. A8 (Ed. 2)
+- Titus 1:2 - Ch. 6 (Ed. 2), App. A1 (Ed. 2), App. A8 (Ed. 2)
 - Titus 1:5 - App. A5
 - Titus 2:3 - App. A7 (Ed. 2)
 - Titus 2:11 - App. A3 (Ed. 2)
@@ -1523,7 +1530,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 3:12 - App. A1
 - Revelation 3:18 - App. A6
 - Revelation 3:20 - App. A5 (Ed. 2)
-- Revelation 4:11 - Ch. 6 (Ed. 2)
+- Revelation 4:11 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Revelation 5:7-9 - App. A1 (Ed. 2)
 - Revelation 5:8-9 - App. A12
 - Revelation 5:9 - Ch. 25, App. A1, App. A3 (Ed. 2), App. A6, App. A8 (Ed. 2)

@@ -1701,6 +1701,11 @@
    {
     "phrase": "Apparent age is not deception. It's storytelling",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "a novelist who puts an old graveyard in his town isn't lying to anybody",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "storytelling, not deception",
@@ -10711,6 +10716,11 @@
    {
     "phrase": "Everything that exists is a thought in the mind of God, sustained by His will",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "God has made a lot of things that none of us ever saw, and He enjoys them anyway",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -11328,6 +11338,11 @@
    {
     "phrase": "the ground cursed for man's sake (3:17-19), and death",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "God built this stage for a story that already had a curse and a cross in it",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -19420,6 +19435,11 @@
    {
     "phrase": "The fossil record is real. The geological layers are real.",
     "section": "Chapter 4"
+   },
+   {
+    "phrase": "Some of those bones have tooth marks on them",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "as authored context, not deception",
@@ -22057,7 +22077,7 @@
     "section": "Appendix A1"
    },
    {
-    "phrase": "animals, Big Bang, genealogies, the flat earth",
+    "phrase": "animals, Big Bang, genealogies, dinosaurs, the flat earth",
     "section": "Appendix B"
    }
   ],
@@ -63995,6 +64015,53 @@
   ],
   "see_also": [
    "Burial and cremation"
+  ]
+ },
+ {
+  "term": "Dinosaurs",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "somebody on my old forum who went by Stabby asked us",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Did one of them ever walk across it? I don't know",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "So why dinosaurs? This is the part I'm surest of",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "That covers the Tyrannosaurus, little arms and all",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Animals",
+   "Apparent age",
+   "Behemoth and leviathan",
+   "Fossil record"
+  ]
+ },
+ {
+  "term": "Behemoth and leviathan",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "What about behemoth and leviathan? I lean toward real animals",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Dinosaurs",
+   "Job"
   ]
  }
 ]

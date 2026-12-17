@@ -627,6 +627,28 @@ The age of the earth, the days of creation, the gaps in the genealogies: these a
 
 **For further study:** Gen. 1:1; Gen. 5:1-32; Gen. 10:1-32; Gen. 11:10-32; 1 Chron. 1:1-54; Matt. 1:1-17; Luke 3:23-38; John 1:1-3; Acts 17:26; Rom. 1:20; Col. 1:16; Heb. 1:10; Heb. 11:3; 2 Pet. 3:8.
 
+<!-- ED2:START "On Dinosaurs" section, added in the Second Edition, December 2026 -->
+
+## On Dinosaurs
+
+*This section is new in the upcoming Second Edition.*
+
+In 2002 somebody on my old forum who went by Stabby asked us, "Why dinosaurs?" It wasn't meant to start a fight about evolution. Stabby wanted to know what they were for, and said that they were *"very alien to any message of Christ."* It went on for two threads. People brought up behemoth, they passed along some websites, and one of them suggested fertilizer. I ran the place, and I never said a word. But Stabby wrote something in the second thread that stops me now: *"dinosaurs represent a powerful idea in the mind of God."* That was years before I had a sentence of my own.
+
+I don't know what to tell you about dinosaurs, so this is only a lean. I said in Chapter 4 that God wrote a world with a history that precedes page one, and I'd put the dinosaurs there. God thought every one of them, down to the teeth, and they belong to this world the way a backstory belongs to a novel. Did one of them ever walk across it? I don't know. I can't go back in time and look, and nothing would surprise me either way. Somebody will say that if they never did, then the bones are a lie, and God *"cannot lie"* (Titus 1:2). But a novelist who puts an old graveyard in his town isn't lying to anybody. And God made *"every living creature that moveth"* (Genesis 1:21), so the dinosaurs may well have been in that crowd.
+
+Some of those bones have tooth marks on them. In the beginning God gave the animals *"every green herb for meat"* (Genesis 1:30), so what is all that killing doing in the ground? I think it belongs there. God didn't add the fall to the story later. The Lamb was *"slain from the foundation of the world"* (Revelation 13:8), so God built this stage for a story that already had a curse and a cross in it. I'd expect to find death under the floor. And God isn't embarrassed by sharp teeth. *"Wilt thou hunt the prey for the lion?"* He asks Job (Job 38:39), because He's the one who does it.
+
+What about behemoth and leviathan? I lean toward real animals that Job could have gone and seen, maybe the hippopotamus and the crocodile. God says, *"Behold now behemoth"* (Job 40:15), and that wouldn't mean much if there wasn't one to behold. The King James translators weren't sure either, and they put "the Elephant, as some think" in the margin. I'll admit that behemoth *"moveth his tail like a cedar"* (Job 40:17), and a hippo's tail is nothing like a cedar.
+
+So why dinosaurs? This is the part I'm surest of. They're for God. *"Thou hast created all things, and for thy pleasure they are and were created"* (Revelation 4:11). Psalm 104:26 says that He made leviathan *"to play"* in the sea. He asks Job who makes it rain *"on the earth, where no man is"* (Job 38:26). God has made a lot of things that none of us ever saw, and He enjoys them anyway. Isaiah says He formed the earth *"to be inhabited"* (Isaiah 45:18), so He had us in mind too. Maybe that's why He let us dig them up.
+
+Stabby couldn't see what any of it had to do with Christ. Paul says that *"all things were created by him, and for him"* (Colossians 1:16). That covers the Tyrannosaurus, little arms and all.
+
+**For further study:** Gen. 1:20-25; Gen. 1:29-31; Ex. 20:11; Job 38:25-27; Job 38:39-41; Job 40:15-24; Job 41:1-34; Ps. 104:21-31; Ps. 148:7-10; Eccl. 3:11; Isa. 45:18; Rom. 8:19-22; Col. 1:16-17; Titus 1:2; Rev. 4:11; Rev. 13:8.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Flat Earth" section, added in the Second Edition, December 2026 -->
 
 ## On the Flat Earth
