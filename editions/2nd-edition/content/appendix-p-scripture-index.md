@@ -662,6 +662,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 10:18 - Ch. 13, App. A2
 - Luke 10:19 - App. A2
 - Luke 10:21 - App. A1 (Ed. 2)
+- Luke 10:34 - App. A4 (Ed. 2)
 - Luke 11:52 - App. A5 (Ed. 2)
 - Luke 12:47-48 - Ch. 28, App. A6, App. N (Ed. 2)
 - Luke 13:4-5 - App. A9
@@ -685,7 +686,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 22:32 - App. A3 (Ed. 2)
 - Luke 22:36 - App. A8
 - Luke 22:38 - App. A8
-- Luke 22:42 - App. A1
+- Luke 22:42 - App. A1, App. A4 (Ed. 2)
 - Luke 22:44 - App. E
 - Luke 23:34 - Ch. 30
 - Luke 23:39-43 - App. A10
@@ -739,6 +740,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 8:58 - Ch. 2 (Ed. 2), Ch. 6 (Ed. 2)
 - John 8:59 - App. A8 (Ed. 2)
 - John 9:1-7 - App. A7 (Ed. 2)
+- John 9:2-3 - App. A4 (Ed. 2)
 - John 9:6-7 - App. A1
 - John 9:16 - App. A1
 - John 9:31 - App. A9 (Ed. 2)
@@ -878,6 +880,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 22:12 - Ch. 22 (Ed. 2)
 - Acts 22:16 - Ch. 22 (Ed. 2)
 - Acts 26:10 - App. A7
+- Acts 28:8 - App. A4 (Ed. 2)
 
 **Romans**
 
@@ -943,7 +946,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:20-21 - Ch. 11, App. A1
 - Romans 8:21 - App. A1
 - Romans 8:22-23 - App. E
-- Romans 8:23 - Ch. 27, App. A6
+- Romans 8:23 - Ch. 27, App. A4 (Ed. 2), App. A6
 - Romans 8:24-25 - Ch. 27
 - Romans 8:26 - App. A9 (Ed. 2), App. E
 - Romans 8:26-27 - App. A1
@@ -1127,7 +1130,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 11:14 - App. A2
 - 2 Corinthians 12:7 - App. A2
 - 2 Corinthians 12:8-9 - App. A9 (Ed. 2)
-- 2 Corinthians 12:9 - App. A9
+- 2 Corinthians 12:9 - App. A4 (Ed. 2), App. A9
 
 **Galatians**
 
@@ -1224,6 +1227,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:10-11 - Ch. 28
 - Philippians 2:12 - Ch. 18, App. A3 (Ed. 2)
 - Philippians 2:13 - Ch. 2, Ch. 16, Ch. 18, Ch. 21, Ch. 25, App. E, Epilogue
+- Philippians 2:27 - App. A4 (Ed. 2)
 - Philippians 3:9 - App. A3 (Ed. 2)
 - Philippians 3:19 - App. A7
 - Philippians 3:20 - App. A8 (Ed. 2)
@@ -1299,7 +1303,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 4:14 - App. A5 (Ed. 2)
 - 1 Timothy 5:8 - App. A8
 - 1 Timothy 5:17 - App. A5
-- 1 Timothy 5:23 - App. A7
+- 1 Timothy 5:23 - App. A4 (Ed. 2), App. A7
 - 1 Timothy 6:16 - App. N (Ed. 2)
 
 **2 Timothy**
@@ -1320,6 +1324,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Timothy 3:16-17 - App. A12
 - 2 Timothy 4:2 - App. A5 (Ed. 2)
 - 2 Timothy 4:16-17 - Epilogue
+- 2 Timothy 4:20 - App. A4 (Ed. 2)
 
 **Titus**
 
@@ -1391,7 +1396,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 2:19 - Ch. 16
 - James 2:25 - App. A8 (Ed. 2)
 - James 3:9 - Ch. 12, Ch. 26
+- James 4:15 - App. A4 (Ed. 2)
 - James 5:7 - App. A10
+- James 5:14-15 - App. A4 (Ed. 2)
+- James 5:15 - App. A4 (Ed. 2)
 - James 5:16 - App. A10 (Ed. 2)
 
 **1 Peter**

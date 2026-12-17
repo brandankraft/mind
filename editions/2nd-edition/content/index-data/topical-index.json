@@ -15621,6 +15621,11 @@
     "phrase": "no bishop over the elders, and no pastor over them either",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "The sick man sends for them, and they come to him",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -20153,6 +20158,11 @@
    {
     "phrase": "not through faith healers with microphones",
     "section": "Appendix A4"
+   },
+   {
+    "phrase": "Nobody is standing in line to see a man on a stage",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "distortion of the gift of healing",
@@ -20463,6 +20473,11 @@
    {
     "phrase": "I closed the letter with something John Gill wrote to a friend when he was near death",
     "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "Gill leaned toward another answer, a gift of healing that has ceased",
+    "section": "Appendix A4",
     "edition": 2
    }
   ],
@@ -39375,6 +39390,11 @@
    {
     "phrase": "Prayer is not changing God's mind. Prayer is participating in the",
     "section": "Appendix A11"
+   },
+   {
+    "phrase": "He ordained the prayer, too, so I ask Him, and I ask Him again the next day",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "ordained means, not changing God's mind",
@@ -55765,7 +55785,7 @@
     "section": "Appendix A4"
    },
    {
-    "phrase": "Tongues are languages. Conscience is the application layer's awareness",
+    "phrase": "Tongues are languages. Praying for the sick",
     "section": "Appendix B"
    },
    {
@@ -60345,6 +60365,11 @@
     "phrase": "I'm not against the medicine either",
     "section": "Appendix A9",
     "edition": 2
+   },
+   {
+    "phrase": "So pray for the man, and drive him to the doctor",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -62981,6 +63006,109 @@
   ],
   "see_also": [
    "Confession of sin"
+  ]
+ },
+ {
+  "term": "Sick, praying for the",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "James tells us to do it",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "If healing depends on faith, then every funeral is somebody's fault",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "Some people say that the if shows a lack of faith",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "He may need somebody to come and say it to him",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Healing, gift of",
+   "Prayer",
+   "Faith healers"
+  ]
+ },
+ {
+  "term": "James 5:14-15 (the prayer of faith shall save the sick)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So what does James promise",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sick, praying for the"
+  ]
+ },
+ {
+  "term": "Anointing with oil",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "people in those days saw oil as medicine",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Physicians",
+   "Sick, praying for the"
+  ]
+ },
+ {
+  "term": "Simpson, A. B.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A. B. Simpson, who founded the Christian and Missionary Alliance",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sick, praying for the"
+  ]
+ },
+ {
+  "term": "Trophimus",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "he left his own friend Trophimus behind, sick",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sick, praying for the"
+  ]
+ },
+ {
+  "term": "Resurrection of the body",
+  "sub": "the healing Christ bought",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Simpson was right that Christ bought me a body with nothing wrong with it",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sick, praying for the"
   ]
  }
 ]

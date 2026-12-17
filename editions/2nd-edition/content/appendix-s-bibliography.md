@@ -158,7 +158,7 @@ Calvin, John. *Institutes of the Christian Religion.* I.16.8, answering the char
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. II.16.10, on the creed's descent into hell. Quoted in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
 
-*Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. Paragraphs 77 and 860, on bishops as the apostles' successors and on what cannot be transmitted, are quoted in On Apostolic Succession. *New in the upcoming Second Edition.*
+*Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. Paragraphs 77 and 860, on bishops as the apostles' successors and on what cannot be transmitted, are quoted in On Apostolic Succession. Paragraph 1516, on who may anoint the sick, is quoted in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
 
 Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. *New in the upcoming Second Edition.*
 
@@ -202,7 +202,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 
@@ -463,6 +463,8 @@ Pope Paul VI. *Humanae Vitae* (On the Regulation of Birth). Encyclical. Vatican 
 Scofield, C. I., ed. *The Scofield Reference Bible.* New York: Oxford University Press, 1909. The annotated Bible that systematized and popularized dispensationalism, engaged in Chapter 27.
 
 <!-- ED2:START -->
+
+Simpson, A. B. *The Gospel of Healing.* Late nineteenth century. https://online.ambrose.edu/alliancestudies/simpson/gosheal1.htm. Teaches that Christ bore His people's sicknesses as He bore their sins, so that healing may be claimed now. Answered in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
 
 Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
 

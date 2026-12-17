@@ -45,6 +45,34 @@ Paul's instructions in 1 Corinthians 14 confirm this. *"If any man speak in an u
 
 **For further study:** Mark 16:17-18; Acts 10:44-46; Acts 19:6; Rom. 12:6-8; 1 Cor. 12:4-11; 1 Cor. 12:28-31; 1 Cor. 13:8-10; 1 Cor. 14:1-5; 1 Cor. 14:22-25; 1 Cor. 14:33-40; Eph. 4:7-13; 1 Pet. 4:10-11.
 
+<!-- ED2:START "On Praying for the Sick" section, added in the Second Edition, December 2026 -->
+
+## On Praying for the Sick
+
+*This section is new in the upcoming Second Edition.*
+
+In 2003 a man on my old forum asked me where I stood on healing. I told him, *"If I'm sick I ask God to heal me; I will ask my church to pray for me."* That's still where I stand. In 2008 Angie had a stomach bug, and I asked the whole forum to pray for her.
+
+James tells us to do it. *"Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord: And the prayer of faith shall save the sick, and the Lord shall raise him up"* (James 5:14-15). The sick man sends for them, and they come to him. Nobody is standing in line to see a man on a stage. I said back then that if the faith healers want to show off the gift, *"they should go to the hospitals and relieve some of the doctors of their duties."*
+
+But James does say *shall*. A. B. Simpson, who founded the Christian and Missionary Alliance, built a lot on that verse. He pointed out that James gave this to the ordinary elders of every church, and he's right, so I can't get around it by saying that the apostles are dead. He also said that Christ carried off our sicknesses "in the same full sense as He has borne our sins." And he said that Jesus "threw the responsibility of man's suffering on his own unbelief."[^a4-simpson]
+
+I can't go there with him. Christians have been praying for their sick for two thousand years, and all of those Christians died of something. If healing depends on faith, then every funeral is somebody's fault. I've never wanted to say that to a widow.
+
+Look at Paul. On the island of Melita he prayed for a stranger's father, and the man got well (Acts 28:8). But he left his own friend Trophimus behind, sick (2 Timothy 4:20). He told Timothy to take a little wine for his stomach (1 Timothy 5:23). He asked the Lord three times to take away his own thorn, and the answer was, *"My grace is sufficient for thee"* (2 Corinthians 12:9). I don't think Paul was short on faith. When a verse in James sounds like it promises more than Paul ever got, I let Paul help me read it (Chapter 26).
+
+James helps too. One chapter earlier he wrote, *"ye ought to say, If the Lord will, we shall live, and do this, or that"* (James 4:15). So I pray, *if it be Your will.* Some people say that the *if* shows a lack of faith. Jesus prayed, *"Father, if thou be willing, remove this cup from me"* (Luke 22:42), and nobody ever had more faith than He did.
+
+So what does James promise? He says that the Lord will raise the man up, and the Lord has more than one way to do it. Epaphroditus was *"sick nigh unto death: but God had mercy on him"* (Philippians 2:27), and he got out of bed. Others don't, and I told the forum that God *"may heal him by bringing him to heaven."* Simpson was right that Christ bought me a body with nothing wrong with it. He was early. Paul says that we're still *"waiting for the adoption, to wit, the redemption of our body"* (Romans 8:23), and I'll have mine at the resurrection (Chapter 29). Either way it's God who does the healing. He ordained the prayer, too, so I ask Him, and I ask Him again the next day.
+
+What about the oil? The Samaritan poured oil and wine on a beaten man's wounds (Luke 10:34). John Gill says that some take James to mean the same kind of thing, so that "these elders used ordinary medicine, as well as prayer."[^a4-gill] Gill leaned toward another answer, a gift of healing that has ceased, and Simpson said that it couldn't be medicine because an elder isn't a doctor. But people in those days saw oil as medicine, and I think that's what it was. So pray for the man, and drive him to the doctor. Rome made a sacrament out of this oil, and her catechism says that "only priests" may give it.[^a4-ccc] James asked for some elders.
+
+Then James adds, *"and if he have committed sins, they shall be forgiven him"* (James 5:15). He says *if*. The disciples saw a blind man and wanted to know whose sin had caused it, and Jesus told them that it wasn't his and it wasn't his parents' (John 9:2-3). Nobody ought to stand beside a sickbed and go looking for the sin that put a man there. If he belongs to Christ, God never held his sins against him (Chapter 15). But it's hard to remember that at three in the morning when you can't breathe. He may need somebody to come and say it to him.
+
+**For further study:** Num. 12:13; 2 Sam. 12:15-23; 2 Kings 20:1-7; Job 42:7-10; Ps. 103:2-5; Matt. 8:14-17; Mark 6:13; Luke 10:34; Luke 22:42; John 9:1-3; John 11:3-4; Acts 28:8-9; Rom. 8:22-27; 1 Cor. 12:9; 1 Cor. 12:28-30; 2 Cor. 12:7-10; Phil. 2:25-30; Phil. 3:20-21; 1 Tim. 5:23; 2 Tim. 4:20; James 4:13-15; James 5:13-18; 1 John 5:14-15.
+
+<!-- ED2:END -->
+
 ## On the Conscience
 
 The conscience is the application layer's awareness of the firmware's state. It is the interface between the conscious mind and the boot parameters.
@@ -130,3 +158,9 @@ We preach to the whole person, the understanding AND the affections. We long to 
 ## A Final Word
 
 The Spirit's gifts are authored. The Spirit's baptism is authored. The person who receives is authored. There is no tension between the sovereign work of the Spirit and the architecture of the creature He works on, because the Spirit authored the architecture in the first place.
+
+[^a4-simpson]: A. B. Simpson, *The Gospel of Healing*, chapter 1, "The Scriptural Foundation." *New in the upcoming Second Edition.*
+
+[^a4-gill]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on James, chapter 5, verse 14. *New in the upcoming Second Edition.*
+
+[^a4-ccc]: *Catechism of the Catholic Church*, paragraph 1516. *New in the upcoming Second Edition.*

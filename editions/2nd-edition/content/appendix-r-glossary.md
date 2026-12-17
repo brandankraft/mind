@@ -943,6 +943,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Praying for the sick.** What James tells a sick believer to ask of the elders (James 5:14-15). God does the healing, and He ordained the prayer. A man who isn't healed hasn't failed in his faith, because Paul left Trophimus sick and kept his own thorn. The Lord raises His people up from the bed or at the resurrection. The oil was medicine. See Extreme unction, Confession of sin, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Pre-existence of souls.** The belief, found in Plato and Origen, that a soul lives before its body is born. The framework rejects it. God's thought of a person has no beginning, but the person does. God *"calleth those things which be not as though they were"* (Romans 4:17), and He *"formeth the spirit of man within him"* (Zechariah 12:1). Only Christ existed before He was born. See Origen, Eternality, and Chapter 2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
