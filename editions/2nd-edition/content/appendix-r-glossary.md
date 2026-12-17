@@ -325,7 +325,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Dinosaurs.** Creatures God thought, made for His own pleasure (Revelation 4:11). The author leans toward reading them as part of the world's backstory (Chapter 4) and doesn't know whether one ever walked the earth. Behemoth and leviathan (Job 40-41) were more likely animals that Job could have seen. See Evolution, Supralapsarianism, and Appendix A1. *New in the upcoming Second Edition.*
+**Dinosaurs.** Creatures God thought, made for His own pleasure (Revelation 4:11). The author doesn't know whether they walked the earth or belong to the world's backstory (Chapter 4), or whether behemoth and leviathan (Job 40-41) were dinosaurs. See Evolution, Supralapsarianism, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
