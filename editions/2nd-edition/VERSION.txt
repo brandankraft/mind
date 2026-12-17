@@ -1,4 +1,4 @@
 version: 2.0.0
 version_date: December 17, 2026
-git_hash: ea167f9
-build_timestamp: 2026-12-17 16:29 UTC
+git_hash: f95b850
+build_timestamp: 2026-12-17 17:06 UTC
