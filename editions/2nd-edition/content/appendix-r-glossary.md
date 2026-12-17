@@ -643,6 +643,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Irving, Edward.** Scottish preacher (1792-1834) who taught that Christ took our fallen human nature and, by the Spirit, never sinned in it. Rejected. God authors each person's nature directly, and He authored a holy one for His Son in the womb of Mary (Luke 1:35). *"The likeness of sinful flesh"* (Romans 8:3) means that the flesh was real and that the sin was not His. See Impeccability, Virgin birth, Chapter 11, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Irresistible grace.** The fourth point of Calvinism, affirmed. In the framework it IS the firmware flash: the Spirit changes the boot parameters beneath awareness, and the application layer always follows. It is not the will overpowered but the will rewritten -- He changes what the will *wants*. The drawing always arrives at its destination, because the drawing and the destination are the same work. Distinguished from the hardware interrupt, a direct conscious nudge; irresistible grace is the deep flash the creature cannot resist because it cannot reach the layer where it happens. See Firmware flash, Regeneration, Root access, Hardware interrupt, Effectual calling, TULIP, and Chapters 16 and 25.
 
 **Isangeloi.** Greek *"equal unto the angels"* (Luke 20:36). The framework reads the equivalence at the specific predicates Luke names in the same verse: not dying any more, being children of God, being the children of the resurrection. The equivalence is at immortality and resurrection-sonship, not at total state-identity with angels. The saints remain embodied image-bearers, male and female, who were created very good and are perfected at the resurrection rather than unmade. See Appendix A6, *On Luke 20, Romans 7, and the Harder Passages.*

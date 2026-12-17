@@ -442,6 +442,12 @@ Horton, Michael S. "Panentheism and Jonathan Edwards." *Modern Reformation*, Apr
 
 Hynek, J. Allen. *The UFO Experience: A Scientific Inquiry.* Chicago: Henry Regnery, 1972. The founding astronomer of serious UFO study, whose later interdimensional turn is engaged in Appendix A8.
 
+<!-- ED2:START -->
+
+Irving, Edward. *The Collected Writings of Edward Irving.* Edited by G. Carlyle. Vol. 5. London: Alexander Strahan, 1866. https://archive.org/details/collectedwriting05irvi. His sermons on the incarnation, where he teaches that Christ took a fallen human nature and never sinned in it. Answered in Appendix A1, On Whether Christ Took a Fallen Nature. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Johnson, Phil. Correspondence regarding pristinegrace.org and the charge of "hyper-Calvinism." See Appendix K.
 
 <!-- ED2:START -->

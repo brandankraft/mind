@@ -135,6 +135,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Numbers 12:3 - App. A7 (Ed. 2)
 - Numbers 21:4-9 - Ch. 9
 - Numbers 21:8 - Ch. 9
+- Numbers 21:8-9 - App. A1 (Ed. 2)
 - Numbers 22:28 - App. A9
 - Numbers 23:19 - Ch. 7
 - Numbers 23:21 - Ch. 15
@@ -656,6 +657,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 1:35 - App. A1 (Ed. 2)
 - Luke 1:38 - App. A1
 - Luke 1:44 - App. E
+- Luke 1:47 - App. A1 (Ed. 2)
 - Luke 2:1 - App. A3 (Ed. 2)
 - Luke 2:21 - App. A6 (Ed. 2)
 - Luke 2:29 - App. A3 (Ed. 2)
@@ -721,6 +723,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 2:10 - App. A7
 - John 3:3 - App. A3 (Ed. 2)
 - John 3:8 - App. A3, App. A9, App. E
+- John 3:14 - App. A1 (Ed. 2)
 - John 3:14-15 - Ch. 9
 - John 3:16 - Ch. 9, App. A1, App. A3 (Ed. 2), App. N
 - John 3:19 - Ch. 25
@@ -949,7 +952,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 7:21 - Ch. 18 (Ed. 2)
 - Romans 8:1 - App. A11, App. A5 (Ed. 2), App. A7
 - Romans 8:2 - Ch. 20
-- Romans 8:3 - Ch. 21
+- Romans 8:3 - Ch. 21, App. A1 (Ed. 2)
 - Romans 8:3-4 - Ch. 20
 - Romans 8:7-8 - Ch. 25
 - Romans 8:8 - App. A9 (Ed. 2)
@@ -1381,6 +1384,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 7:3 - App. A9 (Ed. 2)
 - Hebrews 7:21 - App. A9 (Ed. 2)
 - Hebrews 7:25 - Ch. 25
+- Hebrews 7:26 - App. A1 (Ed. 2)
 - Hebrews 8:10 - Ch. 20
 - Hebrews 9:12 - Ch. 2, Ch. 6, Ch. 15, Ch. 25
 - Hebrews 9:28 - Ch. 25, Ch. 27
@@ -1428,6 +1432,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 1:3-5 - Ch. 25
 - 1 Peter 1:11 - App. A3 (Ed. 2)
 - 1 Peter 1:18-19 - App. A1
+- 1 Peter 1:19 - App. A1 (Ed. 2)
 - 1 Peter 1:20 - Ch. 15, App. N (Ed. 2)
 - 1 Peter 2:4-6 - App. A5 (Ed. 2)
 - 1 Peter 2:5 - App. N (Ed. 2)

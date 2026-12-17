@@ -225,6 +225,30 @@ This matters to me on the days when I've done badly. My righteousness is His obe
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Whether Christ Took a Fallen Nature" section, added in the Second Edition, December 2026 -->
+
+## On Whether Christ Took a Fallen Nature
+
+*This section is new in the upcoming Second Edition.*
+
+Edward Irving was a Scottish preacher who drew great crowds in London in the 1820s. In 1833 the Church of Scotland put him out of the ministry. He had been teaching that when the Son of God became a man, He took the same fallen nature that the rest of us are born with.
+
+Irving never said that Jesus sinned. He said that "if He sinned, atonement and reconciliation are made void for ever." He thought that the Spirit held that nature down all of Jesus' life, and that He won because He never once gave in to it. He was trying to keep Jesus close to us. I understand that, but I think he was badly wrong.
+
+Here is his best argument. Christ must have taken a fallen nature, he said, "because there was no other in existence to take." Everybody came from Adam, and Adam fell. The only way around it that Irving could see was Rome's way, where God makes Mary sinless first so that she can have a sinless child. He called that "a figment of Romish superstition."[^a1-irving] He was right about Rome. Mary called God *"my Saviour"* (Luke 1:47), and people who have never sinned don't need one.
+
+But Irving and Rome made the same mistake. They both thought that God had to work with what came down the family line. He doesn't. I didn't catch my sin nature from Adam. God authored it, the way He authors every one of us (Chapter 11). So when He sent His Son, He didn't have to search the world for a clean nature. He authored a holy one, in the womb of a woman who was a sinner. The angel told Mary how: *"The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee: therefore also that holy thing which shall be born of thee shall be called the Son of God"* (Luke 1:35). He was holy before He was born.
+
+Irving leaned on Romans 8:3, where Paul says that God sent *"his own Son in the likeness of sinful flesh."* Paul chose that word *likeness*. The flesh was real. Jesus got tired, He bled, and He could die. If you had passed Him on the road, you'd have taken Him for one more sinner. Moses once put a brass serpent on a pole, and the people who were dying of snakebite looked at it and lived (Numbers 21:8-9). It had the shape of the thing that was killing them, and there was no poison in it. Jesus said that the serpent was about Him (John 3:14).
+
+Somebody will say that He can't have been a real man, then. Hebrews says that *"in all things it behoved him to be made like unto his brethren"* (Hebrews 2:17). He was made like us in everything that makes a man a man, and sin isn't on that list. I'll still be a man when my old nature is gone (Chapter 29). I'll be more of one.
+
+A lot hangs on this. The lamb had to be *"without blemish and without spot"* (1 Peter 1:19). If Christ had a fallen nature of His own, then He had something of His own to put right, and He'd have needed a priest too. *"For such an high priest became us, who is holy, harmless, undefiled, separate from sinners"* (Hebrews 7:26). There was sin on Him at the cross, and it was all mine. He didn't bring any with Him.
+
+**For further study:** Ex. 12:5; Num. 21:4-9; Ps. 22:9-10; Isa. 7:14; Isa. 53:9; Luke 1:26-38; Luke 1:46-47; John 1:14; John 3:14-15; John 14:30; Rom. 8:3; 2 Cor. 5:21; Gal. 4:4; Phil. 2:5-8; Heb. 2:14-18; Heb. 4:15; Heb. 7:26-27; Heb. 10:5; 1 Pet. 1:18-19; 1 Pet. 2:22-24; 1 John 3:5.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Day He Did Not Know" section, added in the Second Edition, December 2026 -->
 
 ## On the Day He Did Not Know
@@ -726,3 +750,5 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-anselm]: Anselm, *Cur Deus Homo*, trans. James Gardiner Vose (1854-1855): the devil's claim, I.7; mercy alone, I.12; honor and justice, I.13; necessity, II.18. *New in the upcoming Second Edition.*
 
 [^a1-athanasius]: Athanasius, *Against the Arians*, Discourse III.43 (*Nicene and Post-Nicene Fathers*, series 2, vol. 4). *New in the upcoming Second Edition.*
+
+[^a1-irving]: Edward Irving, *The Collected Writings of Edward Irving*, ed. G. Carlyle, vol. 5 (London: Alexander Strahan, 1866), 115-16. The first quotation is from page 137. On the Spirit and that nature, see his preface at 563-64. *New in the upcoming Second Edition.*
