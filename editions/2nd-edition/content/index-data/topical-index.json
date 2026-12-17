@@ -7253,6 +7253,11 @@
     "phrase": "Yes, and I won't draw it for you",
     "section": "Chapter 21",
     "edition": 2
+   },
+   {
+    "phrase": "Believe in Jesus, and read what you please",
+    "section": "Chapter 21",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -8238,6 +8243,11 @@
    },
    {
     "phrase": "Cole was born in 2004",
+    "section": "Chapter 21",
+    "edition": 2
+   },
+   {
+    "phrase": "I read Harry Potter out loud to him",
     "section": "Chapter 21",
     "edition": 2
    }
@@ -25101,6 +25111,11 @@
    {
     "phrase": "like Adam, they have transgressed the covenant",
     "section": "Chapter 11"
+   },
+   {
+    "phrase": "Hosea had to buy his own wife",
+    "section": "Chapter 21",
+    "edition": 2
    }
   ],
   "sub": "his marriage as type; \"like Adam\" disputed",
@@ -42892,6 +42907,11 @@
    {
     "phrase": "Jesus depicted Himself in parables (the Vine, the Shepherd, the Bridegroom",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "I have a better answer now, and it's that God tells stories",
+    "section": "Chapter 21",
+    "edition": 2
    }
   ],
   "sub": "as theological vehicle",
@@ -43369,6 +43389,11 @@
    {
     "phrase": "Premarital sex. Pornography. Masturbation.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "It simulates the intimacy that God made for a husband and a wife",
+    "section": "Chapter 21",
+    "edition": 2
    }
   ],
   "sub": "inverts the invisible/visible order",
@@ -50931,6 +50956,11 @@
    {
     "phrase": "Daniel says how long the shame lasts",
     "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "I thought of my Lord dying for my shame",
+    "section": "Chapter 21",
     "edition": 2
    }
   ],
@@ -63690,6 +63720,65 @@
   "see_also": [
    "Christian liberty",
    "Conscience, liberty of"
+  ]
+ },
+ {
+  "term": "Novels and movies",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "For some people the trouble goes deeper than which story it is",
+    "section": "Chapter 21",
+    "edition": 2
+   },
+   {
+    "phrase": "I don't think He minds the form",
+    "section": "Chapter 21",
+    "edition": 2
+   },
+   {
+    "phrase": "Some true things are hard to look at",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Christian liberty",
+   "Parable",
+   "Pre-Paid (novel)"
+  ]
+ },
+ {
+  "term": "Pre-Paid (novel)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "is a novel about a girl named Josie",
+    "section": "Chapter 21",
+    "edition": 2
+   },
+   {
+    "phrase": "I didn't clean up the hotel rooms",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Novels and movies"
+  ]
+ },
+ {
+  "term": "Passion of the Christ, The (film)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "In 2004 I was hard on The Passion of the Christ",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Novels and movies"
   ]
  }
 ]

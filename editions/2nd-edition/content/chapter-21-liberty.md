@@ -172,6 +172,28 @@ Is there a line? Yes, and I won't draw it for you. If I did, somebody would have
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Novels and Movies" section, added in the Second Edition, December 2026 -->
+
+## On Novels and Movies
+
+*This section is new in the upcoming Second Edition.*
+
+In 2001 Harry Potter came up on my old forum. I said that I had never read it, and that from what godly people told me, I needed to stay away from it. By 2005 I had loosened up. I wrote, *"I leave this to the liberty of the believer,"* and *"I won't tell people what to see and what not to see."* Then I had a boy who was old enough for it, and I read Harry Potter out loud to him. We loved it.
+
+For some people the trouble goes deeper than which story it is. That same year somebody brought us an article by Richard Smit, a Protestant Reformed minister. He said that the root issue "is not the evil of the sinful content of drama, but the form of drama itself."[^c21-smit] An actor pretends to be somebody he isn't, so all of it has to go. I answered that I watched a lot of baseball and *Leave It to Beaver.*
+
+I have a better answer now, and it's that God tells stories. David took another man's wife and had the man killed, and God sent the prophet Nathan to him with a story about a rich man and a poor man's lamb. David was furious at a man who never existed. Then Nathan said, *"Thou art the man"* (2 Samuel 12:7). Jesus taught the crowds that way, and *"without a parable spake he not unto them"* (Matthew 13:34). And I've said all along that the whole world is a story God is telling (Chapter 2). I don't think He minds the form.
+
+So I wrote one myself. *Pre-Paid* is a novel about a girl named Josie who is sold night after night, and a man who won't buy what he means to be given. I wanted a practical way to teach what's in this book, and there's a study guide at the end that gives the Scripture behind the pictures. It's free to read at prepaidnovel.com.
+
+I didn't clean up the hotel rooms, and some Christians won't like that. The Bible got there first. Hosea had to buy his own wife for fifteen pieces of silver (Hosea 3:2), and Ezekiel 23 is darker about that life than my novel ever gets. I said in the study guide that the prophets refuse to let it be romantic, and they refuse to let it be vague, "because a vague horror asks for no rescue." If I hide what she was saved from, nobody will understand what it cost to save her.
+
+I don't have all of this worked out. In 2004 I was hard on *The Passion of the Christ,* because I said that it made Mary a co-redeemer. But I watched it, and it made me faint, and I nearly threw up. I've never settled that with my theology. I only know that it showed me the wickedness and the cruelty and the shame of the cross, and I thought of my Lord dying for my shame.
+
+Is there a line? It's the same answer as Halloween, except that I'll tell you one thing that's over it. Pornography is. It simulates the intimacy that God made for a husband and a wife (Appendix A7). As for the rest, Paul gives us a list of what to think about, and the first thing on it is *"whatsoever things are true"* (Philippians 4:8). Some true things are hard to look at. Believe in Jesus, and read what you please.
+
+<!-- ED2:END -->
+
 ## Modesty
 
 I've been in churches where the dress code was stricter than the theology. Where hemlines were policed more carefully than doctrine. Where a woman's spiritual maturity was measured by the length of her skirt rather than the depth of her faith. And I've watched it do exactly what the law always does: produce external conformity while crushing the heart underneath.
@@ -244,6 +266,8 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **Meat offered to idols, and days like Halloween (new in the upcoming Second Edition):** Deut. 18:10-12; Rom. 14:5-6; Rom. 14:13-23; 1 Cor. 8:1-13; 1 Cor. 10:23-33; Gal. 5:1; Eph. 4:25; Col. 2:16-17; Titus 1:15.
 
+**Stories, parables, and what to think about (new in the upcoming Second Edition):** Judg. 9:7-15; 2 Sam. 12:1-7; Ezek. 16:1-14; Ezek. 23:1-49; Hos. 3:1-3; Matt. 13:34-35; Luke 15:11-32; Acts 17:28; Phil. 4:8.
+
 <!-- ED2:END -->
 
 **Modesty as heart posture, not dress code:** 1 Tim. 2:9-10; 1 Pet. 3:3-4; 1 Sam. 16:7; Prov. 31:30; Isa. 3:16-24; Matt. 23:25-28.
@@ -258,3 +282,5 @@ The following passages speak to the themes of this chapter and are commended to 
 
 
 [^c21-augustine]: Augustine, *Homilies on the First Epistle of John* (*In Epistolam Ioannis ad Parthos tractatus*), Tractate 7.8: "Dilige, et quod vis fac" -- "Love, and do what you will."
+
+[^c21-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the author's forum on July 27, 2005. *New in the upcoming Second Edition.*

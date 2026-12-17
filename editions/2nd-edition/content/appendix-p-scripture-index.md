@@ -210,6 +210,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 2 Samuel 9:1 - App. A5 (Ed. 2)
 - 2 Samuel 11:15 - App. A8 (Ed. 2)
+- 2 Samuel 12:7 - Ch. 21 (Ed. 2)
 - 2 Samuel 12:8 - App. A7 (Ed. 2)
 - 2 Samuel 12:13 - App. A10 (Ed. 2)
 - 2 Samuel 12:23 - App. A12, App. A3
@@ -478,6 +479,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Hosea**
 
+- Hosea 3:2 - Ch. 21 (Ed. 2)
 - Hosea 6:7 - Ch. 11, App. A1
 - Hosea 10:8 - Ch. 28
 - Hosea 12:4 - Ch. 6
@@ -577,6 +579,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 13:29 - App. A10 (Ed. 2)
 - Matthew 13:29-30 - App. A8
 - Matthew 13:30 - Ch. 12
+- Matthew 13:34 - Ch. 21 (Ed. 2)
 - Matthew 13:55 - App. A3
 - Matthew 16:18 - App. A5 (Ed. 2)
 - Matthew 16:19 - App. A5 (Ed. 2)
@@ -1259,7 +1262,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 4:6 - Ch. 2
 - Philippians 4:6-7 - Ch. 21
 - Philippians 4:7 - App. A4
-- Philippians 4:8 - App. A10
+- Philippians 4:8 - Ch. 21 (Ed. 2), App. A10
 
 **Colossians**
 
