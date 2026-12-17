@@ -8332,6 +8332,11 @@
     "phrase": "He keeps every man breathing, and He keeps His own forever",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "the wet ground doesn't tell him that God loves him",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "providence to the wicked, not grace",
@@ -9726,6 +9731,11 @@
    {
     "phrase": "But watch what God did at the house of Cornelius",
     "section": "Chapter 22",
+    "edition": 2
+   },
+   {
+    "phrase": "Then there's Cornelius. He was a Roman soldier",
+    "section": "Appendix A9",
     "edition": 2
    }
   ],
@@ -13993,6 +14003,11 @@
    {
     "phrase": "But nobody is responsible to have a gift",
     "section": "Chapter 19",
+    "edition": 2
+   },
+   {
+    "phrase": "I can say that and still deny duty faith",
+    "section": "Appendix A9",
     "edition": 2
    }
   ],
@@ -38735,6 +38750,11 @@
     "phrase": "nobody had to give him the words",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "the only thing he was thankful for was himself",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -61010,6 +61030,11 @@
     "phrase": "When the time came for Ahab to fall",
     "section": "Chapter 13",
     "edition": 2
+   },
+   {
+    "phrase": "God put off the judgment until his son's days",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -62830,6 +62855,93 @@
   ],
   "see_also": [
    "Baptismal regeneration"
+  ]
+ },
+ {
+  "term": "Prayers of the lost",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Hear in John 9 is about favor",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "A man like that may pray foolish prayers for years",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "He owes God thanks, at the very least",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Prayer",
+   "Common bounty",
+   "Cornelius"
+  ]
+ },
+ {
+  "term": "John 9:31 (God heareth not sinners)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The verse behind it is John 9:31",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Prayers of the lost",
+   "Face of God (favor)"
+  ]
+ },
+ {
+  "term": "Quickening",
+  "sub": "before Peter came to Cornelius",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So I think God had already quickened him",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Regeneration",
+   "Cornelius"
+  ]
+ },
+ {
+  "term": "Wesley, John",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Wesley thought he knew what that meant",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Cornelius"
+  ]
+ },
+ {
+  "term": "Gratitude",
+  "sub": "owed to God by every man",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He ought to thank God just for the fact that he exists",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Prayers of the lost",
+   "Accountability vs. responsibility"
   ]
  }
 ]

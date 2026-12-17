@@ -466,6 +466,8 @@ Scofield, C. I., ed. *The Scofield Reference Bible.* New York: Oxford University
 
 Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
 
+Wesley, John. *Explanatory Notes upon the New Testament.* London, 1755. https://www.biblestudytools.com/commentaries/wesleys-explanatory-notes/acts/acts-10.html. On Acts 10:4, where he calls Cornelius an unbeliever whose prayers God accepted. Answered in Appendix A9, On the Prayers of the Lost. *New in the upcoming Second Edition.*
+
 Winslett, Benjamin. "Temporal Salvation Through the Centuries." February 1, 2020. https://marchtozion.com/?p=649. A collection from writers who teach it, and the source for the Fulton Confession of Faith (1900) as quoted in Appendix A3, On Conditional Time Salvation. *New in the upcoming Second Edition.*
 
 Wright, N. T. "Justification: Yesterday, Today, and Forever." *Journal of the Evangelical Theological Society* 54, no. 1 (March 2011): 49-63. Clears up what he meant by a final justification "on the basis of" works. Answered in Appendix A3, On the New Perspective on Paul. *New in the upcoming Second Edition.*

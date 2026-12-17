@@ -275,6 +275,36 @@ Nobody's prayer ever got lost because he addressed it to the wrong Person. There
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Prayers of the Lost" section, added in the Second Edition, December 2026 -->
+
+## On the Prayers of the Lost
+
+*This section is new in the upcoming Second Edition.*
+
+In 2003 I was arguing with a Catholic on my old forum about praying to Mary, and I wrote, *"If God hears me, it's because He's living in me. He doesn't hear the prayers of the ungodly."* I still believe that, but I ought to say what I mean by *hear*. I just said that there is one Mind, and that He heard your prayer before you said it. That's true of everybody's prayer. God knows a wicked man's words as well as He knows mine.
+
+The verse behind it is John 9:31: *"Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth."* A man who was born blind said that. Jesus had just given him his sight, and the Pharisees were telling him that Jesus was a sinner (9:24). He answered them with something they already believed. He can't have meant that God won't hear anybody who has sinned, because then God would never hear any of us. Solomon had said it before him: *"The sacrifice of the wicked is an abomination to the LORD: but the prayer of the upright is his delight"* (Proverbs 15:8). *Hear* in John 9 is about favor. God isn't pleased with the wicked man, and He isn't pleased with his prayer.
+
+Solomon also says, *"The LORD is far from the wicked"* (Proverbs 15:29). He isn't measuring miles. Paul told a city full of idolaters that God is *"not far from every one of us"* (Acts 17:27). When a wicked man prays, he lives and moves in the very God he's praying to. What he doesn't have is God's favor.
+
+Wicked men do get what they ask for sometimes. Ahab tore his clothes and fasted, and God put off the judgment until his son's days (1 Kings 21:27-29). The devils begged Jesus to let them go into a herd of swine, and He told them, *"Go"* (Matthew 8:32). Israel wanted meat in the wilderness, and God *"gave them their request; but sent leanness into their soul"* (Psalm 106:15). I call that common bounty (Appendix A3). A man can pray for rain and get it, and the wet ground doesn't tell him that God loves him.
+
+Some of the lost belong to God and haven't been quickened yet. He isn't against them while they're lost (Chapter 15). Paul says that God loved us *"even when we were dead in sins"* (Ephesians 2:5). A man like that may pray foolish prayers for years. They didn't make God love him, and they won't make Him stop.
+
+Then there's Cornelius. He was a Roman soldier who *"prayed to God alway"* (Acts 10:2), and before he ever met Peter an angel told him, *"thy prayer is heard"* (10:31). John Wesley thought he knew what that meant. He asked whether any man would dare to say that those prayers "were an abomination before God," and he said that Cornelius "was then an unbeliever." So he taught that everyone who wants faith in Christ "should seek it in prayer, and doing good to all men."[^a9-wesley] If Wesley is right about Cornelius, then I'm wrong about the blind man's verse.
+
+I don't think Cornelius was an unbeliever. Luke says that he feared God, and Paul says of men in their sins, *"There is no fear of God before their eyes"* (Romans 3:18). Peter says that the man who fears God and works righteousness *"is accepted with him"* (Acts 10:35), and Paul says that *"they that are in the flesh cannot please God"* (Romans 8:8). So I think God had already quickened him. Cornelius had heard something about Jesus, too, because Peter told that house, *"That word, I say, ye know"* (Acts 10:37).
+
+The best verse on Wesley's side is the one where the angel says that Peter will bring words *"whereby thou and all thy house shall be saved"* (Acts 11:14). I take that to mean that Peter brought him the rest of it. He told him that Christ was killed and raised, and that whoever believes in Him has his sins forgiven (10:39-43). Then the Holy Ghost fell on a house full of Gentiles while everybody watched. But God had started with Cornelius before Peter ever got hungry on that roof. He put the prayer in the man's heart, and then He heard it. One of the psalms says that God does both: *"thou wilt prepare their heart, thou wilt cause thine ear to hear"* (Psalm 10:17).
+
+Should a lost man pray at all, then? He owes God thanks, at the very least. He ought to thank God just for the fact that he exists. When Paul brings the charge against the heathen, he says that *"when they knew God, they glorified him not as God, neither were thankful"* (Romans 1:21). I can say that and still deny duty faith (Chapter 19). I can't tell a man that he's bound to believe Christ died for him, because it may not be true. But it's true that God made him, and he's using God's breath to complain. He owes the thanks whether he's able to give it or not. The Pharisee in the temple did say thank you. He said, *"God, I thank thee, that I am not as other men are"* (Luke 18:11), and the only thing he was thankful for was himself.
+
+There was another man in the temple that day. He stood a long way off, and he wouldn't look up, and he said, *"God be merciful to me a sinner"* (Luke 18:13). Plenty of men want out of trouble. This one wanted mercy, and nobody wants it like that until God has put the wanting in him. He went home justified. The blind man said that God doesn't hear sinners. This man told God that he was one, and God heard him.
+
+**For further study:** 1 Kings 21:27-29; Job 27:8-9; Ps. 10:17; Ps. 66:18-20; Ps. 106:13-15; Ps. 145:18-19; Prov. 15:8; Prov. 15:29; Prov. 28:9; Isa. 1:15; Isa. 65:24; Dan. 5:23; Matt. 8:28-32; Luke 18:9-14; John 4:23-24; John 9:24-33; Acts 10:1-48; Acts 11:11-18; Acts 15:7-9; Acts 17:24-28; Rom. 1:18-21; Rom. 8:7-9; Rom. 8:15; Eph. 2:1-5; Eph. 2:18; Heb. 11:6.
+
+<!-- ED2:END -->
+
 ## A Final Word
 
 Hard questions are hard because the framework is honest. Where the sentence gives a sharp answer, it gives one. Where the framework reaches the edge of revelation, it says so. The reader who came to this appendix looking for a system that never wavers will not find one. The reader who came looking for a framework that tells the truth about what Scripture reveals and where Scripture is silent has found the right book.
@@ -286,3 +316,5 @@ Hard questions are hard because the framework is honest. Where the sentence give
 [^a9-kurzweil]: Ray Kurzweil, quoted in David Kushner, "How A.I. Could Reincarnate Your Dead Grandparents -- or Wipe Out Your Kids," *Rolling Stone,* September 2023. *New in the upcoming Second Edition.*
 
 [^a9-11q13]: 11Q13 (11QMelchizedek), col. 2, trans. R. Steven Notley. *New in the upcoming Second Edition.*
+
+[^a9-wesley]: John Wesley, *Explanatory Notes upon the New Testament* (1755), on Acts, chapter 10, verse 4. *New in the upcoming Second Edition.*

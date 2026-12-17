@@ -937,6 +937,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Prayers of the lost.** God knows every word that a wicked man prays, and He isn't pleased with the man or his prayer. That is what *"God heareth not sinners"* means (John 9:31). When such a man gets what he asked for, it is common bounty and not favor. Cornelius prayed and was heard because God had already quickened him. Every man owes God thanks for his existence. See Common bounty, Duty faith, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Pre-existence of souls.** The belief, found in Plato and Origen, that a soul lives before its body is born. The framework rejects it. God's thought of a person has no beginning, but the person does. God *"calleth those things which be not as though they were"* (Romans 4:17), and He *"formeth the spirit of man within him"* (Zechariah 12:1). Only Christ existed before He was born. See Origen, Eternality, and Chapter 2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
