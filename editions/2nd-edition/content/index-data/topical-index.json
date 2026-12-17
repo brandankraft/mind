@@ -171,6 +171,11 @@
     "phrase": "Abraham gave a tenth of the spoils",
     "section": "Appendix A9",
     "edition": 2
+   },
+   {
+    "phrase": "Abraham has been in his cave for about four thousand years",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -5395,6 +5400,11 @@
    {
     "phrase": "And that he was buried, and that he rose again",
     "section": "Chapter 19"
+   },
+   {
+    "phrase": "Nicodemus brought about a hundred pounds of spices to wrap the body of Jesus",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -10174,6 +10184,11 @@
    {
     "phrase": "The church-as-body is one He named (1 Cor. 12:12-27)",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "I plan on being buried, along with my wife",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "sub": "which bonds persist into the new creation",
@@ -12969,7 +12984,7 @@
     "section": "Appendix A6"
    },
    {
-    "phrase": "Death as seam. The fire as shame",
+    "phrase": "Death as seam. Burial and cremation. The fire as shame",
     "section": "Appendix B"
    }
   ],
@@ -21366,6 +21381,11 @@
    {
     "phrase": "I can't tell a grieving mother why",
     "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "nobody has to go into debt to prove that they loved somebody",
+    "section": "Appendix A6",
     "edition": 2
    }
   ],
@@ -33473,6 +33493,11 @@
    {
     "phrase": "Pharaoh's daughter drew Moses out of the water",
     "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "The LORD buried Moses Himself",
+    "section": "Appendix A6",
     "edition": 2
    }
   ],
@@ -45735,6 +45760,11 @@
    {
     "phrase": "what is the foundation that does not collapse under Isaiah 45:7, the resurrection of the body",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "God will raise that body just as surely as He'll raise one that was buried",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -63861,6 +63891,110 @@
   ],
   "see_also": [
    "Sealing of the Spirit"
+  ]
+ },
+ {
+  "term": "Burial and cremation",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I prefer burial. I think it shows far greater respect for the body",
+    "section": "Appendix A6",
+    "edition": 2
+   },
+   {
+    "phrase": "God won't have to go looking for the pieces",
+    "section": "Appendix A6",
+    "edition": 2
+   },
+   {
+    "phrase": "But His people buried their dead, and they took care over it",
+    "section": "Appendix A6",
+    "edition": 2
+   },
+   {
+    "phrase": "The hardest verse for cremation is Amos 2:1",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Burial of Christ",
+   "Grief",
+   "Resurrection of the body"
+  ]
+ },
+ {
+  "term": "Cremation",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "if you had somebody you love cremated",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Burial and cremation"
+  ]
+ },
+ {
+  "term": "Augustine of Hippo",
+  "sub": "on burying the dead",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Augustine said that if a father's ring is precious to his children",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Burial and cremation"
+  ]
+ },
+ {
+  "term": "Joseph (patriarch)",
+  "sub": "his bones carried out of Egypt",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Joseph made Israel swear to carry his bones out of Egypt",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Burial and cremation"
+  ]
+ },
+ {
+  "term": "Saul, King",
+  "sub": "burned and buried by the men of Jabesh-gilead",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "When the Philistines hung Saul's body on a wall",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Burial and cremation"
+  ]
+ },
+ {
+  "term": "Minucius Felix",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Minucius Felix wrote a dialogue about eighteen hundred years ago",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Burial and cremation"
   ]
  }
 ]

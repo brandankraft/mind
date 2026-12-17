@@ -56,6 +56,8 @@ Augustine. *City of God* (De Civitate Dei). Books XI-XII. Fifth century AD. Syst
 
 <!-- ED2:START -->
 
+Augustine. *City of God* (De Civitate Dei). Book I, chapters 12-13. Translated by Marcus Dods. https://www.newadvent.org/fathers/120101.htm. Says that lying unburied does a Christian no harm, and that the bodies of the dead should be cared for anyway. Quoted in Appendix A6, On Burial and Cremation. *New in the upcoming Second Edition.*
+
 Augustine. *City of God* (De Civitate Dei). Book XXII, chapter 17. Argues that both sexes will rise, and that *given in marriage* can only be said of women. Cited in Appendix N, Costume 24. In the same chapter he holds that marriage itself ends, which this book does not. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -79,6 +81,8 @@ Eusebius of Caesarea. *Demonstratio Evangelica* (The Proof of the Gospel). Book 
 John Climacus. *The Ladder of Divine Ascent.* Seventh century. Thirty steps of ascent, written for monks. Referenced in Appendix N, Costume 25. *New in the upcoming Second Edition.*
 
 Justin Martyr. *First Apology.* Chapters 43-44. Circa AD 155. https://www.newadvent.org/fathers/0126.htm. Argues for free choice against fate and quotes Plato's *Republic* in support. Cited and rejected in Appendix N, Costume 13. *New in the upcoming Second Edition.*
+
+Minucius Felix. *Octavius.* Late second or early third century AD. Translated by Robert Ernest Wallis. https://www.newadvent.org/fathers/0410.htm. A dialogue between a pagan and a Christian. Chapter 34, on burial and the resurrection, is quoted in Appendix A6, On Burial and Cremation. *New in the upcoming Second Edition.*
 
 Origen. *De Principiis* (On First Principles). Book II, chapter 9. Teaches that God made all rational creatures equal and alike and that their differences came from free will. Cited in Appendix N, Costume 29, and in Chapter 2, where he explains God's love for Jacob by a previous life. *New in the upcoming Second Edition.*
 

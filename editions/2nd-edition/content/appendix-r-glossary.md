@@ -163,6 +163,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Burial and cremation.** Scripture gives no command about either one. The author prefers burial because it shows far greater respect for the body, which God made and will raise. Cremation doesn't hinder the resurrection, since God has never stopped thinking the body that He will raise (1 Corinthians 15:35-38; Revelation 20:13). See Chapter 29 and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Calvinism.** The theological tradition associated with the sovereignty of God, unconditional election, and particular redemption. The author holds many Calvinist positions but identifies as campless. See Preface.
 
 **Campless.** The author's term for his theological identity. Belonging to no camp, signing no confession, following no tradition uncritically. Truth-based, never group-based. See Preface.

@@ -227,6 +227,30 @@ And to the dying saint who is approaching the seam: the hand of the Author is on
 
 **For further study:** Gen. 5:24; Ps. 16:10-11; Ps. 23:4; Ps. 73:23-26; Ps. 116:15; Ps. 139:16; Eccl. 12:7; Isa. 57:1-2; Luke 16:19-31; Luke 23:42-43; Luke 23:46; John 11:25-26; John 11:35; John 14:1-3; Acts 7:55-60; Rom. 8:38-39; Rom. 14:7-9; 1 Cor. 15:26; 1 Cor. 15:51-57; 2 Cor. 5:1-10; Phil. 1:21-23; 1 Thess. 4:13-18; 2 Tim. 4:6-8; Heb. 9:27; Heb. 11:13-16; Rev. 14:13; Rev. 20:11-15; Rev. 21:4.
 
+<!-- ED2:START "On Burial and Cremation" section, added in the Second Edition, December 2026 -->
+
+## On Burial and Cremation
+
+*This section is new in the upcoming Second Edition.*
+
+I prefer burial. I think it shows far greater respect for the body. But if you had somebody you love cremated, I want to say the other half first. It won't matter. God will raise that body just as surely as He'll raise one that was buried.
+
+The Corinthians asked, *"How are the dead raised up? and with what body do they come?"* Paul told them, *"thou sowest not that body that shall be, but bare grain"* (1 Corinthians 15:35-37). Abraham has been in his cave for about four thousand years, and I doubt there's more of him left than would fit in an urn. Fire only does in a few hours what the ground does slowly. *"Dust thou art, and unto dust shalt thou return"* (Genesis 3:19). Christians have been burned at the stake and lost at sea, and John says that *"the sea gave up the dead which were in it"* (Revelation 20:13). God won't have to go looking for the pieces. That body was His thought before it was ever born, and He hasn't stopped thinking it (Chapter 29).
+
+Christians said this a long time ago. The Romans burned their dead, and Minucius Felix wrote a dialogue about eighteen hundred years ago in which a pagan says that Christians hate the funeral pile because they expect to rise again. The Christian answers him, "Nor, as you believe, do we fear any loss from sepulture, but we adopt the ancient and better custom of burying in the earth."[^a6-minucius] That's where I am.
+
+Why is it better? God never commanded it. But His people buried their dead, and they took care over it. Abraham bought a field so that he could bury Sarah. Joseph made Israel swear to carry his bones out of Egypt, and Hebrews counts that as faith (Hebrews 11:22). The LORD buried Moses Himself (Deuteronomy 34:5-6). Nicodemus brought about a hundred pounds of spices to wrap the body of Jesus (John 19:39-40), and that body only needed the grave until Sunday morning. Augustine said that if a father's ring is precious to his children, they ought to care much more for his body, which he wore "far more closely and intimately than any clothing."[^a6-augustine-burial] The body isn't a shell. God made it and called it good, and He's going to raise it.
+
+The hardest verse for cremation is Amos 2:1, where God judges Moab *"because he burned the bones of the king of Edom into lime."* But Moab did that to shame an enemy. When the Philistines hung Saul's body on a wall, the men of Jabesh-gilead walked all night to take it down. They burned it and buried the bones (1 Samuel 31:12-13), and David told them, *"Blessed be ye of the LORD, that ye have shewed this kindness unto your lord"* (2 Samuel 2:5). Both of them used fire, and God knew which one was done in love.
+
+So bury your dead if you can, and don't let anybody shame you if you couldn't. Funerals cost a lot of money, and nobody has to go into debt to prove that they loved somebody.
+
+I plan on being buried, along with my wife. When Abraham died, his sons laid him in the same cave with Sarah (Genesis 25:9-10). I'd like that. I want to see the Lord's face first when the trumpet sounds, and then I'd like to turn and see hers.
+
+**For further study:** Gen. 3:19; Gen. 23:1-20; Gen. 25:8-10; Gen. 49:29-33; Gen. 50:24-26; Deut. 34:5-6; 1 Sam. 31:11-13; 2 Sam. 2:4-6; Job 19:25-27; Isa. 26:19; Amos 2:1; Mark 14:8; John 5:28-29; John 19:38-42; Acts 8:2; Rom. 8:11; 1 Cor. 15:35-54; Phil. 3:20-21; Heb. 11:22; Rev. 20:13.
+
+<!-- ED2:END -->
+
 ## On the Fire and the Shame
 
 I want to say something about the fire that the framework has circled for thirty chapters and not named directly. The fire in Scripture is shame. Not only shame. But shame at the root. Shame as the felt essence of what the fire is rendering on the uncovered soul.
@@ -689,3 +713,7 @@ The last things are authored the same way the first things are authored. The mil
 [^a6-tregelles]: Samuel Prideaux Tregelles, *The Hope of Christ's Second Coming* (London, 1864), chapter 9, in a note. *New in the upcoming Second Edition.*
 
 [^a6-kelly]: William Kelly, "The Rapture of the Saints: Who Suggested It, or Rather on What Scripture?" He answers the same words as he found them in another man's booklet, without naming Tregelles. *New in the upcoming Second Edition.*
+
+[^a6-minucius]: Minucius Felix, *Octavius,* chapter 34. *New in the upcoming Second Edition.*
+
+[^a6-augustine-burial]: Augustine, *City of God,* Book I, chapter 13. *New in the upcoming Second Edition.*
