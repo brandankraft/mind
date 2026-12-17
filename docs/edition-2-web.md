@@ -115,6 +115,9 @@ Preface, the Acknowledgments) is carried into the live page word by word by `syn
 in ...`. It leaves an edit that touches markup (italics, a link, a new paragraph) for a person and says `make this edit by
 hand`; do that and run it again. Either way the page passes only when its words are exactly the build's.
 
+**Related Appendices (2026-12-17).** The list that ends each chapter is made by the build from what the appendices cite.
+The sync puts the build's list into every chapter, so a chapter with nothing new of its own still links to new sections.
+
 **Songs (2026-12-16).** A song button hangs on a phrase of the text. If a rewording removes the phrase, the sync stops and
 says so: add the new wording to `MARKER_OVERRIDES` in itmog's `scripts/inject_song_chips.py` and run it again. (The same
 "marker not found" lines in the engine's own build log don't matter; the reader uses itmog's script.)
