@@ -415,6 +415,34 @@ If one of these men is resting in Christ, I'll call him brother (Chapter 30), an
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Investigative Judgment" section, added in the Second Edition, December 2026 -->
+
+## On the Investigative Judgment
+
+*This section is new in the upcoming Second Edition.*
+
+William Miller was a farmer who did the arithmetic on Daniel 8 and decided that Christ was coming back in his lifetime. Thousands of people believed him, and in the end they settled on October 22, 1844. Nothing happened. Some of them, the ones who became the Seventh-day Adventists, kept the date and changed the event. They said that Christ had done something that day after all, up in heaven where nobody could see it.
+
+Their statement of beliefs still says so. In 1844 Christ "entered the second and last phase of His atoning ministry," and "it is a work of investigative judgment."[^a3-sda] Ellen White described it. The books are opened in heaven, and everybody who ever believed on Jesus comes up for review, starting with the people who lived first. "Every name is mentioned, every case closely investigated. Names are accepted, names rejected."[^a3-white]
+
+I want to be fair to them. The same statement says that Christ's sacrifice was "offered once for all on the cross." It says that the judgment shows the angels who is in Christ, so that nobody can call God unjust for saving them. And they have verses. Daniel saw a court where *"the judgment was set, and the books were opened"* (Daniel 7:10), and Peter says that *"judgment must begin at the house of God"* (1 Peter 4:17). I believe in a last day, too, when we'll all appear before the judgment seat of Christ (2 Corinthians 5:10).
+
+But think about the man in the pew. His pardon is written down, and it may not hold. White says that the ones whose "characters are found to be in harmony with the law of God" will have their sins blotted out. If any sin is still on the books "unrepented of and unforgiven," his name comes out of the book of life. She says that "none know how soon" the court will get to the living. So he has to get his character ready for a hearing that he won't be told about.
+
+Paul asks, *"Who shall lay any thing to the charge of God's elect? It is God that justifieth"* (Romans 8:33). The Judge has already ruled, and He ruled for them. Their names were in the book of life *"from the foundation of the world"* (Revelation 17:8), before any of them had a record to look at. God doesn't need to investigate anybody. He wrote every one of my days before I lived the first one (Psalm 139:16). He justified His people in His own mind before there was a year called 1844 (Chapter 15).
+
+The Adventists get a lot of this from Hebrews, and Hebrews answers it. The old priests stood up to work every day because the work was never done. *"But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God"* (Hebrews 10:12). He sat down because He was finished. Under the law there was *"a remembrance again made of sins every year"* (10:3). On the Day of Atonement the whole account got read out again. Christ put an end to that, and God says, *"their sins and iniquities will I remember no more"* (10:17). He isn't going to open a book and read them back to me.
+
+As for Daniel 8, I don't know for certain how to count the 2,300 days, and I won't pretend that I do. John Gill took them as plain days. He thought that the king in that chapter was Antiochus, who stopped the daily sacrifice and defiled the temple, and that the sanctuary was cleansed when Judas Maccabeus took it back.[^a3-gill-daniel] That fits what the angel told Daniel, because he said that this king would come out of the Greek empire (Daniel 8:21-23). It also fits the feast of the dedication, which the Jews kept every winter to remember that cleansing. Jesus was in the temple for it one year (John 10:22-23). But Gill also allowed that the days might stand for years, and that's how Miller counted them. Suppose Miller was right about that. It still wouldn't give you a judgment in heaven, because the chapter never mentions one. It asks how long the sanctuary will be *"trodden under foot"* (Daniel 8:13), and nobody has ever trampled the one in heaven.
+
+There's one part of this that bothers me more than the date. On the Day of Atonement there were two goats. One was killed. The priest laid his hands on the head of the other one, confessed the people's sins over it, and sent it away into the wilderness. White says that this second goat "typified Satan, the author of sin, upon whom the sins of the truly penitent will finally be placed." But Moses calls the two goats together *"a sin offering"* (Leviticus 16:5), and the live goat is the one that *"shall bear upon him all their iniquities unto a land not inhabited"* (16:22). I know who did that. *"The LORD hath laid on him the iniquity of us all"* (Isaiah 53:6). Christ is both goats (Chapter 9). One shows Him dying for my sins, and the other shows Him carrying them off where nobody will ever find them. There isn't anything left over to put on the devil.
+
+I'd like the people in those pews to be able to sleep. My case isn't waiting to be called. It came up once, before the world began, and Christ answered for it.
+
+**For further study:** Lev. 16:1-34; Ps. 103:10-12; Ps. 139:16; Isa. 43:25; Isa. 53:4-6; Dan. 7:9-27; Dan. 8:9-26; Matt. 24:36; John 1:29; John 5:24; John 10:22-23; John 19:30; Rom. 8:1; Rom. 8:30-34; 2 Cor. 5:10; 2 Tim. 1:9; Heb. 1:3; Heb. 4:14-16; Heb. 7:25; Heb. 9:11-28; Heb. 10:1-18; 1 Pet. 4:17; Rev. 17:8; Rev. 20:11-15.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Faith of Christ" section, added in the Second Edition, December 2026 -->
 
 ## On "The Faith of Christ"
@@ -502,3 +530,9 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-fulton]: Fulton Confession of Faith (1900), quoted in Benjamin Winslett, "Temporal Salvation Through the Centuries," marchtozion.com. *New in the upcoming Second Edition.*
 
 [^a3-gill-letter]: John Gill, letter to a friend, written near his death in 1771. Quoted as I gave it in 2004; the wording varies a little from one printing to another. *New in the upcoming Second Edition.*
+
+[^a3-sda]: Seventh-day Adventist Church, *28 Fundamental Beliefs*, no. 24, "Christ's Ministry in the Heavenly Sanctuary." The later quotation from the statement is from the same belief. *New in the upcoming Second Edition.*
+
+[^a3-white]: Ellen G. White, *The Great Controversy Between Christ and Satan* (1911), chapter 28. The other quotations on the judgment are from the same chapter; the one on the scapegoat is from chapter 23. *New in the upcoming Second Edition.*
+
+[^a3-gill-daniel]: John Gill, *An Exposition of the Old Testament*, on Daniel, chapter 8, verse 14. *New in the upcoming Second Edition.*

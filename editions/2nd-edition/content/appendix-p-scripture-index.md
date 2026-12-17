@@ -123,6 +123,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Leviticus**
 
+- Leviticus 16:5 - App. A3 (Ed. 2)
 - Leviticus 16:22 - Ch. 9
 - Leviticus 25:44-46 - App. A8 (Ed. 2)
 
@@ -337,7 +338,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 139:7-8 - Ch. 28
 - Psalm 139:13-16 - App. A12
 - Psalm 139:14 - App. A7 (Ed. 2)
-- Psalm 139:16 - Ch. 2, Ch. 11, Ch. 14, Ch. 28, App. A1, App. A11, App. A12, App. A6, App. A7, App. A9 (Ed. 2)
+- Psalm 139:16 - Ch. 2, Ch. 11, Ch. 14, Ch. 28, App. A1, App. A11, App. A12, App. A3 (Ed. 2), App. A6, App. A7, App. A9 (Ed. 2)
 - Psalm 139:16-18 - Ch. 6 (Ed. 2)
 - Psalm 139:21-22 - App. A10 (Ed. 2)
 - Psalm 144:3 - Ch. 6 (Ed. 2)
@@ -417,7 +418,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 49:15-16 - Ch. 6 (Ed. 2), App. A9
 - Isaiah 53:5 - App. A11, App. A9
 - Isaiah 53:5-6 - App. N (Ed. 2)
-- Isaiah 53:6 - App. A1
+- Isaiah 53:6 - App. A1, App. A3 (Ed. 2)
 - Isaiah 53:10 - App. A1 (Ed. 2)
 - Isaiah 54:5 - Ch. 9, App. A1 (Ed. 2)
 - Isaiah 55:8-9 - App. A12
@@ -468,7 +469,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Daniel**
 
 - Daniel 4:35 - App. A3
+- Daniel 7:10 - App. A3 (Ed. 2)
 - Daniel 7:22 - App. I
+- Daniel 8:13 - App. A3 (Ed. 2)
+- Daniel 8:21-23 - App. A3 (Ed. 2)
 - Daniel 12:2 - Ch. 28, App. A1, App. A3 (Ed. 2), App. A6, App. I
 
 **Hosea**
@@ -754,6 +758,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 10:14-15 - Ch. 25
 - John 10:15 - Ch. 6 (Ed. 2), Ch. 15, Ch. 19, App. A1
 - John 10:16 - App. A10, App. A6 (Ed. 2), App. A7 (Ed. 2)
+- John 10:22-23 - App. A3 (Ed. 2)
 - John 10:26-28 - Ch. 25
 - John 10:26-29 - Ch. 25
 - John 10:27 - App. O
@@ -968,7 +973,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:29 - Ch. 12, Ch. 17, App. A11, App. A9
 - Romans 8:30 - Ch. 15, Ch. 25, App. A1
 - Romans 8:32 - App. A1, App. A9 (Ed. 2)
-- Romans 8:33 - Ch. 2
+- Romans 8:33 - Ch. 2, App. A3 (Ed. 2)
 - Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 20, App. A3
 - Romans 9:2-3 - App. A6 (Ed. 2)
 - Romans 9:6 - App. A3 (Ed. 2), App. A8 (Ed. 2)
@@ -1381,6 +1386,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 9:28 - Ch. 25, Ch. 27
 - Hebrews 10:1 - Ch. 9
 - Hebrews 10:5-10 - App. N (Ed. 2)
+- Hebrews 10:12 - App. A3 (Ed. 2)
 - Hebrews 10:14 - Ch. 14, Ch. 18
 - Hebrews 10:18 - App. A6 (Ed. 2)
 - Hebrews 10:26-29 - App. A3
@@ -1434,6 +1440,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 3:20 - Ch. 22 (Ed. 2)
 - 1 Peter 3:21 - Ch. 22 (Ed. 2)
 - 1 Peter 4:9 - App. A5 (Ed. 2)
+- 1 Peter 4:17 - App. A3 (Ed. 2)
 - 1 Peter 5:1-3 - Ch. 23, App. A5
 - 1 Peter 5:3 - Ch. 23, App. A5 (Ed. 2)
 - 1 Peter 5:8 - App. A6
@@ -1516,7 +1523,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 14:11 - Ch. 28
 - Revelation 14:13 - App. A6
 - Revelation 16:15 - App. A6
-- Revelation 17:8 - Ch. 25, App. A5
+- Revelation 17:8 - Ch. 25, App. A3 (Ed. 2), App. A5
 - Revelation 18:6 - Ch. 28
 - Revelation 19:1-3 - Ch. 28
 - Revelation 19:1-4 - Ch. 28

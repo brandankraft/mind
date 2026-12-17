@@ -2347,6 +2347,11 @@
     "phrase": "But the peace was never wages",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "My case isn't waiting to be called",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "rests on Christ's finished work, not on works or doctrinal completeness",
@@ -5242,6 +5247,11 @@
    {
     "phrase": "names written in the Book of Life from the foundation of the world",
     "section": "Appendix A5"
+   },
+   {
+    "phrase": "Their names were in the book of life",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -13155,6 +13165,11 @@
    {
     "phrase": "One goat killed, its blood carried into the Most Holy Place and sprinkled on the mercy seat",
     "section": "Chapter 9"
+   },
+   {
+    "phrase": "On the Day of Atonement the whole account got read out again",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "as type of Christ",
@@ -15113,6 +15128,11 @@
    {
     "phrase": "It contains justification from eternity, the prior reality of which the believer's faith",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "He justified His people in His own mind before there was a year called 1844",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -18257,6 +18277,11 @@
     "phrase": "Nobody in that line is offering evidence",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "I believe in a last day, too, when we'll all appear",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "sub": "public declaration of justification",
@@ -18411,6 +18436,11 @@
    {
     "phrase": "finished work the way Chapter 21 says to rest in",
     "section": "Epilogue"
+   },
+   {
+    "phrase": "He sat down because He was finished",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -20498,6 +20528,11 @@
    {
     "phrase": "John Gill called him",
     "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "John Gill took them as plain days",
+    "section": "Appendix A3",
     "edition": 2
    }
   ],
@@ -49404,6 +49439,11 @@
    {
     "phrase": "The other goat sent away into the wilderness, bearing the iniquities of the people",
     "section": "Chapter 9"
+   },
+   {
+    "phrase": "White says that this second goat",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -63314,11 +63354,85 @@
     "phrase": "Ellen White, the Seventh-day Adventist prophetess",
     "section": "Appendix A9",
     "edition": 2
+   },
+   {
+    "phrase": "Ellen White described it",
+    "section": "Appendix A3",
+    "edition": 2
    }
   ],
   "see_also": [
    "Ananias and Sapphira",
    "Tithing"
+  ]
+ },
+ {
+  "term": "Investigative judgment",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Their statement of beliefs still says so",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "But think about the man in the pew",
+    "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "The Judge has already ruled, and He ruled for them",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Eternal justification",
+   "Final judgment",
+   "Scapegoat"
+  ]
+ },
+ {
+  "term": "Seventh-day Adventism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "kept the date and changed the event",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Investigative judgment",
+   "White, Ellen G."
+  ]
+ },
+ {
+  "term": "Miller, William",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "William Miller was a farmer who did the arithmetic",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Seventh-day Adventism"
+  ]
+ },
+ {
+  "term": "Daniel 8:14 (two thousand and three hundred days)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "As for Daniel 8, I don't know for certain how to count",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Investigative judgment"
   ]
  }
 ]

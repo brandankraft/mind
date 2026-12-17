@@ -208,7 +208,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 
@@ -476,6 +476,8 @@ Scofield, C. I., ed. *The Scofield Reference Bible.* New York: Oxford University
 
 <!-- ED2:START -->
 
+Seventh-day Adventist Church. *28 Fundamental Beliefs.* Belief 24, "Christ's Ministry in the Heavenly Sanctuary." https://www.nadadventist.org/beliefs/christs-ministry-in-the-heavenly-sanctuary/. The church's own statement of the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
+
 Simpson, A. B. *The Gospel of Healing.* Late nineteenth century. https://online.ambrose.edu/alliancestudies/simpson/gosheal1.htm. Teaches that Christ bore His people's sicknesses as He bore their sins, so that healing may be claimed now. Answered in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
 
 Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
@@ -483,6 +485,8 @@ Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Dis
 Wesley, John. *Explanatory Notes upon the New Testament.* London, 1755. https://www.biblestudytools.com/commentaries/wesleys-explanatory-notes/acts/acts-10.html. On Acts 10:4, where he calls Cornelius an unbeliever whose prayers God accepted. Answered in Appendix A9, On the Prayers of the Lost. *New in the upcoming Second Edition.*
 
 White, Ellen G. *The Acts of the Apostles.* Mountain View, CA: Pacific Press, 1911. https://m.egwwritings.org/en/book/127.300. Uses the story of Ananias and Sapphira to teach the tithe. Answered in Appendix A9, On Ananias and Sapphira. *New in the upcoming Second Edition.*
+
+White, Ellen G. *The Great Controversy Between Christ and Satan.* 1911 edition. https://www.gutenberg.org/ebooks/25833. Chapter 23, on the sanctuary and the scapegoat, and chapter 28, on the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
 
 Winslett, Benjamin. "Temporal Salvation Through the Centuries." February 1, 2020. https://marchtozion.com/?p=649. A collection from writers who teach it, and the source for the Fulton Confession of Faith (1900) as quoted in Appendix A3, On Conditional Time Salvation. *New in the upcoming Second Edition.*
 

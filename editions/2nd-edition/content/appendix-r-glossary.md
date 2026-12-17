@@ -637,6 +637,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Interface Theory of Perception.** Donald Hoffman's thesis that spacetime and physical objects are a species-specific interface, shaped by natural selection for fitness rather than truth -- desktop icons that hide the machinery rather than show reality. The framework reads it as the rendering thesis arriving from secular cognitive science: the interface is the rendering, but an interface implies a Renderer Hoffman will not name. See Hoffman (Donald), Conscious Realism, Rendering, and Appendices H and J.
 
+<!-- ED2:START -->
+
+**Investigative judgment.** The Seventh-day Adventist teaching that in 1844 Christ began to examine the records of everybody who ever believed on Him, to show who is worthy of the kingdom. Rejected. God justified His people before the world began, and He never has to look into their case again. Ellen White also taught that the scapegoat of Leviticus 16 stands for Satan, but Christ is the one who carried His people's sins away. See Justification from eternity, Intercession, Final judgment, Expiation, Chapter 9, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Irresistible grace.** The fourth point of Calvinism, affirmed. In the framework it IS the firmware flash: the Spirit changes the boot parameters beneath awareness, and the application layer always follows. It is not the will overpowered but the will rewritten -- He changes what the will *wants*. The drawing always arrives at its destination, because the drawing and the destination are the same work. Distinguished from the hardware interrupt, a direct conscious nudge; irresistible grace is the deep flash the creature cannot resist because it cannot reach the layer where it happens. See Firmware flash, Regeneration, Root access, Hardware interrupt, Effectual calling, TULIP, and Chapters 16 and 25.
 
 **Isangeloi.** Greek *"equal unto the angels"* (Luke 20:36). The framework reads the equivalence at the specific predicates Luke names in the same verse: not dying any more, being children of God, being the children of the resurrection. The equivalence is at immortality and resurrection-sonship, not at total state-identity with angels. The saints remain embodied image-bearers, male and female, who were created very good and are perfected at the resurrection rather than unmade. See Appendix A6, *On Luke 20, Romans 7, and the Harder Passages.*
