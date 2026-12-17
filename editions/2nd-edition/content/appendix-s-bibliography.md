@@ -260,6 +260,12 @@ Rufinus of Aquileia. *Commentary on the Apostles' Creed.* Circa 400. https://www
 
 Spurgeon, Charles H. Sermons and occasional writings, including his 1874 public defense of smoking in *The Daily Telegraph* (London). Spurgeon's posture toward Christian liberty and toward the doctrines of grace is engaged in Chapters 27, 28, and 30 and in Appendix A7.
 
+<!-- ED2:START -->
+
+Spurgeon, Charles H. "Public Meeting of Our London Baptist Brethren." April 2, 1861. *Metropolitan Tabernacle Pulpit*, vol. 7, no. 376. https://www.spurgeon.org/sermons/public-meeting-of-our-london-baptist-brethren. His claim that Baptists have an unbroken line to the apostles is quoted and rejected in Appendix A5, On Apostolic Succession. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Toplady, Augustus. *The Historic Proof of the Doctrinal Calvinism of the Church of England.* London, 1774.
 
 Van Til, Cornelius. *The Defense of the Faith.* Philadelphia: Presbyterian and Reformed Publishing, 1955. Van Til's insistence that "there are no brute facts" leans idealist, but he explicitly rejected idealism by name due to its association with Hegel.

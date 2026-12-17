@@ -209,7 +209,7 @@ A line of men can't keep the truth safe anyway. Paul told the elders at Ephesus 
 
 John the Baptist had already met men with a better line than any of them. The Pharisees could say, *"We have Abraham to our father,"* and it was true. John told them that *"God is able of these stones to raise up children unto Abraham"* (Matthew 3:9).
 
-My own people do this too. There's a Baptist booklet called *The Trail of Blood* that runs a line of churches all the way back to the beginning, and I've known people who held to it. I wrote in 2004, *"Successionism is just another path towards popery if you ask me."* Other Baptists would laugh at a list of bishops, and then they won't let a man teach until somebody who was ordained has laid his hands on him. That is apostolic succession. They do the Roman thing and deny the Roman word. John Bunyan sat in Bedford jail for twelve years because he preached without permission, and his books are on the shelf in churches that would ask him who authorized him.
+My own people do this too. There's a Baptist booklet called *The Trail of Blood* that runs a line of churches all the way back to the beginning, and I've known people who held to it. Even Spurgeon said in 1861 that Baptists have "an unbroken line up to the apostles themselves,"[^a5-spurgeon-line] and he was wrong. I wrote in 2004, *"Successionism is just another path towards popery if you ask me."* Other Baptists would laugh at a list of bishops, and then they won't let a man teach until somebody who was ordained has laid his hands on him. That is apostolic succession. They do the Roman thing and deny the Roman word. John Bunyan sat in Bedford jail for twelve years because he preached without permission, and his books are on the shelf in churches that would ask him who authorized him.
 
 And then there are men today who call themselves apostles. I didn't rule that out when I was younger, and in 2002 I was calling missionaries apostles with a little *a*. The word does mean somebody who is sent, so I won't fight over that. But the church is *"built upon the foundation of the apostles and prophets"* (Ephesians 2:20), and nobody pours a foundation twice. I told the Catholic man, *"my apostle today is the Apostle Paul."* I can open his letters any time I want to.
 
@@ -470,3 +470,5 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-ccc-succession]: *Catechism of the Catholic Church*, 77. On what cannot be transmitted, see 860.
 
 [^a5-irenaeus]: Irenaeus, *Against Heresies*, III.3.1, trans. Alexander Roberts and William Rambaut.
+
+[^a5-spurgeon-line]: Charles H. Spurgeon, "Public Meeting of Our London Baptist Brethren," April 2, 1861, *Metropolitan Tabernacle Pulpit*, vol. 7, no. 376.
