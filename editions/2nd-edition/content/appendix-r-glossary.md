@@ -1351,6 +1351,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Wheeler, John Archibald.** Twentieth-century Princeton physicist who proposed "it from bit," that reality is fundamentally information. Honored as a non-Christian witness whose physics confirms the framework's ontology one step short of its source: "Wheeler said 'it from bit'; the framework says bit from God." The author treats the physics as confirmation, not proof -- the theology rests on Scripture and would not change if the model were superseded. See It from bit, Information theory, Quantum mechanics, Simulation hypothesis, and Chapter 3 and Appendix G.
 
+<!-- ED2:START -->
+
+**Work and wages.** Wages are a debt and not a favor (Romans 4:4), so a worker should be paid what he's owed, on time, and generously. God hears the cry of the one who was cheated (James 5:4). In America that includes a good tip. Salvation is the opposite of wages, a gift to the one *"that worketh not, but believeth"* (Romans 4:5). See Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Worship.** In the framework, the whole life oriented toward the Author. Not a Sunday activity, not a musical genre, not a posture. Worship is every frame of the filmstrip lived as thought-inside-thought with the Thinker. The gathered ordinance participates in worship; it does not exhaust it. The sharpest doctrine produces the freest worship. See Chapter 10, Chapter 23, and Appendix A5.
 
 <!-- ED2:START -->

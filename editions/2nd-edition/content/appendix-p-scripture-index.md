@@ -85,6 +85,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 28:12 - App. N (Ed. 2)
 - Genesis 30:1-2 - App. A7
 - Genesis 30:15 - App. A7 (Ed. 2)
+- Genesis 31:7 - App. A8 (Ed. 2)
 - Genesis 32:30 - Ch. 6, App. A2
 - Genesis 38:8-10 - App. A7
 - Genesis 38:9 - App. A7
@@ -153,6 +154,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Deuteronomy 20:8 - App. A8 (Ed. 2)
 - Deuteronomy 21:20 - App. A7
 - Deuteronomy 23:15 - App. A8 (Ed. 2)
+- Deuteronomy 24:15 - App. A8 (Ed. 2)
 - Deuteronomy 24:16 - Ch. 11
 - Deuteronomy 25:2 - App. N (Ed. 2)
 - Deuteronomy 25:5 - App. A7 (Ed. 2)
@@ -185,6 +187,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Ruth**
 
+- Ruth 2:16 - App. A8 (Ed. 2)
 - Ruth 3:11 - App. A7 (Ed. 2)
 - Ruth 4:6 - App. A7 (Ed. 2)
 - Ruth 4:13 - App. A7
@@ -608,6 +611,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 19:8 - App. A7 (Ed. 2), App. A8 (Ed. 2)
 - Matthew 19:9 - App. A6, App. A7
 - Matthew 19:14 - App. A12
+- Matthew 20:15 - App. A8 (Ed. 2)
 - Matthew 21:13 - App. A10
 - Matthew 21:14 - App. A10
 - Matthew 22:10 - App. A5 (Ed. 2)
@@ -942,7 +946,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 3:25 - App. A1
 - Romans 3:26 - App. A1 (Ed. 2), App. A3 (Ed. 2)
 - Romans 4:3 - Ch. 8
-- Romans 4:5 - Ch. 21, Ch. 26, App. N (Ed. 2)
+- Romans 4:4 - App. A8 (Ed. 2)
+- Romans 4:5 - Ch. 21, Ch. 26, App. A8 (Ed. 2), App. N (Ed. 2)
 - Romans 4:6-8 - Ch. 8, Ch. 9
 - Romans 4:8 - Ch. 2
 - Romans 4:16 - App. A3 (Ed. 2)
@@ -1167,6 +1172,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 5:18-19 - App. A1
 - 2 Corinthians 5:20 - Ch. 19
 - 2 Corinthians 5:21 - Ch. 15, App. A1
+- 2 Corinthians 8:9 - App. A8 (Ed. 2)
 - 2 Corinthians 9:7 - App. A8, Preface
 - 2 Corinthians 10:4 - App. A8
 - 2 Corinthians 11:3 - App. A1
@@ -1446,6 +1452,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 2:25 - App. A8 (Ed. 2)
 - James 3:9 - Ch. 12, Ch. 26
 - James 4:15 - App. A4 (Ed. 2)
+- James 5:4 - App. A8 (Ed. 2)
 - James 5:7 - App. A10
 - James 5:14-15 - App. A4 (Ed. 2)
 - James 5:15 - App. A4 (Ed. 2)

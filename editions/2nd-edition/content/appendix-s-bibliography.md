@@ -528,6 +528,8 @@ Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Dis
 
 Tregelles, Samuel Prideaux. *The Hope of Christ's Second Coming.* London, 1864. http://www.theologue.org/TheHope-Tregelles.html. Chapter 9 says that the secret rapture came from an utterance in Irving's church. Quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
 
+United States. *Code of Federal Regulations,* Title 29, section 531.50. https://www.ecfr.gov/current/title-29/section-531.50. The cash wage for workers who are paid tips, $2.13 an hour as of December 2026. Cited in Appendix A8, On Work and Wages. *New in the upcoming Second Edition.*
+
 Wesley, John. *Explanatory Notes upon the New Testament.* London, 1755. https://www.biblestudytools.com/commentaries/wesleys-explanatory-notes/acts/acts-10.html. On Acts 10:4, where he calls Cornelius an unbeliever whose prayers God accepted. Answered in Appendix A9, On the Prayers of the Lost. *New in the upcoming Second Edition.*
 
 White, Ellen G. *The Acts of the Apostles.* Mountain View, CA: Pacific Press, 1911. https://m.egwwritings.org/en/book/127.300. Uses the story of Ananias and Sapphira to teach the tithe. Answered in Appendix A9, On Ananias and Sapphira. *New in the upcoming Second Edition.*

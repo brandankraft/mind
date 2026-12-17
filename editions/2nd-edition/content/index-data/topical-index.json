@@ -28587,6 +28587,11 @@
     "phrase": "Jacob only wanted Rachel",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "Laban changed Jacob's wages ten times",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -55424,7 +55429,7 @@
     "section": "Appendix A11"
    },
    {
-    "phrase": "Wealth and poverty. Tithing. UFOs and aliens",
+    "phrase": "Wealth and poverty. Work and wages. Tithing. UFOs and aliens",
     "section": "Appendix B"
    },
    {
@@ -59375,8 +59380,13 @@
     "section": "Appendix A8"
    },
    {
-    "phrase": "The immigrant. Wealth and poverty. Tithing.",
+    "phrase": "The immigrant. Wealth and poverty. Work and wages. Tithing.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "James wrote to rich men who had kept back their workers' pay",
+    "section": "Appendix A8",
+    "edition": 2
    }
   ],
   "sub": "both authored by God",
@@ -64062,6 +64072,85 @@
   "see_also": [
    "Dinosaurs",
    "Job"
+  ]
+ },
+ {
+  "term": "Work and wages",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Pay people for their work, pay them generously, and don't try to cheat them",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "Wages aren't a favor",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "You can cheat a man without ever breaking the law",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "Somebody who's been treated like that can afford to round up",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Giving",
+   "Tipping",
+   "Wealth and poverty"
+  ]
+ },
+ {
+  "term": "Tipping",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So the tip isn't extra",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "And please don't leave her a gospel tract instead of the money",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Work and wages"
+  ]
+ },
+ {
+  "term": "Ruth and Boaz",
+  "sub": "handfuls of purpose",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "And when Ruth was picking up leftover barley",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Work and wages"
+  ]
+ },
+ {
+  "term": "Laborers in the vineyard",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Jesus told about a man who hired workers for his vineyard all day long",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Work and wages"
   ]
  }
 ]

@@ -301,6 +301,28 @@ The framework says: stewardship, not ownership. Everything is a thought in God's
 
 **For further study:** Deut. 8:17-18; Job 1:21; Ps. 24:1; Ps. 50:10-12; Prov. 11:24-25; Prov. 30:8-9; Eccl. 5:10; Matt. 6:19-21; Matt. 6:24; Matt. 6:33; Luke 12:15-21; Luke 16:13; 1 Tim. 6:6-10; 1 Tim. 6:17-19; James 2:5.
 
+<!-- ED2:START "On Work and Wages" section, added in the Second Edition, December 2026 -->
+
+## On Work and Wages
+
+*This section is new in the upcoming Second Edition.*
+
+Pay people for their work, pay them generously, and don't try to cheat them. If you live in America, tip well. I could stop there, but the Bible has a lot to say about it.
+
+Wages aren't a favor. Paul says, *"Now to him that worketh is the reward not reckoned of grace, but of debt"* (Romans 4:4). He's making a point about justification, and it only works because everybody already knew that a man who did the work is owed the money. James wrote to rich men who had kept back their workers' pay, and he said that the cries of those workers had *"entered into the ears of the Lord of sabaoth"* (James 5:4). The man you hired is a thought in the mind of God, the same as you are, and God knows what you owe him.
+
+You can cheat a man without ever breaking the law. Laban changed Jacob's wages ten times (Genesis 31:7), and I imagine he had a reason every time. You can pay late. You can talk somebody down because you know he's desperate. You can wait until the job is finished and then find something wrong with it. Moses told Israel to pay a poor man before the sun went down, *"for he is poor, and setteth his heart upon it"* (Deuteronomy 24:15). I'm not under Moses (Chapter 20), but that verse knows what a man is thinking about on payday. He's trying to live and provide for his family, and he has all kinds of expenses that you'll never hear about.
+
+Then there's generous. Jesus told about a man who hired workers for his vineyard all day long, and he paid the ones who came at the last hour the same as the ones who came in the morning. Nobody was cheated. The first ones got what they had agreed to, and they were still mad about it. He asked them, *"Is thine eye evil, because I am good?"* (Matthew 20:15). And when Ruth was picking up leftover barley in a field that belonged to Boaz, he told his men to *"let fall also some of the handfuls of purpose for her"* (Ruth 2:16). That's the closest thing to a tip that I know of in the Bible.
+
+As of 2026, the federal regulation in America lets a restaurant pay a waitress as little as $2.13 an hour, as long as her tips bring her up to the minimum wage.[^a8-tips] Some states make them pay more. So the tip isn't extra. It's a good part of what she came to work for, and she has a rent payment and a family too. If I can't afford the tip, then I can't afford to eat out. Other countries do it differently, and when you're there you should do what they do. But if you bow your head over your dinner and then stiff the waitress, she'll remember that you prayed. And please don't leave her a gospel tract instead of the money.
+
+My salvation wasn't wages. *"But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness"* (Romans 4:5). Christ was rich, and He became poor for my sake (2 Corinthians 8:9), and I never earned any of it. Somebody who's been treated like that can afford to round up.
+
+**For further study:** Gen. 31:6-7; Gen. 31:38-42; Lev. 19:9-13; Deut. 15:12-15; Deut. 24:14-15; Ruth 2:8-16; Prov. 3:27-28; Prov. 11:1; Prov. 11:24-25; Jer. 22:13; Mal. 3:5; Matt. 7:12; Matt. 20:1-16; Luke 6:38; Luke 10:7; Rom. 4:4-5; 2 Cor. 8:9; Eph. 4:28; Col. 3:22-24; Col. 4:1; 1 Tim. 5:18; James 5:1-6.
+
+<!-- ED2:END -->
+
 ## On Tithing
 
 Tithing was part of the Sinai covenant, the law of works (Chapter 8). Christ is the end of the law (Chapter 20). Tithing is not required.
@@ -384,3 +406,5 @@ The polity is authored. Government, justice, and war are each a frame. The Chris
 [^a8-augustine]: Augustine, *To Consentius, Against Lying*, 32. *New in the upcoming Second Edition.*
 
 [^a8-kant]: Immanuel Kant, "On a Supposed Right to Tell Lies from Benevolent Motives" (1797), trans. Thomas Kingsmill Abbott. Constant is quoted there. *New in the upcoming Second Edition.*
+
+[^a8-tips]: 29 C.F.R. § 531.50, as of December 2026. The employer has to make up the difference if her tips fall short of the minimum wage. *New in the upcoming Second Edition.*
