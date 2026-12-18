@@ -478,6 +478,12 @@ Hopkins, Mark. "The Down-Grade Controversy." *Christian History* 29 (1991). http
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+Jecker, Hanspeter. "Mantz, Felix." *Historisches Lexikon der Schweiz,* 2008. https://hls-dhs-dss.ch/de/articles/021518/. The first believers' baptisms in Zurich (January 21, 1525) and his drowning in the Limmat (January 5, 1527); referenced in Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Lane, Anthony N. S. "Calvin and Article 5 of the Regensburg Colloquy." In *Calvinus Praeceptor Ecclesiae: Papers of the International Congress on Calvin Research, Princeton, August 2002,* edited by Herman J. Selderhuis, 233-263. Geneva: Librairie Droz, 2004. On the 1541 colloquy's agreed articles and its breakdown over justification; referenced in Appendix A5.
 
 Nickelsburg, George W. E. *1 Enoch 1.* Hermeneia. Minneapolis: Fortress, 2001. The critical commentary on the Book of the Watchers; referenced in Chapter 13.
@@ -493,6 +499,12 @@ Schaff, Philip. *The Creeds of Christendom.* Vol. 1, §61, "The Helvetic Consens
 <!-- ED2:END -->
 
 Schiffman, Lawrence H. *Reclaiming the Dead Sea Scrolls.* Philadelphia: Jewish Publication Society, 1994. On the Qumran community, the "Wicked Priest," and the "Seekers of Smooth Things"; referenced in Chapter 9.
+
+<!-- ED2:START -->
+
+"The Servetus Affair." *Christian History* 12 (1986). https://christianhistoryinstitute.org/magazine/article/calvin-servetus-affair/. On Servetus's arrest in Geneva, Calvin's request for a more humane death, and the burning of October 27, 1553; referenced in Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Tanner, Norman P., ed. *Decrees of the Ecumenical Councils.* 2 vols. Washington, DC: Georgetown University Press, 1990. The text of the Chalcedonian Definition (451); referenced in Appendix A1.
 

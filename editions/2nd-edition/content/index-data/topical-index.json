@@ -64773,5 +64773,91 @@
   "see_also": [
    "Compartmentalization"
   ]
+ },
+ {
+  "term": "Manz, Felix",
+  "edition": 2,
+  "sub": "drowned in Zurich (1527)",
+  "locations": [
+   {
+    "phrase": "Felix Manz had followed Zwingli in Zurich",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Anabaptists"
+  ]
+ },
+ {
+  "term": "Anabaptists",
+  "edition": 2,
+  "sub": "a name given by their enemies",
+  "locations": [
+   {
+    "phrase": "His enemies called his people Anabaptists, rebaptizers",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Manz, Felix"
+  ]
+ },
+ {
+  "term": "Servetus, Michael",
+  "edition": 2,
+  "sub": "burned at Geneva (1553)",
+  "locations": [
+   {
+    "phrase": "In 1553 Michael Servetus",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "Servetus was wrong about the Trinity, and nobody should have burned him",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Calvin, John"
+  ]
+ },
+ {
+  "term": "Calvin, John",
+  "edition": 2,
+  "sub": "and Servetus",
+  "locations": [
+   {
+    "phrase": "Calvin asked the city to give him a more humane death",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Christian nationalism",
+  "edition": 2,
+  "sub": "the Reformers and the sword",
+  "locations": [
+   {
+    "phrase": "The Reformers didn't put the sword down either",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Persecution",
+  "edition": 2,
+  "sub": "by Protestants",
+  "locations": [
+   {
+    "phrase": "On January 5, 1527, Zurich drowned him in the Limmat",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ]
  }
 ]

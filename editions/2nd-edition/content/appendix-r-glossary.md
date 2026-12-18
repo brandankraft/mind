@@ -85,6 +85,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Anabaptists.** From the Greek for "rebaptizers," a name their enemies gave to the sixteenth-century believers who baptized adults on their profession of faith and refused infant baptism. They called themselves brethren. Both Rome and the Protestant reformers persecuted them; Zurich drowned Felix Manz in 1527. See Infant baptism, Paedobaptism, Pacifism, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Analogia fidei.** Latin, "the analogy of faith." The rule that Scripture interprets Scripture: a dark passage is read by the light of the clear ones, and no verse is set against the whole. The phrase comes from Romans 12:6, *"according to the proportion of faith,"* where Paul's Greek word is *analogia*. The framework adds its own order to the rule: the homologoumena interpret the antilegomena, and substance interprets ceremony. See Hermeneutics, Homologoumena, Antilegomena, and Chapter 26. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

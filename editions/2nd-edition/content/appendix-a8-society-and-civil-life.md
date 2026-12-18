@@ -33,6 +33,8 @@ Once a crowd tried to *"take him by force, to make him a king"* (John 6:15). Jes
 
 I love my country, and I vote my conscience. But no nation is the bride of Christ. A government can make a man behave, and it can make him go to church, and it can't give him a new heart. Every time the church has picked up the sword to make a nation Christian, it has ended up using that sword on other Christians.
 
+The Reformers didn't put the sword down either. Felix Manz had followed Zwingli in Zurich, and in January 1525 the first believers' baptisms in that city were held in his mother's house. On January 5, 1527, Zurich drowned him in the Limmat.[^a8-manz] His enemies called his people Anabaptists, rebaptizers, a name they never chose for themselves. In 1553 Michael Servetus, who had already been condemned to death across Catholic and Protestant Europe for denying the Trinity, walked into Calvin's church in Geneva. He was recognized and arrested. Calvin asked the city to give him a more humane death, and the judges refused. They burned him at the stake on October 27.[^a8-servetus] Servetus was wrong about the Trinity, and nobody should have burned him.
+
 A law can restrain evil, and I'm glad when it does. But when a man can't tell his flag from his cross, he has already traded one for the other. *"Our conversation is in heaven"* (Philippians 3:20), and the old word *conversation* there means citizenship.
 
 **For further study:** Jer. 29:7; Zech. 4:6; Matt. 22:21; Luke 17:20-21; John 6:15; John 18:36; Rom. 14:17; 2 Cor. 10:4; Phil. 3:20; Heb. 11:13-16; 1 Pet. 2:9-11.
@@ -406,3 +408,7 @@ The polity is authored. Government, justice, and war are each a frame. The Chris
 [^a8-kant]: Immanuel Kant, "On a Supposed Right to Tell Lies from Benevolent Motives" (1797), trans. Thomas Kingsmill Abbott. Constant is quoted there. *New in the upcoming Second Edition.*
 
 [^a8-tips]: 29 C.F.R. § 531.50, as of December 2026. The employer has to make up the difference if her tips fall short of the minimum wage. *New in the upcoming Second Edition.*
+
+[^a8-manz]: Hanspeter Jecker, "Mantz, Felix," *Historisches Lexikon der Schweiz* (2008). *New in the upcoming Second Edition.*
+
+[^a8-servetus]: "The Servetus Affair," *Christian History* 12 (1986). *New in the upcoming Second Edition.*
