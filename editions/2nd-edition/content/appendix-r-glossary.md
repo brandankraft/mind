@@ -715,6 +715,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Gottschalk of Orbais.** Ninth-century Saxon monk who taught double predestination, God's predestination of the elect to life and of the reprobate to death, and that the Son of God died only for the elect. He was condemned at Mainz (848) and Quierzy (849), scourged nearly to death, made to burn his book, and imprisoned at Hautvillers for twenty years, where he died unrecanted (868 or 869). He tied reprobation to sins God foresaw and did not teach that God authored the sin itself; the framework goes further. See Absolute predestination, Equal ultimacy, Particular redemption, Orange, Council of, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Great apostasy.** Not a future event on a prophecy chart but the progressive degradation of the rendering that began in the first century and has continued ever since (2 Thessalonians 2:3). Paul saw it; John named it. In the historicist framework the gospel of sovereign grace is buried under works, offers, duty faith, and institutional religion, recovered, and buried again across two millennia. Every century adds another layer of the law of Plato. See Apostasy, Historicism, Chapter 27, and Appendix A6.
 
 **Great Commission.** Christ's command to disciple the nations (Matthew 28:19). The framework keeps the command and strips the sales pitch. It is a commission to proclaim and to baptize, to announce accomplished redemption to every nation, not a mandate to manufacture decisions or persuade the unwilling across neutral ground. The nations are discipled because the elect are scattered through them, and the herald's job is to declare the finished work and leave the firmware flash to the Spirit. See Proclamation, Evangelism, Free offer, Election, and Chapter 19 and Appendix A5.
@@ -1214,6 +1220,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Open theism.** The position (rejected) that God does not know the future exhaustively. Called "deism with anxiety." See Chapter 2.
 
 **Operational idealism.** The principle that the invisible is more real than the visible, applied as the operating system for daily life. The covenant precedes the ceremony. The regeneration precedes the faith. The substance precedes the formality. See Chapter 1 and Appendix J.
+
+<!-- ED2:START -->
+
+**Orange, Council of.** A synod of bishops in southern Gaul (529) that condemned Pelagian and semi-Pelagian teaching: grace goes before faith, and no one can love God or believe in Him unless grace comes first. It closed by declaring anathema anyone who believes that *"any are foreordained to evil by the power of God,"* and it held that the baptized have the ability, with Christ's help, to do what their salvation requires. The framework thanks it for the first and stands under its anathema on the second. See Semi-Pelagianism, Absolute predestination, Baptismal regeneration, Gottschalk of Orbais, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Ordo salutis.** The order of salvation. In MCT: (1) eternal justification, (2) regeneration (effectual calling absorbed as the means side), (3) faith and conversion (one step -- the recognition and the turning are one moment), (4) continuous sanctification, (5) glorification. Justification first. Regeneration before faith. Faith as gift. See Chapter 15.
 

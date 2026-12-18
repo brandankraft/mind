@@ -44,6 +44,14 @@ Babylonian Talmud, *Bava Batra* 126b. The Jewish tradition that the saliva of a 
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+Council of Orange (529). *Canons and Conclusion.* Translated in the Internet Medieval Sourcebook, Fordham University. The conclusion's anathema on any who believe "any are foreordained to evil by the power of God"; quoted in Chapter 5. *New in the upcoming Second Edition.*
+
+Gottschalk of Orbais. *Shorter Confession.* Ninth century. Patrologia Latina 121, cols. 347-350. Translated by Victor Genke, 2003. Quoted in Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 ## The Lineage of the Lucifer Myth
 
 Referenced in Chapter 13's "The Lineage of the Story" section to trace the angelic-fall narrative from Jewish apocryphal antecedents through the Patristic and medieval Christian tradition to its dominant literary form in Milton.
@@ -457,6 +465,14 @@ Hopkins, Mark. "The Down-Grade Controversy." *Christian History* 29 (1991). http
 Lane, Anthony N. S. "Calvin and Article 5 of the Regensburg Colloquy." In *Calvinus Praeceptor Ecclesiae: Papers of the International Congress on Calvin Research, Princeton, August 2002,* edited by Herman J. Selderhuis, 233-263. Geneva: Librairie Droz, 2004. On the 1541 colloquy's agreed articles and its breakdown over justification; referenced in Appendix A5.
 
 Nickelsburg, George W. E. *1 Enoch 1.* Hermeneia. Minneapolis: Fortress, 2001. The critical commentary on the Book of the Watchers; referenced in Chapter 13.
+
+<!-- ED2:START -->
+
+Pohle, Joseph. "Predestinarianism." *The Catholic Encyclopedia,* vol. 12. New York: Robert Appleton, 1911. On Lucidus and the Synod of Arles (c. 473) and the canons of Valence (855); referenced in Chapter 5. *New in the upcoming Second Edition.*
+
+Schaff, Philip. *History of the Christian Church.* Vol. 4, *Mediaeval Christianity, A.D. 590-1073.* §§120-121, on Gottschalk of Orbais, his condemnation at Mainz (848) and Quierzy (849), and his imprisonment at Hautvillers; referenced in Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Schiffman, Lawrence H. *Reclaiming the Dead Sea Scrolls.* Philadelphia: Jewish Publication Society, 1994. On the Qumran community, the "Wicked Priest," and the "Seekers of Smooth Things"; referenced in Chapter 9.
 

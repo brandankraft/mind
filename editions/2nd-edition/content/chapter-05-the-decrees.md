@@ -136,6 +136,28 @@ As I mentioned in the preface, I stress-tested this framework against one of the
 
 The system holds. And it holds because it starts where God starts: at the end.
 
+<!-- ED2:START "Condemned Before: Lucidus, Orange, and Gottschalk" section, added in the Second Edition, December 2026 -->
+
+## Condemned Before: Lucidus, Orange, and Gottschalk
+
+*This section is new in the upcoming Second Edition.*
+
+What this chapter teaches has been condemned before, and I want you to hear it from me first.
+
+Around the year 473 a priest in Gaul named Lucidus taught that God had predestined some men to eternal life and others to eternal death, and that Christ did not die for the ones bound for hell. His bishop, Faustus of Riez, ordered him to take it back. Lucidus gave in and wrote to the Synod of Arles to say he had submitted.[^c5-lucidus] History tells us almost nothing else about him.
+
+About fifty years later, in 529, the bishops met at Orange. They condemned Pelagius, and they deserve credit for it: no one, they said, can love God or believe in Him unless grace goes first. Then they closed with this: *"We not only do not believe that any are foreordained to evil by the power of God, but even state with utter abhorrence that if there are those who want to believe so evil a thing, they are anathema."*[^c5-orange] That is Isaiah 45:7 under a curse. When my friend Bob Higby posted the line on our forum in 2003, he added, "I think this one condemns me to hell for sure!"[^c5-bob-orange] In the same paragraph the bishops said that all baptized persons have "the ability and responsibility, if they desire to labor faithfully," to do with Christ's help what their salvation requires. The council that cursed predestination to evil put salvation back in the hands of the baptized.
+
+Three hundred years later the doctrine came back in a monk named Gottschalk. His parents gave him to the monastery at Fulda when he was a boy. When he grew up he asked to be released, and a synod at Mainz agreed with him in 829, but his abbot, Rabanus Maurus, appealed to the emperor and won. Gottschalk was moved to Orbais, where he read Augustine and Fulgentius until his friends called him Fulgentius. He taught that predestination is double: God predestined the elect to life by free grace and the reprobate to eternal death. And against Rabanus he taught that the Son of God became man and died only for the elect.[^c5-gottschalk-life]
+
+In 848 a synod at Mainz, with Rabanus presiding, condemned him. In 849 the synod at Quierzy took away his priesthood, and eyewitnesses said he was scourged "most atrociously" and "nearly to death," until, half dead, he threw his book of proofs from Scripture and the fathers into the fire. Remigius, the archbishop of Lyons, called it "unheard of impiety and cruelty." Gottschalk was shut up in the monastery at Hautvillers, where he wrote two confessions and asked the pope for a hearing that never came. When he lay dying, Archbishop Hincmar would give him communion and Christian burial only if he recanted. He wouldn't. He died in 868 or 869, after twenty years in prison, and was buried in unconsecrated ground.[^c5-gottschalk-end]
+
+My brother Gottschalk still stopped short of what this chapter teaches. His shorter confession says God predestined the reprobate to eternal death "on account of their own most certainly foreknown evil merits."[^c5-gottschalk-conf] He predestined them to punishment for sins God foresaw, and the confession never says that God authored the sin itself. This chapter does. In 855 the Synod of Valence gave what became the settled answer: God foresaw the sins of the reprobate from eternity and did not foreordain them.[^c5-valence] That is permission again, the same plausible deniability this chapter has already answered.
+
+So the next time somebody tells me this doctrine is new, I can show him how old the anathemas are. A synod can curse a doctrine, and a synod can flog a monk, and neither one can make a verse say less than it says. *"I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things"* (Isaiah 45:7).
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"This makes God the author of sin."**
@@ -198,3 +220,17 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c5-seneca]: Seneca, *Moral Letters to Lucilius* 107.11, trans. Richard M. Gummere. *New in the upcoming Second Edition.*
 
 [^c5-calvin]: John Calvin, *Institutes of the Christian Religion* I.16.8, trans. Henry Beveridge. *New in the upcoming Second Edition.*
+
+[^c5-lucidus]: Joseph Pohle, "Predestinarianism," *The Catholic Encyclopedia*, vol. 12 (New York: Robert Appleton, 1911), citing Mansi, *Concil. Collect.* VII, 1010. *New in the upcoming Second Edition.*
+
+[^c5-orange]: Council of Orange (529), Conclusion, trans. in the Internet Medieval Sourcebook (Fordham University). *New in the upcoming Second Edition.*
+
+[^c5-bob-orange]: Robert R. Higby, post on the author's forum, December 10, 2003. *New in the upcoming Second Edition.*
+
+[^c5-gottschalk-life]: Philip Schaff, *History of the Christian Church*, vol. 4, *Mediaeval Christianity, A.D. 590-1073*, §120. *New in the upcoming Second Edition.*
+
+[^c5-gottschalk-end]: Schaff, *History of the Christian Church*, vol. 4, §121. *New in the upcoming Second Edition.*
+
+[^c5-gottschalk-conf]: Gottschalk of Orbais, *Shorter Confession* (Patrologia Latina 121, cols. 347-350), trans. Victor Genke (2003). *New in the upcoming Second Edition.*
+
+[^c5-valence]: Pohle, "Predestinarianism," citing the canons of Valence (855). *New in the upcoming Second Edition.*

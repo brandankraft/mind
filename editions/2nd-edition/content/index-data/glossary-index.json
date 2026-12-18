@@ -6473,5 +6473,27 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Gottschalk of Orbais",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Three hundred years later the doctrine came back in a monk named Gottschalk",
+    "section": "Chapter 5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Orange, Council of",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "About fifty years later, in 529, the bishops met at Orange",
+    "section": "Chapter 5",
+    "edition": 2
+   }
+  ]
  }
 ]
