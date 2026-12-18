@@ -5830,5 +5830,49 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Marrow Men",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Twelve ministers protested the Assembly's act, and history calls them the Marrow Men",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Fuller, Andrew",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Sixty-five years later an English Baptist named Andrew Fuller published",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Downgrade Controversy",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "History calls it the Downgrade Controversy",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Paradox theology",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Paradox theology says something else",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ]
  }
 ]

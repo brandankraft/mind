@@ -64216,5 +64216,150 @@
    "Manichaeism",
    "Dualism"
   ]
+ },
+ {
+  "term": "Marrow Men",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Twelve ministers protested the Assembly's act, and history calls them the Marrow Men",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Free offer of the gospel"
+  ]
+ },
+ {
+  "term": "Fuller, Andrew",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Fuller is my brother, and he was wrong about this",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Duty faith"
+  ]
+ },
+ {
+  "term": "Downgrade Controversy",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "History calls it the Downgrade Controversy",
+    "section": "Chapter 19",
+    "edition": 2
+   },
+   {
+    "phrase": "His brother James stayed in the Union and led the men who fought for a creed",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Spurgeon, Charles",
+   "Gatekeeping"
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the warrant for a man to believe is the commandment of God",
+    "section": "Chapter 19",
+    "edition": 2
+   },
+   {
+    "phrase": "He wanted the gospel at the center and his own system left out of it",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "sub": "duty faith, and the Downgrade Controversy",
+  "see_also": [
+   "Downgrade Controversy"
+  ]
+ },
+ {
+  "term": "Free offer of the gospel",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The offer has a family tree",
+    "section": "Chapter 19",
+    "edition": 2
+   },
+   {
+    "phrase": "The offer needs the paradox",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "sub": "its history: the Marrow Men, Fuller, Spurgeon, the Clark controversy",
+  "see_also": [
+   "Marrow Men",
+   "Fuller, Andrew",
+   "Paradox theology"
+  ]
+ },
+ {
+  "term": "Paradox theology",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Paradox theology says something else",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "It's not really a paradox. We just think it is",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clark, Gordon",
+   "Van Til, Cornelius"
+  ]
+ },
+ {
+  "term": "Clark, Gordon",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "In 1944 Gordon Clark was examined for ordination",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "I stand with Clark",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "sub": "the 1944 complaint against him",
+  "see_also": [
+   "Paradox theology"
+  ]
+ },
+ {
+  "term": "Van Til, Cornelius",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I admire Van Til",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "sub": "paradox theology",
+  "see_also": [
+   "Paradox theology"
+  ]
  }
 ]

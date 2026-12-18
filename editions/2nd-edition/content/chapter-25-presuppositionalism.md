@@ -154,6 +154,22 @@ And because firmware, once rewritten by the Spirit, stays rewritten, the flash i
 
 We clear the ground. The Spirit plants the seed. And every argument we've ever won was just the ground being cleared for something we couldn't do ourselves.
 
+<!-- ED2:START "Paradox Theology and the Clark Controversy" section, added in the Second Edition, December 2026 -->
+
+## Paradox Theology and the Clark Controversy
+
+*This section is new in the upcoming Second Edition.*
+
+When two verses look like they contradict each other, a lot of sovereign grace preachers call it a paradox, and that is supposed to end the conversation. Some things do look like contradictions from where we stand. Our view is limited. But free agency and predestination resolve when you think them through (Chapter 5). It's not really a paradox. We just think it is. Paradox theology says something else. It says God revealed truths that will always contradict each other in our minds, and that we have to believe both anyway.
+
+Cornelius Van Til taught that, and he meant it. He wrote, "All the truths of the Christian religion have of necessity the appearance of being contradictory." And he gave the reason: "Our knowledge is analogical and therefore must be paradoxical."[^c25-vantil] He said *appearance* too. The difference is that he said it has to be that way, because no point of our knowledge is the same as God's. I say the appearance goes away when you think it through, because logic is how God thinks (see the objection on logic below), and He made us to think His thoughts after Him.
+
+The two questions came to a head together. In 1944 Gordon Clark was examined for ordination in the Orthodox Presbyterian Church, and a dozen men, Van Til among them, filed a complaint. They charged that for Clark, divine sovereignty and human responsibility present "no difficulty for his thinking" and are "easily reconcilable before the bar of human reason." They also charged that his "rationalism" kept him from the teaching that "God sincerely offers salvation in Christ to all who hear, reprobate as well as elect."[^c25-complaint] So the paradox and the offer came in the same complaint, and that's no accident. The offer needs the paradox. Four years later a committee of that church wrote that "we should not entertain, however, any prejudice against the notion that God desires or has pleasure in the accomplishment of what he does not decretively will." The General Assembly didn't adopt it. It sent the report down to the churches "for earnest study."[^c25-opc] Clark's answer was that "truth is the same for God and man."[^c25-clark-truth] I stand with Clark.
+
+I admire Van Til. He saw that there is no neutral ground, and he spent his life showing unbelievers that they were standing on God's ground to argue against Him (see "No Neutral Ground," above). He's my brother. But his paradox gave the church a way to preach two things at once and call it humility. When I can't resolve something, I say that I don't know yet. That's a different thing from saying it can't be resolved. *"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever"* (Deuteronomy 29:29). What God has revealed doesn't contradict itself.
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"If all reasoning is circular, you can't prove Christianity is true."**
@@ -239,4 +255,12 @@ The following passages speak to the themes of this chapter and are commended to 
 <!-- ED2:END -->
 
 [^c25-clark]: Gordon H. Clark, "God and Logic," *The Trinity Review,* November/December 1980. *New in the upcoming Second Edition.*
+
+[^c25-vantil]: Cornelius Van Til, *Common Grace and the Gospel,* 165, and *The Defense of the Faith,* 44, as quoted in W. Gary Crampton, "Does the Bible Contain Paradox?" *The Trinity Review* 76 (November/December 1990), https://www.trinityfoundation.org/journal.php?id=76. *New in the upcoming Second Edition.*
+
+[^c25-complaint]: The Complaint against the Presbytery of Philadelphia (1944), 10, 13, as quoted in Herman Hoeksema, *The Clark-Van Til Controversy,* reprinted in *The Trinity Review* (November/December 2005), https://www.trinityfoundation.org/journal.php?id=220. *New in the upcoming Second Edition.*
+
+[^c25-opc]: "Report of the Committee on the Free Offer of the Gospel," majority report (Arthur W. Kuschke Jr., John Murray, Ned B. Stonehouse), Fifteenth General Assembly of the Orthodox Presbyterian Church, 1948, https://opc.org/GA/free_offer.html. *New in the upcoming Second Edition.*
+
+[^c25-clark-truth]: Gordon H. Clark, in Ronald H. Nash, ed., *The Philosophy of Gordon H. Clark,* 76, as quoted in Crampton, "Does the Bible Contain Paradox?" *New in the upcoming Second Edition.*
 

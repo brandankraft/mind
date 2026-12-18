@@ -355,6 +355,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Double-slit experiment.** The quantum mechanics experiment demonstrating that particles behave like waves when unobserved and like particles when observed. Evidence that the rendering engine renders on demand. See Chapter 3 and Appendix H.
 
+<!-- ED2:START -->
+
+**Downgrade Controversy.** The fight in the Baptist Union in 1887 and 1888, named for a series called "The Down Grade" in Charles Spurgeon's magazine, *The Sword and the Trowel.* Spurgeon warned that ministers in the Union were leaving the gospel, refused to publish their names, and withdrew. The Union's Council censured him, though he had asked only that the Union stand on a scriptural basis, not on his own Calvinism. See Gatekeeping and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Doxology.** Theology turned to praise -- speech that ascribes glory to God. In the framework the sharpest doctrine produces the widest arms -- and, turned toward the throne, the freest worship -- and the whole life oriented toward the Author is itself doxological, not merely a Sunday activity. See Worship, and Chapters 10 and 23.
 
 **Dualism.** The philosophical position that two independent forces (good and evil) exist in eternal conflict. Rejected. There is one Author who creates both. See Chapters 1 and 12.
@@ -514,6 +520,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Full preterism.** The position (rejected) that all prophecy was fulfilled by AD 70, including the resurrection. Paul called it cancer (2 Timothy 2:17-18). See Appendix A6.
+
+<!-- ED2:START -->
+
+**Fuller, Andrew.** English Baptist whose *The Gospel Worthy of All Acceptation* (1785) argued that faith in Christ is the duty of all who hear the gospel. He denied that sinners can believe of their own accord, and he preached faith as a requirement of the law to convince them of their sin. The framework counts him a brother and rejects duty faith, because the law has never given anybody faith. See Duty faith, Free offer, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Gatekeeping.** The practice of standing at the door of fellowship and deciding who belongs to Christ based on doctrinal vocabulary rather than fruit. Distinguished from heresy hunting (which is offensive -- going out to find error) in that gatekeeping is defensive -- controlling who gets in. The framework rejects both. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. The Spirit has root access. The gatekeeper does not. See Chapter 30 and Appendix A10.
 
@@ -773,6 +785,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Marrow Men.** The twelve ministers of the Church of Scotland who protested when the General Assembly of 1720 condemned *The Marrow of Modern Divinity.* The Assembly called the book's instruction to tell every man "Christ is dead for him" a universal redemption. The framework agrees with the Assembly about that sentence and honors the Marrow Men's wish to preach Christ freely, with nothing a sinner must do first. See Free offer, Particular redemption, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Masculinity.** In the framework, strength that covers other people and has nothing to prove. Its pattern is Christ, who said, *"I am meek and lowly in heart"* (Matthew 11:29). The strut, in any political color, is fear dressed as strength. See Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -928,6 +946,8 @@ This glossary defines the key terms used throughout this book, including both tr
 **Paradox.** An apparent contradiction. Some truths look like they contradict each other from inside the frame, because our view is limited. Absolute predestination and real human choice, one Person and two natures, and the immutable God who *"purchased [the church] with his own blood"* (Acts 20:28) all look that way at first, and each one resolves when you think it through (Chapters 5 and 6). The Author sees no contradiction, because there isn't one. The framework rejects paradox theology, which says that God revealed things that really do contradict each other in our minds and asks us to believe both anyway. What God hasn't revealed is a mystery (Deuteronomy 29:29), and that is a different thing. See Compatibilism, Communicatio idiomatum, Determinism, and Chapters 5, 6 and 25. *Revised in the upcoming Second Edition.*
 
 <!-- ED2:START -->
+
+**Paradox theology.** The teaching that God revealed truths that really do contradict each other in our minds, and that we must believe both anyway. Cornelius Van Til wrote that the truths of the Christian religion "have of necessity the appearance of being contradictory." The framework rejects it, with Gordon Clark: what God revealed doesn't contradict itself, and an apparent paradox resolves when it is thought through. The 1944 complaint against Clark joined this question to the free offer. See Paradox, Clark, Gordon, Van Til, Cornelius, Free offer, and Chapter 25. *New in the upcoming Second Edition.*
 
 **Parker, Daniel.** Frontier Baptist preacher whose pamphlet *Views on the Two Seeds* (1826) gave rise to the Two-Seed-in-the-Spirit Predestinarian Baptists. He taught that the mystery of iniquity is self-existent and never came from God, and that the non-elect were not created in Adam but came by birth as the serpent's seed. The framework holds the reverse on both counts: God created both seeds, and the seeds are spiritual, not bloodlines. See Seed of the serpent / Seed of the woman, Manichaeism, Chapter 12, and Chapter 13. *New in the upcoming Second Edition.*
 

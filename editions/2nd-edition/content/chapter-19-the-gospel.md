@@ -162,6 +162,24 @@ And this is actually *more* honest than the mainstream approach. The mainstream 
 
 We preach the facts. We proclaim the accomplishment. We announce the good news. And the Spirit takes the announcement and uses it as the occasion to flash the firmware of the elect sitting in the room. We don't need to know who they are. God does. And He's never missed one.
 
+<!-- ED2:START "Where the Offer Came From" section, added in the Second Edition, December 2026 -->
+
+## Where the Offer Came From
+
+*This section is new in the upcoming Second Edition.*
+
+The offer has a family tree, and most of the men on it loved Christ. That's worth knowing before we say where they went wrong.
+
+In 1718 a book called *The Marrow of Modern Divinity* was reprinted in Edinburgh, and in 1720 the General Assembly of the Church of Scotland condemned it. One of the passages they quoted told the preacher, "Go and tell every man, without exception, that here is good news for him; Christ is dead for him." The Assembly called that "an universal redemption as to purchase," and on that sentence I think they were right.[^c19-marrow] Christ laid down His life for the sheep (John 10:15). Twelve ministers protested the Assembly's act, and history calls them the Marrow Men. They wanted Christ preached freely, with nothing a sinner had to do first, and I love that about them. But if you tell every man that Christ died for him, you've told some men something that isn't so.
+
+Sixty-five years later an English Baptist named Andrew Fuller published *The Gospel Worthy of All Acceptation*. He had once believed what I believe. In his preface he wrote, "I had formerly entertained different sentiments." The second part of his book sets out "to prove faith in Christ the duty of all men who hear the sound of the gospel." Give him his due. He wasn't telling sinners that they could save themselves: "We hope to be believed when we say the design of all our preaching and writing is not to persuade sinners that they can believe in Christ of their own accord, we know they are too wicked for that." And he told us plainly why he preached the duty anyway: "We reckon faith in Christ one of those things required by the law of God of those where the gospel is preached, and we preach the obligations of men to it for the same ends with which others preach other branches of the law; namely, not with any hope that our carnal hearers, while such, will obey it; but with a view, if it please God to bless our endeavours, by shewing them what they ought to be, to convince them of what they are, and so to bring them to pray in the spirit of Ephraim, Turn thou me, and I shall be turned!"[^c19-fuller] That's an honest sentence, and it shows exactly where he went wrong. He made faith a demand of the law. The law shows a man his sin (Romans 3:20), but it has never given anybody faith (Chapter 20). Faith is a gift (see "Faith Is a Gift, Not a Duty," above). Fuller is my brother, and he was wrong about this.
+
+Charles Spurgeon preached the same duty. In 1863 he said that "the warrant for a man to believe is the commandment of God."[^c19-warrant] He held to common grace and the free offer too, and I think he went places he shouldn't have. I love him anyway. In 1887 he saw men in the Baptist Union denying the gospel. His magazine, *The Sword and the Trowel*, ran a series called "The Down Grade," and he followed it with warnings of his own. History calls it the Downgrade Controversy. He didn't publish a single name. Years later he wrote, "nor would it have served any useful purpose to have published names." He had already gone to the men in charge: "I have followed out our Lord's mind as to private remonstrance by seeing Presidents and Secretary on former occasions." When that failed, he withdrew from the Union. Its Council sent four men to him, by their own resolution, "to deliberate how the unity of the denomination can be maintained in truth, and love, and good works," and then the Council censured him. All he had asked, he said, was that the Union "be formed on a Scriptural basis," and he had never sought "to intrude upon it any Calvinistic or other personal creed."[^c19-downgrade] He wanted the gospel at the center and his own system left out of it, and the gatekeepers on that Council punished him for it. His brother James stayed in the Union and led the men who fought for a creed. Five minutes before the vote that spring, James agreed to second a compromise, and it passed with only seven men voting against it. Charles was devastated.[^c19-james]
+
+Every man in this family tree preached Christ, and I'll sit down at the table with all of them. They put an offer where God put a proclamation.
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"2 Corinthians 5:20 proves the gospel is a sincere offer to all people."**
@@ -236,3 +254,13 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c19-johnson]: Phil Johnson, "A Primer on Hyper-Calvinism" and his "Bad Theology" web list (Pyromaniacs / spurgeon.org), c. 2005, which named pristinegrace.org. (The author responded in Appendix K and at pristinegrace.org.)
 
 [^c19-commongrace]: Mainstream Reformed theology -- Abraham Kuyper, and in America Charles Hodge and Louis Berkhof -- affirms a *common grace*, a non-saving favor God shows all men in providence and the restraint of sin. The framework denies it: what falls on the wicked is forbearance storing wrath, not grace (Ps. 92:7; Rom. 2:4-5). "Grace," in this book, is always particular and always saving.
+
+[^c19-marrow]: Act of the General Assembly of the Church of Scotland, May 20, 1720, "Act concerning a Book, entitled, The Marrow of Modern Divinity," in *Acts of the General Assembly of the Church of Scotland, 1638-1842* (Edinburgh, 1843), 533-536, https://www.british-history.ac.uk/church-scotland-records/acts/1638-1842/pp533-541. The twelve ministers: Act of May 21, 1722, ibid., 548. *New in the upcoming Second Edition.*
+
+[^c19-fuller]: Andrew Fuller, *The Gospel of Christ Worthy of All Acceptation* (Northampton: T. Dicey, 1785), preface, x, and Part II. *New in the upcoming Second Edition.*
+
+[^c19-warrant]: C. H. Spurgeon, "The Warrant of Faith," *Metropolitan Tabernacle Pulpit,* no. 531, September 20, 1863. *New in the upcoming Second Edition.*
+
+[^c19-downgrade]: C. H. Spurgeon, "The Baptist Union Censure," *The Sword and the Trowel,* February 1888; letter to James Culross, November 26, 1887; *The Sword and the Trowel,* Notes, May 1891. Collected in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
+
+[^c19-james]: Mark Hopkins, "The Down-Grade Controversy," *Christian History* 29 (1991), https://christianhistoryinstitute.org/magazine/article/down-grade-controversy; Susannah Spurgeon on "the noble seven who voted against it," in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*

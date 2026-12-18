@@ -161,7 +161,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Deuteronomy 25:5 - App. A7 (Ed. 2)
 - Deuteronomy 25:5-6 - App. A6 (Ed. 2)
 - Deuteronomy 28:63 - Ch. 19 (Ed. 2)
-- Deuteronomy 29:29 - Ch. 6 (Ed. 2), App. A12
+- Deuteronomy 29:29 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A12
 - Deuteronomy 30:6 - Ch. 22
 - Deuteronomy 32:6 - App. A3 (Ed. 2)
 - Deuteronomy 32:39 - Ch. 13, App. N
@@ -947,7 +947,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 3:10 - Ch. 7, Ch. 26 (Ed. 2)
 - Romans 3:10-12 - Ch. 25
 - Romans 3:18 - App. A9 (Ed. 2)
-- Romans 3:20 - App. A3 (Ed. 2)
+- Romans 3:20 - Ch. 19 (Ed. 2), App. A3 (Ed. 2)
 - Romans 3:22 - App. A3 (Ed. 2)
 - Romans 3:23 - Ch. 14
 - Romans 3:25 - App. A1

@@ -38,6 +38,12 @@ Eusebius of Caesarea. *Ecclesiastical History (Historia Ecclesiastica).* Book 3.
 
 Babylonian Talmud, *Bava Batra* 126b. The Jewish tradition that the saliva of a firstborn son carried healing properties. Referenced in Appendix A3.
 
+<!-- ED2:START -->
+
+*Acts of the General Assembly of the Church of Scotland, 1638-1842.* Edinburgh, 1843. https://www.british-history.ac.uk/church-scotland-records/acts/1638-1842. The Act of May 20, 1720, condemning *The Marrow of Modern Divinity* (533-536), and the Act of May 21, 1722, answering the twelve ministers who protested it (548-556). Quoted in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 ## The Lineage of the Lucifer Myth
 
 Referenced in Chapter 13's "The Lineage of the Story" section to trace the angelic-fall narrative from Jewish apocryphal antecedents through the Patristic and medieval Christian tradition to its dominant literary form in Milton.
@@ -188,6 +194,8 @@ Clark, Gordon H. *What Do Presbyterians Believe? The Westminster Confession: Yes
 
 Clark, Gordon H. "God and Logic." *The Trinity Review,* November/December 1980. http://www.trinityfoundation.org/journal.php?id=16. Argues that the law of contradiction is neither prior to God nor subsequent to Him. Quoted in Chapter 25. *New in the upcoming Second Edition.*
 
+Crampton, W. Gary. "Does the Bible Contain Paradox?" *The Trinity Review* 76, November/December 1990. https://www.trinityfoundation.org/journal.php?id=76. Argues with Clark that Scripture contains no real paradox, and quotes Van Til and Clark on the question. The source of the Van Til and Clark quotations in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Douma, Douglas. *The Presbyterian Philosopher: The Authorized Biography of Gordon H. Clark.* Eugene, OR: Wipf and Stock, 2017. The documentation of Clark's life and thought, including his unpublished Berkeleyan metaphysics; referenced in Appendices I and J.
@@ -213,6 +221,12 @@ Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the 
 <!-- ED2:END -->
 
 Fudge, Edward William. *The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment.* 3rd ed. Eugene, OR: Cascade Books, 2011. The standard modern statement of conditional immortality (annihilationism), arguing from the *apollumi* and *olethros* destruction texts, the consuming fire of Isaiah 66:24, and the Edom-smoke of Isaiah 34:10 behind Revelation 14:11 that the final punishment is the irreversible destruction of the whole person rather than unending conscious torment. His exegetical case is engaged in Chapter 28's objections.
+
+<!-- ED2:START -->
+
+Fuller, Andrew. *The Gospel of Christ Worthy of All Acceptation: or the Obligations of Men Fully to Credit, and Cordially to Approve, Whatever God Makes Known.* Northampton: T. Dicey, 1785. https://archive.org/details/bim_eighteenth-century_the-gospel-of-christ-wor_fuller-andrew_1785. Argues that faith in Christ is the duty of all who hear the gospel. Quoted and answered in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Gill, John. *A Body of Doctrinal Divinity.* London, 1769.
 
@@ -251,6 +265,8 @@ Hodge, Charles. *Systematic Theology.* 3 vols. New York: Charles Scribner, 1871-
 Hoeksema, Herman. *Reformed Dogmatics.* Grand Rapids: Reformed Free Publishing Association, 1966. Protestant Reformed and supralapsarian, rejecting common grace and the well-meant offer; charted against the framework in Appendix I.
 
 <!-- ED2:START -->
+
+Hoeksema, Herman. *The Clark-Van Til Controversy.* Editorials from *The Standard Bearer.* Reprinted in *The Trinity Review,* November/December 2005. https://www.trinityfoundation.org/journal.php?id=220. Quotes the 1944 Complaint against Gordon Clark at length. The source of the Complaint's wording in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
 
 Irenaeus of Lyons. *Against Heresies.* Circa 180. Translated by Alexander Roberts and William Rambaut. https://www.newadvent.org/fathers/0103303.htm. Book III, chapter 3, where he answers the secret teaching of the heretics with the lists of bishops. Quoted in Appendix A5, On Apostolic Succession. *New in the upcoming Second Edition.*
 
@@ -292,11 +308,21 @@ Spurgeon, Charles H. Sermons and occasional writings, including his 1874 public 
 
 Spurgeon, Charles H. "Public Meeting of Our London Baptist Brethren." April 2, 1861. *Metropolitan Tabernacle Pulpit*, vol. 7, no. 376. https://www.spurgeon.org/sermons/public-meeting-of-our-london-baptist-brethren. His claim that Baptists have an unbroken line to the apostles is quoted and rejected in Appendix A5, On Apostolic Succession. *New in the upcoming Second Edition.*
 
+Spurgeon, Charles H. "The Warrant of Faith." September 20, 1863. *Metropolitan Tabernacle Pulpit,* no. 531. https://www.spurgeongems.org/sermon/chs531.pdf. Makes the command of God the sinner's warrant to believe. Quoted in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
+
+Spurgeon, Charles H. *The Down Grade Controversy.* AGES Digital Library, 1998. https://www.spurgeongems.org/CHS_DowngradeControversy.pdf. Collects his *Sword and the Trowel* articles of 1887-1891, his letters, and Susannah Spurgeon's account from his *Autobiography.* Quoted in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Toplady, Augustus. *The Historic Proof of the Doctrinal Calvinism of the Church of England.* London, 1774.
 
 Van Til, Cornelius. *The Defense of the Faith.* Philadelphia: Presbyterian and Reformed Publishing, 1955. Van Til's insistence that "there are no brute facts" leans idealist, but he explicitly rejected idealism by name due to its association with Hegel.
+
+<!-- ED2:START -->
+
+Van Til, Cornelius. *Common Grace and the Gospel.* Page 165 says that the truths of the Christian religion "have of necessity the appearance of being contradictory." Quoted through Crampton in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 ## Articles and Online Resources
 
@@ -422,6 +448,12 @@ Daniell, David. *William Tyndale: A Biography.* New Haven: Yale University Press
 
 Hengel, Martin. *Judaism and Hellenism: Studies in Their Encounter in Palestine during the Early Hellenistic Period.* 2 vols. Translated by John Bowden. Philadelphia: Fortress, 1974. The Hellenization of Second Temple Judaism; referenced in Chapter 9.
 
+<!-- ED2:START -->
+
+Hopkins, Mark. "The Down-Grade Controversy." *Christian History* 29 (1991). https://christianhistoryinstitute.org/magazine/article/down-grade-controversy. On James Spurgeon's part in the compromise of April 23, 1888. Cited in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Lane, Anthony N. S. "Calvin and Article 5 of the Regensburg Colloquy." In *Calvinus Praeceptor Ecclesiae: Papers of the International Congress on Calvin Research, Princeton, August 2002,* edited by Herman J. Selderhuis, 233-263. Geneva: Librairie Droz, 2004. On the 1541 colloquy's agreed articles and its breakdown over justification; referenced in Appendix A5.
 
 Nickelsburg, George W. E. *1 Enoch 1.* Hermeneia. Minneapolis: Fortress, 2001. The critical commentary on the Book of the Watchers; referenced in Chapter 13.
@@ -501,6 +533,8 @@ Milton, John. *Paradise Lost.* 1667. Public-domain text via Project Gutenberg, h
 <!-- ED2:START -->
 
 *Morning Watch, The; or, Quarterly Journal on Prophecy, and Theological Review.* Vol. 2. London, 1830. https://archive.org/details/1830-morning-watch-v-2. The prophecy journal of Edward Irving's circle. The September issue, page 514, is quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
+
+Orthodox Presbyterian Church. "Report of the Committee on the Free Offer of the Gospel." Majority report by Arthur W. Kuschke Jr., John Murray and Ned B. Stonehouse, with a minority report, presented to the Fifteenth General Assembly, 1948. https://opc.org/GA/free_offer.html. Quoted in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
 
 Parker, Daniel. *Views on the Two Seeds: Taken from Genesis, 3d Chapter, and Part of the 15th Verse.* Vandalia, Ill.: Robert Blackwell, 1826. With *A Supplement or Explanation of My Views on the Two Seeds* and *The Second Dose of Doctrine on the Two Seeds* (Vincennes, Ind.: Elihu Stout, 1826). Scanned at the Southern Baptist Theological Seminary, https://hdl.handle.net/10392/6478. The founding text of the Two-Seed-in-the-Spirit Predestinarian Baptists, answered in Chapter 12 as a position this book rejects. *New in the upcoming Second Edition.*
 
