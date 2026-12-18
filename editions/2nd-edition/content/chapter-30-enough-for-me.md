@@ -103,6 +103,22 @@ The man you are judging does not belong to you. He belongs to God. And God is ab
 
 And John wrote, *"We know that we have passed from death unto life, because we love the brethren. He that loveth not his brother abideth in death"* (1 John 3:14). Notice what John says the evidence of passing from death unto life is. It is not doctrinal precision. It is not your ability to articulate the five points. It is love. Love for the brethren. And if love is the evidence of life, then a lack of love is the evidence of death. I would encourage every man who has ever written off a fellow confessor of Christ as an unbeliever over a doctrinal disagreement to sit with that verse for a long while and let it do its work.
 
+<!-- ED2:START "Spurgeon and the Downgrade" section, added in the Second Edition, December 2026 -->
+
+## Spurgeon and the Downgrade
+
+*This section is new in the upcoming Second Edition.*
+
+Here is a man who drew the line where I draw it. In 1887 Charles Spurgeon saw men in the Baptist Union giving up the gospel. His magazine, *The Sword and the Trowel*, ran a series called "The Down Grade," and he followed it with warnings of his own. History calls it the Downgrade Controversy. He said what was at stake: "The Atonement is scouted, the inspiration of Scripture is derided, the Holy Spirit is degraded into an influence, the punishment of sin is turned into fiction, and the resurrection into a myth, and yet these enemies of our faith expect us to call them brethren, and maintain a confederacy with them!"[^c30-downgrade]
+
+He wasn't fighting for Calvinism. All he asked, he said, was that the Union "be formed on a Scriptural basis," and he never sought "to intrude upon it any Calvinistic or other personal creed." Spurgeon held to duty faith, common grace and the free offer, and I think he went places he shouldn't have (Chapter 19). But he knew the difference between a brother who is wrong about the offer and a man who has given up the cross. "To pursue union at the expense of truth is treason to the Lord Jesus."
+
+He didn't publish a single name. Years later he wrote, "nor would it have served any useful purpose to have published names." He had already gone to the men in charge: "I have followed out our Lord's mind as to private remonstrance by seeing Presidents and Secretary on former occasions." When that failed, he withdrew from the Union. Its Council sent four men to him, by their own resolution, "to deliberate how the unity of the denomination can be maintained in truth, and love, and good works," and then the Council censured him. The gatekeepers on that Council punished a man for wanting the gospel at the center and his own system left out of it. His brother James stayed in the Union and led the men who fought for a creed. Five minutes before the vote that spring, James agreed to second a compromise, and it passed with only seven men voting against it. Charles was devastated.[^c30-james]
+
+That is where the arms stop. Spurgeon wouldn't make anybody sign his Calvinism, and he wouldn't call a man brother who scouted the atonement. The line is Christ.
+
+<!-- ED2:END -->
+
 ## What I See Now
 
 Henry Mahan once asked a question that I have never been able to shake: "Where can I go this Lord's Day and hear the mercy of God and not the mechanics of grace?"[^c30-mahan] That question cuts to the bone, because the sovereign grace world has become experts at the mechanics. We can outline the order of salvation. We can diagram the covenant of grace. We can debate the finer points of doctrine and give you five points this and three steps that. But somewhere along the way, we forgot to talk about mercy. We forgot to talk about a Savior who loves sinners, who died for the ungodly, who welcomes the weary and the heavy laden. We straightened out people's heads and neglected their hearts. We made them theologically precise and left them spiritually dry. We gave them the mechanics of grace, but they never tasted the mercy of God.
@@ -430,3 +446,7 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c30-fortner]: Attributed to the preaching of Don Fortner, Grace Baptist Church of Danville, Kentucky.
 
 [^c30-monergism]: *Monergism*: salvation as the work of one worker, God alone (*monos* + *ergon*). Its opposite is synergism, salvation as cooperation between God and man. This book is monergist without remainder.
+
+[^c30-downgrade]: C. H. Spurgeon, "Another Word Concerning the Down-Grade," *The Sword and the Trowel,* August 1887; "A Fragment upon the Down Grade Controversy," November 1887; "The Baptist Union Censure," February 1888; letter to James Culross, November 26, 1887; Notes, May 1891. Collected in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
+
+[^c30-james]: Mark Hopkins, "The Down-Grade Controversy," *Christian History* 29 (1991), https://christianhistoryinstitute.org/magazine/article/down-grade-controversy; Susannah Spurgeon on "the noble seven who voted against it," in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*

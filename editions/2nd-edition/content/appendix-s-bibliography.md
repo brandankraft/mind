@@ -310,7 +310,7 @@ Spurgeon, Charles H. "Public Meeting of Our London Baptist Brethren." April 2, 1
 
 Spurgeon, Charles H. "The Warrant of Faith." September 20, 1863. *Metropolitan Tabernacle Pulpit,* no. 531. https://www.spurgeongems.org/sermon/chs531.pdf. Makes the command of God the sinner's warrant to believe. Quoted in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
 
-Spurgeon, Charles H. *The Down Grade Controversy.* AGES Digital Library, 1998. https://www.spurgeongems.org/CHS_DowngradeControversy.pdf. Collects his *Sword and the Trowel* articles of 1887-1891, his letters, and Susannah Spurgeon's account from his *Autobiography.* Quoted in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
+Spurgeon, Charles H. *The Down Grade Controversy.* AGES Digital Library, 1998. https://www.spurgeongems.org/CHS_DowngradeControversy.pdf. Collects his *Sword and the Trowel* articles of 1887-1891, his letters, and Susannah Spurgeon's account from his *Autobiography.* Quoted in Chapter 30, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -450,7 +450,7 @@ Hengel, Martin. *Judaism and Hellenism: Studies in Their Encounter in Palestine 
 
 <!-- ED2:START -->
 
-Hopkins, Mark. "The Down-Grade Controversy." *Christian History* 29 (1991). https://christianhistoryinstitute.org/magazine/article/down-grade-controversy. On James Spurgeon's part in the compromise of April 23, 1888. Cited in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
+Hopkins, Mark. "The Down-Grade Controversy." *Christian History* 29 (1991). https://christianhistoryinstitute.org/magazine/article/down-grade-controversy. On James Spurgeon's part in the compromise of April 23, 1888. Cited in Chapter 30, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

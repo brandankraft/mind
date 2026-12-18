@@ -357,7 +357,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Downgrade Controversy.** The fight in the Baptist Union in 1887 and 1888, named for a series called "The Down Grade" in Charles Spurgeon's magazine, *The Sword and the Trowel.* Spurgeon warned that ministers in the Union were leaving the gospel, refused to publish their names, and withdrew. The Union's Council censured him, though he had asked only that the Union stand on a scriptural basis, not on his own Calvinism. See Gatekeeping and Chapter 19. *New in the upcoming Second Edition.*
+**Downgrade Controversy.** The fight in the Baptist Union in 1887 and 1888, named for a series called "The Down Grade" in Charles Spurgeon's magazine, *The Sword and the Trowel.* Spurgeon warned that ministers in the Union were leaving the gospel, refused to publish their names, and withdrew. The Union's Council censured him, though he had asked only that the Union stand on a scriptural basis, not on his own Calvinism. See Gatekeeping and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
