@@ -377,6 +377,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 139:16 - Ch. 2, Ch. 11, Ch. 14, Ch. 28, App. A1, App. A11, App. A12, App. A3 (Ed. 2), App. A6, App. A7, App. A9 (Ed. 2)
 - Psalm 139:16-18 - Ch. 6 (Ed. 2)
 - Psalm 139:21-22 - App. A10 (Ed. 2)
+- Psalm 139:22 - Ch. 30 (Ed. 2)
 - Psalm 144:3 - Ch. 6 (Ed. 2)
 - Psalm 145:9 - App. A9 (Ed. 2)
 - Psalm 147:4 - Ch. 4
@@ -748,6 +749,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 18:10-14 - Ch. 14
 - Luke 18:11 - App. A9 (Ed. 2)
 - Luke 18:13 - App. A5 (Ed. 2), App. A9 (Ed. 2)
+- Luke 19:41 - Ch. 30 (Ed. 2)
 - Luke 19:41-42 - App. A6
 - Luke 20:34-36 - App. A6
 - Luke 20:36 - App. A6 (Ed. 2)
@@ -1055,6 +1057,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:33 - Ch. 2, Ch. 15 (Ed. 2), App. A3 (Ed. 2)
 - Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 15 (Ed. 2), Ch. 20, App. A3
 - Romans 8:39 - Ch. 15 (Ed. 2)
+- Romans 9:2 - Ch. 30 (Ed. 2)
 - Romans 9:2-3 - App. A6 (Ed. 2)
 - Romans 9:5 - App. A1 (Ed. 2)
 - Romans 9:6 - App. A3 (Ed. 2), App. A8 (Ed. 2)
@@ -1074,6 +1077,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 9:22 - Ch. 1, Ch. 12, Ch. 19, App. A2, App. A9, App. D
 - Romans 9:22-23 - Ch. 5, Ch. 12, Ch. 28, App. M
 - Romans 9:23 - Ch. 12
+- Romans 10:1 - Ch. 30 (Ed. 2)
 - Romans 10:4 - Ch. 20
 - Romans 10:6 - App. N (Ed. 2)
 - Romans 10:8 - App. A1 (Ed. 2)

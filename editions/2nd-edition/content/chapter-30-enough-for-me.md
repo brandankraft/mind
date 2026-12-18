@@ -165,6 +165,26 @@ And lest anyone read this and think the lapel pin is the issue, hear me. The sam
 
 If you glory in your doctrine the way the Arminian glories in his choice, you have not yet understood the sovereignty you claim to preach. Both glory where God did all the giving. The two errors meet at the mirror.
 
+<!-- ED2:START "Hate the Doctrine, Love the Man in It" section, added in the Second Edition, December 2026 -->
+
+## Hate the Doctrine, Love the Man in It
+
+*This section is new in the upcoming Second Edition.*
+
+I hate Arminian doctrine, and in many cases I feel closer to some Arminians than I do to many of my sovereign grace brethren. That alarmed me when I first noticed it. I've come to see that the two belong together.
+
+There's a cartoon that gets passed around. It shows the ark with the door shut and the rain coming down. People are drowning in the water and reaching up toward the boat, and somebody has painted "SMILE, GOD LOVES YOU" on its side. I agree with what it says, and I have posted it myself to make a point. It bothers me now when I see preachers post it, because in their hands the drowning people have become props in an argument between Christians.
+
+The Arminian is the man who wants the drowning people on the boat. His mechanics are wrong, because he thinks a sticker and a smile can get them on board. His wanting is real, though, and it is biblical. Between Romans 9 and Romans 11, Paul wrote, *"Brethren, my heart's desire and prayer to God for Israel is, that they might be saved"* (Romans 10:1).
+
+The hard man among my sovereign grace brethren has Romans 9 and has lost the verse at the top of it. He has the potter and the clay, the vessels of wrath, and the hardening. He has lost the line Paul wrote before any of that: *"That I have great heaviness and continual sorrow in my heart"* (Romans 9:2). He keeps the doctrine and drops the heaviness, and the doctrine becomes a club.
+
+I hold Paul's mechanics and Paul's heart together, so I end up nearer to whichever camp keeps the half the other one dropped. Often that has been some of the Arminians. My doctrine stays where it was. What has moved is my heart toward the man caught in the error, and the error is the very thing I hate. David said of the Lord's enemies, *"I hate them with perfect hatred"* (Psalm 139:22). The Lord wept over the city that would not have Him (Luke 19:41). Jude put both halves in one sentence: *"And others save with fear, pulling them out of the fire; hating even the garment spotted by the flesh"* (Jude 23). Hate the garment, and pull the man out of the fire.
+
+There is a danger here, and I keep watch over it. A man who has been wounded by one camp can start to read the other camp's doctrine more kindly than it deserves. So I've set an alarm for myself. If I ever find myself ready to give up a point of doctrine because the people who hold the wrong one were kind to me, the alarm has gone off. Until it does, being closer to them in heart is the fruit of the doctrine I believe.
+
+<!-- ED2:END -->
+
 ## When Grace Becomes Law
 
 The deeper diagnosis is older than Calvinism. It is older than Arminianism. It is as old as Galatians.
@@ -458,6 +478,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **The fruit of the Spirit as the true test of the Spirit's work:** Matt. 7:16-20; Matt. 12:33; Gal. 5:22-23; Eph. 5:9; Phil. 1:11; Col. 1:10; John 15:2; John 15:5; John 15:8; 2 Pet. 1:5-8; James 3:17-18.
 
 **"If I'm gonna err, let it be love" -- the supremacy of love:** 1 Cor. 13:1-13; 1 Cor. 16:14; Col. 3:14; 1 Pet. 4:8; 1 John 4:7-8; 1 John 4:16; Prov. 10:12; Prov. 17:9; Song 8:6-7; Matt. 22:37-40; Rom. 12:9-10; Heb. 13:1.
+
+<!-- ED2:START "Hate the doctrine, love the man" study group, added in the Second Edition, December 2026 -->
+
+**Hating the error, weeping over the man caught in it:** Ps. 139:21-22; Luke 19:41-44; Rom. 9:1-3; Rom. 10:1; 2 Tim. 2:24-26; Jude 22-23.
+
+<!-- ED2:END -->
 
 [^c30-mahan]: Attributed to the preaching of Henry T. Mahan.
 
