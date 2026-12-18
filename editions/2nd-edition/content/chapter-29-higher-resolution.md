@@ -96,6 +96,28 @@ A spirit hath not flesh and bones. Handle me and see. This is the anti-Gnostic s
 
 The higher resolution rendering is more physical, not less. It is more embodied, not less. The Gnostic escape from matter is the opposite of the resurrection. The resurrection doesn't free you from the body. It frees the body from its *constraints*. The caterpillar doesn't escape the body. The caterpillar *becomes* the butterfly. Same creature. New form. More beautiful. More capable. More alive.
 
+<!-- ED2:START "The Preview on the Mountain" section, added in the Second Edition, December 2026 -->
+
+## The Preview on the Mountain
+
+*This section is new in the upcoming Second Edition.*
+
+The caterpillar's change has a name, *metamorphosis*, and the word is in the Gospels. Before the cross and before the empty tomb, Jesus took Peter, James, and John up into a high mountain, *"And was transfigured before them: and his face did shine as the sun, and his raiment was white as the light"* (Matthew 17:2). *Transfigured* is *metemorphothe*. The New Testament uses that verb four times. Twice it is this mountain (Matthew 17:2, Mark 9:2). The other two times it is us.
+
+The resurrection showed the prototype after the cross. The Transfiguration showed it before. For a little while on that mountain the rendering stopped subtracting, and nothing was added to Him. Mark says *"his raiment became shining, exceeding white as snow; so as no fuller on earth can white them"* (Mark 9:3). No fuller on earth could do it, because the old rendering can't make that white. Matthew says He was transfigured *before them*, and Luke tells us what the three men had to do first: they *"were heavy with sleep: and when they were awake, they saw his glory"* (Luke 9:32). It is Emmaus before Emmaus. The glory was His the whole time, and their eyes were opened to it. John was one of the three, and years later he wrote, *"and we beheld his glory, the glory as of the only begotten of the Father"* (John 1:14). This is one reason I reject the teaching that the Son laid part of His deity aside when He became man (Appendix A1). He kept all of it, and His flesh was a veil over it, *"the veil, that is to say, his flesh"* (Hebrews 10:20). On the mountain three men saw what was under the veil.
+
+Look who was standing with Him. *"And, behold, there appeared unto them Moses and Elias talking with him"* (Matthew 17:3). In Chapter 28 Moses stood in a clift of the rock with God's hand over him, and he was told, *"there shall no man see me, and live"* (Exodus 33:20). Here he stands in glory and talks with Him, and the face is shining as the sun. The man who saw only the back parts saw the face. At the end the refusal is lifted for every one of the elect, and on this mountain it was lifted early for one. When Moses came down from Sinai, *"the skin of his face shone while he talked with him"* (Exodus 34:29). Moses' face shone because he had been with God. Jesus' face shone because He is God.
+
+Luke tells us what they talked about. Moses and Elijah *"appeared in glory, and spake of his decease which he should accomplish at Jerusalem"* (Luke 9:31). The word for *decease* is *exodos*. Moses, who led the first exodus, talked with Jesus about the one He was going to accomplish. Moses had died in the land of Moab, and Elijah had gone up by a whirlwind, and both of them had been with God for centuries on the strength of a death that had not happened yet. The Lamb was *"slain from the foundation of the world"* (Revelation 13:8), and the frame where it would play was still ahead of them (Chapter 15). Peter never forgot the word. Near the end of his life he wrote, *"Moreover I will endeavour that ye may be able after my decease to have these things always in remembrance"* (2 Peter 1:15), and his word for *decease* is *exodos* again. In the next verse he is back on the mountain.
+
+Peter had wanted to keep them there. *"Master, it is good for us to be here: and let us make three tabernacles; one for thee, and one for Moses, and one for Elias: not knowing what he said"* (Luke 9:33). He meant three booths, with the law and the prophets set up beside Christ. The Father answered him out of the cloud: *"This is my beloved Son, in whom I am well pleased; hear ye him"* (Matthew 17:5). Robert Reymond saw that the voice came "to remove even the remotest notion that these three 'glorious' figures should be regarded in any sense 'equal in power and glory.'"[^c29-reymond-cloud] Moses had said it would come to this himself: *"The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken"* (Deuteronomy 18:15). Then *"when they had lifted up their eyes, they saw no man, save Jesus only"* (Matthew 17:8). The law and the prophets had their place on the mountain, and then the Father left one Man standing. Chapter 20 is in that verse.
+
+Peter was there, and he says so. *"For we have not followed cunningly devised fables, when we made known unto you the power and coming of our Lord Jesus Christ, but were eyewitnesses of his majesty"* (2 Peter 1:16). His word for *majesty* is the one Luke uses a few verses after the mountain, when the crowd below *"were all amazed at the mighty power of God"* (Luke 9:43). And the man who saw it puts the written word above what he saw: *"We have also a more sure word of prophecy; whereunto ye do well that ye take heed, as unto a light that shineth in a dark place, until the day dawn, and the day star arise in your hearts"* (2 Peter 1:19). Monks have spent their whole lives on Mount Athos trying to see the light Peter saw (see Hesychasm in the Glossary). Peter saw it, and he sent us to the book.
+
+Coming down, Jesus told them, *"Tell the vision to no man, until the Son of man be risen again from the dead"* (Matthew 17:9). The mountain was sealed until the resurrection could explain it, and it is the preview of ours too. The other two times the New Testament uses *metamorphoo*, it is the believer: *"be ye transformed by the renewing of your mind"* (Romans 12:2), and *"changed into the same image from glory to glory"* (2 Corinthians 3:18). It starts in the mind, where the Spirit flashes the firmware (Chapter 16). The body waits. He *"shall change our vile body, that it may be fashioned like unto his glorious body"* (Philippians 3:21). Then what three men saw for a little while on a mountain will be the permanent resolution of every one of the elect, and nobody will have to wake up to see it.
+
+<!-- ED2:END -->
+
 ## The Covenant Companion at the Feast
 
 *"For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in heaven."* (Matthew 22:30)
@@ -194,4 +216,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **The eternal rest and the crown -- what the upgraded rendering produces:** Heb. 4:9-11; 2 Tim. 4:8; James 1:12; 1 Pet. 5:4; Rev. 2:10; Rev. 3:11; 1 Cor. 9:25.
 
 **The miraculous as previews of the higher resolution rendering:** Isa. 35:5-6; Isa. 25:8; Isa. 26:19; Matt. 11:4-5; John 5:20-21; John 11:25-26; John 14:12; Acts 2:22; Heb. 2:4; Heb. 6:5.
+
+<!-- ED2:START Transfiguration study group, added in the Second Edition, December 2026 -->
+
+**The Transfiguration -- the higher resolution shown before the cross:** Matt. 17:1-9; Mark 9:2-10; Luke 9:28-36; John 1:14; Ex. 33:20; Ex. 34:29; Deut. 18:15; Heb. 10:20; 2 Pet. 1:15-19; Rom. 12:2; 2 Cor. 3:18; Phil. 3:21.
+
+<!-- ED2:END -->
+
+[^c29-reymond-cloud]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 15, "The Supernatural Christ of History," in the section on the Transfiguration, "The Voice from the Cloud." *New in the upcoming Second Edition.*
 

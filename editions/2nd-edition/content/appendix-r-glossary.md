@@ -917,7 +917,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Hesychasm.** From the Greek *hesychia*, "stillness." It is the Eastern Orthodox monastic practice, centered on Mount Athos and defended by Gregory Palamas, of inner quiet and the steady repetition of the Jesus Prayer, aimed at seeing the uncreated light that the disciples saw at the Transfiguration. Its roots go back to the desert monks of Egypt, whom the Copts count among their fathers. The framework rejects it as a method, because it uses a technique of the body to reach an experience of God, the ceremony laboring to produce the substance. Prayer in this book is conversation with a Person. See Jesus Prayer, Essence and energies, Theosis (deification), and Chapter 21. *New in the upcoming Second Edition.*
+**Hesychasm.** From the Greek *hesychia*, "stillness." It is the Eastern Orthodox monastic practice, centered on Mount Athos and defended by Gregory Palamas, of inner quiet and the steady repetition of the Jesus Prayer, aimed at seeing the uncreated light that the disciples saw at the Transfiguration. Its roots go back to the desert monks of Egypt, whom the Copts count among their fathers. The framework rejects it as a method, because it uses a technique of the body to reach an experience of God, the ceremony laboring to produce the substance. Prayer in this book is conversation with a Person. See Jesus Prayer, Essence and energies, Theosis (deification), Transfiguration, and Chapters 21 and 29. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2112,6 +2112,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Total inability.** The framework's preferred name for total depravity: the natural man *cannot* (not merely *will not*) receive the things of the Spirit (1 Corinthians 2:14). The capacity is absent, not just the willingness -- the boot parameters do not support it. No argument at the application layer can rewrite firmware-level settings; reason cannot rewrite its own operating system. This is why apologetics clears the ground but cannot plant the seed: only the Spirit has root access. See Boot parameters, Root access, Firmware flash, TULIP, and Chapters 16 and 25.
 
 **Traducianism.** The view, going back to Tertullian, that the soul is propagated from the parents along with the body, passed down the generations like a biological inheritance. It was built to carry Adam's sin down the family line, and the framework reads it as a theodicy, made to keep God from authoring the nature a man is born with. The framework rejects it, as it rejects every inheritance mechanism for the soul. Each person is authored directly -- a specific thought in the Mind of God, *"shapen in iniquity"* (Psalm 51:5) by the Author, not handed a corrupted substance by Adam through the bloodline. The sinful nature is installed, not inherited. See Creationism (of the soul), Federal headship, Inherited guilt, Original sin, Adam created sinful (not righteous), Four-layer model, and Chapter 11.
+
+<!-- ED2:START -->
+
+**Transfiguration.** The scene on the mountain where Jesus *"was transfigured before them: and his face did shine as the sun"* (Matthew 17:2), with Moses and Elijah talking with Him about His decease at Jerusalem. The Greek word is *metamorphoo*, which the New Testament uses four times: twice for this mountain, and twice for the believer (Romans 12:2; 2 Corinthians 3:18). In the framework it is the higher resolution rendering shown before the cross. Nothing was added to Christ. The rendering stopped subtracting for a little while, and three men were allowed to see the glory His flesh had veiled. See Hesychasm, Kenosis, and Chapter 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
