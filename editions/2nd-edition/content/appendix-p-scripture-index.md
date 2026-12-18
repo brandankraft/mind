@@ -454,6 +454,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 53:6 - App. A1, App. A3 (Ed. 2)
 - Isaiah 53:10 - App. A1 (Ed. 2)
 - Isaiah 54:5 - Ch. 9, App. A1 (Ed. 2)
+- Isaiah 55:7 - Ch. 25 (Ed. 2)
+- Isaiah 55:8 - Ch. 25 (Ed. 2)
 - Isaiah 55:8-9 - App. A12
 - Isaiah 55:11 - Ch. 25
 - Isaiah 56:5 - App. A11 (Ed. 2)
@@ -760,7 +762,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 1:1-3 - App. G
 - John 1:3 - App. A12
 - John 1:14 - Ch. 6, App. G, App. J, App. N
-- John 1:18 - Ch. 6
+- John 1:18 - Ch. 6, App. A1 (Ed. 2)
 - John 1:51 - App. N (Ed. 2)
 - John 2:10 - App. A7
 - John 3:3 - App. A3 (Ed. 2)
@@ -863,6 +865,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 20:19 - Ch. 29, App. I
 - John 20:23 - App. A5 (Ed. 2)
 - John 20:27 - Ch. 29, App. A6, App. J
+- John 20:28 - App. A1 (Ed. 2)
 - John 21:9-12 - Ch. 24
 - John 21:17 - App. A1 (Ed. 2)
 
@@ -938,7 +941,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 18:26 - Ch. 24
 - Acts 20:7 - App. A5 (Ed. 2)
 - Acts 20:17 - App. A5 (Ed. 2)
-- Acts 20:28 - Ch. 6, Ch. 25, App. A5 (Ed. 2)
+- Acts 20:28 - Ch. 6, Ch. 25, App. A1 (Ed. 2), App. A5 (Ed. 2)
 - Acts 20:28-30 - App. A5 (Ed. 2)
 - Acts 20:33-34 - App. A5
 - Acts 21:9 - Ch. 24
@@ -1028,6 +1031,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:33 - Ch. 2, Ch. 15 (Ed. 2), App. A3 (Ed. 2)
 - Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 15 (Ed. 2), Ch. 20, App. A3
 - Romans 9:2-3 - App. A6 (Ed. 2)
+- Romans 9:5 - App. A1 (Ed. 2)
 - Romans 9:6 - App. A3 (Ed. 2), App. A8 (Ed. 2)
 - Romans 9:10-13 - App. A8 (Ed. 2)
 - Romans 9:11 - Ch. 2 (Ed. 2), App. A3 (Ed. 2)
@@ -1421,7 +1425,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Titus 1:5 - App. A5
 - Titus 2:3 - App. A7 (Ed. 2)
 - Titus 2:11 - App. A3 (Ed. 2)
-- Titus 2:13 - Ch. 27
+- Titus 2:13 - Ch. 27, App. A1 (Ed. 2)
 - Titus 3:4-7 - Ch. 25
 - Titus 3:5 - App. A3 (Ed. 2)
 - Titus 3:12 - App. A5 (Ed. 2)
@@ -1435,6 +1439,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 1:2 - App. A9 (Ed. 2)
 - Hebrews 1:3 - Ch. 1, Ch. 6, App. A1, App. A3 (Ed. 2), App. J
 - Hebrews 1:5 - App. A1, App. N
+- Hebrews 1:8 - App. A1 (Ed. 2)
 - Hebrews 1:14 - App. A2, App. A8
 - Hebrews 2:9 - App. A3 (Ed. 2)
 - Hebrews 2:14-15 - App. A9 (Ed. 2)
@@ -1471,7 +1476,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 10:34 - App. A8 (Ed. 2)
 - Hebrews 11:1 - Ch. 21
 - Hebrews 11:3 - Ch. 1, Ch. 3, Ch. 28, App. A1, App. A12, App. G, App. I, App. J, App. M, App. N, Preface
-- Hebrews 11:17 - Ch. 13 (Ed. 2)
+- Hebrews 11:17 - Ch. 13 (Ed. 2), App. A1 (Ed. 2)
 - Hebrews 11:22 - App. A6 (Ed. 2)
 - Hebrews 11:32 - App. A3
 - Hebrews 12:2 - Ch. 6, Ch. 9, App. A1, App. A3 (Ed. 2), App. A6
@@ -1529,6 +1534,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **2 Peter**
 
+- 2 Peter 1:1 - App. A1 (Ed. 2)
 - 2 Peter 1:3 - App. A12
 - 2 Peter 1:20-21 - Ch. 26, App. A12
 - 2 Peter 1:21 - App. A1
@@ -1566,6 +1572,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 4:20-21 - App. N (Ed. 2)
 - 1 John 5:7 - Ch. 6
 - 1 John 5:13 - App. A3
+- 1 John 5:20 - App. A1 (Ed. 2)
 
 **Jude**
 

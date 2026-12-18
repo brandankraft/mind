@@ -138,6 +138,10 @@ says so: add the new wording to `MARKER_OVERRIDES` in itmog's `scripts/inject_so
 synced page shows into the site's `book-content/images/` and prints `image: ...`; that folder is tracked there, so
 commit the file with the pages.
 
+**Footnotes sit outside the ED2 markers (2026-12-18).** A verse named in a new footnote's text is indexed as First
+Edition, because the footnote definitions live at the end of the file, outside any marker. Keep Scripture references
+out of Ed. 2 footnotes, or the Scripture index loses the `(Ed. 2)` tag for verses the new section quotes.
+
 **Rewording a sentence can break an older index entry (2026-12-15).** Index phrases must match the text word for
 word, and Appendix B's section lists are quoted by many of them, so adding "Pacifism." to a list breaks the entries
 for its neighbors. `check_edition2.py` now flags these ("an edit reworded this index phrase"); update the phrase in

@@ -217,6 +217,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Authorship.** Distinguished from "design" in the framework. A designer builds a machine that can exist independently. An Author thinks a thought that cannot exist apart from the Mind that thinks it. God is not a designer. He is an Author. See Chapters 1 and 3.
 
+<!-- ED2:START -->
+
+**Autotheos.** Greek, "God of himself." Calvin's word for the Son: with respect to His deity the Son is self-existent, and His essence is not derived from the Father. Robert Reymond defended it in his systematic theology and argued that the Nicene language of the Son as "God out of God" leaves the Father alone *autotheos*. The framework affirms it and goes one step further, setting aside eternal generation altogether. See Eternal generation, Subordinationism, Reymond, Robert L., and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Bahnsen, Greg.** Twentieth-century Reformed apologist and Van Til's foremost student, who gave presuppositionalism much of its rigor. The framework credits him alongside Van Til for vocabulary, not for the insight: the author reached presuppositionalism from Scripture and decades of failed arguments, then discovered Bahnsen and Van Til had built the method with more philosophical precision. See Van Til, Cornelius, Presuppositionalism, Classical apologetics, and Chapter 25.
 
 **Baptismal regeneration.** The doctrine (rejected in this book) that water baptism is the means by which a person is regenerated or saved. Materialism applied to salvation: the visible producing the invisible. See Chapter 22.
@@ -832,6 +838,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Gottschalk of Orbais.** Ninth-century Saxon monk who taught double predestination, God's predestination of the elect to life and of the reprobate to death, and that the Son of God died only for the elect. He was condemned at Mainz (848) and Quierzy (849), scourged nearly to death, made to burn his book, and imprisoned at Hautvillers for twenty years, where he died unrecanted (868 or 869). He tied reprobation to sins God foresaw and did not teach that God authored the sin itself; the framework goes further. See Absolute predestination, Equal ultimacy, Particular redemption, Orange, Council of, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Granville Sharp rule.** A rule of New Testament Greek, named for the English scholar who set it out in 1798: when a single article stands before two singular personal nouns joined by *and*, both nouns name the same person. It is why Titus 2:13 and 2 Peter 1:1 call Jesus Christ both God and Saviour. See Deity of Christ and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1753,6 +1765,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Reymond, Robert L.** Twentieth-century Presbyterian theologian who taught at Covenant Theological Seminary and Knox Theological Seminary, author of *A New Systematic Theology of the Christian Faith* (1998). A supralapsarian, he rejected Van Til's paradox, held with Gordon Clark that our knowledge can be univocal with God's, and defended the Son as *autotheos* against the subordination he found in the Nicene language. See Autotheos, Univocal knowledge, Clark, Gordon, Appendix A1, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Richardson, Samuel.** Particular Baptist who signed the First London Confession in 1644 and wrote *Justification by Christ Alone* (1647). *A Discourse of the Torments of Hell* (1658), long credited to him, denies that sin is infinite and argues that all men are in Christ because all men are in God. The framework agrees with the first and rejects the second. See Universalism, Infinite offense, and Appendix A3. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2106,6 +2124,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Universal atonement.** The doctrine (rejected) that Christ died for all people. An atonement that saves only some of its intended targets is a failure. See Chapters 12 and 15.
 
 **Universalism.** The belief that all people are finally saved. The framework rejects it as the denial of the two seeds. The elect were authored for mercy and the reprobate are *"the vessels of wrath fitted to destruction"* (Romans 9:22); the reprobate do not cease to exist and are not reconciled, but remain under shame and contempt in the presence they refused. Universalism is grace with no object -- a salvation that saves everyone saves no one in particular, and erases the very election that makes grace grace. See Two seeds, Reprobation / the reprobate, Vessels of wrath and vessels of mercy, Limited atonement, Chapter 28, and Appendix A3.
+
+<!-- ED2:START -->
+
+**Univocal knowledge.** Knowledge of a revealed truth that is the same as God's knowledge of it at that point, though He knows infinitely more. Cornelius Van Til taught that our knowledge is only analogical, coinciding with God's at no single point, and so must be paradoxical. Gordon Clark and Robert Reymond held the univocal view, and the framework stands with them: truth is the same for God and man. See Paradox theology, Van Til, Cornelius, Clark, Gordon, Reymond, Robert L., and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 

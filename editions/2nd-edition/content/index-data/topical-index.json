@@ -14113,6 +14113,11 @@
     "phrase": "God knows everything, so Jesus isn't God",
     "section": "Chapter 6",
     "edition": 2
+   },
+   {
+    "phrase": "so I want the verses on the table",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -15521,6 +15526,11 @@
    {
     "phrase": "*The persons are distinguished by their eternal activities and relations, not by ontological derivation",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "Reymond stood where Calvin stood",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -34547,6 +34557,11 @@
    {
     "phrase": "*Monogenes* is *unique,* not *eternally produced.*",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "Abraham had begotten Ishmael fourteen years before Isaac was born",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "unique, not generated",
@@ -53666,6 +53681,11 @@
    {
     "phrase": "*This is hierarchy under the surface of every formal denial of subordinationism.*",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "a kind of essential subordinationism in that he is not God of himself",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "latent hierarchy beneath eternal generation",
@@ -63003,6 +63023,11 @@
     "phrase": "I learned something about this in an argument with brothers who held the other view",
     "section": "Chapter 25",
     "edition": 2
+   },
+   {
+    "phrase": "laws of thought original with and intrinsic to himself",
+    "section": "Chapter 25",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -66440,6 +66465,103 @@
   ],
   "see_also": [
    "Gospel Standard Baptists"
+  ]
+ },
+ {
+  "term": "Reymond, Robert L.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He quotes B. B. Warfield, who kept the old phrase",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Robert Reymond made the same diagnosis in our own day",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Robert Reymond works through every one of them",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Robert Reymond stood there too",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "Robert Reymond called the laws of logic",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clark, Gordon",
+   "Eternal generation of the Son",
+   "Univocal knowledge",
+   "Autotheos"
+  ]
+ },
+ {
+  "term": "Autotheos",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "in effect make God the Father alone autotheotic",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "That is what Calvin's autotheos was guarding",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "sub": "the Son God of Himself",
+  "see_also": [
+   "Eternal generation of the Son",
+   "Subordinationism",
+   "Reymond, Robert L."
+  ]
+ },
+ {
+  "term": "Univocal knowledge",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The old words for the two sides are univocal and analogical",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "true though not exhaustive knowledge",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "sub": "against Van Til's analogical knowledge",
+  "see_also": [
+   "Paradox theology",
+   "Clark, Gordon",
+   "Van Til, Cornelius",
+   "Reymond, Robert L."
+  ]
+ },
+ {
+  "term": "Granville Sharp rule",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "that grammar, named for Granville Sharp, makes them one person",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "sub": "Titus 2:13 and 2 Peter 1:1",
+  "see_also": [
+   "Deity of Christ"
   ]
  }
 ]

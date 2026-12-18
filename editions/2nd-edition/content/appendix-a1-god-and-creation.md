@@ -151,15 +151,47 @@ So I do not affirm eternal generation, not because I deny the Trinity. I confess
 
 The biblical begotten language fits this reading without strain. *"Thou art my Son; this day have I begotten thee"* (Psalm 2:7). Acts 13:33 applies that verse to the resurrection. *"For unto which of the angels said he at any time, Thou art my Son, this day have I begotten thee?"* (Hebrews 1:5) applies it to the incarnation and exaltation of Christ. *This day.* Not eternally. Not before all worlds. *This day.* The biblical begetting refers to the economy of Christ, the entry of the eternal Son into the story, not to a derivation in the eternal Godhead. And *monogenes,* the Greek word the King James translates *only begotten,* is better understood as *unique* or *one of a kind* than as *generated.* The Son is the unique Son. He is not the eternally produced Son.
 
+<!-- ED2:START "monogenes" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+The word *monogenes* deserves more than a sentence, because the Nicene fathers leaned on it. It is built on *genos*, kind or class, and the verb for begetting, *gennao*, is not in it. Scripture settles the meaning itself. *"By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son"* (Hebrews 11:17). Abraham had begotten Ishmael fourteen years before Isaac was born, so Isaac was never his only begotten son. He was his unique son, the son of the promise, and there was no other like him. Robert Reymond reports "a general consensus among scholars today that *monogenes* does not mean 'only begotten,' alluding to some form of generation, but rather 'one and only' or 'only one of a kind' or 'unique.'" He quotes B. B. Warfield, who kept the old phrase and still read it this way: "The adjective 'only begotten' conveys the idea, not of derivation and subordination, but of uniqueness and consubstantiality: Jesus is all that God is."[^a1-reymond-monogenes] Uniqueness and consubstantiality are what John claims for the Son, and both are true without a begetting in eternity.
+
+<!-- ED2:END -->
+
 The framework's positive position is the position Chapter 1 already names. The Trinity is one Mind known by three persons through their distinct eternal activities. *The Father decrees. The Son accomplishes. The Spirit applies.* Each person knows the same body of knowledge from the perspective of His own activity. The cross is one event known three ways: by the Father as *I sent the Son,* by the Son as *I went to the cross,* by the Spirit as *I apply the benefits to the elect.* The persons are eternally distinct because the activities are eternally distinct. They are co-equal because no person derives His being from another. They are co-eternal because each is eternally Himself in eternal relation to the other two.
 
 This costs me Nicene language at the technical level. It does not cost me the Trinity. The Trinity is preserved more cleanly when the Platonic substrate is removed than when it is retained, because every formal qualification the Cappadocians added to soften the subordinationist implication of eternal generation has been an effort to undo what the structure itself keeps reasserting. *Drop the structure and the qualifications become unnecessary.* The Father is fully God. The Son is fully God. The Spirit is fully God. Three persons, one essence, no hierarchy within the Godhead. The Hebrew *Shema* gets honored without reservation. *"Hear, O Israel: The LORD our God is one LORD"* (Deuteronomy 6:4). One. Echad. Not One-and-then-Two-and-then-Three in eternal procession.
 
 I am not the first to hold this position. Calvin, and John Gill after him, were troubled by the subordinationism latent in the dominant Nicene formulation, and insisted the Son is *autotheos*, God of Himself, the fountain of deity in His own right, the divine essence not communicated from the Father but underivedly His own. They kept the eternal generation of the Son's person while stripping it of essence-derivation. The framework presses that same anti-subordinationist instinct one step further and removes the generation structure as well. Some sovereign grace Baptists hold such reservations quietly today, because the cost of holding them in the open is heavy. *The framework requires me to hold it publicly.* Anything less would be the framework eating its own floor diagnosis at the most foundational point of all theology.
 
+<!-- ED2:START Robert Reymond paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Robert Reymond made the same diagnosis in our own day, in a Reformed systematic theology. He wrote that the Nicene language, "out of the being of the Father," "God out of God," "suggests the Son's subordination to the Father not only in modes of operation but also in a kind of essential subordinationism in that he is not God of himself. And this became by and large the doctrine of the church and it went unchallenged for well over a thousand years." The fathers' mistake, he said, lay "in their speculative attempts to explain how it is that the Son 'became' the Son of the Father," and their explanations "in effect make God the Father alone autotheotic."[^a1-reymond-nicene] Reymond stood where Calvin stood. He kept a "generated" relation between the Father and the Son, and of what that relation means beyond order he wrote, "I cannot say and will not attempt to say." He tied the order to the work the persons do, the "divisions of labor in the eternal Covenant of Redemption," and that is very nearly the framework's own answer.[^a1-reymond-order] *The Father decrees. The Son accomplishes. The Spirit applies.* Reymond kept the word *generated* for a relation he would not define. The framework lets the eternal activities carry the distinction, and the word has nothing left to name.
+
+<!-- ED2:END -->
+
 The reader who finds this section unexpected after the rest of the book should remember the framework's own discipline. *Truth over tribe.* Even the broadest Christian tribe. Even the Nicene tribe. If the diagnosis applies, the diagnosis applies. And here it does. The Cappadocians did the best they could with the philosophical tools their century gave them. Their hearts were set on defending the deity of the Son against Arius, and that defense is upheld here without reservation. *What is denied is the Plotinian template they used to mount the defense.* The Son is fully God, eternally God, eternally with the Father. He is not eternally produced from the Father. He is eternally Himself in eternal relation to the Father. That is enough. That is more than enough. The Trinity does not need Plotinus to remain the Trinity.
 
 **For further study:** Deut. 6:4; Ps. 2:7; Isa. 9:6; Isa. 43:10-11; Isa. 44:6; Isa. 45:5; Mic. 5:2; Matt. 28:19; Mark 12:29-30; John 1:1-3; John 1:14; John 1:18; John 5:18; John 8:58; John 10:30; John 14:9-11; John 17:5; John 20:28; Acts 13:33; Rom. 9:5; 1 Cor. 8:6; 2 Cor. 13:14; Phil. 2:6-11; Col. 1:15-19; Col. 2:9; Heb. 1:1-13; Heb. 5:5; 1 John 5:7; 1 John 5:20; Rev. 1:8; Rev. 22:13.
+
+<!-- ED2:START "On the Verses That Call Jesus God" section, added in the Second Edition, December 2026 -->
+
+## On the Verses That Call Jesus God
+
+*This section is new in the upcoming Second Edition.*
+
+A man who sets aside eternal generation will be told he has set aside the deity of Christ, so I want the verses on the table. The New Testament calls Jesus *God*, with the same word *theos* it uses for the Father, in "some eight or nine places," and Robert Reymond works through every one of them in his systematic theology.[^a1-reymond-theos] Some of them nobody disputes. *"In the beginning was the Word, and the Word was with God, and the Word was God"* (John 1:1). Thomas saw the wounds and answered, *"My Lord and my God"* (John 20:28), and Jesus received the confession without correcting a word of it. The Father speaks to the Son: *"But unto the Son he saith, Thy throne, O God, is for ever and ever"* (Hebrews 1:8). Paul charged the Ephesian elders *"to feed the church of God, which he hath purchased with his own blood"* (Acts 20:28).
+
+Others have been argued over, and the arguments come out on the same side. Romans 9:5 turns on punctuation, and the King James punctuates it the natural way: *"of whom as concerning the flesh Christ came, who is over all, God blessed for ever. Amen."* Paul says Christ came from Israel *as concerning the flesh*, and the phrase raises the question of how else He came. The rest of the verse answers it. He is over all, God blessed forever. In the Greek of Titus 2:13 and 2 Peter 1:1, a single article stands in front of both nouns, *God* and *Saviour*, and that grammar, named for Granville Sharp, makes them one person. Paul is looking for *"the glorious appearing of the great God and our Saviour Jesus Christ"* (Titus 2:13), and in Paul's letters the appearing always belongs to Christ. The oldest copies of John 1:18 call Him *the only begotten God*. And when John closes his first letter, *"This is the true God, and eternal life"* (1 John 5:20), Reymond argues well that the nearest name, *"his Son Jesus Christ,"* is the one John means.
+
+None of these verses needs a begetting in eternity to make its point. Each one calls the Son *God* in His own right: God over all, the great God, the true God. That is what Calvin's *autotheos* was guarding, and the apostles said it first. Three persons, one God, and the Son is God of Himself.
+
+**For further study:** John 1:1; John 1:18; John 5:18; John 10:30-33; John 20:28; Acts 20:28; Rom. 9:5; Phil. 2:6; Col. 2:9; Tit. 2:13; Heb. 1:8; 2 Pet. 1:1; 1 John 5:20.
+
+<!-- ED2:END -->
 
 ## On the Filioque -- A Corollary Dissolution
 
@@ -788,3 +820,11 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-athanasius]: Athanasius, *Against the Arians*, Discourse III.43 (*Nicene and Post-Nicene Fathers*, series 2, vol. 4). *New in the upcoming Second Edition.*
 
 [^a1-irving]: Edward Irving, *The Collected Writings of Edward Irving*, ed. G. Carlyle, vol. 5 (London: Alexander Strahan, 1866), 115-16. The first quotation is from page 137. On the Spirit and that nature, see his preface at 563-64. *New in the upcoming Second Edition.*
+
+[^a1-reymond-monogenes]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 9, "The Trinity in the Creeds." Reymond cites Warfield's "The Person of Christ." *New in the upcoming Second Edition.*
+
+[^a1-reymond-nicene]: Reymond, *A New Systematic Theology*, chap. 9, on the Nicene Creed and in the first of the chapter's two concluding cautions. *New in the upcoming Second Edition.*
+
+[^a1-reymond-order]: Reymond, *A New Systematic Theology*, chap. 9: the "generated" relation, in his conclusion on the Nicene Creed's Christology; the "divisions of labor," in the first of the chapter's concluding cautions. *New in the upcoming Second Edition.*
+
+[^a1-reymond-theos]: Reymond, *A New Systematic Theology*, chap. 7, "The Names and Nature of God," for the list; chap. 8, "God as Trinity," for the exegesis of each verse. *New in the upcoming Second Edition.*

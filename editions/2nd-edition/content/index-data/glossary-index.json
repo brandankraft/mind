@@ -6905,5 +6905,49 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Autotheos",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That is what Calvin's autotheos was guarding",
+    "section": "Appendix A1"
+   }
+  ]
+ },
+ {
+  "term": "Granville Sharp rule",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "that grammar, named for Granville Sharp, makes them one person",
+    "section": "Appendix A1"
+   }
+  ]
+ },
+ {
+  "term": "Reymond, Robert L.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Robert Reymond made the same diagnosis in our own day",
+    "section": "Appendix A1"
+   },
+   {
+    "phrase": "Robert Reymond stood there too",
+    "section": "Chapter 25"
+   }
+  ]
+ },
+ {
+  "term": "Univocal knowledge",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The old words for the two sides are univocal and analogical",
+    "section": "Chapter 25"
+   }
+  ]
  }
 ]
