@@ -505,7 +505,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Free choices.** The category by which most theologies protect human responsibility: choices that are genuinely the agent's own, whether defined as libertarian freedom or as the compatibilist's willing, uncoerced acts. The framework keeps the reality and rejects the autonomy. The character genuinely deliberates and chooses, and the choice is really his -- but it is never independent of the Mind that thinks him. *"For it is God which worketh in you both to will and to do of his good pleasure"* (Philippians 2:13). The will is real; it is simply never sovereign. The choice flows from the firmware, and the firmware is authored. See Compatibilism, Determinism, Character (in the rendering), Voluntary choices, and Chapters 5 and 11.
 
-**Free offer.** The doctrine (rejected in this book) that God sincerely offers salvation to all men. The framework holds that the gospel is proclaimed indiscriminately but not offered. Proclamation announces accomplished fact. An offer implies the possibility of acceptance or rejection by the hearer. See Chapter 19.
+**Free offer.** The doctrine (rejected in this book), also called the well-meant offer, that God sincerely offers salvation to all men. The framework holds that the gospel is proclaimed indiscriminately but not offered. Proclamation announces accomplished fact. An offer implies the possibility of acceptance or rejection by the hearer. See Chapter 19.
 
 <!-- ED2:START -->
 
@@ -1360,6 +1360,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Voluntary choices.** See *Free choices*. The framework affirms that the creature's choices are genuinely willing and uncoerced, and denies that willingness makes them independent of the Author who thinks the willer. See Free choices, Compatibilism, Determinism, and Chapters 5 and 11.
 
 **Wave function collapse.** The quantum process by which superposition resolves into a definite state upon observation. The rendering engine rendering on demand. See Appendix H.
+
+<!-- ED2:START -->
+
+**Well-meant offer.** See *Free offer*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Wheeler, John Archibald.** Twentieth-century Princeton physicist who proposed "it from bit," that reality is fundamentally information. Honored as a non-Christian witness whose physics confirms the framework's ontology one step short of its source: "Wheeler said 'it from bit'; the framework says bit from God." The author treats the physics as confirmation, not proof -- the theology rests on Scripture and would not change if the model were superseded. See It from bit, Information theory, Quantum mechanics, Simulation hypothesis, and Chapter 3 and Appendix G.
 
