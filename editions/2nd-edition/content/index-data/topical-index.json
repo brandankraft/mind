@@ -64859,5 +64859,50 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Progressive sanctification",
+  "edition": 2,
+  "sub": "a Roman holdover (Higby)",
+  "locations": [
+   {
+    "phrase": "this is one area where the Reformed teachers of the past",
+    "section": "Chapter 18",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Compartmentalization"
+  ]
+ },
+ {
+  "term": "Compartmentalization",
+  "edition": 2,
+  "sub": "justification finished, sanctification under construction",
+  "locations": [
+   {
+    "phrase": "It files justification under finished and sanctification under construction",
+    "section": "Chapter 18",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Progressive sanctification"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "edition": 2,
+  "sub": "on progressive sanctification",
+  "locations": [
+   {
+    "phrase": "My friend Bob Higby said this is one area where the Reformed teachers",
+    "section": "Chapter 18",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Progressive sanctification"
+  ]
  }
 ]

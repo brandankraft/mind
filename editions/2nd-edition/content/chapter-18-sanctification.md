@@ -42,6 +42,14 @@ Read that slowly. Christ is made unto us *sanctification*. Not "the helper towar
 
 This is the difference between *positional* sanctification and *progressive* sanctification. Positional sanctification says your holiness is fixed in Christ. You are set apart. Done. The decree is eternal and the status is permanent. Progressive sanctification says your holiness is developing, growing, improving over time as you cooperate with the Spirit and practice obedience. One says your status is complete. The other says your status is under construction.
 
+<!-- ED2:START "never left Rome" paragraph in "Christ IS the Sanctification," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+My friend Bob Higby said this is one area where the Reformed teachers of the past "never left Rome." He called progressive sanctification "a hermeneutic of compartmentalization." It files justification under finished and sanctification under construction, as if they were two different works, when Christ accomplished every part of our redemption once for all in His person and work.[^c18-bob-rome]
+
+<!-- ED2:END -->
+
 The framework can only support the positional view. And here's why.
 
 If everything that exists is a thought in the mind of God, and if God's thoughts are eternal and unchanging, then His thought about your holiness is eternal and unchanging. He didn't think "somewhat holy" about you in 2005 and "more holy" about you in 2025. He thought *"holy in Christ"* about you from before the foundation. That thought doesn't develop. It doesn't mature. It doesn't progress. It was complete when it was thought, and it was thought from eternity.
@@ -175,4 +183,7 @@ The following passages speak to the themes of this chapter and are commended to 
 **The mature believer seeing sin more clearly, not less:** 1 Tim. 1:15; Isa. 6:5; Job 42:5-6; Gen. 18:27; Dan. 9:5-8; Ezra 9:6; Neh. 9:33; Luke 5:8; Luke 18:13; Rom. 7:18; Rom. 7:24.
 
 **The danger of trusting in your own holiness:** Isa. 64:6; Phil. 3:4-9; Luke 18:9-14; Gal. 2:21; Gal. 5:4; Rom. 10:3; Prov. 30:12; Jer. 2:35; Rev. 3:17.
+
+[^c18-bob-rome]: Robert R. Higby, post on the author's forum, February 3, 2006. *New in the upcoming Second Edition.*
+
 
