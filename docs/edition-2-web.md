@@ -107,8 +107,9 @@ with `0 anchor misses`.
 **New terms add anchors to untouched pages (2026-12-18).** A new glossary term discussed in a First Edition chapter
 puts a new `glx-` anchor there (71 language terms added 14 anchors in 9 pages). The sync inserts each one where the build
 has it, pairing anchors by kind and the words after them, and says `added N`. It still refuses a page whose anchors were
-dropped or moved. The word check ignores song chips: the reader's chips come from itmog's `inject_song_chips.py`, whose
-list is PristineGrace's `scripts/transform_song_links.py`, and that list lacks 6 Thin Places chips the engine has.
+dropped or moved. The word check ignores song chips (the reader's chip markup is itmog's own). Since 2026-12-18
+itmog's `inject_song_chips.py` reads the ENGINE's `transform_song_links.py` (it used PristineGrace's old copy, which
+lacked 6 Thin Places chips); its `MARKER_OVERRIDES` are keyed by the engine's marker text.
 
 **Small edits outside ED2 markers are not copied.** A changed word in an unmarked
 paragraph (Appendices B and O went from twenty-three to twenty-four costumes) has to be
