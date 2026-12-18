@@ -23,6 +23,14 @@ This book gives the five solas back. Without the fence.
 
 The Reformers said *Sola Scriptura* and then signed the Westminster Confession. They said the Bible is the final authority and then built a confessional system that functions as the interpretive authority over the Bible. The confession tells the reader what the Bible means. The denomination enforces the confession. And the man who reads the Bible and arrives at a conclusion the confession does not contain is labeled a heretic, not by the Bible, but by the confession the Bible supposedly stands above.
 
+<!-- ED2:START "Bob Higby's four false hermeneutics" paragraph in "Sola Scriptura," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+My friend Bob Higby named four ways a confession carries error along with the gospel. Paradox says two contradictory things are both true and asks you to stop asking (Chapter 25). Synthesis is the preacher's version of it. He blends the two so smoothly that nobody notices, and as Bob put it, "the same preached message will assert objective and subjective justification, the sovereignty of God and free will of man, law-centered and gospel-centered holy living." Analogy takes an image Scripture uses and runs off in its own direction with it, and the fall of Satan was built that way, out of the kings of Babylon and Tyre (Chapter 13). Compartmentalization states the great doctrines first and then files the sectarian ones in chapters of their own, where the gospel never has to judge them. "The teachings do not have to be in harmony," Bob wrote, "because they are all tucked away into separate disjointed chapters or compartments."[^m-bob-westminster] That is how a confession can confess free grace in one chapter and put the believer back under the law as a rule of life in another (Chapter 20).
+
+<!-- ED2:END -->
+
 This book derives everything from Scripture. Not from Augustine, not from Calvin, not from the Westminster Confession, not from any creed, confession, or catechism. From the text.
 
 The sentence comes from Hebrews 11:3 (*"things which are seen were not made of things which do appear"*), Colossians 1:17 (*"by him all things consist"*), Acts 17:28 (*"in him we live, and move, and have our being"*), and Isaiah 45:7 (*"I make peace, and create evil"*). Every chapter traces back to Scripture through the derivation map in Appendix B. Every position is derived, not inherited. Every objection is answered from the text, not from the tradition. No confession is required. No tradition is assumed.
@@ -102,4 +110,6 @@ The following passages speak to the themes of this appendix and are commended to
 **Against tradition replacing Scripture:** Matt. 15:1-9; Mark 7:1-13; Col. 2:8; Gal. 1:6-9; Gal. 1:14; 1 Tim. 4:1-5; Tit. 1:14; 2 Thess. 2:15; Acts 5:29.
 
 [^m-solas]: The Reformers taught what all five say, but none of them wrote the five down as one list. In 1916 the Lutheran professor Theodore Engelder wrote of "The Three Principles of the Reformation: Sola Scriptura, Sola Gratia, Sola Fides," and the five were gathered together only in the twentieth century. Bob Higby put it this way: "Though these were not all 'packaged' together as a unitary confessional teaching until the 20th century, all were part and parcel of what has been called the Reformation." Theodore Engelder, in W. H. T. Dau, ed., *Four Hundred Years* (St. Louis: Concordia, 1916), 97; Bob Higby, "The End of the Five Solas Reformation," pristinegrace.org, 2019. *New in the upcoming Second Edition.*
+
+[^m-bob-westminster]: Bob Higby, "The Westminster Confession of Faith," pristinegrace.org, 2019. *New in the upcoming Second Edition.*
 

@@ -346,6 +346,8 @@ Higby, Bob. "The Destructive Teaching of Hypothetical Universalism." pristinegra
 
 Higby, Bob. "The End of the Five Solas Reformation." pristinegrace.org, 2019. On the five solas as a twentieth-century list; quoted in Appendix M. *New in the upcoming Second Edition.*
 
+Higby, Bob. "The Westminster Confession of Faith." pristinegrace.org, 2019. A study series opening with four false hermeneutics: paradox, synthesis, analogy and compartmentalization; quoted in Appendix M. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Higby, Bob. Various articles on sovereign grace theology. pristinegrace.org.

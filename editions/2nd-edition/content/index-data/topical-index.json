@@ -64684,5 +64684,94 @@
   "see_also": [
    "Amyraldianism"
   ]
+ },
+ {
+  "term": "Hermeneutics",
+  "edition": 2,
+  "sub": "four false methods (Higby)",
+  "locations": [
+   {
+    "phrase": "My friend Bob Higby named four ways a confession carries error along with the gospel",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Paradox theology"
+  ]
+ },
+ {
+  "term": "Synthesis (false hermeneutic)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Synthesis is the preacher's version of it",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Paradox theology",
+   "Hermeneutics"
+  ]
+ },
+ {
+  "term": "Analogy (false hermeneutic)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Analogy takes an image Scripture uses and runs off in its own direction with it",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Hermeneutics"
+  ]
+ },
+ {
+  "term": "Compartmentalization",
+  "edition": 2,
+  "sub": "how a confession carries error",
+  "locations": [
+   {
+    "phrase": "Compartmentalization states the great doctrines first",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Hermeneutics"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "edition": 2,
+  "sub": "four false hermeneutics",
+  "locations": [
+   {
+    "phrase": "My friend Bob Higby named four ways a confession carries error along with the gospel",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Hermeneutics"
+  ]
+ },
+ {
+  "term": "Westminster Confession",
+  "edition": 2,
+  "sub": "compartmentalized",
+  "locations": [
+   {
+    "phrase": "That is how a confession can confess free grace in one chapter",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Compartmentalization"
+  ]
  }
 ]
