@@ -42,7 +42,7 @@ The Baptists didn't always confess Westminster. In 1644 seven churches in London
 | The Sabbath | No article | One day in seven, "binding all men, in all ages" (22.7) |
 | The covenant of works | Never named | Named (19.6; 20.1) |
 | The law and the believer | No article | The moral law "a rule of life" that "directs and binds them" (19.6) |
-| Adam's guilt | Never said to be imputed | "the guilt of the sin was imputed... to all their posterity" (6.3) |
+| Federal headship | No federal head; "all since the Fall are conceived in sin" | Our first parents "standing in the room and stead of all mankind," and "the guilt of the sin was imputed... to all their posterity" (6.3) |
 | Free will | No article | A chapter of its own; Adam "unstable, so that he might fall" (9.2) |
 | The gospel to sinners | "absolutely free," with no "terrors of the Law, or preceding ministry of the Law" | No matching article |
 | Sanctification | "all believers are a holy and sanctified people" | Lusts "more and more weakened," graces "more and more quickened" (13.1) |
