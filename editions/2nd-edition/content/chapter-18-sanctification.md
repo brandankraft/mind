@@ -80,6 +80,14 @@ Paul wrote this near the end of his life. Near the end. After decades of apostle
 
 That's not progressive sanctification. That's a man who has grown so deeply in the knowledge of Christ that he sees his own sin more clearly than ever before. His status in Christ hadn't changed. His awareness of the gap between himself and Christ had deepened. And the deepening awareness is what produced the confession. "I *am* chief." Not less sinful. More aware.
 
+<!-- ED2:START 1 Timothy 1:16 paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+And in the next verse Paul tells us why he obtained mercy: *"Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him to life everlasting"* (1 Timothy 1:16). The chief of sinners is a pattern of Christ's patience. He was still the chief on the day he wrote it, and Christ was still longsuffering toward him.
+
+<!-- ED2:END -->
+
 ## Good Works Flow from the Spirit
 
 If sanctification is positional and not progressive, and if Christians don't become incrementally more righteous over time, then what about good works? Why do Christians do good things at all?

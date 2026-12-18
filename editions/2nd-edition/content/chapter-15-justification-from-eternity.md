@@ -239,6 +239,16 @@ That charge only works if there is a world somewhere outside God's mind, where t
 
 The golden chain (predestinated, called, justified, glorified) describes one thought rendered in sequence for our experience. The aorist tense in Greek describes a completed action. But completed from whose perspective? From God's. The Author sees the whole filmstrip at once (Chapter 2). Every link in the chain is already finished in His mind. Paul is not describing a temporal sequence. He is describing an eternal thought that the character experiences sequentially. The predestinating, the calling, the justifying, and the glorifying are one act seen from four angles, the same way justification is one thought expressed in three frames (Chapter 2). The past tense is the Author's past tense. Not the character's.
 
+<!-- ED2:START "To whom little is forgiven" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Jesus said that 'to whom little is forgiven, the same loveth little.' Then some of the elect are forgiven more than others."**
+
+The Lord said it at a Pharisee's dinner table, about a woman everyone in the room had already judged. *"Her sins, which are many, are forgiven; for she loved much: but to whom little is forgiven, the same loveth little"* (Luke 7:47). Every one of God's elect was forgiven everything, fully and forever, in the eternal purpose of God. Nobody in Christ is forgiven a little. So the man who loves little is a man who has seen little of what he owed. The woman saw her debt, and Simon couldn't see his. That is why the light that keeps showing a believer more of his own heart is a mercy (Chapter 18). Every new sight of the debt is a new sight of the mercy that paid it.
+
+<!-- ED2:END -->
+
 **"Limited atonement makes God stingy."**
 
 Let me put this as plainly as I can. An atonement that was intended for everyone and saves only some is a *failure*. An atonement that was intended for the elect and saves every single one of them is a *success*. Which one glorifies Christ more? The one that tried and failed? Or the one that aimed and accomplished?

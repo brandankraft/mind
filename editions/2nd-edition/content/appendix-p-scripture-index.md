@@ -708,6 +708,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 2:52 - App. A1 (Ed. 2)
 - Luke 4:21 - App. A9 (Ed. 2)
 - Luke 6:29 - App. A8 (Ed. 2)
+- Luke 7:47 - Ch. 15 (Ed. 2)
 - Luke 9:55 - App. A10 (Ed. 2)
 - Luke 10:18 - Ch. 13, App. A2
 - Luke 10:19 - App. A2
@@ -736,11 +737,13 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 22:24 - App. A5 (Ed. 2)
 - Luke 22:26 - App. A5 (Ed. 2)
 - Luke 22:30 - App. A5 (Ed. 2), App. A6 (Ed. 2)
+- Luke 22:31-32 - Ch. 30 (Ed. 2)
 - Luke 22:32 - App. A3 (Ed. 2)
 - Luke 22:36 - App. A8
 - Luke 22:38 - App. A8
 - Luke 22:42 - App. A1, App. A4 (Ed. 2)
 - Luke 22:44 - App. E
+- Luke 22:62 - Ch. 30 (Ed. 2)
 - Luke 23:34 - Ch. 30
 - Luke 23:39-43 - App. A10
 - Luke 23:42 - Ch. 22, App. O
@@ -1375,6 +1378,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 1 Timothy 1:9-10 - App. A8 (Ed. 2)
 - 1 Timothy 1:15 - Ch. 18, App. J (Ed. 2)
+- 1 Timothy 1:16 - Ch. 18 (Ed. 2)
 - 1 Timothy 2:1-2 - App. A8
 - 1 Timothy 2:4-6 - App. A3 (Ed. 2)
 - 1 Timothy 2:5 - App. A1 (Ed. 2), App. A9, App. N (Ed. 2)
@@ -1426,6 +1430,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Titus 2:3 - App. A7 (Ed. 2)
 - Titus 2:11 - App. A3 (Ed. 2)
 - Titus 2:13 - Ch. 27, App. A1 (Ed. 2)
+- Titus 3:2 - Ch. 30 (Ed. 2)
+- Titus 3:3-5 - Ch. 30 (Ed. 2)
 - Titus 3:4-7 - Ch. 25
 - Titus 3:5 - App. A3 (Ed. 2)
 - Titus 3:12 - App. A5 (Ed. 2)
@@ -1530,6 +1536,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 4:17 - App. A3 (Ed. 2)
 - 1 Peter 5:1-3 - Ch. 23, App. A5
 - 1 Peter 5:3 - Ch. 23, App. A5 (Ed. 2)
+- 1 Peter 5:5 - Ch. 30 (Ed. 2)
 - 1 Peter 5:8 - App. A6
 
 **2 Peter**

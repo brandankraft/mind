@@ -11575,6 +11575,11 @@
    {
     "phrase": "I am not the sorter. The Lord is the sorter",
     "section": "Chapter 30"
+   },
+   {
+    "phrase": "The chief of sinners is a pattern of Christ's patience",
+    "section": "Chapter 18",
+    "edition": 2
    }
   ],
   "sub": "saving faith believes I am the sinner",
@@ -24738,6 +24743,11 @@
    {
     "phrase": "I am a programmer who works for the post office. I have no seminary degree",
     "section": "Epilogue"
+   },
+   {
+    "phrase": "A man who has been sifted has no appetite for sifting others",
+    "section": "Chapter 30",
+    "edition": 2
    }
   ],
   "sub": "from feeling undeserved grace and proximity to sin",
@@ -39633,6 +39643,11 @@
    {
     "phrase": "lied three times in a courtyard and lived to preach at Pentecost",
     "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "Peter learned it the hard way",
+    "section": "Chapter 30",
     "edition": 2
    }
   ],
@@ -63133,6 +63148,11 @@
     "phrase": "The any and the all belong to the us",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "He was still the chief on the day he wrote it",
+    "section": "Chapter 18",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -64267,6 +64287,11 @@
    {
     "phrase": "God settled it in eternity, and I hear it on a Tuesday",
     "section": "Appendix A10",
+    "edition": 2
+   },
+   {
+    "phrase": "Nobody in Christ is forgiven a little",
+    "section": "Chapter 15",
     "edition": 2
    }
   ],
@@ -66696,6 +66721,27 @@
   ],
   "see_also": [
    "Timelessness of God"
+  ]
+ },
+ {
+  "term": "Gentleness",
+  "edition": 2,
+  "sub": "grounded in two memories (Titus 3)",
+  "locations": [
+   {
+    "phrase": "Paul grounds gentleness toward all men in two memories",
+    "section": "Chapter 30",
+    "edition": 2
+   },
+   {
+    "phrase": "Paul also told us where the gentleness comes from",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Humility",
+   "Peter, the Apostle"
   ]
  }
 ]
