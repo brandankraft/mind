@@ -15795,6 +15795,11 @@
     "phrase": "already means a body that makes decisions together",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "First a word about the word",
+    "section": "Chapter 23",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -30853,6 +30858,11 @@
    {
     "phrase": "We long to see men not only know Christ but love Him",
     "section": "Appendix A4"
+   },
+   {
+    "phrase": "The second is love",
+    "section": "Chapter 23",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -67131,6 +67141,47 @@
   "see_also": [
    "Arminianism in a TULIP sweatshirt",
    "Compassion"
+  ]
+ },
+ {
+  "term": "Church",
+  "sub": "the two marks: the gospel and love",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I count two marks",
+    "section": "Chapter 23",
+    "edition": 2
+   },
+   {
+    "phrase": "Ephesus is the warning",
+    "section": "Chapter 23",
+    "edition": 2
+   },
+   {
+    "phrase": "The Confession also describes a false church",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Ekklesia",
+   "Love as evidence of regeneration"
+  ]
+ },
+ {
+  "term": "Belgic Confession",
+  "sub": "the marks of the true and false church",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Belgic Confession of 1561 says",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Church"
   ]
  }
 ]

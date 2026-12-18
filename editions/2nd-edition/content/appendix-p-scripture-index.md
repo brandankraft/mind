@@ -627,7 +627,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 13:30 - Ch. 12
 - Matthew 13:34 - Ch. 21 (Ed. 2)
 - Matthew 13:55 - App. A3
-- Matthew 16:18 - App. A5 (Ed. 2)
+- Matthew 16:18 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
 - Matthew 16:19 - App. A5 (Ed. 2)
 - Matthew 16:23 - App. A5 (Ed. 2), App. A9 (Ed. 2)
 - Matthew 17:2 - Ch. 29 (Ed. 2)
@@ -854,7 +854,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 13:11 - App. A5 (Ed. 2)
 - John 13:14-15 - App. A5 (Ed. 2)
 - John 13:17 - App. A5 (Ed. 2)
-- John 13:35 - Ch. 30
+- John 13:35 - Ch. 23 (Ed. 2), Ch. 30
 - John 14:6 - Ch. 6 (Ed. 2), App. A9 (Ed. 2)
 - John 14:9 - App. A1 (Ed. 2)
 - John 14:10-11 - Ch. 6 (Ed. 2)
@@ -1137,7 +1137,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 3:6-7 - Ch. 16, Ch. 19
 - 1 Corinthians 3:7 - App. A5
 - 1 Corinthians 3:9 - App. A5 (Ed. 2)
-- 1 Corinthians 3:11 - App. A5 (Ed. 2)
+- 1 Corinthians 3:11 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
 - 1 Corinthians 3:12-15 - App. A3
 - 1 Corinthians 3:15 - App. A3 (Ed. 2)
 - 1 Corinthians 3:19 - Ch. 26 (Ed. 2)
@@ -1195,6 +1195,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 12:27 - App. N (Ed. 2)
 - 1 Corinthians 13:1-2 - Ch. 30
 - 1 Corinthians 13:1-3 - App. N (Ed. 2)
+- 1 Corinthians 13:2 - Ch. 23 (Ed. 2)
 - 1 Corinthians 13:9-12 - App. A12
 - 1 Corinthians 13:12 - Ch. 6 (Ed. 2), Ch. 9, Ch. 28, App. A12, App. I
 - 1 Corinthians 14:2 - App. A4
@@ -1608,7 +1609,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 3:8 - Ch. 11 (Ed. 2)
 - 1 John 3:9 - App. A10 (Ed. 2)
 - 1 John 3:12 - Ch. 12 (Ed. 2)
-- 1 John 3:14 - Ch. 30
+- 1 John 3:14 - Ch. 23 (Ed. 2), Ch. 30
 - 1 John 4:1 - App. A12
 - 1 John 4:4 - App. A2
 - 1 John 4:7-8 - Ch. 30
@@ -1632,7 +1633,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 1:8 - Ch. 6 (Ed. 2)
 - Revelation 1:13-16 - App. N (Ed. 2)
 - Revelation 1:18 - App. A3 (Ed. 2), App. A9 (Ed. 2)
-- Revelation 1:20 - Ch. 13, App. A2
+- Revelation 1:20 - Ch. 13, Ch. 23 (Ed. 2), App. A2
+- Revelation 2:2 - Ch. 23 (Ed. 2)
+- Revelation 2:4-5 - Ch. 23 (Ed. 2)
 - Revelation 3:7 - App. A5 (Ed. 2)
 - Revelation 3:12 - App. A1
 - Revelation 3:18 - App. A6

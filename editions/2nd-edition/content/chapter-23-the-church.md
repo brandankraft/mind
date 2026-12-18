@@ -36,6 +36,26 @@ That single mistranslation has shaped the entire Western concept of church. We "
 
 And what they are, by the very meaning of the word, is a participatory, decision-making body. Not an audience. Not a congregation sitting in pews. An *ekklesia*. That's what I advocate. That's what the New Testament describes. And that's what the institutional model replaced.
 
+<!-- ED2:START "The Two Marks of a Church" section, added in the Second Edition, December 2026 -->
+
+## The Two Marks of a Church
+
+*This section is new in the upcoming Second Edition.*
+
+First a word about the word. Everything above says that *ekklesia* means the people gathered, and that *church* came into English from a word for a building. In this section I use *church* anyway, the way nearly everyone does today, and every time I use it I mean the *ekklesia*, the people Christ has called out and gathered. If the *ekklesia* is the people gathered, the next question is which gatherings are churches, because every group that meets wants the name. The Nicene Creed confessed one, holy, catholic, and apostolic church. Those four words are true of the church Christ said He would build (Matthew 16:18), the whole body in heaven and on earth, and Rome has read all four as a description of herself. The Reformers answered with marks you could check. The Belgic Confession of 1561 says, *"The true church can be recognized if it has the following marks: The church engages in the pure preaching of the gospel; it makes use of the pure administration of the sacraments as Christ instituted them; it practices church discipline for correcting faults."*[^c23-belgic] Robert Reymond walks through both answers in his systematic theology.[^c23-reymond-marks]
+
+I count two marks. The first is the gospel. In 2004 I told my old forum, "For a short time, I thought the only true churches were house churches... Boy was I wrong. The only true churches are GOSPEL churches."[^c23-brandan-gospel] Christ crucified and risen is what makes a gathering a church, because *"other foundation can no man lay than that is laid, which is Jesus Christ"* (1 Corinthians 3:11).
+
+The second is love. People can meet together because they agree with each other, and then what they have is a club with a confession. It can say it believes the gospel and put a cross on the building and still be a country club. Christ gave love as His own mark: *"By this shall all men know that ye are my disciples, if ye have love one to another"* (John 13:35). John made it the mark of life itself: *"We know that we have passed from death unto life, because we love the brethren"* (1 John 3:14).
+
+Ephesus is the warning. Its doctrine was right. Christ told them, *"thou hast tried them which say they are apostles, and are not, and hast found them liars"* (Revelation 2:2). Then He said, *"Nevertheless I have somewhat against thee, because thou hast left thy first love,"* and He warned them that He would *"remove thy candlestick out of his place, except thou repent"* (Revelation 2:4-5). A candlestick is a church: *"the seven candlesticks which thou sawest are the seven churches"* (Revelation 1:20). A church that keeps sound doctrine and loses its love is in danger of being a church no longer. Paul said the same of one man: *"And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing"* (1 Corinthians 13:2).
+
+The Belgic Confession's other two marks are things a church does. The sign of the new covenant is the Spirit, not the water (Chapter 22), and the Supper is the Lord's table for His people (Appendix A5, "On Who May Come to the Table"). Discipline is the body caring for its own members (Appendix A5, "On Church Discipline"). These follow from the gospel and from love, and none of them makes a church by itself.
+
+The Confession also describes a false church. It is the one that *"persecutes those who live holy lives according to the Word of God and who rebuke it for its faults, greed, and idolatry."*[^c23-belgic-false] I keep that name for a church that does what the Confession says. A congregation with a weak or muddled gospel may still be Christ's, because He saves through the cracks (Chapter 30). A congregation with a perfect confession and no love has the harder problem, and the Lord's word to Ephesus is addressed to it.
+
+<!-- ED2:END -->
+
 ## The One-Man Pulpit
 
 Here is the standard model of church in America. One man stands at the front. He preaches for thirty to sixty minutes. Everyone else sits quietly and listens. Maybe they take notes. Maybe they nod along. Maybe they mentally check out after the first ten minutes. But the flow is entirely one-directional. One man speaks. Everyone else receives. He is a ball hog. And nobody in the room has the courage to say it, because the system is designed to keep the ball in his hands.
@@ -192,5 +212,18 @@ The following passages speak to the themes of this chapter and are commended to 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Two marks of a church" study group, added in the Second Edition, December 2026 -->
+
+**The two marks of a church -- the gospel and love:** Matt. 16:18; John 13:34-35; 1 Cor. 3:11; 1 Cor. 13:1-3; 1 John 3:14; 1 John 4:20-21; Rev. 1:20; Rev. 2:1-7.
+
+<!-- ED2:END -->
+
 [^c23-luther]: Martin Luther, preface to *The German Mass and Order of Divine Service* (January 1526), in B. J. Kidd, ed., *Documents Illustrative of the Continental Reformation* (Oxford: Clarendon Press, 1911), 193-202. Darryl Erkel quotes the same passage, in a later translation, in his work on house churches.
 
+[^c23-belgic]: Belgic Confession (1561), Article 29, CRTA translation from the French text of 1619. *New in the upcoming Second Edition.*
+
+[^c23-reymond-marks]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 21, "The Attributes and Marks of the Church." *New in the upcoming Second Edition.*
+
+[^c23-brandan-gospel]: Brandan Kraft, post on the Pristine Grace forum, April 12, 2004, thread "Anyone here in a house church?" *New in the upcoming Second Edition.*
+
+[^c23-belgic-false]: Belgic Confession, Article 29. *New in the upcoming Second Edition.*
