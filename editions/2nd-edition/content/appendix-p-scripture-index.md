@@ -513,6 +513,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Jonah**
 
+- Jonah 2:9 - Ch. 11 (Ed. 2)
 - Jonah 3:10 - App. A1 (Ed. 2)
 
 **Micah**
@@ -576,7 +577,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 7:12 - App. A8 (Ed. 2)
 - Matthew 7:16 - App. A12
 - Matthew 7:16-18 - Ch. 11
-- Matthew 7:18 - Ch. 13
+- Matthew 7:18 - Ch. 11 (Ed. 2), Ch. 13
 - Matthew 7:20 - Ch. 30, App. A10
 - Matthew 7:23 - App. A3 (Ed. 2), App. L, App. O
 - Matthew 8:24 - App. A1 (Ed. 2)
@@ -1236,7 +1237,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 1:4-6 - Ch. 25
 - Ephesians 1:5 - Ch. 5 (Ed. 2), Ch. 15, App. A1, App. A7 (Ed. 2)
 - Ephesians 1:9 - Ch. 6 (Ed. 2)
-- Ephesians 1:11 - Ch. 1, Ch. 6 (Ed. 2)
+- Ephesians 1:11 - Ch. 1, Ch. 6 (Ed. 2), Ch. 11 (Ed. 2)
 - Ephesians 1:13 - Ch. 21 (Ed. 2)
 - Ephesians 1:13-14 - Ch. 25
 - Ephesians 2:1 - App. A10
@@ -1514,6 +1515,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 2:27 - Ch. 20
 - 1 John 3:1 - App. A1
 - 1 John 3:2 - Ch. 6 (Ed. 2)
+- 1 John 3:8 - Ch. 11 (Ed. 2)
 - 1 John 3:9 - App. A10 (Ed. 2)
 - 1 John 3:12 - Ch. 12 (Ed. 2)
 - 1 John 3:14 - Ch. 30

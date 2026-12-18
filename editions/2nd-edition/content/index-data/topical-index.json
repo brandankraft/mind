@@ -20008,6 +20008,28 @@
  },
  {
   "term": "Free will",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So their denial of free will has a date on it",
+    "section": "Chapter 11",
+    "edition": 2
+   },
+   {
+    "phrase": "Arminius only had to take the free will they gave to Adam and hand it back to his children",
+    "section": "Chapter 11",
+    "edition": 2
+   }
+  ],
+  "sub": "denied to fallen man but granted to Adam and Satan",
+  "see_also": [
+   "Adam",
+   "Satan",
+   "Westminster Confession"
+  ]
+ },
+ {
+  "term": "Free will",
   "locations": [
    {
     "phrase": "The reprobate do not choose to reject the light. They were never given the firmware to receive it.",
@@ -49358,6 +49380,11 @@
    {
     "phrase": "the ground resists. Thorns. Thistles. Entropy.",
     "section": "Chapter 3"
+   },
+   {
+    "phrase": "this malice which we attribute to his nature is not from creation, but from depravation",
+    "section": "Chapter 11",
+    "edition": 2
    }
   ],
   "sub": "created righteous, fell by pride (the rival view)",

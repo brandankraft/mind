@@ -507,6 +507,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Free offer.** The doctrine (rejected in this book) that God sincerely offers salvation to all men. The framework holds that the gospel is proclaimed indiscriminately but not offered. Proclamation announces accomplished fact. An offer implies the possibility of acceptance or rejection by the hearer. See Chapter 19.
 
+<!-- ED2:START -->
+
+**Free will.** The teaching that a creature's will can choose apart from God's decree, so that what it chooses is not authored by Him. The framework rejects it for every creature. The Reformed confessions deny free will to fallen man and grant it to Adam before the fall (Westminster Confession IX.2-3), and Calvin traces the devil's evil to his own revolt. The framework holds that neither Adam nor Satan ever had it. Choices are real, and God authors every one of them. See Absolute predestination, Permission / Permissive will, Compatibilism, and Chapters 11 and 13. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Full preterism.** The position (rejected) that all prophecy was fulfilled by AD 70, including the resurrection. Paul called it cancer (2 Timothy 2:17-18). See Appendix A6.
 
 **Gatekeeping.** The practice of standing at the door of fellowship and deciding who belongs to Christ based on doctrinal vocabulary rather than fruit. Distinguished from heresy hunting (which is offensive -- going out to find error) in that gatekeeping is defensive -- controlling who gets in. The framework rejects both. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. The Spirit has root access. The gatekeeper does not. See Chapter 30 and Appendix A10.

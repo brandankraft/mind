@@ -50,6 +50,24 @@ From the womb. Both seeds: the righteous and the wicked, each created directly b
 
 The men who copied this hymn in the Judean wilderness were writing two centuries before Augustine was born. The directly-authored sin nature is not a Reformed-breakaway novelty. It is the older Hebrew theology, the one Plato never touched, the one preserved in scrolls hidden in clay jars by a community that read the same Scriptures we read and arrived at the same conclusion this chapter is arguing, with no church council in between to tell them what to think. See Appendix F for the broader argument and the full passages.
 
+<!-- ED2:START "Free Will Before the Fall" section, added in the Second Edition, December 2026 -->
+
+## Free Will Before the Fall
+
+*This section is new in the upcoming Second Edition.*
+
+I've heard sovereign grace men preach against free will with everything in them. Man is dead in sin, his will is in bondage, and *"Salvation is of the LORD"* (Jonah 2:9). I say amen to every word of it. Then the same man turns to Genesis 3, and from the same pulpit he tells us that Adam had free will and chose to fall. He says the same thing about the devil.
+
+He didn't invent it. The confessions teach it. The Westminster Confession says, "Man, in his state of innocency, had freedom and power to will and to do that which is good and well-pleasing to God; but yet mutably, so that he might fall from it," and the Baptist confession of 1689 says nearly the same thing.[^c11-westminster] Calvin wrote that Adam "might have stood if he chose, since it was only by his own will that he fell."[^c11-calvin-adam] And of Satan he wrote that "this malice which we attribute to his nature is not from creation, but from depravation. Every thing damnable in him he brought upon himself, by his revolt and fall."[^c11-calvin-devil]
+
+So their denial of free will has a date on it. Luther's thesis reads, "Free will, after the fall, exists in name only,"[^c11-luther] and the confession says that man "by his Fall into a state of sin, hath wholly lost all ability of will." Free will is the thing they say we lost. That means the fall of Satan and the fall of Adam both rest on the very thing they preach against. And if one creature's will ever produced something God didn't author, it doesn't matter whether that happened twice or two billion times. Something exists that God didn't write, and the argument of this chapter falls. Arminius only had to take the free will they gave to Adam and hand it back to his children.
+
+On my old forum in 2005 I wrote, *"The idea that angels had 'free will' or Adam having 'free will' is just as repulsive a thought as Arminianism."* A good tree *"cannot bring forth evil fruit"* (Matthew 7:18). Adam's sin came out of a nature God gave him, and *"the devil sinneth from the beginning"* (1 John 3:8; Chapter 13). God *"worketh all things after the counsel of his own will"* (Ephesians 1:11), and the garden is one of the all things.
+
+In that same post I said that very few of us don't contradict ourselves somewhere, and I'd ask the same patience now. A man can carry this inconsistency and still rest in Christ alone (Chapter 30). But he ought to see it.
+
+<!-- ED2:END -->
+
 ## Federal Headship Rejected
 
 Federal headship is the doctrine that Adam served as the representative head of all humanity. When Adam sinned, his sin was legally *imputed* to everyone he represented. You were born guilty not because of anything you did, but because your representative failed the test. It's a courtroom metaphor. Adam was the defendant on behalf of the entire human race, and when he was found guilty, the verdict applied to everyone he represented.
@@ -231,4 +249,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **"Upright" does not mean sinless:** Eccl. 7:29; Job 1:8; Job 2:3; Ps. 7:10; Ps. 11:7; Ps. 25:8; Ps. 37:37; Prov. 2:21; Prov. 11:3; Prov. 11:6; Prov. 14:11.
 
 **"Very good" means purposeful, not sinless:** Gen. 1:31; Isa. 46:10; Prov. 16:4; Rom. 8:28; Eph. 1:11.
+
+[^c11-westminster]: Westminster Confession of Faith (1646), chapter IX, sections 2 and 3. The Second London Baptist Confession (1689), chapter 9, paragraphs 2 and 3, follows it closely. *New in the upcoming Second Edition.*
+
+[^c11-calvin-adam]: John Calvin, *Institutes of the Christian Religion* I.15.8, trans. Henry Beveridge. *New in the upcoming Second Edition.*
+
+[^c11-calvin-devil]: John Calvin, *Institutes of the Christian Religion* I.14.16, trans. Henry Beveridge. *New in the upcoming Second Edition.*
+
+[^c11-luther]: Martin Luther, Heidelberg Disputation (1518), thesis 13. *New in the upcoming Second Edition.*
 

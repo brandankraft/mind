@@ -168,6 +168,8 @@ Calvin, John. *Institutes of the Christian Religion.* I.16.8, answering the char
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. II.16.10, on the creed's descent into hell. Quoted in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
 
+Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. https://www.ccel.org/ccel/calvin/institutes.iii.xv.html and https://www.ccel.org/ccel/calvin/institutes.iii.xvi.html. I.14.16, that the devil's malice is "not from creation, but from depravation," and I.15.8, that Adam "might have stood if he chose." Quoted in Chapter 11, Free Will Before the Fall. *New in the upcoming Second Edition.*
+
 *Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. Paragraphs 77 and 860, on bishops as the apostles' successors and on what cannot be transmitted, are quoted in On Apostolic Succession. Paragraph 1516, on who may anoint the sick, is quoted in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
 
 Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. *New in the upcoming Second Edition.*
@@ -266,7 +268,7 @@ Luther, Martin. *Preface to the New Testament.* 1522. The "right strawy epistle"
 
 <!-- ED2:START -->
 
-Luther, Martin. *Heidelberg Disputation.* 1518. https://bookofconcord.org/other-resources/sources-and-context/heidelberg-disputation/. The proof of thesis 25, against Aristotle on righteousness, is quoted in Appendix N, Costume 31. *New in the upcoming Second Edition.*
+Luther, Martin. *Heidelberg Disputation.* 1518. https://bookofconcord.org/other-resources/sources-and-context/heidelberg-disputation/. The proof of thesis 25, against Aristotle on righteousness, is quoted in Appendix N, Costume 31, and thesis 13, that free will after the fall "exists in name only," in Chapter 11. *New in the upcoming Second Edition.*
 
 Luther, Martin. *On the Jews and Their Lies.* 1543. Advises rulers to burn the synagogues. Cited in Appendix A8, On the Jews and the State of Israel, as a wickedness this book condemns. *New in the upcoming Second Edition.*
 
@@ -522,6 +524,8 @@ Scofield, C. I., ed. *The Scofield Reference Bible.* New York: Oxford University
 
 San Martín, Inés. "Tattoos aren't just a fashion statement for Egypt's Copts." *Crux*, June 27, 2015. https://cruxnow.com/faith/2015/06/tattoos-arent-just-a-fashion-statement-for-egypts-copts. On the small cross that Coptic Christians wear on the wrist. Quoted in Chapter 21, On Tattoos. *New in the upcoming Second Edition.*
 
+*Second London Baptist Confession of Faith.* 1689. Chapter 9, "Of Free Will," paragraphs 2 and 3, which follow the Westminster Confession on man's will before and after the fall. Cited in Chapter 11, Free Will Before the Fall. *New in the upcoming Second Edition.*
+
 Seventh-day Adventist Church. *28 Fundamental Beliefs.* Belief 24, "Christ's Ministry in the Heavenly Sanctuary." https://www.nadadventist.org/beliefs/christs-ministry-in-the-heavenly-sanctuary/. The church's own statement of the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
 
 Simpson, A. B. *The Gospel of Healing.* Late nineteenth century. https://online.ambrose.edu/alliancestudies/simpson/gosheal1.htm. Teaches that Christ bore His people's sicknesses as He bore their sins, so that healing may be claimed now. Answered in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
@@ -535,6 +539,8 @@ Tregelles, Samuel Prideaux. *The Hope of Christ's Second Coming.* London, 1864. 
 United States. *Code of Federal Regulations,* Title 29, section 531.50. https://www.ecfr.gov/current/title-29/section-531.50. The cash wage for workers who are paid tips, $2.13 an hour as of December 2026. Cited in Appendix A8, On Work and Wages. *New in the upcoming Second Edition.*
 
 Wesley, John. *Explanatory Notes upon the New Testament.* London, 1755. https://www.biblestudytools.com/commentaries/wesleys-explanatory-notes/acts/acts-10.html. On Acts 10:4, where he calls Cornelius an unbeliever whose prayers God accepted. Answered in Appendix A9, On the Prayers of the Lost. *New in the upcoming Second Edition.*
+
+*Westminster Confession of Faith.* 1646. https://www.ccel.org/ccel/anonymous/westminster3.i.xi.html. Chapter IX, "Of Free Will," sections 2 and 3: man in his state of innocency had freedom of will "but yet mutably," and by the fall "hath wholly lost all ability of will" to any spiritual good. Quoted in Chapter 11, Free Will Before the Fall. *New in the upcoming Second Edition.*
 
 White, Ellen G. *The Acts of the Apostles.* Mountain View, CA: Pacific Press, 1911. https://m.egwwritings.org/en/book/127.300. Uses the story of Ananias and Sapphira to teach the tithe. Answered in Appendix A9, On Ananias and Sapphira. *New in the upcoming Second Edition.*
 
