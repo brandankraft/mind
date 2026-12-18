@@ -64,6 +64,8 @@ So their denial of free will has a date on it. Luther's thesis reads, "Free will
 
 On my old forum in 2005 I wrote, *"The idea that angels had 'free will' or Adam having 'free will' is just as repulsive a thought as Arminianism."* A good tree *"cannot bring forth evil fruit"* (Matthew 7:18). Adam's sin came out of a nature God gave him, and *"the devil sinneth from the beginning"* (1 John 3:8; Chapter 13). God *"worketh all things after the counsel of his own will"* (Ephesians 1:11), and the garden is one of the all things.
 
+The Assembly that wrote those words was led by William Twisse, its prolocutor, and Twisse was a supralapsarian. His view was a minority in that room. My friend Bob Higby believed Twisse would never have signed the chapter on free will. Twisse died in July 1646, and the Confession went to Parliament that December, so we'll never know.[^c11-twisse] I'd be careful with Bob's guess, though. Twisse himself wrote that God, by denying a creature His grace, may "permit the other to fall from that estate of innocency wherein he stood," and he said the same of the angels that fell.[^c11-twisse-romans] He put the decree first and still spoke of permission and a fall from innocency. That's the same contradiction this section is about.
+
 In that same post I said that very few of us don't contradict ourselves somewhere, and I'd ask the same patience now. A man can carry this inconsistency and still rest in Christ alone (Chapter 30). But he ought to see it.
 
 <!-- ED2:END -->
@@ -257,4 +259,8 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c11-calvin-devil]: John Calvin, *Institutes of the Christian Religion* I.14.16, trans. Henry Beveridge. *New in the upcoming Second Edition.*
 
 [^c11-luther]: Martin Luther, Heidelberg Disputation (1518), thesis 13. *New in the upcoming Second Edition.*
+
+[^c11-twisse]: Twisse was named prolocutor in June 1643 and died July 20, 1646. The Confession was begun in August 1646 and sent to Parliament in December. Bob Higby, posts on the author's forum, July 29 and November 6, 2003. *New in the upcoming Second Edition.*
+
+[^c11-twisse-romans]: William Twisse, *An Examination of Mr. Cotton's Analysis of Romans Nine*. *New in the upcoming Second Edition.*
 

@@ -50,6 +50,14 @@ Council of Orange (529). *Canons and Conclusion.* Translated in the Internet Med
 
 Gottschalk of Orbais. *Shorter Confession.* Ninth century. Patrologia Latina 121, cols. 347-350. Translated by Victor Genke, 2003. Quoted in Chapter 5. *New in the upcoming Second Edition.*
 
+Tertullian. *On Baptism.* Circa 200. Chapter 18 counsels delaying the baptism of little children. In *Ante-Nicene Fathers,* vol. 3. Quoted in Chapter 22. *New in the upcoming Second Edition.*
+
+Eusebius of Caesarea. *Life of Constantine.* Book IV.61, Constantine's baptism on his deathbed (337). In *Nicene and Post-Nicene Fathers,* series 2, vol. 1. Quoted in Chapter 22. *New in the upcoming Second Edition.*
+
+Council of Carthage (418). Canon 110 of the African Code, on the baptism of infants "for the remission of sins." In *Nicene and Post-Nicene Fathers,* series 2, vol. 14. Quoted in Chapter 22. *New in the upcoming Second Edition.*
+
+Twisse, William. *An Examination of Mr. Cotton's Analysis of Romans Nine.* Seventeenth century. On a fall "from that estate of innocency"; quoted in Chapter 11. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 ## The Lineage of the Lucifer Myth
@@ -485,6 +493,12 @@ Jecker, Hanspeter. "Mantz, Felix." *Historisches Lexikon der Schweiz,* 2008. htt
 <!-- ED2:END -->
 
 Lane, Anthony N. S. "Calvin and Article 5 of the Regensburg Colloquy." In *Calvinus Praeceptor Ecclesiae: Papers of the International Congress on Calvin Research, Princeton, August 2002,* edited by Herman J. Selderhuis, 233-263. Geneva: Librairie Droz, 2004. On the 1541 colloquy's agreed articles and its breakdown over justification; referenced in Appendix A5.
+
+<!-- ED2:START -->
+
+Müller, E. F. Karl. "Amyraut, Moïse." In *The New Schaff-Herzog Encyclopedia of Religious Knowledge,* edited by Samuel Macauley Jackson, 1:160-61. 1908-1914; reprint, Grand Rapids: Baker, 1951. That Amyraut stopped pressing his doctrine late in life, "still believing it as strongly as ever"; quoted in Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Nickelsburg, George W. E. *1 Enoch 1.* Hermeneia. Minneapolis: Fortress, 2001. The critical commentary on the Book of the Watchers; referenced in Chapter 13.
 

@@ -107,6 +107,14 @@ This doesn't mean water baptism is wrong. It means it was part of the progressiv
 
 And that's where we should be. Not abandoning water baptism. Not despising it. But understanding what it is and what it isn't. It is a beautiful ordinance commanded by Christ. It is not the covenantal sign. The water points to the substance, and the substance is the Spirit.
 
+<!-- ED2:START "Bob Higby on mandatory infant baptism" paragraph in "The Early Church and Water," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Bob Higby drew the line carefully. "Although the practice of infant water baptism in Christian circles no doubt originated much earlier," he wrote, "the notion of a universal and mandatory baptism of the seed of all Christian parents began with state-church rule under Constantine."[^c22-bob] The record bears him out. Around the year 200 Tertullian was still arguing that "the delay of baptism is preferable; principally, however, in the case of little children."[^c22-tertullian] Constantine himself wasn't baptized until he lay dying in 337, believing, Eusebius says, that his soul would be purified of its errors "through the efficacy of the mystical words and the salutary waters of baptism."[^c22-constantine] Within a century of his death it was the church's rule. In 418 a council at Carthage cursed anyone who "denies that infants newly from their mother's wombs should be baptized," because they are baptized "for the remission of sins."[^c22-carthage] Once the church and the state were joined, the magistrate enforced the rule, and a thousand years later Zurich drowned a man for baptizing believers (Appendix A8).
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"Colossians 2:11-12 teaches that baptism replaces circumcision."**
@@ -182,4 +190,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **No prescribed sanctions for failing to receive water baptism:** Gen. 17:14 (sanctions for non-circumcision under the Abrahamic covenant; compare with the absence of any equivalent penalty in New Testament texts on water baptism).
 
 **The sign pointing to the reality, not replacing it:** Heb. 9:9-10; Heb. 10:1; Col. 2:16-17; Rom. 2:28-29; 1 Sam. 16:7; Isa. 1:11-17; Mic. 6:6-8; Matt. 9:13; Hos. 6:6.
+
+[^c22-bob]: Robert R. Higby, post on the author's forum, March 9, 2004. *New in the upcoming Second Edition.*
+
+[^c22-tertullian]: Tertullian, *On Baptism* 18, in *Ante-Nicene Fathers*, vol. 3. *New in the upcoming Second Edition.*
+
+[^c22-constantine]: Eusebius, *Life of Constantine* IV.61, in *Nicene and Post-Nicene Fathers*, series 2, vol. 1. *New in the upcoming Second Edition.*
+
+[^c22-carthage]: Council of Carthage (418), canon 110 of the African Code, in *Nicene and Post-Nicene Fathers*, series 2, vol. 14. *New in the upcoming Second Edition.*
 
