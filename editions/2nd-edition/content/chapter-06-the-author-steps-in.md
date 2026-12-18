@@ -34,6 +34,14 @@ And this matters for everything that follows, because the covenant of redemption
 
 I can't explain it any better than that. And I suspect I've already been foolish enough. But I'll say this: the framework doesn't solve the Trinity. It gives it architecture. One Mind, three personal perspectives on one body of thought, distinguished by their relationship to the same information. That's not a full explanation. But it's more than "it's a mystery, stop asking." And the framework is honest about where it stops. Some things exceed the rendering resolution of the current hardware. The Trinity is one of them. But we can see more of it than we thought.
 
+<!-- ED2:START Clark and Parkinson paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+I'm not the first to see it this way. Gordon Clark defined a person by his thoughts, "a man is what he thinks," and he argued that the three divine Persons are three because they "do not have precisely the same set of thoughts." In 1992 Joel Parkinson carried Clark's idea one step further. Each Person knows every truth, so the difference lies in the thoughts only one of them can think in the first person: "The Father does not think, 'I will or have died on a cross,'" and only the Son can, "but all three know 'the Son will die or has died on a cross.'" He called it the intellectual triunity of God, "three subjective thoughts and one objective knowledge."[^c6-parkinson] He even reached for the cross to show it, as I did above. One Mind, three perspectives on the same truth.
+
+<!-- ED2:END -->
+
 A note on the technical relations. The framework does not affirm eternal generation of the Son or eternal procession of the Spirit as the names of how the persons are eternally distinguished. The argument is in Appendix A1, with a parallel diagnosis in Appendix N (Costume 21). The substance of the Trinity is preserved - one God, three eternally distinct persons, full deity of each, no hierarchy within the Godhead - without the Plotinian substructure the Cappadocians borrowed to articulate it. The careful reader should read that material before drawing conclusions about how this chapter handles the relational distinctions.
 
 <!-- ED2:START "Why Does God Exist?" added in the Second Edition, December 2026 -->
@@ -638,3 +646,5 @@ The following passages speak to the themes of this chapter and are commended to 
 
 
 [^c6-mahan]: Attributed to the preaching of Henry T. Mahan (1926-2013), sovereign-grace Baptist pastor; see his *Bible Class Commentary* series (Darlington, England: Evangelical Press).
+
+[^c6-parkinson]: Joel Parkinson, "The Intellectual Triunity of God," *The Trinity Review* (January 1992), https://www.trinityfoundation.org/journal.php?id=70, quoting Gordon H. Clark, *The Trinity* (1985), 105-107. *New in the upcoming Second Edition.*

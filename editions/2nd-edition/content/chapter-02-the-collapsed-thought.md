@@ -201,6 +201,8 @@ Plato and I part ways after that. His maker looks up at an eternal pattern and c
 
 There is a Greek idea about eternity that I do reject. It says that we'll be saved out of our bodies and out of time, into something that has neither one. Only God is timeless. We will always be creatures, with bodies, on a new earth where the tree of life bears its fruit *"every month"* (Revelation 22:2). Time goes on for us, and it won't run out. I don't know whether it will bind us the way it does now, because a good many of these constraints come off in the resurrection (Chapter 29).
 
+Gordon Clark held both halves of this. Time, he wrote, "came into operation with created minds," and God has no succession of ideas: "He never receives from some other source or from his own inventive genius an idea he never previously had." Then he said the half most people miss: "Created beings, angels, and men, because of their created nature, will always have a succession of ideas," so that "man remains a temporal creature forever." He took the first half from Augustine, who found that it is in the mind that we measure times.[^c2-clark-time]
+
 That leaves me with a question that I can't answer. How does God think a time that never ends, and think it whole? I said above that the last frame is glory, but that frame never ends, and a filmstrip like that won't lie flat on anybody's table. My picture runs out there. But counting is how a creature gets through a thing. God doesn't have to reach the end of it to know all of it. *"He telleth the number of the stars; he calleth them all by their names,"* the psalm says, and the next verse says that *"his understanding is infinite"* (Psalm 147:4-5). In the Hebrew it says that there is no number to it. I can't tell you how He does it. I've just stopped expecting Him to count.
 
 <!-- ED2:END -->
@@ -260,3 +262,5 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c2-phaedo]: Plato, *Phaedo* 76e, trans. Benjamin Jowett. *New in the upcoming Second Edition.*
 
 [^c2-origen]: Origen, *De Principiis* II.9.7 (Ante-Nicene Fathers, vol. 4). *New in the upcoming Second Edition.*
+
+[^c2-clark-time]: Gordon H. Clark, "Time and Eternity," *The Trinity Review* (September/October 1981), https://www.trinityfoundation.org/journal.php?id=21, citing Augustine, *Confessions* XI.27.36. *New in the upcoming Second Edition.*

@@ -593,6 +593,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Empiricism.** The claim that only what can be verified by sense experience counts as knowledge. The framework treats it not as neutral ground but as a presupposition -- a boot parameter -- and a self-refuting one, since the claim that only empirically testable claims count as knowledge is not itself empirically testable. Evidence is inert; interpretation does the leading, and interpretation runs on presuppositions. The senses are real but never a foundation that stands on its own. See Presuppositionalism, Rationalism, Boot parameters, Classical apologetics, and Chapter 25.
 
+<!-- ED2:START -->
+
+**Engelsma, David J.** Minister and professor of the Protestant Reformed Churches, in the line of Herman Hoeksema. He taught that God's covenant is an unconditional, unbreakable bond with Christ and the elect only, and in 2001 he showed that Peter Lillback's own quotations of Calvin teach the same. See Chapter 7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Entanglement (quantum).** Two particles correlated so that measuring one instantly determines the other's state. In the framework, trivially explained: two pixels displaying the same data from one source. See Appendix H.
 
 <!-- ED2:START -->
@@ -1071,6 +1077,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Inherited sin (original pollution).** The doctrine that the corrupt nature itself is passed down from Adam to every descendant. The framework denies the transmission and keeps the corruption. The fall did not create Adam's sinful nature; it revealed the nature the Author had already installed -- *"shapen in iniquity"* (Psalm 51:5) -- and every person is authored sinful directly, not handed a stain down the bloodline. But the nature is not identical in all: it is temporary firmware in the elect, revealed and recognized and removed at glorification, and permanent firmware in the reprobate, never recognized and never removed. The pollution is authored, not inherited, and its outcome runs along the two seeds. See Original sin, Inherited guilt, Two seeds, Firmware, Adam created sinful (not righteous), and Chapters 11 and 12.
 
+<!-- ED2:START -->
+
+**Intellectual triunity.** Joel Parkinson's name, building on Gordon Clark, for the Trinity as "three subjective thoughts and one objective knowledge." All three Persons know every truth, and each is distinguished by the first-person thoughts only He can think. The framework puts it as one Mind and three perspectives on the same body of thought. See Parkinson, Joel, Trinity, and Chapter 6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Intercession.** Christ's ongoing priestly work of pleading His finished sacrifice on behalf of His people. *"Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them"* (Hebrews 7:25). The framework reads it as the permanence of the priestly office after the cross: the work is finished, but the High Priest is not retired. The intercession is not Christ persuading a reluctant Father but the one Mind sustaining the elect in the standing the cross secured -- the *tetelestai* held open forever. See Mediator, Tetelestai, Justification from eternity, Solus Christus, and Chapter 6.
 
 <!-- ED2:START -->
@@ -1435,7 +1447,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Notitia, assensus, fiducia.** Latin, "knowledge, assent, trust," the three parts of faith in the older Reformed theology. Gordon Clark argued that trust adds nothing to assent and that saving faith is assent to the right propositions. The framework differs with Clark here. Assent to the facts is not enough, since *"the devils also believe, and tremble"* (James 2:19). Saving faith is the Spirit telling the conscience that the gospel's promises are *for you* (Chapter 16). See Faith, Clark, Gordon, Assurance, and Chapters 16 and 25. *New in the upcoming Second Edition.*
+**Notitia, assensus, fiducia.** Latin, "knowledge, assent, trust," the three parts of faith in the older Reformed theology. Gordon Clark argued that trust adds nothing to assent and that saving faith is assent to the right propositions. The framework differs with Clark here. The devils believe *"that there is one God"* (James 2:19), and not one of them can believe that the promise is his. Saving faith is the Spirit telling the conscience that the gospel's promises are *for you* (Chapters 16 and 30). See Faith, Clark, Gordon, Assurance, and Chapters 16 and 25. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1497,6 +1509,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Owen, John.** Seventeenth-century English Puritan, the greatest theologian of his generation. In *A Display of Arminianism* (1642) he answered the claim that God has desires that are never fulfilled: "to desire what one is sure will never come to pass is not an act regulated by wisdom or counsel." See Free offer and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Pacifism.** The refusal to use force. The framework rejects it as a universal rule, since a nation may go to war and a man may protect a life. The author counts himself a pacifist with that one exception: he would run first, would not fight over property, and leaves vengeance to God (Romans 12:19). See Appendix A8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1540,6 +1558,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Parakletos.** Greek, "one called alongside," translated *Comforter* in John's Gospel: *"he shall give you another Comforter"* (John 14:16; also 14:26; 15:26; 16:7). The same word is used of Christ: *"we have an advocate with the Father, Jesus Christ the righteous"* (1 John 2:1). Christ calls the Spirit *another* Comforter, so the first is Christ Himself. The English *Paraclete* comes from it. See Pneumatology, Pneuma, Indwelling of the Spirit, and Appendix A4. *New in the upcoming Second Edition.*
 
 **Parker, Daniel.** Frontier Baptist preacher whose pamphlet *Views on the Two Seeds* (1826) gave rise to the Two-Seed-in-the-Spirit Predestinarian Baptists. He taught that the mystery of iniquity is self-existent and never came from God, and that the non-elect were not created in Adam but came by birth as the serpent's seed. The framework holds the reverse on both counts: God created both seeds, and the seeds are spiritual, not bloodlines. See Seed of the serpent / Seed of the woman, Manichaeism, Chapter 12, and Chapter 13. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Parkinson, Joel.** Contributor to *The Trinity Review* who, building on Gordon Clark's definition of a person, described the Trinity as the "intellectual triunity" of God (1992). See Intellectual triunity and Chapter 6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1784,6 +1808,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Richardson, Samuel.** Particular Baptist who signed the First London Confession in 1644 and wrote *Justification by Christ Alone* (1647). *A Discourse of the Torments of Hell* (1658), long credited to him, denies that sin is infinite and argues that all men are in Christ because all men are in God. The framework agrees with the first and rejects the second. See Universalism, Infinite offense, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Robbins, John W.** Founder of the Trinity Foundation and editor of *The Trinity Review*, who kept Gordon Clark's books in print after Clark's death. With Clark he held that saving faith is assent to true propositions. The framework answers that the assent that saves is to the one proposition no devil can believe, that Christ died for *me*. See Clark, Gordon, Notitia, assensus, fiducia, and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

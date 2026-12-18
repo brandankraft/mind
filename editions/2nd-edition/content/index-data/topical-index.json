@@ -10110,6 +10110,11 @@
    {
     "phrase": "they reject Your covenant and their soul abhors Your truth",
     "section": "Appendix F"
+   },
+   {
+    "phrase": "The tide is turning on this, though slowly",
+    "section": "Chapter 7",
+    "edition": 2
    }
   ],
   "sub": "personal promise versus legal contract",
@@ -24319,6 +24324,11 @@
    {
     "phrase": "Grudem, Hoeksema, every name in the Reformed tradition's",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "David Engelsma, of the Protestant Reformed Churches",
+    "section": "Chapter 7",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -50687,6 +50697,11 @@
    {
     "phrase": "The seeking IS the evidence.",
     "section": "Appendix A10"
+   },
+   {
+    "phrase": "But look at which proposition saving faith believes",
+    "section": "Chapter 30",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -55775,6 +55790,11 @@
     "phrase": "Every picture from creation breaks somewhere",
     "section": "Chapter 6",
     "edition": 2
+   },
+   {
+    "phrase": "One Mind, three perspectives on the same truth",
+    "section": "Chapter 6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -56258,6 +56278,11 @@
    {
     "phrase": "But a thought being eternal doesn't make an event repeatable",
     "section": "Chapter 10",
+    "edition": 2
+   },
+   {
+    "phrase": "God has no succession of ideas",
+    "section": "Chapter 2",
     "edition": 2
    }
   ],
@@ -65466,6 +65491,11 @@
     "phrase": "The offer needs the paradox",
     "section": "Chapter 25",
     "edition": 2
+   },
+   {
+    "phrase": "Owen's answer fits them just as well",
+    "section": "Chapter 19",
+    "edition": 2
    }
   ],
   "sub": "its history: the Marrow Men, Fuller, Spurgeon, the Clark controversy",
@@ -65507,6 +65537,16 @@
    {
     "phrase": "I stand with Clark",
     "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "Gordon Clark defined a person by his thoughts",
+    "section": "Chapter 6",
+    "edition": 2
+   },
+   {
+    "phrase": "Gordon Clark held both halves of this",
+    "section": "Chapter 2",
     "edition": 2
    }
   ],
@@ -66562,6 +66602,100 @@
   "sub": "Titus 2:13 and 2 Peter 1:1",
   "see_also": [
    "Deity of Christ"
+  ]
+ },
+ {
+  "term": "Parkinson, Joel",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "In 1992 Joel Parkinson carried Clark's idea one step further",
+    "section": "Chapter 6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clark, Gordon",
+   "Trinity",
+   "Intellectual triunity"
+  ]
+ },
+ {
+  "term": "Intellectual triunity",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He called it the intellectual triunity of God",
+    "section": "Chapter 6",
+    "edition": 2
+   }
+  ],
+  "sub": "one Mind, three first-person perspectives",
+  "see_also": [
+   "Trinity",
+   "Parkinson, Joel"
+  ]
+ },
+ {
+  "term": "Robbins, John W.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Robbins put it sharply",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "sub": "faith as assent",
+  "see_also": [
+   "Clark, Gordon",
+   "Saving faith"
+  ]
+ },
+ {
+  "term": "Owen, John",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Owen heard the idea underneath the offer from the Arminians",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "sub": "desires in God that never are fulfilled",
+  "see_also": [
+   "Free offer of the gospel"
+  ]
+ },
+ {
+  "term": "Engelsma, David J.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "David Engelsma, of the Protestant Reformed Churches",
+    "section": "Chapter 7",
+    "edition": 2
+   }
+  ],
+  "sub": "the covenant as unconditional bond",
+  "see_also": [
+   "Covenant",
+   "Hoeksema, Herman"
+  ]
+ },
+ {
+  "term": "Time",
+  "edition": 2,
+  "sub": "a creature of created minds (Clark, Augustine)",
+  "locations": [
+   {
+    "phrase": "Then he said the half most people miss",
+    "section": "Chapter 2",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Timelessness of God"
   ]
  }
 ]

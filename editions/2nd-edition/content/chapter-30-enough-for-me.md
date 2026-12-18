@@ -345,6 +345,16 @@ This is the answer sovereign grace requires me to give. The Person saves. The Sp
 
 Christ saves through the cracks. He always has. He always will. Sovereign grace requires it. And the saint who trusts that truth has nothing left to fear about a brother who is using the wrong words.
 
+<!-- ED2:START "Saving faith is assent" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Gordon Clark and John Robbins said trust in a person means nothing unless it means believing propositions about Him. Saving faith is assent."**
+
+John Robbins put it sharply: "'trust in a person' is a meaningless phrase unless it means assenting to certain propositions about a person."[^c30-robbins] I'll grant more of that than he might expect. Nobody trusts a Christ he has never heard of, and Romans 10:14 settles it: the Person has to be named. But look at which proposition saving faith believes. Doctrine believes that Christ died for sinners, and anyone can hold that sentence. Saving faith believes that He died for *me*. Paul said it in the first person, *"who loved me, and gave himself for me"* (Galatians 2:20), and only a man the Spirit has taught can say it that way. The devils *"believe, and tremble"* (James 2:19), but what James says they believe is *"that there is one God."* Not one of them can believe the promise is his. So if you want to call saving faith assent, I won't fight over the word. The assent that saves is the one no devil can give, and the Spirit gives it to men who couldn't define *propitiation*. That is what I mean by trust.
+
+<!-- ED2:END -->
+
 **"If Arminians can be saved, there's no reason to preach sovereign grace at all."**
 
 Because it is *true*. And the truth glorifies God. And knowing the truth produces deeper joy, stronger assurance, and greater worship. The doctrines of grace are not a ticket to heaven. They are the richest possible *experience* of the heaven to which you are already going. You preach them because they are true and because they magnify the glory of God, not because they are the entry requirement. A man who has never tasted Burgundy can still enjoy wine. But the man who has tasted it knows how wine was *meant* to taste. Sovereign grace is the Burgundy of theology. Preach it because it is glorious, not because it is the gate.
@@ -452,3 +462,5 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c30-censure]: Mark Hopkins, "The Down-Grade Controversy," *Christian History* 29 (1991), https://christianhistoryinstitute.org/magazine/article/down-grade-controversy, on the Council's "vote of censure" of January 13, 1888; Spurgeon's reply, "The Baptist Union Censure," *The Sword and the Trowel,* February 1888, in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
 
 [^c30-james]: Mark Hopkins, "The Down-Grade Controversy," *Christian History* 29 (1991), https://christianhistoryinstitute.org/magazine/article/down-grade-controversy; Susannah Spurgeon on "the noble seven who voted against it," in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
+
+[^c30-robbins]: John W. Robbins, "What Is Faith?" *The Trinity Review* (January/February 1983), https://www.trinityfoundation.org/journal.php?id=53. *New in the upcoming Second Edition.*

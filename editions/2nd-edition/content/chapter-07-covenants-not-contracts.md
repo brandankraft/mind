@@ -66,6 +66,14 @@ And in operational idealism, this is the only kind of covenant that makes sense,
 
 So the covenant is always unilateral. Always. God promises, fulfills, sustains, and completes it. The people of God are held by the covenant. They don't hold it; they rest in it. They don't earn it or maintain it; they simply experience it.
 
+<!-- ED2:START Engelsma paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+The tide is turning on this, though slowly. David Engelsma, of the Protestant Reformed Churches, noticed in 2001 that Reformed theologians had begun describing the covenant "in terms of fellowship, a bond, and a relationship of love," and that "little is heard of the covenant as contract, or agreement, or arrangement of promise and demand, which used to be the prevailing position." He was reviewing a book that argued Calvin taught a conditional covenant made with everyone, and he showed that "time and again" its author quoted Calvin "as teaching an unconditional, unbreakable covenant with Christ and the elect only." The author had to grant it himself: "The covenant from God's vantage point is absolutely unconditional." He added that it is conditional "from man's vantage point."[^c7-engelsma] In operational idealism there is only one independent mind, so God's vantage point is the one that decides it.
+
+<!-- ED2:END -->
+
 And this is where the warmth of the system lives, because a God who makes personal promises, not legal contracts, is a God who relates to His people as persons, not as cases in a courtroom. You're not a defendant hoping for a favorable verdict. You're a child who was claimed before you were born. And the claiming was a promise, and the promise was love, and the love was from eternity.
 
 ## Objections and Answers
@@ -102,3 +110,5 @@ The following passages speak to the themes of this chapter and are commended to 
 
 
 [^c7-diatheke]: The Greek is *diatheke* -- a disposition one party lays down and the other receives, the same word used for a last will and testament. The word for a negotiated, mutual contract was *syntheke*. Scripture, and the Septuagint before it, reached past *syntheke* for *diatheke* on purpose: a covenant is not a deal struck between equals; it is laid down by the greater and received by the lesser. See BDAG, *diatheke*; the Septuagint renders Hebrew *berith* with *diatheke*, not *syntheke*.
+
+[^c7-engelsma]: David J. Engelsma, review of Peter A. Lillback, *The Binding of God: Calvin's Role in the Development of Covenant Theology* (Grand Rapids: Baker, 2001), *Protestant Reformed Theological Journal* (November 2001), reprinted in *The Trinity Review*, https://www.trinityfoundation.org/journal.php?id=116. Lillback's concession is on page 169 of his book. *New in the upcoming Second Edition.*

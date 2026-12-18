@@ -1228,7 +1228,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 2:11 - App. A5 (Ed. 2)
 - Galatians 2:11-14 - App. A6, App. A8 (Ed. 2)
 - Galatians 2:16 - Ch. 9, App. A3 (Ed. 2)
-- Galatians 2:20 - App. A3 (Ed. 2), App. J (Ed. 2)
+- Galatians 2:20 - Ch. 30 (Ed. 2), App. A3 (Ed. 2), App. J (Ed. 2)
 - Galatians 3:3 - App. A3 (Ed. 2)
 - Galatians 3:8 - App. A8 (Ed. 2)
 - Galatians 3:10 - Ch. 8, Ch. 12
@@ -1499,7 +1499,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 1:17 - Ch. 6 (Ed. 2)
 - James 1:18 - App. E
 - James 2:17 - Ch. 21, Ch. 26
-- James 2:19 - Ch. 16
+- James 2:19 - Ch. 16, Ch. 30 (Ed. 2)
 - James 2:25 - App. A8 (Ed. 2)
 - James 3:9 - Ch. 12, Ch. 26
 - James 4:15 - App. A4 (Ed. 2)
