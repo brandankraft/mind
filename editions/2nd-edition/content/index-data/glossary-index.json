@@ -961,6 +961,17 @@
   ]
  },
  {
+  "term": "Coptic Orthodox Church",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Coptic Church does not teach the heresy Chalcedon condemned",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Cosmology",
   "locations": [
    {
@@ -1282,6 +1293,17 @@
   ]
  },
  {
+  "term": "Divine Liturgy",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "They call it the Divine Liturgy",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Divine names",
   "locations": [
    {
@@ -1410,6 +1432,17 @@
    {
     "phrase": "dynamic equivalence, honor something real about the text. Neither alone is sufficient",
     "section": "Appendix A1"
+   }
+  ]
+ },
+ {
+  "term": "Eastern Orthodox Church",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The reader familiar with Eastern Orthodoxy will recognize something",
+    "section": "Chapter 28",
+    "edition": 2
    }
   ]
  },
@@ -2289,6 +2322,17 @@
   ]
  },
  {
+  "term": "Icon",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "every icon in the Orthodox tradition",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Idealism",
   "locations": [
    {
@@ -2303,6 +2347,17 @@
    {
     "phrase": "Image of God Here is where it gets sharper still. And I",
     "section": "Chapter 12"
+   }
+  ]
+ },
+ {
+  "term": "Immaculate Conception",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "But Irving and Rome made the same mistake",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ]
  },
@@ -2343,6 +2398,17 @@
    {
     "phrase": "incarnation was not the first time the Author stepped into the rendering",
     "section": "Chapter 6"
+   }
+  ]
+ },
+ {
+  "term": "Indulgence",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "indulgences, Marian devotion, the papacy as such",
+    "section": "Appendix N",
+    "edition": 2
    }
   ]
  },
@@ -2432,6 +2498,17 @@
    {
     "phrase": null,
     "section": "Chapter 6"
+   }
+  ]
+ },
+ {
+  "term": "Intercession of the saints",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Catholic and Orthodox practice of praying to saints",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ]
  },
@@ -2560,6 +2637,17 @@
    {
     "phrase": "kuriakon, meaning \"the Lord's house.\" But that's not the word in the",
     "section": "Chapter 23"
+   }
+  ]
+ },
+ {
+  "term": "Last rites",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Rome made a sacrament out of this oil",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ]
  },
@@ -2707,6 +2795,17 @@
   ]
  },
  {
+  "term": "Magisterium",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "function exactly like the magisterium they rejected",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Manichaeism",
   "locations": [
    {
@@ -2739,6 +2838,17 @@
    {
     "phrase": "Strength is for covering people",
     "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Mass",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Mass is what Rome says the priest does with it",
+    "section": "Chapter 10",
     "edition": 2
    }
   ]
@@ -2931,6 +3041,17 @@
    {
     "phrase": "moral law included. The Ten Commandments included. Every requirement, every standard, every",
     "section": "Chapter 20"
+   }
+  ]
+ },
+ {
+  "term": "Mortal sin",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Catholic tradition has called it mortal sin",
+    "section": "Appendix A7",
+    "edition": 2
    }
   ]
  },
@@ -3831,6 +3952,17 @@
   ]
  },
  {
+  "term": "Purgatory",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "not after a purgative stay",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Quantum mechanics",
   "locations": [
    {
@@ -3903,6 +4035,28 @@
    {
     "phrase": null,
     "section": "Appendix I"
+   }
+  ]
+ },
+ {
+  "term": "Real presence",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I do not hold real presence in the Roman or Lutheran sense",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Relics",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Christ is the only altar the believer needs",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -4893,6 +5047,22 @@
    {
     "phrase": "Transubstantiation (Rome) says the bread literally becomes Christ. That's making the ceremony",
     "section": "Chapter 10"
+   },
+   {
+    "phrase": "Transubstantiation is what Rome says happens to the bread",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Trent, Council of",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "At the Council of Trent in 1562 Rome taught",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ]
  },

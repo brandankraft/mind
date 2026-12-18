@@ -1432,12 +1432,16 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 8:5 - App. A5 (Ed. 2)
 - Hebrews 8:10 - Ch. 20
 - Hebrews 9:12 - Ch. 2, Ch. 6, Ch. 15, Ch. 25
+- Hebrews 9:22 - Ch. 10 (Ed. 2)
+- Hebrews 9:25-26 - Ch. 10 (Ed. 2)
+- Hebrews 9:26 - Ch. 10 (Ed. 2)
 - Hebrews 9:28 - Ch. 25, Ch. 27
 - Hebrews 10:1 - Ch. 9
 - Hebrews 10:5-10 - App. N (Ed. 2)
+- Hebrews 10:11-12 - Ch. 10 (Ed. 2)
 - Hebrews 10:12 - App. A3 (Ed. 2)
 - Hebrews 10:14 - Ch. 14, Ch. 15 (Ed. 2), Ch. 18
-- Hebrews 10:18 - App. A6 (Ed. 2)
+- Hebrews 10:18 - Ch. 10 (Ed. 2), App. A6 (Ed. 2)
 - Hebrews 10:26-29 - App. A3
 - Hebrews 10:29 - Ch. 12, App. A6
 - Hebrews 10:34 - App. A8 (Ed. 2)
@@ -1455,6 +1459,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 13:4 - App. A6, App. N
 - Hebrews 13:8 - Ch. 2, Ch. 18
 - Hebrews 13:10 - App. A5
+- Hebrews 13:15 - Ch. 10 (Ed. 2)
 - Hebrews 13:17 - Ch. 23, App. A5 (Ed. 2)
 
 **James**
@@ -1482,7 +1487,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 1:19 - App. A1 (Ed. 2)
 - 1 Peter 1:20 - Ch. 15, App. N (Ed. 2)
 - 1 Peter 2:4-6 - App. A5 (Ed. 2)
-- 1 Peter 2:5 - App. N (Ed. 2)
+- 1 Peter 2:5 - Ch. 10 (Ed. 2), App. N (Ed. 2)
 - 1 Peter 2:9 - App. A7 (Ed. 2), App. N
 - 1 Peter 2:24 - Ch. 15, App. A1, App. N (Ed. 2)
 - 1 Peter 3:3-4 - Ch. 21

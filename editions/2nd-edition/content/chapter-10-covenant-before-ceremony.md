@@ -81,6 +81,30 @@ Christ pointed the table FORWARD. Not backward to the cross only, but forward to
 
 Celebrate. Break bread with gladness. Pour real wine. Remember that He is risen and that the table goes on forever. The substance preceded the ceremony, and the ceremony should honor the substance by reflecting its joy.
 
+<!-- ED2:START "The Mass and the Divine Liturgy" section, added in the Second Edition, December 2026 -->
+
+## The Mass and the Divine Liturgy
+
+*This section is new in the upcoming Second Edition.*
+
+Transubstantiation is what Rome says happens to the bread. The Mass is what Rome says the priest does with it, and that is the larger error. At the Council of Trent in 1562 Rome taught that the Mass is a sacrifice, and that it is *"truly propitiatory,"* offered to God for the sins of the living and for the dead who are not yet purified. Trent also explained how the Mass could be the cross without competing with it: *"For the victim is one and the same, the same now offering by the ministry of priests, who then offered Himself on the cross."* On the cross the offering was bloody, and on the altar it is unbloody, but Trent says it is the same offering. And Trent pronounced its anathema on anyone who calls the Mass a *"bare commemoration"* of the cross.[^c10-trent] The modern Catechism says the same thing in its own words: *"The sacrifice of Christ and the sacrifice of the Eucharist are one single sacrifice."* The Eucharist is a sacrifice, it says, *"because it re-presents (makes present) the sacrifice of the cross,"* and *"The Eucharistic sacrifice is also offered for the faithful departed."*[^c10-ccc]
+
+The Orthodox don't call it the Mass. They call it the Divine Liturgy, and they stand closer to Rome on this point than most Protestants realize. The Synod of Jerusalem in 1672 said that at the consecration *"the bread is transmuted, transubstantiated, converted and transformed into the true Body Itself of the Lord,"* and it called the offering an *"unbloody Sacrifice."*[^c10-dositheus] Many Orthodox today prefer the older, plainer word *change*, and they leave the manner of it a mystery. But the shape is the same in both churches. A priest stands at an altar, the bread becomes Christ, and the one sacrifice is offered to God.
+
+I want to be fair to them. Neither church teaches that Christ dies again. Trent laid its anathema on anyone who says the Mass takes anything away from the cross, and I believe they mean it. My quarrel isn't with what they intend. It's with Hebrews.
+
+*"Nor yet that he should offer himself often, as the high priest entereth into the holy place every year with blood of others; For then must he often have suffered since the foundation of the world: but now once in the end of the world hath he appeared to put away sin by the sacrifice of himself."* (Hebrews 9:25-26)
+
+The writer ties the offering to the suffering. If Christ were offered often, he says, He would have had to suffer often. He has no category for an offering of Christ that costs Christ nothing, and he has already told us why: *"without shedding of blood is no remission"* (Hebrews 9:22). An unbloody sacrifice, by the rule of the very book that explains sacrifice, takes away no sin. If the Mass is propitiatory, then it needs blood. Rome will answer that the blood was shed once on Calvary and that the altar applies it. But a rite that only applies a sacrifice isn't itself propitiatory, and Trent said the Mass is.
+
+And Hebrews retires the whole picture that the Mass brings back. *"And every priest standeth daily ministering and offering oftentimes the same sacrifices, which can never take away sins: But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God"* (Hebrews 10:11-12). The old priest stood at the altar every day. The new Priest sat down, because there was nothing left to offer: *"Now where remission of these is, there is no more offering for sin"* (Hebrews 10:18). The Mass sets a man back up at an altar, every day, offering.
+
+Hebrews does leave the church a sacrifice. *"By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name"* (Hebrews 13:15). Every believer is a priest who offers it (1 Peter 2:5). That is the one sacrifice the table carries, and it's in the old name for the meal: *eucharistia*, thanksgiving. Trent anathematized anyone who said the Mass was only a sacrifice of praise and thanksgiving. That is exactly the sacrifice the New Testament gives us, and the only one.
+
+In the language of this chapter, the Mass is the ceremony taken for the substance again. Transubstantiation does that to the bread, and the sacrifice of the Mass does it to the offering. The table faces the people. *"Ye do shew the Lord's death till he come"* (1 Corinthians 11:26), and you show a thing to people. The altar faces God and offers Christ to Him. As for the offering for the dead, nobody in Christ needs one. The elect were justified from eternity (Chapter 15), and there is no unfinished purging waiting on the other side of death for a priest to help along.
+
+<!-- ED2:END -->
+
 ## Justification
 
 The covenant preceded the ceremony here too. God justified His people from eternity, as we established in Chapter 2. The cross was the rendering. The conversion was the experience. The final judgment will be the public declaration. In every case, the invisible reality came first.
@@ -145,6 +169,18 @@ Read what he was correcting. At Corinth some people ate everything before the ot
 
 <!-- ED2:END -->
 
+<!-- ED2:START "The Mass makes the cross present outside of time" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Rome doesn't say the Mass repeats the cross. It says the one sacrifice is made present outside of time, and that is your own collapsed thought."**
+
+It's a fair question, and it comes closer to this book than most objections do. The Catechism says that *"the sacrifice Christ offered once for all on the cross remains ever present."*[^c10-ccc-present] I agree that God holds the cross in one thought with everything else He has made (Chapter 2). But a thought being eternal doesn't make an event repeatable. The rendering of that thought in blood happened once: *"now once in the end of the world hath he appeared to put away sin by the sacrifice of himself"* (Hebrews 9:26). The collapsed thought says the Author holds every frame at once. It never says that a man inside one frame can reach into another, lift it out, and offer it.
+
+And look at who is doing the offering. In this framework the Author renders, and the characters live inside what He renders. In the Mass a man at an altar offers Christ to God. Nobody in the New Testament offers the Supper to God. They eat it, they give thanks, and they show the Lord's death to one another until He comes.
+
+<!-- ED2:END -->
+
 ## For Further Study
 
 The following passages speak to the themes of this chapter and are commended to the reader for independent study.
@@ -160,4 +196,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **The canon existing before the councils acknowledged it:** Luke 1:1-4; 2 Pet. 1:16-21; 2 Pet. 3:15-16; 1 Thess. 2:13; Col. 4:16; 1 Tim. 5:18; Rev. 22:18-19.
 
 **Regeneration preceding baptism -- the Spirit before the water:** Ezek. 36:25-27; John 3:3-8; Acts 10:44-48; Acts 11:15-17; Acts 15:8-9; Acts 16:14-15; Tit. 3:5-6; 1 Pet. 1:23; 1 John 5:1.
+
+[^c10-trent]: Council of Trent, Session 22 (September 17, 1562), *Doctrine on the Sacrifice of the Mass*, chapter 2 and canons 3-4, in *The Canons and Decrees of the Sacred and Oecumenical Council of Trent*, ed. and trans. J. Waterworth (London: Dolman, 1848), 152-70. *New in the upcoming Second Edition.*
+
+[^c10-ccc]: *Catechism of the Catholic Church*, 1367, 1366 and 1371. *New in the upcoming Second Edition.*
+
+[^c10-dositheus]: Synod of Jerusalem (1672), Decrees 17 and 15, in *The Acts and Decrees of the Synod of Jerusalem*, trans. J. N. W. B. Robertson (1899), as adapted by Dennis Bratcher. *New in the upcoming Second Edition.*
+
+[^c10-ccc-present]: *Catechism of the Catholic Church*, 1364. *New in the upcoming Second Edition.*
 

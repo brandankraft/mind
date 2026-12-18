@@ -196,9 +196,11 @@ Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveri
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. https://www.ccel.org/ccel/calvin/institutes.iii.xv.html and https://www.ccel.org/ccel/calvin/institutes.iii.xvi.html. I.14.16, that the devil's malice is "not from creation, but from depravation," and I.15.8, that Adam "might have stood if he chose." Quoted in Chapter 11, Free Will Before the Fall. *New in the upcoming Second Edition.*
 
-*Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. Paragraphs 77 and 860, on bishops as the apostles' successors and on what cannot be transmitted, are quoted in On Apostolic Succession. Paragraph 1516, on who may anoint the sick, is quoted in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
+*Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. Paragraphs 77 and 860, on bishops as the apostles' successors and on what cannot be transmitted, are quoted in On Apostolic Succession. Paragraph 1516, on who may anoint the sick, is quoted in Appendix A4, On Praying for the Sick. Paragraphs 1364, 1366, 1367 and 1371, on the Eucharist as a sacrifice, are quoted and answered in Chapter 10, The Mass and the Divine Liturgy. *New in the upcoming Second Edition.*
 
 Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. *New in the upcoming Second Edition.*
+
+Council of Trent. *Doctrine on the Sacrifice of the Mass.* Session 22, September 17, 1562. In *The Canons and Decrees of the Sacred and Oecumenical Council of Trent*, edited and translated by J. Waterworth (London: Dolman, 1848), 152-70. https://history.hanover.edu/texts/trent/ct22.html. Chapter 2 and canons 3-4 are quoted and answered in Chapter 10, The Mass and the Divine Liturgy. *New in the upcoming Second Edition.*
 
 First Vatican Council. *Pastor Aeternus.* July 18, 1870. https://www.papalencyclicals.net/councils/ecum20.htm. Chapter 2, on Peter living and judging in the bishops of Rome, is quoted and answered in Appendix A5, On the Keys and the Rock. *New in the upcoming Second Edition.*
 
@@ -331,6 +333,8 @@ Spurgeon, Charles H. "Public Meeting of Our London Baptist Brethren." April 2, 1
 Spurgeon, Charles H. "The Warrant of Faith." September 20, 1863. *Metropolitan Tabernacle Pulpit,* no. 531. https://www.spurgeongems.org/sermon/chs531.pdf. Makes the command of God the sinner's warrant to believe. Quoted in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
 
 Spurgeon, Charles H. *The Down Grade Controversy.* AGES Digital Library, 1998. https://www.spurgeongems.org/CHS_DowngradeControversy.pdf. Collects his *Sword and the Trowel* articles of 1887-1891, his letters, and Susannah Spurgeon's account from his *Autobiography.* Quoted in Chapter 30, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
+
+Synod of Jerusalem (1672). *The Acts and Decrees of the Synod of Jerusalem.* Translated by J. N. W. B. Robertson, 1899; adapted by Dennis Bratcher. https://www.crivoice.org/creeddositheus.html. Decrees 15 and 17, on the change of the bread and the unbloody sacrifice, are quoted in Chapter 10, The Mass and the Divine Liturgy. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

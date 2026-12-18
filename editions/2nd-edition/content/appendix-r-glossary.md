@@ -173,6 +173,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Aseity.** God's self-existence: He depends on nothing because everything depends on Him. The tetragrammaton *YHWH* renders the attribute into the name -- *"I AM THAT I AM"* (Exodus 3:14), pure being without dependence, beginning, or limit. In the framework aseity is the line that divides operational idealism from every form of panentheism: the Author does not need the rendering to be the Author. He was who He is before the first frame was thought, and would be who He is if it had never been thought at all. The rendering is freely given, not necessarily extruded. See Panentheism, Jehovah / YHWH, Immutability, Author, the, and Appendices A1 and J.
 
+<!-- ED2:START -->
+
+**Assumption of Mary.** The Roman Catholic dogma that at the end of her earthly life Mary was taken up body and soul into heaven. Pius XII defined it in 1950, and the Orthodox, the Copts and the other Oriental Orthodox keep the same feast as the Dormition, the falling asleep of Mary. The framework rejects it. Scripture says nothing about how Mary's life ended, and her hope is the hope of every saint: *"the dead in Christ shall rise first"* (1 Thessalonians 4:16), at His coming and not before. See Sacred Tradition, Immaculate Conception, Perpetual virginity of Mary, and Appendix M. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Assurance.** In the framework, assurance is not a separate experience from faith. Faith IS assurance (Hebrews 11:1). Doubt is a different thing at a different layer, produced by the old firmware sending competing signals. See Chapter 21.
 
 **Athanasius.** Fourth-century champion of the Son's full deity against Arius. The framework's posture toward his era is consistent: it upholds the defense of the Son's deity without reservation while declining the eternal-generation language the Nicene settlement used to mount it, treating that structure as a Plotinian template rather than a Scriptural necessity. Honored for the fight; released from the borrowed scaffolding. See Arius / Arianism, Nicaea, Council of / Nicene Creed, Eternal generation, Cappadocian fathers, and Appendix A1.
@@ -243,6 +249,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Canonization.** Rome's formal declaration that a dead believer is in heaven and may be honored publicly as a saint. It ordinarily requires an investigation and verified miracles, and beatification comes first. The Orthodox and Oriental churches recognize saints by their own, less formal, processes. The framework rejects the whole practice. Every believer is already a saint by God's authorship, for Paul wrote to *"them that are sanctified in Christ Jesus, called to be saints"* (1 Corinthians 1:2), and no church can certify who is in heaven, because *"The Lord knoweth them that are his"* (2 Timothy 2:19). See Communion of saints, Veneration, Intercession of the saints, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Capital punishment.** The putting to death of a criminal by the state. The framework lays out the case on both sides and leaves the matter to conscience. The author is against it, without denying that the state bears the sword (Romans 13:4). See Appendix A8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -276,6 +288,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Chaver.** Hebrew term in Malachi 2:14 naming the wife as *covenant companion*. The word denotes one bound together in the deepest covenantal sense, stronger than *soul mate*. See Covenant companion, Chapter 29, and Appendix A6.
 
 **Cheung, Vincent.** Contemporary Clarkian rationalist and occasionalist, the one prior published writer to affirm outright that God is the author of sin and to dismiss the author/cause distinction as wordplay (*The Author of Sin*, 2014). He reasons from occasionalism within Clark's scripturalism while retaining the traditional fall narratives for Satan and Adam. The framework honors the candor, arrives by ontology instead, and follows the proposition all the way down. See Occasionalism, Clark, Gordon, and Appendix I.
+
+<!-- ED2:START -->
+
+**Chrismation.** The Orthodox anointing with consecrated oil, called chrism, given right after baptism, even to infants, for the gift of the Holy Spirit. The Copts and the other Oriental Orthodox anoint with the holy *myron* in the same way, and in the West the matching rite is confirmation. The framework rejects it as a means of the Spirit. The Spirit has root access to every soul, and He regenerates whom He will, before and apart from any water or oil. See Baptismal regeneration, Infant baptism, Root access, Seven sacraments, and Chapter 22. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -346,6 +364,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Consubstantiation.** The Lutheran teaching, captured in the phrase *"in, with, and under,"* that the body and blood of Christ are bodily present together with the bread and wine of the Supper. The framework states it fairly and denies it: the sign is the Spirit, never the substance in the elements. To locate Christ's body in, with, and under the bread is to make the visible carry the invisible -- the very move the whole framework exists to refuse. It also requires Christ's human nature to be everywhere at once, which the framework denies. The Supper renders the reality; it does not contain it. See Transubstantiation, Ubiquity of Christ's human nature, Memorialism, Sacrament, and Chapter 22.
 
 **Continuous sanctification.** Distinguished from progressive sanctification. The believer grows in knowledge and experience of the holiness they already have in Christ. The status does not change; the understanding deepens. See Chapter 18.
+
+<!-- ED2:START -->
+
+**Coptic Orthodox Church.** The ancient church of Egypt, which traces itself to the evangelist Mark and is led by the Pope of Alexandria. It is one of the Oriental Orthodox churches, which parted from the rest after the Council of Chalcedon in 451. The framework honors its fathers Athanasius and Cyril, who defended the deity of Christ, and it holds that the Copts and the Chalcedonian churches confess the same Christ in different words. It parts with the Coptic church where it parts with Rome and Constantinople: on the sacraments, the intercession of the saints, icons, relics and Holy Tradition. See Oriental Orthodox, Cyril of Alexandria, Eastern Orthodox Church, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -435,6 +459,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Divine impassibility.** The classical doctrine that God does not suffer. The framework holds that nothing outside of God can reach in and change Him, and it denies that He is without feeling: He loves, He grieves, He is angry, and He rejoices, and none of it ever took Him by surprise (Appendix A1, "On the Verses Where God Repents"). The framework holds the doctrine without surrendering the equally biblical claim that God purchased the church with His own blood (Acts 20:28). Both stand. The divine nature did not suffer at the level of the divine essence, but the Person who suffered IS God, and what is true of either nature can be predicated of the Person. The Son upheld all things by the word of His power (Hebrews 1:3) from within the body that was dying. The Trinity never broke; the rendering never paused; the forsakenness in the human layer was real, not theatrical. See Communicatio idiomatum, Hypostatic union, Kenosis, and Chapter 6 and Appendix A1.
 
+<!-- ED2:START -->
+
+**Divine Liturgy.** The Eastern Orthodox name for the service that the West calls the Mass, usually the liturgy of John Chrysostom, with Basil's used on certain days. The Oriental churches have their own: the Copts chiefly use the liturgy of Basil, and the Armenians, Syrians and Ethiopians have theirs. All of them hold that the bread and wine are changed into Christ's body and blood and offered as an unbloody sacrifice. The framework rejects both the change and the offering for the same reasons it rejects the Mass. The bread renders Christ without becoming Him, and *"there is no more offering for sin"* (Hebrews 10:18). See Mass, Real presence, Eastern Orthodox Church, Coptic Orthodox Church, and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Divine names.** The names by which God revealed Himself to His covenant people. Not labels but renderings of the substance disclosed in language a covenant people could carry. Includes El, Elohim, El Shaddai, El Elyon, El Roi, Adonai, Jehovah/YHWH, and the compound Jehovah names (Jireh, Rapha, Nissi, Shalom, Ra-ah, Tsidkenu, Shammah). See Appendix A1.
 
 **Divine simplicity.** The classical doctrine that God is without parts or composition. The framework does not argue the doctrine in its traditional Thomist form and declines the Aristotelian scaffolding of act and potency on which it usually rides. It affirms the unity that simplicity protects in its own idiom: every attribute is a derivation of one sentence, not a property bolted on from the side. One thought; one God; no committee of competing perfections. See Divine attributes, Immutability, Aseity, and Appendix A1.
@@ -470,6 +500,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Dynamic equivalence.** The translation philosophy that renders the meaning of the original text in natural target-language idiom rather than matching the original word-for-word. Prioritizes comprehension. Examples include the NIV and the NLT. The framework holds this philosophy as differently faithful, not less faithful, than formal equivalence, and commends reading both together. See Appendix A1.
+
+<!-- ED2:START -->
+
+**Eastern Orthodox Church.** The communion of self-governing churches, among them Constantinople, Antioch, Russia, Greece and Romania, that honors the Ecumenical Patriarch of Constantinople as first among equals. It parted from Rome in the schism usually dated 1054. It is a different body from the Oriental Orthodox, the Coptic, Armenian, Syriac and Ethiopian churches, which parted from both after Chalcedon in 451. The framework agrees with the Orthodox that heaven and hell are one reality experienced two ways (Chapter 28), and it rejects the ground they give for it, a human disposition, because the difference was authored. It rejects their sacramental system, their icons and their Holy Tradition, and it holds that the filioque dispute that divided them from Rome was a category error on both sides (Appendix A1). See Oriental Orthodox, Coptic Orthodox Church, Filioque, Theosis (deification), Divine Liturgy, and Icon. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Ebionitism.** The early Jewish-Christian sect that denied the deity and virgin birth of Christ, treating Him as a righteous man only. Rejected. The framework holds the eternal deity of the Son and the virgin birth as the Author entering the story by bypassing the normal mechanism, declaring this character a different origin. See Adoptionism, Incarnation, Virgin birth, Arius / Arianism, and Chapter 6 and Appendix A1.
 
@@ -543,6 +579,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Essence and energies.** The distinction Gregory Palamas drew in the fourteenth century, now standard in Eastern Orthodox teaching. God's essence can never be known or shared, but His uncreated energies, His grace and His light, are truly shared with the saints, and the distinction keeps theosis from teaching that a man becomes God. The framework rejects the scheme as a Platonic ladder of participation between a remote God and His creatures. Every creature is already a thought in God's mind, *"For in him we live, and move, and have our being"* (Acts 17:28), and the saint is joined to Christ without ever becoming God. See Theosis (deification), Hesychasm, Platonic floor, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Eternal conscious torment (ECT).** The traditional doctrine that the wicked suffer conscious punishment forever without end. Also called eternal conscious punishment. The framework partially affirms and partially rejects this. The measured curse of the law ends when the payment is complete. But the eternal shame and exposure of Daniel 12:2 continues forever. The framework's position is neither traditional ECT nor annihilationism but a third option derived from the sentence. See Chapter 28.
 
 **Eternal generation.** The classical Nicene doctrine that the Son is eternally begotten of the Father within the divine essence. Rejected by the framework as a Plotinian hierarchical structure imported into the Godhead. The framework affirms the full deity of the Son and the eternal distinction of the persons but locates the distinction in eternal activities and relations, not in ontological derivation. See Appendix A1.
@@ -564,6 +606,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Eucharist.** From the Greek *eucharistia*, "thanksgiving." At the Supper Jesus *"took bread, and gave thanks"* (Luke 22:19), and the early church named the meal from that thanksgiving. Rome, the Orthodox, Lutherans and Anglicans still use the name. The framework calls it the Lord's Supper and keeps the thanksgiving at its center: a celebration and a family meal, where the bread renders Christ without becoming Him. See Agape feast, Memorialism, Transubstantiation, Anamnesis, and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Eucharistic adoration.** The Roman Catholic worship of the consecrated host outside the Mass, often displayed in a monstrance, on the belief that it is Christ Himself. The Orthodox and Oriental churches generally do not practice it. The framework rejects it as idolatry, because the bread is still bread, and to worship it is to worship the rendering in place of the One it renders. See Host, Real presence, Transubstantiation, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -767,6 +815,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Hail Mary.** Latin *Ave Maria*, the prayer at the heart of the Rosary. Its first half joins the angel's greeting and Elizabeth's blessing: *"Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women"* (Luke 1:28), and *"blessed is the fruit of thy womb"* (Luke 1:42). Its second half, fixed in the sixteenth century, asks Mary to pray for us *"now and at the hour of our death."* The framework rejects the prayer. Its first half is Scripture spoken to Mary, and its second half turns that Scripture into a petition to a dead saint, which God never authorized. See Rosary, Intercession of the saints, Theotokos, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Halloween.** A matter of liberty, like Christmas and Easter. Paul let the Corinthians eat meat that had been offered to idols, *"for the earth is the Lord's"* (1 Corinthians 10:26), and the devil doesn't own a night of the calendar. The same goes for Santa Claus, the tooth fairy, and the Easter bunny. A believer whose conscience objects is free to leave them alone, and nobody may make a law of it either way. See Conscience, Liberty (Christian), Lying, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -792,6 +846,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Hesed.** Hebrew, the covenant love of God, translated *mercy* and *lovingkindness* in the King James. It is the love that keeps faith with a promise, and every verse of Psalm 136 ends with it: *"for his mercy endureth for ever."* God told Hosea, *"I desired mercy, and not sacrifice"* (Hosea 6:6), and Jesus quoted the line twice (Matthew 9:13; 12:7). In the framework a covenant is a promise of love, and *hesed* is that love kept. See Covenant, Personal covenants of love, and Chapter 7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Hesychasm.** From the Greek *hesychia*, "stillness." It is the Eastern Orthodox monastic practice, centered on Mount Athos and defended by Gregory Palamas, of inner quiet and the steady repetition of the Jesus Prayer, aimed at seeing the uncreated light that the disciples saw at the Transfiguration. Its roots go back to the desert monks of Egypt, whom the Copts count among their fathers. The framework rejects it as a method, because it uses a technique of the body to reach an experience of God, the ceremony laboring to produce the substance. Prayer in this book is conversation with a Person. See Jesus Prayer, Essence and energies, Theosis (deification), and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -843,6 +903,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Host.** From the Latin *hostia*, "sacrificial victim." It is the wafer consecrated at the Mass, which Rome teaches is no longer bread but the body of Christ. The framework rejects the doctrine that the name carries. The bread stays bread, and the only Victim was offered once, *"once in the end of the world"* (Hebrews 9:26). See Mass, Transubstantiation, Eucharistic adoration, and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Humiliation of Christ.** The first of Christ's two states: His self-subjection to the constraints of His own rendering -- born, hungering, weeping, dying -- without ceasing for one instant to be God. *"But made himself of no reputation, and took upon him the form of a servant"* (Philippians 2:7). The framework reads the humiliation not as a subtraction of deity but as the Author voluntarily binding Himself to the rendering constraints He authored, the divine nature sustaining the universe from inside the body that was dying. The lowness was real; the deity never dimmed. See States of Christ (humiliation and exaltation), Kenosis, Communicatio idiomatum, Rendering constraints, and Chapter 6.
 
 **Hyper-Calvinism.** A label applied by critics (notably Phil Johnson in 2005 against Pristine Grace) to theological systems that hold divine sovereignty at its sharpest: equal ultimacy, denial of the well-meant offer, denial of duty faith. The author's response when the label was pinned on him was, *"Hyper-Calvinism is the Truth!"* The framework owns the label when it names sharp sovereignty and rejects it when it is weaponized to dismiss the system without engagement. Scripture teaches what the label caricatures. See Chapter 19 and Appendix K.
@@ -857,6 +923,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Icon.** A painted image of Christ, Mary or a saint, venerated in Eastern Orthodox worship and by the Copts, Ethiopians and the other Oriental churches. The Second Council of Nicaea (787) defended icons, and the Orthodox still celebrate their restoration in 843 as the Triumph of Orthodoxy. The framework rejects the veneration. The commandment forbids more than making the image: *"Thou shalt not bow down thyself to them, nor serve them"* (Exodus 20:5). An icon treated as a window to heaven is a rendering standing in for the substance, and Christ will be worshipped in spirit and in truth. See Veneration, Relics, Eastern Orthodox Church, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Idealism.** The philosophical position that mind precedes matter. The invisible is more real than the visible. In the framework, this is not abstract philosophy but "operational idealism," the operating system for daily life. See Chapter 1.
 
 **Image of God.** In the framework, this belongs to the elect only, not to all humanity universally. The image of God is the authored spiritual reality that makes the elect actual reflections of the Author -- a matter of authorship, not architecture; the reprobate possess the same four-layer machine without bearing the image. The reprobate bear the image of the serpent. See Chapter 12.
@@ -864,6 +936,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Imago Dei.** Latin, "the image of God." See *Image of God*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Immaculate Conception.** The Roman Catholic dogma, defined by Pius IX in 1854, that Mary was kept free of original sin from the moment she was conceived. The Orthodox and the Oriental churches do not hold it. It is often confused with the virgin birth, which concerns Christ's conception. The framework rejects it. Mary herself said, *"my spirit hath rejoiced in God my Saviour"* (Luke 1:47), and only a sinner needs a Saviour. Rome answers that He saved her by preserving her, but Scripture never says so. Nor did God need a sinless mother, because He authored a holy nature for His Son in the womb of a woman who was a sinner. See Virgin birth, Original sin, Assumption of Mary, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -901,6 +979,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Indulgence.** In Roman Catholic teaching, a release granted by the church from the temporal punishment that remains for sins already forgiven, drawn from a treasury of the merits of Christ and the saints. The sale of indulgences in Germany provoked Luther's Ninety-five Theses in 1517. The Orthodox and Oriental churches have no such system. The framework rejects it at the root. Christ bore the whole penalty of His people's sin, so no punishment remains for anyone to remit, and no saint ever had merit to spare. See Purgatory, Mortal sin, Venial sin, and Chapter 15. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Indwelling of the Spirit.** The Spirit making Himself known in a believer, as a husband is known by his wife. It is not a move from one place to another, because every man already lives in God (Acts 17:28). The Spirit sustains everybody, and He indwells only His own, by covenant: *"if any man have not the Spirit of Christ, he is none of his"* (Romans 8:9). See Root access, Regeneration, Chapter 16, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -929,6 +1013,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Intercession.** Christ's ongoing priestly work of pleading His finished sacrifice on behalf of His people. *"Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them"* (Hebrews 7:25). The framework reads it as the permanence of the priestly office after the cross: the work is finished, but the High Priest is not retired. The intercession is not Christ persuading a reluctant Father but the one Mind sustaining the elect in the standing the cross secured -- the *tetelestai* held open forever. See Mediator, Tetelestai, Justification from eternity, Solus Christus, and Chapter 6.
 
+<!-- ED2:START -->
+
+**Intercession of the saints.** The practice, shared by Rome, the Eastern Orthodox, the Copts and the other Oriental churches, of asking Mary and the dead saints to pray for us. The framework rejects it. The dead are not available for conversation, and *"there is one God, and one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5). Living believers should pray for one another (James 5:16). See Mediator, Intercession, Hail Mary, Rosary, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Interface Theory of Perception.** Donald Hoffman's thesis that spacetime and physical objects are a species-specific interface, shaped by natural selection for fitness rather than truth -- desktop icons that hide the machinery rather than show reality. The framework reads it as the rendering thesis arriving from secular cognitive science: the interface is the rendering, but an interface implies a Renderer Hoffman will not name. See Hoffman (Donald), Conscious Realism, Rendering, and Appendices H and J.
 
 <!-- ED2:START -->
@@ -956,6 +1046,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Jehovah / YHWH.** The covenant name of God, formed from the tetragrammaton YHWH and traditionally vocalized (by later Christian convention) with the vowels of *Adonai*. Revealed to Moses in Exodus 3:14-15, *"I AM THAT I AM."* In the framework, this name names God as the self-existent Author whose being does not derive from anything outside Himself. Aseity in a single word. See Tetragrammaton, Divine names, and Appendix A1.
+
+<!-- ED2:START -->
+
+**Jesus Prayer.** The Orthodox prayer *"Lord Jesus Christ, Son of God, have mercy on me, a sinner,"* repeated many times, often in time with the breath. Its words come from the publican's cry, *"God be merciful to me a sinner"* (Luke 18:13), and from blind Bartimaeus (Mark 10:47). The framework has no quarrel with the words, which any believer may pray. It rejects the method, which turns them into a technique for reaching an experience of God. See Hesychasm, Essence and energies, and Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Johnson, Phil.** Executive director of Grace to You who in 2005 publicly listed pristinegrace.org as "hyper-Calvinism of the most virulent kind," said it was doing more to degrade the doctrines of grace than nearly any other site, and called the author "naturally drawn to radical ideas" -- all without ever contacting him. The author, then in his late twenties with no seminary or backing, answered point by point in a piece titled "Hyper-Calvinism is the Truth!" Johnson never responded, and the framework reads that silence as vindication. The author still holds every doctrine Johnson attacked, and has added more since. See Hyper-Calvinism, Common grace, MacArthur, John, and the Prologue and Appendix K.
 
@@ -1027,6 +1123,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Last rites.** The rites Rome gives to the dying: confession, the anointing of the sick (formerly called extreme unction), and a last communion called viaticum. The Orthodox and Oriental churches also anoint the sick as one of their mysteries. The framework rejects the anointing as a sacrament. James gave the oil and the prayer to the ordinary elders of every church, the oil was the medicine of the day, and no rite at a deathbed adds anything to a salvation that was finished before the man was born. See Seven sacraments, Penance, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Law of Plato.** The philosophical assumption, originating with Plato's *Republic*, that God must never be proposed as the author of evil. Plato's exact sentence: *"of the evils the causes are to be sought elsewhere, and not in him"* (Republic II.379c, Jowett). Plato then made it the law of his ideal city and forbade the alternative as *"suicidal, ruinous, impious"* (Republic II.380b). The prohibition was a philosophical prescription within the *kallipolis* Plato was constructing, never enacted as actual civic law in any historical state; the prescription nonetheless became the church's working assumption through Origen, Augustine, and the patristic inheritance. This assumption has infected all major systems of Christian theology since the Patristic era. The framework rejects it. See Chapters 1, 5, 7, 10, 13, and 18, and Appendix N Costume 13. The free-will mechanism Plato installs to relocate the cause of evil is at Republic X.617e (the prophet of Lachesis: *"the responsibility is with the chooser, God is justified"*); Augustine's *De Libero Arbitrio* is identified in Appendix N as that sentence in Christian dress.
 
 **Legal register (of marriage).** The register in which Scripture addresses the lawful conditions of marriage among the living. A wife is bound *"so long as he liveth"* (Rom 7:2); if the husband dies she is free to remarry *"only in the Lord"* (1 Cor 7:39). The legal obligation ends at death. Distinct from the ontological register. See Appendix A6 *On Remarriage After the Death of a Spouse.*
@@ -1077,6 +1179,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Made sin.** The framework reading of 2 Corinthians 5:21, drawing on John Gill: Christ was treated by the justice of God as if He had been the totality of elect sin. Not actually a sinner. Not in His person made sinful. But the imputation was so real, so complete, so total, that the body of the Son bore the consequences in real flesh. Stronger than "made a sinner." See Chapter 15 and Appendix A1.
 
+<!-- ED2:START -->
+
+**Magisterium.** The teaching office of the Roman Catholic Church, the pope and the bishops in communion with him, which Rome holds alone gives the authentic interpretation of Scripture and Tradition. The framework rejects it. Scripture authenticates itself to the regenerate reader, and an office that claims the last word over the text has put itself in Moses' seat, the place Christ said the scribes and the Pharisees had taken (Matthew 23:2). See Sacred Tradition, Papacy, Ex cathedra, Sola Scriptura, Self-authentication, and Appendix M. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Manichaeism.** An ancient religion teaching two independent cosmic powers. The framework rejects the charge: there is one Author who creates both seeds. See Chapter 12.
 
 <!-- ED2:START -->
@@ -1104,6 +1212,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Mashiach.** Hebrew, "anointed one," the word behind *Messiah*. Its Greek translation is *Christos*, Christ. *"We have found the Messias, which is, being interpreted, the Christ"* (John 1:41). In Israel, prophets, priests and kings were anointed, and Christ is all three. David would not touch Saul because he was *"the LORD's anointed"* (1 Samuel 24:6). See Christology, Melchizedek, Son of Man, and Chapter 9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Mass.** The Roman Catholic name for the Lord's Supper as Rome celebrates it, from the Latin dismissal *Ite, missa est*. Rome teaches that it is a true sacrifice, *"truly propitiatory,"* the same victim as the cross offered in an unbloody manner, and that it is offered for the living and the dead (Council of Trent, 1562). The framework rejects it from Hebrews: *"there is no more offering for sin"* (Hebrews 10:18). The Mass takes the ceremony for the substance twice, once in the bread and once in the offering. See Divine Liturgy, Host, Transubstantiation, Eucharist, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1162,6 +1276,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Moral argument.** The classical argument that objective morality requires God as its ground. The framework affirms the premise and refuses the packaging. Morality is real and does point to God -- the materialist borrowed it from the Christian framework and forgot where it came from -- but the framework will not run it as a neutral proof that reasons an autonomous man up to God across common ground. There is no neutral ground. The moral law is grounded in the Author's nature, not discovered by a will already in rebellion. See Presuppositionalism, Classical apologetics, Natural law, Ontological argument, and Chapter 25.
 
 **Moral law.** The traditional category, usually the Ten Commandments, held by the Reformed tradition to remain binding on the believer as a rule of life. The framework denies it that standing. The believer is dead to all the law by the body of Christ (Romans 7:4), the Decalogue included; Paul's own example of the law that produced sin is the tenth commandment (Romans 7:7). The content of God's righteousness does not change, but it is no longer an external code over the believer: the Spirit produces the same obedience the law demanded, without the law. The rules are the same; the delivery system is entirely different. Christ is the rule. See Tripartite division of the law, Third use of the law, Antinomianism, Liberty (Christian), and Chapter 20.
+
+<!-- ED2:START -->
+
+**Mortal sin.** In Roman Catholic teaching, a sin of grave matter, committed with full knowledge and deliberate consent, that destroys the life of grace in the soul and brings hell if it is not repented of. The framework rejects the distinction between mortal and venial sin at the root. Every sin makes a man a lawbreaker, the blood of Christ cleanses the elect from all of them (1 John 1:7), and the framework refuses the shame that churches have attached to the label. See Venial sin, Penance, Indulgence, and Appendix A7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Mosaic covenant.** The covenant given at Sinai. In the framework it is the one exception to the rule that every Old Testament covenant renders the covenant of grace. It is not grace but law -- a covenant of works, a temporary curse-overlay added because of transgressions (Galatians 3:19) to shut the elect up to Christ. Two covenants ran at once in the Old Testament: the eternal covenant of grace, in which Abraham and David already stood justified, and this separate works-overlay on top of it. When Christ fulfilled the law, the overlay was removed. See Covenant of works, Covenant of grace, Curse of the law, Tripartite division of the law, and Chapters 8 and 20.
 
@@ -1303,6 +1423,18 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Pantheism.** The belief that God IS the creation. Rejected: the Author is not the book. The thought is not the Thinker. The framework's hardest rival, and in the author's forecast the next major opponent of the faith after materialism collapses, because it shares the mind-first floor and disagrees only at the personhood of the Mind and the survival of the self. See Chapter 1, Appendix J, and the Afterword.
 
+<!-- ED2:START -->
+
+**Papacy.** The office of the bishop of Rome, which Rome holds to be Peter's successor and the visible head of the whole church on earth. The Eastern Orthodox grant Rome an ancient honor but deny its rule, and the Coptic patriarch of Alexandria bears the title Pope in his own right. The framework rejects the papacy. The rock is Christ, the keys are the gospel that every believer carries, and the succession the claim depends on never existed. See Keys of the kingdom, Apostolic succession, Ex cathedra, Magisterium, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Papal infallibility.** See *Ex cathedra*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Paradox.** An apparent contradiction. Some truths look like they contradict each other from inside the frame, because our view is limited. Absolute predestination and real human choice, one Person and two natures, and the immutable God who *"purchased [the church] with his own blood"* (Acts 20:28) all look that way at first, and each one resolves when you think it through (Chapters 5 and 6). The Author sees no contradiction, because there isn't one. The framework rejects paradox theology, which says that God revealed things that really do contradict each other in our minds and asks us to believe both anyway. What God hasn't revealed is a mystery (Deuteronomy 29:29), and that is a different thing. See Compatibilism, Communicatio idiomatum, Determinism, and Chapters 5, 6 and 25. *Revised in the upcoming Second Edition.*
 
 <!-- ED2:START -->
@@ -1338,6 +1470,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Pelagius.** Fourth- and fifth-century British monk who denied original sin and championed the unaided human will, Augustine's great opponent. The framework opposes him root and branch, holding that the natural man cannot rather than merely will not. It honors Augustine's defense of sovereign grace against him, while also distancing its own doctrine -- each person directly authored sinful -- from Pelagius's anthropology. See Pelagianism, Total inability, Augustine, Adam created sinful (not righteous), and Appendix A1.
 
 **Penal substitutionary atonement.** Christ bore the penalty for His people's sins as their substitute. The cross rendered in history what was decreed from eternity. See Chapter 15.
+
+<!-- ED2:START -->
+
+**Penance.** The Roman Catholic sacrament of confession to a priest, absolution, and an assigned satisfaction. The Fourth Lateran Council (1215) required every believer to confess to a priest at least once a year, and the Orthodox and Oriental churches also keep confession as a mystery. The framework rejects it. Scripture tells believers to confess to God and to *"confess your faults one to another"* (James 5:16), it names no priest standing between, and no satisfaction remains to be paid. See Confession of sin, Mortal sin, Seven sacraments, Mediator, and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Perfectionism.** See *Sinless perfection*. The doctrine that a believer may reach a state of sinlessness in this life. Rejected: in the framework the old firmware and the new run side by side until the resurrection, so the war does not end before the upgrade does. See Sinless perfection, Continuous sanctification, Firmware, and Chapters 17 and 18.
 
@@ -1453,6 +1591,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Psyche.** Greek for soul or natural life. The "natural body" (1 Corinthians 15:44) is animated by the psyche, the old firmware. See Chapter 29.
 
+<!-- ED2:START -->
+
+**Purgatory.** The Roman Catholic doctrine that those who die in grace but are not yet fully purified must be cleansed after death before they enter heaven, and that the living help them by prayers and Masses. The Council of Florence (1439) and the Council of Trent defined it. The Eastern Orthodox and the Oriental churches reject it as Rome defines it, though they pray for the dead. The framework rejects it. Christ *"by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14), the elect were justified from eternity, and the thief went to paradise the same day. See Indulgence, Justification from eternity, Mass, Appendix A3, and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Quantum mechanics.** The branch of physics dealing with subatomic particles. In the framework, quantum phenomena behave as idealism predicts: reality is information rendered by a Mind. See Chapter 3 and Appendix H.
 
 **Quarantined.** The framework's term for the final state of demons and Satan. Not destroyed, not annihilated, but isolated, still existing in a contained environment, unable to affect the clean system. See Chapter 12 and Appendix A2.
@@ -1470,6 +1614,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Rationalism.** The claim that reason is the source of knowledge. The framework affirms reason's reliability and denies its autonomy: logic is trustworthy because it is how God thinks, not because the mind grounds itself. The author is "a Clarkian at heart" -- knowledge is propositional -- but extends Clark by naming pre-propositional firmware that bare propositionalism cannot reach. Clark located the thought in logic; the framework locates it in a Person. Clark built a fortress; the framework builds a bridge. See Empiricism, Presuppositionalism, Pre-propositional information, Logos, and Chapter 25 and Appendix I.
 
 **Re-rendering.** The new heaven and new earth. Not a different place but a new rendering. The same information at full resolution without constraints. See Chapters 28 and 29.
+
+<!-- ED2:START -->
+
+**Real presence.** The teaching that Christ's body and blood are truly present in the Supper, in or under the bread and wine. Rome explains it by transubstantiation. The Eastern Orthodox and the Oriental churches call it a change and leave the manner a mystery, and Lutherans say Christ is present "in, with, and under" the bread. The framework rejects real presence in every one of these forms. The bread renders Christ without becoming Him or carrying Him. See Transubstantiation, Consubstantiation, Memorialism, Sacrament, and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Realism (philosophical).** The ontological position that the physical world exists as a real, independent substance outside of God's mind, created by Him and acted upon from outside. In realism, there is a *gap* between God and creation. God is here. Creation is there. The two relate across a distance. This has been the Reformed default since Augustine inherited it, and it is the ontology underneath every traditional systematic theology. The framework of this book rejects realism in favor of operational idealism. In idealism, there is no gap -- creation exists *in* God's mind as a thought He is actively thinking, not outside Him as an independent substance. The rejection of realism is load-bearing for everything else the framework derives: no federal headship (no independent creatures for a legal mechanism to operate between), no permission of evil (no space for permission to occupy), no common grace (no independent creation that God can benevolently sustain for non-elect purposes), and covenants as personal promises rather than legal contracts (a thought cannot negotiate a contract with the Mind that thinks it). Realism is not just a philosophical position. It is the hidden floor underneath most of Western theology, and pulling it out is what this framework does. See Appendix J for the full comparison across materialism, realism, idealism, and operational idealism.
 
@@ -1492,6 +1642,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Regula fidei.** Latin, "the rule of faith," the short summary of apostolic teaching that Irenaeus and Tertullian set against the heretics of their day: one God the Maker, Christ His Son born, crucified and risen, the Spirit, the coming judgment. The framework honors such summaries as faithful witnesses and keeps them under Scripture. When a rule of faith becomes the authority that tells the reader what the Bible may mean, it has become a tradition over the Word (Appendix M). See Sola Scriptura, Canon, Chapter 26, and Appendix M. *New in the upcoming Second Edition.*
 
 **Regulative principle.** The rule, set out in the Westminster Confession (XXI.1), that God may be worshipped only in the ways Scripture prescribes, so that whatever is not commanded in worship is forbidden. Rejected. The prescribed pattern belonged to the tabernacle, a shadow that ended in Christ (Hebrews 8:5), and a rule that forbids what Christ never forbade is itself one of the commandments of men (Colossians 2:20-22). Believers who hold it are free to keep it and not free to bind it on anybody else. See Liberty (Christian), Chapter 20, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Relics.** The bodies, bones and belongings of saints, kept and venerated by Rome, the Eastern Orthodox, and the Copts and the other Oriental churches. The framework rejects the veneration of relics as the visible standing in for the invisible. When Israel burned incense to the brass serpent that Moses made, Hezekiah broke it in pieces and called it *"Nehushtan"* (2 Kings 18:4), a thing of brass, although God Himself had commanded it to be made. See Icon, Veneration, Canonization, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1527,6 +1683,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Rosary.** A string of beads, and the cycle of prayers counted on it, chiefly the Hail Mary, said in decades of ten with an Our Father before each, while the one praying meditates on events in the lives of Christ and Mary. John Paul II added a fourth set of these "mysteries" in 2002. The framework rejects it. Most of the prayers it counts are addressed to Mary, and prayer belongs to God alone. See Hail Mary, Intercession of the saints, Theotokos, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Ruach.** Hebrew, "wind," "breath," "spirit." The same word moves over the waters in Genesis 1:2, *"the Spirit of God moved upon the face of the waters,"* and blows over the dry bones in Ezekiel 37:9. The Greek counterpart is *pneuma*, which has the same range. The framework reads *ruach* and *nephesh* as different functions of one immaterial person (Appendix A4). See Nephesh, Pneuma, Dichotomy, Trichotomy, Pneumatology, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1534,6 +1696,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Sabellianism.** The third-century teaching that Father, Son, and Spirit are not distinct Persons but successive modes of one Person. Rejected. See Modalism, Trinity, and Appendix A1.
 
 **Sacrament.** In the framework, a visible rendering at this resolution of an invisible substance that exists at the eternal resolution. The marriage bed renders the union of Christ and the church (Eph 5:31-32). The Lord's Supper renders the eschatological feast. Pleasure rendered in covenant renders the joy of the marriage supper of the Lamb. The sacrament does not BECOME the substance. The sacrament does not CAUSE the substance. The sacrament POINTS to it. Distinguished from the Roman Catholic doctrine of efficient sacramental causation and from bare memorialism. See Chapter 10 and Appendix N Closing Note.
+
+<!-- ED2:START -->
+
+**Sacred Tradition.** In Roman Catholic teaching, the word of God handed down in the church apart from Scripture, which Rome receives with the same reverence as Scripture itself (Council of Trent, 1546). The Eastern Orthodox, the Copts and the other Oriental churches hold their own Holy Tradition in much the same place. The framework rejects it, because it is the Pharisees' oral law over again. The Pharisees built a hedge of unwritten tradition around the law of Moses, later written down in the Mishnah and the Talmud, and they taught that it came from Moses too. Christ answered them: *"Making the word of God of none effect through your tradition, which ye have delivered"* (Mark 7:13). Scripture alone is the axiom, and tradition over Scripture is the master costume of the Platonic floor. See Sola Scriptura, Magisterium, Appendix A1, Appendix M, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Sanctification.** See Positional sanctification and Continuous sanctification.
 
@@ -1590,6 +1758,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Sensus divinitatis.** Latin, "a sense of the divine." Calvin taught that God planted in every man an awareness that He exists (*Institutes* I.3.1), from Romans 1:19: *"that which may be known of God is manifest in them."* The framework agrees that every man knows God is there and denies that the knowledge leads him anywhere by itself, since men *"hold the truth in unrighteousness"* (Romans 1:18). See General revelation, Conscience, Presuppositionalism, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Seven sacraments.** Rome's count of the rites it holds were instituted by Christ to give grace: baptism, confirmation, the Eucharist, penance, the anointing of the sick, holy orders, and matrimony. The Council of Florence (1439) listed them, and Trent (1547) condemned anyone who counted more or fewer. The Eastern Orthodox and the Copts and other Oriental churches count the same seven as the holy mysteries. The framework rejects the system. No rite gives grace by being performed, and the framework uses the word *sacrament* only for what renders an invisible reality. See Sacrament, Ex opere operato, Chrismation, Penance, Last rites, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1803,6 +1977,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Transubstantiation.** The doctrine (rejected) that communion bread literally becomes Christ's body. Making the ceremony the substance. See Chapter 10.
 
+<!-- ED2:START -->
+
+**Trent, Council of.** Rome's council of 1545-1563, called to answer the Reformation. It defined the canon with the traditions received alongside it (1546), justification (1547), the seven sacraments, the sacrifice of the Mass (1562), and purgatory (1563), and it laid its anathemas on the Reformers' gospel. Those anathemas still stand. The framework holds that Trent condemned the gospel of grace and called it heresy, and it answers Trent where Trent speaks: on the Mass in Chapter 10, and on justification in Appendix N. See Mass, Purgatory, Sacred Tradition, Seven sacraments, Chapter 10, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Tribulation, the.** The popular name, in dispensational eschatology, for a future seven-year period of distress preceding Christ's return. The framework denies the construct: there is no scheduled seven-year tribulation on the calendar. The distress Jesus foretold in Matthew 24 fell on Jerusalem in AD 70, and what remains is the ordinary tribulation of the church between the comings -- *"In the world ye shall have tribulation"* (John 16:33). See Great tribulation, Partial preterism, Pretribulation rapture, and Appendix A6.
 
 **Trichotomy.** The view that a human being is three parts -- body, soul, and spirit -- as three distinct substances, the spirit being the higher part that communes with God. The framework rejects it. Scripture's occasional three-word vocabulary names aspects, not a third substance, and the whole body-soul-spirit counting of stuffs is Plato in the floorboards. The framework reads *psyche* (soul) and *pneuma* (spirit) not as two parts of man but as the old firmware and the new -- the natural body animated by one, the spiritual body by the other (1 Corinthians 15:44). See Dichotomy, Renderingism, Psyche, Pneuma, Substance dualism, and Appendix A4 (On Trichotomy vs. Dichotomy).
@@ -1850,6 +2030,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Van Til, Cornelius.** Twentieth-century Dutch-American theologian, father of presuppositional apologetics. Credited gratefully but at arm's length: the author did not learn presuppositionalism from Van Til but arrived at it from Scripture and experience, then found that Van Til and Bahnsen had built an entire method on the same foundation and given it a vocabulary. See Bahnsen, Greg, Presuppositionalism, Classical apologetics, Boot parameters, and Chapter 25.
+
+<!-- ED2:START -->
+
+**Veneration.** The honor that Rome, the Eastern Orthodox and the Oriental churches give to saints, relics and icons, which they distinguish from worship. In the language of the medieval schools, *latria* is the worship due to God alone, *dulia* is the honor given to saints, and *hyperdulia* is the higher honor given to Mary. The framework rejects the distinction. Scripture knows of no bowing before an image that is not worship (Exodus 20:5), and when Cornelius fell at Peter's feet, Peter lifted him up and said, *"Stand up; I myself also am a man"* (Acts 10:26). See Icon, Relics, Intercession of the saints, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Venial sin.** In Roman Catholic theology, a lesser sin that wounds but does not destroy the life of grace, distinguished from mortal sin. The framework denies the distinction at the root. Some sins are greater than others (John 19:11), but every one of them makes a man a lawbreaker: *"For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all"* (James 2:10). No sin is small enough to leave a man in grace by his own standing, and none is so great that the blood of Christ doesn't cover it for His people. See Hamartiology, Mass of sin, Curse of the law, and Chapter 14.
 

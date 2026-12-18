@@ -2718,6 +2718,11 @@
    {
     "phrase": "Jesus loves me and I love him and he died for me.",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "The new Priest sat down, because there was nothing left to offer",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "sub": "a finished work no man can add to",
@@ -15919,6 +15924,11 @@
     "phrase": "The churches of the East claim a line too",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "they stand closer to Rome on this point than most Protestants realize",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -18260,6 +18270,11 @@
    {
     "phrase": "You cannot see the filmstrip from above. You can only see the frame you are in.",
     "section": "Appendix A11"
+   },
+   {
+    "phrase": "It never says that a man inside one frame can reach into another",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "sub": "the Author sees the whole strip; the character one frame",
@@ -30174,6 +30189,11 @@
     "phrase": "The Supper is for people who are resting in Christ",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "The table faces the people",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -40181,6 +40201,11 @@
    {
     "phrase": "Christ bore the wrath AND the shame of the curse for the elect",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "An unbloody sacrifice, by the rule of the very book that explains sacrifice, takes away no sin",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "sub": "satisfies divine justice in Christ",
@@ -42719,6 +42744,11 @@
     "phrase": "Nobody had to hold an office",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "Every believer is a priest who offers it",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -43535,6 +43565,11 @@
    {
     "phrase": "Not after a purgative stay.",
     "section": "Appendix A10"
+   },
+   {
+    "phrase": "there is no unfinished purging waiting on the other side of death",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "sub": "denial of",
@@ -44763,6 +44798,11 @@
    {
     "phrase": "There is no transubstantiation, no consubstantiation, no infusion of grace through the elements.",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "Transubstantiation is what Rome says happens to the bread",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "sub": "real presence and baptismal regeneration",
@@ -49794,6 +49834,11 @@
     "phrase": "The lambs ended because their work was finished",
     "section": "Appendix A6",
     "edition": 2
+   },
+   {
+    "phrase": "Hebrews retires the whole picture that the Mass brings back",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "sub": "fulfilled in Christ",
@@ -52050,6 +52095,11 @@
    {
     "phrase": "From the sign to the thing signified.",
     "section": "Chapter 22"
+   },
+   {
+    "phrase": "the Mass is the ceremony taken for the substance again",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "sub": "substance precedes the ceremony",
@@ -55452,6 +55502,11 @@
     "phrase": "If God gave it before there were times, then He isn't in them",
     "section": "Chapter 2",
     "edition": 2
+   },
+   {
+    "phrase": "But a thought being eternal doesn't make an event repeatable",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "sub": "no sequence in God's mind",
@@ -56021,6 +56076,11 @@
     "phrase": "Aristotle is in the Mass too",
     "section": "Appendix N",
     "edition": 2
+   },
+   {
+    "phrase": "Transubstantiation does that to the bread, and the sacrifice of the Mass does it to the offering",
+    "section": "Chapter 10",
+    "edition": 2
    }
   ],
   "sub": "rejected",
@@ -56028,6 +56088,110 @@
    "Roman Catholicism",
    "Lord's Supper",
    "Real presence"
+  ]
+ },
+ {
+  "term": "Mass, sacrifice of the",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Mass is what Rome says the priest does with it",
+    "section": "Chapter 10",
+    "edition": 2
+   },
+   {
+    "phrase": "But a rite that only applies a sacrifice isn't itself propitiatory",
+    "section": "Chapter 10",
+    "edition": 2
+   },
+   {
+    "phrase": "The Mass sets a man back up at an altar, every day, offering",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Transubstantiation",
+   "Lord's Supper",
+   "Council of Trent",
+   "Priesthood of all believers"
+  ]
+ },
+ {
+  "term": "Council of Trent",
+  "sub": "the Mass as a propitiatory sacrifice",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "At the Council of Trent in 1562 Rome taught that the Mass is a sacrifice",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Mass, sacrifice of the"
+  ]
+ },
+ {
+  "term": "Divine Liturgy (Eastern Orthodox)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "They call it the Divine Liturgy",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Eastern Orthodoxy",
+   "Mass, sacrifice of the",
+   "Synod of Jerusalem (1672)"
+  ]
+ },
+ {
+  "term": "Synod of Jerusalem (1672)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Synod of Jerusalem in 1672 said that at the consecration",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Eastern Orthodoxy",
+   "Transubstantiation"
+  ]
+ },
+ {
+  "term": "Sacrifice of praise",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Hebrews does leave the church a sacrifice",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Priesthood of all believers",
+   "Lord's Supper"
+  ]
+ },
+ {
+  "term": "Objection: the Mass makes the cross present outside of time",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "It's a fair question, and it comes closer to this book than most objections do",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Mass, sacrifice of the",
+   "Filmstrip (metaphor)",
+   "Timelessness of God"
   ]
  },
  {
