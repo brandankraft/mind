@@ -97,6 +97,26 @@ This order is non-negotiable in the framework. Justification *first*, because it
 
 The order is the theology. The same five names appear in every column. Where they sit relative to one another tells you what each system thinks the *cause* of salvation is.
 
+<!-- ED2:START "One with Him Before the World Began" section, added in the Second Edition, December 2026 -->
+
+## One with Him Before the World Began
+
+*This section is new in the upcoming Second Edition.*
+
+There is one thing the table above doesn't list, and every row hangs on it. Robert Reymond called union with Christ *"the fountainhead from which flows the Christian's every spiritual blessing."*[^c15-reymond-union] The traditions agree that the union is real. Where they part is when it began. The Westminster Larger Catechism answers that the elect are *"spiritually and mystically, yet really and inseparably, joined to Christ as their head and husband; which is done in their effectual calling."*[^c15-wlc-66] On that view the union begins in time, at the call, when faith is given.
+
+John Gill put it before the world. He called the union an eternal act in God, *"the going forth of his heart in love to them, and thereby uniting them to himself,"* and he said God's love *"is the bond of union between God and his chosen people."* He knew there was a union in time as well. He called it *"the vital union of our persons to him in regeneration."* But that one came second. He wrote that *"union to Christ is the first thing, the first blessing of grace flowing from love,"* and that *"it is not my being regenerate that puts me into a right of all these privileges; but it is Christ takes me, and then gives me his Spirit, faith, holiness."*[^c15-gill-union]
+
+The framework stands with Gill, and the sentence tells us why. Union with Christ is the Author thinking the believer and Christ in one thought. The thought is older than the world: *"According as he hath chosen us in him before the foundation of the world"* (Ephesians 1:4), and grace *"was given us in Christ Jesus before the world began"* (2 Timothy 1:9). He hasn't changed His mind about it since. The union shows up in more than one frame, the same way justification does. At the cross the elect died with Him: *"if one died for all, then were all dead"* (2 Corinthians 5:14), and *"I am crucified with Christ"* (Galatians 2:20). In regeneration the Spirit makes the union a living thing in the man himself, *"But he that is joined unto the Lord is one spirit"* (1 Corinthians 6:17). It is one union. It is the same thought, rendered in eternity, at Calvary, and in a man's heart.
+
+I said this on my old forum in 2004, and I got excited saying it. I was comparing Christ and His church to a husband and wife: "They were joined together in ETERNITY. There was a vital union that took place in the Eternal decree, and from before the foundation of the world, Christ was joined to the Church." And then: "When Christ died, His people died with Him. They were put on that cross and crucified. When He was resurrected, His people were resurrected."[^c15-brandan-union] Paul calls the marriage a picture of this: *"For we are members of his body, of his flesh, and of his bones,"* and *"This is a great mystery: but I speak concerning Christ and the church"* (Ephesians 5:30, 32).
+
+Somebody always asks whether an eternal union makes the cross a formality. Bob Higby answered that in 2006, and he wouldn't let either half go: "If some are determined to believe that the doctrine of the eternal union of Christ with his elect negates any historical union accomplished and secured at the cross, how can we persuade them that they are wrong?"[^c15-bob-union] The eternal thought and the historical cross are one union, the second the rendering of the first (see the first objection below). The summer before, I had put the believer's side of it in one line: "Of course, the elect are in eternity, but they don't realize it until regeneration and conversion."[^c15-brandan-realize] Faith is where you find out who you're married to.
+
+This is where the comfort is. If my faith had made the union, my faith would have to hold it together, and some days I can hardly find my faith. Gill said the bond is love, and that *"This bond of union is indissoluble by the joint power of men and devils."*[^c15-gill-bond] Paul said the same thing about the same love. Nothing *"shall be able to separate us from the love of God, which is in Christ Jesus our Lord"* (Romans 8:39). The love is in Christ, and I was put in Him before I was born.
+
+<!-- ED2:END -->
+
 ## Adoption: Always a Son
 
 *"Having predestinated us unto the adoption of children by Jesus Christ to himself, according to the good pleasure of his will."* (Ephesians 1:5)
@@ -283,3 +303,17 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c15-eternaljust]: Most of the Reformed tradition locates justification at the moment of faith. The framework holds *eternal justification* with John Gill: God never reckoned the elect as condemned; justification is an eternal act collapsed into experience at conversion and into open verdict at the judgment. A minority report, held deliberately. See John Gill, *A Body of Doctrinal Divinity*.
 
 [^c15-abba]: *Abba* is Aramaic, the household word for a father, kept untranslated inside Greek letters (Rom. 8:15; Gal. 4:6; cf. Mark 14:36). Not the nursery "Daddy" popular preaching makes of it -- grown sons used it too -- but the intimate, in-the-house address of a child who belongs. See James Barr, "Abba Isn't 'Daddy'," *Journal of Theological Studies* 39 (1988): 28-47.
+
+[^c15-reymond-union]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 19, in "Union with Christ." *New in the upcoming Second Edition.*
+
+[^c15-wlc-66]: Westminster Larger Catechism (1648), Question 66. *New in the upcoming Second Edition.*
+
+[^c15-gill-union]: John Gill, *A Body of Doctrinal Divinity* (1769), Book II, chap. 4, "Of the Eternal Union of the Elect of God unto Him." *New in the upcoming Second Edition.*
+
+[^c15-brandan-union]: Brandan Kraft, post on the Pristine Grace forum, December 8, 2004, thread "active/passive obedience." *New in the upcoming Second Edition.*
+
+[^c15-bob-union]: Bob Higby, post on the Pristine Grace forum, April 20, 2006, thread "The cross of Christ." *New in the upcoming Second Edition.*
+
+[^c15-brandan-realize]: Brandan Kraft, post on the Pristine Grace forum, July 2, 2005, thread "But I say unto you, Jesus did not believe in New Covenant Theology." *New in the upcoming Second Edition.*
+
+[^c15-gill-bond]: Gill, *Body of Doctrinal Divinity*, Book II, chap. 4. *New in the upcoming Second Edition.*

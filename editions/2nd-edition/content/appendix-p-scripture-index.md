@@ -1054,6 +1054,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:32 - App. A1, App. A9 (Ed. 2)
 - Romans 8:33 - Ch. 2, Ch. 15 (Ed. 2), App. A3 (Ed. 2)
 - Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 15 (Ed. 2), Ch. 20, App. A3
+- Romans 8:39 - Ch. 15 (Ed. 2)
 - Romans 9:2-3 - App. A6 (Ed. 2)
 - Romans 9:5 - App. A1 (Ed. 2)
 - Romans 9:6 - App. A3 (Ed. 2), App. A8 (Ed. 2)
@@ -1144,6 +1145,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 6:9 - Ch. 14, App. A7
 - 1 Corinthians 6:13 - App. A6 (Ed. 2)
 - 1 Corinthians 6:15-19 - Ch. 21 (Ed. 2)
+- 1 Corinthians 6:17 - Ch. 15 (Ed. 2)
 - 1 Corinthians 6:18 - App. A7
 - 1 Corinthians 6:19-20 - App. A7
 - 1 Corinthians 7:3-5 - App. A7
@@ -1229,7 +1231,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 4:16 - App. A11
 - 2 Corinthians 5:8 - App. A11, App. A3, App. A6
 - 2 Corinthians 5:10 - App. A3 (Ed. 2)
-- 2 Corinthians 5:14 - Ch. 20, App. A6, App. M
+- 2 Corinthians 5:14 - Ch. 15 (Ed. 2), Ch. 20, App. A6, App. M
 - 2 Corinthians 5:18-19 - App. A1
 - 2 Corinthians 5:20 - Ch. 19
 - 2 Corinthians 5:21 - Ch. 15, App. A1, App. J (Ed. 2)
@@ -1255,7 +1257,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 2:11 - App. A5 (Ed. 2)
 - Galatians 2:11-14 - App. A6, App. A8 (Ed. 2)
 - Galatians 2:16 - Ch. 9, App. A3 (Ed. 2)
-- Galatians 2:20 - Ch. 30 (Ed. 2), App. A3 (Ed. 2), App. J (Ed. 2)
+- Galatians 2:20 - Ch. 15 (Ed. 2), Ch. 30 (Ed. 2), App. A3 (Ed. 2), App. J (Ed. 2)
 - Galatians 3:3 - App. A3 (Ed. 2)
 - Galatians 3:8 - App. A8 (Ed. 2)
 - Galatians 3:10 - Ch. 8, Ch. 12
@@ -1319,6 +1321,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 5:21 - App. A7
 - Ephesians 5:22 - App. A7
 - Ephesians 5:25 - Ch. 25, App. A3, App. A6 (Ed. 2), App. A7
+- Ephesians 5:30 - Ch. 15 (Ed. 2)
 - Ephesians 5:31 - App. A6, App. A7 (Ed. 2)
 - Ephesians 5:31-32 - Ch. 10, Ch. 26, App. A6, App. A7, App. J, App. N
 - Ephesians 5:32 - Ch. 10

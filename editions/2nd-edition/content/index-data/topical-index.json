@@ -66739,6 +66739,11 @@
     "phrase": "Reymond sided with Owen",
     "section": "Appendix A1",
     "edition": 2
+   },
+   {
+    "phrase": "Robert Reymond called union with Christ",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -67039,6 +67044,62 @@
   "see_also": [
    "Clarity of Scripture",
    "Tradition"
+  ]
+ },
+ {
+  "term": "Union with Christ",
+  "sub": "eternal, rendered at the cross and in regeneration",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "There is one thing the table above doesn't list",
+    "section": "Chapter 15",
+    "edition": 2
+   },
+   {
+    "phrase": "It is the same thought, rendered in eternity, at Calvary, and in a man's heart",
+    "section": "Chapter 15",
+    "edition": 2
+   },
+   {
+    "phrase": "Faith is where you find out who you're married to",
+    "section": "Chapter 15",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gill, John",
+   "Eternal justification"
+  ]
+ },
+ {
+  "term": "Gill, John",
+  "sub": "on eternal union",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Gill put it before the world",
+    "section": "Chapter 15",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Union with Christ"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "sub": "on eternal union and the cross",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Bob Higby answered that in 2006",
+    "section": "Chapter 15",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Union with Christ"
   ]
  }
 ]

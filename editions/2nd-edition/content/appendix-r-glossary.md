@@ -1385,7 +1385,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Mystical union.** The older name for the believer's real, ontological oneness with the risen Christ. The framework prefers and develops the term *union with Christ*: not a mystical merging in which the self dissolves, but the Author thinking the believer and Christ in one indivisible content. See Union with Christ, Theosis (deification), Spirit baptism, and Chapter 22.
+**Mystical union.** The older name for the believer's real, ontological oneness with the risen Christ. The framework prefers and develops the term *union with Christ*: not a mystical merging in which the self dissolves, but the Author thinking the believer and Christ in one indivisible content. See Union with Christ, Theosis (deification), Spirit baptism, and Chapters 15 and 22.
 
 **Myth of Er.** The concluding myth of Plato's *Republic* (Book X), in which the prophet of Lachesis announces the law of soul-choice: *"the responsibility is with the chooser, God is justified."* The founding text of the free-will defense, carried into Christian dress by Augustine's *De Libero Arbitrio*. The mechanism by which the law of Plato relocates the cause of evil away from God. See Law of Plato and Appendix N Costume 13.
 
@@ -2185,7 +2185,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Union with Christ.** The believer's real and ontological oneness with the risen Christ. In the framework, union with Christ is not a separate doctrine added to justification; it IS the name for the Author's thought that includes both the believer and Christ in one indivisible content. Justification, sanctification, and glorification are all aspects of the one union rendered across the filmstrip. *"I in them, and thou in me, that they may be made perfect in one"* (John 17:23). See Chapter 22 and Appendix A7.
+**Union with Christ.** The believer's real and ontological oneness with the risen Christ. In the framework, union with Christ is not a separate doctrine added to justification; it IS the name for the Author's thought that includes both the believer and Christ in one indivisible content. Justification, sanctification, and glorification are all aspects of the one union rendered across the filmstrip. *"I in them, and thou in me, that they may be made perfect in one"* (John 17:23). See Mystical union, Chapters 15 and 22, and Appendix A7.
 
 **Universal atonement.** The doctrine (rejected) that Christ died for all people. An atonement that saves only some of its intended targets is a failure. See Chapters 12 and 15.
 
