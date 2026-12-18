@@ -276,6 +276,9 @@ if ch_match:
         lines = ['<div class=\"related-appendices\">', '<h3 id=\"related-appendices\">Related Appendices</h3>']
         for key, title, hslug, subs in entries:
             short = title.split(': ', 1)[1] if ': ' in title else title
+            # typeset like the page headings: -- as a dash, curly apostrophes
+            short = short.replace(' -- ', ' — ').replace(\"'\", '’')
+            subs = [(t.replace(' -- ', ' — ').replace(\"'\", '’'), u) for t, u in subs]
             app_slug = f'appendix-{key.lower()}'
             if subs:
                 lines.append(f'<p><strong><a href=\"/mind/chapter/{app_slug}\">Appendix {key}: {short}</a></strong></p>')
