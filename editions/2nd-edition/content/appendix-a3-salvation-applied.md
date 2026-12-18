@@ -167,6 +167,36 @@ For the reprobate, the intermediate state is conscious torment. The rich man's e
 
 **For further study:** Gen. 25:8; 1 Sam. 28:15-19; Eccl. 12:7; Luke 16:19-31; Luke 23:43; John 14:2-3; Acts 7:59; 2 Cor. 5:1-10; Phil. 1:21-24; Heb. 12:23; Rev. 6:9-11; Rev. 14:13.
 
+<!-- ED2:START "On Purgatory and Indulgences" section, added in the Second Edition, December 2026 -->
+
+## On Purgatory and Indulgences
+
+*This section is new in the upcoming Second Edition.*
+
+Rome agrees with most of the last section. The soul lives on after death, and it is awake. But Rome adds a room that the thief never saw. Her catechism says that *"All who die in God's grace and friendship, but still imperfectly purified,"* are sure of heaven, *"but after death they undergo purification, so as to achieve the holiness necessary to enter the joy of heaven."* That purifying is purgatory, and Rome defined it at the councils of Florence and Trent.[^a3-ccc-purgatory] Trent declared *"that there is a Purgatory, and that the souls there detained are helped by the suffrages of the faithful, but principally by the acceptable sacrifice of the altar."*[^a3-trent-25] So the living pray for the dead, and they have Masses said for them, to shorten their stay.
+
+The whole doctrine rests on one distinction. Rome teaches that when God forgives a sin He takes away its guilt and its eternal punishment, but a temporal punishment can remain, and it still has to be paid. Trent laid its anathema on anyone who says that once a sinner is justified *"there remains not any debt of temporal punishment to be discharged either in this world, or in the next in Purgatory."*[^a3-trent-6] That distinction is the root, and purgatory and indulgences are its branches.
+
+An indulgence is the church paying that debt down. The catechism defines it as *"a remission before God of the temporal punishment due to sins whose guilt has already been forgiven,"* drawn from *"the treasury of the satisfactions of Christ and the saints,"* and it teaches that the faithful can obtain indulgences for the dead.[^a3-ccc-indulgence] In Luther's day they were sold, and the preachers promised that the money would buy a soul out of purgatory. Luther's twenty-seventh thesis called that preaching *"human doctrines,"* and his eighty-second asked the question Rome never answered: *"Why does not the pope empty purgatory for the sake of holy love and the dire need of the souls that are there"*?[^a3-luther] Rome stopped the selling in the years after Trent, but she never gave up the doctrine, and the idea didn't stay in Rome either. In 2002 I wrote on my old forum that the prosperity preachers had built the same system under a new name: *"Instead of buying a few days off of purgatory, you can instead 'sow seeds' into this or that ministry and thereby partake of the 'anointing' and blessings of that ministry."*
+
+Scripture knows nothing of a debt left over. Isaiah put the punishment on the Substitute: *"the chastisement of our peace was upon him"* (Isaiah 53:5). Chastisement is punishment, and all of it was laid on Him. Hebrews says that the purging is finished and tells us who did it: *"when he had by himself purged our sins, sat down on the right hand of the Majesty on high"* (Hebrews 1:3). He purged them by Himself, and then He sat down. Purgatory says that purging remains, to be done by the sinner's suffering and the church's prayers. And *"by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14). A man who has been perfected for ever has nothing left to be finished after he dies.
+
+The thief is the plainest answer, as we saw above. He had lived a criminal's life, and by Rome's own reckoning no one ever died with more temporal punishment owing. Christ told him, *"To day shalt thou be with me in paradise"* (Luke 23:43). Paul called departing to be with Christ *"far better"* (Philippians 1:23), and he would never have said that about a fire. And the Spirit says of the dead who die in the Lord, *"that they may rest from their labours"* (Revelation 14:13).
+
+Rome leans on two texts. The catechism cites 2 Maccabees 12:46, where Judas Maccabeus makes an offering for soldiers who fell in battle. I won't rest the answer on whether that book belongs in the canon. Read the passage itself. When the bodies were gathered, the soldiers were found wearing tokens of the idols of Jamnia under their tunics (12:40). By Rome's own rules idolatry is grave matter, the kind of sin that sends a man to hell and not to purgatory, so the passage Rome cites is about men her own doctrine would not put there. The other text is *"he himself shall be saved; yet so as by fire"* (1 Corinthians 3:15). But that fire tries *"every man's work"* on *"the day"* (3:13), the day of judgment, and the works burn while the man is saved. Nobody is purged by it for years.
+
+Rome is at least consistent. If holiness is something a believer has to grow into, then death catches nearly all of us unfinished, and someone has to finish the job. The Protestants who teach progressive sanctification keep Rome's premise and refuse her conclusion. My friends in Russia put it plainly in a confession they wrote in 2019: *"The inevitable logical conclusion from the doctrine of progressive sanctification is Roman purgatory."* The framework denies the premise. The believer's holiness is Christ's own, complete the day he first believed (Chapter 18), and the elect were justified from eternity (Chapter 15). Nothing is left to purge, because nothing was ever left on the believer's account.
+
+Nor is there a treasury. Christ told His disciples that the best servant who has done everything he was commanded can only say, *"We are unprofitable servants: we have done that which was our duty to do"* (Luke 17:10). No saint ever had merit to spare for anyone else. And the righteousness of Christ isn't a bank account that the church draws on and hands out in portions. It is imputed whole to every one of His people (Chapter 15).
+
+The Eastern Orthodox and the Oriental churches, the Copts among them, reject purgatory as Rome defines it, but they also pray for the dead. A prayer for the dead in Christ asks God for something they already have.
+
+When a believer dies, no one has to pay anything, light a candle or have a Mass said. He is where Paul wanted to be.
+
+**For further study:** Isa. 38:17; Isa. 53:5; Ps. 103:12; Luke 17:10; Luke 23:43; 1 Cor. 3:11-15; 2 Cor. 5:8; Phil. 1:21-23; Heb. 1:3; Heb. 9:27-28; Heb. 10:14-18; 1 John 1:7; Rev. 14:13.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On He Descended into Hell" section, added in the Second Edition, December 2026 -->
 
 ## On "He Descended into Hell"
@@ -536,3 +566,13 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-white]: Ellen G. White, *The Great Controversy Between Christ and Satan* (1911), chapter 28. The other quotations on the judgment are from the same chapter; the one on the scapegoat is from chapter 23. *New in the upcoming Second Edition.*
 
 [^a3-gill-daniel]: John Gill, *An Exposition of the Old Testament*, on Daniel, chapter 8, verse 14. *New in the upcoming Second Edition.*
+
+[^a3-ccc-purgatory]: *Catechism of the Catholic Church*, 1030-1031. *New in the upcoming Second Edition.*
+
+[^a3-trent-25]: Council of Trent, Session 25 (December 3-4, 1563), *Decree concerning Purgatory*, in *The Canons and Decrees of the Sacred and Oecumenical Council of Trent*, ed. and trans. J. Waterworth (London: Dolman, 1848). *New in the upcoming Second Edition.*
+
+[^a3-trent-6]: Council of Trent, Session 6 (January 13, 1547), *Decree on Justification*, canon 30, trans. Waterworth. *New in the upcoming Second Edition.*
+
+[^a3-ccc-indulgence]: *Catechism of the Catholic Church*, 1471 and 1479. *New in the upcoming Second Edition.*
+
+[^a3-luther]: Martin Luther, *Ninety-five Theses* (1517), theses 27 and 82, English translation at luther.de. *New in the upcoming Second Edition.*

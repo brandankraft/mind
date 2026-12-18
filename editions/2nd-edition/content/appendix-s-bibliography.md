@@ -196,11 +196,13 @@ Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveri
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. https://www.ccel.org/ccel/calvin/institutes.iii.xv.html and https://www.ccel.org/ccel/calvin/institutes.iii.xvi.html. I.14.16, that the devil's malice is "not from creation, but from depravation," and I.15.8, that Adam "might have stood if he chose." Quoted in Chapter 11, Free Will Before the Fall. *New in the upcoming Second Edition.*
 
-*Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. Paragraphs 77 and 860, on bishops as the apostles' successors and on what cannot be transmitted, are quoted in On Apostolic Succession. Paragraph 1516, on who may anoint the sick, is quoted in Appendix A4, On Praying for the Sick. Paragraphs 1364, 1366, 1367 and 1371, on the Eucharist as a sacrifice, are quoted and answered in Chapter 10, The Mass and the Divine Liturgy. *New in the upcoming Second Edition.*
+*Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. Paragraphs 77 and 860, on bishops as the apostles' successors and on what cannot be transmitted, are quoted in On Apostolic Succession. Paragraph 1516, on who may anoint the sick, is quoted in Appendix A4, On Praying for the Sick. Paragraphs 1364, 1366, 1367 and 1371, on the Eucharist as a sacrifice, are quoted and answered in Chapter 10, The Mass and the Divine Liturgy. Paragraphs 1030-1031, 1471 and 1479, on purgatory and indulgences, are quoted and answered in Appendix A3, On Purgatory and Indulgences. *New in the upcoming Second Edition.*
 
-Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. *New in the upcoming Second Edition.*
+Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. Canon 30, on the debt of temporal punishment, is quoted in Appendix A3, On Purgatory and Indulgences. *New in the upcoming Second Edition.*
 
 Council of Trent. *Doctrine on the Sacrifice of the Mass.* Session 22, September 17, 1562. In *The Canons and Decrees of the Sacred and Oecumenical Council of Trent*, edited and translated by J. Waterworth (London: Dolman, 1848), 152-70. https://history.hanover.edu/texts/trent/ct22.html. Chapter 2 and canons 3-4 are quoted and answered in Chapter 10, The Mass and the Divine Liturgy. *New in the upcoming Second Edition.*
+
+Council of Trent. *Decree concerning Purgatory.* Session 25, December 3-4, 1563. In *The Canons and Decrees of the Sacred and Oecumenical Council of Trent*, edited and translated by J. Waterworth (London: Dolman, 1848). https://history.hanover.edu/texts/trent/ct25.html. Quoted and answered in Appendix A3, On Purgatory and Indulgences. *New in the upcoming Second Edition.*
 
 First Vatican Council. *Pastor Aeternus.* July 18, 1870. https://www.papalencyclicals.net/councils/ecum20.htm. Chapter 2, on Peter living and judging in the bishops of Rome, is quoted and answered in Appendix A5, On the Keys and the Rock. *New in the upcoming Second Edition.*
 
@@ -311,6 +313,8 @@ Luther, Martin. *Heidelberg Disputation.* 1518. https://bookofconcord.org/other-
 Luther, Martin. *On the Jews and Their Lies.* 1543. Advises rulers to burn the synagogues. Cited in Appendix A8, On the Jews and the State of Israel, as a wickedness this book condemns. *New in the upcoming Second Edition.*
 
 Luther, Martin. Preface to *The German Mass and Order of Divine Service.* January 1526. In B. J. Kidd, ed., *Documents Illustrative of the Continental Reformation* (Oxford: Clarendon Press, 1911), 193-202. Luther's description of Christians meeting in a house, quoted in Chapter 23. *New in the upcoming Second Edition.*
+
+Luther, Martin. *Ninety-five Theses.* 1517. English translation at https://www.luther.de/en/95thesen.html. Theses 27 and 82, on the selling of indulgences, are quoted in Appendix A3, On Purgatory and Indulgences. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

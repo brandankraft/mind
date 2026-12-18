@@ -442,7 +442,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 46:11 - Ch. 5 (Ed. 2)
 - Isaiah 47:3 - App. A6
 - Isaiah 49:15-16 - Ch. 6 (Ed. 2), App. A9
-- Isaiah 53:5 - App. A11, App. A9
+- Isaiah 53:5 - App. A11, App. A3 (Ed. 2), App. A9
 - Isaiah 53:5-6 - App. N (Ed. 2)
 - Isaiah 53:6 - App. A1, App. A3 (Ed. 2)
 - Isaiah 53:10 - App. A1 (Ed. 2)
@@ -709,6 +709,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 16:22-23 - App. A3
 - Luke 16:23-24 - App. A3 (Ed. 2)
 - Luke 16:26 - Ch. 28 (Ed. 2), App. A3 (Ed. 2)
+- Luke 17:10 - App. A3 (Ed. 2)
 - Luke 17:21 - Ch. 27
 - Luke 18:9-14 - App. A7, App. N (Ed. 2)
 - Luke 18:10-14 - Ch. 14
@@ -1089,6 +1090,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 3:9 - App. A5 (Ed. 2)
 - 1 Corinthians 3:11 - App. A5 (Ed. 2)
 - 1 Corinthians 3:12-15 - App. A3
+- 1 Corinthians 3:15 - App. A3 (Ed. 2)
 - 1 Corinthians 3:19 - Ch. 26 (Ed. 2)
 - 1 Corinthians 4:7 - Ch. 30, App. A10, App. A8 (Ed. 2)
 - 1 Corinthians 4:17 - Ch. 23 (Ed. 2)
@@ -1410,7 +1412,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Hebrews**
 
-- Hebrews 1:3 - Ch. 1, Ch. 6, App. A1, App. J
+- Hebrews 1:3 - Ch. 1, Ch. 6, App. A1, App. A3 (Ed. 2), App. J
 - Hebrews 1:5 - App. A1, App. N
 - Hebrews 1:14 - App. A2, App. A8
 - Hebrews 2:9 - App. A3 (Ed. 2)
@@ -1440,7 +1442,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 10:5-10 - App. N (Ed. 2)
 - Hebrews 10:11-12 - Ch. 10 (Ed. 2)
 - Hebrews 10:12 - App. A3 (Ed. 2)
-- Hebrews 10:14 - Ch. 14, Ch. 15 (Ed. 2), Ch. 18
+- Hebrews 10:14 - Ch. 14, Ch. 15 (Ed. 2), Ch. 18, App. A3 (Ed. 2)
 - Hebrews 10:18 - Ch. 10 (Ed. 2), App. A6 (Ed. 2)
 - Hebrews 10:26-29 - App. A3
 - Hebrews 10:29 - Ch. 12, App. A6
@@ -1580,7 +1582,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 13:18 - App. A6
 - Revelation 14:10 - Ch. 28, App. A2, App. I, App. J
 - Revelation 14:11 - Ch. 28
-- Revelation 14:13 - App. A6
+- Revelation 14:13 - App. A3 (Ed. 2), App. A6
 - Revelation 16:15 - App. A6
 - Revelation 17:8 - Ch. 25, App. A3 (Ed. 2), App. A5
 - Revelation 17:17 - Ch. 5 (Ed. 2)

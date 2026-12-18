@@ -979,7 +979,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Indulgence.** In Roman Catholic teaching, a release granted by the church from the temporal punishment that remains for sins already forgiven, drawn from a treasury of the merits of Christ and the saints. The sale of indulgences in Germany provoked Luther's Ninety-five Theses in 1517. The Orthodox and Oriental churches have no such system. The framework rejects it at the root. Christ bore the whole penalty of His people's sin, so no punishment remains for anyone to remit, and no saint ever had merit to spare. See Purgatory, Mortal sin, Venial sin, and Chapter 15. *New in the upcoming Second Edition.*
+**Indulgence.** In Roman Catholic teaching, a release granted by the church from the temporal punishment that remains for sins already forgiven, drawn from a treasury of the merits of Christ and the saints. The sale of indulgences in Germany provoked Luther's Ninety-five Theses in 1517. The Orthodox and Oriental churches have no such system. The framework rejects it at the root. Christ bore the whole penalty of His people's sin, so no punishment remains for anyone to remit, and no saint ever had merit to spare. See Purgatory, Mortal sin, Venial sin, Chapter 15, and Appendix A3. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
