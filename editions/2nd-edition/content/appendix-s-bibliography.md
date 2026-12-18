@@ -450,7 +450,7 @@ Hengel, Martin. *Judaism and Hellenism: Studies in Their Encounter in Palestine 
 
 <!-- ED2:START -->
 
-Hopkins, Mark. "The Down-Grade Controversy." *Christian History* 29 (1991). https://christianhistoryinstitute.org/magazine/article/down-grade-controversy. On James Spurgeon's part in the compromise of April 23, 1888. Cited in Chapter 30, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
+Hopkins, Mark. "The Down-Grade Controversy." *Christian History* 29 (1991). https://christianhistoryinstitute.org/magazine/article/down-grade-controversy. On the Council's vote of censure of January 13, 1888, and James Spurgeon's part in the compromise of April 23, 1888. Cited in Chapter 30, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
