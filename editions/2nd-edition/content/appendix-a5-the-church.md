@@ -489,7 +489,7 @@ Prove. Not defend. Test. Not protect. Follow. Not guard. That is the posture of 
 
 ## A Final Word
 
-The institutional church has drifted in many directions. The framework corrects by derivation. What Scripture authorizes, authorizes. What Scripture does not, does not. The body is the body whether or not the institution catches up. The sentence says the Author holds His people. The institution is the scaffolding, not the building.
+The institutional church has drifted in many directions. The framework corrects by derivation. What Christ commands, the church must do. What He didn't command, nobody may require. The body is the body whether or not the institution catches up. The sentence says the Author holds His people. The institution is the scaffolding, not the building.
 
 [^a5-regensburg]: The Colloquy of Regensburg (1541) reached agreement on the early articles -- the condition of man before the fall, free will, the cause of sin, and original sin -- before breaking down over justification (the "double justification" formula) and the sacraments. See Anthony N. S. Lane, "Calvin and Article 5 of the Regensburg Colloquy," and the colloquy's agreed articles in *Corpus Reformatorum*. The canon was not its subject.
 
