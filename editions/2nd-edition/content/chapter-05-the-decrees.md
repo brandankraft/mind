@@ -72,6 +72,16 @@ And here is where the absurdity of "permission" becomes impossible to ignore. If
 
 And yet the entire Reformed tradition offers God this defense. The God who is omniscient (He knew), omnipotent (He could have stopped it), and sovereign (nothing happens outside His will) is given the alibi of "permission" by men who would not accept that alibi from a dog owner. The standard the tradition holds for God is *lower* than the standard it holds for a man with a pet. And the men who hold that standard do not see the absurdity, because the law of Plato is running in their firmware, and the law says God cannot author evil, so "permission" is the only word their system allows.
 
+<!-- ED2:START "God sends it" and "the lying spirit" paragraphs in "Permission Is Sovereignty with Plausible Deniability," added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+And God doesn't only stand back and let evil happen. Scripture shows Him sending it. When the time came for Ahab to die, the LORD asked His host, *"Who shall persuade Ahab, that he may go up and fall at Ramothgilead?"* A spirit offered to be *"a lying spirit in the mouth of all his prophets,"* and the LORD said, *"Thou shalt persuade him, and prevail also: go forth, and do so"* (1 Kings 22:20-22). Paul says the same of the men who follow the man of sin: *"God shall send them strong delusion, that they should believe a lie: That they all might be damned who believed not the truth"* (2 Thessalonians 2:11-12). John saw ten kings give their kingdom to the beast, *"For God hath put in their hearts to fulfil his will"* (Revelation 17:17). And through Isaiah God called a pagan king from the east *"the man that executeth my counsel,"* and said, *"I have purposed it, I will also do it"* (Isaiah 46:11). Nobody permits a man to carry out his counsel. He sends him.
+
+Somebody will say that God *"cannot lie"* (Titus 1:2), so He couldn't have sent a lying spirit. But Micaiah stood in front of Ahab and said, *"the LORD hath put a lying spirit in the mouth of all these thy prophets"* (1 Kings 22:23). God authored that lie, and He never told one. The spirit lied, and four hundred prophets repeated it. Then God sent His own prophet to tell Ahab to his face exactly what had been done. The truth Ahab heard that day came from the God who had sent the lie. Authoring a sin isn't committing it, because sin is rebellion against God, and God cannot rebel against Himself (Chapter 13).
+
+<!-- ED2:END -->
+
 God does not need an alibi. He does not want one. He told us what He does. *"I create evil."* And the man who adds the word "permission" to that sentence is not protecting God. He is protecting himself from a God who is bigger than his theology can hold.
 
 ## Equal Ultimacy
@@ -164,7 +174,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **God ordaining all things from the end to the beginning:** Isa. 14:24; Isa. 14:27; Isa. 22:11; Isa. 37:26; Isa. 41:4; Isa. 43:13; Isa. 44:7; Isa. 48:3-5; Jer. 1:5; Ps. 139:16; Eph. 1:4-5; Eph. 1:11; Eph. 3:11; 2 Tim. 1:9; Rev. 17:8.
 
-**God as the active author of evil, hardening, and judgment:** Isa. 45:7; Amos 3:6; Lam. 3:38; Prov. 16:4; Ex. 4:21; Ex. 7:3; Ex. 9:12; Ex. 10:1; Ex. 10:20; Ex. 10:27; Ex. 14:4; Deut. 2:30; Josh. 11:20; 1 Sam. 2:25; 2 Sam. 24:1; 1 Ki. 12:15; 1 Ki. 22:20-23; 2 Chr. 25:16; Ps. 105:25; Isa. 6:9-10; Isa. 19:14; Isa. 29:10; Isa. 63:17; John 12:39-40; Rom. 9:17-18; Rom. 11:7-8; 2 Thess. 2:11.
+**God as the active author of evil, hardening, and judgment:** Isa. 45:7; Amos 3:6; Lam. 3:38; Prov. 16:4; Ex. 4:21; Ex. 7:3; Ex. 9:12; Ex. 10:1; Ex. 10:20; Ex. 10:27; Ex. 14:4; Deut. 2:30; Josh. 11:20; 1 Sam. 2:25; 2 Sam. 24:1; 1 Ki. 12:15; 1 Ki. 22:20-23; 2 Chr. 18:18-22; 2 Chr. 25:16; Ps. 105:25; Isa. 6:9-10; Isa. 19:14; Isa. 29:10; Isa. 46:9-11; Isa. 63:17; John 12:39-40; Rom. 9:17-18; Rom. 11:7-8; 2 Thess. 2:9-12; Titus 1:2; Rev. 17:17.
 
 **Election as unconditional, eternal, and absolute:** Deut. 7:7-8; Deut. 10:14-15; Ps. 65:4; Ps. 33:12; Matt. 22:14; Matt. 24:22; Matt. 24:31; John 6:37; John 6:39; John 6:44; John 6:65; John 10:26-29; John 15:16; John 17:2; John 17:6; John 17:9; Acts 13:48; Rom. 8:29-30; Rom. 9:11-13; Rom. 9:15-16; Rom. 11:5-7; 1 Cor. 1:27-29; 2 Thess. 2:13; 1 Pet. 2:8-9; Rev. 13:8; Rev. 17:8.
 

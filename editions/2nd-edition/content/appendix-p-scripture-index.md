@@ -233,7 +233,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Kings 15:5 - App. A7 (Ed. 2)
 - 1 Kings 19:4-6 - App. A7 (Ed. 2)
 - 1 Kings 21:27-29 - App. A9 (Ed. 2)
+- 1 Kings 22:20-22 - Ch. 5 (Ed. 2)
 - 1 Kings 22:22 - Ch. 13 (Ed. 2)
+- 1 Kings 22:23 - Ch. 5 (Ed. 2)
 - 1 Kings 22:40 - App. A5 (Ed. 2)
 
 **2 Kings**
@@ -434,6 +436,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 45:23 - App. A3 (Ed. 2)
 - Isaiah 45:24 - App. A3 (Ed. 2)
 - Isaiah 46:10 - Ch. 1, Ch. 5, Ch. 19 (Ed. 2), App. A1 (Ed. 2), App. A11
+- Isaiah 46:11 - Ch. 5 (Ed. 2)
 - Isaiah 47:3 - App. A6
 - Isaiah 49:15-16 - Ch. 6 (Ed. 2), App. A9
 - Isaiah 53:5 - App. A11, App. A9
@@ -1331,6 +1334,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Thessalonians 1:9 - Ch. 28
 - 2 Thessalonians 2:3 - App. A6
 - 2 Thessalonians 2:11 - Ch. 13, App. A2
+- 2 Thessalonians 2:11-12 - Ch. 5 (Ed. 2)
 - 2 Thessalonians 2:15 - Ch. 23 (Ed. 2)
 - 2 Thessalonians 3:8 - App. A5
 
@@ -1383,7 +1387,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Titus**
 
-- Titus 1:2 - Ch. 6 (Ed. 2), App. A1 (Ed. 2), App. A8 (Ed. 2)
+- Titus 1:2 - Ch. 5 (Ed. 2), Ch. 6 (Ed. 2), App. A1 (Ed. 2), App. A8 (Ed. 2)
 - Titus 1:5 - App. A5
 - Titus 2:3 - App. A7 (Ed. 2)
 - Titus 2:11 - App. A3 (Ed. 2)
@@ -1564,6 +1568,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 14:13 - App. A6
 - Revelation 16:15 - App. A6
 - Revelation 17:8 - Ch. 25, App. A3 (Ed. 2), App. A5
+- Revelation 17:17 - Ch. 5 (Ed. 2)
 - Revelation 18:6 - Ch. 28
 - Revelation 19:1-3 - Ch. 28
 - Revelation 19:1-4 - Ch. 28
