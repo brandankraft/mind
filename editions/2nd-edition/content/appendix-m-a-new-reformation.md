@@ -6,7 +6,7 @@ part: Appendices
 
 # Appendix M: A New Reformation -- The Five Solas Without the Tradition
 
-The Reformation was built on five solas. *Sola Scriptura. Sola Fide. Sola Gratia. Solus Christus. Soli Deo Gloria.* Scripture alone. Faith alone. Grace alone. Christ alone. To God alone be the glory. Luther and Calvin planted those flags in the ground five hundred years ago and told the world that Christianity does not need Rome, does not need the pope, does not need the magisterium, does not need the tradition to stand.
+The Reformation was built on five solas.[^m-solas] *Sola Scriptura. Sola Fide. Sola Gratia. Solus Christus. Soli Deo Gloria.* Scripture alone. Faith alone. Grace alone. Christ alone. To God alone be the glory. Luther and Calvin planted those flags in the ground five hundred years ago and told the world that Christianity does not need Rome, does not need the pope, does not need the magisterium, does not need the tradition to stand.
 
 And then the Reformers turned around and built a tradition.
 
@@ -100,4 +100,6 @@ The following passages speak to the themes of this appendix and are commended to
 **Soli Deo Gloria -- To God alone be ALL the glory, including the authorship of evil:** Isa. 45:7; Amos 3:6; Lam. 3:38; Prov. 16:4; Rom. 9:17-23; Rom. 11:36; Dan. 4:35; Ps. 115:3; Ps. 135:6; Eph. 1:11; Rev. 4:11.
 
 **Against tradition replacing Scripture:** Matt. 15:1-9; Mark 7:1-13; Col. 2:8; Gal. 1:6-9; Gal. 1:14; 1 Tim. 4:1-5; Tit. 1:14; 2 Thess. 2:15; Acts 5:29.
+
+[^m-solas]: The Reformers taught what all five say, but none of them wrote the five down as one list. In 1916 the Lutheran professor Theodore Engelder wrote of "The Three Principles of the Reformation: Sola Scriptura, Sola Gratia, Sola Fides," and the five were gathered together only in the twentieth century. Bob Higby put it this way: "Though these were not all 'packaged' together as a unitary confessional teaching until the 20th century, all were part and parcel of what has been called the Reformation." Theodore Engelder, in W. H. T. Dau, ed., *Four Hundred Years* (St. Louis: Concordia, 1916), 97; Bob Higby, "The End of the Five Solas Reformation," pristinegrace.org, 2019. *New in the upcoming Second Edition.*
 

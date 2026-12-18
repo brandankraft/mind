@@ -340,6 +340,12 @@ Higby, Bob. "Infralapsarianism vs. Supralapsarianism: Selection vs. Election." p
 
 Higby, Bob. Four-part study on baptism. pristinegrace.org. Shaped the baptism theology of Chapter 22.
 
+<!-- ED2:START -->
+
+Higby, Bob. "The End of the Five Solas Reformation." pristinegrace.org, 2019. On the five solas as a twentieth-century list; quoted in Appendix M. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Higby, Bob. Various articles on sovereign grace theology. pristinegrace.org.
 
 Clark, Gordon H. "Supralapsarianism." pristinegrace.org. The statement of supralapsarian logic ("the logical order of any plan is the exact reverse of its temporal execution") quoted in Chapter 5 and Appendix D.
@@ -453,6 +459,12 @@ Chadwick, Henry. *Early Christian Thought and the Classical Tradition.* Oxford: 
 Charlesworth, James H., ed. *The Old Testament Pseudepigrapha.* 2 vols. New York: Doubleday, 1983-85. Translations of 1-2 Enoch and the Life of Adam and Eve used in Chapter 13.
 
 Daniell, David. *William Tyndale: A Biography.* New Haven: Yale University Press, 1994. On Tyndale's share of the Authorized Version; referenced in Appendix A1.
+
+<!-- ED2:START -->
+
+Engelder, Theodore. "The Three Principles of the Reformation: Sola Scriptura, Sola Gratia, Sola Fides." In *Four Hundred Years: Commemorative Essays on the Reformation of Dr. Martin Luther and Its Blessed Results,* edited by W. H. T. Dau, 97-109. St. Louis: Concordia, 1916. Three principles, not five; referenced in Appendix M. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Hengel, Martin. *Judaism and Hellenism: Studies in Their Encounter in Palestine during the Early Hellenistic Period.* 2 vols. Translated by John Bowden. Philadelphia: Fortress, 1974. The Hellenization of Second Temple Judaism; referenced in Chapter 9.
 
