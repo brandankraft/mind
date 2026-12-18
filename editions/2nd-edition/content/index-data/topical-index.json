@@ -65046,5 +65046,93 @@
   "see_also": [
    "Amyraldianism"
   ]
+ },
+ {
+  "term": "London Baptist Confession (1644)",
+  "edition": 2,
+  "sub": "compared with the 1689",
+  "locations": [
+   {
+    "phrase": "In 1644 seven churches in London wrote a confession of their own",
+    "section": "Appendix M",
+    "edition": 2
+   },
+   {
+    "phrase": "commonly, but unjustly, called Anabaptists",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Second London Baptist Confession (1689)",
+   "London Baptist Confession"
+  ]
+ },
+ {
+  "term": "Second London Baptist Confession (1689)",
+  "edition": 2,
+  "sub": "a restatement of Westminster",
+  "locations": [
+   {
+    "phrase": "a mere re-statement of Westminster with a very few omissions and revisions",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "London Baptist Confession (1644)",
+   "Westminster Confession",
+   "London Baptist Confession"
+  ]
+ },
+ {
+  "term": "Baptists",
+  "edition": 2,
+  "sub": "the 1644 and the 1689",
+  "locations": [
+   {
+    "phrase": "The Baptists didn't always confess Westminster",
+    "section": "Appendix M",
+    "edition": 2
+   },
+   {
+    "phrase": "In forty-five years the fence went up, and the Baptists climbed inside it",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "London Baptist Confession (1644)"
+  ]
+ },
+ {
+  "term": "Anabaptists",
+  "edition": 2,
+  "sub": "the London Baptists rejected the name",
+  "locations": [
+   {
+    "phrase": "Historians still argue over how much the English Baptists owed the Anabaptists",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "London Baptist Confession (1644)"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "edition": 2,
+  "sub": "on the 1689 and Westminster",
+  "locations": [
+   {
+    "phrase": "which Bob called",
+    "section": "Appendix M",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Second London Baptist Confession (1689)"
+  ]
  }
 ]

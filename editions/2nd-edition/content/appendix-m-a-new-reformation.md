@@ -31,6 +31,26 @@ My friend Bob Higby named four ways a confession carries error along with the go
 
 <!-- ED2:END -->
 
+<!-- ED2:START "The 1644 and the 1689" paragraphs and chart in "Sola Scriptura," added in the Second Edition, December 2026 -->
+
+*The next paragraphs and chart are new in the upcoming Second Edition.*
+
+The Baptists didn't always confess Westminster. In 1644 seven churches in London wrote a confession of their own, and I think it is more Baptist than the one most Reformed Baptists hold today, the 1689, which Bob called "a mere re-statement of Westminster with a very few omissions and revisions." The difference is huge.[^m-1644-1689]
+
+| | 1644 London Confession | 1689 Second London Confession |
+|---|---|---|
+| The Sabbath | No article | One day in seven, "binding all men, in all ages" (22.7) |
+| The covenant of works | Never named | Named (19.6; 20.1) |
+| The law and the believer | No article | The moral law "a rule of life" that "directs and binds them" (19.6) |
+| Adam's guilt | Never said to be imputed | "the guilt of the sin was imputed... to all their posterity" (6.3) |
+| Free will | No article | A chapter of its own; Adam "unstable, so that he might fall" (9.2) |
+| The gospel to sinners | "absolutely free," with no "terrors of the Law, or preceding ministry of the Law" | No matching article |
+| Sanctification | "all believers are a holy and sanctified people" | Lusts "more and more weakened," graces "more and more quickened" (13.1) |
+
+Both confessions say Christ died for the elect, and both still have Adam created upright and the angels falling first. But the 1644 says the gospel to be preached to all men is "that Jesus is the Christ," and that Christ by His death brought salvation "only for the elect." In forty-five years the fence went up, and the Baptists climbed inside it.
+
+<!-- ED2:END -->
+
 This book derives everything from Scripture. Not from Augustine, not from Calvin, not from the Westminster Confession, not from any creed, confession, or catechism. From the text.
 
 The sentence comes from Hebrews 11:3 (*"things which are seen were not made of things which do appear"*), Colossians 1:17 (*"by him all things consist"*), Acts 17:28 (*"in him we live, and move, and have our being"*), and Isaiah 45:7 (*"I make peace, and create evil"*). Every chapter traces back to Scripture through the derivation map in Appendix B. Every position is derived, not inherited. Every objection is answered from the text, not from the tradition. No confession is required. No tradition is assumed.
@@ -112,4 +132,6 @@ The following passages speak to the themes of this appendix and are commended to
 [^m-solas]: The Reformers taught what all five say, but none of them wrote the five down as one list. In 1916 the Lutheran professor Theodore Engelder wrote of "The Three Principles of the Reformation: Sola Scriptura, Sola Gratia, Sola Fides," and the five were gathered together only in the twentieth century. Bob Higby put it this way: "Though these were not all 'packaged' together as a unitary confessional teaching until the 20th century, all were part and parcel of what has been called the Reformation." Theodore Engelder, in W. H. T. Dau, ed., *Four Hundred Years* (St. Louis: Concordia, 1916), 97; Bob Higby, "The End of the Five Solas Reformation," pristinegrace.org, 2019. *New in the upcoming Second Edition.*
 
 [^m-bob-westminster]: Bob Higby, "The Westminster Confession of Faith," pristinegrace.org, 2019. *New in the upcoming Second Edition.*
+
+[^m-1644-1689]: *A Confession of Faith of seven congregations or churches of Christ in London* (1644; 2nd printing, London, 1646); *The Second London Baptist Confession of Faith* (1677; adopted 1689). Bob Higby's line is from "The Westminster Confession of Faith," pristinegrace.org, 2019. *New in the upcoming Second Edition.*
 
