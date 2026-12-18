@@ -58,6 +58,10 @@ Council of Carthage (418). Canon 110 of the African Code, on the baptism of infa
 
 Twisse, William. *An Examination of Mr. Cotton's Analysis of Romans Nine.* Seventeenth century. On a fall "from that estate of innocency"; quoted in Chapter 11. *New in the upcoming Second Edition.*
 
+*A Confession of Faith of seven congregations or churches of Christ in London, which are commonly, but unjustly, called Anabaptists.* 1644; 2nd printing, London, 1646. Text at pristinegrace.org. Quoted in Chapter 19 and Appendices A8 and M. *New in the upcoming Second Edition.*
+
+*The Gospel Standard Articles of Faith.* Text at pristinegrace.org. Articles IV, XII, XV, XVI, XXIV, XXVI, XXIX and XXXV quoted in Chapter 19. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 ## The Lineage of the Lucifer Myth

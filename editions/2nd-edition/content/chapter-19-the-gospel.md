@@ -184,6 +184,31 @@ Every man in this family tree preached Christ, and I'll sit down at the table wi
 
 <!-- ED2:END -->
 
+<!-- ED2:START "The Men Who Refused the Offer" section, added in the Second Edition, December 2026 -->
+
+## The Men Who Refused the Offer
+
+*This section is new in the upcoming Second Edition.*
+
+Not everybody took the offer. In England the Strict Baptists who gathered around William Gadsby, J. C. Philpot and the magazine they called *The Gospel Standard* refused it, and they paid for it with the name hyper-Calvinist. Their Articles of Faith say it plainly: "We deny duty faith and duty repentance," and while the gospel is "to be preached in or proclaimed to all the world," they "deny offers of grace." They also wrote that "the Believer's Rule of conduct is the gospel, and not the law."[^c19-gs] I agree with every one of those sentences. In my early days I used their Articles, along with the 1644 and the Goat Yard confession.
+
+But they put something back at the door. Their articles say the invitations of the gospel are "intended only for those who have been made by the blessed Spirit to feel their lost state as sinners." They describe the Law applied to the sinner's conscience, "feelingly condemning him," and a man brought to "black despair" before he reaches full assurance.[^c19-gs] They took the offer away and left a qualification in its place. The sinner no longer has to accept Christ, but he has to feel lost enough first.
+
+Nearly two centuries earlier, the seven London churches of 1644 had already said it better. "The tenders of the Gospel to the conversion of sinners," they wrote, are "absolutely free, no way requiring, as absolutely necessary, any qualifications, preparations, terrors of the Law, or preceding ministry of the Law, but only and alone the naked soul, as a sinner and ungodly to receive Christ."[^c19-1644] They still called it a tender, and they never took up duty faith. Each confession got right what the other missed.
+
+| | 1644 London Confession | Gospel Standard Articles |
+|---|---|---|
+| Who the gospel is for | "the naked soul, as a sinner and ungodly" | those "made... to feel their lost state" (XXIV) |
+| Adam and his race | no federal head; "all since the Fall are conceived in sin" | the whole race "guilty of, Original Sin" (IV) |
+| The law before Christ | no "terrors of the Law, or preceding ministry of the Law" | "the Law... feelingly condemning him" (XII) |
+| The offer | the gospel's "tenders" | "we deny offers of grace" (XXIX) |
+| Assurance | "justified from all their sins, past, present, and to come" | "black despair," then "full assurance" (XXXV) |
+| The Lord's table | no restriction | immersed believers only (XV) |
+
+I'll take the 1644's door and the Gospel Standard's proclamation. The gospel is the announcement of what Christ has finished, told to every man, and nothing stands at the door but Christ.
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"2 Corinthians 5:20 proves the gospel is a sincere offer to all people."**
@@ -270,3 +295,7 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c19-bob-amyraut]: Bob Higby, "The Destructive Teaching of Hypothetical Universalism," pristinegrace.org, 2005. *New in the upcoming Second Edition.*
 
 [^c19-schaff-herzog]: E. F. Karl Müller, "Amyraut, Moïse," in *The New Schaff-Herzog Encyclopedia of Religious Knowledge*, ed. Samuel Macauley Jackson (1908-1914; repr. Grand Rapids: Baker, 1951), 1:160-61. *New in the upcoming Second Edition.*
+
+[^c19-gs]: *The Gospel Standard Articles of Faith*, Articles IV, XII, XV, XVI, XXIV, XXVI, XXIX, XXXV. *New in the upcoming Second Edition.*
+
+[^c19-1644]: *A Confession of Faith of seven congregations or churches of Christ in London* (1644; 2nd printing, London, 1646). *New in the upcoming Second Edition.*

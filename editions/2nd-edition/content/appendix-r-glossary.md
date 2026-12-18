@@ -741,6 +741,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Gospel Standard Baptists.** The English Strict Baptists gathered around William Gadsby, J. C. Philpot and the magazine *The Gospel Standard*, begun in 1835. Their Articles of Faith deny duty faith and offers of grace and make the gospel, not the law, the believer's rule, and the framework agrees with them on all three. They also hold the whole race guilty of Adam's sin, and they reserve the gospel's invitations for sinners first made to feel their lost state, which puts a qualification back at the door. See Duty faith, Free offer, Hyper-Calvinism, Sensible sinner, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Gottschalk of Orbais.** Ninth-century Saxon monk who taught double predestination, God's predestination of the elect to life and of the reprobate to death, and that the Son of God died only for the elect. He was condemned at Mainz (848) and Quierzy (849), scourged nearly to death, made to burn his book, and imprisoned at Hautvillers for twenty years, where he died unrecanted (868 or 869). He tied reprobation to sins God foresaw and did not teach that God authored the sin itself; the framework goes further. See Absolute predestination, Equal ultimacy, Particular redemption, Orange, Council of, and Chapter 5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1566,6 +1572,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Semper reformanda.** Latin, "always reforming," usually quoted as *ecclesia reformata, semper reformanda*, "the church reformed, always being reformed." The idea is usually traced to the Dutch Reformed churches of the seventeenth century, though the full phrase as now quoted is later. The framework holds the principle and charges the Reformed churches with keeping the phrase and dropping the practice. They built confessions that function as a magisterium, and Appendix M gives the five solas back without the fence. See Sola Scriptura, Appendix M, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Sensible sinner.** A sinner who has been made to feel, to be "sensible" of, his lost state. Some Strict Baptists restrict the gospel's invitations to him, and the Gospel Standard Articles say they are "intended only for those who have been made by the blessed Spirit to feel their lost state as sinners." The framework rejects the restriction. The 1644 London confession required "only and alone the naked soul, as a sinner and ungodly," and the gospel is proclaimed to every man as finished fact. See Gospel Standard Baptists, Preparatory grace, Proclamation, and Chapter 19. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
