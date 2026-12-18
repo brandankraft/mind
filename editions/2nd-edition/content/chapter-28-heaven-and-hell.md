@@ -226,6 +226,28 @@ Naked unto their shame among their enemies. Aaron had made them naked. The cover
 
 Exodus 32 is not just a story about idolatry. It is a preview of the final state of the reprobate. The shame is the primary experience. The exposure is total. The enemies are watching. And the final state is that day extended forever.
 
+<!-- ED2:START Exodus 33, the clift of the rock, added in the Second Edition, December 2026 -->
+
+*The next paragraphs are new in the upcoming Second Edition.*
+
+Then turn the page. In the very next chapter, the man who came down to a naked camp goes back up and asks for the one thing no man had ever been given. *"And he said, I beseech thee, shew me thy glory"* (Exodus 33:18). God's answer is the other half of the picture.
+
+*"And he said, I will make all my goodness pass before thee, and I will proclaim the name of the LORD before thee; and will be gracious to whom I will be gracious, and will shew mercy on whom I will shew mercy."* (Exodus 33:19)
+
+Moses asked to see the glory, and the first thing God gave him was election. Paul quotes this verse in Romans 9:15, in the middle of Jacob and Esau, because he knew what it was. Robert Reymond saw what the word *glory* means here. By it, he wrote, God intended "his goodness (that is, his mercy and compassion), but a mercy and compassion which he sovereignly administers as he wills."[^c28-reymond-glory] The glory Moses asked to see is mercy given to whom God wills. Moses heard what the glory was before he saw any of it.
+
+Then God told him the limit. *"Thou canst not see my face: for there shall no man see me, and live"* (Exodus 33:20). Nine verses earlier the same chapter says that *"the LORD spake unto Moses face to face, as a man speaketh unto his friend"* (Exodus 33:11). Moses had the friendship and the conversation, and the face itself was still behind the glass. That is the elect man in this life. He is as near to God as any man has been, and the glass is still up.
+
+So God covered him. *"And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by: And I will take away mine hand, and thou shalt see my back parts: but my face shall not be seen"* (Exodus 33:22-23). Adam hid himself among the trees. Moses was put in the rock by God, and God's own hand was the covering. Paul tells us what the rock in the wilderness was: *"that Rock was Christ"* (1 Corinthians 10:4). The church has sung it for two hundred and fifty years, "Rock of Ages, cleft for me, let me hide myself in thee." Augustus Toplady wrote that hymn, and he is one of the best teachers of grace I have ever read. Two stanzas later he comes to the rock the only way any sinner comes: "Nothing in my hand I bring; simply to thy cross I cling; naked, come to thee for dress."[^c28-toplady] Adam sewed his own dress out of fig leaves. Toplady came naked, and God dressed him.
+
+Put the two chapters side by side. In Exodus 32 the people stand naked unto their shame among their enemies, with nothing over them, and three thousand of them die before sunset. In Exodus 33 one man stands in a clift of the rock under the hand of God while the glory goes by, and he lives. It is the same mountain, the same God, and the same season of Israel's history. The difference is the covering. Moses saw the glory and lived because God hid him in the Rock first. Both halves of the final state are there in miniature, written on facing pages.
+
+Even then, Moses saw only the back, and the face waited. *"No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him"* (John 1:18). The face Moses was refused is the face of Christ. God *"hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ"* (2 Corinthians 4:6). At the end the refusal is lifted: *"And they shall see his face; and his name shall be in their foreheads"* (Revelation 22:4). That is what Paul means by *"then face to face"* (1 Corinthians 13:12). What Moses asked for on Sinai, every one of the elect will be given, and every one of them will live.
+
+The story has one more scene, and Paul builds on it. When Moses came down from that mountain, *"the skin of his face shone"* (Exodus 34:29), and he put a veil over it. Paul reads that veil in 2 Corinthians 3, and he ends the chapter like this: *"But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, even as by the Spirit of the Lord"* (2 Corinthians 3:18). The King James has *glass* in both places, and Paul's other glass verse sits on top of Exodus 34. In 1 Corinthians 13 the glass is dark, and we know in part. In 2 Corinthians 3 the believer already looks with open face, and what he sees is changing him. Both are true in this life. Under the Spirit the glass thins, and it doesn't come all the way down until *"we shall see him as he is"* (1 John 3:2).
+
+<!-- ED2:END -->
+
 This is arguably the most precise description of the final state the framework can produce. Not fire as the primary experience, though the imagery of fire is real. Not torture as an end in itself, though the measured curse of the law is real. But the permanent, conscious, inescapable experience of the glass coming down for everyone, and the difference between glory and shame being the presence or absence of two things: Christ's covering and the firmware to handle the exposure.
 
 The glass came down. For both. The covering made the difference. And both were authored before the first fig leaf was sewn.
@@ -364,6 +386,12 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **The feast of the redeemed -- the elect celebrating in God's presence:** Isa. 25:6-8; Rev. 19:7-9; Matt. 22:1-14; Matt. 8:11; Luke 13:29; Luke 14:15-24; Rev. 21:4.
 
+<!-- ED2:START Exodus 33 study group, added in the Second Edition, December 2026 -->
+
+**The glory Moses could not see, and the face we shall see:** Ex. 33:11; Ex. 33:18-23; Ex. 34:5-7; Ex. 34:29-35; John 1:18; Rom. 9:15; 1 Cor. 10:4; 2 Cor. 3:13-18; 2 Cor. 4:6; 1 John 3:2; Rev. 22:4.
+
+<!-- ED2:END -->
+
 
 [^c28-calvin]: John Calvin, *Institutes of the Christian Religion* III.25.12, trans. Henry Beveridge.
 
@@ -372,3 +400,7 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c28-athenagoras]: Athenagoras of Athens, *On the Resurrection of the Dead* (2nd c.). The attribution of the "first dogmatizing" to him is the objector's framing, hedged with "arguably."
 
 [^c28-fudge]: Edward William Fudge, *The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment,* 3rd ed. (Eugene, OR: Cascade Books, 2011). The standard modern statement of conditional immortality (annihilationism), arguing the final punishment is the irreversible destruction of the whole person from the *apollumi* and *olethros* texts, the consuming fire of Isaiah 66:24, and the Edom-smoke of Isaiah 34:10 behind Revelation 14:11. The objection above is built from Fudge's exegetical case.
+
+[^c28-reymond-glory]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 7, "The Names and Nature of God," in the "Excursus on God's Glory." *New in the upcoming Second Edition.*
+
+[^c28-toplady]: Augustus Toplady, "A Living and Dying Prayer for the Holiest Believer in the World," *The Gospel Magazine*, March 1776, the hymn now known as "Rock of Ages." Four of its lines had appeared in the same magazine in October 1775. *New in the upcoming Second Edition.*

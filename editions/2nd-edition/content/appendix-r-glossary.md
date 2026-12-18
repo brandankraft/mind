@@ -1131,7 +1131,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Kabod.** Hebrew, "glory." The root means *heavy*, and glory is weight: a man's glory is what gives him weight. Moses asked, *"shew me thy glory"* (Exodus 33:18). Paul, who read Hebrew, joins the two ideas in *"a far more exceeding and eternal weight of glory"* (2 Corinthians 4:17). The Greek counterpart is *doxa*, from which *doxology* comes. See Doxology, Soli Deo Gloria, and Chapter 29. *New in the upcoming Second Edition.*
+**Kabod.** Hebrew, "glory." The root means *heavy*, and glory is weight: a man's glory is what gives him weight. Moses asked, *"shew me thy glory"* (Exodus 33:18). Paul, who read Hebrew, joins the two ideas in *"a far more exceeding and eternal weight of glory"* (2 Corinthians 4:17). The Greek counterpart is *doxa*, from which *doxology* comes. See Doxology, Soli Deo Gloria, and Chapters 28 and 29. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
