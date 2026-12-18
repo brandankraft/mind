@@ -111,6 +111,11 @@ dropped or moved. The word check ignores song chips (the reader's chip markup is
 itmog's `inject_song_chips.py` reads the ENGINE's `transform_song_links.py` (it used PristineGrace's old copy, which
 lacked 6 Thin Places chips); its `MARKER_OVERRIDES` are keyed by the engine's marker text.
 
+**A page new to the book (2026-12-18, Appendix T).** Wrap the whole page in one ED2 region with a title, and add its
+letter to the engine's appendix lists. The sync copies it and adds its `chapters.json` entry after the page before it in
+the build's order (says `new entry`). The sidebar letter comes from the slug. What's New lists it as one "New appendix"
+entry and counts it. Add the page to itmog's `sitemap.xml` by hand.
+
 **Small edits outside ED2 markers are not copied.** A changed word in an unmarked
 paragraph (Appendices B and O went from twenty-three to twenty-four costumes) has to be
 made by hand in the live page too, then `python3 scripts/build_search_index.py`. Such
