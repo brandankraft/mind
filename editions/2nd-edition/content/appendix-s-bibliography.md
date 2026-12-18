@@ -454,6 +454,8 @@ Darby, John Nelson. *The Collected Writings of J. N. Darby.* Edited by William K
 
 Edwards, Morgan. *Two Academical Exercises on Subjects Bearing the Following Titles; Millennium, Last-Novelties.* Philadelphia, 1788. Text at https://pre-trib.org. A Baptist who put the rapture three and a half years before the millennium. Quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
 
+Hassell, Cushing Biggs, and Sylvester Hassell. *History of the Church of God, from the Creation to A.D. 1885.* Middletown, N.Y.: Gilbert Beebe's Sons, 1886. https://archive.org/details/cu31924029245128. A Primitive Baptist history. Page 636 condemns Daniel Parker's teaching and traces sin to the abuse of free will. Quoted and answered in the Chapter 12 objection on Daniel Parker. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Hegel, Georg Wilhelm Friedrich. *Phenomenology of Spirit.* 1807. Hegel's absolute idealism became the foundation of liberal Protestant theology and the reason the Reformed world rejected idealism entirely. See Appendix J.
@@ -497,6 +499,8 @@ Milton, John. *Paradise Lost.* 1667. Public-domain text via Project Gutenberg, h
 <!-- ED2:START -->
 
 *Morning Watch, The; or, Quarterly Journal on Prophecy, and Theological Review.* Vol. 2. London, 1830. https://archive.org/details/1830-morning-watch-v-2. The prophecy journal of Edward Irving's circle. The September issue, page 514, is quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
+
+Parker, Daniel. *Views on the Two Seeds: Taken from Genesis, 3d Chapter, and Part of the 15th Verse.* Vandalia, Ill.: Robert Blackwell, 1826. With *A Supplement or Explanation of My Views on the Two Seeds* and *The Second Dose of Doctrine on the Two Seeds* (Vincennes, Ind.: Elihu Stout, 1826). Scanned at the Southern Baptist Theological Seminary, https://hdl.handle.net/10392/6478. The founding text of the Two-Seed-in-the-Spirit Predestinarian Baptists, answered in Chapter 12 as a position this book rejects. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

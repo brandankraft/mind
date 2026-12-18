@@ -34208,6 +34208,11 @@
    {
     "phrase": "Manichaeism teaches two *independent*, co-equal cosmic powers",
     "section": "Chapter 12"
+   },
+   {
+    "phrase": "That gives evil a source of its own, which is the very dualism this chapter rejects",
+    "section": "Chapter 12",
+    "edition": 2
    }
   ],
   "sub": "charge rebutted",
@@ -64162,6 +64167,27 @@
   ],
   "see_also": [
    "Work and wages"
+  ]
+ },
+ {
+  "term": "Parker, Daniel",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "In 1826 a frontier Baptist preacher named Daniel Parker printed a pamphlet",
+    "section": "Chapter 12",
+    "edition": 2
+   },
+   {
+    "phrase": "they believe the seed is physical instead of spiritual",
+    "section": "Chapter 12",
+    "edition": 2
+   }
+  ],
+  "sub": "Two-Seed-in-the-Spirit Predestinarian Baptists",
+  "see_also": [
+   "Manichaeism",
+   "Dualism"
   ]
  }
 ]

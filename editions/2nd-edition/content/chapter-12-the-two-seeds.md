@@ -184,6 +184,20 @@ Hold both: the reality and the experience, the theology and the feeling. That's 
 
 Exactly backwards. The full rebuttal is in the body of this chapter, but the short version: Manichaeism requires two *independent* powers. This system has one. Satan is not God's rival. He is God's instrument. One Author, two seeds, zero dualism.
 
+<!-- ED2:START "Daniel Parker's Two-Seed heresy" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"This is just Daniel Parker's Two-Seed heresy."**
+
+In 1826 a frontier Baptist preacher named Daniel Parker printed a pamphlet called *Views on the Two Seeds*. Churches split over it, and the ones that followed him became the Two-Seed-in-the-Spirit Predestinarian Baptists. So when a Primitive Baptist sees "two seeds" in this book, Parker is the first name that comes to his mind, and I understand why. But Parker and I part ways on the point that matters most, and he said so himself. He wrote that his view "stands or falls" on two points, and the second was that the mystery of iniquity is "self existent, as to its nature, and that the nature or first cause of sin and transgression never flowed nor proceeded from God."[^c12-parker-dose] He also wrote, "God never created a set of beings, neither directly nor indirectly, that he suffered to be taken from him, and made the subject of his eternal wrath and indignation."[^c12-parker-views] That gives evil a source of its own, which is the very dualism this chapter rejects. God created the serpent and his seed as surely as He created Adam (Chapter 13), and He tells us, *"I make peace, and create evil"* (Isaiah 45:7).
+
+Parker's seeds also came by birth. He taught that the non-elect "were not created in Adam" but came into the world "as the product of sin," when the serpent's seed was passed to Eve through her husband. The seeds in this book aren't bloodlines. Jacob and Esau had the same father and the same womb (Appendix A8). When somebody on my old forum first likened us to Parker in 2005, I put the difference in one line: *"they believe the seed is physical instead of spiritual."*
+
+The Primitive Baptist historian Sylvester Hassell condemned Parker's teaching of "the actual existence from eternity to eternity of Satan." He was right about the doctrine. Whether Parker himself was resting in Christ is God's business, not mine (Chapter 30). But Hassell's own answer was that sin "originated in the abuse of the free-will that God first gave to His responsible creatures."[^c12-hassell] Both men kept evil out of God's hands. Parker gave it to an eternal devil, and Hassell gave it to the creature's will. Isaiah gives it to God.
+
+<!-- ED2:END -->
+
 **"John 8:44 is metaphorical. Jesus is saying they ACT like the devil, not that they ARE his children."**
 
 In a framework where the ontological difference between the seeds is taught from Genesis 3:15 forward, and where the seed of the serpent is a distinct spiritual category announced by God Himself in the garden, "your father the devil" is ontological, not behavioral. Christ is telling the Pharisees *what they are*. And He describes their father: "He was a murderer from the beginning, and abode not in the truth, because there is no truth in him." The devil was a liar from the *beginning*. Not from the moment he fell. From the beginning. He never fell. He was created evil (Chapter 13). And the children bear the father's nature.
@@ -220,3 +234,9 @@ The following passages speak to the themes of this chapter and are commended to 
 
 
 [^c12-straw]: Martin Luther, *Preface to the New Testament* (1522): James is "a right strawy epistle" (*eyn rechte stroern Epistel*). The line appears in the 1522 edition and was dropped from later printings. English: *Luther's Works*, vol. 35 (Philadelphia: Muhlenberg, 1960), 362.
+
+[^c12-parker-dose]: Daniel Parker, *The Second Dose of Doctrine on the Two Seeds* (Vincennes, Ind.: Elihu Stout, 1826), 4. *New in the upcoming Second Edition.*
+
+[^c12-parker-views]: Daniel Parker, *Views on the Two Seeds: Taken from Genesis, 3d Chapter, and Part of the 15th Verse* (Vandalia, Ill.: Robert Blackwell, 1826), 4. The non-elect "were not created in Adam": 7. *New in the upcoming Second Edition.*
+
+[^c12-hassell]: Cushing Biggs Hassell and Sylvester Hassell, *History of the Church of God, from the Creation to A.D. 1885* (Middletown, N.Y.: Gilbert Beebe's Sons, 1886), 636. *New in the upcoming Second Edition.*

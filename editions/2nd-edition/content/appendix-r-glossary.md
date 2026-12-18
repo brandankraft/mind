@@ -921,6 +921,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Paradox.** An apparent contradiction that holds two truths in tension without collapsing one into the other. The framework lives comfortably with paradox because it expects the rendering to look paradoxical from inside while the Author sees no contradiction at all. Absolute predestination and real human choice; one Person and two natures; the immutable God who *"purchased [the church] with his own blood"* (Acts 20:28) -- each is a paradox at the frame level and a unity from the Author's seat. The framework refuses to dissolve a biblical tension to satisfy a Greek demand for tidiness. See Compatibilism, Communicatio idiomatum, Determinism, and Chapters 5 and 6.
 
+<!-- ED2:START -->
+
+**Parker, Daniel.** Frontier Baptist preacher whose pamphlet *Views on the Two Seeds* (1826) gave rise to the Two-Seed-in-the-Spirit Predestinarian Baptists. He taught that the mystery of iniquity is self-existent and never came from God, and that the non-elect were not created in Adam but came by birth as the serpent's seed. The framework holds the reverse on both counts: God created both seeds, and the seeds are spiritual, not bloodlines. See Seed of the serpent / Seed of the woman, Manichaeism, Chapter 12, and Chapter 13. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Partakers of the divine nature.** The promise of 2 Peter 1:4 -- *"that by these ye might be partakers of the divine nature, having escaped the corruption that is in the world through lust."* Not a license for divinization but a description of real participation: the elect, united to Christ and indwelt by the Spirit, are made sharers in God's life and holiness and conformed to His image. In the framework's idiom the creature is a thought never separate from the Thinker (the no-gap), so it can genuinely partake of His life while remaining ontologically distinct -- the thought shares the Thinker's life without ever becoming the Thinker. A creature raised to share God's incorruptible life, never a creature made God. See Theosis (deification), Union with Christ, Glorification, Higher resolution rendering, and Chapter 29.
 
 **Partial preterism.** The position that much apocalyptic language was fulfilled in AD 70, but the second coming and resurrection remain future. See Chapter 27.
