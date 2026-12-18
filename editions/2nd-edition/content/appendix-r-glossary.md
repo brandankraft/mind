@@ -2111,13 +2111,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Total inability.** The framework's preferred name for total depravity: the natural man *cannot* (not merely *will not*) receive the things of the Spirit (1 Corinthians 2:14). The capacity is absent, not just the willingness -- the boot parameters do not support it. No argument at the application layer can rewrite firmware-level settings; reason cannot rewrite its own operating system. This is why apologetics clears the ground but cannot plant the seed: only the Spirit has root access. See Boot parameters, Root access, Firmware flash, TULIP, and Chapters 16 and 25.
 
-**Traducianism.** The view that the soul is propagated from the parents along with the body, passed down the generations like a biological inheritance. The framework rejects it, as it rejects every inheritance mechanism for the soul. Each person is authored directly -- a specific thought in the Mind of God, *"shapen in iniquity"* (Psalm 51:5) by the Author, not handed a corrupted substance by Adam through the bloodline. The sinful nature is installed, not inherited. See Federal headship, Inherited guilt, Adam created sinful (not righteous), Four-layer model, and Chapter 11.
-
-<!-- ED2:START -->
-
-**Traducianism.** The teaching, going back to Tertullian, that each soul comes from the parents along with the body, so that Adam's sin travels down the family line. The framework rejects it as a theodicy built to keep God from authoring the nature a man is born with. God forms each spirit directly. See Creationism (of the soul), Original sin, and Chapter 11. *New in the upcoming Second Edition.*
-
-<!-- ED2:END -->
+**Traducianism.** The view, going back to Tertullian, that the soul is propagated from the parents along with the body, passed down the generations like a biological inheritance. It was built to carry Adam's sin down the family line, and the framework reads it as a theodicy, made to keep God from authoring the nature a man is born with. The framework rejects it, as it rejects every inheritance mechanism for the soul. Each person is authored directly -- a specific thought in the Mind of God, *"shapen in iniquity"* (Psalm 51:5) by the Author, not handed a corrupted substance by Adam through the bloodline. The sinful nature is installed, not inherited. See Creationism (of the soul), Federal headship, Inherited guilt, Original sin, Adam created sinful (not righteous), Four-layer model, and Chapter 11.
 
 <!-- ED2:START -->
 
