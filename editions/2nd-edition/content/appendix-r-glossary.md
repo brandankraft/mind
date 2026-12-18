@@ -515,6 +515,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Erasmus, Desiderius.** Dutch humanist scholar (c. 1466-1536) who edited the Greek New Testament that became the basis of the Textus Receptus. In *On the Freedom of the Will* (1524) he defended free will against Luther and said he would go over to the Skeptics if Scripture and the church allowed it. Luther answered in *The Bondage of the Will* (1525): "Take away assertions, and you take away Christianity." The framework reads their quarrel as the paradox controversy four centuries early, with Erasmus where Van Til stood and Luther where Clark stood. See Paradox theology, Clark, Gordon, Van Til, Cornelius, Textus Receptus, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Eschatological feast.** The marriage supper of the Lamb (Revelation 19:9). The central image of the higher resolution rendering in this book: bodies, food, wine, reunion, intimacy, worship, covenant. The framework reads it as the literal landing of the covenant renewed at higher resolution, not as a metaphor for disembodied spiritual bliss. See Chapters 28 and 29, and Appendix A6.
 
 **Eschatology.** The doctrine of last things. The framework is amillennial, partial-preterist, and historicist: the thousand years is the current church age, the man of sin and the tribulation are not parked in the future, and the final state is the two-consequences position. The end is the rendering raised to full resolution. See Amillennialism, Partial preterism, Historicism, Two-consequences position, Higher resolution rendering, and Chapter 27 and Appendix A6.

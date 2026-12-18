@@ -64533,5 +64533,87 @@
   "see_also": [
    "Council of Orange (529)"
   ]
+ },
+ {
+  "term": "Erasmus, Desiderius",
+  "edition": 2,
+  "sub": "against Luther on free will and assertions",
+  "locations": [
+   {
+    "phrase": "In 1524 Erasmus wrote a book against Luther on free will",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "Erasmus held, as Van Til did, that we can't truly know God's mind for certain on anything",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Luther, Martin",
+   "Paradox theology"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "edition": 2,
+  "sub": "Bondage of the Will, against Erasmus",
+  "locations": [
+   {
+    "phrase": "Take away assertions, and you take away Christianity",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Erasmus, Desiderius",
+   "Paradox theology"
+  ]
+ },
+ {
+  "term": "Paradox theology",
+  "edition": 2,
+  "sub": "Luther and Erasmus before Clark and Van Til",
+  "locations": [
+   {
+    "phrase": "The fight is older than Clark and Van Til",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Erasmus, Desiderius"
+  ]
+ },
+ {
+  "term": "Downgrade Controversy",
+  "edition": 2,
+  "sub": "peace over truth, as with Erasmus",
+  "locations": [
+   {
+    "phrase": "The Baptist Union Council wanted the same peace in Spurgeon's day",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Erasmus, Desiderius"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "edition": 2,
+  "sub": "on Luther, Erasmus, Clark and Van Til",
+  "locations": [
+   {
+    "phrase": "Bob Higby saw the likeness years ago",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Erasmus, Desiderius"
+  ]
  }
 ]

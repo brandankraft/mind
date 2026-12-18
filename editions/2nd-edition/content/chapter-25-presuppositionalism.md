@@ -166,6 +166,10 @@ Cornelius Van Til taught that, and he meant it. He wrote, "All the truths of the
 
 The two questions came to a head together. In 1944 Gordon Clark was examined for ordination in the Orthodox Presbyterian Church, and a dozen men, Van Til among them, filed a complaint. They charged that for Clark, divine sovereignty and human responsibility present "no difficulty for his thinking" and are "easily reconcilable before the bar of human reason." They also charged that his "rationalism" kept him from the teaching that "God sincerely offers salvation in Christ to all who hear, reprobate as well as elect."[^c25-complaint] So the paradox and the offer came in the same complaint, and that's no accident. The offer needs the paradox. Four years later a committee of that church wrote that "we should not entertain, however, any prejudice against the notion that God desires or has pleasure in the accomplishment of what he does not decretively will." The General Assembly didn't adopt it. It sent the report down to the churches "for earnest study."[^c25-opc] Clark's answer was that "truth is the same for God and man."[^c25-clark-truth] I stand with Clark.
 
+The fight is older than Clark and Van Til. In 1524 Erasmus wrote a book against Luther on free will, and in it he said that if the authority of the Scriptures and the decrees of the church allowed it, he would go over to the Skeptics. Luther answered him in *The Bondage of the Will*: "Take away assertions, and you take away Christianity." And then, "The Holy Spirit is not a Sceptic, nor are what he has written on our hearts doubts or opinions, but assertions more certain, and more firm, than life itself and all human experience."[^c25-luther] Luther also saw what Erasmus wanted. He told him that he had come in "as an intermediate peace-maker," and that for him it mattered "not what is believed by any one, any where, if the peace of the world be but undisturbed." The Baptist Union Council wanted the same peace in Spurgeon's day (Chapter 30).
+
+Bob Higby saw the likeness years ago. He wrote that Luther's controversy with Erasmus "is very much like the Van Til/Clark controversy and many of the arguments on both sides are the same." Luther held, as Clark did, that God's truth can be known as far as God has chosen to reveal it. Erasmus held, as Van Til did, that we can't truly know God's mind for certain on anything.[^c25-bob-luther]
+
 I admire Van Til. He saw that there is no neutral ground, and he spent his life showing unbelievers that they were standing on God's ground to argue against Him (see "No Neutral Ground," above). He's my brother. But his paradox gave the church a way to preach two things at once and call it humility. When I can't resolve something, I say that I don't know yet. That's a different thing from saying it can't be resolved. *"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever"* (Deuteronomy 29:29). What God has revealed doesn't contradict itself.
 
 <!-- ED2:END -->
@@ -263,4 +267,8 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c25-opc]: "Report of the Committee on the Free Offer of the Gospel," majority report (Arthur W. Kuschke Jr., John Murray, Ned B. Stonehouse), Fifteenth General Assembly of the Orthodox Presbyterian Church, 1948, https://opc.org/GA/free_offer.html. *New in the upcoming Second Edition.*
 
 [^c25-clark-truth]: Gordon H. Clark, in Ronald H. Nash, ed., *The Philosophy of Gordon H. Clark,* 76, as quoted in Crampton, "Does the Bible Contain Paradox?" *New in the upcoming Second Edition.*
+
+[^c25-luther]: Martin Luther, *The Bondage of the Will* (1525), Sect. I-II, trans. Henry Cole (1823). Erasmus's book was *On the Freedom of the Will* (1524). *New in the upcoming Second Edition.*
+
+[^c25-bob-luther]: Robert R. Higby, post on the author's forum, April 25, 2006. *New in the upcoming Second Edition.*
 
