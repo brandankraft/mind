@@ -104,6 +104,12 @@ shifts, including in pages that aren't copied. The script now gives those live p
 build's numbers (anchors only, and only where the surrounding words match). It should end
 with `0 anchor misses`.
 
+**New terms add anchors to untouched pages (2026-12-18).** A new glossary term discussed in a First Edition chapter
+puts a new `glx-` anchor there (71 language terms added 14 anchors in 9 pages). The sync inserts each one where the build
+has it, pairing anchors by kind and the words after them, and says `added N`. It still refuses a page whose anchors were
+dropped or moved. The word check ignores song chips: the reader's chips come from itmog's `inject_song_chips.py`, whose
+list is PristineGrace's `scripts/transform_song_links.py`, and that list lacks 6 Thin Places chips the engine has.
+
 **Small edits outside ED2 markers are not copied.** A changed word in an unmarked
 paragraph (Appendices B and O went from twenty-three to twenty-four costumes) has to be
 made by hand in the live page too, then `python3 scripts/build_search_index.py`. Such
