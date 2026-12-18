@@ -20792,6 +20792,11 @@
    {
     "phrase": "The grace was older than the shame",
     "section": "Appendix A7"
+   },
+   {
+    "phrase": "Grace runs one way",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -25408,6 +25413,11 @@
    {
     "phrase": "A Hindu who senses that reality is more than material is brushing against idealism",
     "section": "Appendix A9"
+   },
+   {
+    "phrase": "Its purest form is the school called Advaita Vedanta",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "sub": "brushing against idealism",
@@ -25820,6 +25830,11 @@
    },
    {
     "phrase": "He found the floor. What he hasn't found is Who",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "India had a mind-first universe long before Berkeley was born",
     "section": "Appendix J",
     "edition": 2
    }
@@ -26720,6 +26735,11 @@
    {
     "phrase": "Two imputations. One exchange.",
     "section": "Chapter 15"
+   },
+   {
+    "phrase": "That is true, and the gospel is that Someone else did the reaping",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "sub": "of sin to Christ",
@@ -41350,6 +41370,11 @@
     "phrase": "So the floor is the same, and the whole difference is Who",
     "section": "Appendix J",
     "edition": 2
+   },
+   {
+    "phrase": "So the oldest idealists stand on the same floor as the newest",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "sub": "distinguished from operational idealism",
@@ -41358,6 +41383,160 @@
    "Monism",
    "Operational idealism",
    "Creator-creature distinction"
+  ]
+ },
+ {
+  "term": "Advaita Vedanta",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Only Brahman, the one infinite consciousness, is finally real",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "Second, the world is not",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pantheism",
+   "Idealism",
+   "Hinduism"
+  ]
+ },
+ {
+  "term": "Hinduism",
+  "sub": "karma and the uncreated soul",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "To be fair, not every Hindu school says that",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "First, the soul had a beginning",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Advaita Vedanta",
+   "Karma and reincarnation"
+  ]
+ },
+ {
+  "term": "Karma and reincarnation",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Third, karma runs both ways and never stops",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "There is no wheel",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Hinduism",
+   "Grace"
+  ]
+ },
+ {
+  "term": "Vivekananda, Swami",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Swami Vivekananda told his American audience what Hindus believe",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "Fourth, Vivekananda said it is a sin to call a man a sinner",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Hinduism",
+   "Advaita Vedanta"
+  ]
+ },
+ {
+  "term": "Yogananda, Paramahansa",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Twenty-seven years later Paramahansa Yogananda arrived in Boston",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Christ Consciousness"
+  ]
+ },
+ {
+  "term": "Christ Consciousness",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "And the Christ Consciousness that Yogananda taught is the clearest case of the counterfeit",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Yogananda, Paramahansa",
+   "Pantheism"
+  ]
+ },
+ {
+  "term": "Nayaswami, Asha",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "One of its best-known teachers today, Asha Nayaswami",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Yogananda, Paramahansa",
+   "Karma and reincarnation"
+  ]
+ },
+ {
+  "term": "Law of attraction (manifesting)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Its teachers tell people that their thoughts create their reality",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pantheism"
+  ]
+ },
+ {
+  "term": "Sinner, the word",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The word Vivekananda called a libel is the one the Savior came looking for",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Vivekananda, Swami"
   ]
  },
  {
@@ -41522,6 +41701,11 @@
    {
     "phrase": "panpsychism, and Eastern-monist syntheses",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "A last word belongs to the academic cousin",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [

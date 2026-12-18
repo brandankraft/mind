@@ -47,6 +47,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Advaita Vedanta.** Sanskrit, "non-dual" Vedanta. The Hindu school, systematized by Shankara in the eighth century, which holds that only Brahman, the one infinite consciousness, is real, that the world of many things is *maya*, and that the self is Brahman: *tat tvam asi*, "thou art that." The framework shares its first step, mind before matter, and rejects the rest. The soul had a beginning, the world is a good thought God meant, and no creature is God. See Maya, Karma, Pantheism, Divine spark / Christ-consciousness, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Agape / Phileo.** The two Greek words for love most often set side by side. *Agape* (the verb is *agapao*) is the word of John 3:16 and 1 Corinthians 13, and *phileo* is the love of friends. In John 21 Jesus twice asks Peter *agapas me* and then asks *phileis me*, and Peter answers with *phileo* each time. Many preachers read a higher love and a lower one there. The framework doesn't, because a word takes its size from its sentence, and John uses both verbs for the same love: the Father loves the Son with *agapao* in John 3:35 and with *phileo* in John 5:20. Paul uses *agapao* of Demas, *"having loved this present world"* (2 Timothy 4:10). John also says why Peter was grieved: *"because he said unto him the third time."* Peter had denied Christ three times, and Christ asked him three times. Peter's last answer rests on Christ's knowledge, *"Lord, thou knowest all things; thou knowest that I love thee"* (John 21:17). The love-feasts of the early church were called *agapai* (Jude 12, *"feasts of charity"*). See Agape feast, Assurance, All (in Scripture), and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1083,6 +1089,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Karma.** Sanskrit, "action." In Hindu and Buddhist teaching, the law by which a soul's deeds determine its next birth, so that the present is paid for by the past and the future by the present. The framework rejects it. Grace runs one way: Christ reaped what His people sowed (2 Corinthians 5:21), and *"it is appointed unto men once to die, but after this the judgment"* (Hebrews 9:27). There is no wheel. See Advaita Vedanta, Maya, Imputation, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Kastrup, Bernardo.** Philosopher and chairman of the Essentia Foundation, whose analytic idealism holds that there is only one universal consciousness and that living beings are its dissociated alters. He grants that this consciousness may have no plan. The framework honors his case against materialism and answers him at three points: the many come from love and not from a fracture, the Mind at the bottom of reality knows the end from the beginning, and death does not dissolve the self. The sharpest philosopher of the coming consciousness-first rival. See Analytic idealism, Pantheism, Appendix J, and the Bibliography. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1242,6 +1254,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Materialism.** The ontological position that matter is fundamental and mind is emergent. Rejected throughout the framework. See Chapters 1, 17, 25, and Appendix J.
+
+<!-- ED2:START -->
+
+**Maya.** Sanskrit, "illusion" or "appearance." In Advaita Vedanta, the world of many things laid over the one reality of Brahman, so that the world is finally unreal. The framework rejects it. The world is a rendering of a thought God meant, and He called it *"very good"* (Genesis 1:31). He will raise it, not dissolve it. See Advaita Vedanta, Rendering, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **MCT (Modified Covenant Theology).** The theological system named by the author, built on the framework of this book. Distinct from Covenant Theology, Dispensationalism, and New Covenant Theology. See Appendix C.
 
@@ -1438,6 +1456,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Paedobaptism.** Baptizing infants on the basis that water replaces circumcision. Rejected: the Spirit, not water, is the sign. See Chapter 22.
 
 **Panentheism.** The view that the world is part of God's being, or that God depends on the world to be fully God. Rejected, and carefully distinguished from the framework, because it is the charge the framework most anticipates. There are three categories, not two: identity (pantheism), extension (panentheism), and authorship (operational idealism). God does not become the creation and is not extended into it -- He *thinks* it. The Thinker is not the thought; the Author is not the novel. Aseity seals the line: panentheism requires divine dependence on creation, and authorship refuses it at the root. See Pantheism, Aseity, Operational idealism, Author, the, and Appendix J.
+
+<!-- ED2:START -->
+
+**Panpsychism.** The view, defended today by Philip Goff, that consciousness is a basic feature of all matter, down to the smallest particles. It tries to put mind into the world without God, and it cannot say how many small experiences add up to one person, the difficulty called the combination problem. The framework doesn't need it. Matter isn't conscious, because it is rendered by a conscious Author, and consciousness belongs to the persons He authors. See Analytic idealism, Pantheism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Pantheism.** The belief that God IS the creation. Rejected: the Author is not the book. The thought is not the Thinker. The framework's hardest rival, and in the author's forecast the next major opponent of the faith after materialism collapses, because it shares the mind-first floor and disagrees only at the personhood of the Mind and the survival of the self. See Chapter 1, Appendix J, and the Afterword.
 

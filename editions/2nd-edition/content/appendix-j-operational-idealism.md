@@ -125,6 +125,40 @@ So the floor is the same, and the whole difference is Who. Kastrup's universe is
 
 <!-- ED2:END -->
 
+<!-- ED2:START "The Oldest Idealists: Vedanta and Its Western Children" section, added in the Second Edition, December 2026 -->
+
+## The Oldest Idealists: Vedanta and Its Western Children
+
+*This section is new in the upcoming Second Edition.*
+
+Hoffman and Kastrup are new. The idea they reached is not. India had a mind-first universe long before Berkeley was born, and most of the mind-first spirituality a Western reader meets today came down from it.
+
+Its purest form is the school called Advaita Vedanta, "non-dual" Vedanta, which Shankara systematized in the eighth century from the Upanishads. Only Brahman, the one infinite consciousness, is finally real. The world of many things is *maya*, an appearance laid over the One. And the deepest self in you isn't a creature at all. It is Brahman, and the Upanishads put it in three words, *tat tvam asi*, "thou art that." Salvation is waking up to the fact that you were God all along.
+
+To be fair, not every Hindu school says that. Ramanuja in the eleventh century and Madhva in the thirteenth taught a personal Lord who is distinct from the souls He loves, and Ramanuja's school comes closer to this book's authorship than anything else in India. But all of these schools, the dualist ones included, share one assumption. The soul never began. It has been passing from body to body without a beginning, driven by its own deeds.
+
+Vedanta's arrival in America is usually dated to a single afternoon. On September 19, 1893, at the World's Parliament of Religions in Chicago, Swami Vivekananda told his American audience what Hindus believe, and he said it with great charm. *"The soul was not created,"* he told them. *"The present is determined by our past actions, and the future by the present,"* and the soul goes on *"from birth to birth and death to death."* He called his hearers *"divinities on earth,"* and then he said the sentence that made him famous: *"sinners! It is a sin to call a man so; it is a standing libel on human nature."*[^j-vivekananda] Twenty-seven years later Paramahansa Yogananda arrived in Boston, and in 1920 he founded the Self-Realization Fellowship.[^j-srf] He taught Americans that Jesus and Krishna both manifested the same universal Christ Consciousness, and that the real second coming of Christ isn't a Man returning in the clouds. It is that consciousness waking up in the one who meditates.[^j-yogananda] His line is still teaching. One of its best-known teachers today, Asha Nayaswami, speaks warmly of the will of God, and then, when the question of what happens to us comes, she lands where the system always lands: is this good karma or bad karma? *"well, gee, it kind of looks like it's up to me."*[^j-asha]
+
+That one sentence is the whole system. And the framework answers it at four places.
+
+First, the soul had a beginning. *"It is he that hath made us, and not we ourselves"* (Psalm 100:3). Vivekananda said that the soul was not created, because whatever is created can come apart. The framework says that whatever is created is held, because the Author does not stop thinking the ones He has made (Chapter 2). There was a time when you weren't, and the One who began you is the One who keeps you.
+
+Second, the world is not *maya*. God looked at what He had made, *"and, behold, it was very good"* (Genesis 1:31). The rendering isn't a veil laid over God by our confusion. It is a thought He meant, and He is going to raise it, not dissolve it (Chapter 29).
+
+Third, karma runs both ways and never stops. If the present is determined by past actions, then every life pays for the last one and bills the next, and nothing is ever finished. Grace runs one way. *"Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap"* (Galatians 6:7). That is true, and the gospel is that Someone else did the reaping: *"For he hath made him to be sin for us, who knew no sin; that we might be made the righteousness of God in him"* (2 Corinthians 5:21). And it happens once: *"it is appointed unto men once to die, but after this the judgment"* (Hebrews 9:27). There is no wheel. It isn't up to you, and that is the best news anyone who has been told otherwise will ever hear.
+
+Fourth, Vivekananda said it is a sin to call a man a sinner. The gospel says that it is the only word that lets a man in. *"I came not to call the righteous, but sinners to repentance"* (Mark 2:17). A religion that tells you that you are God has nothing to forgive you for, so it never forgives you. Paul called himself the chief of sinners in the same sentence in which he said that *"Christ Jesus came into the world to save sinners"* (1 Timothy 1:15). The word Vivekananda called a libel is the one the Savior came looking for.
+
+And the Christ Consciousness that Yogananda taught is the clearest case of the counterfeit this appendix warned about in the Hoffman section, a "Christ" who is a state of mind and not a Man. Jesus told us what to do with it: *"Then if any man shall say unto you, Lo, here is Christ, or there; believe it not"* (Matthew 24:23). The Christ of Scripture was born once, died once, rose once in a body, and is coming back in the same body. *"Neither is there salvation in any other"* (Acts 4:12).
+
+The popular stream that grew from these roots is thinner, and it says the same things more loudly. Its teachers tell people that their thoughts create their reality, that the universe answers what you send out, and that you can manifest the life you want. That is the mind-first floor turned into magic, with the creature claiming the Author's chair. Lamentations answers it in one question: *"Who is he that saith, and it cometh to pass, when the Lord commandeth it not?"* (Lamentations 3:37). There is one Author, and you are not Him.
+
+A last word belongs to the academic cousin. Panpsychism, which Philip Goff defends in *Galileo's Error* (2019), holds that consciousness is a basic feature of all matter, down to the smallest particles.[^j-goff] It is an honest attempt to get mind into the world without God. But it can't say how a billion small flickers add up to one person, a difficulty its own defenders call the combination problem. The framework doesn't need it, because matter isn't conscious. Matter is rendered by a conscious Author, and consciousness belongs to the persons He authors.
+
+So the oldest idealists stand on the same floor as the newest, and they make the same trade. They keep the mind and give up the Maker, and with Him they give up the beginning, the goodness of the world, the end of the wheel, and the word "sinner," which was the only door. The framework keeps all four, because it kept the Author.
+
+<!-- ED2:END -->
+
 ## What Makes Operational Idealism Different
 
 The word *operational* matters. It distinguishes this ontology from every other form of idealism in two ways.
@@ -443,3 +477,13 @@ The following passages speak to the themes of this appendix and are commended to
 [^j-kastrup-sciam]: Bernardo Kastrup, Adam Crabtree and Edward F. Kelly, "Could Multiple Personality Disorder Explain Life, the Universe and Everything?" *Scientific American* (blog network), June 18, 2018. *New in the upcoming Second Edition.*
 
 [^j-kastrup-apa]: Bernardo Kastrup, interviewed by Nathan Eckstrand in "Recently Published Book Spotlight: The Idea of the World," *Blog of the APA*, October 16, 2019, on his book *The Idea of the World* (2019). *New in the upcoming Second Edition.*
+
+[^j-vivekananda]: Swami Vivekananda, "Paper on Hinduism," read at the World's Parliament of Religions, Chicago, September 19, 1893, in *The Complete Works of Swami Vivekananda*, vol. 1. *New in the upcoming Second Edition.*
+
+[^j-srf]: Self-Realization Fellowship, "A Beloved World Teacher" (yogananda.org). *New in the upcoming Second Edition.*
+
+[^j-yogananda]: Paramahansa Yogananda, *The Second Coming of Christ: The Resurrection of the Christ Within You* (Los Angeles: Self-Realization Fellowship, 2004), published after his death. *New in the upcoming Second Edition.*
+
+[^j-asha]: Asha Nayaswami, Ananda Sangha, from her YouTube teaching (@ashanayaswami). *New in the upcoming Second Edition.*
+
+[^j-goff]: Philip Goff, *Galileo's Error: Foundations for a New Science of Consciousness* (New York: Pantheon, 2019). *New in the upcoming Second Edition.*

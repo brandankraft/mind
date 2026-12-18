@@ -572,6 +572,8 @@ Edwards, Morgan. *Two Academical Exercises on Subjects Bearing the Following Tit
 
 Fraser, Matt. Interviews in *Miami Living Magazine*, *The List* (two interviews) and *TheaterMania*, on his faith, his family, his "open channel" and the other side; and his books *When Heaven Calls* (2020) and *We Never Die: Secrets of the Afterlife* (2022). Quoted and answered in Appendix A9, On the Psychic Medium. *New in the upcoming Second Edition.*
 
+Goff, Philip. *Galileo's Error: Foundations for a New Science of Consciousness.* New York: Pantheon, 2019. The case for panpsychism, answered in Appendix J, The Oldest Idealists. *New in the upcoming Second Edition.*
+
 Hassell, Cushing Biggs, and Sylvester Hassell. *History of the Church of God, from the Creation to A.D. 1885.* Middletown, N.Y.: Gilbert Beebe's Sons, 1886. https://archive.org/details/cu31924029245128. A Primitive Baptist history. Page 636 condemns Daniel Parker's teaching and traces sin to the abuse of free will. Quoted and answered in the Chapter 12 objection on Daniel Parker. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -626,6 +628,8 @@ Milton, John. *Paradise Lost.* 1667. Public-domain text via Project Gutenberg, h
 
 *Morning Watch, The; or, Quarterly Journal on Prophecy, and Theological Review.* Vol. 2. London, 1830. https://archive.org/details/1830-morning-watch-v-2. The prophecy journal of Edward Irving's circle. The September issue, page 514, is quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
 
+Nayaswami, Asha (formerly Asha Praver). Teaching on her YouTube channel (@ashanayaswami), Ananda Sangha, in the line of Paramahansa Yogananda. Quoted in Appendix J, The Oldest Idealists. *New in the upcoming Second Edition.*
+
 Orthodox Presbyterian Church. "Report of the Committee on the Free Offer of the Gospel." Majority report by Arthur W. Kuschke Jr., John Murray and Ned B. Stonehouse, with a minority report, presented to the Fifteenth General Assembly, 1948. https://opc.org/GA/free_offer.html. Quoted in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
 
 Parker, Daniel. *Views on the Two Seeds: Taken from Genesis, 3d Chapter, and Part of the 15th Verse.* Vandalia, Ill.: Robert Blackwell, 1826. With *A Supplement or Explanation of My Views on the Two Seeds* and *The Second Dose of Doctrine on the Two Seeds* (Vincennes, Ind.: Elihu Stout, 1826). Scanned at the Southern Baptist Theological Seminary, https://hdl.handle.net/10392/6478. The founding text of the Two-Seed-in-the-Spirit Predestinarian Baptists, answered in Chapter 12 as a position this book rejects. *New in the upcoming Second Edition.*
@@ -664,6 +668,8 @@ Tregelles, Samuel Prideaux. *The Hope of Christ's Second Coming.* London, 1864. 
 
 United States. *Code of Federal Regulations,* Title 29, section 531.50. https://www.ecfr.gov/current/title-29/section-531.50. The cash wage for workers who are paid tips, $2.13 an hour as of December 2026. Cited in Appendix A8, On Work and Wages. *New in the upcoming Second Edition.*
 
+Vivekananda, Swami. "Paper on Hinduism." Read at the World's Parliament of Religions, Chicago, September 19, 1893. In *The Complete Works of Swami Vivekananda*, vol. 1. https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Addresses_at_The_Parliament_of_Religions/Paper_on_Hinduism. On the uncreated soul, karma and rebirth, and the "sin" of calling a man a sinner; quoted and answered in Appendix J, The Oldest Idealists. *New in the upcoming Second Edition.*
+
 Wesley, John. *Explanatory Notes upon the New Testament.* London, 1755. https://www.biblestudytools.com/commentaries/wesleys-explanatory-notes/acts/acts-10.html. On Acts 10:4, where he calls Cornelius an unbeliever whose prayers God accepted. Answered in Appendix A9, On the Prayers of the Lost. *New in the upcoming Second Edition.*
 
 *Westminster Confession of Faith.* 1646. https://www.ccel.org/ccel/anonymous/westminster3.i.xi.html. Chapter IX, "Of Free Will," sections 2 and 3: man in his state of innocency had freedom of will "but yet mutably," and by the fall "hath wholly lost all ability of will" to any spiritual good. Quoted in Chapter 11, Free Will Before the Fall. Chapter XXI, "Of Religious Worship," section 1, the regulative principle, https://www.ccel.org/ccel/anonymous/westminster3.i.xxiii.html, is quoted and answered in Appendix A5, On the Regulative Principle. *New in the upcoming Second Edition.*
@@ -677,6 +683,8 @@ Winslett, Benjamin. "Temporal Salvation Through the Centuries." February 1, 2020
 Wright, N. T. "Justification: Yesterday, Today, and Forever." *Journal of the Evangelical Theological Society* 54, no. 1 (March 2011): 49-63. Clears up what he meant by a final justification "on the basis of" works. Answered in Appendix A3, On the New Perspective on Paul. *New in the upcoming Second Edition.*
 
 Wright, N. T. "New Perspectives on Paul." Lecture at the Tenth Edinburgh Dogmatics Conference, August 2003. https://ntwrightpage.com/2016/07/12/new-perspectives-on-paul/. Answered in Appendix A3, On the New Perspective on Paul. *New in the upcoming Second Edition.*
+
+Yogananda, Paramahansa. *The Second Coming of Christ: The Resurrection of the Christ Within You.* Los Angeles: Self-Realization Fellowship, 2004. His teaching on Christ Consciousness, answered in Appendix J, The Oldest Idealists. Self-Realization Fellowship, "A Beloved World Teacher" (yogananda.org), for his arrival in Boston and the founding of SRF in 1920. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
