@@ -5772,6 +5772,11 @@
    {
     "phrase": "A Buddhist who recognizes the suffering of the current rendering is seeing something real",
     "section": "Appendix A9"
+   },
+   {
+    "phrase": "The Buddha saw the suffering clearly, and this book has said so",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "sub": "recognizing suffering of the rendering",
@@ -25837,6 +25842,11 @@
     "phrase": "India had a mind-first universe long before Berkeley was born",
     "section": "Appendix J",
     "edition": 2
+   },
+   {
+    "phrase": "Buddhism has its own idealists, too",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -41386,6 +41396,133 @@
   ]
  },
  {
+  "term": "Buddhism",
+  "sub": "no self, no Creator, nirvana",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Buddhism was born in the same India, and it walked in the opposite direction",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "So Buddhism and Vedanta come out of the same country and walk away from each other",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Anatta (not-self)",
+   "Nirvana",
+   "Hinduism"
+  ]
+ },
+ {
+  "term": "Anatta (not-self)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "What we call a person is a stream of passing states with no one underneath them",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Self, the",
+   "Buddhism"
+  ]
+ },
+ {
+  "term": "Nirvana",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the end of the way is nirvana",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "Third, the end is not an extinguished flame",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Buddhism",
+   "Resurrection of the body"
+  ]
+ },
+ {
+  "term": "Yogacara (consciousness only)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Yogacara school, which Vasubandhu shaped",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Idealism",
+   "Buddhism"
+  ]
+ },
+ {
+  "term": "Pure Land Buddhism (Shinran)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The most surprising branch is the one that comes nearest the gospel",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "But it is grace without history",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Grace",
+   "Buddhism"
+  ]
+ },
+ {
+  "term": "Thich Nhat Hanh",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the Vietnamese monk Thich Nhat Hanh, who died in 2022",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "But the rain is not the cloud kept",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Christ Consciousness",
+   "Buddhism"
+  ]
+ },
+ {
+  "term": "Mindfulness",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Fourth, the meditation has an Object",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Buddhism",
+   "Prayer"
+  ]
+ },
+ {
   "term": "Advaita Vedanta",
   "edition": 2,
   "locations": [
@@ -41440,6 +41577,11 @@
     "phrase": "There is no wheel",
     "section": "Appendix J",
     "edition": 2
+   },
+   {
+    "phrase": "Karma and rebirth go on, but nothing passes from life to life",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -41487,6 +41629,11 @@
   "locations": [
    {
     "phrase": "And the Christ Consciousness that Yogananda taught is the clearest case of the counterfeit",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "a Christ who can share a shelf with the Buddha",
     "section": "Appendix J",
     "edition": 2
    }
@@ -46496,6 +46643,11 @@
     "phrase": "God will raise that body just as surely as He'll raise one that was buried",
     "section": "Appendix A6",
     "edition": 2
+   },
+   {
+    "phrase": "Nirvana ends the sorrow by ending the one who sorrowed",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -51292,6 +51444,11 @@
    {
     "phrase": "never dissolved, because the Author does not stop thinking the ones He loves",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "First, the self is real, because the Author thinks it on purpose",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [

@@ -159,6 +159,36 @@ So the oldest idealists stand on the same floor as the newest, and they make the
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Buddhism: Mind Without a Self" section, added in the Second Edition, December 2026 -->
+
+## Buddhism: Mind Without a Self
+
+*This section is new in the upcoming Second Edition.*
+
+Buddhism was born in the same India, and it walked in the opposite direction. Vedanta says that your deepest self is God. The Buddha said that you have no self at all. In the discourse his followers remember as his teaching on not-self, he took the parts of a person one at a time and said of each, *"Form, monks, is not self,"* and so on through feeling, perception and the rest. Then he asked whether it is fitting to regard anything that is *"inconstant, stressful, subject to change"* as *"This is mine. This is my self. This is what I am."*[^j-anatta] His answer was no. What we call a person is a stream of passing states with no one underneath them.
+
+From that, the rest follows. Life is suffering, and suffering comes from craving, from holding on to things and to a self that was never there. The way out is to stop the craving, and the end of the way is nirvana, a word that, as one Buddhist glossary puts it, *"also denotes the extinguishing of a fire."*[^j-nibbana] Karma and rebirth go on, but nothing passes from life to life except the momentum of deeds. And the Buddha set aside the question of a Creator. There is suffering, and it has a cause, but there is no one behind it and nothing it is for.
+
+Buddhism has its own idealists, too. The Yogacara school, which Vasubandhu shaped in the fourth or fifth century, taught that everything is consciousness only, that *"what we believe to be external objects are actually nothing more than mental projections."*[^j-vasubandhu] That is the closest Buddhism comes to this book's floor, and it shows exactly what is missing. It has a stream of mind and no Thinker behind it.
+
+The most surprising branch is the one that comes nearest the gospel. In thirteenth-century Japan, Shinran taught that no one can save himself by his own effort, which he called self-power, and that the only hope is to entrust yourself to the Other Power of Amida Buddha's vow to save all who call on him. *"Even a good person attains birth in the Pure Land,"* he said, *"so it goes without saying that an evil person will."*[^j-shinran] Christian scholars have long noticed how close that sounds to grace, and it is the nearest thing to grace outside the Bible. But it is grace without history. Amida is a figure in a story about a past age, with no body, no date and no grave. The grace of the gospel happened to a Man in a place: *"Christ died for our sins according to the scriptures; And that he was buried, and that he rose again the third day according to the scriptures"* (1 Corinthians 15:3-4). A vow in a legend can describe mercy. Only a cross in history can pay for it.
+
+In the West, Buddhism's best-known face for half a century was the Vietnamese monk Thich Nhat Hanh, who died in 2022. He wrote a book called *Living Buddha, Living Christ*, and he said of his hermitage that on its altar *"are images of Buddha and Jesus, and I touch both of them as my spiritual ancestors."* He also said that *"When you are a truly happy Christian, you are also a Buddhist. And vice versa."*[^j-tnh] He was a gentle man, and he suffered for peace, and he made the same trade as Yogananda: a Christ who can share a shelf with the Buddha has been made into one more teacher of a way. And when he spoke of death he said, *"I am a continuation, like the rain is a continuation of the cloud."*[^j-tnh-continuation] But the rain is not the cloud kept. The cloud is gone.
+
+The framework answers Buddhism at four places.
+
+First, the self is real, because the Author thinks it on purpose. *"I have called thee by thy name; thou art mine"* (Isaiah 43:1). Even Paul's most self-forgetting sentence keeps the self: *"I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me"* (Galatians 2:20). The *I* is crucified, and the *I* lives. Christ doesn't erase the person He saves. He gives him back.
+
+Second, suffering has an Author and a destination. The Buddha saw the suffering clearly, and this book has said so (Appendix A9). But he couldn't say what it was for, because he had set the Author aside. Paul could: *"the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us"* (Romans 8:18).
+
+Third, the end is not an extinguished flame. It is a feast, a raised body, and a God who wipes the tears away Himself: *"there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain"* (Revelation 21:4). Nirvana ends the sorrow by ending the one who sorrowed. The resurrection ends the sorrow and keeps him.
+
+Fourth, the meditation has an Object. The mindfulness that has spread through Western offices and hospitals is attention with no one to attend to. The man in the first psalm meditates too, but *"his delight is in the law of the LORD; and in his law doth he meditate day and night"* (Psalm 1:2). That is meditation as conversation with Someone, and Someone answers.
+
+So Buddhism and Vedanta come out of the same country and walk away from each other, and both arrive at the same empty place. One says that you are God, and the other says that you are no one. The gospel says that you are a thought God loves, that He made you, and that He is going to keep you.
+
+<!-- ED2:END -->
+
 ## What Makes Operational Idealism Different
 
 The word *operational* matters. It distinguishes this ontology from every other form of idealism in two ways.
@@ -487,3 +517,15 @@ The following passages speak to the themes of this appendix and are commended to
 [^j-asha]: Asha Nayaswami, Ananda Sangha, from her YouTube teaching (@ashanayaswami). *New in the upcoming Second Edition.*
 
 [^j-goff]: Philip Goff, *Galileo's Error: Foundations for a New Science of Consciousness* (New York: Pantheon, 2019). *New in the upcoming Second Edition.*
+
+[^j-anatta]: *Anatta-lakkhana Sutta* (Samyutta Nikaya 22.59), trans. Thanissaro Bhikkhu, Access to Insight (accesstoinsight.org). *New in the upcoming Second Edition.*
+
+[^j-nibbana]: Access to Insight, "Glossary of Pali and Buddhist Terms," s.v. *nibbana*. *New in the upcoming Second Edition.*
+
+[^j-vasubandhu]: "Vasubandhu," *Internet Encyclopedia of Philosophy* (iep.utm.edu), summarizing his *Twenty Verses*. *New in the upcoming Second Edition.*
+
+[^j-shinran]: *Tannisho* (A Record in Lament of Divergences), section 3, in *The Collected Works of Shinran* (Kyoto: Jodo Shinshu Hongwanji-ha, 1997), shinranworks.com. *New in the upcoming Second Edition.*
+
+[^j-tnh]: Thich Nhat Hanh, *Living Buddha, Living Christ* (1995), as quoted on the book's page at Plum Village (plumvillage.org). *New in the upcoming Second Edition.*
+
+[^j-tnh-continuation]: Thich Nhat Hanh, as quoted by Plum Village, "Thich Nhat Hanh" (plumvillage.org). *New in the upcoming Second Edition.*

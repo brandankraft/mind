@@ -299,6 +299,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Psalm**
 
+- Psalm 1:2 - App. J (Ed. 2)
 - Psalm 2:7 - App. A1
 - Psalm 5:5 - App. N
 - Psalm 7:11 - App. A1 (Ed. 2)
@@ -435,7 +436,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 40:18 - Ch. 6 (Ed. 2)
 - Isaiah 40:22 - App. A1 (Ed. 2)
 - Isaiah 41:23 - App. A9 (Ed. 2)
-- Isaiah 43:1 - Ch. 6 (Ed. 2)
+- Isaiah 43:1 - Ch. 6 (Ed. 2), App. J (Ed. 2)
 - Isaiah 43:10 - Ch. 6 (Ed. 2)
 - Isaiah 44:6 - Ch. 6 (Ed. 2)
 - Isaiah 45:7 - Ch. 1, Ch. 5, Ch. 7, Ch. 11, Ch. 12, Ch. 13, App. A3, App. A9, App. D, App. I, App. J, App. M, App. N, App. O
@@ -1004,7 +1005,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:9 - App. A3 (Ed. 2), App. J (Ed. 2)
 - Romans 8:15 - Ch. 15, App. A1
 - Romans 8:16 - Ch. 2, App. A1, App. A11, App. A3, App. E
-- Romans 8:18 - App. A9
+- Romans 8:18 - App. A9, App. J (Ed. 2)
 - Romans 8:18-39 - App. A6
 - Romans 8:19-22 - App. A1
 - Romans 8:20 - App. A1
@@ -1168,6 +1169,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 14:40 - Ch. 23
 - 1 Corinthians 15:1 - Ch. 19
 - 1 Corinthians 15:1-4 - Ch. 19
+- 1 Corinthians 15:3-4 - App. J (Ed. 2)
 - 1 Corinthians 15:17 - Ch. 19
 - 1 Corinthians 15:18 - App. N (Ed. 2)
 - 1 Corinthians 15:19 - App. A6
@@ -1218,7 +1220,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 2:11 - App. A5 (Ed. 2)
 - Galatians 2:11-14 - App. A6, App. A8 (Ed. 2)
 - Galatians 2:16 - Ch. 9, App. A3 (Ed. 2)
-- Galatians 2:20 - App. A3 (Ed. 2)
+- Galatians 2:20 - App. A3 (Ed. 2), App. J (Ed. 2)
 - Galatians 3:3 - App. A3 (Ed. 2)
 - Galatians 3:8 - App. A8 (Ed. 2)
 - Galatians 3:10 - Ch. 8, Ch. 12
@@ -1618,7 +1620,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 21:1 - Ch. 28
 - Revelation 21:2 - App. A12
 - Revelation 21:3 - App. J (Ed. 2)
-- Revelation 21:4 - Ch. 28, App. A6
+- Revelation 21:4 - Ch. 28, App. A6, App. J (Ed. 2)
 - Revelation 21:9 - App. A7 (Ed. 2)
 - Revelation 21:24 - App. A12
 - Revelation 22:2 - Ch. 2 (Ed. 2)

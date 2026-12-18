@@ -554,6 +554,8 @@ Koehler, Ludwig, and Walter Baumgartner. *The Hebrew and Aramaic Lexicon of the 
 
 <!-- ED2:START -->
 
+*Anatta-lakkhana Sutta* (Samyutta Nikaya 22.59). Translated by Thanissaro Bhikkhu. Access to Insight. https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.059.than.html. With the Access to Insight "Glossary of Pali and Buddhist Terms," s.v. *nibbana*. Quoted and answered in Appendix J, Buddhism: Mind Without a Self. *New in the upcoming Second Edition.*
+
 Augustine. *To Consentius, Against Lying* (Contra Mendacium). Circa 420. https://www.newadvent.org/fathers/1313.htm. Section 32 says that God rewarded the midwives and Rahab for their kindness and not for their lie. Answered in Appendix A8, On Rahab's Lie. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -658,15 +660,21 @@ San Martín, Inés. "Tattoos aren't just a fashion statement for Egypt's Copts."
 
 Seventh-day Adventist Church. *28 Fundamental Beliefs.* Belief 24, "Christ's Ministry in the Heavenly Sanctuary." https://www.nadadventist.org/beliefs/christs-ministry-in-the-heavenly-sanctuary/. The church's own statement of the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
 
+Shinran. *Tannisho* (A Record in Lament of Divergences). In *The Collected Works of Shinran*. Kyoto: Jodo Shinshu Hongwanji-ha, 1997. https://shinranworks.com. Section 3, on self-power and Other Power, quoted in Appendix J, Buddhism: Mind Without a Self. *New in the upcoming Second Edition.*
+
 Simpson, A. B. *The Gospel of Healing.* Late nineteenth century. https://online.ambrose.edu/alliancestudies/simpson/gosheal1.htm. Teaches that Christ bore His people's sicknesses as He bore their sins, so that healing may be claimed now. Answered in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
 
 Smit, Richard J. "The Evil of Drama." Pamphlet. Covenant Protestant Reformed Church. https://cprc.co.uk/pamphlets/evildrama/. Argues that acting is wrong in itself, whatever the story. Answered in Chapter 21, On Novels and Movies. *New in the upcoming Second Edition.*
 
 Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
 
+Thich Nhat Hanh. *Living Buddha, Living Christ.* 1995. Quoted as given on the book's page at Plum Village (plumvillage.org), with his saying on "continuation" from Plum Village's "Thich Nhat Hanh" page; answered in Appendix J, Buddhism: Mind Without a Self. *New in the upcoming Second Edition.*
+
 Tregelles, Samuel Prideaux. *The Hope of Christ's Second Coming.* London, 1864. http://www.theologue.org/TheHope-Tregelles.html. Chapter 9 says that the secret rapture came from an utterance in Irving's church. Quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
 
 United States. *Code of Federal Regulations,* Title 29, section 531.50. https://www.ecfr.gov/current/title-29/section-531.50. The cash wage for workers who are paid tips, $2.13 an hour as of December 2026. Cited in Appendix A8, On Work and Wages. *New in the upcoming Second Edition.*
+
+"Vasubandhu." *Internet Encyclopedia of Philosophy.* https://iep.utm.edu/vasubandhu/. On the *Twenty Verses* and Yogacara's consciousness-only teaching; quoted in Appendix J, Buddhism: Mind Without a Self. *New in the upcoming Second Edition.*
 
 Vivekananda, Swami. "Paper on Hinduism." Read at the World's Parliament of Religions, Chicago, September 19, 1893. In *The Complete Works of Swami Vivekananda*, vol. 1. https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Addresses_at_The_Parliament_of_Religions/Paper_on_Hinduism. On the uncreated soul, karma and rebirth, and the "sin" of calling a man a sinner; quoted and answered in Appendix J, The Oldest Idealists. *New in the upcoming Second Edition.*
 

@@ -119,6 +119,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Anatta.** Pali, "not-self." The Buddha's teaching that there is no lasting self in a person, only a stream of passing states. The framework rejects it. The self is a thought the Author thinks on purpose and keeps: *"I have called thee by thy name; thou art mine"* (Isaiah 43:1). See Nirvana, Karma, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Angelology.** The branch of theology concerned with angels, and by extension the demonic. The framework's treatment holds that the spirit world is real and wholly under the Author's hand: demons are not God's enemies but His instruments, and Satan is a tool, not a rival. See Demonology, Seed of the serpent / Seed of the woman, Quarantined, and Appendix A2.
 
 **Annihilationism.** The doctrine that the wicked are ultimately destroyed rather than tormented forever. Also called conditional immortality. Its strongest modern statement is Edward Fudge's *The Fire That Consumes,* which argues not from the immortality of the soul but from the destruction texts themselves -- *apollumi* ("destroy both soul and body," Matthew 10:28), *olethros* (2 Thessalonians 1:9), the consuming fire and carcases of Isaiah 66:24, and the Edom-smoke of Isaiah 34:10 behind Revelation 14:11. Rejected as a complete answer in this book, but the framework grants that the "destruction" language is real and shows it lands on the measured curse of the law and on the second death (the death-mechanism consumed) rather than on the authored thought, which only the Author can end and has said He will not. The framework resolves the debate by distinguishing two consequences: a measured curse that ends and an eternal shame that continues. See Conditional immortality, Two-consequences position, Second death, and Chapter 28.
@@ -1367,6 +1373,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Nicaea, Council of / Nicene Creed.** The first ecumenical council (325) and the creed associated with it and its Constantinopolitan revision (381), which confessed the full deity of the Son against Arius. The framework upholds what Nicaea defended -- one God, three persons, the Son fully and eternally divine -- while declining the eternal-generation language at the technical level as a Plotinian structure the Cappadocians borrowed. *This costs me Nicene language at the technical level. It does not cost me the Trinity.* See Arius / Arianism, Eternal generation, Cappadocian fathers, and Appendix A1.
 
+<!-- ED2:START -->
+
+**Nirvana.** Sanskrit (Pali *nibbana*), a word that also means the extinguishing of a fire. In Buddhism, the end of craving and of the round of rebirth. The framework rejects it as the goal. The end of the story is not a flame put out but a raised body at a feast, where God wipes away every tear and keeps the one who wept (Revelation 21:4). See Anatta, Karma, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Noahic covenant.** God's promise to preserve the stage on which redemption unfolds (Genesis 9). The rainbow is a sign of continuity, not of salvation: God will not flood the world again because the story is not finished and the rendering must continue. It sustains the rendering rather than rendering saving grace directly, but it belongs to the gracious family, not to the Sinai curse. See Covenant of grace, Rendering, and Chapter 8.
 
 **Noetic effects of sin.** The corruption sin works on the mind itself, not merely the will. The framework renders the concept in its own architecture: the reprobate cannot reason to God because of corrupt boot parameters, not merely clouded faculties. The atheist does not follow the evidence to materialism; he starts with the presupposition and filters every fact through it. The repair is not a sharper argument but a firmware flash. Therapy works at the application layer; regeneration works at the firmware layer. See Boot parameters, Presuppositionalism, Total inability, Firmware flash, and Chapters 16 and 25.
@@ -1632,6 +1644,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Providential grace.** One of two sub-types of prevenient grace. The grace by which the Spirit orders the circumstances of the elect's life to bring them under the means of grace at the appointed time. Car breakdowns, conversations overheard, books recommended, doors closed and opened. Not saving grace in itself, but saving grace's delivery mechanism. Distinguished from preparatory grace. See Prevenient grace and Appendix A3.
 
 **Psyche.** Greek for soul or natural life. The "natural body" (1 Corinthians 15:44) is animated by the psyche, the old firmware. See Chapter 29.
+
+<!-- ED2:START -->
+
+**Pure Land Buddhism.** The Japanese Buddhism of Shinran (thirteenth century), which teaches that no one is saved by self-power and that the only hope is to entrust oneself to the Other Power of Amida Buddha's vow. It is the nearest thing to grace outside the Bible. The framework answers that it is grace without history: Amida has no body, no date and no grave, and the gospel's grace was paid for by a Man who died, was buried and rose again the third day (1 Corinthians 15:3-4). See Irresistible grace, Monergism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2108,6 +2126,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Wretched man, the.** The speaker of Romans 7:14-25. The framework holds that he is Paul, and regenerate. He delights in the law of God in the inward man and is dragged where he doesn't want to go by the old firmware still running. His war is evidence of life, and *"no condemnation"* (Romans 8:1) is the next thing Paul writes. See Firmware, Positional sanctification, and Chapter 18. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Yogacara.** The "consciousness-only" school of Buddhism shaped by Vasubandhu in the fourth or fifth century, which holds that what we take for external objects are projections of the mind. It is the closest Buddhism comes to idealism. The framework rejects it, because it has a stream of mind with no Thinker behind it. See Idealism, Anatta, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
