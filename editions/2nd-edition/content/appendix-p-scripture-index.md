@@ -68,6 +68,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 14:18 - App. A9 (Ed. 2)
 - Genesis 14:20 - App. A8 (Ed. 2)
 - Genesis 14:22 - App. A1
+- Genesis 15:6 - Ch. 15 (Ed. 2)
 - Genesis 16:1-6 - App. A7 (Ed. 2)
 - Genesis 16:10 - Ch. 6, App. A2
 - Genesis 16:13 - App. A1
@@ -911,7 +912,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 16:14 - Ch. 25, App. A10, App. A7 (Ed. 2)
 - Acts 16:30-31 - Ch. 30
 - Acts 16:31 - App. O
-- Acts 17:2 - App. A5 (Ed. 2)
+- Acts 17:2 - Ch. 15 (Ed. 2), App. A5 (Ed. 2)
 - Acts 17:11 - Ch. 23 (Ed. 2), App. A12, App. N (Ed. 2)
 - Acts 17:18 - Ch. 5 (Ed. 2)
 - Acts 17:24 - App. A5 (Ed. 2)
@@ -953,15 +954,16 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 3:20 - Ch. 19 (Ed. 2), App. A3 (Ed. 2)
 - Romans 3:22 - App. A3 (Ed. 2)
 - Romans 3:23 - Ch. 14
-- Romans 3:25 - App. A1
-- Romans 3:26 - App. A1 (Ed. 2), App. A3 (Ed. 2)
+- Romans 3:25 - Ch. 15 (Ed. 2), App. A1
+- Romans 3:26 - Ch. 15 (Ed. 2), App. A1 (Ed. 2), App. A3 (Ed. 2)
 - Romans 4:3 - Ch. 8
 - Romans 4:4 - App. A8 (Ed. 2)
 - Romans 4:5 - Ch. 21, Ch. 26, App. A8 (Ed. 2), App. N (Ed. 2)
 - Romans 4:6-8 - Ch. 8, Ch. 9
+- Romans 4:7-8 - Ch. 15 (Ed. 2)
 - Romans 4:8 - Ch. 2
 - Romans 4:16 - App. A3 (Ed. 2)
-- Romans 4:17 - Ch. 2 (Ed. 2), Ch. 6 (Ed. 2)
+- Romans 4:17 - Ch. 2 (Ed. 2), Ch. 6 (Ed. 2), Ch. 15 (Ed. 2)
 - Romans 4:25 - Ch. 19
 - Romans 5:1 - App. A3 (Ed. 2)
 - Romans 5:8 - App. G (Ed. 2)
@@ -969,7 +971,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 5:12 - Ch. 7, Ch. 11
 - Romans 5:14 - Ch. 11
 - Romans 5:17-19 - Ch. 11
-- Romans 5:18 - Ch. 11, App. A3 (Ed. 2)
+- Romans 5:18 - Ch. 11, Ch. 15 (Ed. 2), App. A3 (Ed. 2)
 - Romans 5:19 - Ch. 15, App. A1, App. A3 (Ed. 2), App. N (Ed. 2)
 - Romans 5:20 - Ch. 11, Ch. 20, App. A1
 - Romans 6:7 - Ch. 20
@@ -982,7 +984,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 7:7 - Ch. 20
 - Romans 7:17 - App. A10 (Ed. 2)
 - Romans 7:21 - Ch. 18 (Ed. 2)
-- Romans 8:1 - App. A11, App. A5 (Ed. 2), App. A7
+- Romans 8:1 - Ch. 15 (Ed. 2), App. A11, App. A5 (Ed. 2), App. A7
 - Romans 8:2 - Ch. 20
 - Romans 8:3 - Ch. 21, App. A1 (Ed. 2)
 - Romans 8:3-4 - Ch. 20
@@ -1009,7 +1011,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:30 - Ch. 15, Ch. 25, App. A1
 - Romans 8:32 - App. A1, App. A9 (Ed. 2)
 - Romans 8:33 - Ch. 2, App. A3 (Ed. 2)
-- Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 20, App. A3
+- Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 15 (Ed. 2), Ch. 20, App. A3
 - Romans 9:2-3 - App. A6 (Ed. 2)
 - Romans 9:6 - App. A3 (Ed. 2), App. A8 (Ed. 2)
 - Romans 9:10-13 - App. A8 (Ed. 2)
@@ -1235,7 +1237,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Ephesians**
 
-- Ephesians 1:4 - Ch. 2, Ch. 12, Ch. 18, App. A3
+- Ephesians 1:4 - Ch. 2, Ch. 12, Ch. 15 (Ed. 2), Ch. 18, App. A3
 - Ephesians 1:4-5 - Ch. 7
 - Ephesians 1:4-6 - Ch. 25
 - Ephesians 1:5 - Ch. 5 (Ed. 2), Ch. 15, App. A1, App. A7 (Ed. 2)
@@ -1243,7 +1245,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 1:11 - Ch. 1, Ch. 6 (Ed. 2), Ch. 11 (Ed. 2)
 - Ephesians 1:13 - Ch. 21 (Ed. 2)
 - Ephesians 1:13-14 - Ch. 25
-- Ephesians 2:1 - App. A10
+- Ephesians 2:1 - Ch. 15 (Ed. 2), App. A10
 - Ephesians 2:1-3 - Ch. 25
 - Ephesians 2:2 - App. A2
 - Ephesians 2:3 - Ch. 15, App. A10
@@ -1373,7 +1375,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **2 Timothy**
 
 - 2 Timothy 1:5 - App. A7 (Ed. 2)
-- 2 Timothy 1:9 - Ch. 2, Ch. 11, Ch. 19, Ch. 25, App. A3 (Ed. 2), App. M
+- 2 Timothy 1:9 - Ch. 2, Ch. 11, Ch. 15 (Ed. 2), Ch. 19, Ch. 25, App. A3 (Ed. 2), App. M
+- 2 Timothy 1:10 - Ch. 15 (Ed. 2)
 - 2 Timothy 1:12 - Ch. 25
 - 2 Timothy 1:15 - App. A6
 - 2 Timothy 2:2 - App. A5 (Ed. 2)
@@ -1392,7 +1395,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Titus**
 
-- Titus 1:2 - Ch. 5 (Ed. 2), Ch. 6 (Ed. 2), App. A1 (Ed. 2), App. A8 (Ed. 2)
+- Titus 1:2 - Ch. 5 (Ed. 2), Ch. 6 (Ed. 2), Ch. 15 (Ed. 2), App. A1 (Ed. 2), App. A8 (Ed. 2)
 - Titus 1:5 - App. A5
 - Titus 2:3 - App. A7 (Ed. 2)
 - Titus 2:11 - App. A3 (Ed. 2)
@@ -1433,7 +1436,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 10:1 - Ch. 9
 - Hebrews 10:5-10 - App. N (Ed. 2)
 - Hebrews 10:12 - App. A3 (Ed. 2)
-- Hebrews 10:14 - Ch. 14, Ch. 18
+- Hebrews 10:14 - Ch. 14, Ch. 15 (Ed. 2), Ch. 18
 - Hebrews 10:18 - App. A6 (Ed. 2)
 - Hebrews 10:26-29 - App. A3
 - Hebrews 10:29 - Ch. 12, App. A6

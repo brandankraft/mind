@@ -869,6 +869,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Immanent act.** An act of God that stays within His own mind and does not pass outward to work on a creature. John Gill called justification an immanent act, one that "entirely resides in the divine mind," and he kept sanctification out of that category because he held that a person has to exist before he can be made holy. The framework carries both out of time together, since every person is a thought in the mind of God. See Justification from eternity, Positional sanctification, Chapter 11, Chapter 15, and Appendix T. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Immanuel.** Hebrew, "God with us." Isaiah gave the name in a promise: *"a virgin shall conceive, and bear a son, and shall call his name Immanuel"* (Isaiah 7:14). Matthew applied it to the birth of Christ: *"Emmanuel, which being interpreted is, God with us"* (Matthew 1:23). In the framework the name is the Author stepping into His own story. See Incarnation, Virgin birth, Hypostatic union, and Chapter 6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

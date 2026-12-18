@@ -181,6 +181,38 @@ Look at the first psalm I quoted in this chapter. *"Blessed is the man unto whom
 
 <!-- ED2:END -->
 
+<!-- ED2:START Four objections from the 2004-2006 justification debate, added in the Second Edition, December 2026 -->
+
+*The next four objections are new in the upcoming Second Edition.*
+
+**"Chapter 11 says the 'all' in Romans 5:18 means the elect in both halves of the verse. Then Paul is saying that judgment came upon the elect to condemnation."**
+
+He is, and I won't change the meaning of "all" halfway through the sentence to get away from it, because I held the Calvinist to that rule in Chapter 11. The elect died in Adam. They were born *"dead in trespasses and sins"* (Ephesians 2:1), and they bore everything that death brings. That is what I said above about the children of wrath. The elect really lived it in time.
+
+But look at the order. The condemnation came *"by the offence of one,"* and Adam's offence happened in time, after the world was made. The elect were chosen in Christ *"before the foundation of the world"* (Ephesians 1:4), so they were in Christ before they were ever in Adam. And Paul doesn't let the condemnation stand alone in this verse. He ties it to the other half with *"even so,"* and the other half is *"justification of life."* The same people are in both halves, and both halves are one thought in the mind of God. That is why Paul can say it later with no exceptions: *"There is therefore now no condemnation to them which are in Christ Jesus"* (Romans 8:1).
+
+**"Romans 3:25 says God passed over the sins that are past through His forbearance. Passing over a sin is not forgiving it, so the Old Testament saints weren't righteous in God's sight until the cross."**
+
+The Greek word there can mean a passing over, and I'll grant that reading. Now ask why Paul brings it up. The next verse tells us: *"To declare, I say, at this time his righteousness: that he might be just, and the justifier of him which believeth in Jesus"* (Romans 3:26). Paul is answering a question about God's justice. For centuries before the cross God had called sinners like David blessed, and anyone watching could fairly ask how a just God could do that. The cross is His answer, given in public and in blood. It declared His righteousness. It didn't change His mind about anyone.
+
+And Paul doesn't leave the Old Testament saints in doubt for long. A few verses later he calls David as his witness: *"Blessed are they whose iniquities are forgiven, and whose sins are covered. Blessed is the man to whom the Lord will not impute sin"* (Romans 4:7-8). David says *forgiven*, a thousand years before Calvary, and Paul quotes him to prove that righteousness is counted without works. He would not call David's sins forgiven in chapter 4 if he had just told us in chapter 3 that they were still outstanding.
+
+Anyone who presses this verse also has to account for Abraham, who was counted righteous by promise (Genesis 15:6). I agree that he was. But the promise is older than Abraham. It is *"eternal life, which God, that cannot lie, promised before the world began"* (Titus 1:2). When God bore with Abraham, He bore with him for the sake of the Lamb slain from the foundation of the world.
+
+**"God's will to justify the elect is no more their justification than His will to sanctify them is their sanctification. Even Gill said sanctification had to wait until the elect existed."**
+
+This objection deserves a careful answer, because it turns Gill against himself, and on this point Gill earned it. He made justification an immanent act in the mind of God, and then he left sanctification outside, waiting on creatures who hadn't been made yet. I said in 2004 that he was inconsistent there (Appendix T). But the fix runs the other way. Gill's mistake was stopping too soon. The answer is to carry sanctification out of time with justification, not to drag justification back into time with sanctification.
+
+Scripture already does it. Jude writes *"to them that are sanctified by God the Father, and preserved in Jesus Christ, and called"* (Jude 1:1), and as we saw above, the sanctifying comes before the calling. Hebrews says that *"by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14). The holiness is Christ's own, which is why it never grows (Chapter 18).
+
+Gill split them because a person has to exist before he can be made holy. That assumes the elect stand somewhere outside the mind of God, waiting for Him to act on them. In this framework there is no such place, because every person is a thought in that mind (Chapter 11). When a man wills a thing and then does it, there are two acts with time in between. The Author's will and act are one, because He *"calleth those things which be not as though they were"* (Romans 4:17).
+
+**"Scripture never tells us how eternity relates to time. Justification from eternity is a reasoned theology, not a revealed one."**
+
+I'll take the word *reasoned*. Paul *"reasoned with them out of the scriptures"* (Acts 17:2), and reasoning out of the Scriptures is the only kind I want. But the objection is wrong about the text. Chapter 2 showed that Paul counts *"things present"* and *"things to come"* among the creatures (Romans 8:38-39), and that grace was given to us in Christ *"before the world began"* (2 Timothy 1:9). Now read the verse that follows: *"But is now made manifest by the appearing of our Saviour Jesus Christ"* (2 Timothy 1:10). The grace was given before the world began, and it is made manifest now. Paul puts the giving in eternity and the showing in time, in one sentence, and that is this whole chapter in his own words.
+
+<!-- ED2:END -->
+
 **"Romans 8:30 says 'whom he justified' in the past tense. That implies a point in time when justification occurred."**
 
 The golden chain (predestinated, called, justified, glorified) describes one thought rendered in sequence for our experience. The aorist tense in Greek describes a completed action. But completed from whose perspective? From God's. The Author sees the whole filmstrip at once (Chapter 2). Every link in the chain is already finished in His mind. Paul is not describing a temporal sequence. He is describing an eternal thought that the character experiences sequentially. The predestinating, the calling, the justifying, and the glorifying are one act seen from four angles, the same way justification is one thought expressed in three frames (Chapter 2). The past tense is the Author's past tense. Not the character's.
