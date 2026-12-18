@@ -342,6 +342,8 @@ Higby, Bob. Four-part study on baptism. pristinegrace.org. Shaped the baptism th
 
 <!-- ED2:START -->
 
+Higby, Bob. "The Destructive Teaching of Hypothetical Universalism." pristinegrace.org, 2005. Quoted in Chapter 19. *New in the upcoming Second Edition.*
+
 Higby, Bob. "The End of the Five Solas Reformation." pristinegrace.org, 2019. On the five solas as a twentieth-century list; quoted in Appendix M. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -483,6 +485,8 @@ Nickelsburg, George W. E. *1 Enoch 1.* Hermeneia. Minneapolis: Fortress, 2001. T
 Pohle, Joseph. "Predestinarianism." *The Catholic Encyclopedia,* vol. 12. New York: Robert Appleton, 1911. On Lucidus and the Synod of Arles (c. 473) and the canons of Valence (855); referenced in Chapter 5. *New in the upcoming Second Edition.*
 
 Schaff, Philip. *History of the Christian Church.* Vol. 4, *Mediaeval Christianity, A.D. 590-1073.* §§120-121, on Gottschalk of Orbais, his condemnation at Mainz (848) and Quierzy (849), and his imprisonment at Hautvillers; referenced in Chapter 5. *New in the upcoming Second Edition.*
+
+Schaff, Philip. *The Creeds of Christendom.* Vol. 1, §61, "The Helvetic Consensus Formula, A.D. 1675." On Moïse Amyraut, his *Traité de la Prédestination* (Saumur, 1634), and the synods of Alençon, Charenton and Loudun; referenced in Chapter 19. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

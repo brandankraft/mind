@@ -64632,5 +64632,57 @@
    "Sola fide",
    "Sola gratia"
   ]
+ },
+ {
+  "term": "Amyraut, Moïse",
+  "edition": 2,
+  "sub": "hypothetical universalism",
+  "locations": [
+   {
+    "phrase": "In 1634 Moïse Amyraut, a professor at Saumur, published a treatise on predestination",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Amyraldianism"
+  ]
+ },
+ {
+  "term": "Amyraldianism",
+  "edition": 2,
+  "sub": "the oldest branch of the free offer",
+  "locations": [
+   {
+    "phrase": "The oldest branch I know of grew in France",
+    "section": "Chapter 19",
+    "edition": 2
+   },
+   {
+    "phrase": "Under that scheme the cross saved no one until a man met the condition",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Amyraut, Moïse",
+   "Universal atonement",
+   "Particular redemption"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "edition": 2,
+  "sub": "on hypothetical universalism",
+  "locations": [
+   {
+    "phrase": "My friend Bob Higby put the cost plainly",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Amyraldianism"
+  ]
  }
 ]

@@ -79,6 +79,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Amyraldianism.** The teaching of Moïse Amyraut (1596-1664), a professor at the Academy of Saumur in France, and of his school: God decreed to save all men through Christ on the condition that they believe, and since none would believe, He chose some to be given faith. It is also called hypothetical universalism and four-point Calvinism. The framework rejects it. Christ died for the sheep (John 10:15), and His death saved them; it didn't wait on a condition. See Universal atonement, Particular redemption, Free offer, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Analogia fidei.** Latin, "the analogy of faith." The rule that Scripture interprets Scripture: a dark passage is read by the light of the clear ones, and no verse is set against the whole. The phrase comes from Romans 12:6, *"according to the proportion of faith,"* where Paul's Greek word is *analogia*. The framework adds its own order to the rule: the homologoumena interpret the antilegomena, and substance interprets ceremony. See Hermeneutics, Homologoumena, Antilegomena, and Chapter 26. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -667,6 +673,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Four-layer model.** The framework's model of the human mind: (1) hardware (brain), (2) firmware (boot parameters/presuppositions beneath awareness), (3) operating system (the subconscious mind, which generates feelings and pre-propositional information), (4) application layer (conscious mind/thinking about thinking). See Chapter 17.
 
+<!-- ED2:START -->
+
+**Four-point Calvinism.** See *Amyraldianism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Frame (of the filmstrip).** The framework's term for a single moment of temporal experience. The filmstrip is composed of frames. God sees every frame simultaneously from eternity. Characters experience them sequentially from within the rendering. See Filmstrip and Chapter 2.
 
 **Framework.** The complete theological system derived from the sentence. The sentence is the seed; the framework is the tree. See Chapter 1.
@@ -826,6 +838,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Hypostasis.** Greek word in Hebrews 11:1, meaning "standing under," a foundation. Faith IS the hypostasis. Faith is not a step toward assurance; faith is the assurance itself. See Chapter 21.
 
 **Hypostatic union.** The doctrine that Christ possesses two natures, divine and human, in one person. In the framework: the Author simultaneously being the character without ceasing to be the Author. See Chapter 6.
+
+<!-- ED2:START -->
+
+**Hypothetical universalism.** See *Amyraldianism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Idealism.** The philosophical position that mind precedes matter. The invisible is more real than the visible. In the framework, this is not abstract philosophy but "operational idealism," the operating system for daily life. See Chapter 1.
 
