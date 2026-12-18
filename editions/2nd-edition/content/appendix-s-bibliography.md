@@ -574,7 +574,7 @@ United States. *Code of Federal Regulations,* Title 29, section 531.50. https://
 
 Wesley, John. *Explanatory Notes upon the New Testament.* London, 1755. https://www.biblestudytools.com/commentaries/wesleys-explanatory-notes/acts/acts-10.html. On Acts 10:4, where he calls Cornelius an unbeliever whose prayers God accepted. Answered in Appendix A9, On the Prayers of the Lost. *New in the upcoming Second Edition.*
 
-*Westminster Confession of Faith.* 1646. https://www.ccel.org/ccel/anonymous/westminster3.i.xi.html. Chapter IX, "Of Free Will," sections 2 and 3: man in his state of innocency had freedom of will "but yet mutably," and by the fall "hath wholly lost all ability of will" to any spiritual good. Quoted in Chapter 11, Free Will Before the Fall. *New in the upcoming Second Edition.*
+*Westminster Confession of Faith.* 1646. https://www.ccel.org/ccel/anonymous/westminster3.i.xi.html. Chapter IX, "Of Free Will," sections 2 and 3: man in his state of innocency had freedom of will "but yet mutably," and by the fall "hath wholly lost all ability of will" to any spiritual good. Quoted in Chapter 11, Free Will Before the Fall. Chapter XXI, "Of Religious Worship," section 1, the regulative principle, https://www.ccel.org/ccel/anonymous/westminster3.i.xxiii.html, is quoted and answered in Appendix A5, On the Regulative Principle. *New in the upcoming Second Edition.*
 
 White, Ellen G. *The Acts of the Apostles.* Mountain View, CA: Pacific Press, 1911. https://m.egwwritings.org/en/book/127.300. Uses the story of Ananias and Sapphira to teach the tithe. Answered in Appendix A9, On Ananias and Sapphira. *New in the upcoming Second Edition.*
 

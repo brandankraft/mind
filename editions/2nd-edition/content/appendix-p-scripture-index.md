@@ -127,6 +127,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Leviticus**
 
+- Leviticus 10:1-2 - App. A5 (Ed. 2)
 - Leviticus 16:5 - App. A3 (Ed. 2)
 - Leviticus 16:22 - Ch. 9
 - Leviticus 19:28 - Ch. 21 (Ed. 2)
@@ -151,6 +152,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Deuteronomy 7:4 - App. A8 (Ed. 2)
 - Deuteronomy 7:6-8 - Ch. 25
 - Deuteronomy 10:18 - App. A8 (Ed. 2)
+- Deuteronomy 12:32 - App. A5 (Ed. 2)
 - Deuteronomy 18:10-12 - App. A9
 - Deuteronomy 20:8 - App. A8 (Ed. 2)
 - Deuteronomy 21:20 - App. A7
@@ -754,6 +756,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 3:14-15 - Ch. 9
 - John 3:16 - Ch. 9, App. A1, App. A3 (Ed. 2), App. N
 - John 3:19 - Ch. 25
+- John 4:21 - App. A5 (Ed. 2)
 - John 4:24 - App. A1 (Ed. 2), App. A5
 - John 5:17 - App. A1
 - John 5:39 - Ch. 30
@@ -1143,7 +1146,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 14:2 - App. A4
 - 1 Corinthians 14:3 - App. A4
 - 1 Corinthians 14:19 - App. A1, App. A4
-- 1 Corinthians 14:26 - Ch. 23, Ch. 24
+- 1 Corinthians 14:26 - Ch. 23, Ch. 24, App. A5 (Ed. 2)
 - 1 Corinthians 14:27 - App. A4
 - 1 Corinthians 14:29 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
 - 1 Corinthians 14:34 - App. A7 (Ed. 2)
@@ -1312,6 +1315,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 2:15 - App. A2
 - Colossians 2:16-17 - Ch. 21
 - Colossians 2:17 - App. A6 (Ed. 2)
+- Colossians 2:20-22 - App. A5 (Ed. 2)
 - Colossians 3:3 - Ch. 6 (Ed. 2)
 - Colossians 3:6 - App. A3 (Ed. 2)
 - Colossians 3:9 - App. A8 (Ed. 2)
@@ -1422,6 +1426,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 7:21 - App. A9 (Ed. 2)
 - Hebrews 7:25 - Ch. 25
 - Hebrews 7:26 - App. A1 (Ed. 2)
+- Hebrews 8:5 - App. A5 (Ed. 2)
 - Hebrews 8:10 - Ch. 20
 - Hebrews 9:12 - Ch. 2, Ch. 6, Ch. 15, Ch. 25
 - Hebrews 9:28 - Ch. 25, Ch. 27

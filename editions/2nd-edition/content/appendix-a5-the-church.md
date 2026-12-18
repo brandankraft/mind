@@ -247,6 +247,26 @@ The framework restores what the confessions set down. The clear interprets the u
 
 **For further study:** 2 Pet. 3:15-16; Acts 17:11; Isa. 8:20; Luke 24:27; Luke 24:44; Rom. 4:5; James 2:17; Heb. 5:12-14; 2 Tim. 3:16-17; Rev. 22:18-19.
 
+<!-- ED2:START "On the Regulative Principle" section, added in the Second Edition, December 2026 -->
+
+## On the Regulative Principle
+
+*This section is new in the upcoming Second Edition.*
+
+Many Reformed churches order their worship by a rule they call the regulative principle: whatever God hasn't commanded for worship, He has forbidden. The Westminster Confession says that God "may not be worshipped according to the imaginations and devices of men, or the suggestions of Satan, under any visible representation or any other way not prescribed in the Holy Scripture."[^a5-wcf-worship] In some churches that has meant singing only the psalms, with no instruments. I reject the principle outright.
+
+The best case for it is a hard one. Nadab and Abihu *"offered strange fire before the LORD, which he commanded them not,"* and fire went out from the LORD and devoured them (Leviticus 10:1-2). Moses told Israel, *"thou shalt not add thereto, nor diminish from it"* (Deuteronomy 12:32). I believe both of those verses. But look at what they were guarding. God had prescribed the tabernacle down to the tent pins, and Hebrews tells us why. The priests served *"unto the example and shadow of heavenly things,"* and Moses was told, *"See, saith he, that thou make all things according to the pattern shewed to thee in the mount"* (Hebrews 8:5). The pattern belonged to the shadow, and the shadow is gone. Christ is the end of the law (Chapter 20), and that includes the law of the tabernacle.
+
+The New Testament doesn't hand us a pattern for a service. It hands us a Person. Jesus told the woman at the well that the hour was coming *"when ye shall neither in this mountain, nor yet at Jerusalem, worship the Father,"* and that the true worshippers would *"worship the Father in spirit and in truth"* (John 4:21, 23). Paul tells us what the church did when it came together: *"every one of you hath a psalm, hath a doctrine, hath a tongue, hath a revelation, hath an interpretation"* (1 Corinthians 14:26). He never gives us an order of service, a list of permitted instruments, or a rule about which songs may be sung.
+
+So the regulative principle ends up doing the very thing it warns against. It writes rules that Christ didn't give and binds them on the church. Paul asked believers who were dead with Christ, *"why, as though living in the world, are ye subject to ordinances, (Touch not; taste not; handle not; . . .) after the commandments and doctrines of men?"* (Colossians 2:20-22). "Don't play a piano in church" is one of those ordinances.
+
+Plenty of my brothers and sisters hold this principle, and they worship Christ with a clean conscience. They're free to sing only psalms. They aren't free to bind it on anybody else (Chapter 21).
+
+**For further study:** Ex. 25:40; Lev. 10:1-3; Deut. 12:32; Ps. 150:1-6; Matt. 15:8-9; John 4:19-24; Rom. 14:1-6; 1 Cor. 14:26; Gal. 5:1; Col. 2:16-23; Heb. 8:1-13; Heb. 9:8-12.
+
+<!-- ED2:END -->
+
 ## On Music in Worship
 
 *"Let the word of Christ dwell in you richly in all wisdom; teaching and admonishing one another in psalms and hymns and spiritual songs, singing with grace in your hearts to the Lord"* (Colossians 3:16).
@@ -502,3 +522,5 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-beebe-feet]: Gilbert Beebe, "Washing the Saints' Feet," Middletown, New York, October 15, 1858. The later quotation is from the same article. *New in the upcoming Second Edition.*
 
 [^a5-gill-feet]: John Gill, *An Exposition of the New Testament*, on John, chapter 13, verse 14. *New in the upcoming Second Edition.*
+
+[^a5-wcf-worship]: Westminster Confession of Faith (1646), chapter XXI, section 1, https://www.ccel.org/ccel/anonymous/westminster3.i.xxiii.html. *New in the upcoming Second Edition.*
