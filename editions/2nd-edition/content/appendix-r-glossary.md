@@ -551,6 +551,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Earnest.** A down payment, money paid now as a pledge that the rest will follow. Paul calls the Holy Spirit *"the earnest of our inheritance until the redemption of the purchased possession"* (Ephesians 1:14). The Spirit in the believer now is the first installment of everything still to come. See Sealing of the Spirit and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Eastern Orthodox Church.** The communion of self-governing churches, among them Constantinople, Antioch, Russia, Greece and Romania, that honors the Ecumenical Patriarch of Constantinople as first among equals. It parted from Rome in the schism usually dated 1054. It is a different body from the Oriental Orthodox, the Coptic, Armenian, Syriac and Ethiopian churches, which parted from both after Chalcedon in 451. The framework agrees with the Orthodox that heaven and hell are one reality experienced two ways (Chapter 28), and it rejects the ground they give for it, a human disposition, because the difference was authored. It rejects their sacramental system, their icons and their Holy Tradition, and it holds that the filioque dispute that divided them from Rome was a category error on both sides (Appendix A1). See Oriental Orthodox, Coptic Orthodox Church, Filioque, Theosis (deification), Divine Liturgy, and Icon. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1864,6 +1870,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Scofield, C.I.** Early-twentieth-century American minister whose Scofield Reference Bible embedded dispensationalism in its study notes and spread it across American evangelicalism. Treated as a popularizer and vector of Darby's system rather than its inventor: the error ran Darby to Scofield to Hal Lindsey to the Left Behind novels. See Darby, John Nelson, Dispensationalism, Premillennialism, and Chapter 27.
+
+<!-- ED2:START -->
+
+**Sealing of the Spirit.** God's mark of ownership on His people, and the Holy Spirit is Himself the seal (Ephesians 1:13; 4:30). The framework holds that the believer is sealed at regeneration, once, and that the seal is felt as assurance: *"The Spirit itself beareth witness with our spirit, that we are the children of God"* (Romans 8:16). Regeneration, conversion and faith come so close together that the order is hard to pinpoint, and it doesn't matter. See Earnest, Spirit baptism, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Second coming of Christ.** The visible, bodily, final return of Christ to raise the dead, judge all, and bring the creation to full resolution. *"This same Jesus... shall so come in like manner as ye have seen him go into heaven"* (Acts 1:11). The framework holds it as one event, not a staged sequence: there is no secret coming for the church followed years later by a public coming. One return, one last trumpet, one rendering upgrade. The timing is unknown and unknowable; the fact is certain. See Amillennialism, Pretribulation rapture, Re-rendering, Imminent, and Appendix A6.
 

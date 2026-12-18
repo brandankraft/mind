@@ -791,7 +791,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 1:51 - App. N (Ed. 2)
 - John 2:10 - App. A7
 - John 3:3 - App. A3 (Ed. 2)
-- John 3:8 - App. A3, App. A9, App. E
+- John 3:8 - App. A3, App. A4 (Ed. 2), App. A9, App. E
 - John 3:14 - App. A1 (Ed. 2)
 - John 3:14-15 - Ch. 9
 - John 3:16 - Ch. 9, App. A1, App. A3 (Ed. 2), App. N
@@ -1036,7 +1036,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:8 - App. A9 (Ed. 2)
 - Romans 8:9 - App. A3 (Ed. 2), App. J (Ed. 2)
 - Romans 8:15 - Ch. 15, App. A1
-- Romans 8:16 - Ch. 2, App. A1, App. A11, App. A3, App. E
+- Romans 8:16 - Ch. 2, App. A1, App. A11, App. A3, App. A4 (Ed. 2), App. E
 - Romans 8:18 - App. A9, App. J (Ed. 2)
 - Romans 8:18-39 - App. A6
 - Romans 8:19-22 - App. A1
@@ -1226,6 +1226,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **2 Corinthians**
 
 - 2 Corinthians 1:3-4 - App. A10
+- 2 Corinthians 1:22 - App. A4 (Ed. 2)
 - 2 Corinthians 2:7 - App. A5 (Ed. 2)
 - 2 Corinthians 2:15-16 - Ch. 12, Ch. 28, App. A3
 - 2 Corinthians 3:15-16 - App. A1 (Ed. 2)
@@ -1302,7 +1303,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 1:9 - Ch. 6 (Ed. 2)
 - Ephesians 1:11 - Ch. 1, Ch. 6 (Ed. 2), Ch. 11 (Ed. 2)
 - Ephesians 1:13 - Ch. 21 (Ed. 2)
-- Ephesians 1:13-14 - Ch. 25
+- Ephesians 1:13-14 - Ch. 25, App. A4 (Ed. 2)
 - Ephesians 2:1 - Ch. 15 (Ed. 2), App. A10
 - Ephesians 2:1-3 - Ch. 25
 - Ephesians 2:2 - App. A2
@@ -1321,7 +1322,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 4:3 - Ch. 30 (Ed. 2)
 - Ephesians 4:11-12 - App. A1 (Ed. 2)
 - Ephesians 4:25 - App. A1 (Ed. 2), App. A8 (Ed. 2)
-- Ephesians 4:30 - App. A1
+- Ephesians 4:30 - App. A1, App. A4 (Ed. 2)
 - Ephesians 5:18 - App. A4, App. A7
 - Ephesians 5:21 - App. A7
 - Ephesians 5:22 - App. A7
@@ -1446,7 +1447,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Timothy 2:13 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A3 (Ed. 2)
 - 2 Timothy 2:14-18 - App. A6
 - 2 Timothy 2:16-18 - App. A6
-- 2 Timothy 2:19 - Ch. 6 (Ed. 2), App. A10 (Ed. 2), App. O
+- 2 Timothy 2:19 - Ch. 6 (Ed. 2), App. A10 (Ed. 2), App. A4 (Ed. 2), App. O
 - 2 Timothy 2:24-25 - App. A10, App. N (Ed. 2)
 - 2 Timothy 2:25 - Ch. 30
 - 2 Timothy 3:1 - Ch. 27
@@ -1618,6 +1619,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 4:19 - Ch. 6 (Ed. 2)
 - 1 John 4:20-21 - App. N (Ed. 2)
 - 1 John 5:7 - Ch. 6
+- 1 John 5:10 - App. A4 (Ed. 2)
 - 1 John 5:13 - App. A3
 - 1 John 5:20 - App. A1 (Ed. 2)
 

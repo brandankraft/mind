@@ -2276,6 +2276,11 @@
    {
     "phrase": "Who are you resting in? Not what do you know about the five points.",
     "section": "Appendix A11"
+   },
+   {
+    "phrase": "What the seal gives the believer is assurance",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -46292,6 +46297,11 @@
    {
     "phrase": "put within them a new heart",
     "section": "Appendix A7"
+   },
+   {
+    "phrase": "Regeneration, conversion, and faith happen so close together",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -52839,6 +52849,21 @@
    {
     "phrase": "The seal is the Holy Spirit",
     "section": "Chapter 21",
+    "edition": 2
+   },
+   {
+    "phrase": "Paul uses a third word for the Spirit's coming",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "I believe we are sealed at regeneration",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "He can't break the seal",
+    "section": "Appendix A4",
     "edition": 2
    }
   ],
@@ -67182,6 +67207,22 @@
   ],
   "see_also": [
    "Church"
+  ]
+ },
+ {
+  "term": "Primitive Baptists",
+  "sub": "quickening long before faith (doubted)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Some Primitive Baptists teach that a man can be quickened a long time before he comes to faith",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sealing of the Spirit",
+   "Regeneration"
   ]
  }
 ]

@@ -23,6 +23,28 @@ The "filling of the Spirit" is different from the baptism. The filling is the on
 
 **For further study:** Matt. 3:11; Luke 3:16; John 1:33; Acts 1:5; Acts 2:1-4; Acts 2:38; Acts 4:31; Acts 8:14-17; Acts 11:15-16; Gal. 3:27; Titus 3:5-6.
 
+<!-- ED2:START "On the Sealing of the Spirit" section, added in the Second Edition, December 2026 -->
+
+## On the Sealing of the Spirit
+
+*This section is new in the upcoming Second Edition.*
+
+Paul uses a third word for the Spirit's coming, besides baptism and filling. *"In whom also after that ye believed, ye were sealed with that holy Spirit of promise, Which is the earnest of our inheritance until the redemption of the purchased possession, unto the praise of his glory"* (Ephesians 1:13-14). A seal is a mark of ownership. It is pressed into the wax by the owner, and it says whose the thing is. Robert Reymond put it plainly: *"the 'sealing' is the indwelling of the Holy Spirit, who is himself the 'seal.'"*[^a4-reymond-seal]
+
+The ownership is older than the seal. *"Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his"* (2 Timothy 2:19). God knew His own before the world began. When He sends His Spirit to live in one of them, He has put His mark inside the man.
+
+So when are we sealed? Paul says *"after that ye believed,"* and some have taken that to mean that the seal is a second experience that comes some time after faith. Robert Reymond reads the same verse and still won't put time between them: *"one does not trust Christ one moment and the Holy Spirit seals him in Christ the next."*[^a4-reymond-time] I believe we are sealed at regeneration. The Spirit comes once. As baptism He places us in the body, as the seal He marks us as His own, and as the earnest He is the down payment on everything still to come. Regeneration, conversion, and faith happen so close together that it's hard to pinpoint where one ends and the next begins, and it doesn't matter. Jesus said as much: *"The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit"* (John 3:8). Some Primitive Baptists teach that a man can be quickened a long time before he comes to faith. I'm not sure I buy that.
+
+What the seal gives the believer is assurance. I said it on my old forum in 2003: "I believe the sealing of the Spirit is understood primarily as assurance of salvation in Christ."[^a4-brandan-seal] The owner knows his mark, and the Spirit makes sure the man who carries it knows it too. *"The Spirit itself beareth witness with our spirit, that we are the children of God"* (Romans 8:16). *"He that believeth on the Son of God hath the witness in himself"* (1 John 5:10).
+
+The earnest is a down payment, money paid now as a pledge that the rest is coming. *"Who hath also sealed us, and given the earnest of the Spirit in our hearts"* (2 Corinthians 1:22). God doesn't put money down on a purchase He means to walk away from. The Spirit in a believer now is the first installment of the resurrection body, the new earth, and the face of God, and the seal holds *"unto the day of redemption"* (Ephesians 4:30).
+
+That verse also says, *"grieve not the holy Spirit of God."* A believer can grieve Him. He can't break the seal. You are baptized once, sealed once, and filled again and again.
+
+**For further study:** John 3:8; John 6:27; Rom. 8:15-16; 2 Cor. 1:21-22; 2 Cor. 5:5; Eph. 1:13-14; Eph. 4:30; 2 Tim. 2:19; 1 John 3:24; 1 John 5:10; Rev. 7:3.
+
+<!-- ED2:END -->
+
 ## On Tongues and Spiritual Gifts
 
 The gifts of the Spirit are real. They are the Spirit's equipping of the church for participation (Chapter 23). And they are widely misunderstood.
@@ -164,3 +186,9 @@ The Spirit's gifts are authored. The Spirit's baptism is authored. The person wh
 [^a4-gill]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on James, chapter 5, verse 14. *New in the upcoming Second Edition.*
 
 [^a4-ccc]: *Catechism of the Catholic Church*, paragraph 1516. *New in the upcoming Second Edition.*
+
+[^a4-reymond-seal]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 19, in "The Sealing of the Holy Spirit." *New in the upcoming Second Edition.*
+
+[^a4-reymond-time]: Reymond, *A New Systematic Theology*, chap. 19, same section, under "The Nature of the Spirit's Sealing." *New in the upcoming Second Edition.*
+
+[^a4-brandan-seal]: Brandan Kraft, post on the Pristine Grace forum, November 13, 2003, thread "My thoughts on Baptism in the Spirit." *New in the upcoming Second Edition.*
