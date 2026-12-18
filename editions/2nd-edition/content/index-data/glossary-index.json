@@ -3118,6 +3118,11 @@
    {
     "phrase": "monogenes, the Greek word the King James translates only begotten, is better",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "Abraham had begotten Ishmael fourteen years before Isaac was born",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ]
  },
@@ -6946,6 +6951,36 @@
   "locations": [
    {
     "phrase": "The old words for the two sides are univocal and analogical",
+    "section": "Chapter 25"
+   }
+  ]
+ },
+ {
+  "term": "Theos",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "with the same word theos it uses for the Father",
+    "section": "Appendix A1"
+   }
+  ]
+ },
+ {
+  "term": "Consubstantial / consubstantiality",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Uniqueness and consubstantiality are what John claims for the Son",
+    "section": "Appendix A1"
+   }
+  ]
+ },
+ {
+  "term": "Analogical knowledge",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Van Til's analogical knowledge matches God's at no point at all",
     "section": "Chapter 25"
    }
   ]

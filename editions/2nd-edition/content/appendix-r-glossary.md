@@ -109,6 +109,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Analogical knowledge.** Cornelius Van Til's teaching that our knowledge of revealed truth is only analogous to God's and coincides with His at no single point. See *Univocal knowledge*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Analytic idealism.** Bernardo Kastrup's name for his system, in which there is only one universal consciousness, living beings are its dissociated "alters," and the physical world is how that consciousness looks from outside. The framework agrees that mind comes before matter and rejects the rest. The many come from the Author's delight, not from a fracture in one mind, and the Mind at the bottom of reality knows the end from the beginning. See Kastrup, Bernardo, Pantheism, Hoffman, Donald, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -219,7 +225,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Autotheos.** Greek, "God of himself." Calvin's word for the Son: with respect to His deity the Son is self-existent, and His essence is not derived from the Father. Robert Reymond defended it in his systematic theology and argued that the Nicene language of the Son as "God out of God" leaves the Father alone *autotheos*. The framework affirms it and goes one step further, setting aside eternal generation altogether. See Eternal generation, Subordinationism, Reymond, Robert L., and Appendix A1. *New in the upcoming Second Edition.*
+**Autotheos.** Greek, "God of himself"; the adjective is *autotheotic*. Calvin's word for the Son: with respect to His deity the Son is self-existent, and His essence is not derived from the Father. Robert Reymond defended it in his systematic theology and argued that the Nicene language of the Son as "God out of God" leaves the Father alone *autotheos*. The framework affirms it and goes one step further, setting aside eternal generation altogether. See Eternal generation, Subordinationism, Reymond, Robert L., and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -390,6 +396,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Conscious Realism.** Donald Hoffman's positive theory that consciousness, not matter, is the ground floor of reality, and that the physical world is derived from a network of interacting "conscious agents." The framework agrees that consciousness is fundamental and matter derived, and parts ways at the exit: Hoffman's ground is impersonal and finite minds are fragments of it, where the framework's ground is the personal Author and we are thoughts distinct from Him. See Hoffman (Donald), Interface Theory of Perception, Pantheism, and Appendix J.
 
 **Consciousness.** First-person awareness, which materialism cannot explain -- the so-called "hard problem" is just a polite way of saying no one knows why matter would think. The framework dissolves the problem by reversing the order: mind is fundamental and matter derived, and human interiority is part of what the Author renders. The brain is a television, not a broadcast tower; studying the screen will never find the signal. Consciousness rides in the thought, not the machine, which is why it survives the death of the body. Distinguished from Hoffman's consciousness-first, which keeps the priority but loses the personal Author. See Conscious Realism, Materialism, Idealism, Application layer, and Chapter 25 and Appendix J.
+
+<!-- ED2:START -->
+
+**Consubstantial / consubstantiality.** From the Latin, "of one substance," the Latin church's word for the Greek *homoousios*. The Son is consubstantial with the Father: the same God, of the same being. The word has nothing to do with *consubstantiation*, the Lutheran teaching about the Supper. See Homoousios / Homoiousios and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Consubstantiation.** The Lutheran teaching, captured in the phrase *"in, with, and under,"* that the body and blood of Christ are bodily present together with the bread and wine of the Supper. The framework states it fairly and denies it: the sign is the Spirit, never the substance in the elements. To locate Christ's body in, with, and under the bread is to make the visible carry the invisible -- the very move the whole framework exists to refuse. It also requires Christ's human nature to be everywhere at once, which the framework denies. The Supper renders the reality; it does not contain it. See Transubstantiation, Ubiquity of Christ's human nature, Memorialism, Sacrament, and Chapter 22.
 
@@ -1335,7 +1347,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Monism.** In anthropology, the view that a human being is a single undivided substance, with no soul distinct from the body -- mind is brain, and nothing survives its death. The framework rejects this materialist monism. But it does not answer it with substance dualism, the rival claim that man is two separate stuffs joined for life and split at death, because it rejects that too. It keeps Scripture's dichotomous *language* (body and soul, two aspects) and trades the substance metaphysics for renderingism: one rendered person in two registers -- the body the visible track, the soul the same thought perceived at the invisible layer. The brain is the television, not the broadcast; consciousness rides in the thought, which is why it survives the death of the body. See Renderingism, Substance dualism, Materialism, Four-layer model, and Appendix A4 (On Trichotomy vs. Dichotomy).
 
-**Monogenes.** Greek word traditionally translated "only begotten." Better understood as "unique" or "one of a kind." The framework reading takes John 1:14, 1:18, 3:16, and similar passages as describing the Son's uniqueness, not eternal generation. See Appendix A1.
+**Monogenes.** Greek word traditionally translated "only begotten." Better understood as "unique" or "one of a kind": the word is built on *genos*, "kind," and the verb for begetting, *gennao*, is not in it. Hebrews 11:17 calls Isaac Abraham's *monogenes*, though Abraham had also begotten Ishmael. The framework reading takes John 1:14, 1:18, 3:16, and similar passages as describing the Son's uniqueness, not eternal generation. See Appendix A1.
 
 **Monophysitism.** From Greek *mono* (only) and *physis* (nature). The strict-sense doctrine, associated with Eutyches and condemned at Chalcedon in 451, that Christ's human nature was swallowed up by the divine. An actual heresy. Historically distinct from Cyril of Alexandria's miaphysite formulation, despite the conflation in older polemics. The Oriental Orthodox communions are miaphysite, not monophysite. See Eutyches, Miaphysite Christology, and Appendix A1.
 
@@ -2028,6 +2040,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Theopneustos.** Greek word in 2 Timothy 3:16, "God-breathed." Scripture is breathed out by God through human authors under the Spirit's direction. See Appendix A1.
 
 **Theory of Forms.** Plato's doctrine that invisible, eternal Forms are more real than their visible instances. The framework calls this the philosophical insight closest to what Scripture teaches and keeps it: "I take from Plato his ontology and reject his ethics." Plato saw the architecture without naming the Architect. Operational idealism names what he could not -- the Forms are thoughts in a personal, sovereign, covenant-making Mind, not impersonal self-existent abstractions -- and rejects his errors: the body-soul hierarchy, the axiom that the divine cannot author evil, and the Plotinian ladder. Plato's idealism baptized by the addition of the Author. See Platonism, Platonic floor, Idealism, Plato, Law of Plato, and Appendix N.
+
+<!-- ED2:START -->
+
+**Theos.** Greek, "God." The New Testament's ordinary word for God, used almost always of the Father and in some eight or nine places of the Son, among them John 1:1, John 20:28, Romans 9:5, Titus 2:13, Hebrews 1:8, and 2 Peter 1:1. The Septuagint uses it to translate *Elohim*. See Deity of Christ, Granville Sharp rule, Elohim, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Theosis (deification).** The patristic and Eastern Orthodox doctrine that the redeemed are united to God and made to share His life -- "God became man that man might become god," in Athanasius's phrase. Properly stated it does not teach that the creature becomes God in essence or is divine by nature; the guard is the essence/energies distinction, in which the saint participates in God's uncreated energies while the divine essence remains forever beyond reach. The framework does not develop theosis under that name and would re-floor its Platonic participation-metaphysic, but it has no quarrel with the biblical reality the doctrine reaches for: union with Christ, the indwelling Spirit, conformity to His image, and incorruptibility at the higher-resolution re-rendering. What it rejects is the counterfeit that wears theosis's clothes. See Partakers of the divine nature, Union with Christ, Glorification, Divine spark / Christ-consciousness, and Appendix J.
 
