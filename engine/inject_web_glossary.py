@@ -128,7 +128,7 @@ if os.path.exists(rpath) and anchor_for:
         para = re.sub(r'(?<![<="\w/])((?:Chapters|Chapter|Chs\.|Ch\.)\s+)(\d+(?:' + _SEP + r'\d+)*)', _chapters, para)
 
         # "Appendix A1" / "Appendices A1 and J"
-        _APPTOK = r'A1[0-2]|A[1-9]|[B-S](?![a-z])'
+        _APPTOK = r'A1[0-2]|A[1-9]|[B-T](?![a-z])'
         def _apps(m):
             return m.group(1) + re.sub(_APPTOK, lambda am: _a(am.group(0), f'Appendix {am.group(0).upper()}'), m.group(2))
         para = re.sub(r'(?<![<="\w/])((?:Appendices|Appendix|App\.)\s+)(' + _APPTOK + r'(?:' + _SEP + _APPTOK + r')*)', _apps, para)

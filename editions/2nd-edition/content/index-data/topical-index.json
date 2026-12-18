@@ -65134,5 +65134,97 @@
   "see_also": [
    "Second London Baptist Confession (1689)"
   ]
+ },
+ {
+  "term": "Jubilee Church",
+  "edition": 2,
+  "sub": "where the author received the doctrines of grace and was asked to leave",
+  "locations": [
+   {
+    "phrase": "we just want to try and stamp out your independence",
+    "section": "Appendix T",
+    "edition": 2
+   },
+   {
+    "phrase": "At Jubilee, people did not pass a plate",
+    "section": "Appendix T",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Tithing"
+  ]
+ },
+ {
+  "term": "Pristine Grace forum",
+  "edition": 2,
+  "sub": "the author's seminary (2001-2021)",
+  "locations": [
+   {
+    "phrase": "The forum became my seminary",
+    "section": "Appendix T",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Higby, Bob"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "edition": 2,
+  "sub": "in the story of how this book came to be",
+  "locations": [
+   {
+    "phrase": "Bob read the whole thing and wrote the Foreword",
+    "section": "Appendix T",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pristine Grace forum"
+  ]
+ },
+ {
+  "term": "Beckett, Eileen",
+  "edition": 2,
+  "sub": "her Grace and Peace! closes the book",
+  "locations": [
+   {
+    "phrase": "closes every edition",
+    "section": "Appendix T",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Tithing",
+  "edition": 2,
+  "sub": "the trigger for the author's departure from Jubilee",
+  "locations": [
+   {
+    "phrase": "I had also stopped tithing",
+    "section": "Appendix T",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Jubilee Church"
+  ]
+ },
+ {
+  "term": "A Thought in the Mind of God (this book)",
+  "edition": 2,
+  "sub": "how it came to be",
+  "locations": [
+   {
+    "phrase": "The book finally came out in 2026",
+    "section": "Appendix T",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pristine Grace forum"
+  ]
  }
 ]

@@ -58,6 +58,7 @@ title: Table of Contents
 <div class="toc-part">The Floor and the Reference Back-matter</div>
 
 <div class="toc-entry"><a href="#appendix-o-the-floor-under-this-book---where-doctrine-actually-sits">O. The Floor Under This Book — Where Doctrine Actually Sits</a></div>
+<div class="toc-entry"><a href="#appendix-t-a-thought-before-it-was-a-book---how-this-book-came-to-be">T. A Thought Before It Was a Book — How This Book Came to Be</a></div>
 <div class="toc-entry"><a href="#glossary-of-terms">Glossary of Terms</a></div>
 <div class="toc-entry"><a href="#bibliography">Bibliography</a></div>
 <div class="toc-entry"><a href="#scripture-index">Scripture Index</a></div>

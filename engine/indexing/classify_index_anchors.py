@@ -93,7 +93,7 @@ def build_section_ranges(pages, index_start):
         targets[f'Ch. {i}'] = f'Chapter {i}:'
     for n in range(1, 13):
         targets[f'App. A{n}'] = f'Appendix A{n}:'
-    for letter in 'bcdefghijklmnopqrs':
+    for letter in 'bcdefghijklmnopqrst':
         targets[f'App. {letter.upper()}'] = f'Appendix {letter.upper()}:'
     targets['App. P'] = 'Appendix P:'
     targets['App. Q'] = 'Appendix Q:'

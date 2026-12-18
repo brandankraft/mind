@@ -657,6 +657,7 @@ title: Table of Contents
 <div class="toc-sub-entry"><a href="#part-iv-the-fruit-of-relocation">Part IV: The Fruit of Relocation</a></div>
 <div class="toc-sub-entry"><a href="#part-v-the-mirror----test-your-own-floor">Part V: The Mirror</a></div>
 <div class="toc-sub-entry"><a href="#who-knows-you">Who Knows You</a></div>
+<div class="toc-entry"><a href="#appendix-t-a-thought-before-it-was-a-book---how-this-book-came-to-be">T. A Thought Before It Was a Book — How This Book Came to Be</a></div>
 </div>
 
 <div class="toc-section toc-keep">

@@ -443,7 +443,7 @@ print(json.dumps({'ch': {str(k): v for k, v in ch_map.items()}, 'app': app_map})
             APP_KEYS="$APP_KEYS a${n}"
         fi
     done
-    for letter in b c d e f g h i j k l m n o r s p q; do
+    for letter in b c d e f g h i j k l m n o t r s p q; do
         APP_KEYS="$APP_KEYS $letter"
     done
 
@@ -721,7 +721,7 @@ html = re.sub(r'(?<![a-zA-Z])(\d+)\s+\(FS\)', lambda m: f'<a href=\"/mind/chapte
 
 # Replace 'App. X' / 'App. A1'-'App. A12' with link to appendix (with heading anchor for both indexes)
 # Applied appendices are A1-A12; single-letter B-S (B-N theological, O = Floor, P-S reference back-matter).
-app_map = {'A1':'a1','A2':'a2','A3':'a3','A4':'a4','A5':'a5','A6':'a6','A7':'a7','A8':'a8','A9':'a9','A10':'a10','A11':'a11','A12':'a12','B':'b','C':'c','D':'d','E':'e','F':'f','G':'g','H':'h','I':'i','J':'j','K':'k','L':'l','M':'m','N':'n','O':'o','P':'p','Q':'q','R':'r','S':'s'}
+app_map = {'A1':'a1','A2':'a2','A3':'a3','A4':'a4','A5':'a5','A6':'a6','A7':'a7','A8':'a8','A9':'a9','A10':'a10','A11':'a11','A12':'a12','B':'b','C':'c','D':'d','E':'e','F':'f','G':'g','H':'h','I':'i','J':'j','K':'k','L':'l','M':'m','N':'n','O':'o','P':'p','Q':'q','R':'r','S':'s','T':'t'}
 def app_link(letter_upper, letter_lower, m):
     slug = f'appendix-{letter_lower}'
     anchor = ''
