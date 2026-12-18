@@ -1861,6 +1861,11 @@
     "phrase": "Aquinas said the same about God",
     "section": "Appendix N",
     "edition": 2
+   },
+   {
+    "phrase": "Aquinas built one more thing on Aristotle",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "imported Aristotle's categories into theology",
@@ -2331,7 +2336,7 @@
     "section": "Appendix A6"
    },
    {
-    "phrase": "God cannot punish you for sins He already punished in His Son.",
+    "phrase": "God will not punish you for sins He already punished in His Son.",
     "section": "Appendix A9"
    },
    {
@@ -3120,7 +3125,7 @@
   "term": "Author/story metaphor",
   "locations": [
    {
-    "phrase": "It is impossible for God to sin, because sin is rebellion against God, and God cannot rebel against Himself.",
+    "phrase": "God will never sin, because sin is rebellion against God, and God will never rebel against Himself.",
     "section": "Chapter 5"
    },
    {
@@ -3375,7 +3380,7 @@
   "term": "Authorship of evil",
   "locations": [
    {
-    "phrase": "It is impossible for God to sin, because sin is rebellion against God, and God cannot rebel against Himself.",
+    "phrase": "God will never sin, because sin is rebellion against God, and God will never rebel against Himself.",
     "section": "Chapter 5"
    },
    {
@@ -6425,6 +6430,11 @@
    {
     "phrase": "The fathers took it over, and Tertullian said so out loud",
     "section": "Appendix N",
+    "edition": 2
+   },
+   {
+    "phrase": "it goes back to Tertullian",
+    "section": "Chapter 11",
     "edition": 2
    }
   ],
@@ -12542,7 +12552,7 @@
     "section": "Appendix A8"
    },
    {
-    "phrase": "God cannot punish you for sins He already punished in His Son.",
+    "phrase": "God will not punish you for sins He already punished in His Son.",
     "section": "Appendix A11"
    },
    {
@@ -17255,6 +17265,11 @@
    {
     "phrase": "faith is a gift of the Spirit (Galatians 5:22), not a duty imposed on the sinner",
     "section": "Appendix M"
+   },
+   {
+    "phrase": "Even faith, which is our experience of it, is a gift and not the ground",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ],
   "sub": "a gift, not a duty or condition",
@@ -20217,6 +20232,11 @@
    {
     "phrase": "produces love, joy, peace, longsuffering, gentleness, goodness, and faith",
     "section": "Appendix A10"
+   },
+   {
+    "phrase": "The gifts grow and falter, and some days you can hardly find them",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -20801,6 +20821,11 @@
    {
     "phrase": "Grace runs one way",
     "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "There is a difference between grace and the gifts of grace",
+    "section": "Chapter 15",
     "edition": 2
    }
   ],
@@ -21635,7 +21660,7 @@
     "section": "Chapter 11"
    },
    {
-    "phrase": "God cannot *sin*, because sin is rebellion against God, and God cannot rebel against Himself. But He can and does *create* beings who sin",
+    "phrase": "God will never *sin*, because sin is rebellion against God, and God will never rebel against Himself. But He can and does *create* beings who sin",
     "section": "Chapter 11"
    },
    {
@@ -26425,12 +26450,17 @@
     "section": "Appendix J"
    },
    {
-    "phrase": "Chapter 2 rests on a God who cannot change His mind",
+    "phrase": "Chapter 2 rests on a God who does not change His mind",
     "section": "Appendix A1",
     "edition": 2
    },
    {
     "phrase": "God doesn't contradict Himself, so we can believe what He says",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "It is His own will, which never changes, because His will is Himself",
     "section": "Chapter 25",
     "edition": 2
    }
@@ -26486,7 +26516,7 @@
     "section": "Chapter 11"
    },
    {
-    "phrase": "God cannot *sin*, because sin is rebellion against God, and God cannot rebel against Himself",
+    "phrase": "God will never *sin*, because sin is rebellion against God, and God will never rebel against Himself",
     "section": "Chapter 11"
    },
    {
@@ -26527,11 +26557,11 @@
   "term": "Impeccability of God",
   "locations": [
    {
-    "phrase": "It is impossible for God to sin, because sin is defined as rebellion against God",
+    "phrase": "God will never sin, because sin is defined as rebellion against God",
     "section": "Chapter 1"
    },
    {
-    "phrase": "sin is rebellion against God, and God cannot rebel against Himself",
+    "phrase": "sin is rebellion against God, and God will never rebel against Himself",
     "section": "Chapter 5"
    },
    {
@@ -26539,7 +26569,7 @@
     "section": "Chapter 5"
    }
   ],
-  "sub": "God cannot sin against Himself",
+  "sub": "God will never sin against Himself",
   "see_also": [
    "Theodicy",
    "Holiness of God",
@@ -26707,6 +26737,11 @@
    {
     "phrase": "my justification will be by the righteousness of God",
     "section": "Appendix F"
+   },
+   {
+    "phrase": "That charge only works if there is a world somewhere outside God's mind",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -45442,6 +45477,11 @@
    {
     "phrase": "Roman Catholic infusion vs. bare forensic justification",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "Rome erased the difference",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ],
   "sub": "infused vs. imputed righteousness",
@@ -49954,11 +49994,11 @@
   "term": "Sin",
   "locations": [
    {
-    "phrase": "sin is defined as rebellion against God. God cannot rebel against Himself",
+    "phrase": "sin is defined as rebellion against God. God will never rebel against Himself",
     "section": "Chapter 1"
    },
    {
-    "phrase": "Sin is rebellion against God. God cannot rebel against Himself.",
+    "phrase": "Sin is rebellion against God. God will never rebel against Himself.",
     "section": "Chapter 13"
    },
    {
@@ -49966,7 +50006,7 @@
     "section": "Chapter 8"
    },
    {
-    "phrase": "God cannot rebel against Himself",
+    "phrase": "God will never rebel against Himself",
     "section": "Chapter 13"
    },
    {
@@ -53786,7 +53826,7 @@
     "section": "Appendix A11"
    },
    {
-    "phrase": "God cannot punish you for sins He already punished in His Son",
+    "phrase": "God will not punish you for sins He already punished in His Son",
     "section": "Appendix A11"
    },
    {
@@ -56657,12 +56697,95 @@
     "phrase": "Sin isn't passed through the genes",
     "section": "Appendix A7",
     "edition": 2
+   },
+   {
+    "phrase": "That view is called traducianism, and it goes back to Tertullian",
+    "section": "Chapter 11",
+    "edition": 2
    }
   ],
   "sub": "rejected",
   "see_also": [
    "Direct creation of the soul",
    "Original sin"
+  ]
+ },
+ {
+  "term": "Gifts of grace",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The gifts of grace are what the Spirit works in us because of that favor",
+    "section": "Chapter 15",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Grace",
+   "Fruit of the Spirit"
+  ]
+ },
+ {
+  "term": "Legal fiction (objection to imputation)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A fiction is a story someone tells about a world he didn't make",
+    "section": "Chapter 15",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Imputation"
+  ]
+ },
+ {
+  "term": "Creationism (of the soul)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Each person is a specific thought, authored by God, and no soul is a cutting taken from another",
+    "section": "Chapter 11",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Traducianism"
+  ]
+ },
+ {
+  "term": "Analogy of being (analogia entis)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Catholic theology still calls this the analogy of being",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "There is no scale with Him on it",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Aquinas, Thomas",
+   "Ladder, the (Costume 25)"
+  ]
+ },
+ {
+  "term": "God won't, not God can't",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So I changed the way I talk",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Logic, and God",
+   "Immutability, divine"
   ]
  },
  {
@@ -62207,6 +62330,11 @@
     "phrase": "the saint quits climbing, because God came down",
     "section": "Appendix N",
     "edition": 2
+   },
+   {
+    "phrase": "A scale of being is Plato's ladder again",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -62624,6 +62752,11 @@
     "phrase": "Barth took election off of individual people",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "Karl Barth thought it so dangerous",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -62863,6 +62996,11 @@
    },
    {
     "phrase": "I stop short of saying that God is logic",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "I learned something about this in an argument with brothers who held the other view",
     "section": "Chapter 25",
     "edition": 2
    }

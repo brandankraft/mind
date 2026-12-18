@@ -133,7 +133,7 @@ And the chain holds because the God behind it does not change.
 
 *"For I am the LORD, I change not; therefore ye sons of Jacob are not consumed."* (Malachi 3:6)
 
-This may be one of the most important verses in the entirety of Scripture. God does not change. He cannot change. And without this immutability, the entire chain we just traced collapses.
+This may be one of the most important verses in the entirety of Scripture. God does not change. He will not change. And without this immutability, the entire chain we just traced collapses.
 
 If God could change His mind, the thought could change. If the thought could change, the decrees could change. If the decrees could change, the collapse is unstable, the filmstrip is being rewritten in real time, and the Author is no longer thinking the story. He is reacting to it, adjusting to it, constrained by it, and that is not the God of Malachi 3:6. That is the God of open theism. And open theism is just deism with anxiety.
 
@@ -141,7 +141,7 @@ God causes all things, but nothing causes God. God changes all things, but nothi
 
 This is why the collapse works. The eternal thought doesn't degrade as it collapses into time. The cross is not a degraded version of the decree. The conversion is not a degraded version of the cross. Each frame is a faithful expression of the same unchanging thought, rendered at different resolutions, experienced at different moments, but never altered. The substance does not change because the Author does not change.
 
-And this is the ground of every comfort this book will offer. The elect are not consumed because the God who chose them does not change His mind. The covenant is not breakable because the God who made it is not mutable. The thought that you are, the specific thought in the mind of God that constitutes your existence, was never revised, never reconsidered, never at risk. *"My covenant will I not break, nor alter the thing that is gone out of my lips"* (Psalm 89:34). He will not. He cannot, because He is the Lord, and He changes not.
+And this is the ground of every comfort this book will offer. The elect are not consumed because the God who chose them does not change His mind. The covenant is not breakable because the God who made it is not mutable. The thought that you are, the specific thought in the mind of God that constitutes your existence, was never revised, never reconsidered, never at risk. *"My covenant will I not break, nor alter the thing that is gone out of my lips"* (Psalm 89:34). He will not, because He is the Lord, and He changes not.
 
 *"Jesus Christ the same yesterday, and to day, and for ever."* (Hebrews 13:8)
 

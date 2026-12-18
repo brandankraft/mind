@@ -210,7 +210,7 @@ And the last book of the Bible signs off with the same name, written into the Al
 
 This is the difference between a brute fact and God. A brute fact is something that exists with no reason at all. It just is, and that's that, and don't ask. The materialist's universe rests on that kind of thing. But God is not a brute fact. God is not something that exists *for no reason*. God is His own reason. He knows why He exists, and the reason is Himself, and He told us so in a name.
 
-Scripture shows us this in small places too. *"For when God made promise to Abraham, because he could swear by no greater, he sware by himself"* (Hebrews 6:13). When a man swears an oath, he swears by something greater than himself, something that guarantees his word. God had nothing greater, so He swore by Himself, because He is the guarantee at the bottom of every guarantee. *"If we believe not, yet he abideth faithful: he cannot deny himself"* (2 Timothy 2:13). He *cannot* deny Himself. He cannot un-know Himself. And He is *"God, that cannot lie"* (Titus 1:2), because the truth is His own thought of Himself, and He cannot think against His own thought.
+Scripture shows us this in small places too. *"For when God made promise to Abraham, because he could swear by no greater, he sware by himself"* (Hebrews 6:13). When a man swears an oath, he swears by something greater than himself, something that guarantees his word. God had nothing greater, so He swore by Himself, because He is the guarantee at the bottom of every guarantee. *"If we believe not, yet he abideth faithful: he cannot deny himself"* (2 Timothy 2:13). He *will not* deny Himself. He will never un-know Himself. And He is *"God, that cannot lie"* (Titus 1:2), because the truth is His own thought of Himself, and He will never think against His own thought.
 
 ## Recursion, Not Regress
 
@@ -352,7 +352,7 @@ This is why the answer is not cold. On Monday morning, it changes everything.
 
 It changes prayer. Prayer is not a voice shouting across a gap to a God who might be listening. It is communion inside the very Mind that is already thinking you. He knows what you will say before you say it, and you pray anyway, because the knowing is the point, and you are being brought into it.
 
-It changes doubt. I have genuine doubts sometimes, and I said so in Chapter 2. There are nights when assurance goes quiet and the frame I'm in feels like the only frame there is. But my place in God's mind was never held up by my grip on Him. It is held up by His knowing of me, and He cannot un-know His own thoughts any more than He can deny Himself.
+It changes doubt. I have genuine doubts sometimes, and I said so in Chapter 2. There are nights when assurance goes quiet and the frame I'm in feels like the only frame there is. But my place in God's mind was never held up by my grip on Him. It is held up by His knowing of me, and He will never un-know His own thoughts, any more than He will deny Himself.
 
 And it changes dying. When the body stops, the thought doesn't. Appendix J says it this way: *"God does not stop thinking you because God does not forget His own thoughts."* *"For ye are dead, and your life is hid with Christ in God"* (Colossians 3:3). Your life is hidden in God, which is the safest place there is, because it is the one place that has never needed anything outside itself to stand.
 
@@ -620,7 +620,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **God needs nothing and is taught by no one:** Job 35:6-7; Job 41:11; Ps. 50:10-12; Isa. 40:13-14; Isa. 40:28; Acts 17:24-25; Rom. 11:33-36.
 
-**God swears by Himself and cannot deny Himself:** Gen. 22:16; Isa. 45:23; Heb. 6:13-18; Num. 23:19; 2 Tim. 2:13; Tit. 1:2.
+**God swears by Himself and will not deny Himself:** Gen. 22:16; Isa. 45:23; Heb. 6:13-18; Num. 23:19; 2 Tim. 2:13; Tit. 1:2.
 
 **Truth is a Person and a word:** Ps. 33:4; Ps. 119:160; John 1:1-3; John 1:14; John 14:6; John 17:17; 1 John 5:20.
 

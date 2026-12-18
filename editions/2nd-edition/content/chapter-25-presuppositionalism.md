@@ -206,6 +206,8 @@ Good men have answered this differently. Some brothers I respect say that God cr
 
 Clark also wrote, "The law is God thinking," and that's about where I land. Logic is how God thinks. He didn't make it, because He was never without it. It was never over Him, because it's His own. *"He cannot deny himself"* (2 Timothy 2:13). Our reasoning is the part He made. It's a rendering of His, so we can trust it, and it's a small one, so it runs out.
 
+I learned something about this in an argument with brothers who held the other view. They pressed me on the word *can't*. When I said that God can't lie, or can't deny Himself, they heard a fence around God, a rule standing over Him that He has to keep, and they were right to bristle at it, because nothing stands over God. So I changed the way I talk. I try to say that God won't lie and won't deny Himself. Paul does write that *"he cannot deny himself"* (2 Timothy 2:13), and he means it. But that *cannot* isn't a wall outside God. It is His own will, which never changes, because His will is Himself: *"God is not a man, that he should lie"* (Numbers 23:19). I land where I land, and I understand why those brothers land where they do.
+
 I stop short of saying that God *is* logic. John also wrote that *"God is love"* (1 John 4:8), and no syllogism ever went to a cross. But I hold this one with an open hand, and I won't divide from a brother over it.
 
 <!-- ED2:END -->

@@ -175,7 +175,7 @@ A man whose brain chemistry is malfunctioning is not lacking faith. He is experi
 
 **"Why is God doing this to me?"**
 
-Suffering is not punishment. If you are in Christ, ALL your sins (past, present, and future) have already been punished. Not in you. In Christ. The chastisement that brought your peace already fell on Him (Isaiah 53:5). God cannot punish you for sins He already punished in His Son. What you are experiencing is the Author writing a frame that conforms you to the image of Christ (Romans 8:29). The suffering is not arbitrary. It has a purpose. And the purpose is not retribution. It is rendering. The Author is making you look more like the Son. And how did the Son become the Savior? Through suffering. *"Though he were a Son, yet learned he obedience by the things which he suffered"* (Hebrews 5:8).
+Suffering is not punishment. If you are in Christ, ALL your sins (past, present, and future) have already been punished. Not in you. In Christ. The chastisement that brought your peace already fell on Him (Isaiah 53:5). God will not punish you for sins He already punished in His Son. What you are experiencing is the Author writing a frame that conforms you to the image of Christ (Romans 8:29). The suffering is not arbitrary. It has a purpose. And the purpose is not retribution. It is rendering. The Author is making you look more like the Son. And how did the Son become the Savior? Through suffering. *"Though he were a Son, yet learned he obedience by the things which he suffered"* (Hebrews 5:8).
 
 ## On Prayer Under Sovereignty
 

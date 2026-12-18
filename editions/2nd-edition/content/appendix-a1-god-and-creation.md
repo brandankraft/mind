@@ -39,7 +39,7 @@ And He is **jealous**. *"The LORD, whose name is Jealous, is a jealous God"* (Ex
 
 *"It repented the LORD that he had made man on the earth, and it grieved him at his heart"* (Genesis 6:6).
 
-Chapter 2 rests on a God who cannot change His mind, so I have to face this verse. The best place to start is 1 Samuel 15, because it says both things. The LORD says, *"It repenteth me that I have set up Saul to be king"* (1 Samuel 15:11). Then Samuel says that God *"will not lie nor repent: for he is not a man, that he should repent"* (1 Samuel 15:29). Then the chapter closes by saying that *"the LORD repented that he had made Saul king"* (1 Samuel 15:35). It's the same Hebrew word every time. The writer didn't lose his place in twenty-four verses. He meant both, and the middle verse tells us how to read the other two. God doesn't repent the way a man does.
+Chapter 2 rests on a God who does not change His mind, so I have to face this verse. The best place to start is 1 Samuel 15, because it says both things. The LORD says, *"It repenteth me that I have set up Saul to be king"* (1 Samuel 15:11). Then Samuel says that God *"will not lie nor repent: for he is not a man, that he should repent"* (1 Samuel 15:29). Then the chapter closes by saying that *"the LORD repented that he had made Saul king"* (1 Samuel 15:35). It's the same Hebrew word every time. The writer didn't lose his place in twenty-four verses. He meant both, and the middle verse tells us how to read the other two. God doesn't repent the way a man does.
 
 A man repents because he found something out. God didn't find anything out about Saul. He had promised the scepter to Judah centuries before (Genesis 49:10), and Saul was from Benjamin (1 Samuel 9:21).
 
@@ -752,6 +752,20 @@ And this is why the framework can say what it says in Chapter 14 about the child
 The Thomist is not wrong about potency. He is describing the film from inside. The framework describes the film from the Author's view. Both are true at their own level. One is a rendering artifact. The other is the ontology. And if you stand where the framework stands, act and potency become what they always were. A helpful account of sequential experience. Not a metaphysical category competing with the mind of God.
 
 **For further study:** Ps. 139:16; Rev. 13:8; Isa. 46:10; 2 Tim. 1:9; Eph. 1:4; Eccl. 3:15.
+
+<!-- ED2:START "On the Analogy of Being" section, added in the Second Edition, December 2026 -->
+
+## On the Analogy of Being
+
+*This section is new in the upcoming Second Edition.*
+
+Aquinas built one more thing on Aristotle, and it reaches all the way into the doctrine of God. He taught that *being* is said of God and of creatures by analogy. God is being itself, and every creature has being in a lesser degree, a little of what God has fully, so that all things stand on one scale from the stones up to God. Catholic theology still calls this the analogy of being, *analogia entis*, and Karl Barth thought it so dangerous that he called it the invention of Antichrist.
+
+The framework shares Barth's alarm, and it can say why. A scale of being is Plato's ladder again (Appendix N, Costume 25), with God on the top rung of the same ladder we stand on. But a creature doesn't have a smaller amount of God's kind of being. A creature is a thought, and God is the Thinker. The difference between them isn't a difference of degree. It is the difference between an author and his story (Appendix J). *"To whom then will ye liken God? or what likeness will ye compare unto him?"* (Isaiah 40:18). There is no scale with Him on it. There is God, and there is everything He thinks.
+
+**For further study:** Num. 23:19; Isa. 40:18; Isa. 40:25; Isa. 46:5; Isa. 55:8-9; Acts 17:24-28.
+
+<!-- ED2:END -->
 
 ## A Final Word
 

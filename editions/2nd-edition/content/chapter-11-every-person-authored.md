@@ -188,7 +188,7 @@ And original sin, rightly understood, is not a stain transmitted from Adam to ev
 
 **"This makes God the author of sin."**
 
-Yes. And as we established in Chapter 1, Isaiah 45:7 says God creates evil. The phrase "God is not the author of sin" is Plato, not Scripture. God cannot *sin*, because sin is rebellion against God, and God cannot rebel against Himself. But He can and does *create* beings who sin, for His purposes, by His design, according to His plan. The charge of "authoring sin" only stings if you've accepted the law of Plato as a premise. Reject the premise, and the charge evaporates.
+Yes. And as we established in Chapter 1, Isaiah 45:7 says God creates evil. The phrase "God is not the author of sin" is Plato, not Scripture. God will never *sin*, because sin is rebellion against God, and God will never rebel against Himself. But He can and does *create* beings who sin, for His purposes, by His design, according to His plan. The charge of "authoring sin" only stings if you've accepted the law of Plato as a premise. Reject the premise, and the charge evaporates.
 
 **"If everyone is directly authored by God, Adam is irrelevant."**
 
@@ -225,6 +225,16 @@ Read Ezekiel 18. The whole chapter exists to repudiate the very proverb federal 
 **"The doctrine of directly-authored sin nature is a recent invention."**
 
 It is older than Augustine. The Jewish community at Qumran, two centuries before Christ, sang it in the Thanksgiving Hymns. *You alone have created the righteous one, and from the womb You established him*, and *the wicked You created for the time of Your wrath, and from the womb You set them apart for the day of slaughter.* Two seeds, each created directly from the womb, with no federal head between them and the Author. The men who copied this hymn lived two centuries before Augustine was born. The directly-authored view is the older Hebrew theology. The federal-headship reading is the late innovation, imported into Western soteriology by Augustine through Platonic categories, and made systematic by the Reformed tradition centuries later. The position of this chapter is a recovery, not an invention. See Appendix F for the broader DSS witness.
+
+<!-- ED2:START "Souls come from our parents" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Souls come from our parents the way bodies do. That is how Adam's sin reaches every one of us."**
+
+That view is called traducianism, and it goes back to Tertullian. It was built to carry sin down the family line from Adam, so that the sin in a newborn would come from Adam and not from God. That makes it a theodicy, a defense of God, and it rests on the assumption this book keeps finding underneath the tradition, that God must not be the author of the nature a man is born with (Chapter 5). Scripture gives every soul a direct Maker. The LORD *"formeth the spirit of man within him"* (Zechariah 12:1). He is *"the Father of spirits"* (Hebrews 12:9), and at death *"the spirit shall return unto God who gave it"* (Ecclesiastes 12:7). Each person is a specific thought, authored by God, and no soul is a cutting taken from another.
+
+<!-- ED2:END -->
 
 ## For Further Study
 

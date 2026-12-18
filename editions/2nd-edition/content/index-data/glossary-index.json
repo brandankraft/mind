@@ -147,6 +147,17 @@
   ]
  },
  {
+  "term": "Analogia entis",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Catholic theology still calls this the analogy of being",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Analytic idealism",
   "edition": 2,
   "locations": [
@@ -1093,6 +1104,17 @@
    {
     "phrase": "Covenant Theology, and I want to explain why carefully, because the distinction",
     "section": "Chapter 8"
+   }
+  ]
+ },
+ {
+  "term": "Creationism (of the soul)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Each person is a specific thought, authored by God, and no soul is a cutting taken from another",
+    "section": "Chapter 11",
+    "edition": 2
    }
   ]
  },
@@ -2060,6 +2082,17 @@
    {
     "phrase": "general revelation | Starting axiom | The source the sentence is derived",
     "section": "Appendix I"
+   }
+  ]
+ },
+ {
+  "term": "Gifts of grace",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The gifts of grace are what the Spirit works in us because of that favor",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ]
  },
@@ -5157,6 +5190,11 @@
    {
     "phrase": "Sin isn't passed through the genes",
     "section": "Appendix A7",
+    "edition": 2
+   },
+   {
+    "phrase": "That view is called traducianism, and it goes back to Tertullian",
+    "section": "Chapter 11",
     "edition": 2
    }
   ]

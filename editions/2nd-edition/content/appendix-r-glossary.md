@@ -97,6 +97,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Analogia entis.** Latin, "analogy of being." Aquinas's teaching that being is said of God and of creatures by analogy, God being being itself and creatures having being in lesser degrees on one scale. The framework rejects it as Plato's ladder carried into the doctrine of God. A creature is a thought and God is the Thinker, and there is no scale with Him on it. See Realism (philosophical), Panentheism, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Analogia fidei.** Latin, "the analogy of faith." The rule that Scripture interprets Scripture: a dark passage is read by the light of the clear ones, and no verse is set against the whole. The phrase comes from Romans 12:6, *"according to the proportion of faith,"* where Paul's Greek word is *analogia*. The framework adds its own order to the rule: the homologoumena interpret the antilegomena, and substance interprets ceremony. See Hermeneutics, Homologoumena, Antilegomena, and Chapter 26. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -410,6 +416,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Covenant of works.** In MCT, specific to the Mosaic covenant at Sinai. A curse, not a dispensation of grace. Added because of transgressions to drive the elect to Christ. See Chapter 8.
 
 **Covenant Theology (CT).** The Reformed system that views God's dealings through overarching covenants. MCT departs from CT by rejecting federal headship, rejecting Sinai as a dispensation of grace, and holding justification from eternity. See Chapters 7 and 8.
+
+<!-- ED2:START -->
+
+**Creationism (of the soul).** The teaching that God creates each human soul directly, rather than passing it down from the parents. The framework holds it, since each person is a specific thought authored by God (Zechariah 12:1; Hebrews 12:9). It is not the same thing as the creation of the world. See Traducianism and Chapter 11. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Critical text.** The reconstructed Greek New Testament based on older manuscripts discovered since the nineteenth century (represented by the Nestle-Aland and United Bible Societies editions). The framework holds that the Author preserved His Word across both the critical-text manuscript family and the Textus Receptus family, and that elevating either tradition to the status of THE Text runs the Platonic one-Form move diagnosed in Appendix N Costume 23. See Appendix A1 and Appendix N Costume 23.
 
@@ -790,6 +802,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **General revelation.** What God discloses of Himself through creation, so that the reprobate are *"without excuse"* (Romans 1:20). The framework affirms the revelation and denies the neutrality usually attached to it. There is no neutral ground and no autonomous reason that reads nature to an honest verdict; the natural man suppresses the truth in unrighteousness. The evidence is the same evidence, the world the same world -- the difference is in the firmware, not the data. Knowledge starts ontologically, not epistemologically. See Special revelation, Presuppositionalism, Classical apologetics, Boot parameters, and Chapter 25 and Appendix I.
+
+<!-- ED2:START -->
+
+**Gifts of grace.** What the Spirit works in the elect because of God's favor: faith, repentance, love, and the rest of the fruit of the Spirit. The framework distinguishes them from grace itself, which is in God. We are justified by grace and never by its gifts. See Imputation, Monergism, and Chapter 15. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Glass, the.** A metaphor for the barrier between the conscious mind and unmediated reality, including God's presence. In this life, even the elect see "through a glass, darkly" (1 Corinthians 13:12). In the higher resolution rendering, the glass comes down for everyone permanently. For the elect, this is glory, they have Christ's covering and new firmware to handle the exposure. For the reprobate, this is horror, they have neither covering nor upgrade. The glass comes down and they wish it hadn't. See Chapter 28.
 
@@ -2028,6 +2046,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Total inability.** The framework's preferred name for total depravity: the natural man *cannot* (not merely *will not*) receive the things of the Spirit (1 Corinthians 2:14). The capacity is absent, not just the willingness -- the boot parameters do not support it. No argument at the application layer can rewrite firmware-level settings; reason cannot rewrite its own operating system. This is why apologetics clears the ground but cannot plant the seed: only the Spirit has root access. See Boot parameters, Root access, Firmware flash, TULIP, and Chapters 16 and 25.
 
 **Traducianism.** The view that the soul is propagated from the parents along with the body, passed down the generations like a biological inheritance. The framework rejects it, as it rejects every inheritance mechanism for the soul. Each person is authored directly -- a specific thought in the Mind of God, *"shapen in iniquity"* (Psalm 51:5) by the Author, not handed a corrupted substance by Adam through the bloodline. The sinful nature is installed, not inherited. See Federal headship, Inherited guilt, Adam created sinful (not righteous), Four-layer model, and Chapter 11.
+
+<!-- ED2:START -->
+
+**Traducianism.** The teaching, going back to Tertullian, that each soul comes from the parents along with the body, so that Adam's sin travels down the family line. The framework rejects it as a theodicy built to keep God from authoring the nature a man is born with. God forms each spirit directly. See Creationism (of the soul), Original sin, and Chapter 11. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 

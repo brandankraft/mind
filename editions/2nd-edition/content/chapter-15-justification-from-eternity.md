@@ -159,6 +159,18 @@ And this is the rest of the answer for the man lying awake at night, because for
 
 It is His *name*. Not a title He earned late, not a role He performs on request. The LORD our righteousness. And the name was given through Jeremiah six hundred years before Bethlehem, because the righteousness, like the justification it secures, was never waiting on time.
 
+<!-- ED2:START "Grace and the Gifts of Grace" section, added in the Second Edition, December 2026 -->
+
+## Grace and the Gifts of Grace
+
+*This section is new in the upcoming Second Edition.*
+
+There is a difference between grace and the gifts of grace, and a great deal hangs on it. Grace is in God. It is His favor, His settled good will toward His people, and it was in His mind before it reached anything in time. The gifts of grace are what the Spirit works in us because of that favor: faith, repentance, love, joy, peace, and the rest of the fruit (Galatians 5:22-23). We are justified by the first and never by the second. *"Being justified freely by his grace through the redemption that is in Christ Jesus"* (Romans 3:24). Even faith, which is our experience of it, is a gift and not the ground: *"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God"* (Ephesians 2:8).
+
+Rome erased the difference. She teaches that justifying grace is poured into the soul and lives there as a quality, so that a man is justified by the grace inside him and can lose it by mortal sin. Many Protestants make the same mistake from the other end, when they search the fruit to find out whether the grace is there. Both have put the gifts where the grace belongs. Paul shuts the door on it: *"And if by grace, then is it no more of works: otherwise grace is no more grace"* (Romans 11:6). The gifts grow and falter, and some days you can hardly find them. The grace they come from never changes, because it isn't in you. It is in Him.
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"If we were justified from eternity, Christ didn't need to die."**
@@ -210,6 +222,16 @@ Gill split them because a person has to exist before he can be made holy. That a
 **"Scripture never tells us how eternity relates to time. Justification from eternity is a reasoned theology, not a revealed one."**
 
 I'll take the word *reasoned*. Paul *"reasoned with them out of the scriptures"* (Acts 17:2), and reasoning out of the Scriptures is the only kind I want. But the objection is wrong about the text. Chapter 2 showed that Paul counts *"things present"* and *"things to come"* among the creatures (Romans 8:38-39), and that grace was given to us in Christ *"before the world began"* (2 Timothy 1:9). Now read the verse that follows: *"But is now made manifest by the appearing of our Saviour Jesus Christ"* (2 Timothy 1:10). The grace was given before the world began, and it is made manifest now. Paul puts the giving in eternity and the showing in time, in one sentence, and that is this whole chapter in his own words.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "Imputation is a legal fiction" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"If God counts a man righteous who isn't righteous in himself, imputation is a legal fiction."**
+
+That charge only works if there is a world somewhere outside God's mind, where the facts are settled first and God's verdict comes along afterward and either matches them or doesn't. There is no such world. Everything that exists is a thought in His mind (Chapter 1), and what God reckons is what is. When He counts the righteousness of Christ to a man, the man is righteous, because God's reckoning is the last word on what is so. Paul doesn't blush at it. He says that God *"justifieth the ungodly"* (Romans 4:5), and he calls the man blessed *"unto whom God imputeth righteousness without works"* (Romans 4:6). A fiction is a story someone tells about a world he didn't make. God made this one, and when He says *righteous*, that is what the man is: *"It is God that justifieth"* (Romans 8:33).
 
 <!-- ED2:END -->
 

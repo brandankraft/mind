@@ -144,7 +144,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Numbers 21:8 - Ch. 9
 - Numbers 21:8-9 - App. A1 (Ed. 2)
 - Numbers 22:28 - App. A9
-- Numbers 23:19 - Ch. 7
+- Numbers 23:19 - Ch. 7, Ch. 25 (Ed. 2)
 - Numbers 23:21 - Ch. 15
 
 **Deuteronomy**
@@ -405,6 +405,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ecclesiastes 3:11 - Ch. 4, Ch. 6 (Ed. 2), App. A3
 - Ecclesiastes 4:10 - App. A7 (Ed. 2)
 - Ecclesiastes 7:29 - Ch. 11
+- Ecclesiastes 12:7 - Ch. 11 (Ed. 2)
 
 **Song of Solomon**
 
@@ -433,7 +434,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 34:10 - Ch. 28
 - Isaiah 40:8 - App. A1
 - Isaiah 40:13-14 - Ch. 6 (Ed. 2)
-- Isaiah 40:18 - Ch. 6 (Ed. 2)
+- Isaiah 40:18 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Isaiah 40:22 - App. A1 (Ed. 2)
 - Isaiah 41:23 - App. A9 (Ed. 2)
 - Isaiah 43:1 - Ch. 6 (Ed. 2), App. J (Ed. 2)
@@ -542,7 +543,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Zechariah**
 
 - Zechariah 11:12 - Ch. 26
-- Zechariah 12:1 - Ch. 2 (Ed. 2)
+- Zechariah 12:1 - Ch. 2 (Ed. 2), Ch. 11 (Ed. 2)
 - Zechariah 13:7 - App. A9 (Ed. 2)
 
 **Malachi**
@@ -966,11 +967,13 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 3:20 - Ch. 19 (Ed. 2), App. A3 (Ed. 2)
 - Romans 3:22 - App. A3 (Ed. 2)
 - Romans 3:23 - Ch. 14
+- Romans 3:24 - Ch. 15 (Ed. 2)
 - Romans 3:25 - Ch. 15 (Ed. 2), App. A1
 - Romans 3:26 - Ch. 15 (Ed. 2), App. A1 (Ed. 2), App. A3 (Ed. 2)
 - Romans 4:3 - Ch. 8
 - Romans 4:4 - App. A8 (Ed. 2)
-- Romans 4:5 - Ch. 21, Ch. 26, App. A8 (Ed. 2), App. N (Ed. 2)
+- Romans 4:5 - Ch. 15 (Ed. 2), Ch. 21, Ch. 26, App. A8 (Ed. 2), App. N (Ed. 2)
+- Romans 4:6 - Ch. 15 (Ed. 2)
 - Romans 4:6-8 - Ch. 8, Ch. 9
 - Romans 4:7-8 - Ch. 15 (Ed. 2)
 - Romans 4:8 - Ch. 2
@@ -1022,7 +1025,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:29 - Ch. 12, Ch. 17, App. A11, App. A9
 - Romans 8:30 - Ch. 15, Ch. 25, App. A1
 - Romans 8:32 - App. A1, App. A9 (Ed. 2)
-- Romans 8:33 - Ch. 2, App. A3 (Ed. 2)
+- Romans 8:33 - Ch. 2, Ch. 15 (Ed. 2), App. A3 (Ed. 2)
 - Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 15 (Ed. 2), Ch. 20, App. A3
 - Romans 9:2-3 - App. A6 (Ed. 2)
 - Romans 9:6 - App. A3 (Ed. 2), App. A8 (Ed. 2)
@@ -1051,6 +1054,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 11:1 - App. A6 (Ed. 2)
 - Romans 11:2-5 - App. A5 (Ed. 2)
 - Romans 11:5 - App. A6
+- Romans 11:6 - Ch. 15 (Ed. 2)
 - Romans 11:18 - App. A8 (Ed. 2)
 - Romans 11:25-26 - App. A6 (Ed. 2)
 - Romans 11:29 - App. A1 (Ed. 2)
@@ -1247,6 +1251,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 5:18 - Ch. 21
 - Galatians 5:20 - App. A7
 - Galatians 5:22 - Ch. 15, Ch. 16, Ch. 19, Ch. 25, App. A4, App. E, App. M
+- Galatians 5:22-23 - Ch. 15 (Ed. 2)
 - Galatians 6:2 - Ch. 30
 - Galatians 6:7 - App. J (Ed. 2)
 
@@ -1267,7 +1272,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 2:4 - Ch. 15
 - Ephesians 2:4-5 - Ch. 25
 - Ephesians 2:5 - App. A9 (Ed. 2)
-- Ephesians 2:8 - Ch. 16, App. M
+- Ephesians 2:8 - Ch. 15 (Ed. 2), Ch. 16, App. M
 - Ephesians 2:8-9 - Ch. 19, Ch. 21
 - Ephesians 2:10 - Ch. 18, App. A3 (Ed. 2)
 - Ephesians 2:12 - App. A8 (Ed. 2)
@@ -1472,6 +1477,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 12:2 - Ch. 6, Ch. 9, App. A1, App. A3 (Ed. 2), App. A6
 - Hebrews 12:5-11 - App. A1
 - Hebrews 12:6 - App. A10 (Ed. 2), App. A3 (Ed. 2), App. A7
+- Hebrews 12:9 - Ch. 11 (Ed. 2)
 - Hebrews 12:14 - Ch. 18
 - Hebrews 12:22 - Ch. 28
 - Hebrews 13:2 - App. A5 (Ed. 2)

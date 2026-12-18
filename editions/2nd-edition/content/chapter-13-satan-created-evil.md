@@ -259,7 +259,7 @@ This objection is the law of Plato restated in Christian vocabulary. And it coll
 
 Holiness means *set apart*. It means God is utterly distinct from His creation, perfectly consistent with His own nature, uncontaminated by anything outside Himself. And His nature includes *sovereignty over all things*. All things. Including evil.
 
-Creating evil for His purposes is not sinning. Sin is rebellion against God. God cannot rebel against Himself. If He creates a being that rebels, that is the creature's sin, authored by God but experienced by the creature. The Author writes a villain. The villain does villainous things. The Author is not villainous for writing the villain. The Author is an author. And the villain serves the story.
+Creating evil for His purposes is not sinning. Sin is rebellion against God. God will never rebel against Himself. If He creates a being that rebels, that is the creature's sin, authored by God but experienced by the creature. The Author writes a villain. The villain does villainous things. The Author is not villainous for writing the villain. The Author is an author. And the villain serves the story.
 
 God's holiness is not threatened by His authorship of evil any more than Disney is threatened by Emperor Palpatine. The studio that houses the villain is not the villain. (Whether the sequel trilogy threatened other things in Disney's portfolio is one of those questions the framework cannot derive.) The Author stands outside and above the moral categories that apply to the characters. He creates good characters and evil characters, and both serve the story He's telling. The story requires both. The glory requires both. And God, being God, has no obligation to create a universe in which evil doesn't exist. He chose to create this one. With evil in it. On purpose. For His glory.
 
@@ -325,7 +325,7 @@ Same problem as Isaiah 14, same answer. Prophets use cosmic imagery for politica
 
 **"If God creates evil, He's not holy."**
 
-This is the hardest objection to sit with, and I don't fault anyone for raising it. The instinct to protect God's holiness is a good instinct. The question is whether we protect it by denying what Scripture says or by redefining holiness the way Scripture defines it. See the section on God's holiness above. This objection is the law of Plato restated in Christian vocabulary. Creating evil for His purposes is not sinning, because sin is rebellion against God, and God cannot rebel against Himself. Either Isaiah 45:7 is wrong or Plato is wrong. I'll take Isaiah.
+This is the hardest objection to sit with, and I don't fault anyone for raising it. The instinct to protect God's holiness is a good instinct. The question is whether we protect it by denying what Scripture says or by redefining holiness the way Scripture defines it. See the section on God's holiness above. This objection is the law of Plato restated in Christian vocabulary. Creating evil for His purposes is not sinning, because sin is rebellion against God, and God will never rebel against Himself. Either Isaiah 45:7 is wrong or Plato is wrong. I'll take Isaiah.
 
 <!-- ED2:START "James 1:13" objection, added in the Second Edition, December 2026 -->
 

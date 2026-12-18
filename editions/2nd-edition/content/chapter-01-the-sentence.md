@@ -204,7 +204,7 @@ No. God *thinks* everything. The Author isn't the book. The Painter isn't the pa
 
 **"If God authors everything, He's responsible for evil."**
 
-Yes. He is. Isaiah 45:7. The question is whether "responsibility" means "guilt." It does not. It is impossible for God to sin, because sin is defined as rebellion against God. God cannot rebel against Himself. Creating evil for His purposes is not the same thing as sinning. The potter shapes the clay into whatever vessel He pleases. The clay doesn't get to accuse the potter (Romans 9:20).
+Yes. He is. Isaiah 45:7. The question is whether "responsibility" means "guilt." It does not. God will never sin, because sin is defined as rebellion against God. God will never rebel against Himself. Creating evil for His purposes is not the same thing as sinning. The potter shapes the clay into whatever vessel He pleases. The clay doesn't get to accuse the potter (Romans 9:20).
 
 **"You're not a theologian. You don't have credentials."**
 
