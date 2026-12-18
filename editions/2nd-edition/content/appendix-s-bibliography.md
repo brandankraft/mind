@@ -412,6 +412,16 @@ Kraft, Brandan. Various articles on sovereign grace theology, 2005-2026. pristin
 
 Van Weelden, Mary. "No Room for Post-Millennialist Optimism: Considering the Saints and the City of Chaos in Isaiah 24-27." *Modern Reformation,* April 17, 2026. https://www.modernreformation.org/resources/essays/no-room-for-post-millennialist-optimism-considering-the-saints-and-the-city-of-chaos-in-isaiah-24-27. Van Weelden's exegetical work on Isaiah 24-27 gives the biblical-theological spine to the amillennial rejection of post-millennialism that Chapter 27 argues from posture and sovereignty. Referenced in Chapter 27.
 
+<!-- ED2:START -->
+
+Biddle, Kenny. Report on Matt Fraser's live show. *Skeptical Inquirer*, February 25, 2019. Cited in Appendix A9, On the Psychic Medium. *New in the upcoming Second Edition.*
+
+Gerbic, Susan. "Matt Fraser LIVE!" *Skeptical Inquirer*, October 14, 2019. https://skepticalinquirer.org/exclusive/matt-fraser-live/. Cited in Appendix A9, On the Psychic Medium. *New in the upcoming Second Edition.*
+
+Hitt, Jack. "Inside the Secret Sting Operations to Expose Celebrity Psychics." *The New York Times*, February 26, 2019. Quoted in Appendix A9, On the Psychic Medium. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 ## Philosophy of Mind, Cognition, and Science
 
 The pre-propositional architecture of Appendix E ("the feelings architecture") stands on independent precedents in philosophy of mind and cognitive science. The information-theoretic reading of physics is engaged in Chapter 3 and Appendices G and H.
@@ -560,6 +570,8 @@ Darby, John Nelson. *The Collected Writings of J. N. Darby.* Edited by William K
 
 Edwards, Morgan. *Two Academical Exercises on Subjects Bearing the Following Titles; Millennium, Last-Novelties.* Philadelphia, 1788. Text at https://pre-trib.org. A Baptist who put the rapture three and a half years before the millennium. Quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
 
+Fraser, Matt. Interviews in *Miami Living Magazine*, *The List* (two interviews) and *TheaterMania*, on his faith, his family, his "open channel" and the other side; and his books *When Heaven Calls* (2020) and *We Never Die: Secrets of the Afterlife* (2022). Quoted and answered in Appendix A9, On the Psychic Medium. *New in the upcoming Second Edition.*
+
 Hassell, Cushing Biggs, and Sylvester Hassell. *History of the Church of God, from the Creation to A.D. 1885.* Middletown, N.Y.: Gilbert Beebe's Sons, 1886. https://archive.org/details/cu31924029245128. A Primitive Baptist history. Page 636 condemns Daniel Parker's teaching and traces sin to the abuse of free will. Quoted and answered in the Chapter 12 objection on Daniel Parker. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -585,6 +597,14 @@ Johnson, Phil. Correspondence regarding pristinegrace.org and the charge of "hyp
 *Joint Federal Vision Profession, A.* 2007. Signed by John Barach, Randy Booth, Tim Gallant, Mark Horne, James Jordan, Peter Leithart, Rich Lusk, Jeff Meyers, Ralph Smith, Steve Wilkins and Douglas Wilson. https://archive.org/details/ajointfederalvisionprofession. Answered in Appendix A3, On the Federal Vision. *New in the upcoming Second Edition.*
 
 Kant, Immanuel. "On a Supposed Right to Tell Lies from Benevolent Motives." 1797. In *Kant's Critique of Practical Reason and Other Works on the Theory of Ethics*, translated by Thomas Kingsmill Abbott. Written against Benjamin Constant, whom it quotes. Rejected in Appendix A8, On Rahab's Lie. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+Kastrup, Bernardo, Adam Crabtree and Edward F. Kelly. "Could Multiple Personality Disorder Explain Life, the Universe and Everything?" *Scientific American* (blog network), June 18, 2018. The one universal consciousness and its "alters," quoted and answered in Appendix J, The Sharper Idealist. *New in the upcoming Second Edition.*
+
+Kastrup, Bernardo. Interview by Nathan Eckstrand, "Recently Published Book Spotlight: The Idea of the World." *Blog of the APA*, October 16, 2019. https://blog.apaonline.org/2019/10/16/recently-published-book-spotlight-the-idea-of-the-world/. On whether universal consciousness has metacognition or a plan; quoted in Appendix J, The Sharper Idealist. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

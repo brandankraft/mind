@@ -97,6 +97,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Analytic idealism.** Bernardo Kastrup's name for his system, in which there is only one universal consciousness, living beings are its dissociated "alters," and the physical world is how that consciousness looks from outside. The framework agrees that mind comes before matter and rejects the rest. The many come from the Author's delight, not from a fracture in one mind, and the Mind at the bottom of reality knows the end from the beginning. See Kastrup, Bernardo, Pantheism, Hoffman, Donald, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Anamnesis.** Greek, "remembrance," the word in *"this do in remembrance of me"* (Luke 22:19; 1 Corinthians 11:24-25). Hebrews uses the same word for the old sacrifices: *"in those sacrifices there is a remembrance again made of sins every year"* (Hebrews 10:3). The law's altar brought sins to mind year after year. The Lord's table brings Christ to mind, and the sins are not remembered there at all. The framework holds that the remembrance is more than a mental act, because the bread renders Christ. See Memorialism, Eucharist, Agape feast, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1075,6 +1081,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Kastrup, Bernardo.** Philosopher and chairman of the Essentia Foundation, whose analytic idealism holds that there is only one universal consciousness and that living beings are its dissociated alters. He grants that this consciousness may have no plan. The framework honors his case against materialism and answers him at three points: the many come from love and not from a fracture, the Mind at the bottom of reality knows the end from the beginning, and death does not dissolve the self. The sharpest philosopher of the coming consciousness-first rival. See Analytic idealism, Pantheism, Appendix J, and the Bibliography. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Katakalupto.** Greek word in 1 Corinthians 11:5-6 for "covered." The framework holds Paul's argument resolves in verse 15: the hair is the covering. See Chapter 24.
 
 <!-- ED2:START -->
@@ -1308,6 +1320,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Necessity and contingency.** The distinction between what must be and what might not have been. The framework affirms it classically: God is the necessary, self-existent being, and creation is contingent on His will. He could have not thought the rendering; He thought it out of love, not necessity. This is the line that divides operational idealism from panentheism -- the rendering is freely given, not necessarily extruded, and a timeless Author cannot be coerced, exhausted, or completed by it. The world is contingent yet dignified, because the Author chose to think it and called it good. See Aseity, Panentheism, Author, the, and Chapter 2 and Appendix J.
 
 **Necessity of Scripture.** The doctrine that Scripture is necessary for knowing the gospel, the way of salvation, and the will of God with certainty. The framework affirms it as a corollary of total inability and presuppositionalism: the natural man cannot reason his way up to saving truth from the creation, because *"the natural man receiveth not the things of the Spirit of God"* (1 Corinthians 2:14). General revelation leaves him without excuse but cannot give him Christ. The Spirit uses means, and the appointed means is the Word. See Sola Scriptura, Special revelation, General revelation, Total inability, and Chapters 25 and 26.
+
+<!-- ED2:START -->
+
+**Necromancy.** Seeking contact with the dead, through mediums, séances or channeling. Scripture calls it an abomination (Deuteronomy 18:10-12), and Saul died in part for it (1 Chronicles 10:13-14). The framework rejects it at the root. The dead are in God's hands and not available to the living, and whatever answers a medium is not the dead. See Appendix A9, On Communication with the Dead and On the Psychic Medium. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 

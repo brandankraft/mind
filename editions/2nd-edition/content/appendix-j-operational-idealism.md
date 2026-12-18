@@ -99,6 +99,32 @@ And here is the answer no argument about consciousness can reach and no fog can 
 
 So the two idealisms take the same first step and name the Renderer in opposite ways. Hoffman makes Him an impersonal sea we dissolve into; the framework names Him the personal, holy, triune God who speaks us into being and keeps us forever distinct from Himself. Same diagnosis of the disease, opposite physician. The reader thrilled by Hoffman's demolition of materialism should take the thrill and keep walking, because the house he builds on the rubble has no Savior in it, no sin to be saved from, and no one home but the architecture. He is a brilliant man who has seen halfway through the veil and called the light a mirror. The arms are wide enough even for him, and one prays the firmware flash finds him.
 
+<!-- ED2:START "The Sharper Idealist: Bernardo Kastrup" section, added in the Second Edition, December 2026 -->
+
+## The Sharper Idealist: Bernardo Kastrup and the Dissociated Mind
+
+*This section is new in the upcoming Second Edition.*
+
+If Hoffman is the cognitive scientist of the new idealism, Bernardo Kastrup is its philosopher. He holds two doctorates and chairs the Essentia Foundation, which exists to make the case that reality is mental. He calls his system analytic idealism, and he has gone further than anyone else I have read in thinking the secular version all the way down.
+
+His proposal is simple to state. In a 2018 essay with two colleagues he wrote that *"there is only one, universal, consciousness,"* and that *"we may all be alters,"* dissociated personalities of that one consciousness.[^j-kastrup-sciam] An alter is the clinical word for one of the separate personalities in what used to be called multiple personality disorder. Kastrup takes that disorder as the model for the whole cosmos. There is one mind, and it has split, and each of us is one of the splits. The world we see is how that one mind's inner life looks from outside. The physical universe, the essay says, is *"the extrinsic appearance of universal inner life,"* *"just as a living brain and body are the extrinsic appearance of a person's inner life."* Living things are where the splitting shows: *"metabolizing organisms are simply what universal-level dissociative processes look like."*
+
+I want to give him what he has earned. He is a careful thinker, and he doesn't rest his idealism on evolution the way Hoffman does, so the argument that sawed off Hoffman's branch doesn't reach him. And his "extrinsic appearance" is the closest any secular philosopher has come to what this book calls the rendering. The body is what a mind looks like from the outside. He found the floor. What he hasn't found is Who.
+
+Everything turns on three things he says that the framework denies.
+
+The first is where the many come from. In Kastrup's world there are many minds because the one mind has come apart. Every person is a symptom of a dissociation at the bottom of reality, and the self you are is the wall the universal mind put up inside itself. An alter is a wound. The framework says the many come from the opposite place. God was never one mind alone that needed to split in order to have company. He is three Persons in covenant, and the Son can say to the Father, *"thou lovedst me before the foundation of the world"* (John 17:24). The love was already plural before anything was made. And when that God thinks a creature, He doesn't break off a piece of Himself. He thinks another, on purpose, and delights in it. Wisdom says of the making of the world, *"my delights were with the sons of men"* (Proverbs 8:31). An alter is a wound, and a child is a gift. The Mind at the bottom of this world isn't dissociated. He is delighted.
+
+The second is whether the mind knows what it is doing. Kastrup is honest about this, and his honesty gives the game away. He has said that the mental processes beneath the universe *"do not necessarily entail metacognition,"* meaning that the universal mind need not know that it is experiencing anything. He inclines to think it is instinctive, because the laws of nature are regular the way instinct is regular, and he draws the conclusion plainly: *"universal consciousness does not necessarily have a plan; it may be doing what it is doing merely because it has the innate disposition to do so."*[^j-kastrup-apa] Then the only minds in his universe that know anything are the alters. The fragments know more than the whole. The universal mind never decreed anything, because it never knew enough to decree. And a mind that has no plan can't promise that *"all things work together for good"* (Romans 8:28), because nothing works together toward anything. The suffering of the world is only instinct running its course in a mind that doesn't know it is suffering.
+
+The God of Scripture is the opposite of that at every point. He knows the end before the beginning, and He says so: *"Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure"* (Isaiah 46:10). This book's whole doctrine of the decree (Chapter 5) and the collapsed thought (Chapter 2) depends on a Mind that knows Himself perfectly and authors on purpose. Kastrup has kept the mind and lost the Author, and with the Author he has lost the Judge, the plan, and any reason to call the world good.
+
+Then there is death. As Kastrup describes it, death is the end of the dissociation. The boundary that made you an alter comes down, and what was you rejoins the one mind. In his terms that is a healing, but the patient doesn't survive it as himself, because the patient was the wound. The framework says the person is a thought the Author chose to think, and He does not stop thinking the ones He loves. Job said it before the Gospels were written: *"yet in my flesh shall I see God: Whom I shall see for myself, and mine eyes shall behold, and not another"* (Job 19:26-27). *For myself*, he said, and *not another*. The end of the story isn't a mind made whole by swallowing its parts. It is two who are not the same, together: *"God himself shall be with them, and be their God"* (Revelation 21:3).
+
+So the floor is the same, and the whole difference is Who. Kastrup's universe is a mind that has come apart and doesn't know it. The universe of this book is a story a Father is telling on purpose, and the Father knows every line. *"He will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing"* (Zephaniah 3:17). An instinct doesn't sing over anyone. The reader who has followed Kastrup all the way to the floor has done the hard part. The rest of the way is a Face.
+
+<!-- ED2:END -->
+
 ## What Makes Operational Idealism Different
 
 The word *operational* matters. It distinguishes this ontology from every other form of idealism in two ways.
@@ -413,3 +439,7 @@ The following passages speak to the themes of this appendix and are commended to
 [^j-berkeley]: George Berkeley, *A Treatise Concerning the Principles of Human Knowledge* (1710), sec. 3: *esse est percipi* ("to be is to be perceived").
 
 [^j-horton]: Michael S. Horton, "Panentheism and Jonathan Edwards," *Modern Reformation*, April 30, 2016. The "hair's breadth" phrasing is Horton's characterization of Hodge; Hodge's own verdict was that Edwards's continued-creation doctrine "in its consequences, is essentially pantheistic" -- Charles Hodge, *Systematic Theology*, vol. 2, in the discussion of Edwards on original sin.
+
+[^j-kastrup-sciam]: Bernardo Kastrup, Adam Crabtree and Edward F. Kelly, "Could Multiple Personality Disorder Explain Life, the Universe and Everything?" *Scientific American* (blog network), June 18, 2018. *New in the upcoming Second Edition.*
+
+[^j-kastrup-apa]: Bernardo Kastrup, interviewed by Nathan Eckstrand in "Recently Published Book Spotlight: The Idea of the World," *Blog of the APA*, October 16, 2019, on his book *The Idea of the World* (2019). *New in the upcoming Second Edition.*

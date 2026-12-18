@@ -8374,6 +8374,11 @@
    {
     "phrase": "Match the frequency. Be in the frame with them.",
     "section": "Appendix A10"
+   },
+   {
+    "phrase": "The gospel gives the grieving something better, and it doesn't cost a ticket",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "presence before explanation",
@@ -11613,6 +11618,11 @@
    {
     "phrase": "Natural disasters. Communication with the dead. Other religions.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "Whatever is on Fraser's phone line, it isn't Grandma",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -12120,6 +12130,11 @@
    {
     "phrase": "The whole apparatus of distancing God from His own decree",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "The universal mind never decreed anything, because it never knew enough to decree",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -14222,6 +14237,11 @@
    {
     "phrase": "The Father is the source of the pleasures. Not their reluctant permitter",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "An alter is a wound, and a child is a gift",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "sub": "God enjoys the saints' enjoyment",
@@ -21469,6 +21489,11 @@
     "phrase": "nobody has to go into debt to prove that they loved somebody",
     "section": "Appendix A6",
     "edition": 2
+   },
+   {
+    "phrase": "The cruelest part is who pays for all of this",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -24127,6 +24152,11 @@
    {
     "phrase": "Hoffman's Interface Theory of Perception holds that spacetime and physical objects are not fundamental.",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "If Hoffman is the cognitive scientist of the new idealism",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -25787,6 +25817,11 @@
    {
     "phrase": "produces the impulse to escape the rendering",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "He found the floor. What he hasn't found is Who",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -31358,6 +31393,11 @@
    {
     "phrase": "Abraham recognizes Lazarus in Luke 16",
     "section": "Appendix A12"
+   },
+   {
+    "phrase": "A message from the dead is the one thing Abraham refused to send",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "recognition in the afterlife",
@@ -33479,6 +33519,11 @@
    {
     "phrase": "the uncovered Son hanging in the place of the elect",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "He says he prays to the archangels",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "Christ as",
@@ -33991,6 +34036,11 @@
    {
     "phrase": "The capacity for metacognition -- for self-reflection, for reason, for abstract thought -- is biological",
     "section": "Chapter 17"
+   },
+   {
+    "phrase": "meaning that the universal mind need not know that it is experiencing anything",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -35149,6 +35199,11 @@
    {
     "phrase": "Necromancy -- communication with the dead -- is an abomination.",
     "section": "Appendix A9"
+   },
+   {
+    "phrase": "A man cannot do with God the one thing God called an abomination",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -41290,6 +41345,11 @@
    {
     "phrase": "pantheism cannot keep God good, and authorship can. If everything is God, then evil is God too",
     "section": "Appendix J"
+   },
+   {
+    "phrase": "So the floor is the same, and the whole difference is Who",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "sub": "distinguished from operational idealism",
@@ -41298,6 +41358,135 @@
    "Monism",
    "Operational idealism",
    "Creator-creature distinction"
+  ]
+ },
+ {
+  "term": "Kastrup, Bernardo",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Bernardo Kastrup is its philosopher",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "Kastrup has kept the mind and lost the Author",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Hoffman, Donald",
+   "Pantheism",
+   "Idealism"
+  ]
+ },
+ {
+  "term": "Analytic idealism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He calls his system analytic idealism",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Kastrup, Bernardo",
+   "Operational idealism",
+   "Pantheism"
+  ]
+ },
+ {
+  "term": "Dissociation (Kastrup's alters)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Kastrup takes that disorder as the model for the whole cosmos",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "As Kastrup describes it, death is the end of the dissociation",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Kastrup, Bernardo",
+   "Analytic idealism"
+  ]
+ },
+ {
+  "term": "Fraser, Matt",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Matt Fraser bills himself as America's top psychic medium",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "Now hear his gospel, because the message matters more than the method",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Necromancy",
+   "Communication with the dead",
+   "Universalism"
+  ]
+ },
+ {
+  "term": "Psychic mediums",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "This one is about a man who has built a career on it",
+    "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "There is no third door",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Necromancy",
+   "Communication with the dead",
+   "Fraser, Matt"
+  ]
+ },
+ {
+  "term": "Cold reading",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So what is? His critics say it's the living",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Psychic mediums",
+   "Fraser, Matt"
+  ]
+ },
+ {
+  "term": "Worship of angels",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Paul warned the church against the",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Mediator",
+   "Prayer to saints"
   ]
  },
  {
@@ -49736,6 +49925,11 @@
     "phrase": "The serpent told her she wouldn't die",
     "section": "Appendix A9",
     "edition": 2
+   },
+   {
+    "phrase": "The first preacher in the garden said the same thing to the woman",
+    "section": "Appendix A9",
+    "edition": 2
    }
   ],
   "sub": "placed in the garden by God",
@@ -55228,6 +55422,11 @@
    {
     "phrase": "The preserving work of all three persons of the Trinity ensures that not one of the elect will be lost",
     "section": "Chapter 25"
+   },
+   {
+    "phrase": "God was never one mind alone that needed to split in order to have company",
+    "section": "Appendix J",
+    "edition": 2
    }
   ],
   "sub": "covenant among the persons",
@@ -57876,6 +58075,11 @@
    {
     "phrase": "I take up universalism itself in Appendix A3",
     "section": "Chapter 28",
+    "edition": 2
+   },
+   {
+    "phrase": "There is no Judge in it, no sin, no cross, and no one left outside",
+    "section": "Appendix A9",
     "edition": 2
    }
   ],

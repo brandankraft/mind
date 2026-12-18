@@ -91,6 +91,30 @@ The dead are in God's hands. The living pray to God alone. The glass between the
 
 **For further study:** Deut. 18:10-12; Lev. 19:31; Lev. 20:6; Lev. 20:27; 1 Sam. 28:3-19; 1 Chr. 10:13-14; Isa. 8:19-20; Isa. 19:3; 1 Tim. 2:5; Heb. 9:27; Luke 16:26.
 
+<!-- ED2:START "On the Psychic Medium" section, added in the Second Edition, December 2026 -->
+
+## On the Psychic Medium
+
+*This section is new in the upcoming Second Edition.*
+
+The last section was about the practice. This one is about a man who has built a career on it, because the practice now has a celebrity face and a gospel of its own. Matt Fraser bills himself as America's top psychic medium. He has had a reality show on E!, he tours theaters, and he has written books with titles like *When Heaven Calls* and *We Never Die*. And he says he is a believer. *"I believe in Jesus,"* he told one interviewer, and *"I'm very strong in my religion,"* and he says his work is done *"with God."*[^a9-fraser-miami] So he has to be answered as a man who claims to stand inside the faith.
+
+Begin with what he says the gift is. Fraser says his mother and his grandmother were mediums before him,[^a9-fraser-list] and that *"we are all born with an open channel."*[^a9-fraser-miami] He calls himself *"a phone line"* to the dead.[^a9-fraser-list] But God already spoke to the question of who should be on that line, and Fraser's own Bible records the answer: *"And when they shall say unto you, Seek unto them that have familiar spirits, and unto wizards that peep, and that mutter: should not a people seek unto their God? for the living to the dead? To the law and to the testimony: if they speak not according to this word, it is because there is no light in them"* (Isaiah 8:19-20). A man cannot do with God the one thing God called an abomination.
+
+Christ Himself answered the business model. In the story of the rich man and Lazarus, the rich man begs Abraham to send a messenger from the dead to his five brothers, *"lest they also come into this place of torment."* Abraham refuses: *"They have Moses and the prophets; let them hear them."* The rich man presses him and says that if one went to them from the dead, they would repent. Abraham's last word is the last word on every medium who ever lived: *"If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead"* (Luke 16:28-31). A message from the dead is the one thing Abraham refused to send. And between the two sides there is *"a great gulf fixed"* (16:26), so that no one crosses from there to here. Whatever is on Fraser's phone line, it isn't Grandma.
+
+So what is? His critics say it's the living. A *New York Times* reporter who watched him work called one exchange *"a classic cold reading, all generalized notions searching for something slightly more specific,"* and the skeptics who have studied his shows say the same.[^a9-fraser-critics] If they are right, he is reading faces in the dark and selling the results to the grieving. If they are wrong, and something does answer, then it is something that knows how to imitate the dead, and Paul has already named it: *"Satan himself is transformed into an angel of light"* (2 Corinthians 11:14). There is no third door. Either way the voice is not the mother or the son the family came to hear.
+
+Now hear his gospel, because the message matters more than the method. Fraser says that the other side is like *"a family reunion in heaven,"*[^a9-fraser-theatermania] that the dead *"don't judge,"* and that fear and self-doubt don't exist there.[^a9-fraser-miami] His book announces in its title what happens after death: *We Never Die*. There is no Judge in it, no sin, no cross, and no one left outside. Everybody makes the reunion. That isn't the Christian hope with some pieces missing. It is the oldest sermon in the world. The first preacher in the garden said the same thing to the woman: *"Ye shall not surely die"* (Genesis 3:4). Scripture says the opposite: *"it is appointed unto men once to die, but after this the judgment"* (Hebrews 9:27). And if every soul goes home to the reunion, then Christ died for nothing, and His own words are false: *"I am the way, the truth, and the life: no man cometh unto the Father, but by me"* (John 14:6).
+
+His other claims fall the same way. He says he prays to the archangels *"every single night,"*[^a9-fraser-miami] but there is *"one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5), and Paul warned the church against the *"worshipping of angels"* (Colossians 2:18). He says that the spirits are *"the ones who can see tomorrow,"*[^a9-fraser-theatermania] but God made knowledge of the future the test that every false god fails: *"Shew the things that are to come hereafter, that we may know that ye are gods"* (Isaiah 41:23). And he says that everyone is born with an open channel. In this book there is one open channel to every soul, and it belongs to the Spirit of God, who has root access and needs no medium (Chapter 16). God has not left His people waiting by the phone. He *"hath in these last days spoken unto us by his Son"* (Hebrews 1:2).
+
+The cruelest part is who pays for all of this. The people in those theaters are grieving. They want to know that the one they lost is safe, and Fraser tells them what they want to hear. The gospel gives the grieving something better, and it doesn't cost a ticket. Paul wrote to people who had buried their own: *"I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope. For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him"* (1 Thessalonians 4:13-14). The believer who has died is with the Lord (Appendix A3). We will see him again, in the body, at the resurrection, and no one has to rent a phone line to the other side to know it. The Author wrote it down.
+
+**For further study:** Lev. 19:31; Deut. 18:10-12; 1 Sam. 28:7-19; 1 Chr. 10:13-14; Isa. 8:19-20; Isa. 41:21-24; Luke 16:19-31; John 14:6; 2 Cor. 11:13-15; Col. 2:18; 1 Thess. 4:13-18; 1 Tim. 2:5; Heb. 1:1-2; Heb. 9:27.
+
+<!-- ED2:END -->
+
 ## On Other Religions
 
 Every religion is authored. Everything is. Islam, Hinduism, Buddhism, animism, secular humanism: all thoughts in the mind of God, sustained by His will, serving His purposes within the one comprehensive plan.
@@ -350,3 +374,11 @@ Hard questions are hard because the framework is honest. Where the sentence give
 [^a9-henry]: Matthew Henry, *Commentary on the Whole Bible*, on Acts, chapter 5, verses 1-11. *New in the upcoming Second Edition.*
 
 [^a9-white]: Ellen G. White, *The Acts of the Apostles* (Mountain View, CA: Pacific Press, 1911), 74-75. *New in the upcoming Second Edition.*
+
+[^a9-fraser-miami]: Matt Fraser, interview in *Miami Living Magazine*, "Medium Matt Fraser" (miamilivingmagazine.com). *New in the upcoming Second Edition.*
+
+[^a9-fraser-list]: Matt Fraser, interviews in *The List*, "Psychic Medium Matt Fraser On What He's Learned From The Spirit World" and "Psychic Medium Matt Fraser On Why Talking To The Dead Is A '24-Hour Job'" (thelist.com). *New in the upcoming Second Edition.*
+
+[^a9-fraser-theatermania]: Matt Fraser, interview in *TheaterMania* (theatermania.com). *New in the upcoming Second Edition.*
+
+[^a9-fraser-critics]: Jack Hitt, "Inside the Secret Sting Operations to Expose Celebrity Psychics," *The New York Times*, February 26, 2019; Kenny Biddle, *Skeptical Inquirer*, February 25, 2019; Susan Gerbic, "Matt Fraser LIVE!," *Skeptical Inquirer*, October 14, 2019. *New in the upcoming Second Edition.*
