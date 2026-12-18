@@ -5937,6 +5937,11 @@
     "phrase": "I've learned a great deal from Gill, but I'm with Calvin here",
     "section": "Appendix A6",
     "edition": 2
+   },
+   {
+    "phrase": "Calvin gave the first",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -48626,7 +48631,7 @@
     "section": "Appendix N"
    },
    {
-    "phrase": "He decided what the salvation of His elect would cost",
+    "phrase": "God decided in his own sovereignty the price of salvation",
     "section": "Appendix A1",
     "edition": 2
    }
@@ -66261,6 +66266,11 @@
     "phrase": "permit the other to fall from that estate of innocency wherein he stood",
     "section": "Chapter 11",
     "edition": 2
+   },
+   {
+    "phrase": "William Twisse, the supralapsarian who led the Westminster Assembly",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -66684,6 +66694,11 @@
     "phrase": "Robert Reymond saw that the voice came",
     "section": "Chapter 29",
     "edition": 2
+   },
+   {
+    "phrase": "Reymond sided with Owen",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -66866,6 +66881,82 @@
   "see_also": [
    "Humility",
    "Peter, the Apostle"
+  ]
+ },
+ {
+  "term": "Necessity of the atonement",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Could God have saved His elect some other way",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "The cross was necessary because that is what God deemed necessary",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "So could God have saved His people another way",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Atonement",
+   "Supralapsarianism",
+   "Sovereignty of God"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "sub": "on the price of salvation",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A month later Bob Higby answered me",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Bob saw Reymond coming",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Necessity of the atonement"
+  ]
+ },
+ {
+  "term": "Owen, John",
+  "sub": "on divine justice",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Owen gave the second answer",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Necessity of the atonement"
+  ]
+ },
+ {
+  "term": "Rutherford, Samuel",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Samuel Rutherford said it more bluntly still",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Necessity of the atonement",
+   "Twisse, William"
   ]
  }
 ]

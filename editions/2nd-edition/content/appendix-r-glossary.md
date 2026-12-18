@@ -1401,6 +1401,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Necessity of the atonement.** The old question whether God could have saved His elect some other way than by the cross. Calvin answered that the necessity "flowed from the divine decree," and Twisse and Rutherford held the same. Owen answered in 1653 that God's justice made the cross necessary once sin existed, and most Reformed teachers after him, Robert Reymond among them, went with Owen. The framework stands with Calvin. The cross was necessary because that is what God deemed necessary, and He named the price Himself. See Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Necromancy.** Seeking contact with the dead, through mediums, séances or channeling. Scripture calls it an abomination (Deuteronomy 18:10-12), and Saul died in part for it (1 Chronicles 10:13-14). The framework rejects it at the root. The dead are in God's hands and not available to the living, and whatever answers a medium is not the dead. See Appendix A9, On Communication with the Dead and On the Psychic Medium. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1509,7 +1515,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Owen, John.** Seventeenth-century English Puritan, the greatest theologian of his generation. In *A Display of Arminianism* (1642) he answered the claim that God has desires that are never fulfilled: "to desire what one is sure will never come to pass is not an act regulated by wisdom or counsel." See Free offer and Chapter 19. *New in the upcoming Second Edition.*
+**Owen, John.** Seventeenth-century English Puritan, the greatest theologian of his generation. In *A Display of Arminianism* (1642) he answered the claim that God has desires that are never fulfilled: "to desire what one is sure will never come to pass is not an act regulated by wisdom or counsel." See Free offer, Necessity of the atonement, Chapter 19, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1831,6 +1837,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Rutherford, Samuel.** Scottish Presbyterian (c. 1600-1661), a commissioner to the Westminster Assembly and the author of *Lex, Rex*. He held that punishing sin is a free act of God's will, and Owen answered him by name in 1653. See Necessity of the atonement and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Sabellianism.** The third-century teaching that Father, Son, and Spirit are not distinct Persons but successive modes of one Person. Rejected. See Modalism, Trinity, and Appendix A1.
 
 **Sacrament.** In the framework, a visible rendering at this resolution of an invisible substance that exists at the eternal resolution. The marriage bed renders the union of Christ and the church (Eph 5:31-32). The Lord's Supper renders the eschatological feast. Pleasure rendered in covenant renders the joy of the marriage supper of the Lamb. The sacrament does not BECOME the substance. The sacrament does not CAUSE the substance. The sacrament POINTS to it. Distinguished from the Roman Catholic doctrine of efficient sacramental causation and from bare memorialism. See Chapter 10 and Appendix N Closing Note.
@@ -2144,6 +2156,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Trivium.** Grammar, logic, rhetoric. The classical education model that mirrors the Spirit's pedagogy: load the data (grammar), find the patterns (logic), produce the output (rhetoric/faith). See Chapter 16.
 
 **TULIP.** The five points of Calvinism. The framework affirms all five but holds that correct articulation of them is not a condition of saving faith. See Chapter 30.
+
+<!-- ED2:START -->
+
+**Twisse, William.** English Puritan (c. 1578-1646), prolocutor of the Westminster Assembly and a supralapsarian. He held that the necessity of the cross came from God's decree, and Owen, who answered him, still called him "the very learned Twisse." See Necessity of the atonement, Supralapsarianism, Chapter 11, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Two seeds.** See *Seed of the serpent / Seed of the woman*.
 

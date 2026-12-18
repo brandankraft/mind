@@ -129,6 +129,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 33:20 - Ch. 28 (Ed. 2), Ch. 29 (Ed. 2)
 - Exodus 33:22-23 - Ch. 28 (Ed. 2)
 - Exodus 34:6 - App. A1 (Ed. 2)
+- Exodus 34:7 - App. A1 (Ed. 2)
 - Exodus 34:14 - App. A1 (Ed. 2)
 - Exodus 34:29 - Ch. 28 (Ed. 2), Ch. 29 (Ed. 2)
 
@@ -1466,6 +1467,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 1:8 - App. A1 (Ed. 2)
 - Hebrews 1:14 - App. A2, App. A8
 - Hebrews 2:9 - App. A3 (Ed. 2)
+- Hebrews 2:10 - App. A1 (Ed. 2)
 - Hebrews 2:14-15 - App. A9 (Ed. 2)
 - Hebrews 2:14-17 - Ch. 9
 - Hebrews 2:17 - App. A1

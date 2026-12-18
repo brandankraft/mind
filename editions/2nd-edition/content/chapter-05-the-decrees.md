@@ -225,7 +225,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c5-orange]: Council of Orange (529), Conclusion, trans. in the Internet Medieval Sourcebook (Fordham University). *New in the upcoming Second Edition.*
 
-[^c5-bob-orange]: Robert R. Higby, post on the author's forum, December 10, 2003. *New in the upcoming Second Edition.*
+[^c5-bob-orange]: Robert R. Higby, post on the Predestinarian Network / 5solas / Pristine Grace forum, December 10, 2003. *New in the upcoming Second Edition.*
 
 [^c5-gottschalk-life]: Philip Schaff, *History of the Christian Church*, vol. 4, *Mediaeval Christianity, A.D. 590-1073*, §120. *New in the upcoming Second Edition.*
 

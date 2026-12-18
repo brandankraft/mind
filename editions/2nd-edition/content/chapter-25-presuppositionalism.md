@@ -274,7 +274,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c25-luther]: Martin Luther, *The Bondage of the Will* (1525), Sect. I-II, trans. Henry Cole (1823). Erasmus's book was *On the Freedom of the Will* (1524). *New in the upcoming Second Edition.*
 
-[^c25-bob-luther]: Robert R. Higby, post on the author's forum, April 25, 2006. *New in the upcoming Second Edition.*
+[^c25-bob-luther]: Robert R. Higby, post on the Predestinarian Network / 5solas / Pristine Grace forum, April 25, 2006. *New in the upcoming Second Edition.*
 
 [^c25-reymond-univocal]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 4, "The Nature of Biblical Truth." *New in the upcoming Second Edition.*
 

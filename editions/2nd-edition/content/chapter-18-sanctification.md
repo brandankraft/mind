@@ -192,6 +192,6 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **The danger of trusting in your own holiness:** Isa. 64:6; Phil. 3:4-9; Luke 18:9-14; Gal. 2:21; Gal. 5:4; Rom. 10:3; Prov. 30:12; Jer. 2:35; Rev. 3:17.
 
-[^c18-bob-rome]: Robert R. Higby, post on the author's forum, February 3, 2006. *New in the upcoming Second Edition.*
+[^c18-bob-rome]: Robert R. Higby, post on the Predestinarian Network / 5solas / Pristine Grace forum, February 3, 2006. *New in the upcoming Second Edition.*
 
 

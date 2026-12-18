@@ -191,7 +191,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **The sign pointing to the reality, not replacing it:** Heb. 9:9-10; Heb. 10:1; Col. 2:16-17; Rom. 2:28-29; 1 Sam. 16:7; Isa. 1:11-17; Mic. 6:6-8; Matt. 9:13; Hos. 6:6.
 
-[^c22-bob]: Robert R. Higby, post on the author's forum, March 9, 2004. *New in the upcoming Second Edition.*
+[^c22-bob]: Robert R. Higby, post on the Predestinarian Network / 5solas / Pristine Grace forum, March 9, 2004. *New in the upcoming Second Edition.*
 
 [^c22-tertullian]: Tertullian, *On Baptism* 18, in *Ante-Nicene Fathers*, vol. 3. *New in the upcoming Second Edition.*
 

@@ -417,7 +417,7 @@ I want to be fair to him. He never said that a law stands over God. He said that
 
 Others have gone further than Anselm did. I've heard men talk as though there were an eternal bar of justice somewhere, and God had to satisfy it before He was allowed to save us. If that were so, the bar would be God. But He said to Moses, *"I will have mercy on whom I will have mercy"* (Romans 9:15).
 
-In 2003 I asked on my old forum how Jesus could suffer an infinite amount of wrath in a finite amount of time. I said it was a tough one. The answer is that God was never working a sum. He is sovereign, and He decided what the salvation of His elect would cost. He chose to owe that price to Himself, and then He paid it Himself in Christ. Years later somebody asked whether Christ suffered the exact punishment we were due or only its equivalent, and I wrote, *"God was satisfied because that is what He determined would satisfy Him."* I still believe that.
+In 2003 I asked on my old forum how Jesus could suffer an infinite amount of wrath in a finite amount of time. I said it was a tough one. A month later Bob Higby answered me, in the first post he ever wrote there: "God decided in his own sovereignty the price of salvation for the elect, determined to owe it to himself, then paid it personally in Christ."[^a1-bob-price] God was never working a sum. Years later somebody asked whether Christ suffered the exact punishment we were due or only its equivalent, and I wrote, *"God was satisfied because that is what He determined would satisfy Him."* I still believe that.
 
 A careful reader will bring up Romans 3:26. Paul says that God set Christ forth *"that he might be just, and the justifier of him which believeth in Jesus."* Doesn't that mean God had to do it this way? It means the cross shows us that God is just. His justice isn't a rule that He looks up. It's who He is. *"Shall not the Judge of all the earth do right?"* (Genesis 18:25). Anselm and I agree on that much. But we learn what His justice is by looking at what He did, and no man could have told Him beforehand what it required. In the garden Jesus prayed, *"If it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt"* (Matthew 26:39). The cup stayed because the Father willed it. The cross was necessary, and the decree of God is what made it necessary.
 
@@ -426,6 +426,32 @@ I still say *debt* and *ransom*, because Scripture does. The wrath was real, the
 That changes how a man rests. If the cross only satisfied a law, I could be legally safe and still wonder whether the Father wanted me. But nobody forced Him. He wanted His people, He named the price Himself, and it was His own Son.
 
 **For further study:** Ex. 33:19; Ps. 115:3; Ps. 135:6; Isa. 43:25; Isa. 53:10; Matt. 26:39-42; Acts 2:23; Acts 4:27-28; Rom. 3:24-26; Rom. 8:32; Rom. 9:15; Eph. 1:5-11; 2 Tim. 2:13; 1 Pet. 1:18-20; 1 John 4:10.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Whether God Could Have Saved Another Way" section, added in the Second Edition, December 2026 -->
+
+## On Whether God Could Have Saved Another Way
+
+*This section is new in the upcoming Second Edition.*
+
+The old theologians asked a question that sounds idle until you sit with it. Could God have saved His elect some other way, or did He have to send His Son to the cross? Reformed men have given two answers, and good men stand on both sides.
+
+Calvin gave the first. *"If the necessity be inquired into, it was not what is commonly termed simple or absolute, but flowed from the divine decree on which the salvation of man depended. What was best for us, our most merciful Father determined."*[^a1-calvin-necessity] Augustine and Aquinas had said much the same before him. William Twisse, the supralapsarian who led the Westminster Assembly (Chapter 11), said it in his day, and Samuel Rutherford said it more bluntly still, that punishing sin is a free act of God's will.
+
+John Owen gave the second answer, and he gave it against them by name. In 1653 he published *A Dissertation on Divine Justice*. *"I maintain sin-punishing justice to be natural, and in its exercise necessary, to God,"* he wrote, so that once sin exists, God *"cannot"* do anything but punish it. He called the men on the other side *"so great, learned men,"* and he admitted he had once stood with them himself: *"I freely confess to have been my case."*[^a1-owen-justice] Most of the Reformed teachers after him went with Owen, Turretin and Hodge and Berkhof and John Murray among them. So did Robert Reymond.[^a1-reymond-necessity]
+
+I stand with Calvin and Twisse. The cross was necessary because that is what God deemed necessary. In 2011 I put it as plainly as I could on my old forum: "I believe Christ's punishment was what was necessary to satisfy the Father as He had determined it - PERIOD."[^a1-brandan-period] Bob Higby had told me the same thing in 2003, in the words quoted in the section above. I want to be careful about Owen's word, though. I won't say God *can't* let sin go. I'll say He *won't*, and His won't is as firm as anything in the universe. He told Moses that He *"will by no means clear the guilty"* (Exodus 34:7). That is His own word about Himself, and He keeps it.
+
+Owen's argument also starts in a place the framework doesn't start. He begins with sin *"being supposed,"* already on the table, and then he asks what God's justice must do about it. That puts God in front of a problem He didn't write. In this book the fall and the cross were never two problems in a row. They were one thought, planned from the end to the beginning, *"Declaring the end from the beginning"* (Isaiah 46:10). The Lamb was slain from the foundation of the world (Revelation 13:8). Sin was authored, and the cross was authored with it (Chapter 5).
+
+Bob saw Reymond coming. In 2004 he asked on my forum, "Is Anselm's view of 'pound for pound' substitution, as essential to defending God's honor, the 'biblical view'?" Then he added, "Reymond newly defended it in his recent Systematic Theology."[^a1-bob-reymond] Reymond sided with Owen, but listen to the reason he called the strongest of all. His sixth and *"perhaps, the most telling reason"* was *"simply the eternal and immutable decree of God himself."* On that he and I stand together. Then he went one step further than I'll go. *"A God who might have determined not to create,"* he wrote, *"is simply not the God of Scripture."*[^a1-reymond-decree] Chapter 6 says the opposite. God didn't have to create. He lacked nothing, and that is why the boy in that chapter is loved, and not thrown off like a spark from a fire. The decree is fixed because God willed it, and He willed it freely. Reymond's second reason was that every sin has an infinite disvalue that only an infinite payment can cover. That is the sum I set down earlier in this appendix. God was never working a sum.
+
+So could God have saved His people another way? The question asks about a story He never wrote. He wrote this one, and every frame of it was in His mind before the first one played. When Jesus asked in the garden whether there was another way, the cup stayed (Matthew 26:39). Hebrews gives the reason: *"For it became him, for whom are all things, and by whom are all things, in bringing many sons unto glory, to make the captain of their salvation perfect through sufferings"* (Hebrews 2:10). *It became him.* It suited Him. The cross is what God looks like when He saves, and He wanted to be seen that way.
+
+That also answers the best thing Owen's side ever said. Reymond asks whether the Father would have given up His Son if any other way had been possible. I'd turn the question around. The Father gave Him up because this was the way He wanted. *"He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?"* (Romans 8:32). If He wanted the cross, He wants the rest.
+
+**For further study:** Ex. 34:6-7; Isa. 46:10; Isa. 53:10; Matt. 26:39-42; Luke 24:26; Acts 2:23; Rom. 3:25-26; Rom. 8:32; Heb. 2:10; Heb. 9:22-23; 1 Pet. 1:18-20; Rev. 13:8.
 
 <!-- ED2:END -->
 
@@ -828,3 +854,17 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-reymond-order]: Reymond, *A New Systematic Theology*, chap. 9: the "generated" relation, in his conclusion on the Nicene Creed's Christology; the "divisions of labor," in the first of the chapter's concluding cautions. *New in the upcoming Second Edition.*
 
 [^a1-reymond-theos]: Reymond, *A New Systematic Theology*, chap. 7, "The Names and Nature of God," for the list; chap. 8, "God as Trinity," for the exegesis of each verse. *New in the upcoming Second Edition.*
+
+[^a1-bob-price]: Bob Higby, post on the Predestinarian Network / 5solas / Pristine Grace forum, July 12, 2003, thread "God's eternal mercy." On July 1, 2004, he called it "the very first that I ever posted in this forum." *New in the upcoming Second Edition.*
+
+[^a1-calvin-necessity]: John Calvin, *Institutes of the Christian Religion* II.12.1, trans. Henry Beveridge. *New in the upcoming Second Edition.*
+
+[^a1-owen-justice]: John Owen, *A Dissertation on Divine Justice* (Oxford, 1653; Latin *Diatriba de Justitia Divina*): the thesis, chap. 1; Rutherford and Owen's confession, chap. 2; Twisse and "so great, learned men," chap. 12. Quoted from the English translation of 1794 as reprinted by the Banner of Truth and published at CCEL; also in *The Works of John Owen*, ed. William H. Goold, vol. 10. *New in the upcoming Second Edition.*
+
+[^a1-reymond-necessity]: Reymond, *A New Systematic Theology*, chap. 17, "The Character of the Cross Work of Christ," in "The Absolute Necessity of Christ's Cross Work," which gives both lists of names. *New in the upcoming Second Edition.*
+
+[^a1-brandan-period]: Brandan Kraft, post on the Predestinarian Network / 5solas / Pristine Grace forum, June 14, 2011, thread "Did Christ suffer the exact or full equivalent punishment on the cross?" *New in the upcoming Second Edition.*
+
+[^a1-bob-reymond]: Bob Higby, post on the Predestinarian Network / 5solas / Pristine Grace forum, July 1, 2004, thread "God's eternal mercy." *New in the upcoming Second Edition.*
+
+[^a1-reymond-decree]: Reymond, *A New Systematic Theology*, chap. 17, same section. *New in the upcoming Second Edition.*
