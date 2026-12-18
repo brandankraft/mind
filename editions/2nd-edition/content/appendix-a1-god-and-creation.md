@@ -495,6 +495,30 @@ The progressive-rendering architecture the framework describes for Scripture its
 
 **For further study:** Neh. 8:8; Ps. 12:6-7; Ps. 119:89; Ps. 119:160; Isa. 40:8; Matt. 5:18; Matt. 24:35; Acts 2:4-11; Acts 17:11; 1 Cor. 14:19; 2 Cor. 3:6; Col. 4:16; 2 Tim. 3:15-17; 1 Pet. 1:25; Rev. 22:18-19.
 
+<!-- ED2:START "On the Clarity of Scripture" section, added in the Second Edition, December 2026 -->
+
+## On the Clarity of Scripture
+
+*This section is new in the upcoming Second Edition.*
+
+Tyndale died so the plow boy could have the Bible in English. The question underneath that is whether the plow boy can understand what he reads. Rome answered it in 1546 at the Council of Trent. No one, "relying on his own skill," may interpret Scripture contrary to the sense held by "holy mother Church," the one "whose it is to judge of the true sense and interpretation of the holy Scriptures."[^a1-trent-interpret] On that view the plow boy may read, and the Church tells him what he read.
+
+The Reformers called their answer the perspicuity of Scripture, its clarity. The Westminster Confession put it carefully: *"All things in Scripture are not alike plain in themselves, nor alike clear unto all; yet those things which are necessary to be known, believed, and observed, for salvation, are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned, in a due use of the ordinary means, may attain unto a sufficient understanding of them."*[^a1-wcf-perspicuity] Robert Reymond added that the prophets, the apostles, and Jesus Himself spoke to all the people and *"never treated them as intellectual pygmies."*[^a1-reymond-pygmies]
+
+The framework gets there from the sentence. Scripture is God's thought rendered in human language, and He rendered it to be understood. Moses told Israel, *"For this commandment which I command thee this day, it is not hidden from thee, neither is it far off,"* and, *"the word is very nigh unto thee, in thy mouth, and in thy heart, that thou mayest do it"* (Deuteronomy 30:11, 14). Paul took that verse and said it was the gospel he preached (Romans 10:8). When Paul preached in Berea, the Jews there *"searched the scriptures daily, whether those things were so"* (Acts 17:11). They checked an apostle against the book, and Luke calls them noble for it.
+
+Luther saw that clarity comes in two parts. *"The clearness of the Scripture is twofold. The one is external, placed in the ministry of the word; the other internal, placed in the understanding of the heart."* On the page, he said, *"nothing whatever is left obscure or ambiguous."* In the reader it is another matter: *"no man sees one iota in the Scriptures, but he that hath the Spirit of God."*[^a1-luther-clearness] This book has names for those two. The external clarity is the rendering, and the rendering is clear because God doesn't think in fog. The internal clarity is the firmware. *"The natural man receiveth not the things of the Spirit of God"* (1 Corinthians 2:14), and that is a statement about the reader (Chapter 16). Paul says the veil that covered Moses' face now lies over the reader's heart: *"But even unto this day, when Moses is read, the vail is upon their heart. Nevertheless when it shall turn to the Lord, the vail shall be taken away"* (2 Corinthians 3:15-16). The darkness was never in the page. When Jesus taught the disciples after He rose, the Scriptures stayed the same and their understanding changed: *"Then opened he their understanding, that they might understand the scriptures"* (Luke 24:45).
+
+None of this means every verse is easy. Peter said there are things in Paul's letters *"hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction"* (2 Peter 3:16). Look at what he does next. He tells the same ordinary believers, *"Ye therefore, beloved, seeing ye know these things before, beware,"* and *"grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ"* (2 Peter 3:17-18). He trusts them with the hard places. Luther gave the rule for reading them: *"if the words are obscure in one place, yet they are clear in another."*[^a1-luther-obscure] The clear interprets the unclear, and this book reads that way from the canon (Chapter 26) to the last things.
+
+This is why paradox theology does so much damage (Chapter 25). A man who says the Bible really does contradict itself, and that we must believe both sides anyway, has taken the clarity away from the plow boy. It is also why Sacred Tradition can't be the key to the book (see the Glossary). A key that only the Church holds puts the plow boy right back where Trent left him.
+
+Teachers are still a gift. He *"gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers; For the perfecting of the saints"* (Ephesians 4:11-12). But a teacher helps you see what is on the page, and the Bereans checked even Paul. The rulers looked at Peter and John and *"perceived that they were unlearned and ignorant men"* (Acts 4:13), and those two men wrote Scripture. In 2006 I wrote on my old forum, "It is said that theology is too complicated for the average person to understand without a seminary education, but this is a ridiculous notion"[^a1-brandan-seminary]. I still think so. I read the Bible and the systematic theologies without a day of seminary, and the Author put His truth in front of me the same way He puts it in front of anybody who will open the book.
+
+**For further study:** Deut. 30:11-14; Neh. 8:8; Ps. 19:7; Ps. 119:105; Ps. 119:130; Matt. 11:25; Luke 24:45; Acts 4:13; Acts 17:11; Rom. 10:8; 1 Cor. 2:14; 2 Cor. 3:14-16; 2 Cor. 4:3-4; Eph. 4:11-12; 2 Tim. 3:15; 2 Pet. 3:15-18; 1 John 2:27.
+
+<!-- ED2:END -->
+
 ## On the Fall
 
 Chapter 11 establishes that Adam was created sinful, not righteous, not mutable, but authored with a proclivity to sin. The fall was not a surprise. It was the decree rendered in history.
@@ -855,7 +879,7 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 
 [^a1-reymond-theos]: Reymond, *A New Systematic Theology*, chap. 7, "The Names and Nature of God," for the list; chap. 8, "God as Trinity," for the exegesis of each verse. *New in the upcoming Second Edition.*
 
-[^a1-bob-price]: Bob Higby, post on the Predestinarian Network / 5solas / Pristine Grace forum, July 12, 2003, thread "God's eternal mercy." On July 1, 2004, he called it "the very first that I ever posted in this forum." *New in the upcoming Second Edition.*
+[^a1-bob-price]: Bob Higby, post on the Pristine Grace forum, July 12, 2003, thread "God's eternal mercy." On July 1, 2004, he called it "the very first that I ever posted in this forum." *New in the upcoming Second Edition.*
 
 [^a1-calvin-necessity]: John Calvin, *Institutes of the Christian Religion* II.12.1, trans. Henry Beveridge. *New in the upcoming Second Edition.*
 
@@ -863,8 +887,20 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 
 [^a1-reymond-necessity]: Reymond, *A New Systematic Theology*, chap. 17, "The Character of the Cross Work of Christ," in "The Absolute Necessity of Christ's Cross Work," which gives both lists of names. *New in the upcoming Second Edition.*
 
-[^a1-brandan-period]: Brandan Kraft, post on the Predestinarian Network / 5solas / Pristine Grace forum, June 14, 2011, thread "Did Christ suffer the exact or full equivalent punishment on the cross?" *New in the upcoming Second Edition.*
+[^a1-brandan-period]: Brandan Kraft, post on the Pristine Grace forum, June 14, 2011, thread "Did Christ suffer the exact or full equivalent punishment on the cross?" *New in the upcoming Second Edition.*
 
-[^a1-bob-reymond]: Bob Higby, post on the Predestinarian Network / 5solas / Pristine Grace forum, July 1, 2004, thread "God's eternal mercy." *New in the upcoming Second Edition.*
+[^a1-bob-reymond]: Bob Higby, post on the Pristine Grace forum, July 1, 2004, thread "God's eternal mercy." *New in the upcoming Second Edition.*
 
 [^a1-reymond-decree]: Reymond, *A New Systematic Theology*, chap. 17, same section. *New in the upcoming Second Edition.*
+
+[^a1-trent-interpret]: Council of Trent, Session 4 (April 8, 1546), *Decree concerning the Edition and the Use of the Sacred Books*, trans. Waterworth. *New in the upcoming Second Edition.*
+
+[^a1-wcf-perspicuity]: Westminster Confession of Faith (1646), chapter I, section 7. *New in the upcoming Second Edition.*
+
+[^a1-reymond-pygmies]: Reymond, *A New Systematic Theology*, chap. 3, "The Attributes of Holy Scripture," in "The Bible's Perspicuity." *New in the upcoming Second Edition.*
+
+[^a1-luther-clearness]: Martin Luther, *The Bondage of the Will* (1525), Sect. IV, trans. Henry Cole (1823). *New in the upcoming Second Edition.*
+
+[^a1-luther-obscure]: Luther, *The Bondage of the Will*, Sect. III, trans. Cole. *New in the upcoming Second Edition.*
+
+[^a1-brandan-seminary]: Brandan Kraft, "A Predestinarian Manifesto!", post on the Pristine Grace forum, February 16, 2006. *New in the upcoming Second Edition.*

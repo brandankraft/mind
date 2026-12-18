@@ -313,7 +313,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c21-augustine]: Augustine, *Homilies on the First Epistle of John* (*In Epistolam Ioannis ad Parthos tractatus*), Tractate 7.8: "Dilige, et quod vis fac" -- "Love, and do what you will."
 
-[^c21-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the Predestinarian Network / 5solas / Pristine Grace forum on July 27, 2005. *New in the upcoming Second Edition.*
+[^c21-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the Pristine Grace forum on July 27, 2005. *New in the upcoming Second Edition.*
 
 [^c21-gill-marks]: John Gill, *An Exposition of the Old Testament*, on Leviticus, chapter 19, verse 28. He is quoting Ben Gersom. *New in the upcoming Second Edition.*
 

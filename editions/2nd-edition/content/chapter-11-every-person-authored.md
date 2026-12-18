@@ -270,7 +270,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c11-luther]: Martin Luther, Heidelberg Disputation (1518), thesis 13. *New in the upcoming Second Edition.*
 
-[^c11-twisse]: Twisse was named prolocutor in June 1643 and died July 20, 1646. The Confession was begun in August 1646 and sent to Parliament in December. Bob Higby, posts on the Predestinarian Network / 5solas / Pristine Grace forum, July 29 and November 6, 2003. Bob posted there under the name "BillTwisse." *New in the upcoming Second Edition.*
+[^c11-twisse]: Twisse was named prolocutor in June 1643 and died July 20, 1646. The Confession was begun in August 1646 and sent to Parliament in December. Bob Higby, posts on the Pristine Grace forum, July 29 and November 6, 2003. Bob posted there under the name "BillTwisse." *New in the upcoming Second Edition.*
 
 [^c11-twisse-romans]: William Twisse, *An Examination of Mr. Cotton's Analysis of Romans Nine*. *New in the upcoming Second Edition.*
 

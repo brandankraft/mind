@@ -410,6 +410,12 @@ Kraft, Brandan. *Pre-Paid.* A novel, with a study guide, "Paid in Full." https:/
 
 Kraft, Brandan. Various articles on sovereign grace theology, 2005-2026. pristinegrace.org.
 
+<!-- ED2:START -->
+
+Pristine Grace forum. Online discussion forum founded by Brandan Kraft and run on and off from 2001 to 2021 under three names: the Predestinarian Network (predestinarian.net), 5solas (5solas.org), and Pristine Grace (pristinegrace.org). Posts by Brandan Kraft, Bob Higby and others are cited in the notes by author, date and thread. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Van Weelden, Mary. "No Room for Post-Millennialist Optimism: Considering the Saints and the City of Chaos in Isaiah 24-27." *Modern Reformation,* April 17, 2026. https://www.modernreformation.org/resources/essays/no-room-for-post-millennialist-optimism-considering-the-saints-and-the-city-of-chaos-in-isaiah-24-27. Van Weelden's exegetical work on Isaiah 24-27 gives the biblical-theological spine to the amillennial rejection of post-millennialism that Chapter 27 argues from posture and sovereignty. Referenced in Chapter 27.
 
 <!-- ED2:START -->

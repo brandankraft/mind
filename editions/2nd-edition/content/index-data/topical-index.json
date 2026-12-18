@@ -5865,6 +5865,11 @@
     "phrase": "The Bereans heard Paul himself",
     "section": "Chapter 23",
     "edition": 2
+   },
+   {
+    "phrase": "They checked an apostle against the book",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "killed by tradition-over-Scripture",
@@ -10985,6 +10990,11 @@
    {
     "phrase": "the saint's anxious knowing-the-right-thing dressed in seminary clothes",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "I read the Bible and the systematic theologies without a day of seminary",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "truth protected by the Author, not by credentials",
@@ -48995,6 +49005,11 @@
    {
     "phrase": "Scripture is confession at a higher resolution because its Author and subject are the same.",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "The framework gets there from the sentence",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -56621,6 +56636,11 @@
     "phrase": "hold the traditions which ye have been taught",
     "section": "Chapter 23",
     "edition": 2
+   },
+   {
+    "phrase": "A key that only the Church holds",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "must yield to Scripture",
@@ -57448,6 +57468,11 @@
    {
     "phrase": "for the sin of wanting the plow boy to read",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "Tyndale died so the plow boy could have the Bible in English",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -60203,6 +60228,11 @@
    {
     "phrase": "The authority is intrinsic to the text because the Author is God",
     "section": "Chapter 26"
+   },
+   {
+    "phrase": "The Westminster Confession put it carefully",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -65662,6 +65692,11 @@
     "phrase": "It's not really a paradox. We just think it is",
     "section": "Chapter 25",
     "edition": 2
+   },
+   {
+    "phrase": "This is why paradox theology does so much damage",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -65910,6 +65945,11 @@
    {
     "phrase": "Take away assertions, and you take away Christianity",
     "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "Luther saw that clarity comes in two parts",
+    "section": "Appendix A1",
     "edition": 2
    }
   ],
@@ -66957,6 +66997,48 @@
   "see_also": [
    "Necessity of the atonement",
    "Twisse, William"
+  ]
+ },
+ {
+  "term": "Clarity of Scripture",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Reformers called their answer the perspicuity of Scripture",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "The clearness of the Scripture is twofold",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "None of this means every verse is easy",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sola Scriptura",
+   "Tradition",
+   "Berean discipleship"
+  ]
+ },
+ {
+  "term": "Council of Trent",
+  "sub": "the Church as sole judge of the sense of Scripture",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Rome answered it in 1546 at the Council of Trent",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clarity of Scripture",
+   "Tradition"
   ]
  }
 ]
