@@ -231,6 +231,28 @@ What the framework releases is the borrowed Greek vocabulary that produced the r
 
 **For further study:** Matt. 4:2; Matt. 8:24-27; Mark 15:37; Luke 1:35; Luke 2:40; Luke 2:52; Luke 24:39; John 1:1-3; John 1:14; John 4:6; John 8:58; John 11:35; John 19:28; John 20:27-28; Acts 20:28; Rom. 1:3-4; Rom. 9:5; 1 Cor. 8:6; 2 Cor. 5:21; Gal. 4:4; Phil. 2:6-11; Col. 1:15-20; Col. 2:9; 1 Tim. 2:5; 1 Tim. 3:16; Heb. 1:3; Heb. 2:14-17; Heb. 4:15; Heb. 5:7-9; 1 John 4:2-3.
 
+<!-- ED2:START "On Apollinaris and the Mind Christ Took" section, added in the Second Edition, December 2026 -->
+
+## On Apollinaris and the Mind Christ Took
+
+*This section is new in the upcoming Second Edition.*
+
+Before Chalcedon there was Apollinaris. He was a bishop in Laodicea in the fourth century, a friend of Athanasius, and he fought for the deity of Christ as hard as anybody alive. Then he tried to explain how God and man could be one Person, and he went wrong. He taught that a man is body, soul, and spirit, and that in Christ the Word of God took the place of the human spirit. Jesus had a human body and a human soul, and God was His mind. Robert Reymond gives his reason. Apollinaris thought that if the Word had taken a complete human nature, He would have taken *"human variability and human sin"* along with it.[^a1-reymond-apollinaris] So he left the human mind out.
+
+The church answered him at the Council of Constantinople in 381, and the man who said it best was Gregory of Nazianzus: *"For that which He has not assumed He has not healed; but that which is united to His Godhead is also saved."* He pressed it home: *"If only half Adam fell, then that which Christ assumes and saves may be half also."*[^a1-gregory-cledonius] If Christ had no human mind, then the human mind was never taken up and never saved.
+
+The framework has a sharper way to say what is at stake. The mind is exactly what the Spirit works on in regeneration (Chapter 16). He flashes the firmware, the deepest layer of the soul, and the man is made new. If the Son had taken only a human body, then the layer that needs saving most would be the one layer He never entered. And Apollinaris was counting parts. He counted body, soul, and spirit, and he took one out to make room for God. This book doesn't count substances at all (Appendix A4). A man is one person, a thought of God rendered in two registers, the visible one we call the body and the invisible one we call the soul, and the four layers of Chapter 17 are the invisible register seen up close. There was no spare part in Jesus for the Word to take the place of. He took the whole person, both registers and every layer.
+
+The Gospels show every layer. He had a body that got hungry and tired. He had a mind that learned: *"Jesus increased in wisdom and stature"* (Luke 2:52), and He *"learned he obedience by the things which he suffered"* (Hebrews 5:8). He had feelings that came up from underneath the way ours do: *"Now is my soul troubled"* (John 12:27), and *"My soul is exceeding sorrowful, even unto death"* (Matthew 26:38). He had a human will that He laid down: *"not my will, but thine, be done"* (Luke 22:42). And He had a human spirit to give back to the Father when He died: *"Father, into thy hands I commend my spirit"* (Luke 23:46). The very part Apollinaris said He didn't have is the part He handed over at the cross.
+
+What about Apollinaris's fear, that a whole human nature has to be a sinful one? Edward Irving had the same fear from the other side (see the section after next). The answer to both of them is that God doesn't have to take a human nature from the family line. He authors every soul directly (Chapter 11), and He authored this one holy. The firmware in that human soul was never corrupt, so it never needed a flash. *"The prince of this world cometh, and hath nothing in me"* (John 14:30). He was a whole man with a whole human mind, and there was nothing in Him for the devil to take hold of.
+
+That is the Mediator we have, *"the man Christ Jesus"* (1 Timothy 2:5). He was made like His brethren *"in all things"* (Hebrews 2:17). He knows from the inside what it is to have a troubled human mind, and He knew it without sin.
+
+**For further study:** Matt. 26:37-39; Mark 14:33-36; Luke 2:40; Luke 2:52; Luke 22:42-44; Luke 23:46; John 11:33-35; John 12:27; John 14:30; Phil. 2:7; 1 Tim. 2:5; Heb. 2:14-18; Heb. 4:15; Heb. 5:7-9.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Whether Christ Could Have Sinned" section, added in the Second Edition, December 2026 -->
 
 ## On Whether Christ Could Have Sinned
@@ -904,3 +926,7 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-luther-obscure]: Luther, *The Bondage of the Will*, Sect. III, trans. Cole. *New in the upcoming Second Edition.*
 
 [^a1-brandan-seminary]: Brandan Kraft, "A Predestinarian Manifesto!", post on the Pristine Grace forum, February 16, 2006. *New in the upcoming Second Edition.*
+
+[^a1-reymond-apollinaris]: Reymond, *A New Systematic Theology*, chap. 16, "The Christ of the Early Councils," in "Apollinarianism and the Council of Constantinople." Reymond is quoting G. C. Berkouwer. *New in the upcoming Second Edition.*
+
+[^a1-gregory-cledonius]: Gregory of Nazianzus, *To Cledonius the Priest against Apollinarius* (Epistle 101), in *Nicene and Post-Nicene Fathers*, Series 2, vol. 7. *New in the upcoming Second Edition.*

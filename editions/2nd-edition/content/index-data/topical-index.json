@@ -19719,6 +19719,11 @@
    {
     "phrase": "Body and soul are the same person at different rendering layers. Spirit is the firmware.",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "The Gospels show every layer",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -22461,6 +22466,11 @@
    {
     "phrase": "the Cappadocians (Basil, Gregory of Nyssa, Gregory",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "the man who said it best was Gregory of Nazianzus",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -46269,6 +46279,11 @@
    {
     "phrase": "Picture and sound. Image and audio. Same film. Same Filmmaker. Two tracks of the same rendered work",
     "section": "Appendix A4"
+   },
+   {
+    "phrase": "This book doesn't count substances at all",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "the soul as render tracks, not substances",
@@ -67223,6 +67238,27 @@
   "see_also": [
    "Sealing of the Spirit",
    "Regeneration"
+  ]
+ },
+ {
+  "term": "Apollinarianism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Before Chalcedon there was Apollinaris",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "There was no spare part in Jesus for the Word to take the place of",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Two natures of Christ",
+   "Renderingism",
+   "Gregory Nazianzus"
   ]
  }
 ]

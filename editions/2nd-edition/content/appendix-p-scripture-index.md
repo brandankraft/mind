@@ -675,6 +675,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 26:24 - App. A3 (Ed. 2), App. A9
 - Matthew 26:26 - Ch. 22 (Ed. 2), App. A5 (Ed. 2)
 - Matthew 26:29 - Ch. 27, App. A6 (Ed. 2)
+- Matthew 26:38 - App. A1 (Ed. 2)
 - Matthew 26:39 - App. A1 (Ed. 2)
 - Matthew 26:52 - App. A8
 - Matthew 27:3 - App. A1
@@ -847,6 +848,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 11:52 - App. A3 (Ed. 2)
 - John 12:19 - App. A3 (Ed. 2)
 - John 12:20 - App. A3 (Ed. 2)
+- John 12:27 - App. A1 (Ed. 2)
 - John 12:31 - App. A2
 - John 13:4-5 - Ch. 24
 - John 13:7 - App. A5 (Ed. 2)
@@ -1490,7 +1492,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 4:3 - App. A1
 - Hebrews 4:9-10 - App. A1
 - Hebrews 4:12 - App. A4
-- Hebrews 5:8 - App. A11, App. A9
+- Hebrews 5:8 - App. A1 (Ed. 2), App. A11, App. A9
 - Hebrews 6:4-6 - App. A3
 - Hebrews 6:13 - Ch. 6 (Ed. 2)
 - Hebrews 6:18 - Ch. 9
