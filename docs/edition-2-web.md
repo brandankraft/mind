@@ -116,6 +116,15 @@ letter to the engine's appendix lists. The sync copies it and adds its `chapters
 the build's order (says `new entry`). The sidebar letter comes from the slug. What's New lists it as one "New appendix"
 entry and counts it. Add the page to itmog's `sitemap.xml` by hand.
 
+**Glossary popovers catch every form of a term (2026-12-19).** The sync runs itmog's `scripts/build_glossary_forms.py`
+after it copies `glossary.json`. It writes `book-content/glossary-forms.json`: each headword's forms as the text uses them
+("Bultmann, Rudolf" -> "Rudolf Bultmann", "Bultmann"; "Arius / Arianism" -> both; "Covenant Theology (CT)" -> both;
+plurals; -ism -> -ist/-ian). The reader highlights each term once in every h2 section, in italics, bold, quotations and
+tables too. For a NEW term the sync prints where it highlights, or `!! glossary: new term "X" matches nothing` when no
+form occurs in the text: add the form the text uses to `FORMS` in that script (common-word forms go in `DROP`). Names,
+councils and acronyms are case-sensitive. `--report` shows coverage across every page (558 of 683 terms reach the
+text; the other 124 appear only in the glossary itself).
+
 **Small edits outside ED2 markers are not copied.** A changed word in an unmarked
 paragraph (Appendices B and O went from twenty-three to twenty-four costumes) has to be
 made by hand in the live page too, then `python3 scripts/build_search_index.py`. Such
