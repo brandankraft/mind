@@ -54,6 +54,24 @@ But it's not. Materialism is a presupposition. The belief that the physical worl
 
 In his *heart*. Not in his head. The denial of God is a heart commitment, a boot parameter, a presupposition installed at the firmware level. It's not the conclusion of careful reasoning. It's the starting point that makes the reasoning look careful.
 
+<!-- ED2:START "The Old Proofs" section, added in the Second Edition, December 2026 -->
+
+## The Old Proofs
+
+*This section is new in the upcoming Second Edition.*
+
+The most famous proof for God's existence was built around that verse. Around 1078 Anselm wrote his *Proslogion*, and he wrote it as a prayer. God, he said, is a being *"than which nothing greater can be conceived."* A being like that can't exist only in the understanding, because one that existed in reality too would be greater. So *"there exists a being than which nothing greater can be conceived, and it exists both in the understanding and in reality."* Then he asked why the fool says in his heart there is no God, and his answer was that the fool is dull.[^c25-anselm] A monk named Gaunilo wrote back *On Behalf of the Fool*. He said he could picture an island more perfect than any other, and that didn't put the island in the sea. Kant said much the same thing later: writing zeroes in a ledger doesn't make a merchant any richer.[^c25-reymond-proofs]
+
+Thomas Aquinas went the other way. His five ways start from what the senses see: things that move, causes and their effects, things that might not have been, degrees of goodness, and the order of nature. From each one he reasons up to God. Robert Reymond answered that *"one simply cannot begin with the existence of sensory data and proceed by formal laws of logic to the existence of a nonsensory conclusion."* He quoted J. I. Packer, who said that all such arguments are *"logically loose"* and *"can all be argued against indefinitely."*[^c25-reymond-proofs] Reymond doesn't build on them, and neither do I.
+
+Anselm's argument does see something true, though it runs the wrong direction. He reasoned from God in the mind to God in reality. The sentence of this book runs the other way. The mind is in God. My idea of God is a thought He is thinking in me, and the reason I can't think Him out of existence is that my thinking is held in His. Anselm prayed his argument from inside faith, and that is the only place it ever worked.
+
+Paul never asks anyone to reason his way to God, because nobody starts without Him. *"Because that which may be known of God is manifest in them; for God hath shewed it unto them. For the invisible things of him from the creation of the world are clearly seen, being understood by the things that are made, even his eternal power and Godhead; so that they are without excuse"* (Romans 1:19-20). God shows it, and every man has it. The trouble is what men do with it, because they *"hold the truth in unrighteousness"* (Romans 1:18). Aquinas started with the world the senses see, and Paul starts with a man who already knows God and is holding the knowledge down. The fool's problem is in his heart, right where Psalm 14 put it.
+
+So what are the arguments good for? I made one in Chapter 6, that truth needs a Mind, and Chapter 3 lays out the physics. Arguments like those are testimony. For a believer they are praise. *"The heavens declare the glory of God; and the firmament sheweth his handywork"* (Psalm 19:1), and when I see the fingerprint I worship the hand. For an unbeliever they take away the claim that he is neutral, and they leave him without excuse. They can't do more than that. An argument reaches the application layer, and the man's "no" lives underneath it, in the boot parameters this chapter has been describing. Only the Spirit has root access (Chapter 16). He may use an argument the way He uses a sermon, as the occasion for His work (Appendix A3), but the argument never flashed anybody's firmware. I said this on my old forum in 2002: "I'm not trying to prove the existence of God through man-made science. I simply believe it to be true by faith."[^c25-brandan-faith] He *"that cometh to God must believe that he is"* (Hebrews 11:6), and that faith is a gift (Chapter 19).
+
+<!-- ED2:END -->
+
 ## The Honest Question
 
 So if both worldviews are circular, if the Christian presupposes God and reasons from that, and the materialist presupposes matter and reasons from that, then neither can be *proved* from outside its own system. And that sounds like a stalemate. That sounds like nobody can know anything. That sounds like we're stuck in competing narratives with no way to adjudicate between them.
@@ -282,3 +300,8 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c25-reymond-logic]: Reymond, *A New Systematic Theology*, chap. 4, at the close of the section on paradox. *New in the upcoming Second Edition.*
 
+[^c25-anselm]: Anselm, *Proslogion*, chaps. 2-3, as translated in Reymond, *A New Systematic Theology*, chap. 6. *New in the upcoming Second Edition.*
+
+[^c25-reymond-proofs]: Reymond, *A New Systematic Theology*, chap. 6, "Introduction to the Doctrine of God," in "Why I Believe in the God of the Bible" (Gaunilo, Kant, Aquinas and Packer). *New in the upcoming Second Edition.*
+
+[^c25-brandan-faith]: Brandan Kraft, post on the Pristine Grace forum, May 3, 2002, thread "kermie vs. smugg." *New in the upcoming Second Edition.*

@@ -3484,6 +3484,11 @@
    {
     "phrase": null,
     "section": "Chapter 25"
+   },
+   {
+    "phrase": "Around 1078 Anselm wrote his Proslogion",
+    "section": "Chapter 25",
+    "edition": 2
    }
   ]
  },
@@ -4955,6 +4960,11 @@
    {
     "phrase": null,
     "section": "Chapter 25"
+   },
+   {
+    "phrase": "From each one he reasons up to God",
+    "section": "Chapter 25",
+    "edition": 2
    }
   ]
  },
@@ -7127,6 +7137,17 @@
    {
     "phrase": "Paul uses a third word for the Spirit's coming",
     "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Five ways",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "His five ways start from what the senses see",
+    "section": "Chapter 25",
     "edition": 2
    }
   ]

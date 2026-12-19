@@ -321,7 +321,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 14:1 - Ch. 25
 - Psalm 16:5 - App. A3
 - Psalm 16:11 - App. A6
-- Psalm 19:1 - Ch. 4
+- Psalm 19:1 - Ch. 4, Ch. 25 (Ed. 2)
 - Psalm 19:12 - App. A10 (Ed. 2)
 - Psalm 22:24 - App. A1 (Ed. 2)
 - Psalm 23:4 - App. A7
@@ -981,7 +981,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Romans**
 
 - Romans 1:4 - Ch. 19
-- Romans 1:18 - App. A1, App. A3
+- Romans 1:18 - Ch. 25 (Ed. 2), App. A1, App. A3
+- Romans 1:19-20 - Ch. 25 (Ed. 2)
 - Romans 1:20 - Ch. 4, Ch. 19
 - Romans 1:21 - App. A9 (Ed. 2)
 - Romans 1:26-27 - Ch. 14
@@ -1520,6 +1521,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 10:34 - App. A8 (Ed. 2)
 - Hebrews 11:1 - Ch. 21
 - Hebrews 11:3 - Ch. 1, Ch. 3, Ch. 28, App. A1, App. A12, App. G, App. I, App. J, App. M, App. N, Preface
+- Hebrews 11:6 - Ch. 25 (Ed. 2)
 - Hebrews 11:17 - Ch. 13 (Ed. 2), App. A1 (Ed. 2)
 - Hebrews 11:22 - App. A6 (Ed. 2)
 - Hebrews 11:32 - App. A3

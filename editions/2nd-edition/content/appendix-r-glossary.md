@@ -771,6 +771,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Five ways.** Thomas Aquinas's five arguments for the existence of God (*Summa Theologiae* I, q. 2, a. 3), each reasoning up from something the senses see: motion, causes, things that might not have been, degrees of goodness, and the order of nature. The framework doesn't build on them. The senses can't carry a man by logic to a God beyond the senses, and Paul says every man already knows God and holds the knowledge down (Romans 1:18-20). See Aquinas, Thomas, Ontological argument, Teleological argument, General revelation, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Flat earth.** The belief that the earth is a flat plane, defended by some Christians as the teaching of the Bible. Rejected. The earth is round, and the verses about its corners, pillars and foundations are ordinary figures of speech. Making it a requirement for fellowship adds something to Christ. See Gatekeeping, Chapters 4 and 30, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

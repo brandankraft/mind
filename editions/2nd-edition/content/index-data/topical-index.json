@@ -1866,6 +1866,11 @@
     "phrase": "Aquinas built one more thing on Aristotle",
     "section": "Appendix A1",
     "edition": 2
+   },
+   {
+    "phrase": "Thomas Aquinas went the other way",
+    "section": "Chapter 25",
+    "edition": 2
    }
   ],
   "sub": "imported Aristotle's categories into theology",
@@ -21046,6 +21051,11 @@
    {
     "phrase": "Psychology describes real phenomena. It just can't explain *why* they exist",
     "section": "Chapter 17"
+   },
+   {
+    "phrase": "Paul never asks anyone to reason his way to God",
+    "section": "Chapter 25",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -62953,6 +62963,11 @@
     "phrase": "He never said that a law stands over God",
     "section": "Appendix A1",
     "edition": 2
+   },
+   {
+    "phrase": "Anselm's argument does see something true",
+    "section": "Chapter 25",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -67259,6 +67274,32 @@
    "Two natures of Christ",
    "Renderingism",
    "Gregory Nazianzus"
+  ]
+ },
+ {
+  "term": "Theistic proofs",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The most famous proof for God's existence was built around that verse",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "So what are the arguments good for",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "but the argument never flashed anybody's firmware",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Classical apologetics",
+   "General revelation",
+   "Evidentialism"
   ]
  }
 ]
