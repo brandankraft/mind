@@ -1831,7 +1831,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Reymond, Robert L.** Twentieth-century Presbyterian theologian who taught at Covenant Theological Seminary and Knox Theological Seminary, author of *A New Systematic Theology of the Christian Faith* (1998). A supralapsarian, he rejected Van Til's paradox, held with Gordon Clark that our knowledge can be univocal with God's, and defended the Son as *autotheos* against the subordination he found in the Nicene language. See Autotheos, Univocal knowledge, Clark, Gordon, Appendix A1, and Chapter 25. *New in the upcoming Second Edition.*
+**Reymond, Robert L.** Twentieth-century Presbyterian theologian who taught at Covenant Theological Seminary and Knox Theological Seminary, author of *A New Systematic Theology of the Christian Faith* (1998). A supralapsarian, he rejected Van Til's paradox, held with Gordon Clark that our knowledge can be univocal with God's, and defended the Son as *autotheos* against the subordination he found in the Nicene language. See Autotheos, Univocal knowledge, Clark, Gordon, Appendix A1, Appendix I, and Chapter 25. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
