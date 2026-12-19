@@ -120,6 +120,8 @@ In February of 2006, I asked the question that took me past Gill. "And when does
 
 And in February of 2007, welcoming a new member, I wrote: "We believe that all things existed in the MIND of God in eternity. But we believe eternity is transcendent of time and space. Eternity is not extension of time, and before the creation of the world, NOTHING could exist in material form because really, there is no 'before.'"
 
+That November I reached for a picture I would come back to years later. Nicholas had posted an article called "Reality Check," and I answered it with a movie. "I normally do not use popular culture entertainment to demonstrate truth," I wrote, "but this is such an excellent parallel to the truth of Predestination I cannot let it go without mention." Then I said it: "The truth is we're all part of God's matrix. He is the master programmer that is in complete control of all earthly and heavenly events." I was using the program as a picture of predestination, of who is in control. I had not yet asked what the program is made of.
+
 I was standing at the door of the book and did not know it. I had God's side of reality right. What I did not yet have was an account of creation itself. In my mind there were still two stages: God's ideas first, and then the material world that came after them. That was the missing piece, and it was the reason I could not finish.
 
 ## Satan, Adam, and Plato
