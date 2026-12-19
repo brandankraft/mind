@@ -533,6 +533,17 @@
   ]
  },
  {
+  "term": "Best of all possible worlds",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Is this the best of all possible worlds?",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Bible translations",
   "locations": [
    {
@@ -1718,7 +1729,7 @@
   "term": "Eternal generation",
   "locations": [
    {
-    "phrase": "Eternal Generation -- Why the Framework Does Not Affirm It I have",
+    "phrase": "Eternal Generation -- Why the Framework Does Not Affirm It I didn't",
     "section": "Appendix A1"
    }
   ]
@@ -3087,6 +3098,17 @@
   ]
  },
  {
+  "term": "Middle knowledge",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Molina called it middle knowledge",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Midtribulation rapture",
   "locations": [
    {
@@ -3119,6 +3141,17 @@
    {
     "phrase": null,
     "section": "Chapter 6"
+   }
+  ]
+ },
+ {
+  "term": "Molinism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Molinist has two favorite verses.",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ]
  },
@@ -3242,6 +3275,17 @@
    {
     "phrase": "Myth of Er, where the prophet of Lachesis announces the law of",
     "section": "Appendix N"
+   }
+  ]
+ },
+ {
+  "term": "Natural and moral ability",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He called the first kind of ability natural and the second kind moral",
+    "section": "Chapter 19",
+    "edition": 2
    }
   ]
  },

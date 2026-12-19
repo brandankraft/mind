@@ -281,6 +281,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Best of all possible worlds.** Gottfried Leibniz's claim, in his *Theodicy* of 1710, that a perfectly wise and good God must have chosen the best world He could have made, so the evil in this one belongs to the best. Voltaire mocked it in *Candide*. The framework answers that there are no other worlds to hold this one up against. There are no "what ifs" with God, and this is the world He wanted. See Appendix A1.
+
+<!-- ED2:END -->
+
 **Bible translations.** Renderings of the Hebrew and Greek originals into other languages. In the framework, every translation is a rendering event: the same eternal Word rendered through the constraints of a new language and a new translator's firmware. Multiple translations read side by side form the walking-around view of the statue. No translation is THE Bible; all faithful translations are glasses through which the reader looks at what is underneath. The framework prefers the King James as a primary instrument while rejecting KJV-Onlyism. See Appendix A1 and Appendix N Costume 23.
 
 **Biblical theology.** The discipline that traces God's revelation as it unfolds across the storyline of Scripture, book by book and era by era. In the framework that unfolding is progressive rendering: the same eternal substance disclosed at rising resolution from Genesis 3:15 to the New Covenant, not new content but higher fidelity. See Progressive rendering, Typology, Covenant of grace, Systematic theology, and Chapters 8 and 9.
@@ -1617,6 +1623,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Miaphysite Christology.** From Greek *mia* (one) and *physis* (nature). The Cyrillian formulation, held by the Oriental Orthodox communions (Coptic, Syriac, Armenian, Ethiopian, Eritrean, Indian Malankara), affirming that after the incarnation Christ has one composite nature in which divinity and humanity are fully united without absorption. Not to be confused with strict monophysitism (Eutyches). Modern ecumenical dialogue between Chalcedonian and Oriental Orthodox traditions has confirmed that the two positions hold the same Christ in different vocabularies. The framework honors the miaphysite intuition at the Person level: the Author rendered as Christ is one Person, no philosophical chopping possible. See Cyril of Alexandria, Oriental Orthodox, and Appendix A1.
 
+<!-- ED2:START -->
+
+**Middle knowledge.** Luis de Molina's name for God's knowledge of what every free creature would freely do in any circumstance, standing between His knowledge of what could be and His knowledge of what will be, by which God chooses which world to make. William Lane Craig defends it today. The framework holds that no creature has a choice God found already made, and it reads the Lord's answer at Keilah (1 Samuel 23:11-12) and His word about Tyre and Sidon (Matthew 11:21) as an Author's knowledge of His own characters. See Appendix A1.
+
+<!-- ED2:END -->
+
 **Midtribulation rapture.** The variant holding that the church is caught up midway through the seven-year tribulation. The framework rejects it with the other rapture schemes: there is no secret catching-away separated from the one visible return, and no seven-year tribulation to bisect. See Pretribulation rapture, Posttribulational rapture, Great tribulation, Second coming of Christ, and Appendix A6.
 
 **Milton, John / *Paradise Lost*.** The 17th-century English Puritan poet whose 1667 epic supplied the imaginative shape of Satan's pre-temporal angelic rebellion that Augustinian theology required but Scripture does not narrate. Milton's stated mission to *"justify the ways of God to men"* (Paradise Lost I.26) is the law of Plato in iambic pentameter. The framework identifies *Paradise Lost* as the literary half of the Augustine-Milton pipeline that produced the popular Christian doctrine of Satan's fall through pride and envy at the Son's exaltation, including the iconic *"Better to reign in Hell than serve in Heaven"* (I.263) and the narrative reading of Revelation 12:4 as a "third of the angels falling." Milton was a master of English verse. His verse is not Scripture. See Chapter 13 and the Bibliography.
@@ -1624,6 +1636,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Modalism.** The heresy that the Father, Son, and Spirit are one person in three sequential roles. Rejected: three simultaneous persons, not sequential modes. See Chapter 6.
 
 **Modalistic monarchianism.** See *Modalism* and *Sabellianism*. The third-century teaching that God is one Person appearing in three successive modes. Rejected: the framework's one Mind is three eternally distinct Persons at once, not one Person changing costumes -- at the baptism the Father speaks, the Son stands in the water, and the Spirit descends, all three simultaneously. See Modalism, Sabellianism, Trinity, and Chapter 6.
+
+<!-- ED2:START -->
+
+**Molinism.** See *Middle knowledge*.
+
+<!-- ED2:END -->
 
 **Monergism.** The doctrine that salvation is entirely God's work. The framework is monergistic: God does it all, including the faith, the willing, and the doing. See Chapters 16 and 30.
 
@@ -1670,6 +1688,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Mystical union.** The older name for the believer's real, ontological oneness with the risen Christ. The framework prefers and develops the term *union with Christ*: not a mystical merging in which the self dissolves, but the Author thinking the believer and Christ in one indivisible content. See Union with Christ, Theosis (deification), Spirit baptism, and Chapters 15 and 22.
 
 **Myth of Er.** The concluding myth of Plato's *Republic* (Book X), in which the prophet of Lachesis announces the law of soul-choice: *"the responsibility is with the chooser, God is justified."* The founding text of the free-will defense, carried into Christian dress by Augustine's *De Libero Arbitrio*. The mechanism by which the law of Plato relocates the cause of evil away from God. See Law of Plato and Appendix N Costume 13.
+
+<!-- ED2:START -->
+
+**Natural and moral ability.** Jonathan Edwards's distinction, in *Freedom of the Will* (1754), between the faculties a sinner has, which he called natural ability, and the willingness he lacks, which he called moral ability, so that the sinner can believe but won't. Andrew Fuller built his case for duty faith on it. The framework answers that Scripture says the sinner *cannot* (John 6:44), and that a won't which goes all the way down is a can't. See Chapter 19.
+
+<!-- ED2:END -->
 
 **Natural law.** The tradition that a binding moral order is knowable by reason from nature, apart from special revelation. The framework treats natural law the way it treats all natural theology: the data is real, the autonomous use of it is not. Men know God and His decree, *"so that they are without excuse"* (Romans 1:20), but the natural man suppresses what he knows, so natural law indicts the conscience -- it does not supply a neutral platform for building ethics or proving God apart from the Word. The floor under morality is the Author, not autonomous reason. See General revelation, Natural revelation, Presuppositionalism, Noetic effects of sin, and Chapter 25.
 

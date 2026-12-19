@@ -238,6 +238,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Samuel 18:1-3 - App. A6
 - 1 Samuel 19:10 - App. A8 (Ed. 2)
 - 1 Samuel 20:41 - App. A7 (Ed. 2)
+- 1 Samuel 23:11-12 - App. A1 (Ed. 2)
+- 1 Samuel 23:13 - App. A1 (Ed. 2)
 - 1 Samuel 24:5 - Ch. 17 (Ed. 2)
 - 1 Samuel 25:3 - App. A7 (Ed. 2)
 - 1 Samuel 31:12-13 - App. A6 (Ed. 2)
@@ -672,7 +674,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 10:31 - App. A10 (Ed. 2)
 - Matthew 10:37 - App. A7 (Ed. 2)
 - Matthew 11:12 - Ch. 27
-- Matthew 11:22 - App. A6
+- Matthew 11:21 - App. A1 (Ed. 2)
+- Matthew 11:22 - App. A1 (Ed. 2), App. A6
 - Matthew 11:24 - Ch. 14
 - Matthew 11:25 - Ch. 6 (Ed. 2)
 - Matthew 11:27 - Ch. 6 (Ed. 2)
@@ -904,7 +907,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 6:37 - Ch. 25, App. A5, App. L
 - John 6:39 - Ch. 25
 - John 6:39-40 - Ch. 25
-- John 6:44 - Ch. 25
+- John 6:44 - Ch. 19 (Ed. 2), Ch. 25
 - John 6:44-45 - Ch. 25
 - John 6:63 - App. A9
 - John 6:65 - Ch. 25
@@ -953,6 +956,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 12:20 - App. A3 (Ed. 2)
 - John 12:27 - App. A1 (Ed. 2)
 - John 12:31 - App. A2
+- John 12:39 - Ch. 19 (Ed. 2)
 - John 13:4-5 - Ch. 24
 - John 13:7 - App. A5 (Ed. 2)
 - John 13:8 - App. A5 (Ed. 2)
@@ -1153,6 +1157,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:3 - Ch. 21, App. A1 (Ed. 2)
 - Romans 8:3-4 - Ch. 20
 - Romans 8:6 - App. A10 (Ed. 2)
+- Romans 8:7 - Ch. 19 (Ed. 2)
 - Romans 8:7-8 - Ch. 25
 - Romans 8:8 - App. A9 (Ed. 2)
 - Romans 8:9 - App. A3 (Ed. 2), App. J (Ed. 2)
@@ -1232,7 +1237,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 13:10 - Ch. 20 (Ed. 2), App. A8 (Ed. 2)
 - Romans 14:1 - App. I (Ed. 2)
 - Romans 14:4 - Ch. 30, App. A10, App. N (Ed. 2)
-- Romans 14:5 - App. A7
+- Romans 14:5 - Ch. 22 (Ed. 2), App. A7
 - Romans 14:5-6 - Ch. 21
 - Romans 14:9 - Ch. 19
 - Romans 14:12 - App. A8 (Ed. 2)
@@ -1257,7 +1262,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 2:10 - Ch. 6 (Ed. 2), App. A1
 - 1 Corinthians 2:10-11 - Ch. 6 (Ed. 2)
 - 1 Corinthians 2:11 - App. E
-- 1 Corinthians 2:14 - Ch. 3, Ch. 16, Ch. 19, Ch. 25, Ch. 26, App. A1 (Ed. 2), App. A11, App. B, App. E
+- 1 Corinthians 2:14 - Ch. 3, Ch. 16, Ch. 19, Ch. 19 (Ed. 2), Ch. 25, Ch. 26, App. A1 (Ed. 2), App. A11, App. B, App. E
 - 1 Corinthians 2:15 - Ch. 30
 - 1 Corinthians 2:16 - Ch. 16
 - 1 Corinthians 3:6-7 - Ch. 16, Ch. 19
@@ -1323,7 +1328,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 12:11 - App. A1, App. A5
 - 1 Corinthians 12:12 - Ch. 23
 - 1 Corinthians 12:12-27 - App. A6
-- 1 Corinthians 12:13 - Ch. 23, App. A3 (Ed. 2), App. A4
+- 1 Corinthians 12:13 - Ch. 22 (Ed. 2), Ch. 23, App. A3 (Ed. 2), App. A4
 - 1 Corinthians 12:21 - Ch. 23
 - 1 Corinthians 12:27 - App. N (Ed. 2)
 - 1 Corinthians 13:1-2 - Ch. 30
@@ -1446,7 +1451,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 1:4-6 - Ch. 25
 - Ephesians 1:5 - Ch. 5 (Ed. 2), Ch. 15, App. A1, App. A7 (Ed. 2)
 - Ephesians 1:9 - Ch. 6 (Ed. 2)
-- Ephesians 1:11 - Ch. 1, Ch. 6 (Ed. 2), Ch. 11 (Ed. 2)
+- Ephesians 1:11 - Ch. 1, Ch. 6 (Ed. 2), Ch. 11 (Ed. 2), App. A1 (Ed. 2)
 - Ephesians 1:13 - Ch. 21 (Ed. 2), Ch. 22 (Ed. 2)
 - Ephesians 1:13-14 - Ch. 25, App. A4 (Ed. 2)
 - Ephesians 2:1 - Ch. 15 (Ed. 2), App. A10

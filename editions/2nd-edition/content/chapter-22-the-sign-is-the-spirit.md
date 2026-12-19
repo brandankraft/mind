@@ -99,6 +99,18 @@ But here is what I notice: there is no clear, undisputed, unanimously agreed-upo
 
 And that ambiguity is the tell. God didn't make the mode clear because the mode isn't the point. The Spirit's mode of operation, by contrast, is unmistakable: He regenerates the heart, produces faith, indwells the believer, and seals them for the day of redemption. No ambiguity. No debate about the mode. No confusion about whether it happened. The Spirit's work is self-authenticating in a way that water administration never has been.
 
+<!-- ED2:START "Baptized again?" paragraphs in "Water Baptism -- Its Proper Place," added in the Second Edition, December 2026 -->
+
+*The next three paragraphs are new in the upcoming Second Edition.*
+
+The same goes for the person who was sprinkled as a baby and believed later, and for the one who was baptized in a Roman or Orthodox church. Should they be baptized again? Let the conscience decide. It's water. In 2005 I wrote on my forum, "I believe water baptism should not be a major issue," and I said that a believer who was sprinkled as an infant and baptized after he believed hasn't been rebaptized at all: "The person was baptized for the first time." Some Baptist churches won't receive a member until he's been baptized in their own water, and I said then, "I do not believe in this practice."[^c22-brandan-rebaptism] Other believers look back at the water they were given as children and leave it alone. Either way, the Spirit already baptized every one of them into the one body (1 Corinthians 12:13), and that baptism is never repeated.
+
+I know the question from the inside. I was baptized when I was about ten, after I made a profession of faith and went through a class. In my senior year of high school I was into New Age teaching for a little while, and I dropped it in my first year of college. In 2002 I asked my forum, "should I be rebaptized?" I explained why I was asking: "I'm not really sure when I came to saving faith."[^c22-brandan-2002] I still don't know the day the Spirit flashed my firmware. I don't need to know it. He did it, and He didn't need the water to do it.
+
+*"Let every man be fully persuaded in his own mind"* (Romans 14:5). If a man's conscience is settled, he can leave it settled. If it isn't, he can go down to the water and settle it.
+
+<!-- ED2:END -->
+
 ## Bob Higby's Work
 
 I want to acknowledge a debt here. Bob Higby wrote a four-part study on baptism that I published on pristinegrace.org, and it shaped my thinking profoundly. Higby walked through the New Testament passages on baptism with a precision that most commentators lack, and he demonstrated, text by text, that the baptism Paul describes in the epistles is overwhelmingly Spirit baptism, not water.
@@ -209,3 +221,6 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c22-carthage]: Council of Carthage (418), canon 110 of the African Code, in *Nicene and Post-Nicene Fathers*, series 2, vol. 14. *New in the upcoming Second Edition.*
 
+[^c22-brandan-rebaptism]: Brandan Kraft, post on the Pristine Grace forum, May 10, 2005, thread "Baptism." *New in the upcoming Second Edition.*
+
+[^c22-brandan-2002]: Brandan Kraft, posts on the Pristine Grace forum, April 2, 2002, thread "Infant Baptism." *New in the upcoming Second Edition.*

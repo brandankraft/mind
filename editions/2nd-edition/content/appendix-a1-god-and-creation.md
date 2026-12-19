@@ -139,9 +139,9 @@ There's a reason for it in the story. He is the one who comes for the bride, and
 
 ## On Eternal Generation -- Why the Framework Does Not Affirm It
 
-I have never held to eternal generation. I just never named the denial in print until now.
+I didn't always see this. In 2004 I thought the men who denied eternal generation were only arguing about a word, and near the end of this section I tell how I came around. I just never named the denial in print until now.
 
-Eternal generation. The Son eternally begotten of the Father, before all worlds, of one substance with the Father, light from light, true God from true God. Nicene, Constantinopolitan, Reformed, Lutheran, Catholic, Orthodox: the broadest theological consensus there is. And for years I let the language sit unchallenged in conversations and creeds because picking that fight cost more than I had to spend at the time. *The framework finally requires that I name what I have always seen.*
+Eternal generation. The Son eternally begotten of the Father, before all worlds, of one substance with the Father, light from light, true God from true God. Nicene, Constantinopolitan, Reformed, Lutheran, Catholic, Orthodox: the broadest theological consensus there is. And for years I let the language sit unchallenged in conversations and creeds because picking that fight cost more than I had to spend at the time. *The framework finally requires that I name what I came to see.*
 
 The floor under eternal generation is Plotinus.
 
@@ -178,6 +178,18 @@ I am not the first to hold this position. Calvin, and John Gill after him, were 
 *The next paragraph is new in the upcoming Second Edition.*
 
 Robert Reymond made the same diagnosis in our own day, in a Reformed systematic theology. He wrote that the Nicene language, "out of the being of the Father," "God out of God," "suggests the Son's subordination to the Father not only in modes of operation but also in a kind of essential subordinationism in that he is not God of himself. And this became by and large the doctrine of the church and it went unchallenged for well over a thousand years." The fathers' mistake, he said, lay "in their speculative attempts to explain how it is that the Son 'became' the Son of the Father," and their explanations "in effect make God the Father alone autotheotic."[^a1-reymond-nicene] Reymond stood where Calvin stood. He kept a "generated" relation between the Father and the Son, and of what that relation means beyond order he wrote, "I cannot say and will not attempt to say." He tied the order to the work the persons do, the "divisions of labor in the eternal Covenant of Redemption," and that is very nearly the framework's own answer.[^a1-reymond-order] *The Father decrees. The Son accomplishes. The Spirit applies.* Reymond kept the word *generated* for a relation he would not define. The framework lets the eternal activities carry the distinction, and the word has nothing left to name.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "How I came to it" paragraphs in "On Eternal Generation," added in the Second Edition, December 2026 -->
+
+*The next three paragraphs are new in the upcoming Second Edition.*
+
+I didn't come to this by myself. In February 2004 a newcomer on my forum made the denial of eternal generation a test of fellowship, and I asked Bob Higby to tell our readers what he had against the doctrine. He told us. "God cannot be subordinate to God," he wrote. "Christ, in 'eternally' being generated from the Father, derives his essence as God from the Father. If this is not subordination 'within the Godhead,' I do not know what is." Two months later he gave the argument from time that I laid out above: "If you believe that time is created, eternal generation is impossible (since time was not always in existence). It is that simple."[^a1-bob-generation] He never let the argument become a charge against the men who held the doctrine. When the newcomer said that eternal generation destroys the atonement, Bob stopped him: "We should not put words in the mouth of those who teach eternal generation," and "those who teach it still confess Jesus as fully God."
+
+I wasn't persuaded yet. That July a man on the forum listed Robert Reymond among the heretics, and part of the charge was that Reymond denied eternal generation. I wrote, "I haven't studied the topic of eternal generation in depth like I should." Then I guessed at what the deniers were doing: "Those who deny eternal generation today, I believe they do so only because of the semantics, am I correct? They drop the terminology, but embrace the concept."[^a1-brandan-semantics] Reymond's book was on my shelf, and I hadn't read that part of it. The next spring Bob told the forum that he agreed with Reymond "100%."
+
+By 2008 I had seen it. That January a man asked me whether I agreed with the Nicene Creed, and I answered, "No, I believe Christ was begotten IN TIME at HIS CONCEPTION/BIRTH." I gave him the reason I still give: "All three are INFINITE, and thus cannot be eternally generated from one another." A few days later I added, "eternity IS God. And GOD does not change. If eternal generation were true, then God would not be God." Bob answered the first post, "I agree with you! We have had this discussion several times before."[^a1-brandan-in-time] I held to the eternal Sonship the whole way through. In 2004 I had written, "If Christ has not always been the Son, then that means The Father has not always been 'The Father'," and in 2008 I wrote, "Eternal sonship is different from eternal generation. Christ is eternally 'THE SON'." What changed in those four years was my reading of the word *begotten*.
 
 <!-- ED2:END -->
 
@@ -502,6 +514,26 @@ So could God have saved His people another way? The question asks about a story 
 That also answers the best thing Owen's side ever said. Reymond asks whether the Father would have given up His Son if any other way had been possible. I'd turn the question around. The Father gave Him up because this was the way He wanted. *"He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?"* (Romans 8:32). If He wanted the cross, He wants the rest.
 
 **For further study:** Ex. 34:6-7; Isa. 46:10; Isa. 53:10; Matt. 26:39-42; Luke 24:26; Acts 2:23; Rom. 3:25-26; Rom. 8:32; Heb. 2:10; Heb. 9:22-23; 1 Pet. 1:18-20; Rev. 13:8.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Middle Knowledge and the Best of All Possible Worlds" section, added in the Second Edition, December 2026 -->
+
+## On Middle Knowledge and the Best of All Possible Worlds
+
+*This section is new in the upcoming Second Edition.*
+
+In 1710 Gottfried Leibniz argued that a God who is perfectly wise and good must have chosen the best of all the worlds He could have made, so the evil in this one must belong to the best. Voltaire mocked him fifty years later in *Candide*, where a tutor named Pangloss keeps telling his pupil that all is for the best while the world falls in on them. More than a century before Leibniz, a Jesuit named Luis de Molina had given God another kind of knowledge to choose with. God knows, he said, what every free creature would freely do in every circumstance God might put it in, and He picks the world where those choices come out the way He wants. Molina called it middle knowledge, because it sits between God's knowledge of what could be and His knowledge of what will be. William Lane Craig defends it today, and it's the most popular way for an evangelical philosopher to keep both God's foreknowledge and man's free will.
+
+Both men start God in front of a menu. There is a list of possible worlds, each one already full of what its creatures would do, and God looks it over and picks one. Where did the list come from? If the creatures' choices are on it before God decides anything, then something besides God wrote them, and God is only reading. The framework has no such list. *"Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure"* (Isaiah 46:10). He *"worketh all things after the counsel of his own will"* (Ephesians 1:11). Every frame of the story was His thought before the first one played (Chapter 5), and no creature anywhere has a choice that God found already made.
+
+In 2006 a man on my forum asked whether Christ would have grown old and died if He hadn't gone to the cross. I answered, "I do believe there are bad questions. This is one of them. There is absolutely no need to ponder the 'what ifs' because it is completely impossible for something to happen that had not been determined by God! There are no 'what ifs' with God. Period." A few weeks later I put it in six words: "There are no conditionals with God."[^a1-brandan-ifs] I still say it. Is this the best of all possible worlds? The question asks me to hold this world up against others, and there aren't any others to hold it against. This is the world He wanted, and that is the only measure there is.
+
+The Molinist has two favorite verses. In Keilah David asked the Lord whether Saul would come down and whether the men of the city would hand him over. *"And the LORD said, He will come down... They will deliver thee up"* (1 Samuel 23:11-12). David left, and neither thing happened. And Jesus said of Chorazin and Bethsaida, *"if the mighty works, which were done in you, had been done in Tyre and Sidon, they would have repented long ago in sackcloth and ashes"* (Matthew 11:21). Here, they say, God knows what free men would have done in a world that never came.
+
+Look at what each sentence was for. The Lord's answer at Keilah was a line in the story, and it did what it was written to do. It got David out of the city: *"Then David and his men, which were about six hundred, arose and departed out of Keilah"* (1 Samuel 23:13). The men of Keilah would have given him up because of who they were, and the Lord knew who they were because He made them. An author knows his own characters that well. And the Lord said His word about Tyre to Chorazin, about Chorazin. They had seen more than Tyre ever saw and done less with it, and *"it shall be more tolerable for Tyre and Sidon at the day of judgment, than for you"* (Matthew 11:22). The *if* is in the sentence for the people who heard it. There is no if in the One who said it.
+
+**For further study:** 1 Sam. 23:9-13; Ps. 33:10-11; Ps. 115:3; Prov. 16:4; Prov. 19:21; Isa. 14:24; Isa. 46:9-10; Dan. 4:35; Matt. 11:20-24; Acts 4:27-28; Rom. 9:19-21; Rom. 11:33-36; Eph. 1:11.
 
 <!-- ED2:END -->
 
@@ -947,6 +979,12 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 
 [^a1-reymond-order]: Reymond, *A New Systematic Theology*, chap. 9: the "generated" relation, in his conclusion on the Nicene Creed's Christology; the "divisions of labor," in the first of the chapter's concluding cautions. *New in the upcoming Second Edition.*
 
+[^a1-bob-generation]: Bob Higby, posts on the Pristine Grace forum, February 4, 2004, thread "1644 Confession Its implications," and April 6, 2004, thread "A Few Protestant Quotes About Sacralism." *New in the upcoming Second Edition.*
+
+[^a1-brandan-semantics]: Brandan Kraft, post on the Pristine Grace forum, July 18, 2004, thread "Robert Reymond and Eternal Generation." Bob Higby's "100%" is in the same thread, April 25, 2005. *New in the upcoming Second Edition.*
+
+[^a1-brandan-in-time]: Brandan Kraft, posts on the Pristine Grace forum, January 24, 25 and 29, 2008, thread "Who was begotten of God?", with Bob Higby's reply of January 24. *New in the upcoming Second Edition.*
+
 [^a1-reymond-theos]: Reymond, *A New Systematic Theology*, chap. 7, "The Names and Nature of God," for the list; chap. 8, "God as Trinity," for the exegesis of each verse. *New in the upcoming Second Edition.*
 
 [^a1-bob-price]: Bob Higby, post on the Pristine Grace forum, July 12, 2003, thread "God's eternal mercy." On July 1, 2004, he called it "the very first that I ever posted in this forum." *New in the upcoming Second Edition.*
@@ -962,6 +1000,8 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-bob-reymond]: Bob Higby, post on the Pristine Grace forum, July 1, 2004, thread "God's eternal mercy." *New in the upcoming Second Edition.*
 
 [^a1-reymond-decree]: Reymond, *A New Systematic Theology*, chap. 17, same section. *New in the upcoming Second Edition.*
+
+[^a1-brandan-ifs]: Brandan Kraft, posts on the Pristine Grace forum, November 6, 2006, thread "For Christ to die was a crime...," and December 1, 2006, thread "Adam's arrangement in the Garden." *New in the upcoming Second Edition.*
 
 [^a1-trent-interpret]: Council of Trent, Session 4 (April 8, 1546), *Decree concerning the Edition and the Use of the Sacred Books*, trans. Waterworth. *New in the upcoming Second Edition.*
 

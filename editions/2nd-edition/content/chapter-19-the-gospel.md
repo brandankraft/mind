@@ -257,6 +257,22 @@ Then why command it? A command tells a man what is right. It doesn't tell him th
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Can't is really won't" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"The sinner can believe. He has a mind and ears and a will like anybody else. He just won't. His 'can't' is really a 'won't.'"**
+
+Jonathan Edwards drew this line in *Freedom of the Will* in 1754. He called the first kind of ability natural and the second kind moral, and he said that the sinner has the first and lacks the second. Andrew Fuller built on it thirty years later. If nothing stands between a man and faith but his own unwillingness, then God can command him to believe the way a father commands a sullen boy to say he's sorry, and the boy has no excuse.
+
+In January 2004 I set this question on my forum beside the two answers Calvinists give it, and under them I wrote, "That's a tough question; I don't know which position is correct."[^c19-brandan-tough] By July I had my answer, and I gave it in a picture: "Commanding something does not presuppose ability. Imagine driving down the road at 90 mph and out of thin air a Stop Sign appears. You cannot stop, but nevertheless, you are still commanded to stop - and will be held accountable by the police officer for failing to stop."[^c19-brandan-stop] The driver can't, he is still accountable, and nobody has to pretend he could have stopped.
+
+Scripture never splits the man the way Edwards did. *"No man can come to me, except the Father which hath sent me draw him"* (John 6:44). The carnal mind *"is not subject to the law of God, neither indeed can be"* (Romans 8:7). The natural man *"receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them"* (1 Corinthians 2:14). And John says of the crowd that had watched the miracles, *"Therefore they could not believe"* (John 12:39). The Bible says *cannot*, and it means it.
+
+The framework says why. A man is one person, rendered whole, and what he wants is what he is (Appendix A4). No healthy set of faculties sits inside him waiting for a will to switch them on. The deepest layer of him, the firmware of Chapter 16, is the layer only the Spirit can reach. Until the Spirit rewrites it, the eyes see and the ears hear and the mind follows the argument, and nothing in the man wants Christ. Edwards was right that the sinner won't. His won't goes all the way down, and a won't that goes all the way down is a can't.
+
+<!-- ED2:END -->
+
 **"You deny common grace. You're saying God doesn't love the reprobate at all."**
 
 Psalm 92:7 already answered this. The prosperity of the wicked is the accumulation of their judgment, not the expression of God's love. God's provision to the reprobate is common bounty, the sustaining of the creation for the sake of the elect who live in it. The stage must be maintained for the story to continue. But the maintenance of the stage is not love for the stagehands who will be fired when the show is over. It's love for the play. And the play is about the elect.
@@ -303,3 +319,7 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c19-1644]: *A Confession of Faith of seven congregations or churches of Christ in London* (1644; 2nd printing, London, 1646). *New in the upcoming Second Edition.*
 
 [^c19-owen]: John Owen, *A Display of Arminianism* (1642), chap. 3, in *The Works of John Owen*, ed. William H. Goold, vol. 10 (New York: Robert Carter & Brothers, 1852), 25. *New in the upcoming Second Edition.*
+
+[^c19-brandan-tough]: Brandan Kraft, post on the Pristine Grace forum, January 9, 2004, thread "Old School Calvinism vs. New School Calvinism." *New in the upcoming Second Edition.*
+
+[^c19-brandan-stop]: Brandan Kraft, post on the Pristine Grace forum, July 21, 2004, thread "The Ultimate 'Anti-Duty-Faith' Thread." *New in the upcoming Second Edition.*
