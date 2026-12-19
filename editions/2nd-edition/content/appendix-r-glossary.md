@@ -1727,6 +1727,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Proclamation.** The framework's understanding of gospel preaching. Not an offer contingent on response, but the declaration of accomplished fact. Christ has saved His people. See Chapter 19.
 
+<!-- ED2:START -->
+
+**Progressive parallelism.** A way of reading Revelation, named by William Hendriksen in *More Than Conquerors* (1939). The book is seven sections that run side by side. Each covers the whole age from Christ's first coming to His second, and they climb toward the end: the final judgment is first announced, then introduced, then described. On this reading the thousand years of Revelation 20 are the present age. Robert Reymond held it. The framework agrees on the millennium and reads the order of the book with the historicists. See Amillennialism, Historicism, Appendix I, and Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Progressive rendering.** The framework's term for progressive revelation. Not a progressive covenant, but the same eternal covenant rendered at increasing resolution across history. See Chapter 9.
 
 **Progressive sanctification.** The doctrine (rejected) that believers become incrementally holier over time. Produces pride or despair. Replaced by continuous sanctification. See Chapter 18.

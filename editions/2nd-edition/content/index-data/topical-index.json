@@ -66839,6 +66839,66 @@
   ]
  },
  {
+  "term": "Progressive parallelism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "To this conception of the book we give the name",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Historicism",
+   "Amillennialism",
+   "Hendriksen, William"
+  ]
+ },
+ {
+  "term": "Hendriksen, William",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "who taught New Testament at Calvin Theological Seminary",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Progressive parallelism"
+  ]
+ },
+ {
+  "term": "Historicism",
+  "sub": "against progressive parallelism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I stay with historicism because Revelation is a story",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Progressive parallelism"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "sub": "on historicism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Bob Higby put the difference in one sentence",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Historicism"
+  ]
+ },
+ {
   "term": "Autotheos",
   "edition": 2,
   "locations": [
