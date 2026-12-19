@@ -330,6 +330,24 @@ There's one more enemy to think about, and I know his name. *"When we were enemi
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Adorning the Doctrine" section, added in the Second Edition, December 2026 -->
+
+## On Adorning the Doctrine
+
+*This section is new in the upcoming Second Edition.*
+
+*"But speak thou the things which become sound doctrine"* (Titus 2:1).
+
+Paul told Titus that some things become sound doctrine, the way a good coat becomes a man. Then he went down the list of the people in the church: the old men, the old women, the young women, the young men, and the servants. Every one of them got the same doctrine, and Paul told each one how to wear it. The servants were to show *"all good fidelity; that they may adorn the doctrine of God our Saviour in all things"* (Titus 2:10). The lowest man in the house could make the gospel look beautiful.
+
+Paul gives a reason that cuts the other way too. The young women were to live so *"that the word of God be not blasphemed"* (Titus 2:5), and Titus was to teach so that *"he that is of the contrary part may be ashamed, having no evil thing to say of you"* (Titus 2:8). A man can hold every point of sovereign grace and still give the world a reason to laugh at it. I've watched it happen online for years, and it grieves me more than any argument against the doctrine ever has.
+
+Paul also tells us who teaches a man to live this way. *"For the grace of God that bringeth salvation hath appeared to all men, Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world"* (Titus 2:11-12). Grace is the teacher, the same grace that saved him. The doctrine is already true. A godly life is the doctrine wearing its Sunday clothes.
+
+**For further study:** Matt. 5:16; Rom. 2:24; Eph. 4:1; Eph. 5:3; Phil. 1:27; Col. 1:10; 1 Thess. 2:12; 1 Tim. 6:1; Titus 2:1-15; Titus 3:8; 1 Pet. 2:12; 1 Pet. 3:1-2.
+
+<!-- ED2:END -->
+
 ## The Render Walked In
 
 I walked out onto the deck and the trees looked different.

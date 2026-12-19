@@ -247,6 +247,14 @@ The parables of the talents are about stewardship, not eternal pay grades. The p
 
 The entire concept of degrees of reward makes a believer's own works decide his standing in glory. It tells believers that what they DO in this life determines what they GET in eternity. That is a works-based incentive structure dressed in gospel clothing. And it contradicts everything this book has said about the finished work of Christ, the sovereignty of God in sanctification, and the impossibility of human contribution to what God has already accomplished.
 
+<!-- ED2:START "cast their crowns" paragraph in "On Degrees of Reward in Heaven," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+John saw what the saints do with whatever crowns they have. *"The four and twenty elders fall down before him that sat on the throne, and worship him that liveth for ever and ever, and cast their crowns before the throne, saying, Thou art worthy, O Lord, to receive glory and honour and power"* (Revelation 4:10-11). Nobody in that room is comparing crowns. They throw them at His feet. Don Fortner taught the same thing I'm teaching here. He called the doctrine of degrees of reward "totally contrary to the gospel of God's free and sovereign grace in Christ."[^a3-fortner-bbd]
+
+<!-- ED2:END -->
+
 Every saint will see Christ at the same resolution. Every saint will reign with Him in the same reality. Every saint will experience the full rendering of what was always true in eternity. There are no tiers. There are no levels. There is Christ, and He is enough. He has always been enough.
 
 **For further study:** Matt. 20:1-16; Luke 15:22-24; John 17:22-24; Rom. 3:22-24; Rom. 8:17; 1 Cor. 1:30; 2 Cor. 5:21; Gal. 3:28-29; Eph. 1:3; Col. 2:10; Heb. 12:23; 1 Pet. 1:3-5; Rev. 21:3-4; Rev. 22:3-5.
@@ -576,3 +584,5 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-ccc-indulgence]: *Catechism of the Catholic Church*, 1471 and 1479. *New in the upcoming Second Edition.*
 
 [^a3-luther]: Martin Luther, *Ninety-five Theses* (1517), theses 27 and 82, English translation at luther.de. *New in the upcoming Second Edition.*
+
+[^a3-fortner-bbd]: Don Fortner, *Basic Bible Doctrine* (Danville, KY: Grace Baptist Church of Danville), chap. 42, "Questions About Forgiveness." *New in the upcoming Second Edition.*

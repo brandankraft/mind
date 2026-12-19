@@ -455,6 +455,14 @@ And here is the part that will irritate a certain kind of preacher. The man who 
 
 A pocket watch is simpler than a digital watch, but not because someone removed a chip. It is simpler because someone designed it clean, from the ground up, as one mechanism. I did not strip the Gospel. I derived it, from one sentence, without borrowing Plato. And what came out the other side was the sentence again. Simplicity on the far side of the work, not simplicity by refusing to start.
 
+<!-- ED2:START "simplicity that is in Christ" paragraph in the "too intellectual" objection, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Paul had a word for this. *"But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ"* (2 Corinthians 11:3). The simplicity is *in Christ*, so whatever adds a condition to Christ corrupts it, whether it's circumcision in Galatia or a vocabulary test on Facebook. I put that verse at the top of an article I wrote against the men who call every "tolerant Calvinist" unregenerate. They've made the gospel complicated in the one place where it has to stay simple, which is the question of who belongs to Christ.
+
+<!-- ED2:END -->
+
 If the book is too intellectual for you, leave it on the shelf. The blood is still the blood. Christ is still on the throne. Nothing I wrote is required for you to be saved.
 
 But if you are going to critique it, critique the *sentence*, not the length of the book. Tell me where the sentence fails. Show me the Scripture the sentence contradicts. Bring the argument to the ontology, where the argument actually is. *"This is too intellectual"* is not a theological critique. It is a preference. And I have spent too many years watching men turn preference into a pulpit to pretend that a preference is an argument.

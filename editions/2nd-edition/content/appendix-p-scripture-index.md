@@ -1323,7 +1323,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 8:9 - App. A8 (Ed. 2)
 - 2 Corinthians 9:7 - App. A8, Preface
 - 2 Corinthians 10:4 - App. A8
-- 2 Corinthians 11:3 - App. A1
+- 2 Corinthians 11:3 - Ch. 30 (Ed. 2), App. A1
 - 2 Corinthians 11:14 - App. A2, App. A9 (Ed. 2)
 - 2 Corinthians 12:7 - App. A2
 - 2 Corinthians 12:8-9 - App. A9 (Ed. 2)
@@ -1546,8 +1546,13 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Titus 1:2 - Ch. 5 (Ed. 2), Ch. 6 (Ed. 2), Ch. 15 (Ed. 2), App. A1 (Ed. 2), App. A8 (Ed. 2)
 - Titus 1:5 - App. A5
+- Titus 2:1 - App. A10 (Ed. 2)
 - Titus 2:3 - App. A7 (Ed. 2)
+- Titus 2:5 - App. A10 (Ed. 2)
+- Titus 2:8 - App. A10 (Ed. 2)
+- Titus 2:10 - App. A10 (Ed. 2)
 - Titus 2:11 - App. A3 (Ed. 2)
+- Titus 2:11-12 - App. A10 (Ed. 2)
 - Titus 2:13 - Ch. 27, App. A1 (Ed. 2)
 - Titus 3:2 - Ch. 30 (Ed. 2)
 - Titus 3:3-5 - Ch. 30 (Ed. 2)
@@ -1753,6 +1758,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 3:12 - App. A1
 - Revelation 3:18 - App. A6
 - Revelation 3:20 - App. A5 (Ed. 2)
+- Revelation 4:10-11 - App. A3 (Ed. 2)
 - Revelation 4:11 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Revelation 5:7-9 - App. A1 (Ed. 2)
 - Revelation 5:8-9 - App. A12
