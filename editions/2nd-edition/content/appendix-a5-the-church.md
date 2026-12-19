@@ -89,6 +89,66 @@ So before a church sends off for a stranger, it ought to look down its own rows.
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On What an Elder Is" section, added in the Second Edition, December 2026 -->
+
+## On What an Elder Is
+
+*This section is new in the upcoming Second Edition.*
+
+I spent most of my Christian life unable to tell a preacher from a pastor. Nobody ever showed me the difference, because in the churches I sat in the two had become the same man, and the man was mostly a voice. He stood in the pulpit on Sunday, and the job began there and ended there. I thought that was what a pastor was. I didn't know I was looking at half of a man, and I didn't know which half was missing.
+
+The word itself would have told me. *Pastor* means shepherd. Pastor, elder and bishop are three names for one man, as we saw above, and when Paul called the elders of Ephesus together he told them what that man is for:
+
+*"Take heed therefore unto yourselves, and to all the flock, over the which the Holy Ghost hath made you overseers, to feed the church of God, which he hath purchased with his own blood"* (Acts 20:28).
+
+A shepherd feeds the flock and guards it from whatever would tear it apart. A man who feeds on the flock instead may carry the title, but he has none of the job.
+
+God wrote the job description a long time ago, and He wrote it as an indictment. *"Woe be to the shepherds of Israel that do feed themselves! should not the shepherds feed the flocks?"* (Ezekiel 34:2). Then He listed the charges:
+
+*"The diseased have ye not strengthened, neither have ye healed that which was sick, neither have ye bound up that which was broken, neither have ye brought again that which was driven away, neither have ye sought that which was lost; but with force and with cruelty have ye ruled them"* (Ezekiel 34:4).
+
+Turn every line of that around and you have the work. Strengthen the weak. Heal the sick. Bind up the broken. Bring back the ones who were driven off. Go looking for the lost. And look at what God put in the place of all that undone work. The shepherds *ruled*. They ran the flock with force while the sheep starved.
+
+So what does a real elder look like? Scripture is not vague about it.
+
+He knows the sheep by name. *"He calleth his own sheep by name, and leadeth them out"* (John 10:3). There is a counterfeit of this, and it is worth naming because it fools so many good people. A man reads your name from the pulpit, asks after your bad back where everyone can hear, and tells the room how dear you are, and you go home feeling bound to him. The Shepherd calls His sheep by name to lead them out. That man calls your name to keep you in.
+
+He goes after the one who leaves. *"What man of you, having an hundred sheep, if he lose one of them, doth not leave the ninety and nine in the wilderness, and go after that which is lost, until he find it?"* (Luke 15:4). The Lord asked that question as if the answer were obvious, because to a shepherd it is.
+
+He sits with the sick. *"Is any sick among you? let him call for the elders of the church; and let them pray over him"* (James 5:14). The sick man calls, and the elders come to his bed. They *"weep with them that weep"* (Romans 12:15), and they do it in the room, with the family, and not from a platform.
+
+He warns, and he warns with tears. Paul told the Ephesian elders that for three years he *"ceased not to warn every one night and day with tears"* (Acts 20:31). Every one. Night and day. A man cannot warn every one of his people from behind a pulpit, because the pulpit only reaches the ones who came.
+
+He is gentle. *"But we were gentle among you, even as a nurse cherisheth her children: So being affectionately desirous of you, we were willing to have imparted unto you, not the gospel of God only, but also our own souls, because ye were dear unto us"* (1 Thessalonians 2:7-8). Paul gave them the gospel and his own soul with it. The sermon was never the whole gift.
+
+And he leads by going first. *"Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind; Neither as being lords over God's heritage, but being ensamples to the flock"* (1 Peter 5:2-3).
+
+Read the qualifications Paul gave Timothy, and count how many of them are about talking. *"A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach"* (1 Timothy 3:2). One item in that list concerns his mouth. The rest concern his life, his marriage, his self-control and his open door. Paul wanted a man whose table was full before he ever wanted a man whose sermons were good.
+
+Now let me talk about the preacher.
+
+Preaching is a gift of God. I preach myself, and the Lord has given His church men who could preach and shepherd both. The preacher I have in mind is a role, the man who has been reduced to the pulpit until the pulpit is the only place he is a pastor at all.
+
+You can hear him in one sentence. A husband and wife are coming apart, and somebody asks him to help, and he answers that troubled marriages aren't his line of work, because he was called to preach. He believes he has described his job. He has resigned from it. Forgiveness worked out between two sinners under one roof is the gospel applied to a kitchen, and the man who won't walk into that kitchen has told you plainly what he is. He is a preacher, and only a preacher.
+
+You can hear him in his voice, too. There is a preaching voice, and everybody who has sat under it knows it, the one that rises and falls on cue and turns the gospel's distinctions into a performance for the people who love to hear them made. The doctrine may be perfectly correct and the man perfectly cold. I have come to believe that coldness in a gospel preacher is a warning light. The gospel is the warmest news in the world, and when it comes out of a man's mouth at room temperature, something has come loose between the message and the man.
+
+And you can see him in his silence. I watched a family move their whole life to be near a church, and then fade out of it, and nobody from the pulpit ever asked why. That is the test, and it is a simple one. When a sheep wanders, a shepherd goes looking. When an audience thins out, a preacher keeps preaching to whoever is left. He has a sermon. He doesn't have a phone call.
+
+Our Lord had a word for a man like that. *"But he that is an hireling, and not the shepherd, whose own the sheep are not, seeth the wolf coming, and leaveth the sheep, and fleeth: and the wolf catcheth them, and scattereth the sheep. The hireling fleeth, because he is an hireling, and careth not for the sheep"* (John 10:12-13). The hireling doesn't always run from the wolf. Sometimes he just never notices that the sheep are gone.
+
+So I will say something hard, and I mean it. It is better for a man never to be an elder than to be one and fail at it the way I have watched a man fail. *"My brethren, be not many masters, knowing that we shall receive the greater condemnation"* (James 3:1). Elders *"watch for your souls, as they that must give account"* (Hebrews 13:17), and God has told us what that account will sound like: *"Behold, I am against the shepherds; and I will require my flock at their hand"* (Ezekiel 34:10). A man can sit in a pew his whole life and never answer for a single soul but his own. The man who takes the office takes the account with it. If he has no intention of feeding, seeking, visiting and weeping, he should leave the office empty. An empty seat at least tells the flock the truth.
+
+And the flock can tell the difference, if they will look. *"Ye shall know them by their fruits"* (Matthew 7:16). The fruit of the Spirit is *"love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance"* (Galatians 5:22-23). A man can act out the fruit for a while, the way an actor plays a part. What he cannot do is keep producing it when no one is watching, at a hospital bed or a kitchen table or on the phone with a family that stopped coming. Love and forgiveness can be performed from a pulpit, but they can only be grown by the Spirit, and the difference shows up wherever the pulpit can't reach.
+
+I am not writing this to tear down every man who stands behind a pulpit. Plenty of them love their people and would be glad to be shown a better way. I am writing it against a structure that turned shepherds into speakers and then wondered why the sheep wandered off.
+
+And I am writing it because the flock has a Shepherd who never once stopped doing the work. *"I am the good shepherd: the good shepherd giveth his life for the sheep"* (John 10:11). When the shepherds of Israel failed, God didn't hire better shepherds. He came Himself: *"Behold, I, even I, will both search my sheep, and seek them out"* (Ezekiel 34:11). He seeks the lost. He brings back the driven away. He binds up the broken and strengthens the sick (Ezekiel 34:16). He knows every one of His sheep by name, and He has never lost one. And when He appears, the men who fed His flock for Him, quietly and without a stage, *"shall receive a crown of glory that fadeth not away"* (1 Peter 5:4).
+
+**For further study:** Ezek. 34:1-16; Luke 15:3-7; John 10:1-16; Acts 20:17-35; Rom. 12:15; 1 Thess. 2:7-12; 1 Tim. 3:1-7; Titus 1:5-9; Heb. 13:17; Jas. 3:1; Jas. 5:14-15; 1 Pet. 5:1-4.
+
+<!-- ED2:END -->
+
 ## On Clerical Titles
 
 *"Holy and reverend is his name"* (Psalm 111:9).
