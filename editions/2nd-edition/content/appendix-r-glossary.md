@@ -2087,7 +2087,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Tattoos.** A matter of liberty. The author doesn't care for them and judges nobody for having one. The law against printing marks on the body (Leviticus 19:28) ended with the rest of Israel's law, but its principle still teaches, because the Gentiles marked themselves to show which idol they served. A believer is already marked as God's own by the seal of the Holy Spirit (Ephesians 1:13). See Conscience, Liberty (Christian), and Chapter 21. *New in the upcoming Second Edition.*
+**Tattoos.** A matter of liberty. The author doesn't care for them and judges nobody for having one. Lawful, but not always expedient (1 Corinthians 6:12): the stigma, especially on the face, can cost a man work, and the mark is hard to remove, so the author counts it unwise. The law against printing marks on the body (Leviticus 19:28) ended with the rest of Israel's law, but its principle still teaches, because the Gentiles marked themselves to show which idol they served. A believer is already marked as God's own by the seal of the Holy Spirit (Ephesians 1:13). See Conscience, Liberty (Christian), and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

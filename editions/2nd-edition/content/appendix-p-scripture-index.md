@@ -771,8 +771,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 12:47-48 - Ch. 28, App. A6, App. N (Ed. 2)
 - Luke 13:4-5 - App. A9
 - Luke 14:15-24 - App. A7
+- Luke 14:28 - Ch. 21 (Ed. 2)
 - Luke 15:4 - App. A5 (Ed. 2)
 - Luke 15:20 - App. A1, App. A10 (Ed. 2)
+- Luke 16:2 - Ch. 21 (Ed. 2)
 - Luke 16:22-23 - App. A3
 - Luke 16:23-24 - App. A3 (Ed. 2)
 - Luke 16:26 - Ch. 28 (Ed. 2), App. A3 (Ed. 2)
@@ -1196,6 +1198,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 5:7 - Ch. 9
 - 1 Corinthians 6:2-3 - Ch. 28, App. I
 - 1 Corinthians 6:9 - Ch. 14, App. A7
+- 1 Corinthians 6:12 - Ch. 21 (Ed. 2)
 - 1 Corinthians 6:13 - App. A6 (Ed. 2)
 - 1 Corinthians 6:15-19 - Ch. 21 (Ed. 2)
 - 1 Corinthians 6:17 - Ch. 15 (Ed. 2)
