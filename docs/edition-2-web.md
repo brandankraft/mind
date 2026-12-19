@@ -125,6 +125,16 @@ form occurs in the text: add the form the text uses to `FORMS` in that script (c
 councils and acronyms are case-sensitive. `--report` shows coverage across every page (558 of 683 terms reach the
 text; the other 124 appear only in the glossary itself).
 
+**Two-sense glossary terms are judged here, in context, before they highlight (2026-12-19).** B: "we evaluate here
+before we determine if it gets the label by marking the two-sense words on new glossary items." Terms with an everyday
+second sense in the book (Costume, Mass, Adoption, Host, Type, Canon, Creationism, Realism, Accountability, Fate,
+Earnest, Indulgence, Icon, the Author) are marked two-sense in itmog's `book-content/glossary-senses.json`; on a page they
+light ONLY at spots approved by `scripts/glossary_senses.py` (section, n-th match, word). The sync runs its `check`: it
+re-finds approved spots in edited pages and prints `!! glossary senses: N new term(s) to classify` (do
+`glossary_senses.py classify "TERM" two "the sense" | single` for each) and `!! ... spot(s) to judge in context`
+(`glossary_senses.py list`, then `yes ID` / `no ID`, or `rest TERM yes|no [IDs to skip]`). Judge each by the glossary
+sense; "no" moves the highlight to that section's next use. Lowercase "the author" is Brandan and never matches.
+
 **Small edits outside ED2 markers are not copied.** A changed word in an unmarked
 paragraph (Appendices B and O went from twenty-three to twenty-four costumes) has to be
 made by hand in the live page too, then `python3 scripts/build_search_index.py`. Such
