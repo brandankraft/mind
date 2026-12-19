@@ -3217,6 +3217,11 @@
    {
     "phrase": null,
     "section": "Chapter 25"
+   },
+   {
+    "phrase": "There's one more proof the old books carry",
+    "section": "Chapter 25",
+    "edition": 2
    }
   ]
  },
@@ -6914,6 +6919,11 @@
    {
     "phrase": "What happens between death and resurrection",
     "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "only Sheol, a dim pit where the dead lie silent",
+    "section": "Appendix A6",
     "edition": 2
    }
   ]

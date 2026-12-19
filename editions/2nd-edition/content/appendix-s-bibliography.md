@@ -362,6 +362,8 @@ Hoeksema, Herman. "The Righteousness of God Manifested." *The Standard Bearer* 1
 
 Hoeksema, Herman. *The Triple Knowledge: An Exposition of the Heidelberg Catechism.* Serialized in *The Standard Bearer,* 1943-1956. Lord's Days 7, 12, 20, 25 and 50, on faith and assurance, the prophetic office of believers, the gifts of the early church, regeneration, and healing, are quoted in Appendix I, in the Salvation Applied and Spirit's Gifts charts. *New in the upcoming Second Edition.*
 
+Hume, David. *An Enquiry Concerning Human Understanding.* 1748. https://www.gutenberg.org/ebooks/9662. Section 10, "Of Miracles": "no testimony is sufficient to establish a miracle." Answered in Appendix H, Objections and Answers. *New in the upcoming Second Edition.*
+
 Irenaeus of Lyons. *Against Heresies.* Circa 180. Translated by Alexander Roberts and William Rambaut. https://www.newadvent.org/fathers/0103303.htm. Book III, chapter 3, where he answers the secret teaching of the heretics with the lists of bishops. Quoted in Appendix A5, On Apostolic Succession. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -395,6 +397,12 @@ Luther, Martin. *Ninety-five Theses.* 1517. English translation at https://www.l
 <!-- ED2:END -->
 
 Mahan, Henry T. *Bible Class Commentary.* Multi-volume New Testament series. Darlington, England: Evangelical Press. Sovereign-grace preacher quoted in Chapters 6 and 30.
+
+<!-- ED2:START -->
+
+Marx, Karl. *Critique of the Gotha Programme.* 1875. https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm. Part I: "From each according to his ability, to each according to his needs!" Appendix A8, On Having All Things Common. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Poythress, Vern S. *In the Beginning Was the Word: Language -- A God-Centered Approach.* Wheaton: Crossway, 2009. The closest contemporary Reformed thinker to operational idealism, though Poythress never commits to the idealist position. See Appendix J.
 

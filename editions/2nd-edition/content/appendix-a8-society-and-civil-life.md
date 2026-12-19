@@ -199,6 +199,24 @@ Rahab put her own skin at risk. If those men had gone up to the roof, she would 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Oaths and Vows" section, added in the Second Edition, December 2026 -->
+
+## On Oaths and Vows
+
+*This section is new in the upcoming Second Edition.*
+
+*"But I say unto you, Swear not at all"* (Matthew 5:34). James says it again: *"But above all things, my brethren, swear not, neither by heaven, neither by the earth, neither by any other oath: but let your yea be yea; and your nay, nay"* (James 5:12). The Swiss Brethren took those words straight, and in the Schleitheim Confession of 1527 they agreed that a Christian may not swear. The Quakers wouldn't swear either, and both of them paid for it in courts that required an oath.
+
+God Himself swore, though. *"For when God made promise to Abraham, because he could swear by no greater, he sware by himself"* (Hebrews 6:13), and the writer tells us why: *"an oath for confirmation is to them an end of all strife"* (6:16). Paul wrote, *"I call God for a record upon my soul"* (2 Corinthians 1:23), and *"before God, I lie not"* (Galatians 1:20). And when the high priest said to Jesus, *"I adjure thee by the living God, that thou tell us whether thou be the Christ, the Son of God,"* Jesus answered him under that oath (Matthew 26:63-64).
+
+So what was the Lord forbidding? He told us in the same breath: *"neither by heaven; for it is God's throne: Nor by the earth; for it is his footstool"* (Matthew 5:34-35). The Pharisees kept a scale of oaths. *"Whosoever shall swear by the temple, it is nothing; but whosoever shall swear by the gold of the temple, he is a debtor!"* (23:16). A man could swear by the wrong thing and keep his fingers crossed. Jesus took the scale away. *"And whoso shall swear by the temple, sweareth by it, and by him that dwelleth therein"* (23:21). Every word a man says is said in front of God, so no oath binds more than another and none of them binds less. *"But let your communication be, Yea, yea; Nay, nay"* (5:37).
+
+The framework puts it plainly. Every word is spoken inside the story, in the Author's hearing. An oath doesn't bring God into the room. He was already there, and the oath only says so out loud. That's why a believer can take an oath in a courtroom. He is saying what was already true of his yes and his no.
+
+Vows are the same kind of word, spoken forward. *"When thou vowest a vow unto God, defer not to pay it; for he hath no pleasure in fools: pay that which thou hast vowed. Better is it that thou shouldest not vow, than that thou shouldest vow and not pay"* (Ecclesiastes 5:4-5). A man and a woman make vows at their wedding, and they keep them. Jephthah's vow stands in the book as the warning (Chapter 26). Don't promise God what He never asked of you.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Racism" section, added in the Second Edition, December 2026 -->
 
 ## On Racism
@@ -323,6 +341,22 @@ Paul says that *"every one of us shall give account of himself to God"* (Romans 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Having All Things Common" section, added in the Second Edition, December 2026 -->
+
+## On Having All Things Common
+
+*This section is new in the upcoming Second Edition.*
+
+*"And all that believed were together, and had all things common; And sold their possessions and goods, and parted them to all men, as every man had need"* (Acts 2:44-45). Luke says it again two chapters later: *"neither said any of them that ought of the things which he possessed was his own; but they had all things common"* (4:32). Eighteen centuries afterward Karl Marx wrote a sentence that sounds a lot like Luke's: "From each according to his ability, to each according to his needs!"[^a8-marx] Plenty of readers since have taken Acts for the first communism and called on the state to bring it back.
+
+Read on into the next chapter. When Ananias brought part of the price of his land and claimed it was all of it, Peter said to him, *"Whiles it remained, was it not thine own? and after it was sold, was it not in thine own power?"* (Acts 5:4). The land was his, and so was the money. Nobody made him sell, and nobody made him give. His sin was the lie (Appendix A9). Paul assumes the same thing: *"Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth"* (Ephesians 4:28). A man can't steal from someone who owns nothing, and he can't give what isn't his. *"Thou shalt not steal"* (Exodus 20:15).
+
+Before God I own nothing, as I said above, and I'm a steward of what He has put in my hands. Before men, what He put in my hands is mine to give, and the giving is the point. *"Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver"* (2 Corinthians 9:7). What happened in Jerusalem was the Spirit making a multitude *"of one heart and of one soul"* (Acts 4:32), and every coin laid at the apostles' feet was given.
+
+The state can't do that. In 2008 a man on my forum argued for what he called "socialist safeguards," and I told him that was "just another name for evil (theft)." Then I asked him, "Why should other people be forced to pay for other people's insurance or medical benefits?"[^a8-brandan-theft] A law that takes from one man to give to another is still taking, and it has never made anybody a cheerful giver. Bob Higby saw the other half of it. No government, he wrote, has ever been "PURELY concerned with taking care of the poor through redistributing wealth and not also exercising POWER over the consciences of mankind."[^a8-bob-socialism] The men who promised Jerusalem built prisons. Marx wanted Jerusalem without Pentecost.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Work and Wages" section, added in the Second Edition, December 2026 -->
 
 ## On Work and Wages
@@ -436,3 +470,9 @@ The polity is authored. Government, justice, and war are each a frame. The Chris
 [^a8-servetus]: "The Servetus Affair," *Christian History* 12 (1986). *New in the upcoming Second Edition.*
 
 [^a8-1644]: *A Confession of Faith of seven congregations or churches of Christ in London* (1644; 2nd printing, London, 1646), title page. *New in the upcoming Second Edition.*
+
+[^a8-marx]: Karl Marx, *Critique of the Gotha Programme* (1875), part I. *New in the upcoming Second Edition.*
+
+[^a8-brandan-theft]: Brandan Kraft, post on the Pristine Grace forum, February 29, 2008, thread "The medical community." *New in the upcoming Second Edition.*
+
+[^a8-bob-socialism]: Bob Higby, post on the Pristine Grace forum, December 20, 2009, thread "The 2008 Economic Crisis." *New in the upcoming Second Edition.*

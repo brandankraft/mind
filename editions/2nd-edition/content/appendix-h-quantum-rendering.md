@@ -142,6 +142,20 @@ Correct. And the framework does not claim that it does. Bell proves a negative, 
 
 Yes. That is what miracles are. Chapter 29 describes the resurrection as a rendering upgrade. Jesus walking on water is a temporary adjustment of the gravity parameter. Healing the sick is a temporary adjustment of the corruption parameter. Every miracle is the Author briefly running the rendering engine at a different setting. The rendering parameters are not laws of nature in the sense of being independent constraints. They are God's current rendering choices. And He can change them whenever He wants, because He is the Renderer.
 
+<!-- ED2:START "No testimony can prove a miracle" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"No testimony can prove a miracle. It's always likelier that the witness is wrong."**
+
+David Hume made the argument in 1748. "A miracle is a violation of the laws of nature," he wrote, and since experience had established those laws, the proof against any miracle is as strong as an argument from experience can be. So "no testimony is sufficient to establish a miracle, unless the testimony be of such a kind, that its falsehood would be more miraculous, than the fact, which it endeavours to establish." And he went straight to the resurrection: "When anyone tells me, that he saw a dead man restored to life, I immediately consider with myself, whether it be more probable, that this person should either deceive or be deceived."[^h-hume]
+
+Hume's laws of nature are the materialist's independent constraints, and the answer above has already said what they are. They are the Author's ordinary rendering choices, and a miracle is the Author rendering differently. Nothing is violated, because no law stands over Him. Once that's seen, Hume's argument turns out to be a circle. He measures the report against uniform experience, and the report is about the one place where experience wasn't uniform. Paul named the witnesses: *"he was seen of above five hundred brethren at once; of whom the greater part remain unto this present"* (1 Corinthians 15:6). *"Why should it be thought a thing incredible with you, that God should raise the dead?"* (Acts 26:8).
+
+Testimony has never converted anybody, either. Abraham told the rich man, *"If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead"* (Luke 16:31). In 2002 I said that if Jesus came in person to a hardened atheist, the man would answer, "So, who's pulling this prank on me. I must be hallucinating."[^h-brandan-evidence] That's Hume's argument in the mouth of an ordinary man. The evidence was always enough, and the boot parameters always said no. Only the Spirit has root access (Chapter 16).
+
+<!-- ED2:END -->
+
 **"Even if reality is informational, that doesn't prove God is the source."**
 
 It doesn't. And the framework doesn't claim that it does. The physics confirms that reality has the structure the sentence predicts. The physics does not identify the source. What it does is eliminate materialism as a coherent option. If reality is information, then something processes that information. The materialist says it's math. But math is not a mind. You cannot have information without a processor, and a processor without agency is a contradiction; it's just another piece of information that needs a processor. The regress ends in a mind or it never ends. The simulation theorist ends the regress in a machine, but then the machine needs a builder. The sentence ends the regress in a self-existent God who needs no cause because He IS the ground of causality. The physics didn't prove this. The physics made it the most parsimonious explanation of the data. One Mind. One thought. No regress. And every quantum phenomenon behaves exactly as the framework predicts.
@@ -176,3 +190,7 @@ The following passages speak to the themes of this appendix and are commended to
 [^h-heisenberg]: Werner Heisenberg, "Uber den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik," *Zeitschrift fur Physik* 43 (1927): 172-198.
 
 [^h-hoffman]: Donald Hoffman, *The Case Against Reality: Why Evolution Hid the Truth from Our Eyes* (New York: W. W. Norton, 2019). The phrase "spacetime is doomed" is associated with the physicist Nima Arkani-Hamed, whom Hoffman quotes.
+
+[^h-hume]: David Hume, *An Enquiry Concerning Human Understanding* (1748), section 10, "Of Miracles," part 1. *New in the upcoming Second Edition.*
+
+[^h-brandan-evidence]: Brandan Kraft, post on the Pristine Grace forum, May 14, 2002, thread "kermie vs. smugg." *New in the upcoming Second Edition.*

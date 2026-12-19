@@ -245,6 +245,22 @@ And to the dying saint who is approaching the seam: the hand of the Author is on
 
 **For further study:** Gen. 5:24; Ps. 16:10-11; Ps. 23:4; Ps. 73:23-26; Ps. 116:15; Ps. 139:16; Eccl. 12:7; Isa. 57:1-2; Luke 16:19-31; Luke 23:42-43; Luke 23:46; John 11:25-26; John 11:35; John 14:1-3; Acts 7:55-60; Rom. 8:38-39; Rom. 14:7-9; 1 Cor. 15:26; 1 Cor. 15:51-57; 2 Cor. 5:1-10; Phil. 1:21-23; 1 Thess. 4:13-18; 2 Tim. 4:6-8; Heb. 9:27; Heb. 11:13-16; Rev. 14:13; Rev. 20:11-15; Rev. 21:4.
 
+<!-- ED2:START "On What the Old Testament Saints Knew" section, added in the Second Edition, December 2026 -->
+
+## On What the Old Testament Saints Knew
+
+*This section is new in the upcoming Second Edition.*
+
+Critics say the Old Testament knows almost nothing about life after death, only Sheol, a dim pit where the dead lie silent, and that heaven came in with the New Testament. There are verses that sound like it. *"For in death there is no remembrance of thee: in the grave who shall give thee thanks?"* (Psalm 6:5). *"The dead know not any thing"* (Ecclesiastes 9:5).
+
+Now listen to Job. *"For I know that my redeemer liveth, and that he shall stand at the latter day upon the earth: And though after my skin worms destroy this body, yet in my flesh shall I see God: Whom I shall see for myself, and mine eyes shall behold, and not another"* (Job 19:25-27). David wrote, *"I shall be satisfied, when I awake, with thy likeness"* (Psalm 17:15), and *"in thy presence is fulness of joy; at thy right hand there are pleasures for evermore"* (Psalm 16:11). Asaph wrote, *"Thou shalt guide me with thy counsel, and afterward receive me to glory"* (Psalm 73:24). Isaiah wrote, *"Thy dead men shall live, together with my dead body shall they arise"* (Isaiah 26:19). And Daniel saw the sleepers in the dust awake, *"some to everlasting life, and some to shame and everlasting contempt"* (Daniel 12:2).
+
+Jesus told the Sadducees that they should have found the resurrection in the book of Moses: *"have ye not read that which was spoken unto you by God, saying, I am the God of Abraham, and the God of Isaac, and the God of Jacob? God is not the God of the dead, but of the living"* (Matthew 22:31-32). And Hebrews says the patriarchs *"died in faith, not having received the promises, but having seen them afar off"* (Hebrews 11:13). *"But now they desire a better country, that is, an heavenly"* (11:16).
+
+The verses about the silent grave are men speaking from this side of the seam, about what death looks like to the living. The others are the promise. The Old Testament saints saw it at low resolution, which is how everything in the Old Testament is rendered (Chapter 9). Paul says Christ *"hath brought life and immortality to light through the gospel"* (2 Timothy 1:10). Life and immortality were there in the dark the whole time, and Christ turned on the light.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Burial and Cremation" section, added in the Second Edition, December 2026 -->
 
 ## On Burial and Cremation
