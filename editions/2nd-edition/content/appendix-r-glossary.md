@@ -115,6 +115,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Analogy of faith.** See Analogia fidei. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Analytic idealism.** Bernardo Kastrup's name for his system, in which there is only one universal consciousness, living beings are its dissociated "alters," and the physical world is how that consciousness looks from outside. The framework agrees that mind comes before matter and rejects the rest. The many come from the Author's delight, not from a fracture in one mind, and the Mind at the bottom of reality knows the end from the beginning. See Kastrup, Bernardo, Pantheism, Hoffman, Donald, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
