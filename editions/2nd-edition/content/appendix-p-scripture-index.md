@@ -1828,7 +1828,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **2 John**
 
 - 2 John 1:7 - Ch. 30 (Ed. 2)
-- 2 John 1:10 - Ch. 30 (Ed. 2)
+- 2 John 1:9 - App. I (Ed. 2)
+- 2 John 1:10 - Ch. 30 (Ed. 2), App. I (Ed. 2)
 
 **3 John**
 
