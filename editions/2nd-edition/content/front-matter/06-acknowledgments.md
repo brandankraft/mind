@@ -53,6 +53,14 @@ Every book has acknowledgments. Most of them are formal. This one is going to be
 
 **John Gill.** His scholarship and his justification from eternity. Gill held the doctrine more than two hundred years before I was born, and he held it with a precision the Reformed world has never matched. The eternal justification of Chapter 15 is Gill's theology rendered in the vocabulary of this book. He saw the timelessness of God's decree when most of his contemporaries were still arguing about the order of events in time. I stand on his shoulders.
 
+<!-- ED2:START Robert Reymond paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+**Robert Reymond.** His scholarship. Reymond came to me late, in December 2003, after much of the theology in this book had already taken its shape. He came to me through Bob, who had known him personally in a PCA church in 1987 and 1988, enjoyed his teaching, and sang in the choir his wife led. Bob called Reymond's *A New Systematic Theology of the Christian Faith* "perhaps the best in the last 80 years," and I ordered it not long after. What I found was a Reformed scholar who would follow Scripture past the creeds where the creeds fell short of it: on the Son as *autotheos*, on the order of the decrees, and on a logic that lets a man truly know what God has said. He came after the foundation was laid, and he was a great help to me all the same. The Second Edition leans on his work throughout. I am grateful for his scholarship, and grateful to Bob for the introduction.
+
+<!-- ED2:END -->
+
 **Charles Spurgeon.** His heart. I don't agree with his theology. He held common grace, a general call, and a Calvinism broader than anything in this book. But that man had a pastoral heart that most sovereign grace men will never touch. He wept over sinners. He loved the people in front of him without making them pass a test first. And when I finally wrote Chapter 30, it was his heart beating underneath it. Not his theology. His heart. The warmth that refuses to let precision become cruelty.
 
 **Charles Swindoll.** I grew up listening to him in the car because my mom was a big Swindoll listener. I didn't know it at the time, but the Lord was using that man's tender voice to set my boot parameters before I could name what was happening. I don't agree with his theology. But the tenderness I heard in that man's preaching is embedded deep in my firmware, and it beats underneath Chapter 30 to this day. The warmth that refuses to let precision become cruelty. That was the piece I was missing, and Swindoll was one of the men God used to install it.
