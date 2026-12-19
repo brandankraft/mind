@@ -114,6 +114,16 @@ The gift of God. Not your contribution. Not your side of the bargain. The *gift*
 
 And the regenerate individual doesn't just receive intellectual assent to historical facts. "Jesus died and rose again"; even the devils believe that (James 2:19). Saving faith is something else entirely. The Spirit testifies to the conscience that the Gospel promises are *for you*, that Christ's blood covers *your* sin, that the righteousness is imputed to *you*, that you are a child of God, not in the abstract, but personally, specifically, inescapably. And that personal assurance, that "Abba, Father" moment, is what separates saving faith from mere intellectual agreement. The regenerate person doesn't just believe the gospel is true. They jump for joy because the gospel is true *for them*.
 
+<!-- ED2:START "three kinds of belief" paragraphs, added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+Bob Higby helped me say this better. In 2004 he wrote on the forum that there are three kinds of belief: "Belief in rebellion," "Belief with tongue-in-cheek," and "Belief with an amen (agreement with God)." The devils have the first. They know the facts, and they hate the God the facts are about. Plenty of church people have the second. They like the parts of the gospel that sound good, and they hold on to heresies that deny it. Only the third is faith, and Bob called it "the product of Holy Spirit regeneration."[^c16-bob-belief]
+
+So when I say that saving faith is more than assent, I mean more than the devil's kind. Bob said that the amen of the heart "is still a cognitive rejoicing of the mind." He also said that "bare mental assent" isn't assent at all, because "If it is genuine mental assent it cannot be bare, lame, reluctant, or short of conviction." I agree with him. The man who jumps for joy is thinking. His joy is what his mind does when the Spirit shows it that the promise is his.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "Turn Thou Me" section, added in the Second Edition, December 2026 -->
 
 ## Turn Thou Me
@@ -180,3 +190,5 @@ The following passages speak to the themes of this chapter and are commended to 
 
 
 [^c16-firmware]: The *firmware* metaphor is my name for regeneration: the Spirit's monergistic, instantaneous rewrite of the layer beneath thought and will -- not the reform of the old nature but the flashing of a new one. The metaphor is mine; the doctrine is the old word *regeneration* (John 3; Titus 3:5).
+
+[^c16-bob-belief]: Bob Higby, posts on the Pristine Grace forum, January 22 and April 18, 2004, thread "What is Faith?", and January 27, 2007, thread "What is Assurance?" *New in the upcoming Second Edition.*

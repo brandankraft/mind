@@ -104,6 +104,18 @@ Because doubt is not the absence of assurance. Doubt is the old firmware sending
 
 You can have absolute assurance in the firmware while experiencing real doubt in the application layer. They are at two different layers. And the Westminster error was treating them as if they were at the same layer. They separated faith and assurance because they saw people who believed and still doubted, and they concluded that faith and assurance must be different things. But the four-layer model explains what Westminster couldn't: faith and assurance are the same thing at the same layer, and doubt is a different thing at a different layer. Both are real. Both are authored. And the doubt will end when the old firmware is removed at glorification. Until then, the believer lives with two signals, and the new one holds.
 
+<!-- ED2:START "faith is assurance" paragraphs in "Assurance," added in the Second Edition, December 2026 -->
+
+*The next three paragraphs are new in the upcoming Second Edition.*
+
+I've held this for a long time. In 2006 I wrote on the forum, "Christ is the basis for assurance. However, my point is FAITH IS ASSURANCE. It is not the basis for it. It is it." In the same thread I warned that "we can also make the mistake of looking to our faith. We look to Christ." A man who keeps checking whether his faith is strong enough has turned his faith into a work. The next year I asked the forum to choose between two answers: faith alone is assurance, or faith and works produce assurance. I told them, "I left a church over this very question. Their answer was 'B.'"[^c21-brandan-assurance]
+
+Bob Higby answered the men who wanted works to add a little to it with a picture from a furniture showroom. A man who walks into a showroom full of chairs made by a company he trusts doesn't have to sit in one to know it will hold him. "My confidence in them has NOTHING to do with whether I test them by sitting," Bob wrote. He'll sit in plenty of chairs later, when he needs to. "But that sitting can never add to my original belief in their reliability." It's the same with Christ, Bob said: "Works cannot add to our confidence!"[^c21-bob-chairs]
+
+And believers still doubt. I said that in the same thread: "All faith is assurance. However, there are times when we doubt. But that does not mean we're not believers - it's just that we're sinfully unbelieving the Gospel at that time." Then I reached for a toy I played with as a toddler: "Believers are like Weebles. They may wobble, but they don't fall down." That's the two signals of the last paragraph in one picture. The old firmware wobbles us, and the new firmware keeps us standing.
+
+<!-- ED2:END -->
+
 ## Prayer Under Sovereignty
 
 I want to end this chapter by addressing something that many people raise when they hear about absolute predestination: "If God ordained everything, what's the point of prayer?"
@@ -338,3 +350,7 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c21-copts]: Inés San Martín, "Tattoos aren't just a fashion statement for Egypt's Copts," *Crux*, June 27, 2015. *New in the upcoming Second Edition.*
 
 [^c21-fortner]: Don Fortner, *Discovering Christ in Revelation* (Danville, KY, 2007), 358. *New in the upcoming Second Edition.*
+
+[^c21-brandan-assurance]: Brandan Kraft, posts on the Pristine Grace forum, April 10 and 11, 2006, thread "What is 'Dead Faith?'", and January 25 and 31, 2007, thread "What is Assurance?" *New in the upcoming Second Edition.*
+
+[^c21-bob-chairs]: Bob Higby, post on the Pristine Grace forum, January 29, 2007, thread "What is Assurance?" *New in the upcoming Second Edition.*
