@@ -76,6 +76,18 @@ The law *could not do* what needed to be done. It was weak through the flesh. No
 
 But what the law could not do, God did. By sending His Son. By the Spirit. By the new covenant written on the heart, not on stone. And the righteousness of the law is *fulfilled in us*, not by us. In us. By the Spirit. The law's demands are met, but they're met by someone else, living in us, producing the fruit we could never produce on our own.
 
+<!-- ED2:START "great commandment" paragraphs in "Christ Is the Rule," added in the Second Edition, December 2026 -->
+
+*The next three paragraphs are new in the upcoming Second Edition.*
+
+A lawyer once asked Jesus which commandment in the law was the great one. *"Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind. This is the first and great commandment. And the second is like unto it, Thou shalt love thy neighbour as thyself. On these two commandments hang all the law and the prophets"* (Matthew 22:37-40). Paul says it from the other side: *"love is the fulfilling of the law"* (Romans 13:10).
+
+A reader might think this chapter has thrown the commandments away. The law's own summary is love, and love is the very thing the Spirit writes on the heart. None of us has loved God with all his heart for a single hour. Christ did, every hour of His life, and He did it for His people, as Chapter 15 says. Then He put His love in us. *"We love him, because he first loved us"* (1 John 4:19). The great commandment is still the great commandment, and the believer keeps it the way a branch bears fruit, from the life of the Vine.
+
+John says, *"For this is the love of God, that we keep his commandments: and his commandments are not grievous"* (1 John 5:3). They aren't grievous because they are the shape of what love already wants to do. A husband doesn't need a statute to tell him to kiss his wife.
+
+<!-- ED2:END -->
+
 ## Pointing Believers to the Law Takes Their Eyes Off Christ
 
 This is where the rubber meets the road, and this is where I lost friends over the years.

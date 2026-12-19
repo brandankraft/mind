@@ -366,6 +366,86 @@ God also told Israel what kind of fast He wants most. *"Is not this the fast tha
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Fear of God" section, added in the Second Edition, December 2026 -->
+
+## On the Fear of God
+
+*This section is new in the upcoming Second Edition.*
+
+*"The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding"* (Proverbs 9:10).
+
+John says something that sounds like the opposite. *"There is no fear in love; but perfect love casteth out fear: because fear hath torment"* (1 John 4:18). So should a believer fear God, or has love put the fear out of the house?
+
+John Gill answered that with one distinction. There is a fear that belongs to slaves and devils, the dread of the whip and of hell, and there is "a filial fear, such as that of a son to a father."[^a10-gill-fear] The first kind has torment in it, and that's the kind love casts out. *"For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father"* (Romans 8:15). A son who knows he will never be put out of the house is still careful not to grieve the father who loves him.
+
+And the Lord says *fear not* to His people all through the Bible. He said it to Abram: *"Fear not, Abram: I am thy shield, and thy exceeding great reward"* (Genesis 15:1). He said it to Israel through Isaiah: *"Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine"* (Isaiah 43:1). The angel said it to the shepherds, and Jesus said it to His disciples on the water and to His little flock: *"Fear not, little flock; for it is your Father's good pleasure to give you the kingdom"* (Luke 12:32). In Matthew 10 He says both things in one breath. *"Fear him which is able to destroy both soul and body in hell,"* He tells them, and three verses later, *"Fear ye not therefore, ye are of more value than many sparrows"* (Matthew 10:28, 31). In between He tells them that not one sparrow falls to the ground without their Father (Matthew 10:29). They fear the One who holds every sparrow, and because He is their Father, nothing else in the world is left for them to be afraid of.
+
+The framework shows why the believer's fear can't turn back into terror. Every sin he will ever commit was charged to Christ before the foundation of the world, as I showed in Chapter 15, and there's no wrath left in the house for him to dread. The psalmist even says that the fear comes from the forgiveness: *"But there is forgiveness with thee, that thou mayest be feared"* (Psalm 130:4). And God promised to put the right fear in His people Himself. *"And I will make an everlasting covenant with them, that I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me"* (Jeremiah 32:40). The fear is His gift, and it keeps the son at home.
+
+Christ Himself feared His Father. In the garden He prayed *"with strong crying and tears unto him that was able to save him from death, and was heard in that he feared"* (Hebrews 5:7). He honored His Father and bowed to His will while He asked for the cup to pass, and that's the fear Gill meant. It's the beginning of wisdom because a man who has seen who God is can't help but bow. *"Let us have grace, whereby we may serve God acceptably with reverence and godly fear: For our God is a consuming fire"* (Hebrews 12:28-29). He is still a consuming fire, and Chapter 28 says what that fire is to a man with new firmware. It's the light he was made to live in.
+
+When John saw the risen Christ, he wrote, *"I fell at his feet as dead. And he laid his right hand upon me, saying unto me, Fear not; I am the first and the last"* (Revelation 1:17). John was on the floor, and the Lord reached down and touched him. The whole doctrine is in that verse: the fear that falls down, and the hand that says *fear not*.
+
+**For further study:** Gen. 15:1; Gen. 22:12; Ps. 19:9; Ps. 34:11; Ps. 103:13; Ps. 111:10; Ps. 130:4; Prov. 1:7; Prov. 9:10; Prov. 14:26; Isa. 11:2-3; Isa. 41:10; Isa. 43:1; Jer. 32:40; Mal. 1:6; Matt. 10:28-31; Matt. 14:27; Luke 2:10; Luke 12:4-7; Luke 12:32; Acts 9:31; Rom. 8:15; 2 Cor. 7:1; Heb. 5:7; Heb. 12:28-29; 1 Pet. 1:17; 1 John 4:18; Rev. 1:17-18.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Contentment" section, added in the Second Edition, December 2026 -->
+
+## On Contentment
+
+*This section is new in the upcoming Second Edition.*
+
+*"Not that I speak in respect of want: for I have learned, in whatsoever state I am, therewith to be content"* (Philippians 4:11).
+
+Paul wrote that from a prison. He had been full and he had been hungry, and he says he learned to be content in both. Then he tells us how: *"I can do all things through Christ which strengtheneth me"* (Philippians 4:13). People print that verse on coffee mugs and gym shirts, and Paul was talking about going hungry.
+
+Contentment is where the sentence of this book meets an ordinary Tuesday. If everything that exists is a thought in the mind of God, then my house, my body, my bank account, and the things I don't have are His thoughts too. Nothing in my lot was left to chance, and nothing was handed to me by mistake. Discontent is a quarrel with the Author about the page He is writing me on.
+
+The writer to the Hebrews gives the reason for contentment in one sentence. *"Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee"* (Hebrews 13:5). The reason he gives is a promise. The Lord said He would never leave us, and a man who has Him has the One who wrote everything else he has.
+
+A content man still asks for things. Paul asked Timothy to bring the cloak he had left at Troas (2 Timothy 4:13). A believer can pray for healing, look for better work, and save for a house, and none of that makes him covetous. He just doesn't believe God shorted him. *"But godliness with contentment is great gain. For we brought nothing into this world, and it is certain we can carry nothing out"* (1 Timothy 6:6-7). Job said it after he had lost everything: *"the LORD gave, and the LORD hath taken away; blessed be the name of the LORD"* (Job 1:21). Both hands on the gift were God's.
+
+**For further study:** Ps. 16:5-6; Ps. 23:1; Ps. 37:16; Prov. 15:16; Prov. 30:8-9; Eccl. 5:18-20; Matt. 6:25-34; Luke 3:14; Luke 12:15; Phil. 4:10-13; 1 Tim. 6:6-10; 1 Tim. 6:17; Heb. 13:5-6.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Giving Thanks in Everything" section, added in the Second Edition, December 2026 -->
+
+## On Giving Thanks in Everything
+
+*This section is new in the upcoming Second Edition.*
+
+*"In every thing give thanks: for this is the will of God in Christ Jesus concerning you"* (1 Thessalonians 5:18).
+
+I put that verse at the top of a Thanksgiving note in 2021, and I told people to "always remember that all of the good things we have in this life are by Him." That's true, and it's the easy half. Paul goes further than the good things. *"Giving thanks always for all things unto God and the Father in the name of our Lord Jesus Christ"* (Ephesians 5:20). All things.
+
+A man who believes that God only permits evil can't obey that verse with a straight face, because he would be thanking God for something God didn't do. Only a man who believes that God authored the whole story can thank Him for the whole story. Job asked his wife, *"shall we receive good at the hand of God, and shall we not receive evil?"* (Job 2:10). Joseph told his brothers, *"ye thought evil against me; but God meant it unto good"* (Genesis 50:20). When I thank God for the worst day of my life, I thank Him for what He meant by it, and He has never meant anything but good to His children (Romans 8:28).
+
+This isn't a verse to hand to a man at a graveside. I said earlier in this appendix that the grieving need a body next to theirs before they need a doctrine. It's a verse for the man himself, later, when he can say it to God on his own. And Paul tells us how the thanks gets there. It goes *"in the name of our Lord Jesus Christ,"* the same way the prayers go. The thanks is as clean as the One it goes through.
+
+**For further study:** Ps. 34:1; Ps. 100:4; Ps. 107:1; Ps. 136:1; Dan. 6:10; Luke 17:15-18; Rom. 1:21; Rom. 8:28; 2 Cor. 4:15; 2 Cor. 9:15; Eph. 5:20; Phil. 4:6; Col. 3:15-17; 1 Thess. 5:16-18; 1 Tim. 4:4-5; Heb. 13:15.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Setting Your Affection on Things Above" section, added in the Second Edition, December 2026 -->
+
+## On Setting Your Affection on Things Above
+
+*This section is new in the upcoming Second Edition.*
+
+*"Set your affection on things above, not on things on the earth"* (Colossians 3:2).
+
+A Platonist loves this verse. He reads it as an order to despise the body and the world and the supper table, and to long for some place with no matter in it. Appendix N traces that idea back to Athens. Read the verse before it: *"If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God"* (Colossians 3:1). The things above are where Christ is sitting, and He is sitting there in a body. A man who sets his affection above has set it on a Person.
+
+Paul also tells us what the things on the earth are, three verses later. *"Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry"* (Colossians 3:5). The earthly things are sins. The earth itself is the Author's render, and He called it very good. And the things above are coming down. *"When Christ, who is our life, shall appear, then shall ye also appear with him in glory"* (Colossians 3:4). The new earth is where the affection ends up.
+
+*"For to be carnally minded is death; but to be spiritually minded is life and peace"* (Romans 8:6). To be spiritually minded is to have the mind the Spirit gives, the firmware of Chapter 16. Jesus said, *"For where your treasure is, there will your heart be also"* (Matthew 6:21). A man whose treasure is Christ can enjoy the steak on the grill more than anybody at the table, because he knows who made it and who is coming back for him.
+
+**For further study:** Ps. 73:25-26; Matt. 6:19-21; John 14:2-3; Rom. 8:5-6; 2 Cor. 4:18; 2 Cor. 5:1-8; Phil. 3:20-21; Col. 3:1-5; 1 Tim. 4:4; Heb. 11:13-16; 1 Pet. 1:3-4; Rev. 21:1-3.
+
+<!-- ED2:END -->
+
 ## The Render Walked In
 
 I walked out onto the deck and the trees looked different.
@@ -397,3 +477,5 @@ The Christian inside this framework does not have to wait for heaven to be amaze
 ## A Final Word
 
 The Christian life inside the framework is a walk under the watchful eye of a Father who authored every step. The doubts are authored, the grief, the comfort. The cautions against weaponizing theology are authored too, and they cut the closest, because they cut the writer.
+
+[^a10-gill-fear]: John Gill, *A Body of Practical Divinity*, Book 1, chapter 5, "Of the Fear of God." *New in the upcoming Second Edition.*

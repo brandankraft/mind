@@ -256,6 +256,12 @@ Fuller, Andrew. *The Gospel of Christ Worthy of All Acceptation: or the Obligati
 
 Gill, John. *A Body of Doctrinal Divinity.* London, 1769.
 
+<!-- ED2:START -->
+
+Gill, John. *A Body of Practical Divinity.* London, 1770. His distinction between a slavish fear and "a filial fear, such as that of a son to a father" is quoted in Appendix A10, On the Fear of God. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forensic reading of "made sin" (2 Cor. 5:21) -- Christ "made sin" by imputation, "not really and actually a sinner" -- is cited in Appendix A1.
 
 <!-- ED2:START -->

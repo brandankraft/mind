@@ -761,6 +761,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Filial fear.** John Gill's name for the fear a son has toward his father, the reverence that bows before God and takes care not to grieve Him. He set it against the slavish fear of punishment, which has torment in it and which perfect love casts out (1 John 4:18). The Spirit of adoption takes the one away and gives the other (Romans 8:15). See Adoption and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Filioque.** The Western Church's addition to the Nicene Creed asserting that the Spirit proceeds from the Father AND the Son, rather than from the Father only. The 1054 East-West split turned partly on this question. The framework treats the entire controversy as downstream of the Plotinian template that should not have been imported in the first place. See Appendix A1.
 
 **Filmstrip.** An analogy for the relationship between eternity and time. God is the Filmmaker who sees every frame simultaneously. The characters experience the story one frame at a time. Time is the filmstrip. Eternity is the Director's perspective. See Chapter 2.

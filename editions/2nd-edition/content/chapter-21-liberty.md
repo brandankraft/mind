@@ -278,6 +278,20 @@ Fatalism says "nothing matters, so do nothing." Sovereignty says "everything mat
 
 He did. "Love God and do what you will."[^c21-augustine] And Augustine was right about that one, even if he got other things wrong. The principle is simple: if you truly love God, your will is aligned with His. What you please to do is what He pleases for you to do. Not perfectly, not in this life. But the trajectory is His. The desire is His. The engine that drives the obedience is love, not legislation. And a person driven by love will always outperform a person driven by law, because love doesn't get tired. Law always does.
 
+<!-- ED2:START "deny himself" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Jesus said, 'let him deny himself, and take up his cross.' How does that square with 'do as you please'?"**
+
+I believe that verse, and I've written about it. In 2021 I wrote an article called "All Sheep Have a Home!" I had moved my family hundreds of miles to sit under the gospel, and it had cost us. I asked, "Where in the Scriptures are we told to make sure that our brief lives in this world are to be as comfortable as possible?" I still stand by every word of that.
+
+Read what comes after the command. *"For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it"* (Matthew 16:25). The self a believer denies is the self that wants to save his own life. Under the law a man denies himself to earn something. Under grace he denies himself because he wants Christ more than the thing he is giving up, and that want is the Spirit's work in him. In the same article I said the move had been "nothing but a period of *joy* for us!" The cross was heavy and the man carrying it was glad.
+
+So "do as you please" stands, because the Spirit has changed what pleases him. Paul draws the line in one sentence: *"For, brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another"* (Galatians 5:13). The cross a believer takes up daily is light, because Christ already carried the one that saves.
+
+<!-- ED2:END -->
+
 ## For Further Study
 
 The following passages speak to the themes of this chapter and are commended to the reader for independent study.
