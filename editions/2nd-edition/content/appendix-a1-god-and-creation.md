@@ -633,6 +633,14 @@ And Jesus clarified any remaining confusion: *"My Father worketh hitherto, and I
 
 **The Sabbath obligation today.** If Christ is the end of the law (Chapter 20), the Sabbath ended with the law. The "rest" is now Christ Himself (Hebrews 4:9-10). The Sabbath was a rendering of the rest, the visible pointing to the invisible. Now that the substance has arrived, the shadow is no longer needed. I don't say this to dismiss the Sabbath. It was beautiful. It was God's gift to Israel. But it pointed to something bigger, and that something is here. *"There remaineth therefore a rest to the people of God. For he that is entered into his rest, he also hath ceased from his own works, as God did from his"* (Hebrews 4:9-10). The rest is permanent. Not one day in seven. Every day, in Christ.
 
+<!-- ED2:START "Come unto me" paragraph in "On God's Rest and the Sabbath," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Jesus gave the invitation without the shadow in front of it: *"Come unto me, all ye that labour and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls"* (Matthew 11:28-29). The rest He gives is rest from the work of trying to make ourselves acceptable, and He gives it to the ones who are worn out from trying. That's why no day is required of a believer, as I said in Chapter 21. The man resting in Christ keeps a Sabbath that never ends.
+
+<!-- ED2:END -->
+
 **For further study:** Ex. 20:8-11; Ex. 31:13-17; Deut. 5:12-15; Isa. 58:13-14; Mark 2:27-28; Rom. 14:5-6; Col. 2:16-17; Heb. 3:11-19; Heb. 4:1-11; Rev. 14:13.
 
 ## On Many Thoughts and One Thought

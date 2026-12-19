@@ -116,6 +116,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 20:4-5 - App. N (Ed. 2)
 - Exodus 20:13 - App. A8 (Ed. 2)
 - Exodus 20:16 - App. A8 (Ed. 2)
+- Exodus 21:2 - Ch. 9 (Ed. 2)
+- Exodus 21:5-6 - Ch. 9 (Ed. 2)
 - Exodus 21:10 - App. A7 (Ed. 2)
 - Exodus 21:16 - App. A8 (Ed. 2)
 - Exodus 22:2-3 - App. A8
@@ -352,6 +354,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 36:9 - Ch. 6 (Ed. 2)
 - Psalm 38:4 - App. A1
 - Psalm 40:5 - Ch. 6 (Ed. 2)
+- Psalm 40:6 - Ch. 9 (Ed. 2)
 - Psalm 40:12 - App. A1
 - Psalm 42:2 - App. E
 - Psalm 42:5 - Ch. 17 (Ed. 2)
@@ -374,7 +377,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 104:24 - App. A1 (Ed. 2)
 - Psalm 104:26 - App. A1 (Ed. 2)
 - Psalm 106:15 - App. A9 (Ed. 2)
-- Psalm 110:3 - Ch. 25
+- Psalm 110:3 - Ch. 16 (Ed. 2), Ch. 25
 - Psalm 110:4 - App. A9 (Ed. 2)
 - Psalm 111:9 - App. A5
 - Psalm 115:3 - Ch. 6 (Ed. 2), App. A3
@@ -385,6 +388,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 119:160 - App. A12
 - Psalm 121:4 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Psalm 127:3 - App. A7
+- Psalm 130:3-4 - Ch. 15 (Ed. 2)
 - Psalm 139:7 - App. J (Ed. 2)
 - Psalm 139:7-8 - Ch. 28
 - Psalm 139:13-16 - App. A12
@@ -468,6 +472,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 41:23 - App. A9 (Ed. 2)
 - Isaiah 43:1 - Ch. 6 (Ed. 2), App. J (Ed. 2)
 - Isaiah 43:10 - Ch. 6 (Ed. 2)
+- Isaiah 43:25 - Ch. 15 (Ed. 2)
 - Isaiah 44:6 - Ch. 6 (Ed. 2)
 - Isaiah 45:7 - Ch. 1, Ch. 5, Ch. 7, Ch. 11, Ch. 12, Ch. 13, App. A3, App. A9, App. D, App. I, App. J, App. M, App. N, App. O
 - Isaiah 45:9 - App. A7 (Ed. 2)
@@ -480,6 +485,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 47:3 - App. A6
 - Isaiah 49:15 - Ch. 17 (Ed. 2)
 - Isaiah 49:15-16 - Ch. 6 (Ed. 2), App. A9
+- Isaiah 50:5-6 - Ch. 9 (Ed. 2)
 - Isaiah 53:5 - App. A11, App. A3 (Ed. 2), App. A9
 - Isaiah 53:5-6 - App. N (Ed. 2)
 - Isaiah 53:6 - App. A1, App. A3 (Ed. 2)
@@ -507,6 +513,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Jeremiah 23:6 - Ch. 15, App. A1
 - Jeremiah 29:11 - Ch. 6 (Ed. 2)
 - Jeremiah 31:3 - App. A7
+- Jeremiah 31:18 - Ch. 16 (Ed. 2)
+- Jeremiah 31:19 - Ch. 16 (Ed. 2)
 - Jeremiah 31:29-30 - Ch. 11
 - Jeremiah 31:33 - Ch. 1, Ch. 6 (Ed. 2), Ch. 7, Ch. 21, Ch. 25, Ch. 28, App. E
 - Jeremiah 32:40 - Ch. 25, App. A3 (Ed. 2)
@@ -644,6 +652,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 11:24 - Ch. 14
 - Matthew 11:25 - Ch. 6 (Ed. 2)
 - Matthew 11:27 - Ch. 6 (Ed. 2)
+- Matthew 11:28-29 - App. A1 (Ed. 2)
 - Matthew 11:29 - App. A7 (Ed. 2)
 - Matthew 12:8 - App. A1
 - Matthew 12:31 - App. A3
@@ -884,6 +893,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 10:14-15 - Ch. 25
 - John 10:15 - Ch. 6 (Ed. 2), Ch. 15, Ch. 19, App. A1
 - John 10:16 - App. A10, App. A6 (Ed. 2), App. A7 (Ed. 2)
+- John 10:18 - Ch. 9 (Ed. 2)
 - John 10:22-23 - App. A3 (Ed. 2)
 - John 10:26-28 - Ch. 25
 - John 10:26-29 - Ch. 25
@@ -1587,6 +1597,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 9:27 - App. A9 (Ed. 2), App. J (Ed. 2)
 - Hebrews 9:28 - Ch. 25, Ch. 27
 - Hebrews 10:1 - Ch. 9
+- Hebrews 10:5 - Ch. 9 (Ed. 2)
 - Hebrews 10:5-10 - App. N (Ed. 2)
 - Hebrews 10:11-12 - Ch. 10 (Ed. 2)
 - Hebrews 10:12 - App. A3 (Ed. 2)

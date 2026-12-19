@@ -68,6 +68,22 @@ And if it is finished, then nothing remains. No additional work. No human contri
 
 The already/not-yet distinction that theologians love to make is real, but it's *experiential*, not actual. From God's perspective, everything about salvation has already occurred. Justification: done from eternity. Regeneration: decreed from eternity, rendered in time. Faith: a gift given at the appointed moment, but decreed from eternity. Glorification: as certain as justification, because it comes from the same decree. The "not yet" is in our experience. The "already" is in God's mind. And God's mind is the one that matters.
 
+<!-- ED2:START "He Will Not Remember" section, added in the Second Edition, December 2026 -->
+
+## He Will Not Remember
+
+*This section is new in the upcoming Second Edition.*
+
+*"I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins"* (Isaiah 43:25).
+
+God knows everything. Every sin I've ever committed was a thought in His mind before I committed it, and He doesn't lose a thought. So what does it mean that He *"will not remember"*? It means that He won't bring it up. He won't hold it against me, raise it at the judgment, or treat me as the man who did it. He says *will not*, and that's a promise about what He'll do with what He knows.
+
+He tells us why, too: *"for mine own sake."* The reason is in Him, and He doesn't change. That's why the forgiveness still holds on the day after I sin again.
+
+The psalmist adds something you might not expect. *"If thou, LORD, shouldest mark iniquities, O Lord, who shall stand? But there is forgiveness with thee, that thou mayest be feared"* (Psalm 130:3-4). You'd think that forgiveness would make a man careless. The psalmist says that it makes him fear God. A man who knows how much he has been forgiven stands in awe of the One who did it.
+
+<!-- ED2:END -->
+
 ## The MCT Ordo Salutis
 
 Every theological system has an order of salvation. The order matters because it reveals what you think the *cause* of salvation is. If you put faith before regeneration, you've made the human response the cause. If you put justification after faith, you've made justification contingent on a human act. The order reveals the theology, even when the theologian doesn't realize it.

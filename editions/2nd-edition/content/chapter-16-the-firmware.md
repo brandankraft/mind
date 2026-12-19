@@ -114,6 +114,20 @@ The gift of God. Not your contribution. Not your side of the bargain. The *gift*
 
 And the regenerate individual doesn't just receive intellectual assent to historical facts. "Jesus died and rose again"; even the devils believe that (James 2:19). Saving faith is something else entirely. The Spirit testifies to the conscience that the Gospel promises are *for you*, that Christ's blood covers *your* sin, that the righteousness is imputed to *you*, that you are a child of God, not in the abstract, but personally, specifically, inescapably. And that personal assurance, that "Abba, Father" moment, is what separates saving faith from mere intellectual agreement. The regenerate person doesn't just believe the gospel is true. They jump for joy because the gospel is true *for them*.
 
+<!-- ED2:START "Turn Thou Me" section, added in the Second Edition, December 2026 -->
+
+## Turn Thou Me
+
+*This section is new in the upcoming Second Edition.*
+
+Regeneration happens beneath awareness. Conversion is what it looks like when it comes up to the surface: a man turning around. Scripture tells us plainly who does the turning. Ephraim prayed, *"turn thou me, and I shall be turned; for thou art the LORD my God"* (Jeremiah 31:18). Then he told what happened after: *"Surely after that I was turned, I repented; and after that I was instructed, I smote upon my thigh: I was ashamed, yea, even confounded, because I did bear the reproach of my youth"* (Jeremiah 31:19). He was turned, and then he repented.
+
+David said the same thing about the King's people: *"Thy people shall be willing in the day of thy power"* (Psalm 110:3). They're willing, really willing, and they're willing in the day of His power. That's what the firmware flash feels like from the application layer. A man who wanted nothing to do with Christ wakes up wanting Him, and he can't point to the moment that he decided to.
+
+In Chapter 2 I called conversion the frame where the eternal thought arrives in a man's own experience. Jeremiah shows us that frame from the inside. A man is turned, and he repents, and he's ashamed of what he was, and he knows who turned him. When a sinner turns to Christ, he really turns. He finds out afterward who turned him.
+
+<!-- ED2:END -->
+
 ## The Trivium: Education as Rendering
 
 There's a connection here that I didn't see until my son Cole was deep into his classical education, and then later into his philosophy degree at Marshall. But the link held and would not let go.
