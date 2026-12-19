@@ -198,6 +198,18 @@ The Bible proves itself. Not to everyone, because the firmware determines what t
 
 The entrance of His words. Not the council's declaration. Not the institution's stamp. The *words themselves*. They give light. They give understanding. They authenticate themselves by doing what only God's Word can do, changing the person who reads them from the inside out.
 
+<!-- ED2:START "The Canon Is Closed" section, added in the Second Edition, December 2026 -->
+
+## The Canon Is Closed
+
+*This section is new in the upcoming Second Edition.*
+
+In Appendix A4 I said that the canon is closed. *"God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets, Hath in these last days spoken unto us by his Son"* (Hebrews 1:1-2). The prophets spoke in pieces, and the Son is the last Word. Jude calls it *"the faith which was once delivered unto the saints"* (Jude 1:3). *Once.* It was handed over, and nothing needs to be added to it. And the last book of the Bible closes with a warning: *"If any man shall add unto these things, God shall add unto him the plagues that are written in this book"* (Revelation 22:18).
+
+That doesn't mean the Spirit stopped working. He still gives gifts as He pleases, and He still opens the eyes of His people to see what's already written. What He doesn't do is write a sixty-seventh book. So when a man says that God gave him a new word, Isaiah tells us what to do with it: *"To the law and to the testimony: if they speak not according to this word, it is because there is no light in them"* (Isaiah 8:20). If his word agrees with the Bible, we already had it. If it doesn't agree, we don't want it.
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"Without the church councils, we wouldn't have the Bible."**

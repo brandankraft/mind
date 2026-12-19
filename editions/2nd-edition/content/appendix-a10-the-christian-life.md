@@ -348,6 +348,24 @@ Paul also tells us who teaches a man to live this way. *"For the grace of God th
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Fasting" section, added in the Second Edition, December 2026 -->
+
+## On Fasting
+
+*This section is new in the upcoming Second Edition.*
+
+Jesus said, *"Moreover when ye fast,"* and He didn't say *if* (Matthew 6:16). He took it for granted that His people would do it. When John's disciples asked why His disciples didn't fast, He said that nobody mourns at a wedding: *"but the days will come, when the bridegroom shall be taken from them, and then shall they fast"* (Matthew 9:15). We live in those days.
+
+He also told us how. *"But thou, when thou fastest, anoint thine head, and wash thy face; That thou appear not unto men to fast, but unto thy Father which is in secret"* (Matthew 6:17-18). The hypocrites fasted to be seen, and Jesus said that being seen was all the reward they would get. A fast is between a man and his Father.
+
+The church at Antioch fasted while they sought the Lord, and then they sent Barnabas and Saul out with prayer and fasting (Acts 13:2-3). When Paul and Barnabas ordained elders, they *"had prayed with fasting"* (Acts 14:23). Nobody in the New Testament fasts to change God's mind, and nobody earns anything by it. It's a way of setting the body's wants aside for a while so that a man can give himself to the Lord. Paul warned against the kind of *"neglecting of the body"* that only looks holy (Colossians 2:23), and Scripture never sets a day or a number. As I said in Chapter 21, it's a matter of liberty.
+
+God also told Israel what kind of fast He wants most. *"Is not this the fast that I have chosen? to loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke? Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house?"* (Isaiah 58:6-7). A man who skips a meal and still won't feed his neighbor has missed the point of the meal he skipped.
+
+**For further study:** 2 Sam. 12:16-23; Ezra 8:21-23; Neh. 1:4; Esther 4:16; Ps. 35:13; Isa. 58:1-12; Joel 2:12-13; Jonah 3:5-10; Matt. 4:1-2; Matt. 6:16-18; Matt. 9:14-15; Luke 2:37; Luke 18:12; Acts 13:2-3; Acts 14:23; Col. 2:20-23.
+
+<!-- ED2:END -->
+
 ## The Render Walked In
 
 I walked out onto the deck and the trees looked different.

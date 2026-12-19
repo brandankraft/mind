@@ -149,6 +149,26 @@ And I am writing it because the flock has a Shepherd who never once stopped doin
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Deacons" section, added in the Second Edition, December 2026 -->
+
+## On Deacons
+
+*This section is new in the upcoming Second Edition.*
+
+The word *deacon* is the Greek word for a servant. The first ones in Acts were chosen because widows were going hungry. The apostles told the church, *"It is not reason that we should leave the word of God, and serve tables. Wherefore, brethren, look ye out among you seven men of honest report, full of the Holy Ghost and wisdom, whom we may appoint over this business"* (Acts 6:2-3). The whole church chose them, the same way I said a church should make its decisions earlier in this appendix.
+
+So a deacon is a servant the church appoints to take care of its practical needs, so that the people who teach can keep teaching. In 2003 I wrote that to ordain "simply means to appoint," and that a local church can appoint people "to serve as pastors and deacons." I still believe that. Paul gives the qualifications in 1 Timothy 3. Deacons must be *"grave, not doubletongued, not given to much wine, not greedy of filthy lucre; Holding the mystery of the faith in a pure conscience. And let these also first be proved"* (1 Timothy 3:8-10). It's a list about character, the same as the elders' list.
+
+Nobody in Acts treated the job as a step toward something higher. Two of the seven, Stephen and Philip, turned out to be the boldest preachers in the next three chapters (Acts 6:8; Acts 8:5). Serving tables didn't keep them from it.
+
+Women served as deacons too. Paul called Phebe *"a servant of the church which is at Cenchrea"* (Romans 16:1), and the word is *diakonos*, the same word he uses for the deacons. In the middle of the deacons' qualifications he writes, *"Even so must their wives be grave, not slanderers, sober, faithful in all things"* (1 Timothy 3:11). The Greek has no word for *their*. It says *the women*, and I believe that Paul meant the women who serve as deacons. Not long after the last apostle died, a Roman governor named Pliny wrote to the emperor that he had questioned two Christian slave women "who were called deaconesses."[^a5-pliny] A deacon serves. Serving gives nobody authority over the church, so it doesn't cross the line I drew in Chapter 24.
+
+The title doesn't matter much. The Lord who *"came not to be ministered unto, but to minister"* (Mark 10:45) set the pattern for all of it.
+
+**For further study:** Acts 6:1-7; Acts 8:4-8; Rom. 12:6-8; Rom. 16:1-2; Phil. 1:1; 1 Tim. 3:8-13; 1 Pet. 4:10-11.
+
+<!-- ED2:END -->
+
 ## On Clerical Titles
 
 *"Holy and reverend is his name"* (Psalm 111:9).
@@ -584,3 +604,5 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-gill-feet]: John Gill, *An Exposition of the New Testament*, on John, chapter 13, verse 14. *New in the upcoming Second Edition.*
 
 [^a5-wcf-worship]: Westminster Confession of Faith (1646), chapter XXI, section 1, https://www.ccel.org/ccel/anonymous/westminster3.i.xxiii.html. *New in the upcoming Second Edition.*
+
+[^a5-pliny]: Pliny the Younger, *Letters* 10.96, to the Emperor Trajan, about A.D. 112. The Latin is *ministrae*, the feminine of the word for servants. *New in the upcoming Second Edition.*

@@ -319,6 +319,8 @@ Is it wrong to pray to Jesus? No. Stephen did it while he was dying: *"Lord Jesu
 
 I can't find a prayer in Scripture addressed to the Spirit. He is God, so I won't call it sin. But what Scripture shows Him doing is praying in us, *"with groanings which cannot be uttered"* (Romans 8:26).
 
+Jesus also told us to pray in His name. *"Whatsoever ye shall ask the Father in my name, he will give it you"* (John 16:23). To ask in His name is to come as one of His, on His merit, asking for what He wants, and John tells us what that means for the answer: *"if we ask any thing according to his will, he heareth us"* (1 John 5:14). The Father hears because the Son is the one asking.
+
 Nobody's prayer ever got lost because he addressed it to the wrong Person. There is one Mind, and He heard it before you said it.
 
 **For further study:** Isa. 65:24; Matt. 6:6-9; John 14:13-14; John 16:23-24; Acts 4:24-30; Acts 7:59-60; Rom. 8:15; Rom. 8:26-27; Rom. 8:34; 1 Cor. 1:2; 2 Cor. 12:8-9; Eph. 2:18; Eph. 3:14; Eph. 6:18; Heb. 4:14-16; Jude 20; Rev. 22:20.

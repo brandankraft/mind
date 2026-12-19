@@ -652,6 +652,12 @@ Plato. *Symposium,* *Phaedo,* *Phaedrus,* and *Timaeus.* Translated by Benjamin 
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+Pliny the Younger. *Letters,* Book 10, letter 96, to the Emperor Trajan. About A.D. 112. Mentions two Christian slave women "who were called deaconesses" (*ministrae*). Quoted in Appendix A5, On Deacons. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Pope Paul VI. *Humanae Vitae* (On the Regulation of Birth). Encyclical. Vatican City, 1968. Rome's prohibition of all artificial contraception, quoted and answered in Appendix A8.
 
 *Protoevangelium of James* (the Infancy Gospel of James). Apocryphal infancy gospel, circa AD 150-180. The proximate source of the perpetual-virginity-of-Mary tradition, discussed in the Foreword and Appendix A3.

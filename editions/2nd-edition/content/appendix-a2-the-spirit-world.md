@@ -185,6 +185,24 @@ Dreams today are not new revelation. The canon is closed (Chapter 26). But the O
 
 **For further study:** Gen. 20:3; Gen. 28:12; Gen. 31:24; Num. 12:6; 1 Kings 3:5; Job 33:14-16; Dan. 4:5; Dan. 7:1; Joel 2:28; Matt. 2:12-13; Matt. 2:22; Acts 2:17; Acts 16:9.
 
+<!-- ED2:START "On Lying Wonders" section, added in the Second Edition, December 2026 -->
+
+## On Lying Wonders
+
+*This section is new in the upcoming Second Edition.*
+
+A miracle doesn't prove that a man is from God. When Aaron threw down his rod before Pharaoh and it became a serpent, *"the magicians of Egypt, they also did in like manner with their enchantments"* (Exodus 7:11). Their rods became serpents too. The difference showed up afterward: *"Aaron's rod swallowed up their rods"* (Exodus 7:12).
+
+God told Israel what to do when a false prophet's sign comes true. *"If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder, And the sign or the wonder come to pass, whereof he spake unto thee, saying, Let us go after other gods, which thou hast not known, and let us serve them; Thou shalt not hearken unto the words of that prophet, or that dreamer of dreams: for the LORD your God proveth you"* (Deuteronomy 13:1-3). The sign really happened. God let it happen, and He tells us why: He was proving His people. The test of the prophet was where he was leading them.
+
+Jesus warned that it would happen again: *"there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect"* (Matthew 24:24). *If it were possible.* It isn't. Paul says that the man of sin comes *"with all power and signs and lying wonders,"* and then he says who sends the deception that goes with them: *"for this cause God shall send them strong delusion, that they should believe a lie"* (2 Thessalonians 2:9, 11). I said in Chapter 5 that God sent the lying spirit to Ahab's prophets. He authors the counterfeit sign too, and He has His reasons.
+
+So don't follow a man because something happened when he prayed. Ask what he's preaching. Paul said that if an angel from heaven preached another gospel, *"let him be accursed"* (Galatians 1:8). An angel can't get past that test, and neither can a miracle.
+
+**For further study:** Ex. 7:8-13; Ex. 8:7; Ex. 8:18-19; Deut. 13:1-5; Deut. 18:20-22; 1 Kings 22:19-23; Isa. 8:19-20; Matt. 7:21-23; Matt. 24:23-27; 2 Cor. 11:13-15; Gal. 1:8-9; 2 Thess. 2:7-12; 1 John 4:1-3; Rev. 13:11-14; Rev. 16:13-14; Rev. 19:20.
+
+<!-- ED2:END -->
+
 ## A Final Word
 
 The spirit world is authored the same way the physical world is authored. Angels are thoughts. Demons are thoughts with a purpose. Dreams are the operating system running without application-layer supervision. None of this is mystical. All of it is inside the sentence.

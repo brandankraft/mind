@@ -229,6 +229,18 @@ Look at the first psalm I quoted in this chapter. *"Blessed is the man unto whom
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Why does Christ intercede?" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"If the elect were justified from eternity, why does Christ still intercede for them?"**
+
+He does, and Scripture says so twice. *"He is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them"* (Hebrews 7:25). *"Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh intercession for us"* (Romans 8:34). Paul puts the intercession in the same breath as *"Who is he that condemneth?"* It answers the accuser, and the verdict stands.
+
+The intercession is how the eternal verdict reaches every hour of a believer's life. Jesus told Peter, *"I have prayed for thee, that thy faith fail not"* (Luke 22:32), and Peter's faith didn't fail, even on the worst night of his life. When I sin, *"we have an advocate with the Father, Jesus Christ the righteous"* (1 John 2:1). He pleads His own righteousness, and His Father never once turns Him down. In Chapter 2 I said that God renders His eternal thought in time. The cross rendered it once. The intercession renders it every day until I'm home.
+
+<!-- ED2:END -->
+
 <!-- ED2:START Four objections from the 2004-2006 justification debate, added in the Second Edition, December 2026 -->
 
 *The next four objections are new in the upcoming Second Edition.*
