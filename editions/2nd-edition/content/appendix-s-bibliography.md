@@ -230,6 +230,20 @@ Clark, Gordon H. *What Presbyterians Believe.* Philadelphia: Presbyterian and Re
 
 Clark, Gordon H. *Faith and Saving Faith* and *The Johannine Logos.* Excerpts printed in *The Trinity Review*, January-February 2004. https://www.trinityfoundation.org/PDF/The%20Trinity%20Review%20Review%20206%20What%20Is%20Saving%20Faith%20Clark.pdf. Quoted in Appendix I, in the Chapter 30 chart. *New in the upcoming Second Edition.*
 
+Clark, Gordon H. "Dispensationalism." *The Trinity Review* 11, March/April 1980. https://www.trinityfoundation.org/PDF/The%20Trinity%20Review%200011a%20Dispensationalism.pdf. On the one covenant of grace from Adam on, and on Sinai; quoted in Appendix I, in the Covenants chart. *New in the upcoming Second Edition.*
+
+Clark, Gordon H. *The Atonement.* Hobbs, NM: The Trinity Foundation, 1987; 2nd ed., 1996. On the covenant of redemption and the one continuing covenant of grace; quoted in Appendix I, in the Covenants chart, as Douglas Douma quotes it. *New in the upcoming Second Edition.*
+
+Clark, Gordon H. *The Biblical Doctrine of Man.* Jefferson, MD: The Trinity Foundation, 1984. Page 62, "There was a covenant of works," is quoted in Appendix I, in the Covenants chart, as a reader's review on Goodreads quotes it (July 17, 2024). *New in the upcoming Second Edition.*
+
+Clark, Gordon H. *First John: A Commentary.* Jefferson, MD: The Trinity Foundation, 1980. Page 54, on the grounds of assurance, is quoted in Appendix I, in the Salvation Applied chart, as Shawn C. Lazar quotes it. *New in the upcoming Second Edition.*
+
+Clark, Gordon H. "Regeneration." Lecture at Sangre de Cristo Seminary, July 1983. Transcript at https://gordonhclark.com/wp-content/uploads/2015/10/AudioTranscript24.Regeneration.pdf. Quoted in Appendix I, in the Salvation Applied chart. *New in the upcoming Second Edition.*
+
+Clark, Gordon H. Review of *What about Speaking in Tongues?* by Anthony A. Hoekema. *The Gordon Review,* Winter 1967. https://gordonhclark.com/review-of-what-about-speaking-in-tongues/. Quoted in Appendix I, in The Spirit's Gifts chart. *New in the upcoming Second Edition.*
+
+Clark, Gordon H. "The Christian and the Law." 1957. In *Essays on Ethics and Politics.* Jefferson, MD: The Trinity Foundation, 1992. Page 20, "we do not need additional revelations," is quoted in Appendix I, in The Spirit's Gifts chart, as Douglas Douma quotes it. *New in the upcoming Second Edition.*
+
 Crampton, W. Gary. "Does the Bible Contain Paradox?" *The Trinity Review* 76, November/December 1990. https://www.trinityfoundation.org/journal.php?id=76. Argues with Clark that Scripture contains no real paradox, and quotes Van Til and Clark on the question. The source of the Van Til and Clark quotations in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -238,7 +252,11 @@ Douma, Douglas. *The Presbyterian Philosopher: The Authorized Biography of Gordo
 
 <!-- ED2:START -->
 
-Douma, Douglas. "Gordon Clark and the Salvation of Arminians." douglasdouma.com, October 3, 2016. https://www.douglasdouma.com/2016/10/03/gordon-clark-and-the-salvation-of-arminians/. The source of Clark's 1948 letter and of Hoeksema's 1919 position, quoted in Appendix I, in the Chapter 30 chart. *New in the upcoming Second Edition.*
+Douma, Douglas. "Gordon Clark and the Salvation of Arminians." douglasdouma.com, October 3, 2016. https://www.douglasdouma.com/2016/10/03/gordon-clark-and-the-salvation-of-arminians/. The source of Clark's 1948 letter and of Hoeksema's 1919 position, quoted in Appendix I, in the Chapter 30 chart, and of Clark's view of elect infants, in the Salvation Applied chart. *New in the upcoming Second Edition.*
+
+Douma, Douglas. "Scripturalism and the Cessation of Continued Revelation." douglasdouma.wordpress.com, May 3, 2017. https://douglasdouma.wordpress.com/2017/05/03/scripturalism-and-the-cessation-of-continued-revelation/. The source of Clark's "we do not need additional revelations," quoted in Appendix I, in The Spirit's Gifts chart. *New in the upcoming Second Edition.*
+
+Douma, Douglas. "GHC Review 42: The Atonement." douglasdouma.com, March 12, 2019. https://www.douglasdouma.com/2019/03/12/ghc-review-42-the-atonement/. The source of Clark's words on the covenant of redemption and the one covenant of grace, quoted in Appendix I, in the Covenants chart. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -262,7 +280,15 @@ Fortner, Don. *The Church of God.* Grace Baptist Church of Danville. On 2 John 9
 
 Fortner, Don. *Discovering Christ in John.* Grace Baptist Church of Danville. "Salvation is not what you know, but Who you know" is quoted in Appendix I, in the Chapter 30 chart. *New in the upcoming Second Edition.*
 
-Fortner, Don. *Discovering Christ in Mark.* Grace Baptist Church of Danville. Page 386, where Fortner quotes Henry Mahan, is cited in Chapter 30. *New in the upcoming Second Edition.*
+Fortner, Don. *Discovering Christ in Mark.* Grace Baptist Church of Danville. Page 386, where Fortner quotes Henry Mahan, is cited in Chapter 30. "God no longer speaks by dreams, and visions" is quoted in Appendix I, in The Spirit's Gifts chart. *New in the upcoming Second Edition.*
+
+Fortner, Don. *Discovering Christ in Acts.* Grace Baptist Church of Danville. On the gift of tongues as a language that had not been learned; quoted in Appendix I, in The Spirit's Gifts chart. *New in the upcoming Second Edition.*
+
+Fortner, Don. *Discovering Christ in Hebrews.* Grace Baptist Church of Danville. "There is a difference between faith and assurance" is quoted in Appendix I, in the Salvation Applied chart. *New in the upcoming Second Edition.*
+
+Fortner, Don. *Discovering Christ in Luke.* Grace Baptist Church of Danville. On all who die in infancy; quoted in Appendix I, in the Salvation Applied chart. *New in the upcoming Second Edition.*
+
+Fortner, Don. *Grace for Today.* Grace Baptist Church of Danville. The reading for January 26, that the miraculous apostolic gifts ceased with the apostolic age, is quoted in Appendix I, in The Spirit's Gifts chart. *New in the upcoming Second Edition.*
 
 Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the seven visions of Revelation as each covering the whole gospel age, from the first coming of Christ to the second. Quoted in Chapter 21, On Tattoos, on the name in the foreheads of God's servants, and in Chapter 28 on the fire of 2 Peter 3:10. *New in the upcoming Second Edition.*
 
@@ -322,6 +348,12 @@ Hoeksema, Herman. *Reformed Dogmatics.* Grand Rapids: Reformed Free Publishing A
 
 Hoeksema, Herman. *The Clark-Van Til Controversy.* Editorials from *The Standard Bearer.* Reprinted in *The Trinity Review,* November/December 2005. https://www.trinityfoundation.org/journal.php?id=220. Quotes the 1944 Complaint against Gordon Clark at length. The source of the Complaint's wording in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
 
+Hoeksema, Herman. *Believers and Their Seed: Children in the Covenant.* 1927. Reprinted in *The Standard Bearer,* 1970-71. https://sb.rfpa.org/believers-and-their-seed-chapter-xi-cont/. Chapter 11, on covenant children who die in infancy, is quoted in Appendix I, in the Salvation Applied chart. *New in the upcoming Second Edition.*
+
+Hoeksema, Herman. "The Righteousness of God Manifested." *The Standard Bearer* 14, May 15, 1938. https://sb.rfpa.org/the-righteousness-of-god-manifested/. On the law given at Sinai through Moses, the mediator of the old covenant; quoted in Appendix I, in the Covenants chart. *New in the upcoming Second Edition.*
+
+Hoeksema, Herman. *The Triple Knowledge: An Exposition of the Heidelberg Catechism.* Serialized in *The Standard Bearer,* 1943-1956. Lord's Days 7, 12, 20, 25 and 50, on faith and assurance, the prophetic office of believers, the gifts of the early church, regeneration, and healing, are quoted in Appendix I, in the Salvation Applied and Spirit's Gifts charts. *New in the upcoming Second Edition.*
+
 Irenaeus of Lyons. *Against Heresies.* Circa 180. Translated by Alexander Roberts and William Rambaut. https://www.newadvent.org/fathers/0103303.htm. Book III, chapter 3, where he answers the secret teaching of the heretics with the lists of bishops. Quoted in Appendix A5, On Apostolic Succession. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -331,6 +363,12 @@ Isaac of Nineveh (Isaac the Syrian). *The Ascetical Homilies.* Seventh century. 
 Kalomiros, Alexandre. "The River of Fire." 1980. The popular modern statement of the Eastern "river of fire" view of hell; engaged in Chapter 28.
 
 Kuyper, Abraham. *Common Grace (De gemeene gratie).* 3 vols. Amsterdam, 1902-05. The seminal Reformed articulation of common grace -- a non-saving favor God shows all men in providence and the restraint of sin -- which the framework denies in Chapter 19.
+
+<!-- ED2:START -->
+
+Lazar, Shawn C. "Gordon H. Clark and Assurance." *Journal of the Grace Evangelical Society* 29, no. 57 (2016). https://faithalone.org/journal-articles/gordon-h-clark-and-assurance/. The source of Clark's words on assurance from *What Do Presbyterians Believe?* and *First John,* quoted in Appendix I, in the Salvation Applied chart. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Luther, Martin. *The Bondage of the Will.* 1525.
 
@@ -354,6 +392,8 @@ Poythress, Vern S. *In the Beginning Was the Word: Language -- A God-Centered Ap
 
 <!-- ED2:START -->
 
+*Present Truth* Magazine. "The Order of Justification and Regeneration." Volume 27, article 3. https://www.presenttruthmag.com/archive/XXVII/27-3.htm. Reprints Gordon Clark's 1973 statement that regeneration comes before faith, with the editors' reply; the reply is quoted in Appendix I, in the Salvation Applied chart. *New in the upcoming Second Edition.*
+
 Reymond, Robert L. *A New Systematic Theology of the Christian Faith.* 2nd ed., revised and updated. Nashville: Thomas Nelson, 1998. A Reformed systematic theology the author worked through for the Second Edition. Quoted in several chapters and appendices, among them Chapter 28 on the renewal of the creation. *New in the upcoming Second Edition.*
 
 Rufinus of Aquileia. *Commentary on the Apostles' Creed.* Circa 400. https://www.newadvent.org/fathers/2711.htm. Section 18 says that the descent into hell was not in the creed of Rome or the creeds of the East. Cited in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
@@ -369,6 +409,8 @@ Spurgeon, Charles H. "Public Meeting of Our London Baptist Brethren." April 2, 1
 Spurgeon, Charles H. "The Warrant of Faith." September 20, 1863. *Metropolitan Tabernacle Pulpit,* no. 531. https://www.spurgeongems.org/sermon/chs531.pdf. Makes the command of God the sinner's warrant to believe. Quoted in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
 
 Spurgeon, Charles H. *The Down Grade Controversy.* AGES Digital Library, 1998. https://www.spurgeongems.org/CHS_DowngradeControversy.pdf. Collects his *Sword and the Trowel* articles of 1887-1891, his letters, and Susannah Spurgeon's account from his *Autobiography.* Quoted in Chapter 30, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
+
+Stewart, Angus. "The Covenant with Adam -- A Brief Historical Analysis." *The Standard Bearer* 81, no. 2, October 15, 2004. https://sb.rfpa.org/the-covenant-with-adam-a-brief-historical-analysis/. The source of Hoeksema's words on Adam's covenant relation to God, from *Reformed Dogmatics,* page 222, quoted in Appendix I, in the Covenants chart. *New in the upcoming Second Edition.*
 
 Synod of Jerusalem (1672). *The Acts and Decrees of the Synod of Jerusalem.* Translated by J. N. W. B. Robertson, 1899; adapted by Dennis Bratcher. https://www.crivoice.org/creeddositheus.html. Decrees 15 and 17, on the change of the bread and the unbloody sacrifice, are quoted in Chapter 10, The Mass and the Divine Liturgy. *New in the upcoming Second Edition.*
 

@@ -307,6 +307,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Ceremony.** The visible, temporal expression of an invisible, eternal reality. The wedding is the ceremony of the marriage. The cross is the ceremony of justification. Water baptism is the ceremony of Spirit baptism. The substance always precedes the ceremony. See Chapter 10.
 
+<!-- ED2:START -->
+
+**Cessationism.** The teaching that the miraculous gifts of the apostolic church ended with the apostles or with the completion of the canon. Tongues, healing and prophecy as new revelation are the gifts usually named. Gill, Berkhof, Hoeksema, Reymond and Fortner held it. Its opposite is continuationism, the teaching that every gift continues today, and Wayne Grudem holds that every gift continues except the office of apostle. The framework holds neither in its strict form. The gifts continue, and the apostolic signs have done their work now that the canon is complete. See Charismata, Appendix A4, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Chalcedon, Council of.** The fourth ecumenical council, held in 451, which produced the Chalcedonian Definition affirming Christ as one Person in two natures, divine and human, *"without confusion, without change, without division, without separation."* The diophysite touchstone of orthodoxy for mainstream Western and Byzantine Christianity ever since. The framework honors the Definition on its own terms as a faithful articulation of the distinction at the operational level, while releasing the borrowed Greek vocabulary that produced the rupture with the Oriental Orthodox. See Appendix A1.
 
 **Chalcedonian Definition.** The Christological statement issued at the Council of Chalcedon in 451: two natures, divine and human, united in one Person without confusion, change, division, or separation. Each nature retains its properties. See Chalcedon (Council of) and Appendix A1.
@@ -428,6 +434,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Cosmology.** The doctrine of the created order and its origin. The framework reads creation as the Author rendering the first frame of the filmstrip: the Big Bang as a rendering event, not an autonomous origin, and the fine-tuning of the constants as the fingerprint of authorship rather than the luck of a multiverse. See Big Bang, Anthropic principle, Multiverse, Rendering, and Chapter 4 and Appendices A1 and A12.
 
 **Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues thirty-one costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
+
+<!-- ED2:START -->
+
+**Counsel of peace.** Herman Hoeksema's name for what most Reformed theologians call the covenant of redemption. He defined it as the eternal decree of God to reveal His own triune covenant life in a covenant with His people, and he would not call the covenant a pact. For Hoeksema the covenant is a living relation of friendship between God and those He has chosen in Christ. The framework agrees that a covenant is personal and never a contract. See Covenant of redemption, Covenant, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Covenant.** In the framework, a personal promise of love, not a legal contract. A contract requires two independent parties negotiating terms. A covenant is a sovereign promise from the Author to His characters. See Chapter 7.
 
@@ -1056,6 +1068,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Immanuel.** Hebrew, "God with us." Isaiah gave the name in a promise: *"a virgin shall conceive, and bear a son, and shall call his name Immanuel"* (Isaiah 7:14). Matthew applied it to the birth of Christ: *"Emmanuel, which being interpreted is, God with us"* (Matthew 1:23). In the framework the name is the Author stepping into His own story. See Incarnation, Virgin birth, Hypostatic union, and Chapter 6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Immediate regeneration.** The teaching that the Spirit gives the new life directly, without the preached Word as His instrument, and that the Word then draws that life out into faith and repentance. Gill, Berkhof and Hoeksema held it. Mediate regeneration, held by Reymond and Fortner, makes the preaching of the gospel the instrument the Spirit uses to give the new life. The framework calls the gospel the occasion and the Spirit the cause, and it refuses to be drawn into the quarrel. See Regeneration, Appendix A3, and Appendix I. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
