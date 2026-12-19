@@ -17,7 +17,9 @@ The comparison is organized by doctrine. Each row identifies a major theological
 <figure><img src="clark-portrait.jpg" alt="Gordon Clark" /><figcaption>Gordon H. Clark<br/>(1902-1985)</figcaption></figure>
 <figure><img src="berkhof-portrait.jpg" alt="Louis Berkhof" /><figcaption>Louis Berkhof<br/>(1873-1957)</figcaption></figure>
 <figure><img src="grudem-portrait.jpg" alt="Wayne Grudem" /><figcaption>Wayne Grudem<br/>(b. 1948)</figcaption></figure>
-<figure><img src="hoeksema-portrait.jpg" alt="Herman Hoeksema" /><figcaption>Herman Hoeksema<br/>(1886-1965)</figcaption></figure><figure><img src="kraft-portrait.jpg" alt="Brandan Kraft" /><figcaption>Brandan Kraft<br/>(b. 1975)</figcaption></figure>
+<figure><img src="hoeksema-portrait.jpg" alt="Herman Hoeksema" /><figcaption>Herman Hoeksema<br/>(1886-1965)</figcaption></figure>
+<figure><img src="reymond-portrait.jpg" alt="Robert L. Reymond" /><figcaption>Robert L. Reymond<br/>(1932-2013)</figcaption></figure>
+<figure><img src="kraft-portrait.jpg" alt="Brandan Kraft" /><figcaption>Brandan Kraft<br/>(b. 1975)</figcaption></figure>
 </div>
 
 **John Gill (1697-1771).** Particular Baptist. Supralapsarian.[^i-gill-supra-bio] Author of *A Body of Doctrinal Divinity*. The closest historical predecessor to MCT. Rejected common grace. Held to eternal justification. The framework owes more to Gill than to any other systematic theologian.
