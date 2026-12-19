@@ -350,6 +350,22 @@ Granted on the primary grammatical sense. The καθὼς καί construction is
 
 The eschatology of this chapter does not rest on this single verse. The glass-coming-down architecture is overdetermined by Scripture. Daniel 12:2 names shame and everlasting contempt. Genesis 2:25 and 3:7 establish the original un-curated state and the construction of the first covering. Revelation 6:15-17 and Hosea 10:8 show the reprobate trying to hide and being unable. Exodus 32:25 shows the pattern in real time at the foot of Sinai. The 1 Corinthians verse supplies the bidirectional shape as a downstream implication of the comparative manner. The convergent witness of the canon supplies the rest. The strength of the framework is its cumulative fit across the texts, not the load any one verse can carry alone.
 
+<!-- ED2:START "burned up" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Peter says that the earth and everything in it will be burned up. That sounds like destruction, not a re-rendering."**
+
+Peter does say it. *"But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up"* (2 Peter 3:10). I won't soften the fire.
+
+Peter sets it beside the flood. *"Whereby the world that then was, being overflowed with water, perished: But the heavens and the earth, which are now, by the same word are kept in store, reserved unto fire against the day of judgment and perdition of ungodly men"* (2 Peter 3:6-7). The flood was real water, and it was more than water. On the day it came, *"were all the fountains of the great deep broken up, and the windows of heaven were opened"* (Genesis 7:11). The waters God had divided on the second day of creation came crashing back together, and the world came undone under His hand. God was in it. David uses the same word Moses used for Noah's flood when he says, *"The LORD sitteth upon the flood; yea, the LORD sitteth King for ever"* (Psalm 29:10). The water was the King's own judgment, and Peter tells us that eight souls were carried through it in a figure of our salvation (1 Peter 3:20-21), which I took up in Chapter 22.
+
+The fire is the same kind of thing. It's a real fire, and Don Fortner read it that way: when Christ comes, "the universe in which we now live shall be dissolved with fire, and thus purged of all the consequences of sin."[^c28-fortner-fire] In the language of this book, a real fire is a rendered one, and the God who thinks the ground will think the flame. And it's His presence. Paul says that the Lord Jesus will be *"revealed from heaven with his mighty angels, In flaming fire"* (2 Thessalonians 1:7-8), and that He will destroy the wicked one *"with the brightness of his coming"* (2 Thessalonians 2:8). Fortner put it in one line: "Christ will destroy the earth with the brightness of his coming and create all things new."[^c28-fortner-order] I said earlier in this chapter that the fire of hell is God Himself, to those whose firmware can't process Him. The fire that ends this age is the King sitting upon the earth the way He sat upon the flood.
+
+And the world comes out the other side. God told Noah, *"I will destroy them with the earth"* (Genesis 6:13), and Noah walked out of the ark onto that same earth. *"Nevertheless we, according to his promise, look for new heavens and a new earth, wherein dwelleth righteousness"* (2 Peter 3:13). The psalmist says of the heavens, *"as a vesture shalt thou change them, and they shall be changed"* (Psalm 102:26), and the word is *changed*. Fortner wrote that John "saw a new creation but not another creation."[^c28-fortner-new] Robert Reymond set renewal beside destruction and a new creation out of nothing, and wrote, "The preponderance of evidence suggests the former." He added that the change will be so complete that it will "introduce a radically new order of existence."[^c28-reymond-renewal] John Gill weighed the same question and wrote, "I rather incline to the latter, that the world will only be destroyed with respect to its qualities."[^c28-gill-fire] The fire burns the curse out of the render, and what comes out the other side is the same thought at full resolution.
+
+<!-- ED2:END -->
+
 ## For Further Study
 
 The following passages speak to the themes of this chapter and are commended to the reader for independent study.
@@ -404,3 +420,13 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c28-reymond-glory]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 7, "The Names and Nature of God," in the "Excursus on God's Glory." *New in the upcoming Second Edition.*
 
 [^c28-toplady]: Augustus Toplady, "A Living and Dying Prayer for the Holiest Believer in the World," *The Gospel Magazine*, March 1776, the hymn now known as "Rock of Ages." Four of its lines had appeared in the same magazine in October 1775. *New in the upcoming Second Edition.*
+
+[^c28-fortner-fire]: Don Fortner, *Discovering Christ in Revelation* (Danville, KY, 2007), 329. *New in the upcoming Second Edition.*
+
+[^c28-fortner-order]: Fortner, *Discovering Christ in Revelation*, 207. *New in the upcoming Second Edition.*
+
+[^c28-fortner-new]: Fortner, *Discovering Christ in Revelation*, 330. *New in the upcoming Second Edition.*
+
+[^c28-reymond-renewal]: Reymond, *A New Systematic Theology*, chap. 19, "The Application of the Benefits of the Cross Work of Christ," in "The Meaning of Christians' Glorification for Creation." *New in the upcoming Second Edition.*
+
+[^c28-gill-fire]: John Gill, *A Body of Doctrinal Divinity* (1769), Book VII, chap. 6, "Of the Conflagration of the Universe." *New in the upcoming Second Edition.*

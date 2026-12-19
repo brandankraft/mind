@@ -242,7 +242,7 @@ Fortner, Don. *Discovering Christ Day by Day.* Grace Baptist Church of Danville.
 
 <!-- ED2:START -->
 
-Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the seven visions of Revelation as each covering the whole gospel age, from the first coming of Christ to the second. Quoted in Chapter 21, On Tattoos, on the name in the foreheads of God's servants. *New in the upcoming Second Edition.*
+Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the seven visions of Revelation as each covering the whole gospel age, from the first coming of Christ to the second. Quoted in Chapter 21, On Tattoos, on the name in the foreheads of God's servants, and in Chapter 28 on the fire of 2 Peter 3:10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -331,6 +331,8 @@ Mahan, Henry T. *Bible Class Commentary.* Multi-volume New Testament series. Dar
 Poythress, Vern S. *In the Beginning Was the Word: Language -- A God-Centered Approach.* Wheaton: Crossway, 2009. The closest contemporary Reformed thinker to operational idealism, though Poythress never commits to the idealist position. See Appendix J.
 
 <!-- ED2:START -->
+
+Reymond, Robert L. *A New Systematic Theology of the Christian Faith.* 2nd ed., revised and updated. Nashville: Thomas Nelson, 1998. A Reformed systematic theology the author worked through for the Second Edition. Quoted in several chapters and appendices, among them Chapter 28 on the renewal of the creation. *New in the upcoming Second Edition.*
 
 Rufinus of Aquileia. *Commentary on the Apostles' Creed.* Circa 400. https://www.newadvent.org/fathers/2711.htm. Section 18 says that the descent into hell was not in the creed of Rome or the creeds of the East. Cited in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
 

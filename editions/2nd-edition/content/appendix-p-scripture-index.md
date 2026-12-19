@@ -51,6 +51,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 6:5 - Ch. 13, Ch. 25, App. A1
 - Genesis 6:6 - App. A1 (Ed. 2)
 - Genesis 6:8 - App. A2
+- Genesis 6:13 - Ch. 28 (Ed. 2)
+- Genesis 7:11 - Ch. 28 (Ed. 2)
 - Genesis 7:13 - App. A7 (Ed. 2)
 - Genesis 9:1 - App. A1
 - Genesis 9:2 - App. A1
@@ -350,6 +352,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 22:9-10 - Ch. 17 (Ed. 2)
 - Psalm 22:24 - App. A1 (Ed. 2)
 - Psalm 23:4 - App. A7
+- Psalm 29:10 - Ch. 28 (Ed. 2)
 - Psalm 30:5 - App. A7
 - Psalm 31:15 - App. A7 (Ed. 2)
 - Psalm 32:2 - Ch. 8, Ch. 15, App. A1
@@ -379,6 +382,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 91:4 - App. A1 (Ed. 2)
 - Psalm 92:7 - Ch. 19, App. A3, App. I, App. M
 - Psalm 100:3 - App. J (Ed. 2)
+- Psalm 102:26 - Ch. 28 (Ed. 2)
 - Psalm 103:14 - App. A11
 - Psalm 104:4 - App. A2
 - Psalm 104:5 - App. A1 (Ed. 2)
@@ -1551,8 +1555,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **2 Thessalonians**
 
+- 2 Thessalonians 1:7-8 - Ch. 28 (Ed. 2)
 - 2 Thessalonians 1:9 - Ch. 28
 - 2 Thessalonians 2:3 - App. A6
+- 2 Thessalonians 2:8 - Ch. 28 (Ed. 2)
 - 2 Thessalonians 2:9 - App. A2 (Ed. 2)
 - 2 Thessalonians 2:11 - Ch. 13, App. A2, App. A2 (Ed. 2)
 - 2 Thessalonians 2:11-12 - Ch. 5 (Ed. 2)
@@ -1751,6 +1757,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 3:15 - Ch. 21
 - 1 Peter 3:18-20 - App. A3 (Ed. 2)
 - 1 Peter 3:20 - Ch. 22 (Ed. 2)
+- 1 Peter 3:20-21 - Ch. 28 (Ed. 2)
 - 1 Peter 3:21 - Ch. 22 (Ed. 2)
 - 1 Peter 4:9 - App. A5 (Ed. 2)
 - 1 Peter 4:10 - App. A8 (Ed. 2)
@@ -1776,9 +1783,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Peter 2:5 - App. A3 (Ed. 2)
 - 2 Peter 2:12 - Ch. 12
 - 2 Peter 3:4 - Ch. 27 (Ed. 2)
-- 2 Peter 3:6-7 - App. A1
+- 2 Peter 3:6-7 - Ch. 28 (Ed. 2), App. A1
 - 2 Peter 3:8 - Ch. 6 (Ed. 2), App. A12
 - 2 Peter 3:9 - App. A3 (Ed. 2)
+- 2 Peter 3:10 - Ch. 28 (Ed. 2)
+- 2 Peter 3:13 - Ch. 28 (Ed. 2)
 - 2 Peter 3:16 - App. A1 (Ed. 2)
 - 2 Peter 3:17-18 - App. A1 (Ed. 2)
 - 2 Peter 3:18 - Ch. 18, App. N (Ed. 2)
@@ -1834,6 +1843,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Revelation**
 
 - Revelation 1:6 - App. N
+- Revelation 1:7 - App. A1 (Ed. 2)
 - Revelation 1:8 - Ch. 6 (Ed. 2)
 - Revelation 1:10 - App. A1 (Ed. 2)
 - Revelation 1:13-16 - App. N (Ed. 2)

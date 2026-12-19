@@ -651,11 +651,13 @@ Jesus gave the invitation without the shadow in front of it: *"Come unto me, all
 
 <!-- ED2:START "Lord's Day" paragraphs in "On God's Rest and the Sabbath," added in the Second Edition, December 2026 -->
 
-*The next two paragraphs are new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-If the Sabbath ended, a reader can fairly ask why Christians meet on Sunday at all. The New Testament never commands a day, and what it gives us is a pattern. Jesus *"was risen early the first day of the week"* (Mark 16:9), and that same evening He stood in the middle of His disciples, and *"after eight days"* He came to them again (John 20:19, 26). At Troas, *"upon the first day of the week, when the disciples came together to break bread, Paul preached unto them"* (Acts 20:7). Paul told the Corinthians to set their gifts aside *"Upon the first day of the week"* (1 Corinthians 16:2), and John was *"in the Spirit on the Lord's day"* (Revelation 1:10).
+If the Sabbath ended, a reader can fairly ask why Christians meet on Sunday at all. The New Testament never commands a day, and what it gives us is a pattern. Jesus *"was risen early the first day of the week"* (Mark 16:9), and that same evening He stood in the middle of His disciples, and *"after eight days"* He came to them again (John 20:19, 26). At Troas, *"upon the first day of the week, when the disciples came together to break bread, Paul preached unto them"* (Acts 20:7). Paul told the Corinthians to set their gifts aside *"Upon the first day of the week"* (1 Corinthians 16:2).
 
-John Gill found no command for the day either, and he said so. He still held that the practice of the apostles carried "the nature, force, and obligation of a precept."[^a1-gill-day] I came out close to the same place in 2002. I wrote that "we are not to regard one day above another (as holy)," and in the same breath, "the early churches met on the first day of the week, and I believe we should follow this pattern as closely as possible." The Lord's Day is no Sabbath, and nobody sins by mowing his yard on it. It's the day the Bridegroom came back from the dead, and His people have been keeping that appointment ever since.
+John says that he was *"in the Spirit on the Lord's day"* (Revelation 1:10), and most readers take that to mean Sunday. Bob Higby read it another way on the forum in 2004. John's vision begins at that verse and runs without a break to the end of the book, and Bob pointed out that writing it all down may have taken weeks or months. John announces the theme of the whole book three verses earlier: *"Behold, he cometh with clouds"* (Revelation 1:7). So Bob held that John was carried in the Spirit into the day of the Lord, the day the whole book is about. He said that calling Sunday the Lord's day was a later habit of the church fathers, and that the Sunday reading was "reading it back into the New Testament."[^a1-bob-day] I think his reading has a lot of merit. The pattern of the first day doesn't need that verse, because it stands on the others.
+
+John Gill found no command for the day either, and he said so. He still held that the practice of the apostles carried "the nature, force, and obligation of a precept."[^a1-gill-day] I don't go that far. In 2004 I wrote that Sunday "seemed to be the pattern in Scripture," and that we would be wise to meet on it if we can. "But to make Sunday binding upon the conscience of anyone is in my opinion wrong." A few years later I put it more plainly: "EVERY DAY FOR ME IS THE LORD'S DAY!"[^a1-brandan-day] The first day is the day the Bridegroom came back from the dead, and it's a good day for His people to gather. A church that meets on a Tuesday hasn't sinned.
 
 <!-- ED2:END -->
 
@@ -980,3 +982,7 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-fortner-end]: Don Fortner, *Basic Bible Doctrine* (Danville, KY: Grace Baptist Church of Danville), chap. 77, "The End." *New in the upcoming Second Edition.*
 
 [^a1-gill-day]: John Gill, *A Body of Practical Divinity* (1770), Book III, chap. 8, "Of the Circumstances of Public Worship, as to Place and Time." *New in the upcoming Second Edition.*
+
+[^a1-bob-day]: Bob Higby, posts on the Pristine Grace forum, August 20 and 21, 2004, thread "The Doctrine of Sunday." *New in the upcoming Second Edition.*
+
+[^a1-brandan-day]: Brandan Kraft, posts on the Pristine Grace forum, August 20, 2004, thread "The Doctrine of Sunday," and March 22, 2007, thread "The Sabbath." *New in the upcoming Second Edition.*
