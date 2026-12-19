@@ -331,6 +331,26 @@ Every so often a man announces that he has figured out the day. He's claiming to
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Son Being Subject" section, added in the Second Edition, December 2026 -->
+
+## On the Son Being Subject
+
+*This section is new in the upcoming Second Edition.*
+
+*"Then cometh the end, when he shall have delivered up the kingdom to God, even the Father . . . And when all things shall be subdued unto him, then shall the Son also himself be subject unto him that put all things under him, that God may be all in all"* (1 Corinthians 15:24, 28).
+
+People who deny that Jesus is God use this verse the way they use Mark 13:32. If the Son will be subject to the Father at the end, they say, then He was never His equal. And some who do believe that He is God use it to build a ladder inside the Godhead, with the Father on top and the Son a step below Him forever. I rejected that ladder earlier in this appendix.
+
+Paul tells us what is handed over. It's *"the kingdom,"* and he tells us which kingdom: the one Christ holds *"till he hath put all enemies under his feet"* (15:25). That's the kingdom He took up as Mediator, the man Christ Jesus, when the Father put all things under Him to save His people. The work has an end. *"The last enemy that shall be destroyed is death"* (15:26), and when death is gone there's nothing left for the Mediator to put down.
+
+So He hands the finished work to the Father, the way a servant reports that the job is done. He came in *"the form of a servant"* (Philippians 2:7), and He finishes as one. *"Behold I and the children which God hath given me"* (Hebrews 2:13). Every one of them is there. Don Fortner put it this way: "The Shepherd will present his sheep," and "The Son will present his brethren."[^a1-fortner-end]
+
+None of that makes Him less than God. As God He was never under anybody, and the angel told Mary that *"of his kingdom there shall be no end"* (Luke 1:33). Revelation says that *"he shall reign for ever and ever"* (Revelation 11:15). Both are true, the same way both were true in that boat on the sea. As Mediator He finishes a work and turns it in. As God He reigns forever. And the end of all of it is *"that God may be all in all,"* the one Mind, Father, Son, and Spirit, with His people and nothing left in the way.
+
+**For further study:** Ps. 8:6; Ps. 110:1; Isa. 9:7; Dan. 7:13-14; Luke 1:32-33; John 5:22-23; John 17:4-5; Eph. 1:20-23; Eph. 5:25-27; Phil. 2:6-11; Heb. 1:8; Heb. 2:8-13; Jude 24-25; Rev. 11:15; Rev. 22:3.
+
+<!-- ED2:END -->
+
 ## On the Substitutionary Work of Christ -- Made Sin and Imputation
 
 I have lived inside the made-sin controversy. I have been called a heretic for affirming what John Gill affirmed about 2 Corinthians 5:21. I have watched brothers split over how strongly the imputation can be stated without crossing into ontological confusion. I have written articles on it and watched the same accusations roll back. *And after all of it, I still hold the position I have always held.* The imputation is real. The bearing was real. The substitution went all the way to the body. And the man who reads the verse softly to protect Christ from the scandal of the cross has, in my opinion, missed the depth of what Paul actually said.
@@ -930,3 +950,5 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-reymond-apollinaris]: Reymond, *A New Systematic Theology*, chap. 16, "The Christ of the Early Councils," in "Apollinarianism and the Council of Constantinople." Reymond is quoting G. C. Berkouwer. *New in the upcoming Second Edition.*
 
 [^a1-gregory-cledonius]: Gregory of Nazianzus, *To Cledonius the Priest against Apollinarius* (Epistle 101), in *Nicene and Post-Nicene Fathers*, Series 2, vol. 7. *New in the upcoming Second Edition.*
+
+[^a1-fortner-end]: Don Fortner, *Basic Bible Doctrine* (Danville, KY: Grace Baptist Church of Danville), chap. 77, "The End." *New in the upcoming Second Edition.*

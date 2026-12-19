@@ -177,6 +177,24 @@ The timing is unknown. *"But of that day and hour knoweth no man"* (Matthew 24:3
 
 **For further study:** Zech. 14:4-5; Dan. 7:13-14; Matt. 16:27; Matt. 25:31-32; Mark 13:26-27; Luke 21:27; John 14:3; Phil. 3:20-21; Col. 3:4; 1 Thess. 5:1-3; 2 Thess. 1:7-10; Titus 2:13; Heb. 9:28; Rev. 1:7; Rev. 22:12; Rev. 22:20.
 
+<!-- ED2:START "On the Great White Throne" section, added in the Second Edition, December 2026 -->
+
+## On the Great White Throne
+
+*This section is new in the upcoming Second Edition.*
+
+*"And I saw a great white throne, and him that sat on it, from whose face the earth and the heaven fled away; and there was found no place for them. And I saw the dead, small and great, stand before God; and the books were opened: and another book was opened, which is the book of life: and the dead were judged out of those things which were written in the books, according to their works"* (Revelation 20:11-12).
+
+Some teachers divide the end into two or three judgments, one for the believers' works, one for the nations, and one for the wicked dead. I read one. Jesus put both kinds of people in front of the same throne at the same time: *"before him shall be gathered all nations: and he shall separate them one from another, as a shepherd divideth his sheep from the goats"* (Matthew 25:32).
+
+Two kinds of books are opened. The dead are judged out of the books, *"every man according to their works"* (Revelation 20:13). Every deed of every man was written down, and the punishment will be measured exactly, with more for the man who had more light, as I said in Chapter 14. Then there's the other book: *"And whosoever was not found written in the book of life was cast into the lake of fire"* (Revelation 20:15). Nobody is saved out of the first set of books. What decides where a man goes is whether his name is in the second one, and those names were written *"from the foundation of the world"* (Revelation 17:8).
+
+The believer will stand there too, with his name in that book. Jesus said that the man who believes *"shall not come into condemnation; but is passed from death unto life"* (John 5:24). In Chapter 2 I said that the last judgment announces a verdict that was never in doubt. The great white throne is where it's read out loud, in front of everybody. Then the old heaven and earth are gone, and John sees *"a new heaven and a new earth"* (Revelation 21:1).
+
+**For further study:** Dan. 7:9-10; Dan. 12:2; Matt. 25:31-46; John 5:22-29; Acts 17:31; Rom. 2:5-16; Rom. 8:33-34; 2 Cor. 5:10; Heb. 9:27-28; Rev. 13:8; Rev. 17:8; Rev. 20:11-15; Rev. 21:1-8.
+
+<!-- ED2:END -->
+
 ## On Death -- The Seam
 
 Death is a seam.

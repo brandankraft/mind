@@ -234,7 +234,7 @@ Edwards, Jonathan. *The End for Which God Created the World.* 1765. Edwards' ide
 
 Fortner, Don. *The Attributes of God.* Grace Baptist Church of Danville. Fortner's articulation of preventing-prevenient mercy. Quoted in Appendix A3's section on prevenient grace.
 
-Fortner, Don. *Basic Bible Doctrine.* Grace Baptist Church of Danville. Sovereign grace systematic with irresistible-effectual-call emphasis. Referenced in Appendix A3.
+Fortner, Don. *Basic Bible Doctrine.* Grace Baptist Church of Danville. Sovereign grace systematic with irresistible-effectual-call emphasis. Referenced in Appendix A3. Quoted in Appendix A1, On the Son Being Subject, in the upcoming Second Edition.
 
 Fortner, Don. *Discovering Christ Day by Day.* Grace Baptist Church of Danville. Contains Fortner's explicit two-part formulation of prevenient grace (providential grace and preparatory grace). Quoted in Appendix A3.
 

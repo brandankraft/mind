@@ -168,6 +168,16 @@ Return to Romans 9:22, quoted above. The word that matters is *willing*. God is 
 
 This is God's glory in absolute impenitence. The reprobate display what God's justice looks like when it is not tempered by mercy. The elect display what God's mercy looks like when justice has been fully satisfied. Together, they reveal the full character of God, not half of it, not the comfortable half, but all of it: mercy and justice, love and wrath, grace and judgment, all of it real and authored and necessary for the full picture.
 
+<!-- ED2:START "stone of stumbling" paragraphs in "The Purpose of Reprobation," added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+Peter says it as plainly as Paul does. He quotes Isaiah about the stone that God laid in Zion, and then he tells us what that stone is to two kinds of people. *"Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner, And a stone of stumbling, and a rock of offence, even to them which stumble at the word, being disobedient: whereunto also they were appointed"* (1 Peter 2:7-8). *Whereunto also they were appointed.* Peter puts the stumbling inside the decree.
+
+It's the same stone for both. Christ didn't change shape between the man who found Him precious and the man who tripped over Him. Simeon held the baby and said that He was *"set for the fall and rising again of many in Israel"* (Luke 2:34). I said in Chapter 28 that the same sun melts wax and hardens clay. And Paul tells the believers, *"God hath not appointed us to wrath, but to obtain salvation by our Lord Jesus Christ"* (1 Thessalonians 5:9). There are two appointments and one stone, and the man who finds Him precious did nothing to land on the right side of it.
+
+<!-- ED2:END -->
+
 And the elect, seeing it, fall on their faces, not because they're better, not because they earned it, but because the old firmware is still running. And the old firmware *feels* the proximity to darkness. It feels how close the sin is, how strong the pull is, how easily the whole thing could come apart if the new firmware weren't holding. And from inside that experience, the saint looks at the reprobate and *feels* "that could have been me."
 
 Strictly speaking, it couldn't have been. The seeds are different. The elect were never candidates for reprobation. The Potter made the vessel of mercy from eternity, and there was never a moment when that vessel might have been the other kind. I'll say this plainly in Chapter 28, and I mean it.

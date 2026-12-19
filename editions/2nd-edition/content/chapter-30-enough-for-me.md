@@ -335,6 +335,24 @@ But the knowledge-Calvinist who teaches *"Christ alone saves, and you must artic
 
 The believer in either camp who has somehow, through the cracks of the bad teaching, come to rest in Christ alone is not preaching Christ-plus. He is resting in Christ. The Spirit reached him through the imprecise sermon and gripped him on the Person. The sermon may be cursed. The believer is a brother. Galatians 1 is a wall against works-religion in every form, including the form that wears the right vocabulary. It is not a wall against fellowship with the confused.
 
+<!-- ED2:START "Second John" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Second John says not to receive a false teacher into your house or bid him God speed. You're bidding God speed to men John told you to shut out."**
+
+John tells us who he means two verses earlier: *"For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist"* (2 John 1:7). The doctrine of Christ in verse 9 is that doctrine, that the Son of God came in a real body. The men John had in mind said He didn't. They taught a Christ who only seemed to be a man, and a Christ who never came in the flesh never bled for anybody.
+
+Then John tells the church what to do with them. *"If there come any unto you, and bring not this doctrine, receive him not into your house, neither bid him God speed"* (2 John 1:10). In 2002 I wrote that "your house" meant the church assembly, and I still read it that way. The churches met in houses. Teachers traveled from one to the next, and the church that took one in gave him a pulpit, a bed, and a send-off to the next town. In his third letter John praised Gaius for doing that for faithful men: *"We therefore ought to receive such, that we might be fellowhelpers to the truth"* (3 John 1:8). Second John is the other side of the same coin. Don't give the man who denies that Christ came in the flesh your pulpit, and don't pay for his trip.
+
+Now watch what the gatekeeper does with it. He stretches *"the doctrine of Christ"* until it covers every doctrine he holds about Christ, down to the extent of the atonement and the vocabulary of the Godhead. He stretches *"your house"* until it means anybody you're willing to call a brother. Then he reads verse 11, *"he that biddeth him God speed is partaker of his evil deeds,"* and turns it on the man who won't help him shut the door. I've been on the receiving end of that last move. I was called into a discussion that I'd never been part of, and the men in it expected me to agree that a brother of mine had abandoned the faith. I told them that I disagree with him on the Trinity and that he's my brother. They called me an apostate for it.
+
+John wrote his letter to keep a man who denies the incarnation out of the pulpit. Every brother I'm defending in this chapter confesses that Jesus Christ is come in the flesh. Plenty of them can't explain the decrees, and some of them have the wrong words for the Godhead, and they'd die before they'd deny that the Son of God became a man and bled for sinners. John gave the test himself: *"Every spirit that confesseth that Jesus Christ is come in the flesh is of God"* (1 John 4:2).
+
+So I keep the door John told me to keep. The man who denies that Christ came in the flesh doesn't preach in my house. The brother who confesses Him, stumbling over his words, gets a seat at the table.
+
+<!-- ED2:END -->
+
 **"You're saying doctrine doesn't matter."**
 
 I am saying doctrine matters *deeply*. The doctrines of grace are the truth. God is sovereign over salvation. Christ died for the elect. Faith is a gift, not a work. Regeneration precedes belief. The atonement is particular and effectual. I have written twenty-nine chapters defending these things. I still preach them. I still publish them. But the doctrines of grace describe *how* God saves. They are not the *object* of saving faith. Christ is the object. A person can trust the right Savior while having incomplete understanding of the mechanics of that salvation. That is not a compromise of doctrine. That is a recognition that doctrine and saving faith, while related, are not the same thing.
