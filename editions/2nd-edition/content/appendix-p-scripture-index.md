@@ -1228,6 +1228,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 13:1-4 - App. A8
 - Romans 13:4 - App. A8
 - Romans 13:10 - Ch. 20 (Ed. 2), App. A8 (Ed. 2)
+- Romans 14:1 - App. I (Ed. 2)
 - Romans 14:4 - Ch. 30, App. A10, App. N (Ed. 2)
 - Romans 14:5 - App. A7
 - Romans 14:5-6 - Ch. 21
@@ -1261,7 +1262,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 3:7 - App. A5
 - 1 Corinthians 3:9 - App. A5 (Ed. 2)
 - 1 Corinthians 3:11 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
-- 1 Corinthians 3:12-15 - App. A3
+- 1 Corinthians 3:12-15 - App. A3, App. I (Ed. 2)
 - 1 Corinthians 3:15 - App. A3 (Ed. 2)
 - 1 Corinthians 3:19 - Ch. 26 (Ed. 2)
 - 1 Corinthians 4:1-2 - App. A8 (Ed. 2)
@@ -1495,6 +1496,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:13 - Ch. 2, Ch. 16, Ch. 18, Ch. 21, Ch. 25, App. E, Epilogue
 - Philippians 2:27 - App. A4 (Ed. 2)
 - Philippians 3:9 - App. A3 (Ed. 2)
+- Philippians 3:15 - App. I (Ed. 2)
 - Philippians 3:19 - App. A7
 - Philippians 3:20 - App. A8 (Ed. 2)
 - Philippians 3:20-21 - Ch. 27, Ch. 29
@@ -1875,6 +1877,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 12:7-9 - Ch. 13, App. A2
 - Revelation 12:9 - App. A2
 - Revelation 12:10-11 - App. A2
+- Revelation 12:15 - App. I (Ed. 2)
 - Revelation 13:8 - Ch. 3, Ch. 5, Ch. 6, Ch. 11, Ch. 15, Ch. 25, Ch. 29 (Ed. 2), App. A1, App. D
 - Revelation 13:17 - Ch. 27, App. A6
 - Revelation 13:18 - App. A6
