@@ -66915,6 +66915,114 @@
   ]
  },
  {
+  "term": "Lex orandi, lex credendi",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the law of praying is the law of believing",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clergy-laity distinction",
+   "Lord's Supper"
+  ]
+ },
+ {
+  "term": "Clergy-laity distinction",
+  "sub": "Rome's priesthood in Baptist dress",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "There is a clergy caste and a laity caste",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Priesthood of all believers",
+   "Apostolic succession",
+   "Magisterium"
+  ]
+ },
+ {
+  "term": "Apostolic succession",
+  "sub": "kept by Baptists under another name",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "ordained hands laid on by other ordained hands",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clergy-laity distinction"
+  ]
+ },
+ {
+  "term": "Magisterium",
+  "sub": "a layman's book that does not count until a clergyman blesses it",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Baptist denies the word while enforcing the thing",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clergy-laity distinction"
+  ]
+ },
+ {
+  "term": "Priesthood of all believers",
+  "sub": "against the clergy caste",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "he gave the priesthood to all of them",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clergy-laity distinction"
+  ]
+ },
+ {
+  "term": "Bunyan, John",
+  "sub": "jailed twelve years for preaching without a license",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Bunyan sat twelve years in the Bedford jail",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clergy-laity distinction"
+  ]
+ },
+ {
+  "term": "Lord's Supper",
+  "sub": "a memorial in word, a Mass in practice",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "nobody marches in step to remember a metaphor",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Lex orandi, lex credendi",
+   "Mass, sacrifice of the"
+  ]
+ },
+ {
   "term": "Matrix, The (film)",
   "edition": 2,
   "locations": [

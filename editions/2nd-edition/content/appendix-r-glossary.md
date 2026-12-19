@@ -1247,6 +1247,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Lex orandi, lex credendi.** Latin, "the law of praying is the law of believing." The old principle that what a church does in worship shows what it actually believes, more honestly than its written confession. The framework uses it as a diagnostic. When a church's practice and its paper disagree, the practice is the real belief. See Chapter 23 ("They Do the Roman Thing") and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Lex talionis.** Latin, "the law of retaliation": *"Eye for eye, tooth for tooth"* (Exodus 21:24; Leviticus 24:20; Deuteronomy 19:21). It was a rule for judges that held the penalty to the measure of the wrong, no more and no less. Jesus forbade His disciples to make it a rule for private revenge (Matthew 5:38-39). The framework reads it as the Author's justice rendered at lower resolution, and at the final judgment the measure is exact (Chapter 28). See Civil law, Final judgment, and Chapter 28. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

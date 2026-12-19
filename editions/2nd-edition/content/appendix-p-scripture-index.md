@@ -1421,7 +1421,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 2:1-2 - App. A8
 - 1 Timothy 2:4 - App. I
 - 1 Timothy 2:4-6 - App. A3 (Ed. 2)
-- 1 Timothy 2:5 - App. A1 (Ed. 2), App. A9, App. N (Ed. 2)
+- 1 Timothy 2:5 - Ch. 23 (Ed. 2), App. A1 (Ed. 2), App. A9, App. N (Ed. 2)
 - 1 Timothy 2:5-6 - Ch. 12
 - 1 Timothy 2:9-10 - Ch. 21
 - 1 Timothy 2:12 - Ch. 23, Ch. 24, App. A7
@@ -1497,6 +1497,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 4:3 - App. A1
 - Hebrews 4:9-10 - App. A1
 - Hebrews 4:12 - App. A4
+- Hebrews 4:16 - Ch. 23 (Ed. 2)
 - Hebrews 5:8 - App. A1 (Ed. 2), App. A11, App. A9
 - Hebrews 6:4-6 - App. A3
 - Hebrews 6:13 - Ch. 6 (Ed. 2)
@@ -1567,8 +1568,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 1:19 - App. A1 (Ed. 2)
 - 1 Peter 1:20 - Ch. 15, App. N (Ed. 2)
 - 1 Peter 2:4-6 - App. A5 (Ed. 2)
-- 1 Peter 2:5 - Ch. 10 (Ed. 2), App. N (Ed. 2)
-- 1 Peter 2:9 - App. A7 (Ed. 2), App. N
+- 1 Peter 2:5 - Ch. 10 (Ed. 2), Ch. 23 (Ed. 2), App. N (Ed. 2)
+- 1 Peter 2:9 - Ch. 23 (Ed. 2), App. A7 (Ed. 2), App. N
 - 1 Peter 2:24 - Ch. 15, App. A1, App. N (Ed. 2)
 - 1 Peter 3:3-4 - Ch. 21
 - 1 Peter 3:7 - App. N (Ed. 2)
