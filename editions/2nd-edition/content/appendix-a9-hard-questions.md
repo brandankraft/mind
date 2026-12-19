@@ -357,6 +357,26 @@ There was another man in the temple that day. He stood a long way off, and he wo
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Three Days and Three Nights" section, added in the Second Edition, December 2026 -->
+
+## On Three Days and Three Nights
+
+*This section is new in the upcoming Second Edition.*
+
+*"For as Jonas was three days and three nights in the whale's belly; so shall the Son of man be three days and three nights in the heart of the earth"* (Matthew 12:40).
+
+A skeptic will count from Friday evening to Sunday morning and come up short. Some Christians have moved the crucifixion to Wednesday or Thursday to make the count work. Before anybody moves a day, it's worth seeing how the Bible itself counts.
+
+The same writers who say *three days and three nights* also say *the third day* and *after three days* about the same event. Jesus said that He would *"after three days rise again"* (Mark 8:31). Paul says that He *"rose again the third day according to the scriptures"* (1 Corinthians 15:4). The two men on the road to Emmaus said on that Sunday, *"to day is the third day since these things were done"* (Luke 24:21). The chief priests remembered that Jesus had said *"After three days I will rise again,"* and they asked Pilate for a guard *"until the third day"* (Matthew 27:63-64). They took the two phrases to mean the same thing.
+
+The Old Testament counts the same way. Esther told the Jews to fast *"three days, night or day,"* and she went in to the king *"on the third day"* (Esther 4:16; Esther 5:1). Joseph put his brothers *"into ward three days,"* and he spoke to them again *"the third day"* (Genesis 42:17-18). A part of a day counted as the day, and a day and a night was a Hebrew's way of saying a day.
+
+So the sign of Jonah stands. I don't have to settle which day of the week He died to believe that He kept His word. The Author wrote Jonah's three days with the tomb in view, and both came out exactly as He thought them.
+
+**For further study:** Gen. 42:17-18; 1 Sam. 30:12-13; Esther 4:16-5:1; Jonah 1:17; Hos. 6:2; Matt. 12:38-41; Matt. 16:21; Matt. 27:62-64; Mark 8:31; Luke 24:6-7; Luke 24:21; Luke 24:46; John 2:19-22; 1 Cor. 15:3-4.
+
+<!-- ED2:END -->
+
 ## A Final Word
 
 Hard questions are hard because the framework is honest. Where the sentence gives a sharp answer, it gives one. Where the framework reaches the edge of revelation, it says so. The reader who came to this appendix looking for a system that never wavers will not find one. The reader who came looking for a framework that tells the truth about what Scripture reveals and where Scripture is silent has found the right book.

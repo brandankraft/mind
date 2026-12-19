@@ -175,6 +175,16 @@ Christ didn't make salvation *possible*. He *accomplished* it. This is the diffe
 
 And particular redemption is the only view that takes "It is finished" seriously. If Christ died for everyone and most people go to hell, then His death failed for the majority of its intended targets. That's not a finished work. That's an attempted work.
 
+<!-- ED2:START "testator" paragraphs in "The Atonement: The Thought Rendered in Blood," added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+The same chapter of Hebrews calls the covenant a will. *"And for this cause he is the mediator of the new testament, that by means of death, for the redemption of the transgressions that were under the first testament, they which are called might receive the promise of eternal inheritance. For where a testament is, there must also of necessity be the death of the testator. For a testament is of force after men are dead"* (Hebrews 9:15-17).
+
+A man writes his will long before he dies, and every name in it is there from the day he signs it. The heirs are heirs before the funeral. The death puts the will in force, and what was always theirs comes into their hands. That's justification from eternity in one picture. The elect were written into the will before the world began, and the cross is the death that put it in force. John Gill said the covenant is called a new testament "not because newly made, but because newly published and declared."[^c15-gill-testament] And nobody can change a will once it's confirmed. *"Though it be but a man's covenant, yet if it be confirmed, no man disannulleth, or addeth thereto"* (Galatians 3:15).
+
+<!-- ED2:END -->
+
 ## The Obedience of One
 
 But the blood is only half of what was imputed. The death of Christ pays for what His people *did*. It does not, by itself, supply what they failed to *do*. The law demanded more than a penalty for breaking it. It demanded a life that kept it. His people owed both debts, and the Surety paid both: His death for their sins, His life for their righteousness. Theologians call the two sides His *passive obedience*, the suffering that paid the penalty, and His *active obedience*, the living that kept the law.
@@ -345,3 +355,5 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c15-brandan-realize]: Brandan Kraft, post on the Pristine Grace forum, July 2, 2005, thread "But I say unto you, Jesus did not believe in New Covenant Theology." *New in the upcoming Second Edition.*
 
 [^c15-gill-bond]: Gill, *Body of Doctrinal Divinity*, Book II, chap. 4. *New in the upcoming Second Edition.*
+
+[^c15-gill-testament]: Gill, *Body of Doctrinal Divinity*, Book II, chap. 13, "Of Christ, the Testator of the Covenant." *New in the upcoming Second Edition.*

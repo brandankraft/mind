@@ -478,4 +478,4 @@ The Christian inside this framework does not have to wait for heaven to be amaze
 
 The Christian life inside the framework is a walk under the watchful eye of a Father who authored every step. The doubts are authored, the grief, the comfort. The cautions against weaponizing theology are authored too, and they cut the closest, because they cut the writer.
 
-[^a10-gill-fear]: John Gill, *A Body of Practical Divinity*, Book 1, chapter 5, "Of the Fear of God." *New in the upcoming Second Edition.*
+[^a10-gill-fear]: John Gill, *A Body of Practical Divinity* (1770), Book I, chap. 5, "Of the Fear of God." *New in the upcoming Second Edition.*

@@ -242,6 +242,20 @@ The distinction between the "visible church" and the "invisible church" is a the
 
 The "visible church" category was invented to give the institution theological legitimacy. It allows an organization to say "we are the visible expression of the real church" and then claim authority on that basis. But the *ekklesia* doesn't need a visible counterpart to be real. When believers gather, they are the assembly. When they scatter, they are still the body. The gathering is the act. The body is the reality. And neither one requires a building, a constitution, or a hierarchical structure to exist.
 
+<!-- ED2:START "stay home on Sunday" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"If the church is the people and not the building, then a believer can stay home on Sunday."**
+
+I asked a form of that question myself. In 2002 I wrote on the forum, "I have met people that believe they can worship God by just staying home on Sunday and turning on the TV. Does liberty mean we can do things just anyway we want?" The writer to the Hebrews had already answered it. *"And let us consider one another to provoke unto love and to good works: Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching"* (Hebrews 10:24-25).
+
+Look at what the assembling is for. The saints gather to consider one another and to exhort one another. Nobody can exhort a television, and a television has never stirred anybody up to love. The verse describes the very thing this chapter is about, the body meeting so that every member can give something.
+
+In 2021 I wrote, "sheep are a gregarious sort, and they are fond of being around others that are like them." Some believers have no faithful church within reach, and some are kept home by sickness or by someone they're caring for, and I don't fault them. A man who can gather with God's people and picks his couch instead has forgotten what he is. The Spirit who put him in the body gives him a hunger for the rest of it. I ended that article with this: "all sheep have a home. It's just a matter of time before they are gathered."
+
+<!-- ED2:END -->
+
 ## For Further Study
 
 The following passages speak to the themes of this chapter and are commended to the reader for independent study.

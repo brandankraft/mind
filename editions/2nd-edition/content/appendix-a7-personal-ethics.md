@@ -671,6 +671,26 @@ I raise this as a matter of conscience, not as a rule. Each parent stands before
 
 **For further study:** Deut. 6:6-7; Prov. 3:11-12; Prov. 19:18; Prov. 22:6; Prov. 22:15; Prov. 23:13-14; Prov. 29:15; Prov. 29:17; Eph. 6:4; Col. 3:21; Heb. 12:7-11; 1 Thess. 2:7-8; 1 Thess. 2:11-12.
 
+<!-- ED2:START "On Honoring Father and Mother" section, added in the Second Edition, December 2026 -->
+
+## On Honoring Father and Mother
+
+*This section is new in the upcoming Second Edition.*
+
+*"Honour thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee"* (Exodus 20:12).
+
+Paul carried that commandment into the new covenant by name. *"Children, obey your parents in the Lord: for this is right. Honour thy father and mother; (which is the first commandment with promise;) That it may be well with thee, and thou mayest live long on the earth"* (Ephesians 6:1-3). Chapter 20 says that Christ is the believer's rule, and here Christ and Moses say the same thing. Jesus Himself went home from the temple with Mary and Joseph *"and was subject unto them"* (Luke 2:51). From the cross He gave His mother to John (John 19:26-27). The Son of God was still taking care of His mother while He died.
+
+Honor changes shape as a child grows. A little boy obeys. A grown man doesn't owe his parents obedience in everything, and he has to love Christ more than them (Matthew 10:37). He still owes them honor. Jesus rebuked the Pharisees for a rule that let a man tell his parents his money was promised to God, so that he could keep it from them (Mark 7:10-12). Paul told grown children *"to requite their parents"* (1 Timothy 5:4). Honor is a debt of love, and the commandment doesn't make it depend on whether the parents earned it. It never asks a child to call evil good, and it never asks him to put himself back under someone who abuses him. It asks him not to despise the people God used to give him life.
+
+Paul has a word for the parents too. *"And, ye fathers, provoke not your children to wrath: but bring them up in the nurture and admonition of the Lord"* (Ephesians 6:4). Colossians gives the reason: *"lest they be discouraged"* (Colossians 3:21). I took up the rod in the section before this one, and the same tenderness governs everything else a father does.
+
+Christian parents hold onto one proverb above the rest. *"Train up a child in the way he should go: and when he is old, he will not depart from it"* (Proverbs 22:6). It's a proverb, and a proverb tells us how things usually go. The framework won't let a parent turn it into a contract. God authors each child, and *"The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son"* (Ezekiel 18:20). A father who did his best and watched a child walk away didn't break a formula, because there never was one. A father who did poorly hasn't sealed his child's end either. Both of them can leave the child with the Author who wrote him.
+
+**For further study:** Gen. 9:20-27; Ex. 20:12; Ex. 21:17; Lev. 19:3; Deut. 5:16; Deut. 6:6-7; Ruth 1:16-17; Prov. 1:8-9; Prov. 6:20; Prov. 22:6; Prov. 23:22-25; Ezek. 18:20; Mal. 4:6; Matt. 10:37; Matt. 15:3-6; Mark 7:10-13; Luke 2:51; John 19:26-27; Eph. 6:1-4; Col. 3:20-21; 1 Tim. 5:4; 1 Tim. 5:8; 2 Tim. 1:5.
+
+<!-- ED2:END -->
+
 ## On Alcohol and Drug Use
 
 The church has gotten this question wrong in both directions. On alcohol, large swaths of the American evangelical world have held a prohibitionist position for a century. On drugs, the same churches have mostly been silent or have offered generic moralism. Both failures come from the same source: the law of Plato again, the assumption that the body is lesser, pleasure is suspicious, and any substance that affects the senses must be either cleaned up into permitted ritual or banned altogether. The framework does not work that way, because Scripture does not work that way.

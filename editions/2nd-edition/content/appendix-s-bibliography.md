@@ -258,7 +258,7 @@ Gill, John. *A Body of Doctrinal Divinity.* London, 1769.
 
 <!-- ED2:START -->
 
-Gill, John. *A Body of Practical Divinity.* London, 1770. His distinction between a slavish fear and "a filial fear, such as that of a son to a father" is quoted in Appendix A10, On the Fear of God. *New in the upcoming Second Edition.*
+Gill, John. *A Body of Practical Divinity.* London, 1770. His distinction between a slavish fear and "a filial fear, such as that of a son to a father" is quoted in Appendix A10, On the Fear of God, and his reasoning for keeping the first day of the week is quoted in Appendix A1, On God's Rest and the Sabbath. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

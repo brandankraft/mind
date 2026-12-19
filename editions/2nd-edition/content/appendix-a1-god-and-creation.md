@@ -649,6 +649,16 @@ Jesus gave the invitation without the shadow in front of it: *"Come unto me, all
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Lord's Day" paragraphs in "On God's Rest and the Sabbath," added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+If the Sabbath ended, a reader can fairly ask why Christians meet on Sunday at all. The New Testament never commands a day, and what it gives us is a pattern. Jesus *"was risen early the first day of the week"* (Mark 16:9), and that same evening He stood in the middle of His disciples, and *"after eight days"* He came to them again (John 20:19, 26). At Troas, *"upon the first day of the week, when the disciples came together to break bread, Paul preached unto them"* (Acts 20:7). Paul told the Corinthians to set their gifts aside *"Upon the first day of the week"* (1 Corinthians 16:2), and John was *"in the Spirit on the Lord's day"* (Revelation 1:10).
+
+John Gill found no command for the day either, and he said so. He still held that the practice of the apostles carried "the nature, force, and obligation of a precept."[^a1-gill-day] I came out close to the same place in 2002. I wrote that "we are not to regard one day above another (as holy)," and in the same breath, "the early churches met on the first day of the week, and I believe we should follow this pattern as closely as possible." The Lord's Day is no Sabbath, and nobody sins by mowing his yard on it. It's the day the Bridegroom came back from the dead, and His people have been keeping that appointment ever since.
+
+<!-- ED2:END -->
+
 **For further study:** Ex. 20:8-11; Ex. 31:13-17; Deut. 5:12-15; Isa. 58:13-14; Mark 2:27-28; Rom. 14:5-6; Col. 2:16-17; Heb. 3:11-19; Heb. 4:1-11; Rev. 14:13.
 
 ## On Many Thoughts and One Thought
@@ -968,3 +978,5 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-gregory-cledonius]: Gregory of Nazianzus, *To Cledonius the Priest against Apollinarius* (Epistle 101), in *Nicene and Post-Nicene Fathers*, Series 2, vol. 7. *New in the upcoming Second Edition.*
 
 [^a1-fortner-end]: Don Fortner, *Basic Bible Doctrine* (Danville, KY: Grace Baptist Church of Danville), chap. 77, "The End." *New in the upcoming Second Edition.*
+
+[^a1-gill-day]: John Gill, *A Body of Practical Divinity* (1770), Book III, chap. 8, "Of the Circumstances of Public Worship, as to Place and Time." *New in the upcoming Second Edition.*

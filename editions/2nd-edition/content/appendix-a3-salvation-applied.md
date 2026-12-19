@@ -365,11 +365,13 @@ John Gill's *The Cause of God and Truth* helped me a great deal when I was comin
 
 **2 Peter 2:1.** This is the hardest one. False teachers will come, *"even denying the Lord that bought them,"* and they will be destroyed. Did Christ buy men and then lose them? Peter doesn't mention the blood or the cross here, and he doesn't use the common word for *Lord*. He uses the word for a master, the same one that Simeon and the early church used when they prayed to God (Luke 2:29; Acts 4:24). I believe that Peter is echoing Moses, who said to a crooked generation, *"is not he thy father that hath bought thee?"* (Deuteronomy 32:6). God bought Israel out of Egypt, and a great many of them died in unbelief. These teachers belonged to God's people the way those men did, on the outside.
 
+**Romans 14:15 and 1 Corinthians 8:11.** *"Destroy not him with thy meat, for whom Christ died,"* Paul says, and *"through thy knowledge shall the weak brother perish, for whom Christ died?"* If a man for whom Christ died can perish, the freewiller says, then Christ died for men who are lost. Paul is talking to a church about a believer. He calls him *"thy brother"* and *"the weak brother."* The ruin he has in mind is a wounded conscience and a stumbling walk: *"But when ye sin so against the brethren, and wound their weak conscience, ye sin against Christ"* (1 Corinthians 8:12). The strong man who eats in front of him would be working against what Christ died to do, and Paul tells him to love his brother more than his dinner. Jesus said of His sheep, *"they shall never perish"* (John 10:28), and the weak brother is one of them.
+
 People tell me that I'm making the cross smaller. I think they are. A Christ who died for everybody, and lost most of them, didn't save anyone by dying. He only made it possible, and then He left it up to us. The angel told Joseph, *"he shall save his people from their sins"* (Matthew 1:21). He did.
 
 The man who quotes these verses to me usually loves them because he wants sinners to come to Christ. So do I. I'll preach Him to anybody who will stand still. I can't tell a man that Christ died for him, because I don't know that yet. I can tell him that whosoever believeth in Him shall not perish, and John 3:16 says so.
 
-**For further study:** Deut. 32:5-6; Job 23:13; Ps. 36:6; Matt. 1:21; Luke 2:1; John 3:1-18; John 6:37-39; John 10:11; John 10:26-28; John 12:19; John 15:19; John 17:9; Rom. 5:18; Gal. 2:20; 1 Tim. 2:1-7; 1 Tim. 4:10; Titus 2:1-14; Heb. 2:9-16; 2 Pet. 1:1; 2 Pet. 2:1; 2 Pet. 3:3-15; Rev. 5:9.
+**For further study:** Deut. 32:5-6; Job 23:13; Ps. 36:6; Matt. 1:21; Luke 2:1; John 3:1-18; John 6:37-39; John 10:11; John 10:26-28; John 12:19; John 15:19; John 17:9; Rom. 5:18; Rom. 14:13-23; 1 Cor. 8:7-13; Gal. 2:20; 1 Tim. 2:1-7; 1 Tim. 4:10; Titus 2:1-14; Heb. 2:9-16; 2 Pet. 1:1; 2 Pet. 2:1; 2 Pet. 3:3-15; Rev. 5:9.
 
 <!-- ED2:END -->
 

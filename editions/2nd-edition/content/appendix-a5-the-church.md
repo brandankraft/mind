@@ -227,6 +227,24 @@ At a fellowship I used to attend in St. Louis, the pastor taught, and then anyon
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Hearing the Word" section, added in the Second Edition, December 2026 -->
+
+## On Hearing the Word
+
+*This section is new in the upcoming Second Edition.*
+
+*"Take heed therefore how ye hear"* (Luke 8:18).
+
+A sermon has two ends, and the pew holds one of them. James says, *"But be ye doers of the word, and not hearers only, deceiving your own selves. For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass: For he beholdeth himself, and goeth his way, and straightway forgetteth what manner of man he was"* (James 1:22-24). I've had my arguments with James, as Chapter 26 shows, and on this point he and the Lord say the same thing. Jesus ended the Sermon on the Mount with the man *"which built his house upon a rock,"* the one who heard His sayings *"and doeth them"* (Matthew 7:24).
+
+The framework shows how hearing turns into doing. *"So then faith cometh by hearing, and hearing by the word of God"* (Romans 10:17). In a regenerate man the Word lands on new firmware, and what lands there comes back out in the life. James calls it *"the perfect law of liberty"* (James 1:25), and that phrase belongs to Chapter 21 as much as to him. The man who forgets his face in the mirror heard words. The doer heard Christ.
+
+So hear the way the Bereans did. Bring a Bible, search out whether these things are so (Acts 17:11), ask the preacher your questions, and then go home and live what was true.
+
+**For further study:** Deut. 31:11-13; Neh. 8:1-12; Ezek. 33:30-32; Matt. 7:24-27; Matt. 13:9; Mark 4:24; Luke 8:18; Luke 11:28; Acts 17:11; Rom. 2:13; Rom. 10:17; 1 Thess. 2:13; Heb. 4:2; James 1:19-25; Rev. 1:3.
+
+<!-- ED2:END -->
+
 ## On Church Discipline
 
 In participatory ecclesiology (Chapter 23), discipline doesn't come from institutional hierarchy. It comes from the body.
