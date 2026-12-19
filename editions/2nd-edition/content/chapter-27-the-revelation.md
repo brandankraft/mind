@@ -64,6 +64,26 @@ Most of Revelation's early chapters (the seven churches, the seals, the trumpets
 
 <figure class="book-figure-wide"><img src="historicism.png" alt="Historicist maps of Revelation" /><figcaption>A representative historicist reading of Revelation: the book as a prophetic map of church history, from the apostolic age to the consummation. Historicists differ on the exact dates and divisions.</figcaption></figure>
 
+<!-- ED2:START "Schweitzer, Dodd, and Bultmann" section, added in the Second Edition, December 2026 -->
+
+## Schweitzer, Dodd, and Bultmann
+
+*This section is new in the upcoming Second Edition.*
+
+In the first half of the twentieth century three scholars reshaped the way the universities read the last things, and most of the church never heard their names. They are worth knowing, because each one of them threw away part of what the Lord said.
+
+Albert Schweitzer read the Lord's sayings about judgment coming soon and decided that Jesus had been wrong. In *The Quest of the Historical Jesus* he pictured a Jesus who expected the world to end in His own lifetime. He *"lays hold of the wheel of the world to set it moving on that last revolution which is to bring all ordinary history to a close. It refuses to turn, and He throws Himself upon it. Then it does turn; and crushes Him."*[^c27-schweitzer] In a phrase Robert Reymond quotes, Schweitzer's Jesus was a *"deluded fanatic."*[^c27-reymond-fanatic] Schweitzer was right about one thing: Jesus did say that judgment was near. *"This generation shall not pass, till all these things be fulfilled"* (Matthew 24:34), and they were fulfilled in AD 70, as the section above shows. He also said, *"There be some standing here, which shall not taste of death, till they see the Son of man coming in his kingdom"* (Matthew 16:28), and John Gill read that the same way: the apostle John lived to see the kingdom come in power and Jerusalem fall.[^c27-gill-1628] The prophecy he called a failure is one of the clearest prophecies ever fulfilled.
+
+C. H. Dodd swung the other way. In *The Parables of the Kingdom* (1935) he taught that the kingdom had already come in Jesus' ministry, and that the future coming was something the church added later when Jesus didn't come back. Dodd was half right, and this chapter has already said so: *"the kingdom of God is within you"* (Luke 17:21). The kingdom is spiritual and it is here. But the two men in white who stood by the disciples on the mountain didn't tell them that the coming had already happened. They said, *"this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven"* (Acts 1:11). The kingdom is here, and the King is still coming.
+
+Rudolf Bultmann went the furthest. He said that the New Testament was written in the language of myth, and that the myth had to be stripped off to reach the message. The end of the world, for Bultmann, is the moment a man decides to live authentically, here and now. What mattered was the idea of God in the message and the idea of human existence, *"not the belief that the end of the world is just ahead."*[^c27-reymond-bultmann] Look at what he did. He took the last things out of God's hands and put them in a man's decision. That is the Arminian move in a professor's robe.
+
+All three were standing on the same floor. Reymond quotes the Dutch theologian Hendrikus Berkhof, who put that floor into words: we live in a world *"ruled to its farthest corners by the same laws,"* and *"there is no room for either heaven or hell."*[^c27-reymond-berkhof] Peter had heard that before: *"Where is the promise of his coming? for since the fathers fell asleep, all things continue as they were from the beginning of the creation"* (2 Peter 3:4). The laws they meant are the Author's rendering constraints, and He takes them off whenever He wills (Chapter 29). Peter had already answered the charge of myth: *"we have not followed cunningly devised fables"* (2 Peter 1:16).
+
+Reymond tells what came next. Into *"this wasteland of views"* swept dispensationalism, with its charts and its rapture, and evangelicals welcomed it because at least it said that Christ was coming back.[^c27-reymond-wasteland] The church traded one error for another. The partial preterist, historicist reading this chapter holds keeps all of it: what Jesus said would come on that generation came, the kingdom is here now, and the same Jesus is coming back.
+
+<!-- ED2:END -->
+
 ## Historicism -- The Original Reformed Framework
 
 And here is the piece that modern evangelicalism has almost entirely forgotten.
@@ -222,3 +242,15 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c27-dispensationalism]: On the origins of dispensationalism in J. N. Darby and the Plymouth Brethren in the 1830s, see *The Collected Writings of J. N. Darby*, ed. William Kelly, 34 vols. (London: G. Morrish, 1867-1900); C. I. Scofield, ed., *The Scofield Reference Bible* (New York: Oxford University Press, 1909); Hal Lindsey with Carole C. Carlson, *The Late Great Planet Earth* (Grand Rapids: Zondervan, 1970); Tim LaHaye and Jerry B. Jenkins, *Left Behind* (Wheaton: Tyndale House, 1995).
 
 [^c27-vanweelden]: Mary Van Weelden, "No Room for Post-Millennialist Optimism: Considering the Saints and the City of Chaos in Isaiah 24-27," *Modern Reformation*, April 17, 2026.
+
+[^c27-schweitzer]: Albert Schweitzer, *The Quest of the Historical Jesus*, trans. W. Montgomery, 2nd English ed. (London: A. and C. Black, 1911). *New in the upcoming Second Edition.*
+
+[^c27-reymond-fanatic]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 25, "Biblical Eschatology," in "Consistent Eschatology." *New in the upcoming Second Edition.*
+
+[^c27-gill-1628]: John Gill, *Exposition of the New Testament*, on Matthew 16:28. Gill takes the coming in the kingdom to be the kingdom's appearing in power after the resurrection, and "chiefly" the destruction of Jerusalem, which John "lived to be a witness of." He sets aside the Transfiguration, which "at most, was but an emblem and a pledge of his future glory." *New in the upcoming Second Edition.*
+
+[^c27-reymond-bultmann]: Reymond, chap. 25, in "Existential Eschatology," quoting Bultmann. *New in the upcoming Second Edition.*
+
+[^c27-reymond-berkhof]: Reymond, chap. 25, same section, quoting Hendrikus Berkhof. *New in the upcoming Second Edition.*
+
+[^c27-reymond-wasteland]: Reymond, chap. 25, in "Dispensational Eschatology." *New in the upcoming Second Edition.*

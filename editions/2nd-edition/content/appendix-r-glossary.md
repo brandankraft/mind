@@ -273,6 +273,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Bultmann, Rudolf.** German New Testament scholar (1884-1976) who taught that the New Testament speaks in the language of myth, and that the myth must be stripped away ("demythologized") to reach a message that calls a man to decide for authentic existence here and now. The framework rejects it. The world is not a closed box of laws, the rendering constraints are the Author's to lift, and the last things are in God's hands, not in a man's decision. See Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Burial and cremation.** Scripture gives no command about either one. The author prefers burial because it shows far greater respect for the body, which God made and will raise. Cremation doesn't hinder the resurrection, since God has never stopped thinking the body that He will raise (1 Corinthians 15:35-38; Revelation 20:13). See Chapter 29 and Appendix A6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -522,6 +528,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **DNA.** Deoxyribonucleic acid. In the framework, a four-letter digital code that is authored information, not the product of random processes. See Chapters 3 and 4.
 
 **Docetism.** The early heresy that Christ only appeared to have a body and only seemed to suffer, His humanity being an illusion. Rejected at the root by a framework built on substance. The body really bore the sin; the forsakenness was real forsakenness in the substance, not theatrical. The cross was not a play. It was the substance. See Incarnation, Hypostatic union, Made sin, Apollinarianism, and Chapter 6 and Appendix A1.
+
+<!-- ED2:START -->
+
+**Dodd, C. H.** British New Testament scholar (1884-1973) who taught "realized eschatology" in *The Parables of the Kingdom* (1935): the kingdom came in Jesus' ministry, and the future coming was added later by the church. The framework agrees that the kingdom is spiritual and present, and rejects the rest, because the same Jesus is coming back (Acts 1:11). See Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Donatism.** The fourth-century rigorist movement holding that sacraments administered by unworthy clergy are invalid. The framework sets the question aside on its own grounds: validity never rode on the minister, because the visible never produces the invisible. The water is not the covenantal sign; the Spirit is. A ceremony's worth is fixed by the substance it renders, not by the hand that performs it. See Sacrament, Spirit baptism, Ceremony, Participatory ecclesiology, and Chapters 22 and 23.
 
@@ -1872,6 +1884,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Sarx.** Greek, "flesh." It can mean the body with no sin in view: *"the Word was made flesh"* (John 1:14). Paul also uses it for the old nature still at work in the believer: *"in me (that is, in my flesh,) dwelleth no good thing"* (Romans 7:18). In the framework that flesh is the old firmware, still running in the house while the new man hates it (Chapter 18). See Firmware, Wretched man, the, Positional sanctification, and Chapter 18. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Schweitzer, Albert.** Alsatian theologian, physician, and organist (1875-1965) whose *The Quest of the Historical Jesus* (1906) pictured a Jesus who expected the world to end in His own lifetime and died mistaken ("consistent eschatology"). The framework answers that the judgment Jesus said would come on that generation came, in the fall of Jerusalem in AD 70. See Chapter 27. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

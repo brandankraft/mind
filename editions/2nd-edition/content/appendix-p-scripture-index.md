@@ -630,6 +630,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 16:18 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
 - Matthew 16:19 - App. A5 (Ed. 2)
 - Matthew 16:23 - App. A5 (Ed. 2), App. A9 (Ed. 2)
+- Matthew 16:28 - Ch. 27 (Ed. 2)
 - Matthew 17:2 - Ch. 29 (Ed. 2)
 - Matthew 17:3 - Ch. 29 (Ed. 2), App. A12
 - Matthew 17:5 - Ch. 29 (Ed. 2)
@@ -1584,7 +1585,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Peter 1:1 - App. A1 (Ed. 2)
 - 2 Peter 1:3 - App. A12
 - 2 Peter 1:15 - Ch. 29 (Ed. 2)
-- 2 Peter 1:16 - Ch. 29 (Ed. 2)
+- 2 Peter 1:16 - Ch. 27 (Ed. 2), Ch. 29 (Ed. 2)
 - 2 Peter 1:19 - Ch. 29 (Ed. 2)
 - 2 Peter 1:20-21 - Ch. 26, App. A12
 - 2 Peter 1:21 - App. A1
@@ -1592,6 +1593,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Peter 2:4 - Ch. 13, App. A2
 - 2 Peter 2:5 - App. A3 (Ed. 2)
 - 2 Peter 2:12 - Ch. 12
+- 2 Peter 3:4 - Ch. 27 (Ed. 2)
 - 2 Peter 3:6-7 - App. A1
 - 2 Peter 3:8 - Ch. 6 (Ed. 2), App. A12
 - 2 Peter 3:9 - App. A3 (Ed. 2)
