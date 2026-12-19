@@ -178,6 +178,42 @@ The rendering is failing, and the thought isn't. The woman in that bed is still 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Music Below the Words" section, added in the Second Edition, December 2026 -->
+
+## Music Below the Words
+
+*This section is new in the upcoming Second Edition.*
+
+Saul was troubled by *"an evil spirit from the LORD"* (1 Samuel 16:14), and his servants went looking for a man who could play the harp. *"And it came to pass, when the evil spirit from God was upon Saul, that David took an harp, and played with his hand: so Saul was refreshed, and was well, and the evil spirit departed from him"* (16:23). Nobody argued with Saul. The music went under the argument, down to the layer where the trouble was.
+
+It didn't change him, though. Two chapters later the same trouble came on Saul while David was playing. *"And Saul cast the javelin; for he said, I will smite David even to the wall with it"* (18:11). The harp could quiet the operating system, and it couldn't flash the firmware. That's music's limit, and it's the same limit the mechanic has. Music can calm a man for an evening, and only the Spirit can make him new.
+
+Inside that limit, music goes deeper than almost anything we have. When God wanted Israel to remember what He had told them, He gave Moses a song. *"Now therefore write ye this song for you, and teach it the children of Israel: put it in their mouths"* (Deuteronomy 31:19). And He told Moses why: *"for it shall not be forgotten out of the mouths of their seed"* (31:21). Most of us have forgotten the sermons we heard as children, and we can still sing the hymns. We never sat down to memorize them. The melody carried the words underneath the application layer, and they stayed there. That's how the woman in the nursing home can still sing them.
+
+Paul tells believers to do it on purpose. *"Be filled with the Spirit; Speaking to yourselves in psalms and hymns and spiritual songs, singing and making melody in your heart to the Lord"* (Ephesians 5:18-19). *Speaking to yourselves* is Psalm 42 again, the application layer preaching to its own soul, set to a tune. And the melody goes *in your heart*, the place the issues of life come out of. He tells the Colossians to teach and admonish one another the same way (Colossians 3:16), and I took that up in Appendix A5. A hymn with sound doctrine in it plants the doctrine deeper than an argument can reach. A hymn with bad doctrine plants that just as deep, which is why it matters what we sing.
+
+That's why I spend so much time on my music at pgsongs.com. I listen to those songs all day long, and the Word just soaks in. The truths of Scripture keep seeping down underneath, to the layer where an argument never reaches.
+
+On the night He was betrayed, the Lord sang before He went out to pray. *"And when they had sung an hymn, they went out into the mount of Olives"* (Matthew 26:30). Paul and Silas sang in the stocks at midnight (Acts 16:25). And Zephaniah says that God Himself *"will joy over thee with singing"* (Zephaniah 3:17). Music didn't start with us. The Lord sings over His people.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "Every Layer Made New" section, added in the Second Edition, December 2026 -->
+
+## Every Layer Made New
+
+*This section is new in the upcoming Second Edition.*
+
+Every layer in this chapter is waiting for something. The hardware gets tired and sick and old. The old firmware is still running in every believer, and the operating system carries the war: *"For the flesh lusteth against the Spirit, and the Spirit against the flesh"* (Galatians 5:17). The application layer sees through a glass, darkly. Paul says that even we who have the Spirit *"groan within ourselves, waiting for the adoption, to wit, the redemption of our body"* (Romans 8:23).
+
+The resurrection answers all of it. The hardware is raised: *"It is sown a natural body; it is raised a spiritual body"* (1 Corinthians 15:44). I wrote in Chapter 29 that it's the same body with the constraints taken off. The old firmware is deleted, and in Chapter 28 I said that what's left is pure signal. The operating system doesn't carry a war anymore, because there's only one side left. The first channel goes silent for good, and every feeling that comes up from beneath comes from the new man. *"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain"* (Revelation 21:4).
+
+And the application layer finally gets to think about thinking with nothing in the way. *"For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known"* (1 Corinthians 13:12). John tells us how it happens: *"we know that, when he shall appear, we shall be like him; for we shall see him as he is"* (1 John 3:2). The seeing does it. The people who were authored to bear His image look at the One whose image it is, and the whole person, every layer of him, is made like Him.
+
+The psalmist told his soul to hope in God, *"for I shall yet praise him"* (Psalm 42:5). He preached that sermon three times, and every time the *yet* was still out ahead of him. On that day it won't be. David said it for all of us: *"I shall be satisfied, when I awake, with thy likeness"* (Psalm 17:15).
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"The feelings framework is psychology, not theology."**
@@ -227,6 +263,14 @@ The following passages speak to the themes of this chapter and are commended to 
 <!-- ED2:START "The hard cases" study group, added in the Second Edition, December 2026 -->
 
 **The hard cases: the conscience, the infant, and the failing mind (new in the upcoming Second Edition):** 1 Sam. 24:5; 2 Sam. 24:10; Rom. 2:14-15; Rom. 14:22-23; 1 Cor. 8:7-13; 1 Tim. 1:19; 1 Tim. 4:2; Heb. 9:14; Heb. 10:22; 1 John 3:19-21; Ps. 22:9-10; Ps. 71:5-6; Ps. 71:9; Ps. 71:17-18; Isa. 46:3-4; Isa. 49:15; Luke 1:15; Luke 1:41-44; John 10:27-29; Rom. 8:38-39; 2 Tim. 1:12; 2 Tim. 2:19.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "Music below the words" and "Every layer made new" study groups, added in the Second Edition, December 2026 -->
+
+**Music below the words (new in the upcoming Second Edition):** Deut. 31:19-22; 1 Sam. 16:14-23; 1 Sam. 18:10-11; 2 Ki. 3:15; Ps. 40:3; Ps. 96:1-2; Zeph. 3:17; Matt. 26:30; Acts 16:25; Eph. 5:18-19; Col. 3:16; James 5:13; Rev. 5:9.
+
+**Every layer made new (new in the upcoming Second Edition):** Ps. 17:15; Rom. 8:18-23; 1 Cor. 13:12; 1 Cor. 15:42-44; 1 Cor. 15:51-54; 2 Cor. 5:1-4; Phil. 3:20-21; 1 John 3:2-3; Rev. 21:3-5; Rev. 22:3-4.
 
 <!-- ED2:END -->
 

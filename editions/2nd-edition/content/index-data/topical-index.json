@@ -68000,5 +68000,118 @@
    "Dementia",
    "Firmware (metaphor)"
   ]
+ },
+ {
+  "term": "Music in worship",
+  "sub": "works below the application layer, and its limit",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The music went under the argument, down to the layer where the trouble was.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Saul, King",
+   "Mechanic vs. Manufacturer (metaphor)",
+   "Four-layer model (metaphor)"
+  ]
+ },
+ {
+  "term": "Saul, King",
+  "sub": "David's harp quieted him and never changed him",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The harp could quiet the operating system, and it couldn't flash the firmware.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Music in worship"
+  ]
+ },
+ {
+  "term": "Music in worship",
+  "sub": "why hymns outlast sermons (Deuteronomy 31)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The melody carried the words underneath the application layer, and they stayed there.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Dementia",
+   "Metacognition"
+  ]
+ },
+ {
+  "term": "pgsongs.com",
+  "sub": "the author's music, listened to all day",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That's why I spend so much time on my music at pgsongs.com.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Music in worship",
+   "Songs and podcasts (pristinegrace.org)"
+  ]
+ },
+ {
+  "term": "Glorification",
+  "sub": "every layer made new",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Every layer in this chapter is waiting for something.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Resurrection body",
+   "Old man / new man",
+   "Three channels (firmware model)"
+  ]
+ },
+ {
+  "term": "Beatific vision",
+  "sub": "the seeing makes us like Him (1 John 3:2)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The seeing does it.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Glorification",
+   "Image of God"
+  ]
+ },
+ {
+  "term": "Psalm 42 (\"Why art thou cast down\")",
+  "sub": "the refrain's \"yet\" fulfilled at glorification",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "was still out ahead of him. On that day it won't be.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Metacognition",
+   "Glorification"
+  ]
  }
 ]
