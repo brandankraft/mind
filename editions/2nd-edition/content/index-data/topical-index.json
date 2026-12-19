@@ -31700,7 +31700,7 @@
   "term": "Liberalism, theological",
   "locations": [
    {
-    "phrase": "Strauss's mythical Gospels, Baur's Tübingen school",
+    "phrase": "Strauss's mythical Gospels, Baur's T\u00fcbingen school",
     "section": "Appendix J"
    },
    {
@@ -52632,7 +52632,7 @@
   "term": "Spiritism",
   "locations": [
    {
-    "phrase": "Séances, mediums, spirit communication, channeling -- all of these are the same abomination",
+    "phrase": "S\u00e9ances, mediums, spirit communication, channeling -- all of these are the same abomination",
     "section": "Appendix A9"
    },
    {
@@ -52644,7 +52644,7 @@
     "section": "Appendix A8"
    }
   ],
-  "sub": "séances, mediums, channeling",
+  "sub": "s\u00e9ances, mediums, channeling",
   "see_also": [
    "Sorcery",
    "Spiritual discernment"
@@ -54298,7 +54298,7 @@
     "section": "Appendix A6"
    },
    {
-    "phrase": "The Greek verbs are γαμοῦσιν (marry) and ἐκγαμίζονται",
+    "phrase": "The Greek verbs are \u03b3\u03b1\u03bc\u03bf\u1fe6\u03c3\u03b9\u03bd (marry) and \u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9",
     "section": "Appendix A6"
    },
    {
@@ -66101,12 +66101,12 @@
   ]
  },
  {
-  "term": "Amyraut, Moïse",
+  "term": "Amyraut, Mo\u00efse",
   "edition": 2,
   "sub": "hypothetical universalism",
   "locations": [
    {
-    "phrase": "In 1634 Moïse Amyraut, a professor at Saumur, published a treatise on predestination",
+    "phrase": "In 1634 Mo\u00efse Amyraut, a professor at Saumur, published a treatise on predestination",
     "section": "Chapter 19",
     "edition": 2
    }
@@ -66132,7 +66132,7 @@
    }
   ],
   "see_also": [
-   "Amyraut, Moïse",
+   "Amyraut, Mo\u00efse",
    "Universal atonement",
    "Particular redemption"
   ]
@@ -66505,7 +66505,7 @@
   ]
  },
  {
-  "term": "Amyraut, Moïse",
+  "term": "Amyraut, Mo\u00efse",
   "edition": 2,
   "sub": "never renounced his view",
   "locations": [
@@ -67656,6 +67656,122 @@
    "Liberalism, theological",
    "Preterism, partial",
    "Dispensationalism"
+  ]
+ },
+ {
+  "term": "Heart, the",
+  "sub": "in Scripture's words, the layer the thoughts come out of",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "so the heart sits underneath them, where the boot parameters live",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Firmware (metaphor)",
+   "New heart",
+   "Four-layer model (metaphor)"
+  ]
+ },
+ {
+  "term": "New heart",
+  "sub": "Ezekiel 36:26 as the firmware flash",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That's the firmware flash of Chapter 16, in Ezekiel's words.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Regeneration",
+   "Firmware (metaphor)"
+  ]
+ },
+ {
+  "term": "Word of God",
+  "sub": "discerner of the thoughts and intents of the heart",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "which is why a sermon can cut a man who agreed with every point in it",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Heart, the",
+   "Preaching"
+  ]
+ },
+ {
+  "term": "Temptation",
+  "sub": "the road it travels (James 1:14-15)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "These two verses show the road a temptation travels.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Lust",
+   "Temptation, God not the tempter",
+   "Four-layer model (metaphor)"
+  ]
+ },
+ {
+  "term": "Lust",
+  "sub": "conceived: the application layer saying yes",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That's the application layer saying yes.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Temptation",
+   "Adultery of the heart",
+   "Application layer (metaphor)"
+  ]
+ },
+ {
+  "term": "Metacognition",
+  "sub": "Psalm 42, preaching to your own soul",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That's the application layer preaching to its own operating system.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Feelings",
+   "Application layer (metaphor)"
+  ]
+ },
+ {
+  "term": "Groanings",
+  "sub": "prayer from beneath words up to the Father",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Here the traffic runs the other way, from beneath words up to the Father",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Prayer",
+   "Three channels (firmware model)",
+   "Holy Spirit"
   ]
  }
 ]

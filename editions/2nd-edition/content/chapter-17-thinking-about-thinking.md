@@ -22,6 +22,26 @@ Let me lay out the layers, because everything in this chapter and the next sever
 
 **Layer 4: Application (The Conscious Mind).** This is the prefrontal cortex in action. This is reason, reflection, self-awareness, moral judgment, abstract thought, the capacity to plan for the future and learn from the past. And most importantly, this is *thinking about thinking*. The ability to examine your own thoughts. The ability to ask *why* you feel what you feel, *why* you believe what you believe, *why* you want what you want. This is what sets human beings apart from every other creature in the physical world. Every human has it, elect and reprobate alike. But as we'll see later in this chapter, the application layer and the image of God are not the same thing.
 
+<!-- ED2:START "The Layers in Scripture's Words" section, added in the Second Edition, December 2026 -->
+
+## The Layers in Scripture's Words
+
+*This section is new in the upcoming Second Edition.*
+
+The Bible never uses the word firmware. It uses the word heart, and it uses it loosely, for the whole inner man. But when it names the place a man's life comes out of, it points below the conscious mind. *"Keep thy heart with all diligence; for out of it are the issues of life"* (Proverbs 4:23). Solomon doesn't tell his son to guard his opinions. He tells him to guard the place everything else flows from. Jesus said the same thing: *"For out of the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies"* (Matthew 15:19). The thoughts come *out of* the heart, so the heart sits underneath them, where the boot parameters live.
+
+Jeremiah tells us what the old firmware looks like: *"The heart is deceitful above all things, and desperately wicked: who can know it?"* (Jeremiah 17:9). The answer is in the next verse. *"I the LORD search the heart, I try the reins"* (17:10). A man can't read his own firmware, and God reads it plainly. When God means to change a man, He goes straight to that layer: *"A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh"* (Ezekiel 36:26). That's the firmware flash of Chapter 16, in Ezekiel's words.
+
+The Word of God reaches that deep too. Hebrews says that it is *"sharper than any twoedged sword"* and that it *"is a discerner of the thoughts and intents of the heart"* (Hebrews 4:12). Thoughts are what the application layer can see. Intents run deeper, and a man often doesn't know his own until something exposes them. The Word discerns both, which is why a sermon can cut a man who agreed with every point in it.
+
+James lays the layers out in order. *"But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death"* (James 1:14-15). I looked at the verse before these in Chapter 13, where James says that God tempts no man. These two verses show the road a temptation travels.
+
+It starts with *"his own lust."* That's the old firmware, and James says it belongs to the man. It came from inside him. Then he's *"enticed,"* and the Greek word is the one for baiting a hook. The bait shows up, and the operating system does what it was built to do. It makes the want rise before any words are attached to it. Then *"lust hath conceived."* Conception takes two, so the desire comes up from below and the conscious mind joins it. That's the application layer saying yes. What's born of that union is sin, and sin grows up and *"bringeth forth death."*
+
+Scripture named those stages long before anybody drew the layers. The believer can't reach his own firmware, because only the Spirit has root access. But he can know the bait when he sees it, and he can know what's happening when the yes begins to form. James wrote it down so we'd know where we are when the hook comes.
+
+<!-- ED2:END -->
+
 ## Feelings Are Pre-Propositional Information
 
 Here is something I wish every Christian understood, and it would save years of confusion about the relationship between feelings and faith.
@@ -43,6 +63,18 @@ In the four-layer model, feelings come up through three channels:
 **Channel 3: The Spirit's hardware interrupt.** This is the direct intervention. The tug on the leash. The moment when the Spirit bypasses the normal channels and speaks directly to the conscious mind. Not through feelings first. Not through the subconscious. A direct impression on the application layer that says "stop" or "go" or "pay attention." This is rare. This is not the normal mode of operation. But it's real, and every believer who has walked with God long enough knows what it feels like, that sudden, clear, unmistakable sense that God is speaking *now*.
 
 Understanding these three channels is the difference between wisdom and confusion. When a feeling arrives at the conscious mind, the mature believer doesn't ask "should I trust this?" They ask "which channel did this come from?" If it came from the old firmware, it needs to be recognized and resisted. If it came from the new firmware, it needs to be recognized and followed. If it came from the Spirit's direct intervention, it needs to be recognized and obeyed immediately. Same feeling-type experience, but three different sources and three different responses.
+
+<!-- ED2:START Psalm 42 and Romans 8:26 paragraphs in "Feelings Are Pre-Propositional Information," added in the Second Edition, December 2026 -->
+
+*The next three paragraphs are new in the upcoming Second Edition.*
+
+The psalmist shows us what to do once we know where a feeling came from. *"Why art thou cast down, O my soul? and why art thou disquieted in me? hope thou in God: for I shall yet praise him for the help of his countenance"* (Psalm 42:5). He admits that he's cast down. Then he stands above the feeling and asks it a question, which is the one thing a dog can't do, and he tells it where to look. That's the application layer preaching to its own operating system.
+
+He has to preach it more than once. The same words come back in 42:11, and again in 43:5. The first sermon didn't settle the feeling, and when it came back he preached the sermon again. If you're on your third time through that psalm this week, you're in good company.
+
+Sometimes the application layer has nothing to say at all. *"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered"* (Romans 8:26). The third channel runs from the Spirit down to the conscious mind. Here the traffic runs the other way, from beneath words up to the Father, and the next verse tells us who is listening: *"he that searcheth the hearts knoweth what is the mind of the Spirit"* (8:27). He is the same God who told Jeremiah, *"I the LORD search the heart."* On the night you can't find a single word, the Spirit is still praying, and the Father still hears Him. I've written more about those groanings in Appendix E.
+
+<!-- ED2:END -->
 
 ## The Application Layer: What Makes Humans Unique
 
@@ -121,4 +153,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **God working at the deepest levels of the heart and will:** Ps. 51:6; Ps. 51:10; Prov. 21:1; Jer. 17:10; Jer. 20:12; Jer. 24:7; Ezek. 11:19-20; Ezek. 36:26-27; Heb. 4:12-13; Phil. 2:13; 1 Sam. 16:7.
 
 **The Spirit's direct intervention -- the hardware interrupt:** Acts 8:29; Acts 10:19; Acts 11:12; Acts 13:2; Acts 16:6-7; Acts 20:23; 1 Ki. 19:12; Gen. 6:3; Neh. 9:20; Isa. 30:21.
+
+<!-- ED2:START "The heart, the bait, and the conception" and "Preaching to your own soul" study groups, added in the Second Edition, December 2026 -->
+
+**The heart, the bait, and the conception (new in the upcoming Second Edition):** Prov. 4:23; Prov. 23:7; Jer. 17:9-10; Ezek. 36:26-27; Matt. 5:28; Matt. 15:18-19; Mark 7:21-23; Heb. 4:12; James 1:13-15.
+
+**Preaching to your own soul, and prayer below words (new in the upcoming Second Edition):** Ps. 42:5; Ps. 42:11; Ps. 43:5; Ps. 103:1-2; Ps. 116:7; Lam. 3:21-24; Rom. 8:15-16; Rom. 8:26-27; Gal. 4:6.
+
+<!-- ED2:END -->
 
