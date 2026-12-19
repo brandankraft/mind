@@ -67773,5 +67773,116 @@
    "Three channels (firmware model)",
    "Holy Spirit"
   ]
+ },
+ {
+  "term": "Elijah",
+  "sub": "under the juniper tree: the hardware first",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The man was worn out, and God fixed the hardware first.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Depression",
+   "Mechanic vs. Manufacturer (metaphor)",
+   "Four-layer model (metaphor)"
+  ]
+ },
+ {
+  "term": "Depression",
+  "sub": "Elijah: sleep and food before the word",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Sometimes the most spiritual thing a worn-out saint can do is sleep and eat.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Elijah",
+   "Mechanic vs. Manufacturer (metaphor)"
+  ]
+ },
+ {
+  "term": "Mechanic vs. Manufacturer (metaphor)",
+  "sub": "God doing the mechanic's work Himself (Elijah)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "God did the mechanic's work Himself before He spoke as the Manufacturer",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Elijah",
+   "Depression"
+  ]
+ },
+ {
+  "term": "Peter, the Apostle",
+  "sub": "the denial through the layers",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The fear came up from underneath three times",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Fear of man",
+   "Four-layer model (metaphor)"
+  ]
+ },
+ {
+  "term": "Fear of man",
+  "sub": "Peter by the fire",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "and the fear answered for him",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Peter, the Apostle"
+  ]
+ },
+ {
+  "term": "Gethsemane",
+  "sub": "every layer in the garden, without sin",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Every layer was in that garden.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Four-layer model (metaphor)",
+   "Septuagint"
+  ]
+ },
+ {
+  "term": "Septuagint",
+  "sub": "Psalm 42's \"cast down\" and Matthew's \"exceeding sorrowful\"",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "with the same word Matthew uses for",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gethsemane"
+  ]
  }
 ]

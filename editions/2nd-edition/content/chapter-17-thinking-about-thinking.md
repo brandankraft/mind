@@ -122,6 +122,36 @@ Psychology describes real phenomena. It just can't explain *why* they exist or *
 
 So don't stop going to the mechanic because God made the car. Understand the machine. Study the hardware. Use the tools that help at the application layer. But don't confuse the mechanic with the Manufacturer. And don't confuse coping with regeneration. They're two different things, operating at two different layers, with two very different outcomes.
 
+<!-- ED2:START "The Layers in Scripture's Stories" section, added in the Second Edition, December 2026 -->
+
+## The Layers in Scripture's Stories
+
+*This section is new in the upcoming Second Edition.*
+
+Elijah had just had the greatest day of his ministry. He called down fire on Mount Carmel, and the people fell on their faces and cried, *"The LORD, he is the God"* (1 Kings 18:39). Then he ran ahead of Ahab's chariot all the way to Jezreel (18:46). The next day Jezebel sent word that she would have him dead by the same time tomorrow, and the man who had stood alone against four hundred and fifty prophets of Baal ran for his life. He went a day's journey into the wilderness, sat down under a juniper tree, and asked God to let him die. *"It is enough; now, O LORD, take away my life; for I am not better than my fathers"* (1 Kings 19:4).
+
+Watch the order of what God does with him. He lets him sleep. Then an angel touches him and says, *"Arise and eat,"* and there's a cake baked on the coals and a cruse of water at his head (19:5-6). Elijah eats and drinks and lies back down, and God lets him sleep again. Then the angel comes a second time: *"Arise and eat; because the journey is too great for thee"* (19:7). God named the trouble in plain terms. The man was worn out, and God fixed the hardware first.
+
+Only after that does God speak to him, and even then He starts with a question: *"What doest thou here, Elijah?"* (19:9). Elijah answers out of the feeling. He has been very jealous for the LORD, Israel has killed the prophets, *"and I, even I only, am left; and they seek my life, to take it away"* (19:10). Then a wind tears the mountains, and an earthquake comes, and a fire, *"but the LORD was not in the fire: and after the fire a still small voice"* (19:12). God asks him the same question, and Elijah gives Him the same answer, word for word (19:13-14). The feeling hadn't moved yet. God let the answer stand, gave him three men to anoint, and told him about the seven thousand he couldn't see (19:15-18).
+
+Sometimes the most spiritual thing a worn-out saint can do is sleep and eat. God did the mechanic's work Himself before He spoke as the Manufacturer, and then He gave the man something to do. I've said more about depression in Appendix A12.
+
+Peter's story runs the other way. At supper he told the Lord, *"Lord, I am ready to go with thee, both into prison, and to death"* (Luke 22:33), and he meant every word. That was the application layer, sincere and resolved. A few hours later he was asleep in the garden, and the Lord said to him, *"the spirit indeed is willing, but the flesh is weak"* (Matthew 26:41).
+
+Then they took Jesus to the high priest's house. Peter *"followed afar off"* and sat down by the fire among the servants (Luke 22:54-55). A maid looked hard at him and said that he had been with Jesus, and the fear answered for him: *"Woman, I know him not"* (22:57). A little later somebody else said it, and Peter said, *"Man, I am not"* (22:58). About an hour after that a third man insisted, and Peter said, *"Man, I know not what thou sayest"* (22:60). The fear came up from underneath three times, and nothing he had promised at the table reached down that far.
+
+*"And immediately, while he yet spake, the cock crew. And the Lord turned, and looked upon Peter. And Peter remembered the word of the Lord, how he had said unto him, Before the cock crow, thou shalt deny me thrice"* (22:60-61). Luke gives us the order. A sound reached him, then the Lord's eyes, and then a word he had heard that same night came back to him whole. Earlier that evening Jesus had told them that the Holy Ghost would *"bring all things to your remembrance, whatsoever I have said unto you"* (John 14:26). The look and the remembered word went down to the place the fear had come from, and *"Peter went out, and wept bitterly"* (Luke 22:62). I wrote in Chapter 30 about what the Lord sent him to do afterward.
+
+There was one man in that garden with no old firmware at all. I wrote in Appendix A1 that the Son took a whole human mind, every layer of it, and that there was never anything in Him for the devil to take hold of. *"For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin"* (Hebrews 4:15).
+
+Watch Him in Gethsemane on the night Peter fell. He *"began to be sorrowful and very heavy"* (Matthew 26:37). The feeling came first, the way it does in us. Then He put it into words and told His friends: *"My soul is exceeding sorrowful, even unto death: tarry ye here, and watch with me"* (26:38). The Septuagint, the old Greek translation of the Old Testament, renders *"cast down"* in Psalm 42 with the same word Matthew uses for *"exceeding sorrowful."* He was standing where the psalmist stood. Then He took the feeling to His Father and laid down His human will: *"O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt"* (26:39). He prayed it three times, *"saying the same words"* (26:44).
+
+Luke adds two things. *"And there appeared an angel unto him from heaven, strengthening him"* (Luke 22:43), the way an angel came to Elijah under the juniper tree. And the agony reached all the way to His body: *"his sweat was as it were great drops of blood falling down to the ground"* (22:44). Every layer was in that garden. The sorrow was His, and so were the words, the yielded will, and the sweat. There was no sin anywhere in it.
+
+So when I have a feeling I can't put into words yet, I know where to take it. He has been in the garden. *"Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need"* (Hebrews 4:16).
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"The feelings framework is psychology, not theology."**
@@ -159,6 +189,12 @@ The following passages speak to the themes of this chapter and are commended to 
 **The heart, the bait, and the conception (new in the upcoming Second Edition):** Prov. 4:23; Prov. 23:7; Jer. 17:9-10; Ezek. 36:26-27; Matt. 5:28; Matt. 15:18-19; Mark 7:21-23; Heb. 4:12; James 1:13-15.
 
 **Preaching to your own soul, and prayer below words (new in the upcoming Second Edition):** Ps. 42:5; Ps. 42:11; Ps. 43:5; Ps. 103:1-2; Ps. 116:7; Lam. 3:21-24; Rom. 8:15-16; Rom. 8:26-27; Gal. 4:6.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "The layers in Scripture's stories" study group, added in the Second Edition, December 2026 -->
+
+**The layers in Scripture's stories: Elijah, Peter, and the Lord in Gethsemane (new in the upcoming Second Edition):** 1 Ki. 18:36-46; 1 Ki. 19:1-18; Matt. 26:36-46; Mark 14:32-42; Luke 22:31-34; Luke 22:39-46; Luke 22:54-62; John 14:26; John 21:15-17; Heb. 4:15-16; Heb. 5:7-8.
 
 <!-- ED2:END -->
 

@@ -243,7 +243,14 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 1 Kings 11:3 - App. A7 (Ed. 2)
 - 1 Kings 15:5 - App. A7 (Ed. 2)
+- 1 Kings 18:39 - Ch. 17 (Ed. 2)
+- 1 Kings 19:4 - Ch. 17 (Ed. 2)
 - 1 Kings 19:4-6 - App. A7 (Ed. 2)
+- 1 Kings 19:5-6 - Ch. 17 (Ed. 2)
+- 1 Kings 19:7 - Ch. 17 (Ed. 2)
+- 1 Kings 19:9 - Ch. 17 (Ed. 2)
+- 1 Kings 19:10 - Ch. 17 (Ed. 2)
+- 1 Kings 19:12 - Ch. 17 (Ed. 2)
 - 1 Kings 21:27-29 - App. A9 (Ed. 2)
 - 1 Kings 22:20-22 - Ch. 5 (Ed. 2)
 - 1 Kings 22:22 - Ch. 13 (Ed. 2)
@@ -686,8 +693,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 26:24 - App. A3 (Ed. 2), App. A9
 - Matthew 26:26 - Ch. 22 (Ed. 2), App. A5 (Ed. 2)
 - Matthew 26:29 - Ch. 27, App. A6 (Ed. 2)
-- Matthew 26:38 - App. A1 (Ed. 2)
-- Matthew 26:39 - App. A1 (Ed. 2)
+- Matthew 26:37 - Ch. 17 (Ed. 2)
+- Matthew 26:38 - Ch. 17 (Ed. 2), App. A1 (Ed. 2)
+- Matthew 26:39 - Ch. 17 (Ed. 2), App. A1 (Ed. 2)
+- Matthew 26:41 - Ch. 17 (Ed. 2)
+- Matthew 26:44 - Ch. 17 (Ed. 2)
 - Matthew 26:52 - App. A8
 - Matthew 27:3 - App. A1
 - Matthew 27:19 - App. A2
@@ -773,11 +783,18 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 22:30 - App. A5 (Ed. 2), App. A6 (Ed. 2)
 - Luke 22:31-32 - Ch. 30 (Ed. 2)
 - Luke 22:32 - App. A3 (Ed. 2)
+- Luke 22:33 - Ch. 17 (Ed. 2)
 - Luke 22:36 - App. A8
 - Luke 22:38 - App. A8
 - Luke 22:42 - App. A1, App. A4 (Ed. 2)
-- Luke 22:44 - App. E
-- Luke 22:62 - Ch. 30 (Ed. 2)
+- Luke 22:43 - Ch. 17 (Ed. 2)
+- Luke 22:44 - Ch. 17 (Ed. 2), App. E
+- Luke 22:54-55 - Ch. 17 (Ed. 2)
+- Luke 22:57 - Ch. 17 (Ed. 2)
+- Luke 22:58 - Ch. 17 (Ed. 2)
+- Luke 22:60 - Ch. 17 (Ed. 2)
+- Luke 22:60-61 - Ch. 17 (Ed. 2)
+- Luke 22:62 - Ch. 17 (Ed. 2), Ch. 30 (Ed. 2)
 - Luke 23:34 - Ch. 30
 - Luke 23:39-43 - App. A10
 - Luke 23:42 - Ch. 22, App. O
@@ -875,6 +892,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 14:9 - App. A1 (Ed. 2)
 - John 14:10-11 - Ch. 6 (Ed. 2)
 - John 14:22 - App. J (Ed. 2)
+- John 14:26 - Ch. 17 (Ed. 2)
 - John 14:30 - App. A1 (Ed. 2)
 - John 15:1 - App. N (Ed. 2)
 - John 15:13 - Ch. 25
@@ -1513,7 +1531,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 4:3 - App. A1
 - Hebrews 4:9-10 - App. A1
 - Hebrews 4:12 - Ch. 17 (Ed. 2), App. A4
-- Hebrews 4:16 - Ch. 23 (Ed. 2)
+- Hebrews 4:15 - Ch. 17 (Ed. 2)
+- Hebrews 4:16 - Ch. 17 (Ed. 2), Ch. 23 (Ed. 2)
 - Hebrews 5:8 - App. A1 (Ed. 2), App. A11, App. A9
 - Hebrews 6:4-6 - App. A3
 - Hebrews 6:13 - Ch. 6 (Ed. 2)
