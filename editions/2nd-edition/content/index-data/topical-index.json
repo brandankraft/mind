@@ -67884,5 +67884,121 @@
   "see_also": [
    "Gethsemane"
   ]
+ },
+ {
+  "term": "Conscience",
+  "sub": "Romans 2:15 through the layers",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The law is written at the bottom, in the heart.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Four-layer model (metaphor)",
+   "Liberty of conscience",
+   "Guilt"
+  ]
+ },
+ {
+  "term": "Conscience",
+  "sub": "seared, weak, and purged by the blood",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "An alarm can fail in two ways.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Guilt",
+   "Liberty of conscience"
+  ]
+ },
+ {
+  "term": "Guilt",
+  "sub": "true alarm and false alarm; only the blood answers a true one",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The man whose alarm is telling the truth needs the blood",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Conscience",
+   "Mechanic vs. Manufacturer (metaphor)"
+  ]
+ },
+ {
+  "term": "Salvation of infants",
+  "sub": "the firmware is there before the words",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So the child who dies before he has a single word isn't out of the Spirit's reach.",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Infant salvation",
+   "Children who die young",
+   "Firmware (metaphor)"
+  ]
+ },
+ {
+  "term": "Image of God",
+  "sub": "not a layer: present before the application layer and after it",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the authorship doesn't wait for the application layer to arrive or leave when it goes",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Application layer (metaphor)",
+   "Dementia",
+   "Salvation of infants"
+  ]
+ },
+ {
+  "term": "Dementia",
+  "sub": "what remains of a believer",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "a believer can outlive his application layer",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Aging",
+   "Image of God",
+   "Faith"
+  ]
+ },
+ {
+  "term": "Faith",
+  "sub": "the awareness dims, the flash stays",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The awareness can dim. The flash doesn't come undone",
+    "section": "Chapter 17",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Dementia",
+   "Firmware (metaphor)"
+  ]
  }
 ]

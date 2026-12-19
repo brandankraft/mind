@@ -152,6 +152,32 @@ So when I have a feeling I can't put into words yet, I know where to take it. He
 
 <!-- ED2:END -->
 
+<!-- ED2:START "The Hard Cases" section, added in the Second Edition, December 2026 -->
+
+## The Hard Cases
+
+*This section is new in the upcoming Second Edition.*
+
+Start with the conscience, because every reader has one. Paul puts it in the layers in a single verse. The Gentiles, he says, *"shew the work of the law written in their hearts, their conscience also bearing witness, and their thoughts the mean while accusing or else excusing one another"* (Romans 2:15). The law is written at the bottom, in the heart. The conscience bears witness from there, and up at the application layer the thoughts accuse or excuse. In Appendix A4 I called the conscience the application layer's awareness of the firmware's state. It often speaks before it argues. David's men told him that the Lord had delivered Saul into his hand, and he crept up and cut off the skirt of Saul's robe. *"And it came to pass afterward, that David's heart smote him, because he had cut off Saul's skirt"* (1 Samuel 24:5). He had the argument, and his heart smote him anyway.
+
+An alarm can fail in two ways. It can burn out. Paul writes of men *"having their conscience seared with a hot iron"* (1 Timothy 4:2), and a seared conscience doesn't ring at all. Or it can ring at the wrong things. Some believers at Corinth couldn't eat meat that had been offered to an idol without feeling that they had worshiped the idol, *"and their conscience being weak is defiled"* (1 Corinthians 8:7). The meat was nothing, and the alarm went off anyway. Paul told the strong to leave that alarm alone, because when they *"wound their weak conscience,"* they *"sin against Christ"* (8:12). I've said more about that in Chapter 21.
+
+And sometimes the alarm is right. A man has sinned, and it rings, and no therapy will shut it off, because there's nothing wrong with it. The mechanic can help a man whose alarm rings over nothing. The man whose alarm is telling the truth needs the blood: *"How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?"* (Hebrews 9:14). And for the believer whose conscience keeps ringing after the blood has answered it, John wrote, *"if our heart condemn us, God is greater than our heart, and knoweth all things"* (1 John 3:20).
+
+The two hardest cases come at the two ends of life. The application layer comes online late, and in some of us it goes offline before the end. Earlier in this chapter I said that the image of God was never a layer. It's the authorship, and the authorship doesn't wait for the application layer to arrive or leave when it goes.
+
+A baby can't think about thinking. But the firmware is there from the start, and Scripture shows God at work on it before there are any words. The psalm that Christ prayed from the cross says, *"thou didst make me hope when I was upon my mother's breasts. I was cast upon thee from the womb: thou art my God from my mother's belly"* (Psalm 22:9-10). Hope at the breast is hope without a proposition. The angel said that John the Baptist would be *"filled with the Holy Ghost, even from his mother's womb"* (Luke 1:15), and when Mary's greeting reached Elisabeth, *"the babe leaped in my womb for joy"* (Luke 1:44). I wrote about that leap in Appendix E.
+
+So the child who dies before he has a single word isn't out of the Spirit's reach. The Spirit flashes the firmware beneath awareness in all of His people, as I said in Chapter 16, and a baby's firmware is as reachable as mine. I wrote in Appendix A3 that all infants who die in infancy are elect. The layer the Spirit works on was there in them from the beginning.
+
+At the other end, a believer can outlive his application layer. A man who preached for forty years may not know his wife's name. A woman who prayed every morning of her adult life may not remember what prayer is. The family watches it go, and they're afraid to ask out loud whether she still believes.
+
+In Chapter 16 I said that faith is the application layer becoming aware that the firmware has been flashed. The awareness can dim. The flash doesn't come undone, and the One who did it doesn't forget. *"Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee"* (Isaiah 49:15). He said it about old age too: *"And even to your old age I am he; and even to hoar hairs will I carry you: I have made, and I will bear; even I will carry, and will deliver you"* (Isaiah 46:4).
+
+The rendering is failing, and the thought isn't. The woman in that bed is still the thought God has always been thinking. Nurses will tell you that a woman who can't name her children can sometimes still sing every verse of a hymn she learned as a girl, because some things were planted deeper than the layer that's failing. And Paul named the things that can't separate her from the love of God: *"neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature"* (Romans 8:38-39). Dementia is a thing present. I wrote in Appendix A7 about caring for her until the Author closes the frame. While you do it, remember who is holding her.
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"The feelings framework is psychology, not theology."**
@@ -195,6 +221,12 @@ The following passages speak to the themes of this chapter and are commended to 
 <!-- ED2:START "The layers in Scripture's stories" study group, added in the Second Edition, December 2026 -->
 
 **The layers in Scripture's stories: Elijah, Peter, and the Lord in Gethsemane (new in the upcoming Second Edition):** 1 Ki. 18:36-46; 1 Ki. 19:1-18; Matt. 26:36-46; Mark 14:32-42; Luke 22:31-34; Luke 22:39-46; Luke 22:54-62; John 14:26; John 21:15-17; Heb. 4:15-16; Heb. 5:7-8.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "The hard cases" study group, added in the Second Edition, December 2026 -->
+
+**The hard cases: the conscience, the infant, and the failing mind (new in the upcoming Second Edition):** 1 Sam. 24:5; 2 Sam. 24:10; Rom. 2:14-15; Rom. 14:22-23; 1 Cor. 8:7-13; 1 Tim. 1:19; 1 Tim. 4:2; Heb. 9:14; Heb. 10:22; 1 John 3:19-21; Ps. 22:9-10; Ps. 71:5-6; Ps. 71:9; Ps. 71:17-18; Isa. 46:3-4; Isa. 49:15; Luke 1:15; Luke 1:41-44; John 10:27-29; Rom. 8:38-39; 2 Tim. 1:12; 2 Tim. 2:19.
 
 <!-- ED2:END -->
 
