@@ -239,7 +239,7 @@ If I have argued anything in this book, I have argued that God is sovereign over
 
 Doctrine is about propositions. Saving faith is about *personal trust*. A person can have genuine, personal, saving trust in Christ while still being confused about the propositions that describe how that trust came to be. Doctrine knows that all men are sinful. Saving faith believes that *I* am the sinner, the chief of sinners. Doctrine knows that Christ died for sinners. Saving faith believes that the only way the sin of a sinner like me could be forgiven is if Christ died for *me*. The trust is what matters. The trust is the evidence of the Spirit's work. Not the theological vocabulary.
 
-Don Fortner said it plainly: "You don't get to Christ by doctrine. You get to doctrine by Christ. Saving knowledge is not what you know, but *who*."[^c30-fortner]
+Don Fortner said it plainly, quoting his friend Henry Mahan: "You don't get to Christ by doctrine. You get to doctrine by Christ." Then Fortner added, "Saving knowledge is not what you know, but *who*."[^c30-fortner]
 
 And Spurgeon saw it too. His argument was that the Arminian is usually woefully *inconsistent*. He may call himself a freewiller, but when he gets on his knees to pray, he prays like a Calvinist. He doesn't thank God for his own free will. He thanks God for saving him. Spurgeon called Arminian theology heresy, and I agree with him on that. But he did not write off every Arminian as unregenerate. He was hard on the *doctrine* and patient with the *people*. And for that, he still gathers criticism from the heresy hunters to this day.
 
@@ -517,7 +517,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c30-spurgeon]: A recurring theme in Spurgeon's sermons on prayer and free will; see, e.g., "Free Will -- A Slave" (1855) and "A Defence of Calvinism."
 
-[^c30-fortner]: Attributed to the preaching of Don Fortner, Grace Baptist Church of Danville, Kentucky.
+[^c30-fortner]: Don Fortner, *Discovering Christ in Mark*, 386: "As I have heard Pastor Henry Mahan say so many times, 'You don't get to Christ by doctrine. You get to doctrine by Christ.' Saving knowledge is not what you know, but who (John 17:3)." The First Edition gave the whole line to Fortner. *Corrected in the upcoming Second Edition.*
 
 [^c30-monergism]: *Monergism*: salvation as the work of one worker, God alone (*monos* + *ergon*). Its opposite is synergism, salvation as cooperation between God and man. This book is monergist without remainder.
 

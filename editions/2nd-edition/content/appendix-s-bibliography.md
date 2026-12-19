@@ -176,6 +176,12 @@ Beebe, Gilbert. "Washing the Saints' Feet." Middletown, New York, October 15, 18
 
 Berkhof, Louis. *Systematic Theology.* Grand Rapids: Wm. B. Eerdmans, 1938. The standard infralapsarian Reformed systematic; charted against the framework in Appendix I.
 
+<!-- ED2:START -->
+
+Berkhof, Louis. *Manual of Christian Doctrine.* Grand Rapids: Wm. B. Eerdmans, 1933. His own condensed systematic theology, on the same outline. Its account of the knowledge in saving faith is quoted in Appendix I, in the Chapter 30 chart. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Bruce, F. F. *The Canon of Scripture.* Downers Grove: InterVarsity, 1988. On the Synod of Hippo (393) and Council of Carthage (397); referenced in Chapter 26.
 
 <!-- ED2:START -->
@@ -220,11 +226,21 @@ Clark, Gordon H. *What Do Presbyterians Believe? The Westminster Confession: Yes
 
 Clark, Gordon H. "God and Logic." *The Trinity Review,* November/December 1980. http://www.trinityfoundation.org/journal.php?id=16. Argues that the law of contradiction is neither prior to God nor subsequent to Him. Quoted in Chapter 25. *New in the upcoming Second Edition.*
 
+Clark, Gordon H. *What Presbyterians Believe.* Philadelphia: Presbyterian and Reformed Publishing, 1956. The first form of *What Do Presbyterians Believe?* Page 74, that a true Arminian "must be a saved man," is quoted in Appendix I, in the Chapter 30 chart. *New in the upcoming Second Edition.*
+
+Clark, Gordon H. *Faith and Saving Faith* and *The Johannine Logos.* Excerpts printed in *The Trinity Review*, January-February 2004. https://www.trinityfoundation.org/PDF/The%20Trinity%20Review%20Review%20206%20What%20Is%20Saving%20Faith%20Clark.pdf. Quoted in Appendix I, in the Chapter 30 chart. *New in the upcoming Second Edition.*
+
 Crampton, W. Gary. "Does the Bible Contain Paradox?" *The Trinity Review* 76, November/December 1990. https://www.trinityfoundation.org/journal.php?id=76. Argues with Clark that Scripture contains no real paradox, and quotes Van Til and Clark on the question. The source of the Van Til and Clark quotations in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 Douma, Douglas. *The Presbyterian Philosopher: The Authorized Biography of Gordon H. Clark.* Eugene, OR: Wipf and Stock, 2017. The documentation of Clark's life and thought, including his unpublished Berkeleyan metaphysics; referenced in Appendices I and J.
+
+<!-- ED2:START -->
+
+Douma, Douglas. "Gordon Clark and the Salvation of Arminians." douglasdouma.com, October 3, 2016. https://www.douglasdouma.com/2016/10/03/gordon-clark-and-the-salvation-of-arminians/. The source of Clark's 1948 letter and of Hoeksema's 1919 position, quoted in Appendix I, in the Chapter 30 chart. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 Edwards, Jonathan. *Freedom of the Will.* 1754. Edwards' defense of the compatibility of moral necessity and moral agency. Referenced in Appendix A6.
 
@@ -241,6 +257,12 @@ Fortner, Don. *Basic Bible Doctrine.* Grace Baptist Church of Danville. Sovereig
 Fortner, Don. *Discovering Christ Day by Day.* Grace Baptist Church of Danville. Contains Fortner's explicit two-part formulation of prevenient grace (providential grace and preparatory grace). Quoted in Appendix A3.
 
 <!-- ED2:START -->
+
+Fortner, Don. *The Church of God.* Grace Baptist Church of Danville. On 2 John 9-11 and the preacher who must not be received; quoted in Appendix I, in the Chapter 30 chart. *New in the upcoming Second Edition.*
+
+Fortner, Don. *Discovering Christ in John.* Grace Baptist Church of Danville. "Salvation is not what you know, but Who you know" is quoted in Appendix I, in the Chapter 30 chart. *New in the upcoming Second Edition.*
+
+Fortner, Don. *Discovering Christ in Mark.* Grace Baptist Church of Danville. Page 386, where Fortner quotes Henry Mahan, is cited in Chapter 30. *New in the upcoming Second Edition.*
 
 Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the seven visions of Revelation as each covering the whole gospel age, from the first coming of Christ to the second. Quoted in Chapter 21, On Tattoos, on the name in the foreheads of God's servants, and in Chapter 28 on the fire of 2 Peter 3:10. *New in the upcoming Second Edition.*
 
@@ -266,7 +288,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. His comments on 2 John 1:9-10 are quoted in Appendix I, in the Chapter 30 chart. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 

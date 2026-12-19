@@ -807,6 +807,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Fortner, Don.** Sovereign grace Baptist preacher (1950-2020), pastor of Grace Baptist Church in Danville, Kentucky, for forty years, and author of *Basic Bible Doctrine* and the *Discovering Christ* commentaries. He rejected common grace, the offer and progressive sanctification, and held justification from the Father's decree in eternity. He also taught that free-will religion is "another gospel," which puts him on the other side of Chapter 30 from this book. See Common grace, Justification from eternity, Appendix I, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Formal equivalence.** The translation philosophy that renders the original text word-for-word into the target language as far as the target language allows, preserving wording and syntax. Examples include the KJV and the NASB. The framework holds this philosophy as differently faithful, not more faithful, than dynamic equivalence, and commends reading both together. See Appendix A1.
 
 **Four-layer model.** The framework's model of the human mind: (1) hardware (brain), (2) firmware (boot parameters/presuppositions beneath awareness), (3) operating system (the subconscious mind, which generates feelings and pre-propositional information), (4) application layer (conscious mind/thinking about thinking). See Chapter 17.

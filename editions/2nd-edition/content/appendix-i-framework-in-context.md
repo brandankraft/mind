@@ -19,6 +19,7 @@ The comparison is organized by doctrine. Each row identifies a major theological
 <figure><img src="grudem-portrait.jpg" alt="Wayne Grudem" /><figcaption>Wayne Grudem<br/>(b. 1948)</figcaption></figure>
 <figure><img src="hoeksema-portrait.jpg" alt="Herman Hoeksema" /><figcaption>Herman Hoeksema<br/>(1886-1965)</figcaption></figure>
 <figure><img src="reymond-portrait.jpg" alt="Robert L. Reymond" /><figcaption>Robert L. Reymond<br/>(1932-2013)</figcaption></figure>
+<figure><img src="fortner-portrait.jpg" alt="Don Fortner" /><figcaption>Don Fortner<br/>(1950-2020)</figcaption></figure>
 <figure><img src="kraft-portrait.jpg" alt="Brandan Kraft" /><figcaption>Brandan Kraft<br/>(b. 1975)</figcaption></figure>
 </div>
 
@@ -44,6 +45,14 @@ The comparison is organized by doctrine. Each row identifies a major theological
 
 <!-- ED2:END -->
 
+<!-- ED2:START Don Fortner paragraph in "The Systems Compared," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+**Don Fortner (1950-2020).** Sovereign grace Baptist. Pastor of Grace Baptist Church in Danville, Kentucky, for forty years, from 1980 until his death. Author of *Basic Bible Doctrine* and of the *Discovering Christ* commentaries, from Genesis to Revelation. A preacher more than a systematician: his doctrine is in sermons written for the pew. Rejected common grace, the offer, and progressive sanctification. Held justification from the Father's decree in eternity. Amillennial, and read Revelation as seven visions of the gospel age. The author of this book read him for years and thanked him for it before he died.
+
+<!-- ED2:END -->
+
 **Brandan Kraft (b. 1975).** Operational idealist. Supralapsarian. Author of *A Thought in the Mind of God* (2026). Named Modified Covenant Theology (MCT) around 2004. The framework integrates sovereign-grace monergistic soteriology with operational-idealism metaphysics, simulation cosmology, and the firmware-flash diagnostic of regeneration. Rejects federal headship. Rejects common grace and the well-meant offer as classically formulated. Holds eternal justification (Gill's position) as ontological rather than merely decretal. Affirms two-seeds anthropology, the image of God in the elect alone, and heaven and hell as the same authored reality experienced through different firmware. Rejects the Augustinian inheritance of Plato's *God is not the author of sin* ethic on the authority of Isaiah 45:7. Starts systematic theology from an ontological axiom (*everything that exists is a thought in the mind of God*) rather than from an epistemological axiom. The framework's distinctive contribution is integrative: the sharpest sovereign-grace soteriology combined with the widest-arms ecclesiology, both grounded in the operational-idealism substrate that no prior systematic theology has used. This framework is his.
 
 ## Doctrine by Doctrine
@@ -52,15 +61,15 @@ The comparison is organized by doctrine. Each row identifies a major theological
 
 This is the chart that explains every other chart. Every difference in theology, soteriology, ecclesiology, and eschatology between the framework and the Reformed tradition traces back to this table. The building is different because the ground is different.
 
-| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Kraft |
-|----------|------|-------|---------|--------|----------|---------|-------|
-| Nature of reality | Realist | Realist in print; privately a Berkeleyan idealist[^i-clark-idealist] | Realist | Realist | Realist | Realist | Operational idealism |
-| God's relationship to creation | Sustains from outside | Sustains from outside | Sustains from outside | Sustains from outside | Sustains from outside | Sustains it, through Christ | Thinks creation at every moment |
-| Physical/spiritual distinction | Dualist | Dualist | Dualist | Dualist | Dualist | Dualist (dichotomy) | One substance, two rendering modes |
-| "God is not the author of sin" | Affirmed and defended | Affirmed (God the cause, not author)[^i-clark-cause] | Affirmed | Affirmed | Questioned but retained | Affirmed (God the decretal Cause, not author)[^i-reymond-cause] | Rejected (Isa 45:7)[^i-cheung] |
-| Starting point | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Ontological[^i-ontological] |
-| The sentence | None | None | None | None | None | None | See below |
-| Role of Scripture | Starting axiom | Starting axiom | Axiom + natural revelation | Axiom + general revelation | Starting axiom | Starting axiom (*pou sto*) | The source the sentence is derived from |
+| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-------|
+| Nature of reality | Realist | Realist in print; privately a Berkeleyan idealist[^i-clark-idealist] | Realist | Realist | Realist | Realist | Realist | Operational idealism |
+| God's relationship to creation | Sustains from outside | Sustains from outside | Sustains from outside | Sustains from outside | Sustains from outside | Sustains it, through Christ | Sustains and rules from outside | Thinks creation at every moment |
+| Physical/spiritual distinction | Dualist | Dualist | Dualist | Dualist | Dualist | Dualist (dichotomy) | Trichotomist (body, soul, spirit) | One substance, two rendering modes |
+| "God is not the author of sin" | Affirmed and defended | Affirmed (God the cause, not author)[^i-clark-cause] | Affirmed | Affirmed | Questioned but retained | Affirmed (God the decretal Cause, not author)[^i-reymond-cause] | Affirmed -- "the author of the good which he accomplishes by overruling sin" | Rejected (Isa 45:7)[^i-cheung] |
+| Starting point | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Ontological[^i-ontological] |
+| The sentence | None | None | None | None | None | None | None | See below |
+| Role of Scripture | Starting axiom | Starting axiom | Axiom + natural revelation | Axiom + general revelation | Starting axiom | Starting axiom (*pou sto*) | Starting axiom | The source the sentence is derived from |
 
 [^i-cheung]: One contemporary writer deserves naming here. Vincent Cheung, a Clarkian occasionalist, has affirmed outright that God is the author of sin and dismissed the author/cause distinction as wordplay (*The Author of Sin*, 2014). The framework honors the candor -- he is, as far as I can find, the one prior writer who refused the hedge in print. The difference is route and reach: Cheung affirms the proposition from within Clark's epistemological scripturalism while retaining the traditional fall narratives for Satan and Adam; the framework derives it from the rendering ontology and follows it all the way down -- Satan created evil, Adam created sinful, every frame authored. He asserted the proposition and left the rest of the old system standing. This book rebuilds the whole system around it.
 
@@ -80,12 +89,12 @@ Clark came the closest. His insistence that all truth is propositional, and that
 
 ### The Decrees of God
 
-| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Kraft |
-|----------|------|-------|---------|--------|----------|---------|-----|
-| Order of decrees | Supralapsarian[^i-gill-supra] | Supralapsarian | Infralapsarian | Varies | Supralapsarian | Supralapsarian -- his own "consistent" order[^i-reymond-supra] | Supralapsarian - the ONLY true supralapsarian system |
-| God authors evil | Decrees evil; denies authorship | Cause of sin, not author | Cautious - "permits" | No - "permits" | Decrees evil; denies authorship | Decretal cause; denies authorship; no "bare permission" | Yes - "permission is sovereignty with plausible deniability" |
-| Equal ultimacy | Implied | Yes | Denied | Denied | Yes | Yes -- but not identical causality | Yes - explicit and unapologetic |
-| Providence | Active, continuous | Active | Active but with secondary causes | Active with secondary causes | Active, continuous | Active, with second causes | Active - God thinks reality into existence at every moment |
+| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-----|
+| Order of decrees | Supralapsarian[^i-gill-supra] | Supralapsarian | Infralapsarian | Varies | Supralapsarian | Supralapsarian -- his own "consistent" order[^i-reymond-supra] | Not named -- the fall foreordained for the elect's sake | Supralapsarian - the ONLY true supralapsarian system |
+| God authors evil | Decrees evil; denies authorship | Cause of sin, not author | Cautious - "permits" | No - "permits" | Decrees evil; denies authorship | Decretal cause; denies authorship; no "bare permission" | Ordains the fall; denies authorship | Yes - "permission is sovereignty with plausible deniability" |
+| Equal ultimacy | Implied | Yes | Denied | Denied | Yes | Yes -- but not identical causality | Yes -- reprobation "as much a part of God's decree" | Yes - explicit and unapologetic |
+| Providence | Active, continuous | Active | Active but with secondary causes | Active with secondary causes | Active, continuous | Active, with second causes | Active -- "He who predestinated all things" | Active - God thinks reality into existence at every moment |
 
 
 [^i-gill-supra]: A label Gill himself refused to wear cleanly. In the *Body of Doctrinal Divinity* ("Of Predestination") he weighed the two schemes and answered, "for my own part, I think both may be taken in" -- men considered as not yet created in the decree of the end, as created and fallen in the decree of the means. Supralapsarian where the plan begins, infralapsarian where the details get pressed. That is the very move Chapter 5 diagnoses, performed by the framework's closest predecessor. He is classed supralapsarian here by the shape of his system -- eternal justification, election before any consideration of the fall, no free offer -- and because the decree of the end is where a man's lapsarianism actually lives.
@@ -94,22 +103,24 @@ Clark came the closest. His insistence that all truth is propositional, and that
 
 ### The Person and Work of Christ
 
-| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Kraft |
-|----------|------|-------|---------|--------|----------|---------|-----|
-| Atonement | Particular | Particular | Particular | Particular (with universal aspects) | Particular | Particular (definite) | Particular - the thought rendered in blood |
-| Justification | From eternity | At faith | At faith | At faith | From eternity[^i-hoeksema-justif] | At faith[^i-reymond-justif] | From eternity - God NEVER viewed His people as condemned |
-| Active obedience | Yes | Yes | Yes | Yes | Yes[^i-hoeksema-active] | Yes -- he calls it "preceptive" | Yes - far more than Sinai compliance |
-| Federal headship | Yes | Yes | Yes | Yes | Yes | Yes -- immediate imputation | Rejected - God creates each person sinful directly |
+| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-----|
+| Atonement | Particular | Particular | Particular | Particular (with universal aspects) | Particular | Particular (definite) | Particular | Particular - the thought rendered in blood |
+| Justification | From eternity | At faith | At faith | At faith | From eternity[^i-hoeksema-justif] | At faith[^i-reymond-justif] | From eternity, in the Father's decree -- then at Calvary, in conversion, and before men[^i-fortner-justif] | From eternity - God NEVER viewed His people as condemned |
+| Active obedience | Yes | Yes | Yes | Yes | Yes[^i-hoeksema-active] | Yes -- he calls it "preceptive" | Yes | Yes - far more than Sinai compliance |
+| Federal headship | Yes | Yes | Yes | Yes | Yes | Yes -- immediate imputation | Yes -- Adam "federal head and representative of all men" | Rejected - God creates each person sinful directly |
+
+[^i-fortner-justif]: "If we are justified, we are justified by the decree of God the Father in eternity, by the death of God the Son at Calvary, by the declaration of God the Holy Spirit in conversion, and by the display of good works before men." Don Fortner, *Basic Bible Doctrine*, chap. 39, "Fourfold Justification." *New in the upcoming Second Edition.*
 
 ### Salvation
 
-| Doctrine         | Gill        | Clark       | Berkhof     | Grudem      | Hoeksema    | Reymond                                                    | Kraft                       |
-| ---------------- | ----------- | ----------- | ----------- | ----------- | ----------- | ---------------------------------------------------------- | --------------------------- |
-| Common grace     | Denied      | Denied      | Affirmed    | Affirmed    | Denied      | Affirmed                                                   | Denied                      |
-| Well-meant offer | Denied      | Denied      | Affirmed    | Affirmed    | Denied      | Sincere offer, yes; unfulfilled desire, no[^i-reymond-offer] | Denied                      |
-| Faith as duty    | Disputed    | Gift (assent) | Affirmed    | Affirmed    | Affirmed    | Affirmed -- and a gift[^i-reymond-duty]                     | Denied -- gift, not duty    |
-| Sanctification   | Progressive | Progressive | Progressive | Progressive | Progressive | Definitive and progressive                                 | Positional and continuous   |
-| Preservation     | Yes         | Yes         | Yes         | Yes         | Yes         | Yes                                                        | Yes -- from eternity        |
+| Doctrine         | Gill        | Clark       | Berkhof     | Grudem      | Hoeksema    | Reymond                                                    | Fortner                                                    | Kraft                       |
+| ---------------- | ----------- | ----------- | ----------- | ----------- | ----------- | ---------------------------------------------------------- | ---------------------------------------------------------- | --------------------------- |
+| Common grace     | Denied      | Denied      | Affirmed    | Affirmed    | Denied      | Affirmed                                                   | Denied -- "a common delusion"                              | Denied                      |
+| Well-meant offer | Denied      | Denied      | Affirmed    | Affirmed    | Denied      | Sincere offer, yes; unfulfilled desire, no[^i-reymond-offer] | Denied -- the gospel "is not an offer"                     | Denied                      |
+| Faith as duty    | Disputed    | Gift (assent) | Affirmed    | Affirmed    | Affirmed    | Affirmed -- and a gift[^i-reymond-duty]                     | Affirmed -- "the responsibility of sinners to trust Christ" -- and a gift | Denied -- gift, not duty    |
+| Sanctification   | Progressive | Progressive | Progressive | Progressive | Progressive | Definitive and progressive                                 | Not progressive -- "We grow in grace, but not in holiness"[^i-fortner-sanct] | Positional and continuous   |
+| Preservation     | Yes         | Yes         | Yes         | Yes         | Yes         | Yes                                                        | Yes                                                        | Yes -- from eternity        |
 
 **The framework on salvation.** Common grace is denied: rain on the wicked is the increase of wrath, not grace (Ps 92:7). The well-meant offer is denied: the gospel is proclamation, not offer. Faith is a gift, not a duty; the framework stands alone on this against most of the Reformed tradition. Sanctification is positional in status (Christ IS the believer's holiness) and continuous in growth (the Spirit keeps teaching). Preservation runs from eternity, not just from conversion; the elect were preserved in Christ before they ever believed.
 
@@ -123,53 +134,57 @@ Clark came the closest. His insistence that all truth is propositional, and that
 
 [^i-reymond-duty]: "God commands all people everywhere to repent (Acts 17:30) and to put their faith in Christ." In the gospel it is "God himself, in the church's proclamation of his Word, who outwardly summons all classes of people to repentance unto life and to faith in Christ." Yet "faith in Jesus Christ is a gift of God." Reymond, *A New Systematic Theology*, chap. 19, on effectual calling and on saving faith; chap. 26, n. 40. *New in the upcoming Second Edition.*
 
+[^i-fortner-sanct]: "Does the Word of God teach the doctrine of progressive sanctification? As it is commonly taught by men, the answer is, No." Fortner, *Basic Bible Doctrine*, chap. 44, "Ye Are Sanctified." The words in the chart are from Fortner, *The Attributes of God*, on the holiness of God. *New in the upcoming Second Edition.*
+
 ### The Law
 
-| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Kraft |
-|----------|------|-------|---------|--------|----------|---------|-----|
-| Moral law binding | Yes (third use) | Yes (third use) | Yes (third use) | Yes in substance - via NT repetition, not third use[^i-grudem-law] | Yes (third use) | Yes (third use) | No - dead to ALL the law. Christ is the rule. |
-| Three divisions | Yes | Yes | Yes | Rejected - the Mosaic covenant ends as a whole | Yes | Moral and ceremonial distinguished[^i-reymond-law] | Rejected - the law is one unit |
-| Sabbath obligation | Ceremonial; ended in Christ. Lord's Day stands on apostolic practice | Transferred to Sunday | Transferred to Sunday | Not binding; the one commandment not repeated | Transferred to Sunday | Transferred to Sunday | Ended in Christ. The rest is Christ Himself. |
+| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-----|
+| Moral law binding | Yes (third use) | Yes (third use) | Yes (third use) | Yes in substance - via NT repetition, not third use[^i-grudem-law] | Yes (third use) | Yes (third use) | No -- free from "the yoke of the law's rule"; the love of Christ is the rule[^i-fortner-law] | No - dead to ALL the law. Christ is the rule. |
+| Three divisions | Yes | Yes | Yes | Rejected - the Mosaic covenant ends as a whole | Yes | Moral and ceremonial distinguished[^i-reymond-law] | Named (moral, ceremonial, civil); Christ fulfilled all three | Rejected - the law is one unit |
+| Sabbath obligation | Ceremonial; ended in Christ. Lord's Day stands on apostolic practice | Transferred to Sunday | Transferred to Sunday | Not binding; the one commandment not repeated | Transferred to Sunday | Transferred to Sunday | Ended in Christ -- "Christ is our Sabbath" | Ended in Christ. The rest is Christ Himself. |
 
 [^i-grudem-law]: Grudem's position, stated across the three law rows: the Mosaic covenant "is terminated" at the cross and "none of its laws are binding on Christians, at least not in any direct way" -- but most of the Ten Commandments are reaffirmed in the New Testament and bind on that ground, the Sabbath being the one commandment never repeated. He builds his ethics without the moral/civil/ceremonial division and without the Reformed third use. See Wayne Grudem, *Christian Ethics: An Introduction to Biblical Moral Reasoning* (Wheaton: Crossway, 2018), chap. 8.
 
 [^i-reymond-law]: Reymond drew the line in 1 Corinthians 7:19, "between the ethical and the ceremonial, that is, between the permanent and the temporary aspects of the law." The civil law gets no separate treatment as a third division. Reymond, *A New Systematic Theology*, chap. 19, on progressive sanctification. *New in the upcoming Second Edition.*
 
+[^i-fortner-law]: "Though in Christ we are free from the yoke of the law's rule and its curse, these requirements are never altered." Fortner, *Basic Bible Doctrine*, chap. 17, "The Will of God." Elsewhere: "The believer's rule of life is not the law of God, with its threats of judgment and wrath, but the love of God revealed in Christ." Fortner, *The Attributes of God*. *New in the upcoming Second Edition.*
+
 ### The Church
 
-| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Kraft |
-|----------|------|-------|---------|--------|----------|---------|-----|
-| Polity | Congregational | Presbyterian | Presbyterian | Congregational (plural elders) | Presbyterian/Reformed | Presbyterian | Participatory - no one-man pulpit |
-| Baptism | Believer's, immersion | Infant, sprinkling | Infant, sprinkling | Believer's | Infant | Infant, sprinkling or pouring | Believer's - mode is conscience. The sign is the Spirit. |
-| Baptismal regeneration | Denied | Denied | Denied | Denied | Denied | Denied | Denied - the error this framework exists to refute |
-| Women in ministry | Complementarian | Complementarian | Complementarian | Complementarian | Complementarian | Complementarian -- no women elders or deacons | Complementarian - but the pulpit shouldn't exist for anyone |
+| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-----|
+| Polity | Congregational | Presbyterian | Presbyterian | Congregational (plural elders) | Presbyterian/Reformed | Presbyterian | Pastoral rule by the Word -- congregational rule rejected | Participatory - no one-man pulpit |
+| Baptism | Believer's, immersion | Infant, sprinkling | Infant, sprinkling | Believer's | Infant | Infant, sprinkling or pouring | Believer's, immersion | Believer's - mode is conscience. The sign is the Spirit. |
+| Baptismal regeneration | Denied | Denied | Denied | Denied | Denied | Denied | Denied | Denied - the error this framework exists to refute |
+| Women in ministry | Complementarian | Complementarian | Complementarian | Complementarian | Complementarian | Complementarian -- no women elders or deacons | Complementarian -- no women preachers or deaconesses | Complementarian - but the pulpit shouldn't exist for anyone |
 
 ### Anthropology
 
-| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Kraft |
-|----------|------|-------|---------|--------|----------|---------|-----|
-| Image of God | Universal | Universal | Universal | Universal | Lost in the fall; only the formal capacity remains | Universal -- formal image kept, material image marred | Elect only |
-| Adam's original state | Created righteous, fell | Created righteous, fell | Created righteous, fell | Created righteous, fell | Created righteous, fell | Created righteous, fell | Created sinful - the fall revealed what was already there |
-| Origin of Satan | Fallen angel | Fallen angel | Fallen angel | Fallen angel | Fallen angel | Fallen angel -- but not "Lucifer"[^i-reymond-lucifer] | Created evil - never fell. Isaiah 14 is about Babylon. |
-| Two seeds (ontological) | Implied | Not addressed | Not addressed | Denied | Implied | Not addressed | Explicit - Genesis 3:15. Different thoughts in God's mind. |
+| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-----|
+| Image of God | Universal | Universal | Universal | Universal | Lost in the fall; only the formal capacity remains | Universal -- formal image kept, material image marred | Universal -- "terribly effaced since the fall" | Elect only |
+| Adam's original state | Created righteous, fell | Created righteous, fell | Created righteous, fell | Created righteous, fell | Created righteous, fell | Created righteous, fell | Created righteous, fell | Created sinful - the fall revealed what was already there |
+| Origin of Satan | Fallen angel | Fallen angel | Fallen angel | Fallen angel | Fallen angel | Fallen angel -- but not "Lucifer"[^i-reymond-lucifer] | Fallen angel (Lucifer) | Created evil - never fell. Isaiah 14 is about Babylon. |
+| Two seeds (ontological) | Implied | Not addressed | Not addressed | Denied | Implied | Not addressed | Implied -- election divides "the seed of the serpent and the seed of Christ" | Explicit - Genesis 3:15. Different thoughts in God's mind. |
 
 [^i-reymond-lucifer]: In his list of the devil's names, Reymond says that Satan is called Abaddon, Apollyon, Beelzebub and Belial, "but not Lucifer (Isa. 14:12, KJV)." He still writes of "Satan's downfall" and of "the angels who did fall." Reymond, *A New Systematic Theology*, chap. 17, in "Satan's Names and Titles"; chap. 18, on 1 Timothy 6:10; chap. 13. *New in the upcoming Second Edition.*
 
 ### Eschatology
 
-| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Kraft |
-|----------|------|-------|---------|--------|----------|---------|-----|
-| Millennium | Historic premill | Historic premill[^i-clark-premill] | Amillennial | Historic premill | Amillennial | Amillennial | Amillennial |
-| Revelation framework | Historicist | Not detailed | Amillennial-idealist | Futurist leanings | Amillennial | Progressive parallelism (amillennial) | Amillennial + partial preterism + historicism |
-| Final punishment | ECT, undifferentiated | ECT, undifferentiated | ECT, undifferentiated | ECT, undifferentiated | ECT, undifferentiated | ECT, in degrees | Curse of law and condemnation of gospel distinguished |
-| Nature of the fire | Analogical | Analogical | Analogical | Real, not pressed | Analogical | Figurative -- "not necessarily ... literal flame"[^i-reymond-fire] | Analogical -- God's presence through corrupt firmware |
-| Hell | Separate place, torment | Separate place, torment | Separate place, torment | Separate place, torment | Separate place, torment | Separate place, torment | Same reality as heaven, opposite firmware |
-| Heaven | Throne-worship; embodied | Throne-worship | Throne-worship | Throne-worship; embodied | Throne-worship | New heavens and new earth; "shall see his face" | Eschatological feast; full embodied life |
-| Saints reigning | Reign with Christ; separated geography | Reign with Christ | Separated final states | Reign in the new earth | Reign; separated geography | Reign with Christ now and for ever | Reign IN the same rendering, not from a distance |
-| The glass (1 Cor 13:12) | Not a category | Not a category | Not a category | Not a category | Not a category | Not a category | Comes down for everyone; opposite experience |
-| Resurrection body | Spiritual body | Glorified | Pauline categories | Glorified, continuous | Glorified | Glorified, transformed | More physical, not less |
-| Marriage in the resurrection | None contracted | Not developed | None | None | Not developed | Not addressed | No new marriages, but covenant companions persist |
-| Satan and demons | ECT in the lake | ECT | ECT | ECT | ECT | ECT in the lake | Quarantined |
+| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-----|
+| Millennium | Historic premill | Historic premill[^i-clark-premill] | Amillennial | Historic premill | Amillennial | Amillennial | Amillennial | Amillennial |
+| Revelation framework | Historicist | Not detailed | Amillennial-idealist | Futurist leanings | Amillennial | Progressive parallelism (amillennial) | Seven parallel visions of the gospel age | Amillennial + partial preterism + historicism |
+| Final punishment | ECT, undifferentiated | ECT, undifferentiated | ECT, undifferentiated | ECT, undifferentiated | ECT, undifferentiated | ECT, in degrees | ECT, in degrees | Curse of law and condemnation of gospel distinguished |
+| Nature of the fire | Analogical | Analogical | Analogical | Real, not pressed | Analogical | Figurative -- "not necessarily ... literal flame"[^i-reymond-fire] | Not pressed -- "everlasting hell, whatever that is!"[^i-fortner-fire] | Analogical -- God's presence through corrupt firmware |
+| Hell | Separate place, torment | Separate place, torment | Separate place, torment | Separate place, torment | Separate place, torment | Separate place, torment | Separate place, torment | Same reality as heaven, opposite firmware |
+| Heaven | Throne-worship; embodied | Throne-worship | Throne-worship | Throne-worship; embodied | Throne-worship | New heavens and new earth; "shall see his face" | New heavens and new earth -- "a new creation but not another creation" | Eschatological feast; full embodied life |
+| Saints reigning | Reign with Christ; separated geography | Reign with Christ | Separated final states | Reign in the new earth | Reign; separated geography | Reign with Christ now and for ever | Reign with Christ in heaven now | Reign IN the same rendering, not from a distance |
+| The glass (1 Cor 13:12) | Not a category | Not a category | Not a category | Not a category | Not a category | Not a category | Not a category | Comes down for everyone; opposite experience |
+| Resurrection body | Spiritual body | Glorified | Pauline categories | Glorified, continuous | Glorified | Glorified, transformed | Glorified -- body and soul reunited | More physical, not less |
+| Marriage in the resurrection | None contracted | Not developed | None | None | Not developed | Not addressed | None -- "no need for marriage and procreation" | No new marriages, but covenant companions persist |
+| Satan and demons | ECT in the lake | ECT | ECT | ECT | ECT | ECT in the lake | ECT in the lake | Quarantined |
 
 **The framework's distinctive eschatology.** The framework holds amillennialism on the millennium, partial preterism on the AD 70 fulfillment of much New Testament apocalyptic language, and historicism as the interpretive lens for Revelation, with an open hand on the specific date-mappings the historicist tradition has tried over the centuries. The sentence does not set dates. The framework distinguishes two consequences in the final state. The curse of the law is measured and proportional; Christ bore it fully for the elect. The condemnation of the gospel is eternal shame (Daniel 12:2); Christ did not bear it. Hell is not a separate location but the same rendering experienced through corrupt firmware, *"in the presence of the Lamb"* (Rev 14:10), which the elect experience as glory and the reprobate experience as fire. The fire itself is analogical; the Reformed tradition had the analogy, and the framework supplies the ontology the analogy was pointing at (Isa 33:14). Heaven is the eschatological feast (Isaiah 25:6, Rev 19:9), embodied and full: bodies, food, wine, reunion, work, intimacy, worship, covenant. Not a disembodied choir loft. The saints reign with Christ over the reprobate within the same creation, not from a separate geography (Rev 5:10, 20:6; 1 Cor 6:2-3; Dan 7:22, 27). The framework derives the *nature* of the reign; it does not derive the *experience* of it (1 Cor 2:9). The glass of 1 Cor 13:12 comes down for everyone in the final state, with opposite experience: glory for the elect with Christ's covering, horror for the reprobate exposed before the Lamb. The resurrection body is more physical, not less; Christ ate fish and walked through walls (Luke 24:42-43, John 20:19). A rendering upgrade, not an escape from matter. The legal register of marriage ends at death; the ontological register persists; covenant companions (*chaver*, Mal 2:14) carry into the new creation. Satan and the demons are quarantined, the fourth group outside the three-group final rendering. Chapters 27, 28, and 29 develop each of these in detail.
 
@@ -193,14 +208,16 @@ I stay with historicism because Revelation is a story, and a story goes somewher
 
 [^i-reymond-fire]: "I do not mean that hell is necessarily a place of literal flame. Doubtless much of the language of Scripture describing the unseen world must be understood figuratively. But figurative language, if it has any meaning at all (and it does), intends something literal," and here it means "at the very least unending conscious misery of immeasurable dimensions." Reymond, *A New Systematic Theology*, chap. 26, in "The New Testament Doctrine of Eternal Punishment." *New in the upcoming Second Edition.*
 
+[^i-fortner-fire]: "Eternal death is everlasting hell, whatever that is! It is not annihilation, but torment." Fortner, *Basic Bible Doctrine*, chap. 21, "God's Covenant with Adam." *New in the upcoming Second Edition.*
+
 ### Epistemology
 
-| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Kraft |
-|----------|------|-------|---------|--------|----------|---------|-----|
-| Starting point | Scripture | Scripture as axiom | Scripture + natural revelation | Scripture + general revelation | Scripture | Scripture as *pou sto* | The ontological sentence (derived from Scripture) |
-| Type of starting point | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Ontological |
-| All reasoning circular | Not addressed | Yes[^i-clark-circular] | Not addressed | Yes (ultimate authority) | Not addressed | Yes -- the evidentialist "too reasons circularly" | Yes |
-| Presuppositionalism | Not formalized | Yes (Clarkian) | Kuyper/Bavinck line - proofs are testimonia, not arguments | Presuppositional (soft)[^i-grudem-presup] | Not formalized | Yes -- with Clark, against Van Til | Yes -- boot parameters determine everything |
+| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-----|
+| Starting point | Scripture | Scripture as axiom | Scripture + natural revelation | Scripture + general revelation | Scripture | Scripture as *pou sto* | Scripture | The ontological sentence (derived from Scripture) |
+| Type of starting point | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Epistemological | Ontological |
+| All reasoning circular | Not addressed | Yes[^i-clark-circular] | Not addressed | Yes (ultimate authority) | Not addressed | Yes -- the evidentialist "too reasons circularly" | Not addressed | Yes |
+| Presuppositionalism | Not formalized | Yes (Clarkian) | Kuyper/Bavinck line - proofs are testimonia, not arguments | Presuppositional (soft)[^i-grudem-presup] | Not formalized | Yes -- with Clark, against Van Til | Not formalized -- "apologetics are useless" | Yes -- boot parameters determine everything |
 
 **The framework on epistemology.** The framework is the only system in this comparison that starts with what reality IS, not where to find truth. The ontological sentence is derived from Scripture (Heb 11:3, Col 1:17, Acts 17:28, Isa 45:7), so Scripture is not displaced; it is the source. Epistemology follows from ontology. All reasoning is circular because the system predicts its own rejection by those whose firmware has not been flashed. Presuppositionalism is not just a method but the framework's diagnostic of every human mind: the boot parameters determine what the application layer can recognize.
 
@@ -210,12 +227,42 @@ I stay with historicism because Revelation is a story, and a story goes somewher
 
 ### The Canon
 
-| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Kraft |
-|----------|------|-------|---------|--------|----------|---------|-----|
-| All 66 books equal | Yes | Yes | Yes | Yes | Yes | Yes -- though the disputed seven are "not as important"[^i-reymond-canon] | No - homologoumena and antilegomena. Some self-authenticate more clearly than others. |
-| James | Held without comment | Held without comment | Held without comment | Held fully | Held without comment | Held fully | Held but ranked. The weakest book does not override the strongest. |
+| Doctrine | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-----|
+| All 66 books equal | Yes | Yes | Yes | Yes | Yes | Yes -- though the disputed seven are "not as important"[^i-reymond-canon] | Yes | No - homologoumena and antilegomena. Some self-authenticate more clearly than others. |
+| James | Held without comment | Held without comment | Held without comment | Held fully | Held without comment | Held fully | Held fully -- James shows "the evidence of justification" | Held but ranked. The weakest book does not override the strongest. |
 
 [^i-reymond-canon]: Reymond held all twenty-seven New Testament books canonical and argued for the apostolic authority of the disputed ones. Even so, he opened his appendix on them by saying that the antilegomena, "namely, James, Hebrews, 2 Peter, 2 John, 3 John, Jude, and Revelation, were not as important, speaking comparatively, as the others." Reymond, *A New Systematic Theology*, appendix B, "The New Testament Antilegomena." *New in the upcoming Second Edition.*
+
+<!-- ED2:START "Chapter 30 -- Who Belongs to Christ?" chart, added in the Second Edition, December 2026 -->
+
+### Chapter 30 -- Who Belongs to Christ?
+
+*This chart is new in the upcoming Second Edition.*
+
+Chapter 30 asks who belongs to Christ, and how much a man has to get right before he does. Here is where each of these men stands, in his own words, and the words are in the notes. Where a man didn't speak to the question, the chart says so. Hoeksema's one entry comes from Douglas Douma, Clark's biographer, and the note says so.
+
+| Question | Gill | Clark | Berkhof | Grudem | Hoeksema | Reymond | Fortner | Kraft |
+|----------|------|-------|---------|--------|----------|---------|---------|-------|
+| Is the Arminian a Christian? | Not addressed | Yes -- "he must be a saved man"[^i-c30-clark] | Not addressed | Yes -- "another evangelical view"[^i-c30-grudem] | Yes, in 1919, as Douglas Douma reports it[^i-c30-hoeksema] | Yes -- "Arminian Christians"[^i-c30-reymond] | No -- free-will religion is "another gospel"[^i-c30-fortner] | Yes -- hate the doctrine, love the man in it |
+| What must a sinner believe? | The doctrine of Christ -- His person, offices and work[^i-c30-gill] | That Jesus is the Messiah | "Some idea of the fundamental truths of the gospel"[^i-c30-berkhof] | "Some knowledge of who Christ is and what he has done" | Not addressed | Knowledge, assent and trust, looking to Christ alone | The gospel of God's sovereign grace -- yet "not what you know, but Who you know" | Christ Himself -- that He died for *me* |
+| 2 John 10: whom do you refuse? | A preacher of a contrary doctrine of Christ -- kept from the pulpit and the house | Not addressed | Not addressed | "False teachers, not ... all individuals who hold false beliefs" | Not addressed | Docetic heretics -- disciplined, not executed | Every preacher who does not preach God's sovereignty | The teacher who denies Christ came in the flesh -- kept from the pulpit, not from the family |
+
+[^i-c30-gill]: Gill reads "the doctrine of Christ" as the doctrine "concerning his person as the Son of God, and as truly God," His offices, His incarnation, death and resurrection, and "atonement by his sacrifice, justification by his righteousness, and complete salvation by him." On verse 10 he applies the command to a man who comes "under the character of a preacher" and "preaches a contrary one": "neither into the house of God, suffer him not to preach there; nor into your own house." John Gill, *An Exposition of the New Testament*, on 2 John 1:9-10. *New in the upcoming Second Edition.*
+
+[^i-c30-clark]: "An Arminian may be a truly regenerate Christian; in fact, if he is truly an Arminian and not a Pelagian who happens to belong to an Arminian church, he must be a saved man. But he is not usually, and cannot consistently be assured of his salvation." Gordon H. Clark, *What Presbyterians Believe* (1956), 74, kept in *What Do Presbyterians Believe?* (1965). In a 1948 letter he wrote, "All sincere Arminians are predestinated, all persevere in grace, and are perfectly sanctified in heaven." Both are quoted in Douglas Douma, "Gordon Clark and the Salvation of Arminians," douglasdouma.com (October 3, 2016). On what a sinner must believe: "Everyone who believes in Jesus, believes that he is the Messiah, has eternal life." Clark, in the excerpts from *Faith and Saving Faith* and *The Johannine Logos* printed in *The Trinity Review*, January-February 2004. *New in the upcoming Second Edition.*
+
+[^i-c30-berkhof]: The knowledge in saving faith "need not be very comprehensive, though it should be sufficient to give the believer some idea of the fundamental truths of the gospel." Louis Berkhof, *Manual of Christian Doctrine* (1933), on the elements of saving faith. *New in the upcoming Second Edition.*
+
+[^i-c30-grudem]: Grudem heads his treatment "Another Evangelical View: the Arminian Position," "a major alternative position held by many evangelicals." Saving faith needs "some knowledge of who Christ is and what he has done," though "knowledge alone is not enough." And 2 John 10 "refers to false teachers, not to all individuals who hold false beliefs." Wayne Grudem, *Systematic Theology*, chaps. 16, 35 and 45. *New in the upcoming Second Edition.*
+
+[^i-c30-hoeksema]: Douglas Douma names "the ardent High Calvinists in the Protestant Reformed Churches," with "Herman Hoeksema among them," among the Reformed men who held that Arminians can be saved, and cites Hoeksema in *The Banner*, January 2, 1919. I haven't seen the 1919 article myself. Douma, "Gordon Clark and the Salvation of Arminians." *New in the upcoming Second Edition.*
+
+[^i-c30-reymond]: Reymond names "Amyraldian, Lutheran, and Arminian Christians" as those who hold a universal atonement (chap. 18). Saving faith is "comprised of three constituent elements: knowledge (notitia), assent (assensus), and trust (fiducia)," and as "special saving faith" it "looks to Jesus Christ alone" (chap. 19). On 2 John 10-11 he reads John's concern as "Gnostic docetism," and he says that "unrepentant heretics who do not leave the church should be disciplined," "by excommunication rather than execution" (chap. 22). Reymond, *A New Systematic Theology*. *New in the upcoming Second Edition.*
+
+[^i-c30-fortner]: "The Apostle Paul describes all legalistic, Arminian, free-will, works religion as 'another gospel,' the preaching of another god, another Jesus, another spirit, and another salvation." God "does not save sinners without the gospel, apart from the gospel, or by believing a false gospel." Fortner, *Basic Bible Doctrine*, chaps. 76 and 50. Yet in another place he wrote, "Salvation is not what you know, but Who you know." Fortner, *Discovering Christ in John*. On 2 John: "Any man who does not preach these things is not sent of God and must not be received, heard, or aided in any way by God's church (2 John 9-11)." Fortner, *The Church of God*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 ## The Augustinian Foundation
 
