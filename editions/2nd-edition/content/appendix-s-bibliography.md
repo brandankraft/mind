@@ -206,6 +206,8 @@ Council of Trent. *Decree concerning Purgatory.* Session 25, December 3-4, 1563.
 
 First Vatican Council. *Pastor Aeternus.* July 18, 1870. https://www.papalencyclicals.net/councils/ecum20.htm. Chapter 2, on Peter living and judging in the bishops of Rome, is quoted and answered in Appendix A5, On the Keys and the Rock. *New in the upcoming Second Edition.*
 
+International Theological Commission. *The Hope of Salvation for Infants Who Die Without Being Baptised.* Vatican City, 2007. Rome's own theologians on limbo; cited in Appendix A3, On Purgatory and Indulgences. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Cheung, Vincent. *The Author of Sin.* 2014. Essay collection by a Clarkian occasionalist; the one prior published affirmation that God is the author of sin without the author/cause hedge. Referenced in Appendix I.

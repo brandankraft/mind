@@ -30,6 +30,16 @@ Circumcision of the *heart*. This is the real circumcision. Physical circumcisio
 
 Paul could not be clearer. Real circumcision is *of the heart, in the spirit*. Not in the flesh. Not in the letter. Not in the outward sign. The real Jew is the one circumcised *inwardly*. The real sign of the covenant is the invisible work of the Spirit, not the visible application of water.
 
+<!-- ED2:START Romans 4:11 paragraphs in "The Sign of the Covenant," added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+The paedobaptist's strongest verse is about Abraham. *"And he received the sign of circumcision, a seal of the righteousness of the faith which he had yet being uncircumcised"* (Romans 4:11). Circumcision was a seal, they say, and baptism is the seal now, so put it on the children the way Israel did. Read the verse again. Abraham had the righteousness first. The sign came afterward to seal what God had already given him, and Paul's whole point is that the blessing came *"Not in circumcision, but in uncircumcision"* (Romans 4:10).
+
+So what seals the believer now? Paul answers that too: *"in whom also after that ye believed, ye were sealed with that holy Spirit of promise"* (Ephesians 1:13). And again, *"grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption"* (Ephesians 4:30). The seal of the New Covenant is the Spirit Himself, and no minister can put Him on anybody with water.
+
+<!-- ED2:END -->
+
 | | Paedobaptist | Credobaptist | This Framework |
 |---|---|---|---|
 | What is the sign of the New Covenant? | Water baptism (replaces circumcision) | Water baptism | The Holy Spirit Himself |

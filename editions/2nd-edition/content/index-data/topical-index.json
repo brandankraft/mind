@@ -68546,5 +68546,95 @@
    "Prayer to Jesus",
    "Intercession of Christ"
   ]
+ },
+ {
+  "term": "Apostasy",
+  "sub": "temporary faith: the stony ground (Matthew 13:20-21)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Jesus described one kind of these people in the parable of the sower.",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Perseverance of the saints"
+  ]
+ },
+ {
+  "term": "Apostasy",
+  "sub": "knowing the gospel without believing it (\"Are You Just Pretending?\")",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The other kind lives up in the application layer.",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Perseverance of the saints"
+  ]
+ },
+ {
+  "term": "Limbo",
+  "sub": "of the fathers and of infants, rejected",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Rome's theologians built two more rooms beside purgatory.",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Perseverance of the saints"
+  ]
+ },
+ {
+  "term": "Sealing of the Spirit",
+  "sub": "Romans 4:11: the sign followed the righteousness",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The paedobaptist's strongest verse is about Abraham.",
+    "section": "Chapter 22",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Visible and invisible church"
+  ]
+ },
+ {
+  "term": "Divine simplicity",
+  "sub": "one Mind, without Aristotle's act and potency",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "they meant that He has no parts",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Simplicity that is in Christ"
+  ]
+ },
+ {
+  "term": "Communion of saints",
+  "sub": "the church militant and triumphant (Hebrews 12:22-24)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The church is bigger than the people in the room on Sunday.",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Visible and invisible church"
+  ]
  }
 ]

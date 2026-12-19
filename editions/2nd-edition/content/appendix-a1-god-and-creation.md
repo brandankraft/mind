@@ -31,6 +31,14 @@ And He is **jealous**. *"The LORD, whose name is Jealous, is a jealous God"* (Ex
 
 <!-- ED2:END -->
 
+<!-- ED2:START divine simplicity paragraph in "On the Attributes of God," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+The old theologians said that God is **simple**, and they meant that He has no parts. His love isn't one piece of Him and His justice another, pulling against each other. I believe that, and Moses said it first: *"Hear, O Israel: The LORD our God is one LORD"* (Deuteronomy 6:4). Thomas Aquinas defended it with Aristotle's act and potency, and I set that machinery aside later in this appendix. The framework gets there by a shorter road. God is one Mind, and every attribute is that same God seen from another side.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Verses Where God Repents" section, added in the Second Edition, December 2026 -->
 
 ## On the Verses Where God Repents

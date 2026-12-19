@@ -172,6 +172,20 @@ The institutional model didn't produce the spread of the gospel. The Spirit did.
 
 I'm not naive about this. I know that house churches can have problems too. Where two or three are gathered, there's politics. But the answer isn't to build a bigger institution. The answer is to trust the Spirit to do what He promised to do: guide His people into all truth, through the body functioning as a body.
 
+<!-- ED2:START "The Church in Heaven and on Earth" section, added in the Second Edition, December 2026 -->
+
+## The Church in Heaven and on Earth
+
+*This section is new in the upcoming Second Edition.*
+
+The church is bigger than the people in the room on Sunday. Paul bowed his knees to the Father *"Of whom the whole family in heaven and earth is named"* (Ephesians 3:15). It's one family, with part of it here and part of it home. The old theologians called the part on earth the church militant, because it's still fighting, and the part in heaven the church triumphant.
+
+Hebrews says that when we gather, we've come to both. *"But ye are come unto mount Sion, and unto the city of the living God, the heavenly Jerusalem, and to an innumerable company of angels, To the general assembly and church of the firstborn, which are written in heaven, and to God the Judge of all, and to the spirits of just men made perfect, And to Jesus the mediator of the new covenant"* (Hebrews 12:22-24). The house church with eleven people in it belongs to that assembly, along with every saint who has died in the Lord, and those saints are already finished.
+
+That's a comfort when a church is small, and it's a comfort at a graveside. The believer we buried this week hasn't left the church. He has moved to the part of it that's done fighting.
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 <!-- ED2:START "The New Testament never commands it" objection, added in the Second Edition, December 2026 -->

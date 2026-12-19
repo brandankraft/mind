@@ -129,6 +129,18 @@ Never perish. No man pluck them. The security is absolute.
 
 What about the passages that warn against falling away? Hebrews 6:4-6. Hebrews 10:26-29. These are warnings directed at the reprobate who sit among the visible church. They describe people who have been *near* the truth (who have tasted, who have been enlightened, who have partaken of the Spirit's common operations) but who were never regenerated. The tasting is not the eating. The enlightening is not the firmware flash. They experienced the rendering of the truth without receiving the substance.
 
+<!-- ED2:START "stony ground" and "pretending" paragraphs in "On Apostasy and Perseverance," added in the Second Edition, December 2026 -->
+
+*The next three paragraphs are new in the upcoming Second Edition.*
+
+Jesus described one kind of these people in the parable of the sower. *"But he that received the seed into stony places, the same is he that heareth the word, and anon with joy receiveth it; Yet hath he not root in himself, but dureth for a while: for when tribulation or persecution ariseth because of the word, by and by he is offended"* (Matthew 13:20-21). The joy was real. It came up from the operating system the way feelings do, as I described in Chapter 17, and there was no root underneath it. John tells us the same thing about a crowd in Jerusalem: *"many believed in his name, when they saw the miracles which he did. But Jesus did not commit himself unto them, because he knew all men"* (John 2:23-24).
+
+The other kind lives up in the application layer. In 2020 I wrote an article called "Are You Just Pretending?" I said there that in college I passed exams in physics, matrix algebra, and calculus that I didn't care to learn, and that I forgot the material as soon as the course was over. I've known men who treated the gospel the same way. They studied it, debated it, and defended it with a zeal that nobody could deny, and some of them are avowed atheists today. Two of them were close friends of mine, and they fooled me completely. They knew the gospel well enough to pass any test, and they never believed it. Paul describes the type: *"He is proud, knowing nothing, but doting about questions and strifes of words, whereof cometh envy, strife, railings, evil surmisings"* (1 Timothy 6:4).
+
+Joy in the operating system can fool a man, and so can a sharp argument at the application layer. The new birth happens at the firmware, and only the Spirit reaches it. When a man like that falls away, he shows what he was all along: *"They went out from us, but they were not of us"* (1 John 2:19). I wrote at the end of that article that I look at those men, and then at the men who act the way they did, and then at myself, and I tremble. I still do.
+
+<!-- ED2:END -->
+
 The elect hear these warnings and tremble, because the old firmware is still running and the proximity to danger feels real. But the new firmware holds. And the Shepherd doesn't lose sheep.
 
 **For further study:** Ps. 37:24; Ps. 89:30-34; Ps. 125:1-2; Jer. 32:40; Matt. 24:24; John 6:39-40; John 17:11-12; Rom. 8:28-30; 1 Cor. 1:8-9; Phil. 1:6; 2 Tim. 2:19; 1 Pet. 1:5; 1 John 2:19; Jude 24-25.
@@ -188,6 +200,8 @@ Rome leans on two texts. The catechism cites 2 Maccabees 12:46, where Judas Macc
 Rome is at least consistent. If holiness is something a believer has to grow into, then death catches nearly all of us unfinished, and someone has to finish the job. The Protestants who teach progressive sanctification keep Rome's premise and refuse her conclusion. The logical end of progressive sanctification is Roman purgatory. The framework denies the premise. The believer's holiness is Christ's own, complete the day he first believed (Chapter 18), and the elect were justified from eternity (Chapter 15). Nothing is left to purge, because nothing was ever left on the believer's account.
 
 Nor is there a treasury. Christ told His disciples that the best servant who has done everything he was commanded can only say, *"We are unprofitable servants: we have done that which was our duty to do"* (Luke 17:10). No saint ever had merit to spare for anyone else. And the righteousness of Christ isn't a bank account that the church draws on and hands out in portions. It is imputed whole to every one of His people (Chapter 15).
+
+Rome's theologians built two more rooms beside purgatory. One was the limbo of the fathers, where they said Abraham and the saints of the Old Testament waited until Christ came to bring them out. The other was the limbo of infants, for babies who died without baptism. Rome never made the second one a dogma, and in 2007 a commission of her own theologians wrote that there were serious grounds to hope that those infants are saved.[^a3-itc-limbo] Scripture needs neither room. Jesus said that the beggar was carried to Abraham's bosom, and that there *"he is comforted"* (Luke 16:25). Abraham wasn't waiting in a cell. And I said earlier in this appendix that all infants who die in infancy are elect, with water or without it.
 
 The Eastern Orthodox and the Oriental churches, the Copts among them, reject purgatory as Rome defines it, but they also pray for the dead. A prayer for the dead in Christ asks God for something they already have.
 
@@ -586,3 +600,5 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-luther]: Martin Luther, *Ninety-five Theses* (1517), theses 27 and 82, English translation at luther.de. *New in the upcoming Second Edition.*
 
 [^a3-fortner-bbd]: Don Fortner, *Basic Bible Doctrine* (Danville, KY: Grace Baptist Church of Danville), chap. 42, "Questions About Forgiveness." *New in the upcoming Second Edition.*
+
+[^a3-itc-limbo]: International Theological Commission, *The Hope of Salvation for Infants Who Die Without Being Baptised* (Vatican City, 2007). *New in the upcoming Second Edition.*
