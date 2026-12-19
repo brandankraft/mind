@@ -7209,5 +7209,21 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Stewardship",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A steward runs a house that belongs to somebody else.",
+    "section": "Appendix A8",
+    "edition": 2
+   },
+   {
+    "phrase": "That's a question of stewardship.",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ]
  }
 ]

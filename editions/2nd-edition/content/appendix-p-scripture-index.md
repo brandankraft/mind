@@ -404,6 +404,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Proverbs 4:18 - Ch. 9
 - Proverbs 4:23 - Ch. 17 (Ed. 2)
 - Proverbs 5:18-19 - App. A7
+- Proverbs 6:8 - App. A8 (Ed. 2)
 - Proverbs 8:31 - App. J (Ed. 2)
 - Proverbs 11:13 - App. A10 (Ed. 2)
 - Proverbs 12:10 - App. A1
@@ -417,6 +418,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Proverbs 16:18 - Ch. 14
 - Proverbs 18:13 - App. N (Ed. 2)
 - Proverbs 18:17 - Preface
+- Proverbs 22:1 - App. A8 (Ed. 2)
+- Proverbs 22:7 - App. A8 (Ed. 2)
 - Proverbs 23:2 - App. A7
 - Proverbs 23:7 - Ch. 25, Ch. 28, App. E
 - Proverbs 23:21 - App. A7
@@ -775,6 +778,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 15:4 - App. A5 (Ed. 2)
 - Luke 15:20 - App. A1, App. A10 (Ed. 2)
 - Luke 16:2 - Ch. 21 (Ed. 2)
+- Luke 16:10 - App. A8 (Ed. 2)
 - Luke 16:22-23 - App. A3
 - Luke 16:23-24 - App. A3 (Ed. 2)
 - Luke 16:26 - Ch. 28 (Ed. 2), App. A3 (Ed. 2)
@@ -1162,6 +1166,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 14:5 - App. A7
 - Romans 14:5-6 - Ch. 21
 - Romans 14:9 - Ch. 19
+- Romans 14:12 - App. A8 (Ed. 2)
 - Romans 14:17 - Ch. 21
 - Romans 14:23 - Ch. 21 (Ed. 2), App. A7
 - Romans 15:7 - App. N (Ed. 2)
@@ -1192,6 +1197,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 3:12-15 - App. A3
 - 1 Corinthians 3:15 - App. A3 (Ed. 2)
 - 1 Corinthians 3:19 - Ch. 26 (Ed. 2)
+- 1 Corinthians 4:1-2 - App. A8 (Ed. 2)
 - 1 Corinthians 4:7 - Ch. 30, App. A10, App. A8 (Ed. 2)
 - 1 Corinthians 4:17 - Ch. 23 (Ed. 2)
 - 1 Corinthians 5:4 - App. A5 (Ed. 2)
@@ -1379,6 +1385,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 4:11-12 - App. A1 (Ed. 2)
 - Ephesians 4:25 - App. A1 (Ed. 2), App. A8 (Ed. 2)
 - Ephesians 4:30 - App. A1, App. A4 (Ed. 2)
+- Ephesians 5:16 - App. A8 (Ed. 2)
 - Ephesians 5:18 - App. A4, App. A7
 - Ephesians 5:18-19 - Ch. 17 (Ed. 2)
 - Ephesians 5:21 - App. A7
@@ -1547,6 +1554,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 2:14-17 - Ch. 9
 - Hebrews 2:17 - App. A1
 - Hebrews 2:18 - App. A1 (Ed. 2)
+- Hebrews 3:6 - App. A8 (Ed. 2)
 - Hebrews 4:3 - App. A1
 - Hebrews 4:9-10 - App. A1
 - Hebrews 4:12 - Ch. 17 (Ed. 2), App. A4
@@ -1636,6 +1644,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 3:20 - Ch. 22 (Ed. 2)
 - 1 Peter 3:21 - Ch. 22 (Ed. 2)
 - 1 Peter 4:9 - App. A5 (Ed. 2)
+- 1 Peter 4:10 - App. A8 (Ed. 2)
 - 1 Peter 4:17 - App. A3 (Ed. 2)
 - 1 Peter 5:1-3 - Ch. 23, App. A5
 - 1 Peter 5:2-3 - App. A5 (Ed. 2)

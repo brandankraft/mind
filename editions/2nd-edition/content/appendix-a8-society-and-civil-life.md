@@ -301,6 +301,28 @@ The framework says: stewardship, not ownership. Everything is a thought in God's
 
 **For further study:** Deut. 8:17-18; Job 1:21; Ps. 24:1; Ps. 50:10-12; Prov. 11:24-25; Prov. 30:8-9; Eccl. 5:10; Matt. 6:19-21; Matt. 6:24; Matt. 6:33; Luke 12:15-21; Luke 16:13; 1 Tim. 6:6-10; 1 Tim. 6:17-19; James 2:5.
 
+<!-- ED2:START "On Stewardship" section, added in the Second Edition, December 2026 -->
+
+## On Stewardship
+
+*This section is new in the upcoming Second Edition.*
+
+*"Let a man so account of us, as of the ministers of Christ, and stewards of the mysteries of God. Moreover it is required in stewards, that a man be found faithful"* (1 Corinthians 4:1-2).
+
+A steward runs a house that belongs to somebody else. He handles the money, feeds the household, and keeps the place in order, and none of it is his. I said in the last section that we hold everything as stewards and own nothing. Everything you have is a thought in God's mind that He put in your hands for your part of the story. Paul asks, *"what hast thou that thou didst not receive?"* (1 Corinthians 4:7).
+
+That starts with money. Provide for your own house, because Paul says that the man who doesn't *"hath denied the faith, and is worse than an infidel"* (1 Timothy 5:8). Be careful with debt, because *"the borrower is servant to the lender"* (Proverbs 22:7). Put something back for the lean years, the way the ant *"gathereth her food in the harvest"* (Proverbs 6:8). And give as the Spirit leads you, which I take up below under tithing.
+
+It covers your body and your name, and you only get one of each. I said in Chapter 21 that a tattoo is lawful and unwise, because a face is hard to change and a job is hard to replace. Appendix A7 takes up tobacco, alcohol, and the rest of what we do to the body God gave us. Solomon said, *"A good name is rather to be chosen than great riches"* (Proverbs 22:1).
+
+It covers your time: *"Redeeming the time, because the days are evil"* (Ephesians 5:16). And it covers whatever gift God gave you. Peter says, *"As every man hath received the gift, even so minister the same one to another, as good stewards of the manifold grace of God"* (1 Peter 4:10). The preacher's gift belongs to the people who hear him, and so does the musician's and the bookkeeper's. Each one was given for somebody else.
+
+Paul says that *"every one of us shall give account of himself to God"* (Romans 14:12). For the believer that account has already been answered. Christ was faithful *"as a son over his own house"* (Hebrews 3:6), where every one of us has been unfaithful, and His faithfulness is counted as ours. I said in Appendix A3 that the reward is Christ, and He is the same for every saint. We steward well because the house belongs to Somebody we love, and the people in it are depending on us right now: a wife, the children, a church, the neighbor. *"He that is faithful in that which is least is faithful also in much"* (Luke 16:10).
+
+**For further study:** Gen. 2:15; Ps. 24:1; Ps. 90:12; Prov. 6:6-8; Prov. 22:1; Prov. 22:7; Prov. 27:23-24; Matt. 25:14-30; Luke 12:42-48; Luke 14:28; Luke 16:1-13; Rom. 14:12; 1 Cor. 4:1-7; Eph. 5:15-16; 1 Tim. 5:8; Titus 1:7; Heb. 3:5-6; 1 Pet. 4:10.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Work and Wages" section, added in the Second Edition, December 2026 -->
 
 ## On Work and Wages
