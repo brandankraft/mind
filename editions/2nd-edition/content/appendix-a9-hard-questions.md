@@ -377,6 +377,22 @@ So the sign of Jonah stands. I don't have to settle which day of the week He die
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Cain's Wife" section, added in the Second Edition, December 2026 -->
+
+## On Cain's Wife
+
+*This section is new in the upcoming Second Edition.*
+
+*"And Cain knew his wife; and she conceived, and bare Enoch"* (Genesis 4:17). Where did she come from? Skeptics have asked it for a long time as if it caught the Bible out. At the Scopes trial in 1925 Clarence Darrow put the question to William Jennings Bryan, and Bryan told him he would leave the agnostics to hunt for her.
+
+Genesis answers it. Eve was *"the mother of all living"* (Genesis 3:20), and Adam *"begat sons and daughters"* (5:4). Cain was already afraid of other people when he was driven out: *"every one that findeth me shall slay me"* (4:14). Paul says God *"hath made of one blood all nations of men"* (Acts 17:26). If every person comes from one man and one woman, then the first marriages were between brothers and sisters, and Cain married one of his sisters or one of their daughters.
+
+Later the law forbade it. *"None of you shall approach to any that is near of kin to him"* (Leviticus 18:6), and a sister is named outright (18:9). The same chapter forbids marrying your father's sister (18:12), and Moses' own father had married his: *"Amram took him Jochebed his father's sister to wife; and she bare him Aaron and Moses"* (Exodus 6:20). Abraham married his half-sister: *"she is the daughter of my father, but not the daughter of my mother; and she became my wife"* (Genesis 20:12). Genesis never calls those marriages sin.
+
+An Author can write a family on the first pages of a story and draw the lines of kinship later, when the family has become nations. God wrote the first marriages, and He drew the line at Sinai, and the line holds. The skeptic thinks he has found a hole in the story. He has found the place where the story says it all began with one blood.
+
+<!-- ED2:END -->
+
 ## A Final Word
 
 Hard questions are hard because the framework is honest. Where the sentence gives a sharp answer, it gives one. Where the framework reaches the edge of revelation, it says so. The reader who came to this appendix looking for a system that never wavers will not find one. The reader who came looking for a framework that tells the truth about what Scripture reveals and where Scripture is silent has found the right book.

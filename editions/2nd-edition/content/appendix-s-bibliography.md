@@ -152,6 +152,8 @@ Aulen, Gustaf. *Christus Victor.* Translated by A. G. Hebert. London: SPCK, 1931
 
 <!-- ED2:START -->
 
+Barclay, Robert. *An Apology for the True Christian Divinity.* Latin, 1676; English, 1678. https://archive.org/details/apologyfortruech00barc_3. Proposition 3: the Scriptures "a secondary rule, subordinate to the Spirit." Answered in Appendix A4, On the Inner Light. *New in the upcoming Second Edition.*
+
 Barth, Karl. *Church Dogmatics* II/2, *The Doctrine of God.* Edited by G. W. Bromiley and T. F. Torrance. Edinburgh: T&T Clark. His doctrine of election, quoted through Olson and Koonz in Appendix A3, On Universalism. *New in the upcoming Second Edition.*
 
 Dorgan, Howard. *In the Hands of a Happy God: The "No-Hellers" of Central Appalachia.* Knoxville: University of Tennessee Press, 1997. A history of the Primitive Baptist Universalists. Cited in Appendix A3, On Universalism. *New in the upcoming Second Edition.*
@@ -291,6 +293,12 @@ Fortner, Don. *Discovering Christ in Luke.* Grace Baptist Church of Danville. On
 Fortner, Don. *Grace for Today.* Grace Baptist Church of Danville. The reading for January 26, that the miraculous apostolic gifts ceased with the apostolic age, is quoted in Appendix I, in The Spirit's Gifts chart. *New in the upcoming Second Edition.*
 
 Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the seven visions of Revelation as each covering the whole gospel age, from the first coming of Christ to the second. Quoted in Chapter 21, On Tattoos, on the name in the foreheads of God's servants, and in Chapter 28 on the fire of 2 Peter 3:10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+Fox, George. *Journal.* London, 1694. https://archive.org/details/georgefoxsjourn00nicogoog. The voice he heard in 1647, "There is one, even Christ Jesus, that can speak to thy condition." Appendix A4, On the Inner Light. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -765,6 +773,8 @@ United States. *Code of Federal Regulations,* Title 29, section 531.50. https://
 Vivekananda, Swami. "Paper on Hinduism." Read at the World's Parliament of Religions, Chicago, September 19, 1893. In *The Complete Works of Swami Vivekananda*, vol. 1. https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Addresses_at_The_Parliament_of_Religions/Paper_on_Hinduism. On the uncreated soul, karma and rebirth, and the "sin" of calling a man a sinner; quoted and answered in Appendix J, The Oldest Idealists. *New in the upcoming Second Edition.*
 
 Wesley, John. *Explanatory Notes upon the New Testament.* London, 1755. https://www.biblestudytools.com/commentaries/wesleys-explanatory-notes/acts/acts-10.html. On Acts 10:4, where he calls Cornelius an unbeliever whose prayers God accepted. Answered in Appendix A9, On the Prayers of the Lost. *New in the upcoming Second Edition.*
+
+Wesley, John. *A Plain Account of Christian Perfection.* London, 1766. https://archive.org/details/bim_eighteenth-century_a-plain-account-of-chris_wesley-john_1766. Sin "properly so called" and "improperly so called." Answered in Chapter 18, The Men Who Say They've Arrived. *New in the upcoming Second Edition.*
 
 *Westminster Confession of Faith.* 1646. https://www.ccel.org/ccel/anonymous/westminster3.i.xi.html. Chapter IX, "Of Free Will," sections 2 and 3: man in his state of innocency had freedom of will "but yet mutably," and by the fall "hath wholly lost all ability of will" to any spiritual good. Quoted in Chapter 11, Free Will Before the Fall. Chapter XXI, "Of Religious Worship," section 1, the regulative principle, https://www.ccel.org/ccel/anonymous/westminster3.i.xxiii.html, is quoted and answered in Appendix A5, On the Regulative Principle. *New in the upcoming Second Edition.*
 

@@ -154,6 +154,22 @@ Preaching like that made me miserable, because it kept me watching my own progre
 
 <!-- ED2:END -->
 
+<!-- ED2:START "The Men Who Say They've Arrived" section, added in the Second Edition, December 2026 -->
+
+## The Men Who Say They've Arrived
+
+*This section is new in the upcoming Second Edition.*
+
+Progressive sanctification has a far end, and some men have claimed to reach it. John Wesley taught that a believer can be made perfect in love in this life. In *A Plain Account of Christian Perfection* he made room for it by cutting sin in two. There is "sin properly so called, that is, a voluntary transgression of a known law," and there is "sin improperly so called, that is, an involuntary transgression of a divine law, known or unknown." He admitted that the second kind "needs the atoning blood," and that no perfection in this life is free of it. He only declined to call it sin.[^c18-wesley] In the century after him the holiness preachers called the moment of arrival the second blessing, Charles Finney taught entire sanctification at Oberlin, and the higher-life movement gave the church its slogan, "let go and let God."
+
+Look at what it took. Wesley's perfect man still needs the blood, and the only thing that changed is the name of what he needs it for. Every perfectionist has to make that move, because he can't raise himself to the law. In 2004 I said it about the men who make faith a duty, and it fits the perfectionist just as well: "they take God's law and lower it to their standards and their ability to keep it."[^c18-brandan-lower]
+
+The apostles never claimed to have arrived. John wrote to believers, *"If we say that we have no sin, we deceive ourselves, and the truth is not in us"* (1 John 1:8). Paul wrote near the end of his life, *"Not as though I had already attained, either were already perfect"* (Philippians 3:12). James put himself in the count: *"For in many things we offend all"* (James 3:2). Solomon asked the question that settles it: *"Who can say, I have made my heart clean, I am pure from my sin?"* (Proverbs 20:9).
+
+Wesley's text was *"Be ye therefore perfect, even as your Father which is in heaven is perfect"* (Matthew 5:48). The measure is the Father Himself, and no one climbs to that. The believer has it already, in Christ: *"For by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14). The rest waits for the resurrection, *"when he shall appear, we shall be like him; for we shall see him as he is"* (1 John 3:2). Until then the old firmware still runs (Chapter 17), and the wretched man is still in the room. This chapter said that progressive sanctification ends in pride or despair. Perfectionism is the pride, and the people sitting under it who never got their second blessing carry the despair.
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"Hebrews 12:14 commands believers to pursue holiness, proving sanctification is progressive."**
@@ -194,4 +210,6 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c18-bob-rome]: Robert R. Higby, post on the Pristine Grace forum, February 3, 2006. *New in the upcoming Second Edition.*
 
+[^c18-wesley]: John Wesley, *A Plain Account of Christian Perfection* (London, 1766). *New in the upcoming Second Edition.*
 
+[^c18-brandan-lower]: Brandan Kraft, post on the Pristine Grace forum, July 16, 2004, thread "The Ultimate 'Anti-Duty-Faith' Thread." *New in the upcoming Second Edition.*

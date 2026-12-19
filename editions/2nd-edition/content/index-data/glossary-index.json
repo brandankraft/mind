@@ -2607,6 +2607,17 @@
   ]
  },
  {
+  "term": "Inner light",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "called the Spirit's voice in a man the inward light",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Intercession",
   "locations": [
    {
@@ -3851,6 +3862,11 @@
    {
     "phrase": null,
     "section": "Chapter 18"
+   },
+   {
+    "phrase": "perfect in love in this life",
+    "section": "Chapter 18",
+    "edition": 2
    }
   ]
  },
@@ -4224,6 +4240,17 @@
    {
     "phrase": "quarantined. In computing, when malware is quarantined, it's not deleted. It's isolated",
     "section": "Appendix A2"
+   }
+  ]
+ },
+ {
+  "term": "Quietism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Madame Guyon and Archbishop",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ]
  },
@@ -4664,6 +4691,11 @@
    {
     "phrase": null,
     "section": "Chapter 18"
+   },
+   {
+    "phrase": "perfect in love in this life",
+    "section": "Chapter 18",
+    "edition": 2
    }
   ]
  },

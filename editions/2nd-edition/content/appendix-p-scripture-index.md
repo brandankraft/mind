@@ -37,13 +37,17 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 3:16 - Ch. 3
 - Genesis 3:17-18 - Ch. 3
 - Genesis 3:19 - Ch. 3, App. A11, App. A6 (Ed. 2)
+- Genesis 3:20 - App. A9 (Ed. 2)
 - Genesis 3:21 - App. A1, App. A6
 - Genesis 3:22 - Ch. 11, App. A1, App. A9 (Ed. 2)
 - Genesis 3:24 - App. A9 (Ed. 2)
 - Genesis 4:1 - Ch. 12 (Ed. 2)
 - Genesis 4:10 - Ch. 14
+- Genesis 4:14 - App. A9 (Ed. 2)
+- Genesis 4:17 - App. A9 (Ed. 2)
 - Genesis 4:19-23 - App. A7 (Ed. 2)
 - Genesis 4:25 - Ch. 12 (Ed. 2)
+- Genesis 5:4 - App. A9 (Ed. 2)
 - Genesis 5:27 - App. A9 (Ed. 2)
 - Genesis 5:32 - App. A9 (Ed. 2)
 - Genesis 6:2 - App. A2
@@ -82,6 +86,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 18:8 - App. A2
 - Genesis 18:20 - Ch. 14
 - Genesis 18:25 - App. A1 (Ed. 2), App. A3 (Ed. 2)
+- Genesis 20:12 - App. A9 (Ed. 2)
 - Genesis 22:1 - Ch. 13 (Ed. 2)
 - Genesis 22:14 - App. A1
 - Genesis 24:58 - App. A7 (Ed. 2)
@@ -111,6 +116,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 3:14-15 - App. A1
 - Exodus 3:15 - Ch. 6 (Ed. 2), App. A1
 - Exodus 4:11 - Ch. 13, App. A11, App. A7 (Ed. 2), App. N
+- Exodus 6:20 - App. A9 (Ed. 2)
 - Exodus 7:3 - Ch. 13, App. A9
 - Exodus 7:11 - App. A2 (Ed. 2)
 - Exodus 7:12 - App. A2 (Ed. 2)
@@ -147,6 +153,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Leviticus 10:1-2 - App. A5 (Ed. 2)
 - Leviticus 16:5 - App. A3 (Ed. 2)
 - Leviticus 16:22 - Ch. 9
+- Leviticus 18:6 - App. A9 (Ed. 2)
+- Leviticus 18:9 - App. A9 (Ed. 2)
+- Leviticus 18:12 - App. A9 (Ed. 2)
 - Leviticus 19:28 - Ch. 21 (Ed. 2)
 - Leviticus 25:44-46 - App. A8 (Ed. 2)
 
@@ -439,6 +448,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Proverbs 16:18 - Ch. 14
 - Proverbs 18:13 - App. N (Ed. 2)
 - Proverbs 18:17 - Preface
+- Proverbs 20:9 - Ch. 18 (Ed. 2)
 - Proverbs 22:1 - App. A8 (Ed. 2)
 - Proverbs 22:6 - App. A7 (Ed. 2)
 - Proverbs 22:7 - App. A8 (Ed. 2)
@@ -472,7 +482,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Isaiah**
 
 - Isaiah 8:19-20 - App. A9 (Ed. 2)
-- Isaiah 8:20 - Ch. 26 (Ed. 2), App. A12, App. N (Ed. 2)
+- Isaiah 8:20 - Ch. 26 (Ed. 2), App. A4 (Ed. 2), App. A12, App. N (Ed. 2)
 - Isaiah 9:7 - Ch. 8
 - Isaiah 11:6-9 - App. A1, App. A12
 - Isaiah 11:9 - App. A9
@@ -527,7 +537,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Jeremiah 13:23 - Ch. 25
 - Jeremiah 13:26 - App. A6
 - Jeremiah 16:2 - App. A7
-- Jeremiah 17:9 - Ch. 17, Ch. 25, App. A7 (Ed. 2)
+- Jeremiah 17:9 - Ch. 17, Ch. 25, App. A4 (Ed. 2), App. A7 (Ed. 2)
 - Jeremiah 17:10 - Ch. 17 (Ed. 2)
 - Jeremiah 23:6 - Ch. 15, App. A1
 - Jeremiah 29:11 - Ch. 6 (Ed. 2)
@@ -644,7 +654,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 5:39 - App. A8
 - Matthew 5:44 - App. A10 (Ed. 2)
 - Matthew 5:45 - Ch. 19, App. A10 (Ed. 2)
-- Matthew 5:48 - Ch. 20
+- Matthew 5:48 - Ch. 18 (Ed. 2), Ch. 20
 - Matthew 6:5 - Ch. 21
 - Matthew 6:6 - Ch. 21
 - Matthew 6:8 - Ch. 21, App. A11
@@ -976,6 +986,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 15:19 - App. A3 (Ed. 2)
 - John 16:8-13 - App. A1
 - John 16:12-13 - Ch. 9
+- John 16:13-14 - App. A4 (Ed. 2)
 - John 16:15 - App. A1 (Ed. 2)
 - John 16:23 - App. A9 (Ed. 2)
 - John 16:32 - App. A3 (Ed. 2)
@@ -1079,7 +1090,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:18 - Ch. 5 (Ed. 2)
 - Acts 17:24 - App. A5 (Ed. 2)
 - Acts 17:25 - Ch. 6 (Ed. 2)
-- Acts 17:26 - App. A8 (Ed. 2)
+- Acts 17:26 - App. A8 (Ed. 2), App. A9 (Ed. 2)
 - Acts 17:27 - App. A9 (Ed. 2)
 - Acts 17:28 - Ch. 1, Ch. 3, App. A3 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N
 - Acts 17:30 - Ch. 19 (Ed. 2), App. I
@@ -1508,6 +1519,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:13 - Ch. 2, Ch. 16, Ch. 18, Ch. 21, Ch. 25, App. E, Epilogue
 - Philippians 2:27 - App. A4 (Ed. 2)
 - Philippians 3:9 - App. A3 (Ed. 2)
+- Philippians 3:12 - Ch. 18 (Ed. 2)
 - Philippians 3:15 - App. I (Ed. 2)
 - Philippians 3:19 - App. A7
 - Philippians 3:20 - App. A8 (Ed. 2)
@@ -1704,7 +1716,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 10:5-10 - App. N (Ed. 2)
 - Hebrews 10:11-12 - Ch. 10 (Ed. 2)
 - Hebrews 10:12 - App. A3 (Ed. 2)
-- Hebrews 10:14 - Ch. 14, Ch. 15 (Ed. 2), Ch. 18, App. A3 (Ed. 2)
+- Hebrews 10:14 - Ch. 14, Ch. 15 (Ed. 2), Ch. 18, Ch. 18 (Ed. 2), App. A3 (Ed. 2)
 - Hebrews 10:18 - Ch. 10 (Ed. 2), App. A6 (Ed. 2)
 - Hebrews 10:20 - Ch. 29 (Ed. 2)
 - Hebrews 10:22 - App. I (Ed. 2)
@@ -1747,6 +1759,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 2:19 - Ch. 16, Ch. 30 (Ed. 2)
 - James 2:25 - App. A8 (Ed. 2)
 - James 3:1 - App. A5 (Ed. 2)
+- James 3:2 - Ch. 18 (Ed. 2)
 - James 3:9 - Ch. 12, Ch. 26
 - James 4:15 - App. A4 (Ed. 2)
 - James 5:4 - App. A8 (Ed. 2)
@@ -1792,7 +1805,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Peter 1:3 - App. A12
 - 2 Peter 1:15 - Ch. 29 (Ed. 2)
 - 2 Peter 1:16 - Ch. 27 (Ed. 2), Ch. 29 (Ed. 2)
-- 2 Peter 1:19 - Ch. 29 (Ed. 2)
+- 2 Peter 1:19 - Ch. 29 (Ed. 2), App. A4 (Ed. 2)
 - 2 Peter 1:20-21 - Ch. 26, App. A12
 - 2 Peter 1:21 - App. A1
 - 2 Peter 2:1 - App. A2, App. A3 (Ed. 2)
@@ -1813,6 +1826,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 1 John 1:5 - Ch. 13 (Ed. 2)
 - 1 John 1:7 - Ch. 14
+- 1 John 1:8 - Ch. 18 (Ed. 2)
 - 1 John 1:9 - Ch. 15 (Ed. 2), App. A10 (Ed. 2)
 - 1 John 2:1 - Ch. 15 (Ed. 2), App. A10 (Ed. 2)
 - 1 John 2:2 - App. A1, App. A3 (Ed. 2)
@@ -1820,7 +1834,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 2:19 - App. A3 (Ed. 2)
 - 1 John 2:27 - Ch. 20
 - 1 John 3:1 - App. A1
-- 1 John 3:2 - Ch. 6 (Ed. 2), Ch. 17 (Ed. 2), Ch. 28 (Ed. 2)
+- 1 John 3:2 - Ch. 6 (Ed. 2), Ch. 17 (Ed. 2), Ch. 18 (Ed. 2), Ch. 28 (Ed. 2)
 - 1 John 3:8 - Ch. 11 (Ed. 2)
 - 1 John 3:9 - App. A10 (Ed. 2)
 - 1 John 3:12 - Ch. 12 (Ed. 2)

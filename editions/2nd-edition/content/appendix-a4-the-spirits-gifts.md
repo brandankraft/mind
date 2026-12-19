@@ -67,6 +67,22 @@ Paul's instructions in 1 Corinthians 14 confirm this. *"If any man speak in an u
 
 **For further study:** Mark 16:17-18; Acts 10:44-46; Acts 19:6; Rom. 12:6-8; 1 Cor. 12:4-11; 1 Cor. 12:28-31; 1 Cor. 13:8-10; 1 Cor. 14:1-5; 1 Cor. 14:22-25; 1 Cor. 14:33-40; Eph. 4:7-13; 1 Pet. 4:10-11.
 
+<!-- ED2:START "On the Inner Light" section, added in the Second Edition, December 2026 -->
+
+## On the Inner Light
+
+*This section is new in the upcoming Second Edition.*
+
+In 1647 a young Englishman named George Fox had given up on the priests and the preachers, and he wrote that he heard a voice: "There is one, even Christ Jesus, that can speak to thy condition."[^a4-fox] The movement that grew around him, the Friends, called the Spirit's voice in a man the inward light. Their great theologian, Robert Barclay, set down the order of things in 1676. The Scriptures, he wrote, are "only a declaration of the fountain, and not the fountain itself," and so they are "a secondary rule, subordinate to the Spirit."[^a4-barclay] A little later in Catholic France, Madame Guyon and Archbishop Fénelon taught Quietism, a prayer so passive that the soul stops asking for anything, even its own salvation, and waits for God to move it. Rome condemned Molinos, its first teacher, in 1687 and Fénelon's book in 1699. And plenty of Protestants who have never heard of any of them say every week, "God told me."
+
+There is something true in it. The Spirit does work inside a man. He has root access (Chapter 16), and nothing reaches the firmware but Him. The question is what He says when He gets there, and Jesus told us: *"he shall not speak of himself; but whatsoever he shall hear, that shall he speak... He shall glorify me: for he shall receive of mine, and shall shew it unto you"* (John 16:13-14). The Spirit inside says what the Book outside says, because one Author wrote both. The voice Fox heard said *Christ Jesus*, and that's the gospel.
+
+Barclay turned the order around. If the voice inside is the fountain and the Book is only a report of it, then the voice judges the Book. Scripture puts them the other way. *"To the law and to the testimony: if they speak not according to this word, it is because there is no light in them"* (Isaiah 8:20). Peter heard the Father's own voice on the mount, and he still wrote, *"We have also a more sure word of prophecy"* (2 Peter 1:19). He had the voice from heaven in his own ears, and he called the written word surer.
+
+A voice inside a man is rendered like everything else in him, and it doesn't come labeled. The old firmware is still running, and *"The heart is deceitful above all things, and desperately wicked: who can know it?"* (Jeremiah 17:9). Feelings are real, and Appendix E shows how they work, but a feeling is no revelation. When the voice and the Book agree, the voice has added nothing. When they disagree, the Book wins.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Praying for the Sick" section, added in the Second Edition, December 2026 -->
 
 ## On Praying for the Sick
@@ -192,3 +208,7 @@ The Spirit's gifts are authored. The Spirit's baptism is authored. The person wh
 [^a4-reymond-time]: Reymond, *A New Systematic Theology*, chap. 19, same section, under "The Nature of the Spirit's Sealing." *New in the upcoming Second Edition.*
 
 [^a4-brandan-seal]: Brandan Kraft, post on the Pristine Grace forum, November 13, 2003, thread "My thoughts on Baptism in the Spirit." *New in the upcoming Second Edition.*
+
+[^a4-fox]: George Fox, *Journal* (London, 1694), under the year 1647. *New in the upcoming Second Edition.*
+
+[^a4-barclay]: Robert Barclay, *An Apology for the True Christian Divinity* (Latin, 1676; English, 1678), Proposition 3. *New in the upcoming Second Edition.*

@@ -1301,6 +1301,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Inner light.** The Quaker teaching, from George Fox and Robert Barclay, that the Spirit's voice within a man is the first rule of faith, with the Scriptures "a secondary rule, subordinate to the Spirit." The framework holds that the Spirit inside says what the Book outside says, and that when a voice and the Book disagree, the Book wins (Isaiah 8:20). See Appendix A4.
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Inspiration of Scripture.** See *Theopneustos*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2062,6 +2068,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Quantum mechanics.** The branch of physics dealing with subatomic particles. In the framework, quantum phenomena behave as idealism predicts: reality is information rendered by a Mind. See Chapter 3 and Appendix H.
 
 **Quarantined.** The framework's term for the final state of demons and Satan. Not destroyed, not annihilated, but isolated, still existing in a contained environment, unable to affect the clean system. See Chapter 12 and Appendix A2.
+
+<!-- ED2:START -->
+
+**Quietism.** The seventeenth-century Catholic teaching of Miguel de Molinos, Madame Guyon and Archbishop Fénelon that the soul should become wholly passive in prayer, asking for nothing, even its own salvation, and wait for God to move it. Rome condemned Molinos in 1687 and Fénelon's *Maxims of the Saints* in 1699. See Appendix A4.
+
+<!-- ED2:END -->
 
 **Ra.** Hebrew word in Isaiah 45:7 translated "evil" in the KJV. God creates it. Newer translations soften it to "calamity" or "disaster," driven by Platonic assumptions, not the Hebrew. See Chapters 1 and 13.
 
