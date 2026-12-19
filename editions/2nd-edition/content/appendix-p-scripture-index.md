@@ -436,7 +436,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 11:6-9 - App. A1, App. A12
 - Isaiah 11:9 - App. A9
 - Isaiah 14:4 - Ch. 13
-- Isaiah 14:12 - Ch. 13
+- Isaiah 14:12 - Ch. 13, App. I
 - Isaiah 14:16 - Ch. 13
 - Isaiah 25:6 - App. A7, App. I, App. L
 - Isaiah 25:6-8 - Ch. 10, App. A6
@@ -965,7 +965,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:26 - App. A8 (Ed. 2)
 - Acts 17:27 - App. A9 (Ed. 2)
 - Acts 17:28 - Ch. 1, Ch. 3, App. A3 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N
-- Acts 17:30 - Ch. 19 (Ed. 2)
+- Acts 17:30 - Ch. 19 (Ed. 2), App. I
 - Acts 18:24-26 - App. A7 (Ed. 2)
 - Acts 18:26 - Ch. 24
 - Acts 20:7 - App. A5 (Ed. 2)
@@ -1165,6 +1165,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 7:12-13 - App. A7 (Ed. 2)
 - 1 Corinthians 7:14 - App. A6
 - 1 Corinthians 7:15 - App. A6, App. A7
+- 1 Corinthians 7:19 - App. I
 - 1 Corinthians 7:21 - App. A8 (Ed. 2)
 - 1 Corinthians 7:23 - App. A8 (Ed. 2)
 - 1 Corinthians 7:32 - App. A7
@@ -1311,7 +1312,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 2:1 - Ch. 15 (Ed. 2), App. A10
 - Ephesians 2:1-3 - Ch. 25
 - Ephesians 2:2 - App. A2
-- Ephesians 2:3 - Ch. 15, App. A10
+- Ephesians 2:3 - Ch. 15, App. A10, App. I
 - Ephesians 2:4 - Ch. 15
 - Ephesians 2:4-5 - Ch. 25
 - Ephesians 2:5 - App. A9 (Ed. 2)
@@ -1418,6 +1419,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 1:15 - Ch. 18, App. J (Ed. 2)
 - 1 Timothy 1:16 - Ch. 18 (Ed. 2)
 - 1 Timothy 2:1-2 - App. A8
+- 1 Timothy 2:4 - App. I
 - 1 Timothy 2:4-6 - App. A3 (Ed. 2)
 - 1 Timothy 2:5 - App. A1 (Ed. 2), App. A9, App. N (Ed. 2)
 - 1 Timothy 2:5-6 - Ch. 12
@@ -1438,6 +1440,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 5:10 - App. A5 (Ed. 2)
 - 1 Timothy 5:17 - App. A5
 - 1 Timothy 5:23 - App. A4 (Ed. 2), App. A7
+- 1 Timothy 6:10 - App. I
 - 1 Timothy 6:16 - App. N (Ed. 2)
 
 **2 Timothy**
