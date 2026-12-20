@@ -159,6 +159,18 @@ I'm extending grace on both. I said explicitly that a woman who teaches isn't lo
 
 Paul is talking about *salvation*, not about *church order*. There is neither male nor female *in Christ*, meaning both men and women are equally justified, equally accepted, equally loved, equally saved. But equal standing before God doesn't mean identical function in the body. The eye and the hand are equal members of the body, but they don't do the same thing. Galatians 3:28 is about soteriological equality, not functional interchangeability.
 
+<!-- ED2:START "A woman can't be a deacon" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"If a woman can't teach or have authority over a man, she can't be a deacon either."**
+
+She can. Paul held back two things, teaching and authority, and when he wrote the qualifications in the next chapter he put both of them on the elder's list. The elder must be *"apt to teach"* (1 Timothy 3:2) and able to *"take care of the church of God"* (3:5). Neither one is on the deacon's list. A deacon serves under the elders, and serving under someone is the opposite of having authority over him. Paul called Phebe a *diakonos* of the church at Cenchrea (Romans 16:1), and he gives the women who serve their own list of qualifications in 1 Timothy 3:11. Appendix A5 answers the arguments against women deacons one at a time.
+
+If you're a woman who has been told that the kitchen and the nursery are the only places you may serve, look at what Paul did. The seven in Acts 6 were appointed to serve tables, so the work you've been doing all along is the deacon's work. Nobody is above the table. The Lord took a towel and washed His disciples' feet (John 13:4-5). But Paul didn't hide Phebe in the kitchen. He put her name at the head of his greetings to Rome and told the church to help her in whatever business she had (Romans 16:1-2). You are a servant of Christ, and you may serve His church the way Phebe served hers.
+
+<!-- ED2:END -->
+
 **"Restricting women from teaching wastes the very gift of tenderness you say they carry."**
 
 It would, if teaching from a pulpit were the only way to serve. It isn't. As the Tenderness section above argues, the participatory model gives women a thousand ways to exercise that gift without standing behind a pulpit that shouldn't exist in the first place. The restriction is narrow. The freedom is wide. And the woman holding the body together while the men argue about doctrine isn't restricted. She's the most important person in the room.
