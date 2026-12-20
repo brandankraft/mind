@@ -29,6 +29,14 @@ If you've never written a line of code, here is what you need to know.
 
 Paul adapted his vocabulary for his audience. On Mars Hill, he quoted their poets. In the synagogues, he quoted the law. To the Romans, he used legal language. To the Corinthians, he used athletic language. The gospel didn't change. The vocabulary changed. And the vocabulary of this book is computer science, physics, and philosophy of mind, because that is the language of the people who have already arrived at the architecture of reality and need someone to show them the Architect.
 
+<!-- ED2:START "Why the book doesn't open with predestination" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+There's another reason for the vocabulary, and I'll say it openly. The word *predestination* trips an alarm before the argument ever gets a hearing. People hear fatalism, robots, cold men, one of *those* Calvinists, and the door shuts on the label before anybody looks at the claim. So this book doesn't open with the word. It opens with a sentence most readers will nod at: everything that exists is a thought in the mind of God, sustained by His will, authored by His purpose. That sentence is predestination, all of it, stated as what reality is. The word is still here, in plain sight in Chapter 5. I just want you to see the thing before the label scares you off it.
+
+<!-- ED2:END -->
+
 **How this book was built.** Most systematic theologies are collections. Each doctrine gets its own chapter, argued from its own proof texts, and the chapters sit next to each other on a shelf. You could rearrange them. You could remove one and the others would stand. They are books in a library, related but independent.
 
 This book is not a collection. It is a derivation. One sentence produces every position. Every chapter traces back to the same root. Pull the sentence and the whole thing comes down. But the sentence holds, and so every branch holds, and the branches don't need each other to stand because they all connect to the root independently. That is not how books are usually written. It is how software is built.

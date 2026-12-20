@@ -71886,5 +71886,137 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Worship",
+  "sub": "the empty pedestal",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The boredom was the sound of an empty pedestal.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Liturgy",
+  "sub": "a form where the man can't be the event",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I once sat through an ancient liturgy in an Orthodox church",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Preaching",
+  "sub": "as demonstration",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Nobody is argued into the gospel.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Evangelism",
+  "sub": "demonstration, not argument",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Everybody is shown it",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Poor, the",
+  "sub": "sovereign grace churches fund preachers, not the poor",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Hospitality reaches past the table, too.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Good Samaritan",
+  "sub": "the heterodox hero",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The man who stopped had the wrong temple and the wrong canon",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Separation",
+  "sub": "stronger than mercy",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "your doctrine of separation has become stronger than your doctrine of mercy",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Predestination",
+  "sub": "why the book doesn't open with the word",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "trips an alarm before the argument ever gets a hearing",
+    "section": "How This Book Talks",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Philosophy",
+  "sub": "everyone has one",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Philosophy turned out to be the key, and everyone has one.",
+    "section": "Appendix O",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Paul, the apostle",
+  "sub": "an operational idealist",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I believe Paul was an operational idealist.",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Berkeley, George",
+  "sub": "quotes Acts 17:28",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Berkeley quoted Paul's line from Mars Hill",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ]
  }
 ]

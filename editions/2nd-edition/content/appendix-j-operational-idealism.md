@@ -252,6 +252,14 @@ But Edwards never built the house. He never named it. He never formalized it int
 
 This book picks up where Edwards left off. Not by reading Edwards and extending his work, because I didn't read Edwards' idealist writings until after the framework was already built. The sentence generated the ontology independently. But when I discovered Edwards had been standing in the same field three hundred years earlier, it confirmed something I already suspected: the truth has a way of surfacing wherever an honest mind follows Scripture to where it leads, even if the mind that gets there doesn't have the vocabulary to name what it found. And Edwards was not alone in the field. Gordon Clark stood in it two centuries later and, per Ronald Nash, who knew him, knew exactly where he stood: a Berkeleyan idealist in his own metaphysics, *to be is to be conceived*, who chose never to publish it. Twice the sharpest Reformed mind of its century arrived at the threshold, and twice the work stayed in the drawer. It is a shame. It is also a commission: what they declined to publish, this book publishes.
 
+<!-- ED2:START "Paul was an operational idealist" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+I believe Paul was an operational idealist. He didn't have the vocabulary, and he never set out a metaphysical system, so I'll put the claim carefully: his texts read most naturally from this floor. *"In him we live, and move, and have our being"* (Acts 17:28). *"For of him, and through him, and to him, are all things"* (Romans 11:36). *"He is before all things, and by him all things consist"* (Colossians 1:17), and the word for *consist* means to hold together. *"But to us there is but one God, the Father, of whom are all things, and we in him"* (1 Corinthians 8:6). Read through Aristotle's substances, those verses have to be bent to fit. Read as the words of a man who knew that everything is held in the mind and will of God, they mean what they say. Berkeley quoted Paul's line from Mars Hill for his own idealism,[^j-berkeley-149] and Edwards came close in his notebooks, but neither one built a systematic theology on that floor.
+
+<!-- ED2:END -->
+
 ## Why the Reformed World Is Realist
 
 And here is the question that needs to be asked: why has the entire Reformed tradition, from Calvin to the present, operated on realist assumptions? Why did no one follow Edwards into idealism? Why is the field empty?
@@ -529,3 +537,5 @@ The following passages speak to the themes of this appendix and are commended to
 [^j-tnh]: Thich Nhat Hanh, *Living Buddha, Living Christ* (1995), as quoted on the book's page at Plum Village (plumvillage.org). *New in the upcoming Second Edition.*
 
 [^j-tnh-continuation]: Thich Nhat Hanh, as quoted by Plum Village, "Thich Nhat Hanh" (plumvillage.org). *New in the upcoming Second Edition.*
+
+[^j-berkeley-149]: George Berkeley, *A Treatise Concerning the Principles of Human Knowledge* (1710), sec. 149. *New in the upcoming Second Edition.*

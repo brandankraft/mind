@@ -702,7 +702,7 @@ Augustine. *To Consentius, Against Lying* (Contra Mendacium). Circa 420. https:/
 
 <!-- ED2:END -->
 
-Berkeley, George. *A Treatise Concerning the Principles of Human Knowledge.* 1710. Berkeley's subjective idealism (*esse est percipi*) is distinguished from operational idealism in Appendix J. Perception is passive. Authorship is intentional.
+Berkeley, George. *A Treatise Concerning the Principles of Human Knowledge.* 1710. Berkeley's subjective idealism (*esse est percipi*) is distinguished from operational idealism in Appendix J. Perception is passive. Authorship is intentional. Section 149, where he quotes Acts 17:28, is cited in Appendix J, Second Edition.
 
 Bostrom, Nick. "Are You Living in a Computer Simulation?" *Philosophical Quarterly*, Vol. 53, No. 211, 2003. The secular simulation hypothesis is engaged in Appendix G and contrasted with operational idealism in Appendix J.
 

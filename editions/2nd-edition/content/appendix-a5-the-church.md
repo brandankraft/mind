@@ -329,6 +329,8 @@ The change came later. Edwin Hatch traced it in his lectures of 1888. The great 
 
 At a fellowship I used to attend in St. Louis, the pastor taught, and then anyone could ask a question or make a comment. I came home and wrote about it. Not every church will do that. But at the very least, a preacher should invite questions, even if people bring them to him privately. A sermon ought to be able to survive a question.
 
+I once sat through an ancient liturgy in an Orthodox church, and it was boring. It was also far more participatory, and far less centered on a man, than the sovereign grace worship I came up in. At first I said those as two separate things with a *but* between them. They're one thing. I was bored because nobody was performing, and nobody was performing because nobody was being exalted. The boredom was the sound of an empty pedestal. Our services are almost never boring, and we take that for life. But run it down. The hour holds together because one man is working the room with his force, his precision and his timing while everybody watches. The tradition that preaches hardest against exalting man built the most man-centered hour in the building. That old liturgy handed me one true beam: a form where the man can't be the event.
+
 **For further study:** Neh. 8:8; Luke 2:46-47; Acts 17:2-3; Acts 17:11; Acts 18:4; Acts 19:8-10; Acts 20:7-11; 1 Cor. 1:17; 1 Cor. 2:1-5; 1 Cor. 14:26-33; 1 Thess. 5:19-21; 2 Tim. 4:2; 1 John 4:1.
 
 <!-- ED2:END -->
@@ -567,6 +569,8 @@ It's required of an elder too, and it sits right beside *"apt to teach"* (1 Timo
 
 We were strangers first, and Christ has a place for us at His table (Luke 22:30). Nobody needs a nice house to show that to somebody else. Paper plates will do.
 
+Hospitality reaches past the table, too. In 2002 I asked, "How many times have you heard a preacher speak about the building fund?" and then how many times anyone had heard a preacher speak about the fund for the poor.[^a5-brandan-poor] It's still the question. I never see sovereign grace churches support the shelters and the rescue houses. I never even see them help with the poor. All they support is paying preachers. Part of the reason is that they can't be associated with freewillism, and the people running the rescue work often have the wrong soteriology. If you can't fund a bed because the woman handing it out believes in free will, your doctrine of separation has become stronger than your doctrine of mercy, and whatever you won't spend is the thing you actually treasure. Jesus told the story of the Samaritan to a man asking where his obligation stopped: *"And who is my neighbour?"* (Luke 10:29). The priest and the Levite had purity reasons to pass by. The man who stopped had the wrong temple and the wrong canon, and Jesus made him the hero without fixing his doctrine first: *"Go, and do thou likewise"* (10:37). Those God rescues, He uses to rescue others. He *"comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God"* (2 Corinthians 1:4).
+
 **For further study:** Gen. 18:1-8; Lev. 19:34; Isa. 58:7; Matt. 25:35-40; Matt. 26:26-29; Luke 14:12-14; Acts 2:46; Acts 16:15; Acts 28:7; Rom. 12:13; 1 Cor. 10:16-17; 1 Cor. 11:20-34; Eph. 2:19; 1 Tim. 3:2; 1 Tim. 5:10; Titus 1:8; Heb. 13:2; 1 Pet. 4:9; 3 John 5-8.
 
 <!-- ED2:END -->
@@ -642,6 +646,14 @@ I will proclaim the Gospel to anyone who will listen. I love it too much to keep
 God's people have had their names written in the Book of Life from the foundation of the world (Revelation 17:8). If a person's name is not written there, no amount of preaching is going to put it there. If it is written there, no amount of resistance is going to keep it out. The Spirit never fails. The elect will be saved. We preach because Christ commanded it and because the truth is too good to keep to ourselves. We trust Him with the results.
 
 The charge against me has always been that I'm "anti-evangelical." The charge is a mischaracterization born from a misunderstanding of what evangelism is. I evangelize constantly. I just don't proselytize. And there is a world of difference between the two.
+
+<!-- ED2:START "Preaching as demonstration" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Nobody is argued into the gospel. Everybody is shown it, and the showing that works is almost always the showing nobody was performing. Paul said of his own preaching, *"my speech and my preaching was not with enticing words of man's wisdom, but in demonstration of the Spirit and of power"* (1 Corinthians 2:4). Peter told wives with unbelieving husbands, *"if any obey not the word, they also may without the word be won by the conversation of the wives"* (1 Peter 3:1), and *conversation* in the King James means the way a person lives. Without the word. The word still gets preached, and I preach it. But a man's credibility comes from somewhere other than the pulpit, and it arrives before the sermon does. The most persuasive thing a preacher has is the part of his life nobody is watching. A correct doctrine with no demonstration under it doesn't persuade anybody, and it shouldn't.
+
+<!-- ED2:END -->
 
 **For further study:** Ps. 110:3; Isa. 55:1-3; Matt. 11:28; John 6:37; John 6:44; John 10:27; Acts 2:39; Acts 13:48; Acts 16:14; Rom. 1:16; Rom. 8:30; 1 Cor. 1:23-24; 2 Cor. 2:14-16; 2 Tim. 2:10.
 
@@ -828,3 +840,5 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-clark-complaint]: The complaint was filed in 1944 in the Presbytery of Philadelphia of the Orthodox Presbyterian Church. See Douglas J. Douma, *The Presbyterian Philosopher: The Authorized Biography of Gordon H. Clark*. Bob Higby recalled it on the Pristine Grace forum, December 10, 2003. *New in the upcoming Second Edition.*
 
 [^a5-bob-denominations]: Bob Higby, posts on the Pristine Grace forum, October 21, 2003, thread "Baptism: For Believer or Unbeliever?", and August 8, 2003, thread "Determination of the Canon and Sola Scriptura." *New in the upcoming Second Edition.*
+
+[^a5-brandan-poor]: Brandan Kraft, post on the Pristine Grace forum, October 1, 2002, thread "Pragmatic Churches vs. Biblical Churches." *New in the upcoming Second Edition.*
