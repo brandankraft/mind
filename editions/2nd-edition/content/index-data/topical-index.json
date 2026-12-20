@@ -70225,5 +70225,83 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Eternal generation of the Son",
+  "sub": "hierarchy of origin, not of essence",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "They kept him on the question of origin.",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Where the template breaks and where it holds",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Nicene Creed"
+  ]
+ },
+ {
+  "term": "Gregory of Nyssa",
+  "sub": "the Father as cause",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Gregory of Nyssa put it as plainly as anyone.",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Gregory of Nyssa confessed one nature",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Homoousios",
+  "sub": "the break with Plotinus",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "was written to deny that the Son is lower",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Arius",
+  "sub": "kept the ladder",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the man who kept the ladder was Arius",
+    "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Arius was the one who kept the ladder.",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Plotinus",
+  "sub": "where Nicaea broke with him",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "On the question of essence the fathers broke with Plotinus",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
  }
 ]

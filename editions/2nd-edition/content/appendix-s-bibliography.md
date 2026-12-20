@@ -336,6 +336,8 @@ Gregory of Nyssa. *On the Soul and the Resurrection.* Fourth century. With Isaac
 
 Gregory of Nyssa. *On the Making of Man.* Fourth century. Chapters XVI-XVII join Galatians 3:28 to Luke 20:35-36 and treat the division into male and female as a departure from the Prototype. The historical case behind Appendix N, Costume 24. *New in the upcoming Second Edition.*
 
+Gregory of Nyssa. *On "Not Three Gods": To Ablabius.* Fourth century. In *Nicene and Post-Nicene Fathers*, 2nd series, vol. 5. Edited by Philip Schaff and Henry Wace. https://www.ccel.org/ccel/schaff/npnf205.viii.v.html. One nature, and the persons distinguished only "in respect of cause, and that which is caused": "one is the Cause, and another is of the Cause." Appendix A1, On Eternal Generation, and Appendix N, Costume 21. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Grudem, Wayne. *Christian Ethics: An Introduction to Biblical Moral Reasoning.* Wheaton: Crossway, 2018. Grudem's termination-of-the-Mosaic-covenant framework and his Sabbath position; referenced in Appendix I.
