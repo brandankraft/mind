@@ -69200,7 +69200,7 @@
   "edition": 2,
   "locations": [
    {
-    "phrase": "These three questions divide the nine men more sharply than any row above",
+    "phrase": "These three questions divide the ten men more sharply than any row above",
     "section": "Appendix I",
     "edition": 2
    }
@@ -72272,6 +72272,95 @@
   "see_also": [
    "TULIP",
    "Limited atonement"
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "his column in the comparison charts",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "To this Author's Pulpit I was permitted to succeed in 1854",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gill, John"
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "God's \"wish that all men should be saved\"",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "so it is God's wish that all men should be saved",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Free offer of the gospel"
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "justified \"in God's mind\" at the cross",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "every elect soul was justified in God's mind",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Justification from eternity"
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "against the term \"progressive sanctification\"",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I do not admire the term 'progressive sanctification,'",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Progressive sanctification"
+  ]
+ },
+ {
+  "term": "Gill, John",
+  "sub": "Spurgeon succeeds to his pulpit",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "To this Author's Pulpit I was permitted to succeed in 1854",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Spurgeon, Charles"
+  ]
+ },
+ {
+  "term": "Coryphaeus",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Gill is the Coryphaeus of hyper-Calvinism",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Hyper-Calvinism"
   ]
  }
 ]

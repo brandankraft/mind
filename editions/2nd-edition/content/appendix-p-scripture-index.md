@@ -772,6 +772,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 23:8-11 - App. A5
 - Matthew 23:10 - Ch. 23
 - Matthew 23:13 - Ch. 30
+- Matthew 23:14 - App. I (Ed. 2)
 - Matthew 23:15 - App. A6
 - Matthew 23:16 - App. A8 (Ed. 2)
 - Matthew 23:21 - App. A8 (Ed. 2)
@@ -1421,6 +1422,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 12:13 - Ch. 22 (Ed. 2), Ch. 23, App. A3 (Ed. 2), App. A4
 - 1 Corinthians 12:21 - Ch. 23, App. A5 (Ed. 2)
 - 1 Corinthians 12:27 - App. N (Ed. 2)
+- 1 Corinthians 12:28 - App. I (Ed. 2)
 - 1 Corinthians 13:1-2 - Ch. 30
 - 1 Corinthians 13:1-3 - App. N (Ed. 2)
 - 1 Corinthians 13:2 - Ch. 23 (Ed. 2)
@@ -1480,6 +1482,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 5:10 - App. A3 (Ed. 2)
 - 2 Corinthians 5:14 - Ch. 15 (Ed. 2), Ch. 20, App. A6, App. M
 - 2 Corinthians 5:18-19 - App. A1
+- 2 Corinthians 5:19 - App. I (Ed. 2)
 - 2 Corinthians 5:20 - Ch. 19
 - 2 Corinthians 5:21 - Ch. 15, App. A1, App. J (Ed. 2)
 - 2 Corinthians 8:9 - App. A8 (Ed. 2)
@@ -1980,6 +1983,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 John 1:7 - Ch. 30 (Ed. 2)
 - 2 John 1:9 - App. I (Ed. 2)
 - 2 John 1:10 - Ch. 30 (Ed. 2), App. I (Ed. 2)
+- 2 John 1:11 - App. I (Ed. 2)
 
 **3 John**
 

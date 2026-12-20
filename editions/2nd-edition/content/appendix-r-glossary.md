@@ -517,6 +517,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Coryphaeus.** Greek *koryphaios*, the leader of the chorus in a Greek play. Spurgeon called John Gill "the Coryphaeus of hyper-Calvinism," the man the rest of the school followed, and added that "if his followers never went beyond their master, they would not go very far astray." See Hyper-Calvinism, Spurgeon, Charles Haddon, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Cosmology.** The doctrine of the created order and its origin. The framework reads creation as the Author rendering the first frame of the filmstrip: the Big Bang as a rendering event, not an autonomous origin, and the fine-tuning of the constants as the fingerprint of authorship rather than the luck of a multiverse. See Big Bang, Anthropic principle, Multiverse, Rendering, and Chapter 4 and Appendices A1 and A12.
 
 **Costume (Platonic).** The framework's term for a specific instance of Platonism wearing theological dress. One philosophical error manifesting in many doctrines, practices, and reflexes across Christian tradition. Appendix N catalogues thirty-one costumes and supplies a diagnostic question for each. See Appendix N, Platonism, and Platonic floor.
@@ -2446,6 +2452,8 @@ This glossary defines the key terms used throughout this book, including both tr
 **Spirit baptism.** The real baptism of the New Covenant. The Spirit uniting the believer with Christ. Colossians 2:11-12 describes Spirit baptism, not water. See Chapter 22.
 
 <!-- ED2:START -->
+
+**Spurgeon, Charles Haddon.** English Particular Baptist preacher (1834-1892), pastor from 1854 until his death of the London church John Gill had served, at New Park Street and then the Metropolitan Tabernacle. He called Gill "the Coryphaeus of hyper-Calvinism" and, from Gill's own pulpit, preached duty faith, the free offer and God's "wish that all men should be saved," while holding particular redemption. He led the Downgrade Controversy and would not "imagine that Zion contains none but Calvinistic Christians." The book honors his pastoral heart and answers his offer. See Coryphaeus, Downgrade Controversy, Duty faith, Free offer, Appendix I, and Chapters 19 and 30. *New in the upcoming Second Edition.*
 
 **State of Israel.** The modern nation founded in 1948. The framework holds that it is a nation like any other, ordained as all governments are, and not the fulfillment of God's promise to Abraham, whose seed is Christ (Galatians 3:16). This gives no one a reason to hate Jews. See Dispensationalism, Chapter 27, and Appendix A8. *New in the upcoming Second Edition.*
 
