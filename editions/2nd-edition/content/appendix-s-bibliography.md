@@ -550,6 +550,10 @@ Jacobsson, Marc P. "Carpenterism." Sovereign Redeemer Books. https://sovereignre
 
 PCA Historical Center. "March 29: Machen Found Guilty (1935)." *This Day in Presbyterian History.* https://thisday.pcahistory.org/2016/03/march-29-3/. Cited in Appendix A5, On Presbyteries and Denominations. *New in the upcoming Second Edition.*
 
+Engelsma, David J. *Labour Union Membership in the Light of Scripture.* Grandville, MI: Protestant Reformed Seminary, 2003. https://cprc.co.uk/pamphlets/labourunions/. The Protestant Reformed position, with the 1927 and 1941 decisions, quoted in Appendix A8, On Labor Unions. *New in the upcoming Second Edition.*
+
+Christian Reformed Church in North America. "Labor Unions." Position statement. https://www.crcna.org/welcome/beliefs/position-statements/labor-unions. Quoted in Appendix A8, On Labor Unions. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Van Weelden, Mary. "No Room for Post-Millennialist Optimism: Considering the Saints and the City of Chaos in Isaiah 24-27." *Modern Reformation,* April 17, 2026. https://www.modernreformation.org/resources/essays/no-room-for-post-millennialist-optimism-considering-the-saints-and-the-city-of-chaos-in-isaiah-24-27. Van Weelden's exegetical work on Isaiah 24-27 gives the biblical-theological spine to the amillennial rejection of post-millennialism that Chapter 27 argues from posture and sovereignty. Referenced in Chapter 27.

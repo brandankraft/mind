@@ -379,6 +379,22 @@ My salvation wasn't wages. *"But to him that worketh not, but believeth on him t
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Labor Unions" section, added in the Second Edition, December 2026 -->
+
+## On Labor Unions
+
+*This section is new in the upcoming Second Edition.*
+
+I'm putting this question in the book because some Reformed churches have answered it by putting men out. In 1927 a classis of the Protestant Reformed Churches declared that "a member of the Protestant Reformed Churches cannot be a member of the labour union," and in 1941 the mother church of that denomination published a testimony that union membership "is incompatible with membership in the Church of Jesus Christ." David Engelsma wrote in 2003 that those churches "have condemned labour union membership throughout their history."[^a8-engelsma] The Christian Reformed Church went the other way. It holds that church membership and union membership "are compatible as long as the union does not warrant or champion sin in its regular activities."[^a8-crc] So the question is a real one, and a believer who carries a union card has been told by some of his brethren that he can't carry Christ's name too.
+
+I've been a union steward since 2012, so I'm not a neutral witness, and I'll say so up front. Here is how I see it. The same liberty that lets men form a corporation lets workers organize. It's one freedom of association running in two directions, and neither one is the enemy of the other. I believe we live in a nation that recognizes the liberty of the individual, and with that liberty comes the freedom to associate with other individuals. Scripture tells the master, *"give unto your servants that which is just and equal; knowing that ye also have a Master in heaven"* (Colossians 4:1), and it warns the rich that *"the hire of the labourers who have reaped down your fields, which is of you kept back by fraud, crieth"* (James 5:4). Workers who stand together to ask for what is just and equal aren't defying those verses.
+
+So conscience decides, the same as it does in every other matter Scripture leaves open (Chapter 21). If a union demands that a man lie, steal or do violence, he should leave it, the same as he should leave any association that demands those things. But the card in his wallet isn't a sin, and no church has the authority to make it one. *"Who art thou that judgest another man's servant? to his own master he standeth or falleth"* (Romans 14:4).
+
+**For further study:** Lev. 19:13; Deut. 24:14-15; Eccl. 4:9-12; Jer. 22:13; Mal. 3:5; Luke 10:7; Rom. 14:1-5; Col. 4:1; 1 Tim. 5:18; James 5:4.
+
+<!-- ED2:END -->
+
 ## On Tithing
 
 Tithing was part of the Sinai covenant, the law of works (Chapter 8). Christ is the end of the law (Chapter 20). Tithing is not required.
@@ -476,3 +492,7 @@ The polity is authored. Government, justice, and war are each a frame. The Chris
 [^a8-brandan-theft]: Brandan Kraft, post on the Pristine Grace forum, February 29, 2008, thread "The medical community." *New in the upcoming Second Edition.*
 
 [^a8-bob-socialism]: Bob Higby, post on the Pristine Grace forum, December 20, 2009, thread "The 2008 Economic Crisis." *New in the upcoming Second Edition.*
+
+[^a8-engelsma]: David J. Engelsma, *Labour Union Membership in the Light of Scripture* (Grandville, MI: Protestant Reformed Seminary, 2003), https://cprc.co.uk/pamphlets/labourunions/. The 1927 decision is cited there from the minutes of Classis, June 1927, by way of Cornelius Hanko, "The Antithesis and Unionism," *Standard Bearer* 62, no. 5 (December 1, 1985). The 1941 testimony is "Our Churches and the Unions," *Standard Bearer* 17, no. 9 (February 1, 1941). *New in the upcoming Second Edition.*
+
+[^a8-crc]: Christian Reformed Church in North America, "Labor Unions," position statement, https://www.crcna.org/welcome/beliefs/position-statements/labor-unions. *New in the upcoming Second Edition.*

@@ -1310,7 +1310,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 13:4 - App. A8
 - Romans 13:10 - Ch. 20 (Ed. 2), App. A8 (Ed. 2)
 - Romans 14:1 - App. I (Ed. 2)
-- Romans 14:4 - Ch. 30, App. A10, App. N (Ed. 2)
+- Romans 14:4 - Ch. 30, App. A10, App. N (Ed. 2), App. A8 (Ed. 2)
 - Romans 14:5 - Ch. 22 (Ed. 2), App. A7
 - Romans 14:5-6 - Ch. 21
 - Romans 14:9 - Ch. 19
@@ -1653,6 +1653,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 3:19 - App. A7 (Ed. 2)
 - Colossians 3:21 - App. A7 (Ed. 2)
 - Colossians 3:23 - App. N (Ed. 2)
+- Colossians 4:1 - App. A8 (Ed. 2)
 - Colossians 4:14 - App. A7 (Ed. 2)
 - Colossians 4:16 - App. A5 (Ed. 2)
 
