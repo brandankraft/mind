@@ -353,7 +353,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Carpenterism.** The teaching associated with Marc Carpenter's *Outside the Camp*: every Arminian is lost, and so is every man who believes an Arminian can be saved, including a man who says he was saved while he still held the error. John Robbins named it in a piece called "Carpenterism." The framework answers that it makes a man's salvation depend on judging other men correctly, which is adding to the gospel, and that the gate it builds always finds one more man to shut out. See Gatekeeping, Tolerant Calvinist, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
+**Carpenterism.** The teaching associated with Marc Carpenter's *Outside the Camp*: every Arminian is lost, and so is every man who believes an Arminian can be saved, including a man who says he was saved while he still held the error. The name is the author's. He gave it as the title when he posted John Robbins's comment against the teaching on Pristine Grace. The framework answers that it makes a man's salvation depend on judging other men correctly, which is adding to the gospel, and that the gate it builds always finds one more man to shut out. See Gatekeeping, Tolerant Calvinist, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
