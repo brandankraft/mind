@@ -48,7 +48,7 @@ This is not a softening of doctrine. It is a relocation of doctrine to where it 
 
 *The next paragraph is new in the upcoming Second Edition.*
 
-Philosophy turned out to be the key, and everyone has one. They just won't admit it. The man who says he just preaches the Bible preaches it through a floor he has never examined, and in the West that floor has nearly always been Plato by way of Augustine, with Aristotle's substances laid on top (Appendix N). Saying you have no philosophy is a philosophical position. It doesn't make the floor go away. It only means the floor runs uninspected. The presuppositionalists showed that there is no neutral ground for knowing (Chapter 25). There's no neutral ground for what reality is made of, either. The choice was never between a philosophy and none. It's between a floor you've looked at and one you haven't.
+Philosophy turned out to be the key to seeing the floor, and everyone has one. They just won't admit it. The man who says he just preaches the Bible preaches it through a floor he has never examined, and in the West that floor has nearly always been Plato by way of Augustine, with Aristotle's substances laid on top (Appendix N). Saying you have no philosophy is a philosophical position. It doesn't make the floor go away. It only means the floor runs uninspected. The presuppositionalists showed that there is no neutral ground for knowing (Chapter 25). There's no neutral ground for what reality is made of, either. The choice was never between a philosophy and none. It's between a floor you've looked at and one you haven't.
 
 <!-- ED2:END -->
 

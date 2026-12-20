@@ -239,7 +239,7 @@ If you've come out of the gate and you can see now that you misjudged people, he
 
 ## When Grace Becomes Law
 
-The deeper diagnosis is older than Calvinism. It is older than Arminianism. It is as old as Galatians.
+The TULIP sweatshirt has a deeper diagnosis, and it is older than Calvinism. It is older than Arminianism. It is as old as Galatians.
 
 Paul wrote to a church that held the right doctrines and used them as a fence. The Galatians were not denying grace as a proposition. They were converting it into a boundary marker. They had received the gospel, and then they had begun to require the appended badges, the circumcision, the calendar, the dietary rules, as the evidence that the gospel had taken. The doctrines they affirmed were still true on paper. The operation of those doctrines had reversed. And Paul did not say they had bad theology. He said they had *fallen*.
 

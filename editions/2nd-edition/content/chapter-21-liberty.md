@@ -112,13 +112,13 @@ I've held this for a long time. In 2006 I wrote on the forum, "Christ is the bas
 
 Bob Higby answered the men who wanted works to add a little to it with a picture from a furniture showroom. A man who walks into a showroom full of chairs made by a company he trusts doesn't have to sit in one to know it will hold him. "My confidence in them has NOTHING to do with whether I test them by sitting," Bob wrote. He'll sit in plenty of chairs later, when he needs to. "But that sitting can never add to my original belief in their reliability." It's the same with Christ, Bob said: "Works cannot add to our confidence!"[^c21-bob-chairs]
 
-And believers still doubt. I said that in the same thread: "All faith is assurance. However, there are times when we doubt. But that does not mean we're not believers - it's just that we're sinfully unbelieving the Gospel at that time." Then I reached for a toy I played with as a toddler: "Believers are like Weebles. They may wobble, but they don't fall down." That's the two signals of the last paragraph in one picture. The old firmware wobbles us, and the new firmware keeps us standing.
+And believers still doubt. I said that in the same thread: "All faith is assurance. However, there are times when we doubt. But that does not mean we're not believers - it's just that we're sinfully unbelieving the Gospel at that time." Then I reached for a toy I played with as a toddler: "Believers are like Weebles. They may wobble, but they don't fall down." That's the two signals I described above, in one picture. The old firmware wobbles us, and the new firmware keeps us standing.
 
 <!-- ED2:END -->
 
 ## Prayer Under Sovereignty
 
-I want to end this chapter by addressing something that many people raise when they hear about absolute predestination: "If God ordained everything, what's the point of prayer?"
+I want to address something that many people raise when they hear about absolute predestination: "If God ordained everything, what's the point of prayer?"
 
 And I understand the question. If the script is written. If every frame of the filmstrip is already set. If God sees the whole thing simultaneously and nothing you pray will change what He's already decreed, then why pray? Why bother? It's a reasonable question from the application layer.
 

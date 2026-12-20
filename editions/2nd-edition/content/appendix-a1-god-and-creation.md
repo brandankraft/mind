@@ -19,8 +19,6 @@ Every attribute is a derivation of the sentence, not an independent doctrine bol
 
 The framework does not need a catalog. It needs the sentence. And from the sentence, the attributes follow with the same inevitability as everything else in this book.
 
-**For further study:** Ex. 3:14; Ex. 34:6-7; Deut. 6:4; 1 Ki. 8:27; Job 11:7-9; Ps. 90:2; Ps. 139:1-12; Ps. 145:3; Isa. 6:3; Isa. 40:28; Isa. 46:9-10; Isa. 55:8-9; Jer. 23:24; Mal. 3:6; John 4:24; Rom. 11:33-36; 1 Tim. 1:17; 1 Tim. 6:15-16; James 1:17; 1 John 1:5; 1 John 4:8; Rev. 4:8.
-
 <!-- ED2:START two paragraphs on the attributes (wisdom, goodness, mercy, jealousy), added in the Second Edition, December 2026 -->
 
 *The next two paragraphs are new in the upcoming Second Edition.*
@@ -38,6 +36,8 @@ And He is **jealous**. *"The LORD, whose name is Jealous, is a jealous God"* (Ex
 The old theologians said that God is **simple**, and they meant that He has no parts. His love isn't one piece of Him and His justice another, pulling against each other. I believe that, and Moses said it first: *"Hear, O Israel: The LORD our God is one LORD"* (Deuteronomy 6:4). Thomas Aquinas defended it with Aristotle's act and potency, and I set that machinery aside later in this appendix. The framework gets there by a shorter road. God is one Mind, and every attribute is that same God seen from another side.
 
 <!-- ED2:END -->
+
+**For further study:** Ex. 3:14; Ex. 34:6-7; Deut. 6:4; 1 Ki. 8:27; Job 11:7-9; Ps. 90:2; Ps. 139:1-12; Ps. 145:3; Isa. 6:3; Isa. 40:28; Isa. 46:9-10; Isa. 55:8-9; Jer. 23:24; Mal. 3:6; John 4:24; Rom. 11:33-36; 1 Tim. 1:17; 1 Tim. 6:15-16; James 1:17; 1 John 1:5; 1 John 4:8; Rev. 4:8.
 
 <!-- ED2:START "On the Verses Where God Repents" section, added in the Second Edition, December 2026 -->
 
@@ -139,7 +139,7 @@ There's a reason for it in the story. He is the one who comes for the bride, and
 
 ## On Eternal Generation -- Why the Framework Does Not Affirm It
 
-I didn't always see this. In 2004 I thought the men who denied eternal generation were only arguing about a word, and near the end of this section I tell how I came around. I just never named the denial in print until now.
+I didn't always see this. In 2004 I thought the men who denied eternal generation were only arguing about a word, and near the end of this section I tell how I came around. I've never named the denial in a book until now.
 
 Eternal generation. The Son eternally begotten of the Father, before all worlds, of one substance with the Father, light from light, true God from true God. Nicene, Constantinopolitan, Reformed, Lutheran, Catholic, Orthodox: the broadest theological consensus there is. And for years I let the language sit unchallenged in conversations and creeds because picking that fight cost more than I had to spend at the time. *The framework finally requires that I name what I came to see.*
 
@@ -161,7 +161,7 @@ They kept him on the question of origin. Gregory of Nyssa put it as plainly as a
 
 <!-- ED2:END -->
 
-This is the costume worn at the deepest possible level. Every other costume in Appendix N applies a Platonic hierarchy to some second-order doctrine: gospelism, the small heaven, the clergy-laity distinction, the marriage bed. Eternal generation applies the same hierarchy to the doctrine of God Himself. *I cannot consistently diagnose Plato as the floor under everything else and exempt the Trinity from the same diagnosis.* The framework eats its own diagnosis if I do.
+The hierarchy of origin is the costume worn at the deepest possible level. Every other costume in Appendix N applies a Platonic hierarchy to some second-order doctrine: gospelism, the small heaven, the clergy-laity distinction, the marriage bed. Eternal generation applies the same hierarchy to the doctrine of God Himself. *I cannot consistently diagnose Plato as the floor under everything else and exempt the Trinity from the same diagnosis.* The framework eats its own diagnosis if I do.
 
 There is a second angle that converges on the same conclusion from a different direction, and the framework holds both. Eternal generation requires *eternal procession* within the Godhead, the Son eternally proceeding from the Father. But *procession* is a word with temporal freight. Things proceed from other things across time, or at least within some logical-temporal ordering. If the procession is eternal, what does *eternal* mean? If eternal means *infinite time past,* then time itself is uncreated, stretching infinitely backward without any past-moment of creation to begin it. Scripture teaches the opposite. *"In the beginning God created the heaven and the earth"* (Genesis 1:1). Time is created. Time is not eternal. If eternal procession requires uncreated-time-past, God is subject to time rather than its Author, and the Creator-creature distinction fails at the level of time itself. The Cappadocians' alternative was to say eternal procession is non-temporal, a relational ordering rather than a procession through time. But that alternative faces its own problem. If the procession is genuinely non-temporal, what is it? Either there is some logical or ontological priority of the Father over the Son (which reintroduces the hierarchy the qualifications were meant to deny), or there is no priority at all (in which case the word *procession* no longer names anything coherent). Either the procession is temporal and time is uncreated, or it is hierarchical and the Godhead has levels, or the word is empty. The framework refuses all three. *The Son is eternally Himself, eternally in relation to the Father, without procession, without derivation, without hierarchy, and without time-before-creation.* The Plotinian-emanation angle and the time-ontology angle converge on the same conclusion from different starting points, which is how honest arguments against doctrines this old should converge: by multiple independent routes, each strong on its own, each stronger together.
 
@@ -225,7 +225,7 @@ None of these verses needs a begetting in eternity to make its point. Each one c
 
 ## On the Filioque -- A Corollary Dissolution
 
-A corollary of the previous section's denial deserves naming. The Western addition to the Nicene Creed of the phrase *"and the Son"* (filioque) to the article on the Spirit's procession was the proximate cause of the 1054 schism between Rome and Constantinople. The Western tradition holds the Spirit proceeds from the Father and the Son. The Eastern tradition holds the Spirit proceeds from the Father alone, or through the Son. A thousand years of mutual anathemas, two millennia of separated communion, an entire ecclesial cleavage of Christendom, all of it downstream of a question the framework does not affirm in the first place.
+A corollary of the denial of eternal generation deserves naming. The Western addition to the Nicene Creed of the phrase *"and the Son"* (filioque) to the article on the Spirit's procession was the proximate cause of the 1054 schism between Rome and Constantinople. The Western tradition holds the Spirit proceeds from the Father and the Son. The Eastern tradition holds the Spirit proceeds from the Father alone, or through the Son. A thousand years of mutual anathemas, two millennia of separated communion, an entire ecclesial cleavage of Christendom, all of it downstream of a question the framework does not affirm in the first place.
 
 Where there is no eternal procession at all, there is no question of where the Spirit proceeds from, and the controversy dissolves at its root. The Western tradition has been arguing about an addition to a clause the framework does not affirm. The Eastern tradition has been defending against an addition to a clause it has been forced to affirm by the Cappadocian template. Drop the template, and the clause vanishes, and the schism it caused becomes unnecessary in retrospect.
 
@@ -433,7 +433,7 @@ The framework's anti-Platonism is at stake here. Platonism would prefer a clean,
 
 *The next paragraph is new in the upcoming Second Edition.*
 
-Somebody will point me to the same psalm. *"Neither hath he hid his face from him; but when he cried unto him, he heard"* (Psalm 22:24). I used to quote that verse to say that the Father never turned away at all. But the psalm has both verses in it, and I have to let it say both. The first verse is the cry from under the wrath. The twenty-fourth looks back after the cry was answered. The forsaking was real, and it ended. Before He died He was saying *Father* again: *"Father, into thy hands I commend my spirit"* (Luke 23:46). Appendix A3 says what that turning was.
+Somebody will point me to the psalm He was quoting. *"Neither hath he hid his face from him; but when he cried unto him, he heard"* (Psalm 22:24). I used to quote that verse to say that the Father never turned away at all. But the psalm has both verses in it, and I have to let it say both. The first verse is the cry from under the wrath. The twenty-fourth looks back after the cry was answered. The forsaking was real, and it ended. Before He died He was saying *Father* again: *"Father, into thy hands I commend my spirit"* (Luke 23:46). Appendix A3 says what that turning was.
 
 <!-- ED2:END -->
 

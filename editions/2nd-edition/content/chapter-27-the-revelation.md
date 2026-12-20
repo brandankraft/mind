@@ -62,8 +62,6 @@ Most of Revelation's early chapters (the seven churches, the seals, the trumpets
 
 <figure class="book-figure-wide"><img src="partial_preterism.png" alt="Partial preterism timeline" /><figcaption>Partial preterism: much was fulfilled in AD 70, but the return, resurrection, and final judgment remain genuinely future.</figcaption></figure>
 
-<figure class="book-figure-wide"><img src="historicism.png" alt="Historicist maps of Revelation" /><figcaption>A representative historicist reading of Revelation: the book as a prophetic map of church history, from the apostolic age to the consummation. Historicists differ on the exact dates and divisions.</figcaption></figure>
-
 <!-- ED2:START "Schweitzer, Dodd, and Bultmann" section, added in the Second Edition, December 2026 -->
 
 ## Schweitzer, Dodd, and Bultmann
@@ -83,6 +81,8 @@ All three were standing on the same floor. Reymond quotes the Dutch theologian H
 Reymond tells what came next. Into *"this wasteland of views"* swept dispensationalism, with its charts and its rapture, and evangelicals welcomed it because at least it said that Christ was coming back.[^c27-reymond-wasteland] The church traded one error for another. The partial preterist, historicist reading this chapter holds keeps all of it: what Jesus said would come on that generation came, the kingdom is here now, and the same Jesus is coming back.
 
 <!-- ED2:END -->
+
+<figure class="book-figure-wide"><img src="historicism.png" alt="Historicist maps of Revelation" /><figcaption>A representative historicist reading of Revelation: the book as a prophetic map of church history, from the apostolic age to the consummation. Historicists differ on the exact dates and divisions.</figcaption></figure>
 
 ## Historicism -- The Original Reformed Framework
 

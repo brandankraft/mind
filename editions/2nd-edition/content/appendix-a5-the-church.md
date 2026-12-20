@@ -41,7 +41,7 @@ And pastor, elder and bishop are three names for the same man. Paul sent for *"t
 
 *The next paragraph is new in the upcoming Second Edition.*
 
-Charles Spurgeon found his own church in exactly that state. When he came to New Park Street it had deacons and no elders, and he told the people that the elder was "an order of Christian workers which appears to have dropped out of existence." They had "one preaching elder," he said, the pastor, "and he is expected to perform all the duties of the eldership." He said plainly, "In apostolic times, they had both deacons and elders; but, somehow, the church has departed from this early custom." In 1859 the church elected elders.[^a5-spurgeon-elders]
+Charles Spurgeon found that his own church had lost all of that. When he came to New Park Street it had deacons and no elders, and he told the people that the elder was "an order of Christian workers which appears to have dropped out of existence." They had "one preaching elder," he said, the pastor, "and he is expected to perform all the duties of the eldership." He said plainly, "In apostolic times, they had both deacons and elders; but, somehow, the church has departed from this early custom." In 1859 the church elected elders.[^a5-spurgeon-elders]
 
 <!-- ED2:END -->
 

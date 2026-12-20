@@ -76,7 +76,7 @@ So what are the arguments good for? I made one in Chapter 6, that truth needs a 
 
 ## The Honest Question
 
-So if both worldviews are circular, if the Christian presupposes God and reasons from that, and the materialist presupposes matter and reasons from that, then neither can be *proved* from outside its own system. And that sounds like a stalemate. That sounds like nobody can know anything. That sounds like we're stuck in competing narratives with no way to adjudicate between them.
+So the proofs can't break the circle. If both worldviews are circular, if the Christian presupposes God and reasons from that, and the materialist presupposes matter and reasons from that, then neither can be *proved* from outside its own system. And that sounds like a stalemate. That sounds like nobody can know anything. That sounds like we're stuck in competing narratives with no way to adjudicate between them.
 
 But that's not what it means at all.
 

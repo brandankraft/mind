@@ -248,7 +248,7 @@ The story has one more scene, and Paul builds on it. When Moses came down from t
 
 <!-- ED2:END -->
 
-This is arguably the most precise description of the final state the framework can produce. Not fire as the primary experience, though the imagery of fire is real. Not torture as an end in itself, though the measured curse of the law is real. But the permanent, conscious, inescapable experience of the glass coming down for everyone, and the difference between glory and shame being the presence or absence of two things: Christ's covering and the firmware to handle the exposure.
+Exodus 32 and 33, read together, are arguably the most precise description of the final state the framework can produce. Not fire as the primary experience, though the imagery of fire is real. Not torture as an end in itself, though the measured curse of the law is real. But the permanent, conscious, inescapable experience of the glass coming down for everyone, and the difference between glory and shame being the presence or absence of two things: Christ's covering and the firmware to handle the exposure.
 
 The glass came down. For both. The covering made the difference. And both were authored before the first fig leaf was sewn.
 

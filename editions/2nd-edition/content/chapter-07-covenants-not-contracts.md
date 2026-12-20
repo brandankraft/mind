@@ -74,7 +74,7 @@ The tide is turning on this, though slowly. David Engelsma, of the Protestant Re
 
 <!-- ED2:END -->
 
-And this is where the warmth of the system lives, because a God who makes personal promises, not legal contracts, is a God who relates to His people as persons, not as cases in a courtroom. You're not a defendant hoping for a favorable verdict. You're a child who was claimed before you were born. And the claiming was a promise, and the promise was love, and the love was from eternity.
+And the unilateral covenant is where the warmth of the system lives, because a God who makes personal promises, not legal contracts, is a God who relates to His people as persons, not as cases in a courtroom. You're not a defendant hoping for a favorable verdict. You're a child who was claimed before you were born. And the claiming was a promise, and the promise was love, and the love was from eternity.
 
 ## Objections and Answers
 

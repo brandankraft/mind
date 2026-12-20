@@ -141,7 +141,7 @@ Joy in the operating system can fool a man, and so can a sharp argument at the a
 
 <!-- ED2:END -->
 
-The elect hear these warnings and tremble, because the old firmware is still running and the proximity to danger feels real. But the new firmware holds. And the Shepherd doesn't lose sheep.
+The elect hear the warnings in Hebrews and tremble, because the old firmware is still running and the proximity to danger feels real. But the new firmware holds. And the Shepherd doesn't lose sheep.
 
 **For further study:** Ps. 37:24; Ps. 89:30-34; Ps. 125:1-2; Jer. 32:40; Matt. 24:24; John 6:39-40; John 17:11-12; Rom. 8:28-30; 1 Cor. 1:8-9; Phil. 1:6; 2 Tim. 2:19; 1 Pet. 1:5; 1 John 2:19; Jude 24-25.
 
