@@ -378,6 +378,12 @@ Isaac of Nineveh (Isaac the Syrian). *The Ascetical Homilies.* Seventh century. 
 
 Kalomiros, Alexandre. "The River of Fire." 1980. The popular modern statement of the Eastern "river of fire" view of hell; engaged in Chapter 28.
 
+<!-- ED2:START -->
+
+Kendall, R. T. Interview clip posted as "Don't Go to Seminary! MUST WATCH." *Be a Good Berean*, YouTube, May 20, 2025. https://www.youtube.com/shorts/jiQl48qADBA. "Know your Bible and pray a lot." Appendix A1, On the Clarity of Scripture. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Kuyper, Abraham. *Common Grace (De gemeene gratie).* 3 vols. Amsterdam, 1902-05. The seminal Reformed articulation of common grace -- a non-saving favor God shows all men in providence and the restraint of sin -- which the framework denies in Chapter 19.
 
 <!-- ED2:START -->

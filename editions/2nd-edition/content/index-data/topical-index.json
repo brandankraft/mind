@@ -70782,5 +70782,29 @@
   "see_also": [
    "Deacons"
   ]
+ },
+ {
+  "term": "Kendall, R. T.",
+  "sub": "would not recommend seminary",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "R. T. Kendall has an Oxford doctorate",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Seminary",
+  "sub": "Kendall's advice",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I would not recommend seminary.",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
  }
 ]
