@@ -943,6 +943,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 5:17 - App. A1
 - John 5:24 - App. A6 (Ed. 2)
 - John 5:39 - Ch. 30
+- John 5:39-40 - Ch. 30 (Ed. 2)
 - John 6:15 - App. A8 (Ed. 2)
 - John 6:37 - Ch. 25, Ch. 30 (Ed. 2), App. A5, App. L
 - John 6:39 - Ch. 25
@@ -1083,6 +1084,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 5:3 - App. A1, App. A9 (Ed. 2)
 - Acts 5:4 - App. A8 (Ed. 2), App. A9 (Ed. 2)
 - Acts 5:11 - App. A9 (Ed. 2)
+- Acts 5:17 - Ch. 30 (Ed. 2)
 - Acts 5:29 - App. A8
 - Acts 5:31 - Ch. 19 (Ed. 2), App. A1
 - Acts 6:1 - App. A5 (Ed. 2)
@@ -1116,6 +1118,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 14:21-23 - App. A5 (Ed. 2)
 - Acts 14:23 - App. A5, App. A10 (Ed. 2)
 - Acts 15:1 - App. A5 (Ed. 2)
+- Acts 15:5 - Ch. 30 (Ed. 2)
 - Acts 15:6 - App. A5 (Ed. 2)
 - Acts 15:18 - Ch. 2
 - Acts 15:22 - App. A5 (Ed. 2)
@@ -1511,6 +1514,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 5:17 - Ch. 17, Ch. 21, App. E
 - Galatians 5:18 - Ch. 21
 - Galatians 5:20 - App. A7
+- Galatians 5:20-21 - Ch. 30 (Ed. 2)
 - Galatians 5:22 - Ch. 15, Ch. 16, Ch. 19, Ch. 25, App. A4, App. E, App. M
 - Galatians 5:22-23 - Ch. 15 (Ed. 2), App. A5 (Ed. 2)
 - Galatians 6:2 - Ch. 30
@@ -1519,7 +1523,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Ephesians**
 
-- Ephesians 1:4 - Ch. 2, Ch. 12, Ch. 15 (Ed. 2), Ch. 18, App. A3
+- Ephesians 1:4 - Ch. 2, Ch. 12, Ch. 15 (Ed. 2), Ch. 18, Ch. 30 (Ed. 2), App. A3
 - Ephesians 1:4-5 - Ch. 7
 - Ephesians 1:4-6 - Ch. 25
 - Ephesians 1:5 - Ch. 5 (Ed. 2), Ch. 15, App. A1, App. A7 (Ed. 2)
@@ -1741,6 +1745,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Titus 3:3-5 - Ch. 30 (Ed. 2)
 - Titus 3:4-7 - Ch. 25
 - Titus 3:5 - App. A3 (Ed. 2)
+- Titus 3:10 - Ch. 30 (Ed. 2)
 - Titus 3:12 - App. A5 (Ed. 2)
 
 **Philemon**
@@ -1890,7 +1895,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Peter 1:19 - Ch. 29 (Ed. 2), App. A4 (Ed. 2)
 - 2 Peter 1:20-21 - Ch. 26, App. A12
 - 2 Peter 1:21 - App. A1
-- 2 Peter 2:1 - App. A2, App. A3 (Ed. 2)
+- 2 Peter 2:1 - Ch. 30 (Ed. 2), App. A2, App. A3 (Ed. 2)
 - 2 Peter 2:4 - Ch. 13, App. A2
 - 2 Peter 2:5 - App. A3 (Ed. 2)
 - 2 Peter 2:12 - Ch. 12

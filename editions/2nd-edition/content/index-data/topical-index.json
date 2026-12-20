@@ -24650,9 +24650,7 @@
   ],
   "sub": "defined by confession, not Bible",
   "see_also": [
-   "Confessions",
-   "Tradition",
-   "Anathema"
+   "Tradition"
   ]
  },
  {
@@ -71434,6 +71432,146 @@
   ],
   "see_also": [
    "Denominations"
+  ]
+ },
+ {
+  "term": "Sandemanianism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The old name for the view I'm answering is Sandemanianism.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Saving faith",
+   "Assent without belief"
+  ]
+ },
+ {
+  "term": "Saving faith",
+  "sub": "what the new heart does when it sees Christ",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "faith is what the new heart does when it sees Christ",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sandemanianism"
+  ]
+ },
+ {
+  "term": "Heresy",
+  "sub": "what the word means",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Greek word is hairesis",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gatekeeping",
+   "Heresy-hunting",
+   "Heresy, accusation of"
+  ]
+ },
+ {
+  "term": "Heresy",
+  "sub": "Arminian doctrine is heresy, a third-tier point is not",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So I use the word, and I use it carefully.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "sub": "heresy as schism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Bob Higby put it in one line in 2004",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Heresy"
+  ]
+ },
+ {
+  "term": "Kraft, Brandan",
+  "sub": "converted in an Arminian church",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I was converted in a church made up of Arminians and Amyraldians.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Arminianism"
+  ]
+ },
+ {
+  "term": "Arminianism",
+  "sub": "the author converted in an Arminian church",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I was saved while I was attending an Arminian church",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Conversion",
+  "sub": "too much weight on the moment",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "We put too much weight on the moment of conversion.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Doctrine",
+  "sub": "worshipped in place of Christ",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A man who forgets that ends up worshipping his doctrine.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gatekeeping"
+  ]
+ },
+ {
+  "term": "Doctrine",
+  "sub": "not the substance; Christ is",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "But it isn't the substance. The substance has always been Christ.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
   ]
  }
 ]

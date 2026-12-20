@@ -1133,6 +1133,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Heresy.** Greek *hairesis*, a party, sect or faction (Acts 5:17; 15:5). Paul lists *"heresies"* among the works of the flesh (Galatians 5:20), and the *"heretick"* of Titus 3:10 is the man who divides the church. At its worst it is *"denying the Lord that bought them"* (2 Peter 2:1). The framework uses the word for doctrine that denies the Lord or the gospel, Arminian doctrine included, and refuses it for disagreement over a reading or a third-tier point. Bob Higby: "Heresy is schism that divides the body of Christ." See Heresy hunting, Gatekeeping, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Heresy hunting.** The practice of scanning for doctrinal error in other believers and pronouncing judgment on their standing before God. Distinguished from gatekeeping (defensive, controlling who gets in) in that heresy hunting is offensive, going out to find error. The framework rejects both as Costume 20 of Appendix N: the Platonic method of critique. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. See Gatekeeping, Costume (Platonic), and Appendix N.
 
 **Hermeneutics.** The principles of interpreting Scripture. The framework's controlling principle is that substance precedes ceremony and the homologoumena interpret the antilegomena; it reads the Old Testament types as authored renderings of Christ, not as later allegory imposed on the text. See Exegesis, Eisegesis, Typology, Homologoumena, Self-authentication, and Chapters 9 and 26.
@@ -2238,6 +2244,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Sanctification.** See Positional sanctification and Continuous sanctification.
+
+<!-- ED2:START -->
+
+**Sandemanianism.** The teaching of Robert Sandeman (1718-1771), son-in-law of John Glas, that justifying faith is nothing more than the bare persuasion that the testimony about Christ is true, and that anything more turns faith into a work. The framework answers with James 2:19, where the devils assent and tremble, and with Bob Higby's line that genuine assent "cannot be bare." Faith is what the new heart does when it sees Christ: it hears, says amen, and cleaves, in one act. See Faith; Notitia, assensus, fiducia; and Chapters 16 and 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Sarum Use.** The medieval English-Latin rite before the Reformation. Its marriage liturgy contained the phrase *"till death us depart,"* where the Middle English verb *depart* meant *separate.* Cranmer's 1549 Book of Common Prayer preserved the wording. When English drifted on the word *depart* by the seventeenth century, the 1662 revision reworded to *"till death us do part"* to preserve the original meaning (the familiar *"till death do us part"* is a later colloquial reordering). The underlying theology carries a medieval sacramental-dissolution view of marriage that the framework diagnoses as Platonic. See Appendix N Costume 22.
 

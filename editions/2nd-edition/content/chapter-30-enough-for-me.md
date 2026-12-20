@@ -231,6 +231,14 @@ And this is why I have to ask myself the test before I ask it of anyone else. *A
 
 The man with the right doctrine and the wrong operation has nothing the man with the wrong doctrine and the right operation lacks. The first knows the words and has lost the heart. The second has the heart and is still finding the words. Christ is on the second man's side, because the second man's heart was given to him as a gift, and gifts are how the Spirit moves.
 
+<!-- ED2:START "They worship their doctrine" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+I love doctrine, and I want to get it right. But it isn't the substance. The substance has always been Christ. A man who forgets that ends up worshipping his doctrine. It becomes the thing he trusts, the thing he guards, the thing he makes the test of fellowship, and the Person it describes is moved off to the side. Jesus found that disease in the men with the best Bibles in Israel: *"Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me. And ye will not come to me, that ye might have life"* (John 5:39-40). You don't anathematize men over a Person you love. You anathematize them over an idol you're guarding, and the harder the purge, the bigger the idol. So watch what a man defends hardest. If he defends his doctrine harder than he loves the Christ it describes, his doctrine has become his god, however right his five points are. When Christ holds a man's life, he's free to study doctrine, enjoy it and be corrected by it. That's where I am. I love doctrine, and it matters, but it isn't a life-and-death exercise for me.
+
+<!-- ED2:END -->
+
 ## The Confusion, Not the Rebellion
 
 Now, I want to be very precise about what I mean, because there is a distinction here that matters.
@@ -258,6 +266,14 @@ Christ saves through the cracks in bad theology just as easily as He saves throu
 If I have argued anything in this book, I have argued that God is sovereign over *everything*. That nothing happens outside His will. That nothing catches Him off guard. That He authors every frame of the story, including the frames where His children hold confused and incomplete theology. And if that is true, then Christ's blood does not become less effectual because the person it was shed for cannot explain the five points of Calvinism. The blood works. The righteousness is imputed. The Spirit regenerates. And He does all of it without consulting our doctrinal statements.
 
 Doctrine is about propositions. Saving faith is about *personal trust*. A person can have genuine, personal, saving trust in Christ while still being confused about the propositions that describe how that trust came to be. Doctrine knows that all men are sinful. Saving faith believes that *I* am the sinner, the chief of sinners. Doctrine knows that Christ died for sinners. Saving faith believes that the only way the sin of a sinner like me could be forgiven is if Christ died for *me*. The trust is what matters. The trust is the evidence of the Spirit's work. Not the theological vocabulary.
+
+<!-- ED2:START "Saved in an Arminian church" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+I know this from my own life. I was converted in a church made up of Arminians and Amyraldians. In 2004, when I still believed every Arminian was lost, I was careful to say I hadn't been one of them: "Was I converted believing their teaching? Absolutely not. I was not an Arminian although I may have been in an Arminian church."[^c30-brandan-converted] I don't need that defense anymore. I was saved while I was attending an Arminian church, and I was saved before I was born, because He *"hath chosen us in him before the foundation of the world"* (Ephesians 1:4). We put too much weight on the moment of conversion. The question was never when a man was saved. It's who he's trusting now. The thief on the cross had no doctrine of imputed righteousness. He had Christ, and Christ was enough.
+
+<!-- ED2:END -->
 
 <!-- ED2:START Nick Bibile, Gill, Spurgeon, Machen and Watson, two paragraphs added in the Second Edition, December 2026 -->
 
@@ -365,6 +381,18 @@ But the knowledge-Calvinist who teaches *"Christ alone saves, and you must artic
 
 The believer in either camp who has somehow, through the cracks of the bad teaching, come to rest in Christ alone is not preaching Christ-plus. He is resting in Christ. The Spirit reached him through the imprecise sermon and gripped him on the Person. The sermon may be cursed. The believer is a brother. Galatians 1 is a wall against works-religion in every form, including the form that wears the right vocabulary. It is not a wall against fellowship with the confused.
 
+<!-- ED2:START "What you teach is heresy" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"What you teach is heresy."**
+
+My question to the men who use that word on me has always been simple: "What's so heretical about what I wrote? If it's wrong, it's wrong. What makes it heresy?" The Greek word is *hairesis*, and in the New Testament it means a party or a sect. Luke uses it for *"the sect of the Sadducees"* (Acts 5:17) and *"the sect of the Pharisees"* (Acts 15:5). Paul puts *"heresies"* in his list of the works of the flesh, between *"seditions"* and *"envyings"* (Galatians 5:20-21), and the *"heretick"* Titus is to reject after two warnings is the man who divides the church (Titus 3:10). At its worst it is what Peter warned of: *"damnable heresies, even denying the Lord that bought them"* (2 Peter 2:1). Bob Higby put it in one line in 2004: "Heresy is schism that divides the body of Christ."[^c30-bob-heresy]
+
+So I use the word, and I use it carefully. A doctrine that denies the Lord, His deity, His manhood, His blood, His rising, or His being the only Savior, is heresy. Arminian doctrine is heresy too, because it makes the sinner's will the thing that decides whether the blood saves anybody, and I said above that I agree with Spurgeon on that. But a different reading of one verse, a new floor under the same doctrines, a position the local tribe finds uncomfortable: none of those is heresy. They may be wrong, and if I'm wrong, show me from Scripture. And by Paul's own definition, the man who splits a church over a third-tier point is nearer to the heretic than the brother he splits from.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "Second John" objection, added in the Second Edition, December 2026 -->
 
 *The next objection is new in the upcoming Second Edition.*
@@ -434,6 +462,8 @@ Christ saves through the cracks. He always has. He always will. Sovereign grace 
 John Robbins put it sharply: "'trust in a person' is a meaningless phrase unless it means assenting to certain propositions about a person."[^c30-robbins] I'll grant more of that than he might expect. Nobody trusts a Christ he has never heard of, and Romans 10:14 settles it: the Person has to be named. But look at which proposition saving faith believes. Doctrine believes that Christ died for sinners, and anyone can hold that sentence. Saving faith believes that He died for *me*. Paul said it in the first person, *"who loved me, and gave himself for me"* (Galatians 2:20), and only a man the Spirit has taught can say it that way. The devils *"believe, and tremble"* (James 2:19), but what James says they believe is *"that there is one God."* Not one of them can believe the promise is his. So if you want to call saving faith assent, I won't fight over the word. The assent that saves is the one no devil can give, and the Spirit gives it to men who couldn't define *propitiation*. That is what I mean by trust.
 
 William Cunningham, the nineteenth-century Scottish Calvinist, answered the same question the way the Reformers did. "There is an appearance of greater simplicity and metaphysical accuracy in representing faith as in itself a mere assent to truth," he wrote. "But the right question is, What is the meaning attached in Scripture to the faith which justifies and saves? Upon this question we agree with the Reformers in thinking, that in Scripture usage faith is applied, in its highest and most important sense, only to a state of mind of which trust in Christ as a Saviour is a necessary constituent element." He didn't lean on the Reformers as an authority, either. "We do not set up the Reformers as guides or oracles; we do not invest them with any authority, or believe anything because they believed it. There is, indeed, no authority in religion but that of God."[^c30-cunningham] Neither do I.
+
+The old name for the view I'm answering is Sandemanianism. Robert Sandeman taught in the eighteenth century that justifying faith is nothing more than the bare persuasion that the testimony about Christ is true, and that anything more turns faith into a work.[^c30-sandeman] Bob Higby answered that in one sentence, which I quoted in Chapter 16: "If it is genuine mental assent it cannot be bare, lame, reluctant, or short of conviction." Here is my own definition, as short as I can make it. Faith is the whole-soul response of the new heart the Spirit has authored to the gospel. It hears the propositions, says amen to them, and cleaves to the Christ behind them, all in one act, because the new heart is one heart. Shorter still: faith is what the new heart does when it sees Christ. Because the Spirit authors that response, He can author it in a Catholic peasant who couldn't define a word of it, in a Reformed brother who says it badly, and in a new convert who hasn't learned the vocabulary. The man at the door grading transcripts isn't the one who decides whose faith is real.
 
 <!-- ED2:END -->
 
@@ -582,3 +612,9 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c30-jacobsson]: Marc P. Jacobsson, "Carpenterism," Sovereign Redeemer Books, https://sovereignredeemerbooks.com/carpenterism/. *New in the upcoming Second Edition.*
 
 [^c30-988]: If you are in that place now, don't stay there alone. In the United States you can call or text 988, the Suicide and Crisis Lifeline, at any hour. Or call someone who loves you, tonight. *New in the upcoming Second Edition.*
+
+[^c30-brandan-converted]: Brandan Kraft, post on the Pristine Grace forum, March 5, 2004, thread "Should We Give Arminians Assurance?" He wrote the same words on July 30, 2004, thread "Are All Arminians Unsaved?" *New in the upcoming Second Edition.*
+
+[^c30-sandeman]: Robert Sandeman, *Letters on Theron and Aspasio* (1757), written against James Hervey. *New in the upcoming Second Edition.*
+
+[^c30-bob-heresy]: Bob Higby, post on the Pristine Grace forum, March 4, 2004, thread "John MacArthur Refomed or Dispensationalist." *New in the upcoming Second Edition.*

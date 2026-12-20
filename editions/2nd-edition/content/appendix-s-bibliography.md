@@ -430,6 +430,8 @@ Reymond, Robert L. *A New Systematic Theology of the Christian Faith.* 2nd ed., 
 
 Rufinus of Aquileia. *Commentary on the Apostles' Creed.* Circa 400. https://www.newadvent.org/fathers/2711.htm. Section 18 says that the descent into hell was not in the creed of Rome or the creeds of the East. Cited in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
 
+Sandeman, Robert. *Letters on Theron and Aspasio.* Edinburgh, 1757. His letters against James Hervey, setting out justifying faith as bare persuasion of the truth. Described and answered in Chapter 30, in the "Saving faith is assent" objection. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Spurgeon, Charles H. Sermons and occasional writings, including his 1874 public defense of smoking in *The Daily Telegraph* (London). Spurgeon's posture toward Christian liberty and toward the doctrines of grace is engaged in Chapters 27, 28, and 30 and in Appendix A7.

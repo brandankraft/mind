@@ -7430,5 +7430,27 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Heresy",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Greek word is hairesis",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Sandemanianism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The old name for the view I'm answering is Sandemanianism.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
  }
 ]
