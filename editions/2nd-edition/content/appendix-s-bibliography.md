@@ -520,6 +520,12 @@ Kraft, Brandan. "Modified Covenant Theology." pristinegrace.org.
 
 <!-- ED2:START -->
 
+Kraft, Brandan. "Tolerant Calvinists." pristinegrace.org. https://www.pristinegrace.org/articles/20224/tolerant-calvinists. His answer to the charge that every "tolerant Calvinist" is unregenerate, quoted in Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 Kraft, Brandan. *Pre-Paid.* A novel, with a study guide, "Paid in Full." https://prepaidnovel.com. The theology of this book told as the story of a marriage. Described in Chapter 21, On Novels and Movies. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
