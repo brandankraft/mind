@@ -299,11 +299,13 @@ If I have argued anything in this book, I have argued that God is sovereign over
 
 Doctrine is about propositions. Saving faith is about *personal trust*. A person can have genuine, personal, saving trust in Christ while still being confused about the propositions that describe how that trust came to be. Doctrine knows that all men are sinful. Saving faith believes that *I* am the sinner, the chief of sinners. Doctrine knows that Christ died for sinners. Saving faith believes that the only way the sin of a sinner like me could be forgiven is if Christ died for *me*. The trust is what matters. The trust is the evidence of the Spirit's work. Not the theological vocabulary.
 
-<!-- ED2:START "Saved in an Arminian church" paragraph, added in the Second Edition, December 2026 -->
+<!-- ED2:START "I can't tell you the day" paragraphs, added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next two paragraphs are new in the upcoming Second Edition.*
 
-I know this from my own life. I was converted in a church made up of Arminians and Amyraldians. In 2004, when I still believed every Arminian was lost, I was careful to say I hadn't been one of them: "Was I converted believing their teaching? Absolutely not. I was not an Arminian although I may have been in an Arminian church."[^c30-brandan-converted] I don't need that defense anymore. I was saved while I was attending an Arminian church, and I was saved before I was born, because He *"hath chosen us in him before the foundation of the world"* (Ephesians 1:4). We put too much weight on the moment of conversion. The question was never when a man was saved. It's who he's trusting now. The thief on the cross had no doctrine of imputed righteousness. He had Christ, and Christ was enough.
+I know this from my own life. In 2004, when I still believed every Arminian was lost, I said that I was converted in a church made up of Arminians and Amyraldians, and I was careful to say I hadn't been one of them: "Was I converted believing their teaching? Absolutely not. I was not an Arminian although I may have been in an Arminian church."[^c30-brandan-converted] I don't need that defense anymore. I can't tell you the day the Spirit flashed my firmware (Chapter 22). He was working in me long before I believed the sovereign grace of God, and I didn't recognize it at the time (Chapter 16).
+
+In 2019 I wrote an article called "The Day You Were Converted" for believers who worry because they can't name the day. I told them, "The simple matter of fact is it doesn't matter when you came to believe the truth. If you believe the Gospel now, you are one of God's people."[^c30-brandan-day] I was saved before I was born, because He *"hath chosen us in him before the foundation of the world"* (Ephesians 1:4). We put too much weight on the moment of conversion. The question was never when a man was saved. It's who he's looking to for rest now. The thief on the cross had no doctrine of imputed righteousness. He had Christ, and Christ was enough.
 
 <!-- ED2:END -->
 
@@ -646,6 +648,8 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c30-988]: If you are in that place now, don't stay there alone. In the United States you can call or text 988, the Suicide and Crisis Lifeline, at any hour. Or call someone who loves you, tonight. *New in the upcoming Second Edition.*
 
 [^c30-brandan-converted]: Brandan Kraft, post on the Pristine Grace forum, March 5, 2004, thread "Should We Give Arminians Assurance?" He wrote the same words on July 30, 2004, thread "Are All Arminians Unsaved?" *New in the upcoming Second Edition.*
+
+[^c30-brandan-day]: Brandan Kraft, "The Day You Were Converted," pristinegrace.org, July 15, 2019. *New in the upcoming Second Edition.*
 
 [^c30-sandeman]: Robert Sandeman, *Letters on Theron and Aspasio* (1757), written against James Hervey. *New in the upcoming Second Edition.*
 

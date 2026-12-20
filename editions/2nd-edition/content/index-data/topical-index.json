@@ -71510,11 +71510,11 @@
  },
  {
   "term": "Kraft, Brandan",
-  "sub": "converted in an Arminian church",
+  "sub": "can't date his conversion",
   "edition": 2,
   "locations": [
    {
-    "phrase": "I was converted in a church made up of Arminians and Amyraldians.",
+    "phrase": "I can't tell you the day the Spirit flashed my firmware",
     "section": "Chapter 30",
     "edition": 2
    }
@@ -71525,11 +71525,11 @@
  },
  {
   "term": "Arminianism",
-  "sub": "the author converted in an Arminian church",
+  "sub": "the author's 2004 account of his conversion",
   "edition": 2,
   "locations": [
    {
-    "phrase": "I was saved while I was attending an Arminian church",
+    "phrase": "I said that I was converted in a church made up of Arminians and Amyraldians",
     "section": "Chapter 30",
     "edition": 2
    }
@@ -71823,6 +71823,11 @@
    {
     "phrase": "The demand for the date is itself a work.",
     "section": "Chapter 18",
+    "edition": 2
+   },
+   {
+    "phrase": "it doesn't matter when you came to believe the truth",
+    "section": "Chapter 30",
     "edition": 2
    }
   ]
