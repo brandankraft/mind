@@ -7366,5 +7366,20 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Baptist pope",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He is a Baptist pope",
+    "section": "Appendix A5"
+   },
+   {
+    "phrase": "One-man rule is Baptist popery",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
  }
 ]

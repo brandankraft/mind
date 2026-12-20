@@ -756,6 +756,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 23:4 - App. A5 (Ed. 2)
 - Matthew 23:5 - Ch. 21
 - Matthew 23:8 - Ch. 23
+- Matthew 23:8-9 - App. A5 (Ed. 2)
 - Matthew 23:8-11 - App. A5
 - Matthew 23:10 - Ch. 23
 - Matthew 23:13 - Ch. 30

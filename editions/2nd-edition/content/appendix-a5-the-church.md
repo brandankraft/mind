@@ -97,6 +97,10 @@ Fortner quoted Charles Spurgeon all through his books, and Spurgeon didn't run h
 
 I said it on my forum in 2002, and I'd say it again: "An elder's job is not to be an authoritative figure; but a helper, an overseer... a servant, a slave." I wrote that elders who make decisions for their congregations are "barely distinguishable from the leaders you will find in the secular world."[^a5-brandan-servant]
 
+One-man rule is Baptist popery, and earlier in this appendix I called the man in that chair a Baptist pope. Rome teaches that the pope has "full, supreme, and universal power over the whole Church, a power which he can always exercise unhindered."[^a5-ccc-pope] Fortner's pastor has the same power over one congregation. His instruction governs every part of the church's worship and work, his members obey him when they don't understand him, and no one in the church may remove him. The Baptist chair is smaller than the one in Rome, and it's built the same way. The word *pope* comes from *papa*, father, and Jesus forbade that title to His church long before Rome claimed it: *"But be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren. And call no man your father upon the earth: for one is your Father, which is in heaven"* (Matthew 23:8-9). I love Don Fortner, and I owe him for a ministry that was full and bountiful and edifying to me. His heart belongs to the Lord, and what I'm answering is the chair his doctrine builds.
+
+The chair also changes the man who sits in it. A pastor whom nobody may correct soon believes he doesn't need correcting, and that is how one-man rule makes self-righteous men. I've watched that happen up close for at least five years. In one church I was part of, the pastor governed and preached as though he were the pope of that church, while the opposite words were in his mouth. He told us from the pulpit to hate Rome, and in that building he was the papa. As I said in Chapter 23, when the practice and the paper disagree, the practice is the real belief.
+
 And a good man in that chair still does harm. He can preach Christ every week and love his people, and the arrangement still tells everybody else to sit down. *"When ye come together, every one of you hath a psalm, hath a doctrine"* (1 Corinthians 14:26). *"As every man hath received the gift, even so minister the same one to another"* (1 Peter 4:10). One man can't minister a whole church's gifts for them. Spurgeon wanted every chapel to be a place "wherein not one man only, but every man is at work for Christ!"[^a5-spurgeon-every] So the gifts go unused, and the people learn that they are there to listen. Some of them are told in so many words that they're pew warmers. I sat under it for years, and I suffocated. Fortner's cure was to choose the one man carefully. The cure in Scripture is to have no one man at all.
 
 **For further study:** Num. 16:1-11; 1 Chron. 13:1-4; 1 Chron. 15:11-15; Matt. 20:20-28; Matt. 23:8-11; Mark 10:42-45; Luke 22:24-27; Acts 1:15-26; Acts 6:1-6; Acts 15:22-25; Rom. 12:4-8; 1 Cor. 12:12-27; 1 Cor. 14:26-33; 1 Pet. 4:10-11; 1 Pet. 5:1-5; 3 John 9-11.
@@ -736,6 +740,8 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-fortner-diotrephes]: Fortner, *The Church of God*, 51: "Judas, Simon Magus, Demas, Diotrephes, Hymenaeus and Philetus all had three things in common: all were preachers; all were lost, and all lost their own souls in hell!" *New in the upcoming Second Edition.*
 
 [^a5-brandan-servant]: Brandan Kraft, posts on the Pristine Grace forum, September 25, 2002, thread "What is the Church?" *New in the upcoming Second Edition.*
+
+[^a5-ccc-pope]: *Catechism of the Catholic Church*, 882. *New in the upcoming Second Edition.*
 
 [^a5-spurgeon-elders]: C. H. Spurgeon, *Autobiography*, vol. 3, chap. 61, "Deacons and Elders; Pastors and Teachers." *New in the upcoming Second Edition.*
 

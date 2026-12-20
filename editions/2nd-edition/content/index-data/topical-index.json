@@ -44773,11 +44773,17 @@
     "phrase": "nobody sends a pope",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "The Baptist chair is smaller than the one in Rome",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
    "Roman Catholicism",
-   "Magisterium"
+   "Magisterium",
+   "Baptist pope"
   ]
  },
  {
@@ -70948,6 +70954,38 @@
   "locations": [
    {
     "phrase": "And the salary and the one-man rule grow up together.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Baptist pope",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He is a Baptist pope",
+    "section": "Appendix A5"
+   },
+   {
+    "phrase": "One-man rule is Baptist popery",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "One-man rule",
+   "Pope",
+   "Single-pastor model"
+  ]
+ },
+ {
+  "term": "One-man rule",
+  "sub": "makes self-righteous men",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "that is how one-man rule makes self-righteous men",
     "section": "Appendix A5",
     "edition": 2
    }
