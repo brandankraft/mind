@@ -70720,5 +70720,67 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "plural elders at New Park Street",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Charles Spurgeon found his own church in exactly that state.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Plural eldership"
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "led by persuasion",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Spurgeon led that way.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "against one-man rule",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Fortner quoted Charles Spurgeon all through his books",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "One-man rule"
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "on deaconesses and Phebe",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Charles Spurgeon called the deaconess",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "Charles Spurgeon preached on Phebe",
+    "section": "Chapter 24",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Deacons"
+  ]
  }
 ]

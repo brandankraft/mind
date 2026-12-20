@@ -167,7 +167,7 @@ Paul is talking about *salvation*, not about *church order*. There is neither ma
 
 She can. Paul held back two things, teaching and authority, and when he wrote the qualifications in the next chapter he put both of them on the elder's list. The elder must be *"apt to teach"* (1 Timothy 3:2) and able to *"take care of the church of God"* (3:5). Neither one is on the deacon's list. A deacon serves under the elders, and serving under someone is the opposite of having authority over him. Paul called Phebe a *diakonos* of the church at Cenchrea (Romans 16:1), and he gives the women who serve their own list of qualifications in 1 Timothy 3:11. Appendix A5 answers the arguments against women deacons one at a time.
 
-If you're a woman who has been told that the kitchen and the nursery are the only places you may serve, look at what Paul did. The seven in Acts 6 were appointed to serve tables, so the work you've been doing all along is the deacon's work. Nobody is above the table. The Lord took a towel and washed His disciples' feet (John 13:4-5). But Paul didn't hide Phebe in the kitchen. He put her name at the head of his greetings to Rome and told the church to help her in whatever business she had (Romans 16:1-2). You are a servant of Christ, and you may serve His church the way Phebe served hers.
+If you're a woman who has been told that the kitchen and the nursery are the only places you may serve, look at what Paul did. The seven in Acts 6 were appointed to serve tables, so the work you've been doing all along is the deacon's work. Charles Spurgeon preached on Phebe and said, "It is a distinction and honor among Christians to be allowed to serve. The most menial employment for the Church of God is the most honorable."[^c24-spurgeon-phoebe] Nobody is above the table. The Lord took a towel and washed His disciples' feet (John 13:4-5). But Paul didn't hide Phebe in the kitchen. He put her name at the head of his greetings to Rome and told the church to help her in whatever business she had (Romans 16:1-2). You are a servant of Christ, and you may serve His church the way Phebe served hers.
 
 <!-- ED2:END -->
 
@@ -191,3 +191,4 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **Incorrect practice covered by grace, not damning:** Rom. 14:1-4; Rom. 14:10-13; Rom. 15:1-7; 1 Cor. 4:5; James 4:12; Col. 3:13; Eph. 4:2; Eph. 4:32.
 
+[^c24-spurgeon-phoebe]: C. H. Spurgeon, "Romans, But Not Romanists," *Metropolitan Tabernacle Pulpit*, no. 1113, on Romans 16:1. *New in the upcoming Second Edition.*

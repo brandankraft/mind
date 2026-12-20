@@ -37,6 +37,14 @@ And pastor, elder and bishop are three names for the same man. Paul sent for *"t
 
 <!-- ED2:END -->
 
+<!-- ED2:START Spurgeon at New Park Street paragraph in "On Plural Eldership vs. the Single Pastor," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Charles Spurgeon found his own church in exactly that state. When he came to New Park Street it had deacons and no elders, and he told the people that the elder was "an order of Christian workers which appears to have dropped out of existence." They had "one preaching elder," he said, the pastor, "and he is expected to perform all the duties of the eldership." He said plainly, "In apostolic times, they had both deacons and elders; but, somehow, the church has departed from this early custom." In 1859 the church elected elders.[^a5-spurgeon-elders]
+
+<!-- ED2:END -->
+
 The single-pastor model is an institutional invention. It has no precedent in Scripture and no mandate from Christ. It consolidates authority in one man, which is exactly what Christ said not to do (Matthew 23:8-11). It creates a clergy-laity divide that the New Testament never intended. And it produces the one-man pulpit problem described in Chapter 23, the ball hog who does all the speaking while the rest of the body sits mute.
 
 In the framework, plural eldership follows directly from the participatory ecclesiology of Chapter 23. The church is a body, not a business. A body doesn't have one organ that does everything while the others watch. It has many members, each contributing, each functioning, each necessary. Elders are the mature members who shepherd by example (1 Peter 5:1-3), not by hierarchical authority. They are among the flock, not above it. And there are always more than one, because no one man should carry the weight of a body alone, and no one man should be trusted with unchecked authority over the souls of others.
@@ -63,6 +71,8 @@ That's consensus, and it's different from a vote. In a vote, fifty-one people ca
 
 So what do elders do? They teach, they guide, and they go first. When Paul speaks of *"the elders that rule well"* (1 Timothy 5:17), Peter tells us what that ruling looks like: *"Neither as being lords over God's heritage, but being ensamples to the flock"* (1 Peter 5:3). A good elder persuades. If he has to give orders, he has already stopped leading.
 
+Spurgeon led that way. When his members asked whether they ought to have elders, he didn't decide it for them. "I did not force the question upon them," he wrote. "I only showed them that it was Scriptural." From then on the church elected its elders for a year at a time, and its deacons for life.[^a5-spurgeon-persuade]
+
 **For further study:** Matt. 18:15-20; Matt. 20:25-28; Acts 1:15-26; Acts 6:1-6; Acts 15:6; Acts 15:22-25; 1 Cor. 1:10; 1 Cor. 5:4-5; 2 Cor. 2:6; Eph. 4:1-3; Phil. 2:1-4; 1 Tim. 5:17; Heb. 13:17; 1 Pet. 5:1-5.
 
 <!-- ED2:END -->
@@ -83,9 +93,11 @@ The plainest case of a whole church choosing, he had to talk his way around. In 
 
 Jesus settled the question when His own disciples were arguing about who would rule. *"Ye know that the princes of the Gentiles exercise dominion over them, and they that are great exercise authority upon them. But it shall not be so among you: but whosoever will be great among you, let him be your minister"* (Matthew 20:25-26). *Minister* there is *diakonos*. He told the men who wanted to rule to become deacons. Peter told the elders, *"Neither as being lords over God's heritage, but being ensamples to the flock"* (1 Peter 5:3). And the one man in the New Testament who ran a church by himself has a name: *"Diotrephes, who loveth to have the preeminence among them, receiveth us not... neither doth he himself receive the brethren, and forbiddeth them that would, and casteth them out of the church"* (3 John 9-10). Fortner put Diotrephes on his own list of preachers who were lost.[^a5-fortner-diotrephes] He saw the man clearly. He didn't see that he had built the chair Diotrephes sat in.
 
+Fortner quoted Charles Spurgeon all through his books, and Spurgeon didn't run his church Fortner's way. He was no weak pastor. His own elders called him "the Governor." But the Tabernacle elected its officers, and he wanted more than one set of them, because one set of men "who have to do everything" will "often become masters of the church, instead of the servants."[^a5-spurgeon-masters] He told the ministers of his college, "Let us never ride the high horse, nor attempt to be lords over God's heritage; for He will not have it so."[^a5-spurgeon-lords] And he had a word for the pastor Fortner described: "Avoid the way of certain clerics who seem intent on making their people feel that a minister is a dignified individual, and that the rest of the members of the church should hardly venture to differ from him."[^a5-spurgeon-clerics]
+
 I said it on my forum in 2002, and I'd say it again: "An elder's job is not to be an authoritative figure; but a helper, an overseer... a servant, a slave." I wrote that elders who make decisions for their congregations are "barely distinguishable from the leaders you will find in the secular world."[^a5-brandan-servant]
 
-And a good man in that chair still does harm. He can preach Christ every week and love his people, and the arrangement still tells everybody else to sit down. *"When ye come together, every one of you hath a psalm, hath a doctrine"* (1 Corinthians 14:26). *"As every man hath received the gift, even so minister the same one to another"* (1 Peter 4:10). One man can't minister a whole church's gifts for them. So the gifts go unused, and the people learn that they are there to listen. Some of them are told in so many words that they're pew warmers. I sat under it for years, and I suffocated. Fortner's cure was to choose the one man carefully. The cure in Scripture is to have no one man at all.
+And a good man in that chair still does harm. He can preach Christ every week and love his people, and the arrangement still tells everybody else to sit down. *"When ye come together, every one of you hath a psalm, hath a doctrine"* (1 Corinthians 14:26). *"As every man hath received the gift, even so minister the same one to another"* (1 Peter 4:10). One man can't minister a whole church's gifts for them. Spurgeon wanted every chapel to be a place "wherein not one man only, but every man is at work for Christ!"[^a5-spurgeon-every] So the gifts go unused, and the people learn that they are there to listen. Some of them are told in so many words that they're pew warmers. I sat under it for years, and I suffocated. Fortner's cure was to choose the one man carefully. The cure in Scripture is to have no one man at all.
 
 **For further study:** Num. 16:1-11; 1 Chron. 13:1-4; 1 Chron. 15:11-15; Matt. 20:20-28; Matt. 23:8-11; Mark 10:42-45; Luke 22:24-27; Acts 1:15-26; Acts 6:1-6; Acts 15:22-25; Rom. 12:4-8; 1 Cor. 12:12-27; 1 Cor. 14:26-33; 1 Pet. 4:10-11; 1 Pet. 5:1-5; 3 John 9-11.
 
@@ -221,7 +233,7 @@ The word settles it. Paul called himself and Apollos *"ministers by whom ye beli
 
 **"Women deacons are a modern invention."**
 
-History doesn't settle a doctrine. The Word alone does, and everything above stands on the Word. But this objection is a claim about history, and history answers it. Around A.D. 112 the governor Pliny questioned two slave women who were called deaconesses, as I said above. Near the end of the fourth century John Chrysostom preached on this chapter, and on verse 11 he said, "He is speaking of those who hold the rank of Deaconesses."[^a5-chrysostom] The Council of Nicaea mentioned deaconesses in 325.[^a5-nicaea] The same centuries also gave us infant baptism and the Mass, so none of this proves anything by itself. It only shows that the women Paul named in Romans 16 didn't vanish when he died.
+History doesn't settle a doctrine. The Word alone does, and everything above stands on the Word. But this objection is a claim about history, and history answers it. Around A.D. 112 the governor Pliny questioned two slave women who were called deaconesses, as I said above. Near the end of the fourth century John Chrysostom preached on this chapter, and on verse 11 he said, "He is speaking of those who hold the rank of Deaconesses."[^a5-chrysostom] The Council of Nicaea mentioned deaconesses in 325.[^a5-nicaea] Charles Spurgeon called the deaconess "an office that most certainly was recognized in the Apostolic Churches," and preaching on Phebe he said that "it were well if such were the case, again, and if the old office could be revived."[^a5-spurgeon-deaconess] The same centuries also gave us infant baptism and the Mass, so none of this proves anything by itself. It only shows that the women Paul named in Romans 16 didn't vanish when he died.
 
 Fortner gave us the rule that settles all of this. Writing about the prophetesses, he said, "we do not build our doctrine on obscure statements. We build our doctrine on the plain instructions of Holy Scripture given in the place or places where the subject under consideration is taught."[^a5-fortner-day3] I agree with every word of it. The place where the deacon is taught is 1 Timothy 3:8-13, and the women are in it. The plain statement about a woman who served as a deacon is Romans 16:1, and it gives her name. Acts 6 is a story, and Luke never uses the word *deacon* in it. Fortner built on the story and set aside the place where the subject is taught. The two texts he gave as his proof, 1 Corinthians 14:34-35 and 1 Timothy 2:11-12, are about speaking and teaching with authority in the assembly. *"Let your women keep silence in the churches"* can't mean that a woman may never open her mouth there, because three chapters earlier Paul told her how to pray and prophesy in the same assembly (1 Corinthians 11:5). The silence he asks for belongs to a woman who doesn't take an elder's authority over the gathering. Bob Higby put it in one line in 2006: "women are not to speak with the authority of an elder in a gathering of elect saints."[^a5-bob-elder] I was already leaning that way in 2001, when I wrote to the elders of the church I belonged to that I favored the view that "a woman may indeed speak to the church."[^a5-brandan-elders] A woman who serves tables isn't teaching anybody, and she isn't speaking with an elder's authority. Fortner's proof texts never touch her. I don't charge him with what he expected to be charged with. I charge him with breaking his own rule.
 
@@ -702,6 +714,20 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-fortner-diotrephes]: Fortner, *The Church of God*, 51: "Judas, Simon Magus, Demas, Diotrephes, Hymenaeus and Philetus all had three things in common: all were preachers; all were lost, and all lost their own souls in hell!" *New in the upcoming Second Edition.*
 
 [^a5-brandan-servant]: Brandan Kraft, posts on the Pristine Grace forum, September 25, 2002, thread "What is the Church?" *New in the upcoming Second Edition.*
+
+[^a5-spurgeon-elders]: C. H. Spurgeon, *Autobiography*, vol. 3, chap. 61, "Deacons and Elders; Pastors and Teachers." *New in the upcoming Second Edition.*
+
+[^a5-spurgeon-persuade]: C. H. Spurgeon, *Autobiography*, vol. 3, chap. 61, "Deacons and Elders; Pastors and Teachers." *New in the upcoming Second Edition.*
+
+[^a5-spurgeon-masters]: C. H. Spurgeon, *Autobiography*, vol. 3, chap. 61, "Deacons and Elders; Pastors and Teachers." *New in the upcoming Second Edition.*
+
+[^a5-spurgeon-lords]: C. H. Spurgeon, *An All-Round Ministry: Addresses to Ministers and Students*, "Stewards." *New in the upcoming Second Edition.*
+
+[^a5-spurgeon-clerics]: C. H. Spurgeon, *An All-Round Ministry: Addresses to Ministers and Students*, "The Minister in These Times." *New in the upcoming Second Edition.*
+
+[^a5-spurgeon-every]: C. H. Spurgeon, *An All-Round Ministry: Addresses to Ministers and Students*, "The Preacher's Power, and the Conditions of Obtaining It." *New in the upcoming Second Edition.*
+
+[^a5-spurgeon-deaconess]: C. H. Spurgeon, "Helps," *Metropolitan Tabernacle Pulpit*, no. 777, on 1 Corinthians 12:28; and "Romans, But Not Romanists," *Metropolitan Tabernacle Pulpit*, no. 1113, on Romans 16:1. *New in the upcoming Second Edition.*
 
 [^a5-pliny]: Pliny the Younger, *Letters* 10.96, to the Emperor Trajan, about A.D. 112. The Latin is *ministrae*, the feminine of the word for servants. *New in the upcoming Second Edition.*
 
