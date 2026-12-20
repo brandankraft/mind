@@ -72018,5 +72018,76 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Prostitution",
+  "sub": "the lesser sinner in the transaction",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "in that transaction she is the lesser sinner by far",
+    "section": "Chapter 14",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Degrees of guilt",
+  "sub": "knowledge, freedom and power",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Scripture grades guilt by knowledge, freedom and power.",
+    "section": "Chapter 14",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Hireling",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I think I'd rather stand with a prostitute than a hireling",
+    "section": "Chapter 14",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Profanity",
+  "sub": "words are dirty because men decide",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "No word is dirty in itself.",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Corrupt communication",
+  "sub": "rotten speech",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The word for corrupt is the word for rotten",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "King James Version",
+  "sub": "not squeamish",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The King James Bible isn't squeamish.",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ]
  }
 ]

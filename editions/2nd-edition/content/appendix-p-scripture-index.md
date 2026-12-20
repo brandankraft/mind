@@ -273,6 +273,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **1 Kings**
 
 - 1 Kings 11:3 - App. A7 (Ed. 2)
+- 1 Kings 14:10 - Ch. 21 (Ed. 2)
 - 1 Kings 15:5 - App. A7 (Ed. 2)
 - 1 Kings 18:39 - Ch. 17 (Ed. 2)
 - 1 Kings 19:4 - Ch. 17 (Ed. 2)
@@ -292,6 +293,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 2 Kings 6:18 - App. A8 (Ed. 2)
 - 2 Kings 14:6 - Ch. 11
+- 2 Kings 18:27 - Ch. 21 (Ed. 2)
 - 2 Kings 20:7 - App. A7 (Ed. 2)
 - 2 Kings 21:20-24 - Ch. 12 (Ed. 2)
 - 2 Kings 22:1-2 - Ch. 12 (Ed. 2)
@@ -577,6 +579,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ezekiel 16:37 - App. A6
 - Ezekiel 18:1-4 - Ch. 11
 - Ezekiel 18:20 - Ch. 11, App. A7 (Ed. 2)
+- Ezekiel 23:20 - Ch. 21 (Ed. 2)
 - Ezekiel 28:12-13 - Ch. 13
 - Ezekiel 33:10 - Ch. 19 (Ed. 2)
 - Ezekiel 33:11 - Ch. 19 (Ed. 2), App. A8 (Ed. 2)
@@ -687,6 +690,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 7:12 - App. A8 (Ed. 2)
 - Matthew 7:16 - App. A5 (Ed. 2), App. A12
 - Matthew 7:16-18 - Ch. 11
+- Matthew 7:17 - Ch. 21 (Ed. 2)
 - Matthew 7:18 - Ch. 11 (Ed. 2), Ch. 13
 - Matthew 7:20 - Ch. 30, App. A10
 - Matthew 7:23 - App. A3 (Ed. 2), App. L, App. O
@@ -751,6 +755,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 20:25-26 - App. A5 (Ed. 2)
 - Matthew 21:13 - App. A10
 - Matthew 21:14 - App. A10
+- Matthew 21:31 - Ch. 14 (Ed. 2)
 - Matthew 22:10 - App. A5 (Ed. 2)
 - Matthew 22:23 - Ch. 29, App. A6
 - Matthew 22:29 - App. A6 (Ed. 2)
@@ -869,7 +874,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 10:37 - App. A5 (Ed. 2)
 - Luke 11:52 - App. A5 (Ed. 2)
 - Luke 12:32 - App. A10 (Ed. 2)
-- Luke 12:47-48 - Ch. 28, App. A6, App. N (Ed. 2)
+- Luke 12:47-48 - Ch. 14 (Ed. 2), Ch. 28, App. A6, App. N (Ed. 2)
 - Luke 13:4-5 - App. A9
 - Luke 14:15-24 - App. A7
 - Luke 14:28 - Ch. 21 (Ed. 2)
@@ -1042,7 +1047,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 17:24 - Ch. 6 (Ed. 2), App. J (Ed. 2)
 - John 17:26 - Ch. 6 (Ed. 2)
 - John 18:36 - Ch. 27, App. A8 (Ed. 2)
-- John 19:11 - Ch. 14, App. N (Ed. 2)
+- John 19:11 - Ch. 14, Ch. 14 (Ed. 2), App. N (Ed. 2)
 - John 19:26-27 - App. A7 (Ed. 2)
 - John 19:28 - App. A1
 - John 19:30 - Ch. 9, Ch. 15, Ch. 19, Ch. 20, Ch. 30, App. A3 (Ed. 2)
@@ -1392,6 +1397,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 10:13 - Ch. 13 (Ed. 2)
 - 1 Corinthians 10:17 - App. A5 (Ed. 2)
 - 1 Corinthians 10:21 - App. A5 (Ed. 2)
+- 1 Corinthians 10:23 - Ch. 21 (Ed. 2)
 - 1 Corinthians 10:31 - Ch. 21 (Ed. 2), App. N
 - 1 Corinthians 11:3 - Ch. 24
 - 1 Corinthians 11:5 - App. A5 (Ed. 2), App. A7 (Ed. 2)
@@ -1564,7 +1570,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 4:11-12 - App. A1 (Ed. 2)
 - Ephesians 4:25 - App. A1 (Ed. 2), App. A8 (Ed. 2)
 - Ephesians 4:28 - App. A8 (Ed. 2)
+- Ephesians 4:29 - Ch. 21 (Ed. 2)
 - Ephesians 4:30 - Ch. 22 (Ed. 2), App. A1, App. A4 (Ed. 2)
+- Ephesians 5:4 - Ch. 21 (Ed. 2)
 - Ephesians 5:16 - App. A8 (Ed. 2)
 - Ephesians 5:18 - App. A4, App. A7
 - Ephesians 5:18-19 - Ch. 17 (Ed. 2)
@@ -1598,6 +1606,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:12 - Ch. 18, App. A3 (Ed. 2)
 - Philippians 2:13 - Ch. 2, Ch. 16, Ch. 18, Ch. 21, Ch. 25, App. E, Epilogue
 - Philippians 2:27 - App. A4 (Ed. 2)
+- Philippians 3:8 - Ch. 21 (Ed. 2)
 - Philippians 3:9 - App. A3 (Ed. 2)
 - Philippians 3:12 - Ch. 18 (Ed. 2)
 - Philippians 3:15 - App. I (Ed. 2)
@@ -1857,7 +1866,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 2:17 - Ch. 21, Ch. 26
 - James 2:19 - Ch. 16, Ch. 30 (Ed. 2), App. A2 (Ed. 2)
 - James 2:25 - App. A8 (Ed. 2)
-- James 3:1 - App. A5 (Ed. 2)
+- James 3:1 - Ch. 14 (Ed. 2), App. A5 (Ed. 2)
 - James 3:2 - Ch. 18 (Ed. 2)
 - James 3:9 - Ch. 12, Ch. 26
 - James 4:15 - App. A4 (Ed. 2)

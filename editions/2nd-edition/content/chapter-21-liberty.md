@@ -254,6 +254,22 @@ I still don't want one, and I already have a mark. Revelation has two of them. T
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Dirty Words" section, added in the Second Edition, December 2026 -->
+
+## On Dirty Words
+
+*This section is new in the upcoming Second Edition.*
+
+No word is dirty in itself. Words become dirty because men decide they are. Plenty of plain words for the body and its functions were once ordinary English. They turned coarse only when people loaded shame onto the things they named, and the word soaked up the shame. In English the line often followed class. After the Normans came, the rulers' French and Latin words became the polite ones, and the conquered people's plain words became the vulgar ones, the way the farmer raised a *pig* and the lord ate *pork*.
+
+The King James Bible isn't squeamish. It speaks of *"him that pisseth against the wall"* (1 Kings 14:10), and Rabshakeh taunts the men on the wall that they will *"drink their own piss"* (2 Kings 18:27). Paul counts his own righteousness *"but dung"* (Philippians 3:8), and the word he chose was a rough one. Ezekiel describes Israel's idolatry in sexual language no preacher I know would read aloud (Ezekiel 16; 23:20).
+
+What Scripture forbids is a kind of speech. *"Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers"* (Ephesians 4:29). The word for *corrupt* is the word for rotten, the same word Jesus used for the *"corrupt tree"* (Matthew 7:17). Rotten speech tears a man down, curses him, lies about him, or makes a joke of what God made holy (Ephesians 5:4). A man can do all of that without one forbidden word, and a pulpit is no protection against it. Love decides the rest. If a word will wound the person in front of you or close his ears to the gospel, love leaves it unsaid. *"All things are lawful for me, but all things are not expedient"* (1 Corinthians 10:23).
+
+**For further study:** 1 Kings 14:10; 2 Kings 18:27; Ezek. 16; Ezek. 23:20; Matt. 7:17-18; Matt. 12:34-37; Rom. 14:14; 1 Cor. 10:23; Eph. 4:29; Eph. 5:4; Phil. 3:8; Col. 3:8; Col. 4:6; Titus 1:15; James 3:9-10.
+
+<!-- ED2:END -->
+
 ## Study to Be Quiet
 
 There's a verse in 1 Thessalonians that doesn't get preached very often. And I think the reason it doesn't get preached is that it undermines everything on which the modern church is built.

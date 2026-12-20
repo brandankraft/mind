@@ -60,6 +60,14 @@ But degrees of punishment are not degrees of grace. The existence of a hierarchy
 
 This is the distinction the church consistently misses. They see degrees of punishment and assume degrees of grace. They see a hierarchy of earthly consequences and project it onto the heavenly economy. But the heavenly economy doesn't work that way. Grace is not a sliding scale. It is total or it is nothing. Christ either bore your sin or He didn't. And if He bore it, He bore *all* of it. No sin remaining. No partial coverage. No sin that is harder for Christ to atone for than another.
 
+<!-- ED2:START "The lesser sinner in the transaction" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Scripture grades guilt by knowledge, freedom and power. *"And that servant, which knew his lord's will, and prepared not himself, neither did according to his will, shall be beaten with many stripes. But he that knew not, and did commit things worthy of stripes, shall be beaten with few stripes. For unto whomsoever much is given, of him shall be much required"* (Luke 12:47-48). Jesus told Pilate, *"he that delivered me unto thee hath the greater sin"* (John 19:11), and James warned teachers that *"we shall receive the greater condemnation"* (James 3:1). Apply that to prostitution and the scale tips hard. A prostitute is a sinner, but in that transaction she is the lesser sinner by far, and often more a victim than anything else. The man who buys her does it freely, with money to spare, with standing and choices she doesn't have, and the arrangement only works if he stops seeing her as a person. The man with the most light carries the most guilt. I think I'd rather stand with a prostitute than a hireling, and the Lord said something close to it to the chief priests and the elders: *"Verily I say unto you, That the publicans and the harlots go into the kingdom of God before you"* (Matthew 21:31). None of that changes what the rest of this chapter says. She needs the same blood he does, no more and no less. Degrees of guilt are real. Degrees of grace are not.
+
+<!-- ED2:END -->
+
 ## Abortion
 
 Let me address two subjects that the church has struggled with, not because these are the only controversial sins, but because they illustrate the principle in the sharpest terms. And I'm going to hold them exactly the way the framework demands: as sins ordained by God, treated with the same grace as any other sin, and approached with the same theological consistency applied to everything else in this book.
