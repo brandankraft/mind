@@ -184,6 +184,12 @@ Berkhof, Louis. *Manual of Christian Doctrine.* Grand Rapids: Wm. B. Eerdmans, 1
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+Brine, John. *A Defence of the Doctrine of Eternal Justification.* London, 1732. Named in Chapter 15, in the objection that justification from eternity is heresy. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Bruce, F. F. *The Canon of Scripture.* Downers Grove: InterVarsity, 1988. On the Synod of Hippo (393) and Council of Carthage (397); referenced in Chapter 26.
 
 <!-- ED2:START -->

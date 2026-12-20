@@ -157,6 +157,14 @@ Even on the objective genitive reading, the verse does not require a pre-creatio
 
 The fire was *prepared* for them. Authored in advance. Just as the kingdom was *prepared* for the elect from the foundation of the world (Matthew 25:34). Both destinies are decreed, not contingent. The fire is not a response to a rebellion. It is the authored destination for authored vessels of wrath. The framework holds: the Author wrote both the reward and the punishment before the first frame played.
 
+<!-- ED2:START "Satan does not understand the gospel" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Satan doesn't understand the gospel. He knows a judgment is coming. The demons asked Jesus, *"art thou come hither to torment us before the time?"* (Matthew 8:29), and the devil comes down *"having great wrath, because he knoweth that he hath but a short time"* (Revelation 12:12). But he has never understood that the cross beat him, or that the One he fights is sovereign over every move he makes, or that Christ came to die for His own and lose none of them. Paul says of the rulers of this world, *"Which none of the princes of this world knew: for had they known it, they would not have crucified the Lord of glory"* (1 Corinthians 2:8), and Jesus called Satan *"the prince of this world"* (John 12:31). If Satan had understood the cross, he would never have built it. The devils *"believe, and tremble"* (James 2:19). They have the facts about God, and the gospel is still closed to them, because that knowledge is given and not achieved (1 Corinthians 2:14). A being whose whole nature is self-assertion has no grammar for grace. Substitution, victory by defeat, a debt paid in someone else's name: none of it translates into the language of power. That's also why knowing that God is sovereign has never saved anybody. The demons are the most orthodox monotheists in creation.
+
+<!-- ED2:END -->
+
 **For further study:** Gen. 3:24; Gen. 19:1; Gen. 28:12; Ex. 23:20-23; 2 Kings 6:16-17; Ps. 34:7; Ps. 91:11-12; Ps. 148:2-5; Isa. 14:12-15; Ezek. 28:13-17; Matt. 4:1-11; Matt. 25:34; Matt. 25:41; Luke 10:17-20; John 12:31; Col. 2:15; 1 Tim. 3:6; 2 Cor. 4:4; 2 Cor. 11:14; Eph. 2:2; Gal. 1:8; 2 Thess. 2:11; Heb. 13:2; Jude 4-6; 2 Pet. 2:1-4; Rev. 1:20; Rev. 12:4; Rev. 12:7-12.
 
 ## On the Nephilim

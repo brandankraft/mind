@@ -150,6 +150,10 @@ Mr. Cleaner told me to my face that if I wanted to be holy before the Lord, I ha
 
 Preaching like that made me miserable, because it kept me watching my own progress. If any man ever had progress to report, it was Paul. He wrote, *"O wretched man that I am,"* and then he thanked God through Jesus Christ.
 
+Something else has happened as I've gotten older. I see so much sin in my life now that I didn't see even ten years ago, as if I've become hyper-aware of it. I haven't gotten worse, and I haven't gotten better. Christ is made unto me *"wisdom, and righteousness, and sanctification, and redemption"* (1 Corinthians 1:30) in the same measure now as when I was young. What has grown is the light, and a brighter light shows more dust in a room that was always that dusty. Every new sight of the debt is a new sight of the mercy that paid it (Chapter 15), and a man can't keep looking at that mercy and stay hard toward the next sinner. That's the evidence I'd look for that sovereign grace has gotten into a man: less how well he defends it, and more how patiently he bears with those who can't see it yet.
+
+Most people find rest the same way, without noticing it. It doesn't arrive on a night they can name. The striving leaves, the way a limp leaves, and one day they notice they're walking. Hebrews has the verb right: *"For he that is entered into his rest, he also hath ceased from his own works, as God did from his"* (Hebrews 4:10). Ceased. Nothing was added to the man who entered rest. Something was taken away, and he's usually the last to find out. That's why I don't trust a test that asks for the date. If regeneration were something a man did, he could remember doing it, and I can't date my own (Chapter 22). The ones who are truly at rest are often the ones who can't point to a night, and a church that demands the timestamp sends them back to striving to recover a memory. The demand for the date is itself a work.
+
 **For further study:** Ps. 32:1-5; Ps. 51:1-12; Prov. 24:16; Rom. 6:1-14; Rom. 7:7-25; Rom. 8:1-11; Rom. 8:23; 1 Cor. 2:14; Gal. 5:16-17; Phil. 3:12-14; 1 Tim. 1:15; 1 John 1:8-10.
 
 <!-- ED2:END -->

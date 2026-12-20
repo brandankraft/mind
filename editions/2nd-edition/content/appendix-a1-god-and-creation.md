@@ -497,6 +497,8 @@ I still say *debt* and *ransom*, because Scripture does. The wrath was real, the
 
 That changes how a man rests. If the cross only satisfied a law, I could be legally safe and still wonder whether the Father wanted me. But nobody forced Him. He wanted His people, He named the price Himself, and it was His own Son.
 
+The same holds for God's glory. I don't think His glory depends on anything other than what He has said it requires. Men ask whether this much judgment or that much time would be enough for His glory, as if a creature could stand outside it and audit the account. There is no such place to stand. *"Nay but, O man, who art thou that repliest against God?"* (Romans 9:20). His glory requires what He has declared it requires, and the work left to us is to read what He has said.
+
 **For further study:** Ex. 33:19; Ps. 115:3; Ps. 135:6; Isa. 43:25; Isa. 53:10; Matt. 26:39-42; Acts 2:23; Acts 4:27-28; Rom. 3:24-26; Rom. 8:32; Rom. 9:15; Eph. 1:5-11; 2 Tim. 2:13; 1 Pet. 1:18-20; 1 John 4:10.
 
 <!-- ED2:END -->

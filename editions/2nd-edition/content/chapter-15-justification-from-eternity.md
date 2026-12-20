@@ -307,6 +307,16 @@ The Lord said it at a Pharisee's dinner table, about a woman everyone in the roo
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Justification from eternity is heresy" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Justification from eternity is heresy, and the men who hold it are no brothers."**
+
+John Gill held it, and John Brine wrote a defense of it. The men who say this quote Gill on particular redemption and keep his name on their shelves, and they won't call Gill or Brine unbelievers. Only the men who hold it now. In 2004 I wrote, "I find it interesting that many 'reformed' individuals trash eternal justification today - and call it heresy. It is my opinion that if one does this, they are looking to their faith in some way as the cause of justification."[^c15-brandan-heresy] I still think so. The Lord had a word for honoring dead men while refusing living ones: *"Woe unto you, scribes and Pharisees, hypocrites! because ye build the tombs of the prophets, and garnish the sepulchres of the righteous, And say, If we had been in the days of our fathers, we would not have been partakers with them in the blood of the prophets"* (Matthew 23:29-30). A dead theologian can't sit in anybody's room or write a book that draws a reader away. If Gill were alive and writing today, he'd be on their list. As for the word itself, Chapter 30 says what heresy is. It denies the Lord, and this doctrine says He finished the work before the world began.
+
+<!-- ED2:END -->
+
 **"Limited atonement makes God stingy."**
 
 Let me put this as plainly as I can. An atonement that was intended for everyone and saves only some is a *failure*. An atonement that was intended for the elect and saves every single one of them is a *success*. Which one glorifies Christ more? The one that tried and failed? Or the one that aimed and accomplished?
@@ -357,3 +367,5 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c15-gill-bond]: Gill, *Body of Doctrinal Divinity*, Book II, chap. 4. *New in the upcoming Second Edition.*
 
 [^c15-gill-testament]: Gill, *Body of Doctrinal Divinity*, Book II, chap. 13, "Of Christ, the Testator of the Covenant." *New in the upcoming Second Edition.*
+
+[^c15-brandan-heresy]: Brandan Kraft, post on the Pristine Grace forum, July 19, 2004, thread "The Ultimate 'Anti-Duty-Faith' Thread." *New in the upcoming Second Edition.*

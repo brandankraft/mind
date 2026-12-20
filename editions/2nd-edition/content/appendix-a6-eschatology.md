@@ -175,6 +175,14 @@ When He returns, the rendering engine upgrades. The dead are raised. The living 
 
 The timing is unknown. *"But of that day and hour knoweth no man"* (Matthew 24:36). Every prediction has been wrong. Every date-setter has been humiliated. The framework doesn't try to set dates. It derives the nature of what happens when He returns, not the when.
 
+<!-- ED2:START "Why He waits" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Here is why He waits. *"And other sheep I have, which are not of this fold: them also I must bring"* (John 10:16). Of all the Father gave Him He will lose nothing (John 6:39). The souls under the altar are told to *"rest yet for a little season, until their fellowservants also and their brethren, that should be killed as they were, should be fulfilled"* (Revelation 6:11). The Lord *"is not slack concerning his promise,"* and His longsuffering is *"to us-ward"* (2 Peter 3:9; Appendix A3). This world won't pass away until every last one of God's elect has been brought into the fold. The clock that matters is the ingathering, not the calendar, and that's why I don't fear the end and don't set dates.
+
+<!-- ED2:END -->
+
 **For further study:** Zech. 14:4-5; Dan. 7:13-14; Matt. 16:27; Matt. 25:31-32; Mark 13:26-27; Luke 21:27; John 14:3; Phil. 3:20-21; Col. 3:4; 1 Thess. 5:1-3; 2 Thess. 1:7-10; Titus 2:13; Heb. 9:28; Rev. 1:7; Rev. 22:12; Rev. 22:20.
 
 <!-- ED2:START "On the Great White Throne" section, added in the Second Edition, December 2026 -->
