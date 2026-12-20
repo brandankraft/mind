@@ -1641,7 +1641,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 2:17 - App. A6 (Ed. 2)
 - Colossians 2:18 - App. A9 (Ed. 2)
 - Colossians 2:20-22 - App. A5 (Ed. 2)
-- Colossians 2:23 - App. A10 (Ed. 2)
+- Colossians 2:23 - Ch. 21 (Ed. 2), App. A10 (Ed. 2)
 - Colossians 3:1 - App. A10 (Ed. 2)
 - Colossians 3:2 - App. A10 (Ed. 2)
 - Colossians 3:3 - Ch. 6 (Ed. 2)

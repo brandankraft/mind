@@ -226,6 +226,14 @@ The church that turns modesty into a dress code has made the same error this boo
 
 Conscience decides. The same principle that governs head coverings (Chapter 24), holy days, and every other matter of liberty governs what you wear. If your conscience says "this draws attention to me instead of to Christ," then change. If your conscience is clear, then dress as the Spirit leads and let no man judge you.
 
+<!-- ED2:START "Law is the ecumenism of the camps" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Here's something I've watched for years. The sovereign grace men will break fellowship over the finest points of grace, and they'll denounce a famous preacher over lordship salvation. Then that same preacher teaches a purity fence around the body, the body as a hazard to be guarded, and every one of the men who can't stand him would applaud it word for word. The camps divide over grace and unite over law. Law is the only ecumenism they have. What a divided movement agrees on is its deepest confession, and this one agrees on fences. So the legalism belongs to no single camp. It's the floor under all of them, and the arguments about grace are carried on one story up while nobody looks at the foundation. Paul saw it coming: such rules *"have indeed a shew of wisdom in will worship, and humility, and neglecting of the body; not in any honour to the satisfying of the flesh"* (Colossians 2:23).
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Tattoos" section, added in the Second Edition, December 2026 -->
 
 ## On Tattoos
