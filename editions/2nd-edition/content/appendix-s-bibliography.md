@@ -446,6 +446,8 @@ Spurgeon, Charles H. "Helps." *Metropolitan Tabernacle Pulpit,* no. 777, on 1 Co
 
 Spurgeon, Charles H. "Romans, But Not Romanists." *Metropolitan Tabernacle Pulpit,* no. 1113, on Romans 16:1. On Phebe. Appendix A5 and Chapter 24. *New in the upcoming Second Edition.*
 
+Spurgeon, Charles H. Expositions of Ephesians 5, Colossians 3 and 1 Peter 3, printed with *Metropolitan Tabernacle Pulpit* nos. 2401, 3446 and 2731. On mutual submission, bitter husbands, and honor given to the wife. Appendix A7, On Marriage and Submission. *New in the upcoming Second Edition.*
+
 Spurgeon, Charles H. *The Down Grade Controversy.* AGES Digital Library, 1998. https://www.spurgeongems.org/CHS_DowngradeControversy.pdf. Collects his *Sword and the Trowel* articles of 1887-1891, his letters, and Susannah Spurgeon's account from his *Autobiography.* Quoted in Chapter 30, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
 
 Stewart, Angus. "The Covenant with Adam -- A Brief Historical Analysis." *The Standard Bearer* 81, no. 2, October 15, 2004. https://sb.rfpa.org/the-covenant-with-adam-a-brief-historical-analysis/. The source of Hoeksema's words on Adam's covenant relation to God, from *Reformed Dogmatics,* page 222, quoted in Appendix I, in the Covenants chart. *New in the upcoming Second Edition.*

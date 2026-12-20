@@ -143,17 +143,19 @@ The wife offers herself freely within that covenant. She trusts his care because
 
 Both are dying to self, serving, submitting to Christ. The particular word "submit" is Paul's way of describing her posture within the mutual submission that structures the whole body. It is not a statement of her value. It is a description of the flow of self-giving in a tender marriage.
 
-<!-- ED2:START "An Old Witness" (Chrysostom) in "On Marriage and Submission," added in the Second Edition, December 2026 -->
+<!-- ED2:START "Two Old Witnesses" (Chrysostom and Spurgeon) in "On Marriage and Submission," added in the Second Edition, December 2026 -->
 
-### An Old Witness
+### Two Old Witnesses
 
-*The next three paragraphs are new in the upcoming Second Edition.*
+*The next four paragraphs are new in the upcoming Second Edition.*
 
 History doesn't settle this. The Word alone does, and everything above stands on the Word. But nobody should think the tender reading is new. John Chrysostom preached on Ephesians 5 near the end of the fourth century, and he held the husband to the cross the way I do. "You have seen the measure of obedience," he told the men, "hear also the measure of love." Then he said, "even if it shall be needful for you to give your life for her, yea, and to be cut into pieces ten thousand times... refuse it not. Though you should undergo all this, yet will you not, no, not even then, have done anything like Christ."[^a7-chrys-eph]
 
 He said that Christ won the church "not by menaces, nor by violence, nor by terror... but by his unwearied affection," and that a husband has to win his wife the same way. "The partner of one's life, the mother of one's children, the foundation of one's every joy, one ought never to chain down by fear and menaces, but with love and good temper. For what sort of union is that, where the wife trembles at her husband?" He told the men, "Never call her simply by her name, but with terms of endearment, with honor, with much love." Preaching on Colossians, he said that the subjection Paul meant is "not that subjection which is due to a master," and he warned, "Do not therefore, because your wife is subject to you, act the despot."[^a7-chrys-col]
 
 On 1 Corinthians he asked, "For what if the wife be under subjection to us? It is as a wife, as free, as equal in honor." Of the man who strikes his wife he said, "this is the extremest affront, not to her that is beaten, but to him who beats," and he told husbands to "make it a rule that there can be no such offense as to bring you under the necessity of striking a wife."[^a7-chrys-1cor] He would have called that joke at the camp in Louisiana what it was.
+
+Chrysostom spoke against the whole age he lived in, when a man striking his wife was ordinary. Charles Spurgeon, fifteen hundred years later, spoke against the law of his. In his England a wife's earnings belonged to her husband until 1870, and a beaten wife couldn't get a separation order from a magistrate until 1878. Spurgeon read Paul the way Chrysostom did. On *"submitting yourselves one to another"* (Ephesians 5:21) he said, "That principle of maintaining your rights, standing up for your dignity and so on, is not according to the mind of the Spirit! It is His will that you should, rather, yield your rights."[^a7-spurgeon-eph] On the husband who is *"bitter against"* his wife (Colossians 3:19) he said, "I pity the poor woman who has such bitterness where she ought to have sweetness." Two verses later he gave the rule for all of it: "The duties are mutual. Scripture maintains an equilibrium. It does not lay down commands for one class, and then leave the other to exercise whatever tyrannical oppression it may please!"[^a7-spurgeon-col] And on Peter's command to honor the wife, he said that the gospel "has uplifted womanhood," so that women are no longer "the slaves of their husbands": "Christianity has taught that honor should be given to the wife. If there are any husbands who do not so, they err from the Gospel way."[^a7-spurgeon-pet]
 
 <!-- ED2:END -->
 
@@ -980,6 +982,12 @@ The body is authored. Every ethical question about the body resolves when the fr
 [^a7-chrys-col]: Chrysostom, *Homilies on Colossians*, Homily 10, on Colossians 3:18-25, in *Nicene and Post-Nicene Fathers*, 1st series, vol. 13. https://www.newadvent.org/fathers/230310.htm. *New in the upcoming Second Edition.*
 
 [^a7-chrys-1cor]: Chrysostom, *Homilies on First Corinthians*, Homily 26, on 1 Corinthians 11:2-16, in *Nicene and Post-Nicene Fathers*, 1st series, vol. 12. https://www.newadvent.org/fathers/220126.htm. *New in the upcoming Second Edition.*
+
+[^a7-spurgeon-eph]: C. H. Spurgeon, exposition of Ephesians 5 printed with "The Child of Light and the Works of Darkness," *Metropolitan Tabernacle Pulpit*, no. 2401. *New in the upcoming Second Edition.*
+
+[^a7-spurgeon-col]: Spurgeon, exposition of Colossians 3 printed with "Christ Is All," *Metropolitan Tabernacle Pulpit*, no. 3446. *New in the upcoming Second Edition.*
+
+[^a7-spurgeon-pet]: Spurgeon, exposition of 1 Peter 3 printed with "Bringing Sinners to the Savior," *Metropolitan Tabernacle Pulpit*, no. 2731. *New in the upcoming Second Edition.*
 
 [^a7-spurgeon]: Spurgeon's defense of cigars followed an 1874 exchange at the Metropolitan Tabernacle with Dr. George F. Pentecost; he restated it in a letter to *The Daily Telegraph* (London, 1874): "I intend to smoke a good cigar to the glory of God."
 

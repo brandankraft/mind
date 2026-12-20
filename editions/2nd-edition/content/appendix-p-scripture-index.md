@@ -1538,7 +1538,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 5:18 - App. A4, App. A7
 - Ephesians 5:18-19 - Ch. 17 (Ed. 2)
 - Ephesians 5:20 - App. A10 (Ed. 2)
-- Ephesians 5:21 - App. A7
+- Ephesians 5:21 - App. A7, App. A7 (Ed. 2)
 - Ephesians 5:22 - App. A7
 - Ephesians 5:25 - Ch. 25, App. A3, App. A6 (Ed. 2), App. A7
 - Ephesians 5:30 - Ch. 15 (Ed. 2)
@@ -1609,6 +1609,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 3:6 - App. A3 (Ed. 2)
 - Colossians 3:9 - App. A8 (Ed. 2)
 - Colossians 3:16 - Ch. 17 (Ed. 2), App. A5
+- Colossians 3:19 - App. A7 (Ed. 2)
 - Colossians 3:21 - App. A7 (Ed. 2)
 - Colossians 3:23 - App. N (Ed. 2)
 - Colossians 4:14 - App. A7 (Ed. 2)
