@@ -92,7 +92,7 @@ The historicist interpretation of Revelation holds that the book is a map of chu
 
 *"And from the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force."* (Matthew 11:12)
 
-The kingdom has been under assault since it was announced. That's not a future event. That's church history. This was the *original* Reformed eschatological framework. Luther identified the papacy with the antichrist. Calvin held a historicist reading. Knox held it. The Westminster divines held it. So did Wycliffe, Huss, and Tyndale. Every major Reformer read Revelation as a map of the church's ongoing struggle. The identification of the beast with Rome and the papacy wasn't a fringe position. It was *the* position. For fifteen hundred years.
+The kingdom has been under assault since it was announced. That's not a future event. That's church history. This was the *original* Reformed eschatological framework. Luther identified the papacy with the antichrist, and so did Calvin, though Calvin never wrote on Revelation.[^c27-calvin] Knox held the historicist reading. The Westminster divines held it. So did Wycliffe, Huss, and Tyndale. The Reformers who wrote on Revelation read it as a map of the church's ongoing struggle. The identification of the beast with Rome and the papacy wasn't a fringe position. It was *the* position. For fifteen hundred years.
 
 And then John Nelson Darby came along in the 1830s, invented dispensationalism, split history into seven ages, divided God's program for Israel from God's program for the church, and built the pretribulational rapture into it. And within two hundred years, his system completely replaced the one that had stood for a millennium and a half. The Scofield Reference Bible popularized it. Hal Lindsey's *Late Great Planet Earth* made it a bestseller. The *Left Behind* novels made it pop culture.[^c27-dispensationalism] And now most evangelicals think dispensational premillennialism is *the* biblical position and they've never even heard of historicism.
 
@@ -238,6 +238,8 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **The cross as eternal, not just past -- the Lamb slain from the foundation of the world:** Rev. 13:8; Eph. 1:4-5; 1 Pet. 1:18-20; 2 Tim. 1:9; Acts 2:23; Acts 4:27-28; Rev. 17:8.
 
+
+[^c27-calvin]: "Daniel and Paul foretold that Antichrist would sit in the temple of God; we regard the Roman Pontiff as the leader and standard-bearer of that wicked and abominable kingdom." John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge, IV.2.12. But he left no commentary on Revelation, and he would not read Daniel 7 as church history: "This, then, is the error of all those who wish to embrace under this vision the perpetual state of the Church up to the end of the world." Calvin, *Commentary on Daniel*, on 7:8. The First Edition called Calvin a historicist. *Corrected in the upcoming Second Edition.*
 
 [^c27-dispensationalism]: On the origins of dispensationalism in J. N. Darby and the Plymouth Brethren in the 1830s, see *The Collected Writings of J. N. Darby*, ed. William Kelly, 34 vols. (London: G. Morrish, 1867-1900); C. I. Scofield, ed., *The Scofield Reference Bible* (New York: Oxford University Press, 1909); Hal Lindsey with Carole C. Carlson, *The Late Great Planet Earth* (Grand Rapids: Zondervan, 1970); Tim LaHaye and Jerry B. Jenkins, *Left Behind* (Wheaton: Tyndale House, 1995).
 

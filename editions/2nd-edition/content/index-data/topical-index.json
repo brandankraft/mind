@@ -1290,7 +1290,7 @@
   "term": "Antichrist",
   "locations": [
    {
-    "phrase": "Luther identified the papacy with the antichrist.",
+    "phrase": "Luther identified the papacy with the antichrist, and so did Calvin",
     "section": "Chapter 27"
    },
    {
@@ -5924,7 +5924,7 @@
     "section": "Appendix M"
    },
    {
-    "phrase": "Calvin held a historicist reading. Knox held it.",
+    "phrase": "Luther identified the papacy with the antichrist, and so did Calvin",
     "section": "Chapter 27"
    },
    {
@@ -15646,7 +15646,7 @@
     "section": "Appendix B"
    },
    {
-    "phrase": "Equal ultimacy | Implied | Yes | Denied | Denied | Yes",
+    "phrase": "Equal ultimacy | Yes -- \"some are preordained to eternal life",
     "section": "Appendix I"
    },
    {
@@ -24687,7 +24687,7 @@
     "section": "Chapter 27"
    },
    {
-    "phrase": "Wycliffe, Huss, Tyndale -- every major Reformer read Revelation as a map",
+    "phrase": "The Reformers who wrote on Revelation read it as a map",
     "section": "Chapter 27"
    },
    {
@@ -24739,7 +24739,7 @@
   "term": "Huss, John",
   "locations": [
    {
-    "phrase": "Wycliffe, Huss, Tyndale -- every major Reformer read Revelation as a map",
+    "phrase": "The Reformers who wrote on Revelation read it as a map",
     "section": "Chapter 27"
    }
   ],
@@ -30213,7 +30213,7 @@
   "term": "Knox, John",
   "locations": [
    {
-    "phrase": "Calvin held a historicist reading. Knox held it.",
+    "phrase": "Knox held the historicist reading. The Westminster divines held it.",
     "section": "Chapter 27"
    }
   ],
@@ -30404,7 +30404,7 @@
     "section": "Appendix A6"
    },
    {
-    "phrase": "Luther identified the papacy with the antichrist.",
+    "phrase": "Luther identified the papacy with the antichrist, and so did Calvin",
     "section": "Chapter 27"
    },
    {
@@ -57537,7 +57537,7 @@
   "term": "Tyndale, William",
   "locations": [
    {
-    "phrase": "Wycliffe, Huss, Tyndale -- every major Reformer read Revelation as a map",
+    "phrase": "The Reformers who wrote on Revelation read it as a map",
     "section": "Chapter 27"
    },
    {
@@ -60549,7 +60549,7 @@
   "term": "Wycliffe, John",
   "locations": [
    {
-    "phrase": "Wycliffe, Huss, Tyndale -- every major Reformer read Revelation as a map",
+    "phrase": "The Reformers who wrote on Revelation read it as a map",
     "section": "Chapter 27"
    }
   ],
@@ -69200,7 +69200,7 @@
   "edition": 2,
   "locations": [
    {
-    "phrase": "These three questions divide the eight men more sharply than any row above",
+    "phrase": "These three questions divide the nine men more sharply than any row above",
     "section": "Appendix I",
     "edition": 2
    }
@@ -72165,6 +72165,113 @@
     "section": "Appendix A8",
     "edition": 2
    }
+  ]
+ },
+ {
+  "term": "Calvin, John",
+  "sub": "his column in the comparison charts",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "French Reformer, pastor in Geneva",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Calvinism"
+  ]
+ },
+ {
+  "term": "Calvin, John",
+  "sub": "on the extent of the atonement",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Readers on both sides of the extent debate claim him",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Limited atonement",
+   "Particular redemption"
+  ]
+ },
+ {
+  "term": "Calvin, John",
+  "sub": "on Adam's headship, against traducianism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That is headship by appointment, though he never called it a covenant",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Traducianism",
+   "Federal headship"
+  ]
+ },
+ {
+  "term": "Calvin, John",
+  "sub": "on the churches under the Pope",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I call them churches, inasmuch as the Lord there wondrously preserves some remains of his people",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Roman Catholicism"
+  ]
+ },
+ {
+  "term": "Calvin, John",
+  "sub": "not a historicist",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "though Calvin never wrote on Revelation",
+    "section": "Chapter 27",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Historicism",
+   "Antichrist"
+  ]
+ },
+ {
+  "term": "Chiliasm",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "This fiction is too puerile to need or to deserve refutation",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Premillennialism"
+  ]
+ },
+ {
+  "term": "Dort, Synod of",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "set down at the Synod of Dort in 1618-19",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "TULIP",
+   "Limited atonement"
   ]
  }
 ]

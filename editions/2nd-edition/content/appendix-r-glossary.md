@@ -331,6 +331,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Calvin, John.** French Reformer (1509-1564), pastor in Geneva and author of the *Institutes of the Christian Religion*. Every Reformed system compared in Appendix I stands downstream of him. He called the decree of the fall "dreadful," refused to soften it into "bare permission," held one covenant of grace in two administrations, and taught that faith is "a firm and sure knowledge of the divine favor." The framework keeps his soteriology and replaces the realist ground he built it on. See Calvinism, Sensus divinitatis, Dort, Synod of, Appendix I, and Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Calvinism.** The theological tradition associated with the sovereignty of God, unconditional election, and particular redemption. The author holds many Calvinist positions but identifies as campless. See Preface.
 
 **Campless.** The author's term for his theological identity. Belonging to no camp, signing no confession, following no tradition uncritically. Truth-based, never group-based. See Preface.
@@ -392,6 +398,8 @@ This glossary defines the key terms used throughout this book, including both tr
 **Cheung, Vincent.** Contemporary Clarkian rationalist and occasionalist, the one prior published writer to affirm outright that God is the author of sin and to dismiss the author/cause distinction as wordplay (*The Author of Sin*, 2014). He reasons from occasionalism within Clark's scripturalism while retaining the traditional fall narratives for Satan and Adam. The framework honors the candor, arrives by ontology instead, and follows the proposition all the way down. See Occasionalism, Clark, Gordon, and Appendix I.
 
 <!-- ED2:START -->
+
+**Chiliasm.** From the Greek *chilioi*, "a thousand." The early church's name for the belief that Christ will reign on earth for a literal thousand years before the final state, an older name for premillennialism. Calvin called it a fiction "too puerile to need or to deserve refutation" (*Institutes* III.25.5). The framework is amillennial. See Premillennialism, Appendix I, and Chapter 27. *New in the upcoming Second Edition.*
 
 **Chrismation.** The Orthodox anointing with consecrated oil, called chrism, given right after baptism, even to infants, for the gift of the Holy Spirit. The Copts and the other Oriental Orthodox anoint with the holy *myron* in the same way, and in the West the matching rite is confirmation. The framework rejects it as a means of the Spirit. The Spirit has root access to every soul, and He regenerates whom He will, before and apart from any water or oil. See Baptismal regeneration, Infant baptism, Root access, Seven sacraments, and Chapter 22. *New in the upcoming Second Edition.*
 
@@ -656,6 +664,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Donatism.** The fourth-century rigorist movement holding that sacraments administered by unworthy clergy are invalid. The framework sets the question aside on its own grounds: validity never rode on the minister, because the visible never produces the invisible. The water is not the covenantal sign; the Spirit is. A ceremony's worth is fixed by the substance it renders, not by the hand that performs it. See Sacrament, Spirit baptism, Ceremony, Participatory ecclesiology, and Chapters 22 and 23.
+
+<!-- ED2:START -->
+
+**Dort, Synod of.** The Reformed synod held at Dordrecht in the Netherlands in 1618-19 to answer the Remonstrants, the followers of Jacobus Arminius. Its Canons set out the five points later called TULIP, more than fifty years after Calvin's death. See TULIP, Limited atonement, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Double imputation.** The two-direction transfer the cross accomplished: the sin of the elect imputed to Christ, the righteousness of Christ imputed to the elect. Both reckonings sovereign, both eternal in the decree, both rendered at Calvary and in conversion. 2 Corinthians 5:21 in compressed form. See Chapter 15 and Appendix A1.
 
@@ -1179,7 +1193,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Historical theology.** The study of how doctrine developed across the church's history. The framework engages it constantly, honoring each thinker's true contribution while diagnosing the Platonic floor he stood on -- taking what was true, correcting what was wrong, and following the logic further than the original thinker could. See Patristic era, Augustine, Platonic floor, Costume (Platonic), and Appendices I and N.
 
-**Historicism.** The interpretation of Revelation as a map of church history. The original Reformed eschatological framework, held by Luther, Calvin, Knox, and the Westminster divines. See Chapter 27.
+**Historicism.** The interpretation of Revelation as a map of church history. The original Reformed eschatological framework, held by Luther, Knox, and the Westminster divines. Calvin named the Pope as Paul's Antichrist but wrote nothing on Revelation, and he refused to read Daniel's visions as church history. See Chapter 27. *Corrected in the upcoming Second Edition.*
 
 **History of redemption.** The redemptive-historical unfolding of God's saving work across Scripture. In the framework this unfolding is progressive rendering: not new content added era by era, but one eternal covenant of grace disclosed at rising resolution from Genesis 3:15 to the New Covenant. *"Your father Abraham rejoiced to see my day: and he saw it, and was glad"* (John 8:56) -- he saw the same Christ, at lower resolution. The story does not develop; the picture sharpens. See Progressive rendering, Biblical theology, Covenant of grace, Typology, and Chapter 9.
 
@@ -2458,6 +2472,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Substrate.** The underlying ground on which reality runs. In the framework, God's mind is the substrate. All of reality exists within it. The physical world is not independent of the substrate, it IS the substrate's output. Remove the substrate and reality ceases to exist, because reality is the substrate thinking. See Chapters 1 and 2.
 
 **Sufficiency of Scripture.** The doctrine that Scripture contains all that is needed for salvation and for the life of faith, requiring no supplement from tradition, fresh revelation, or private mystical insight. The framework affirms it as a direct entailment of what Scripture is: the Author's own description of His rendering. A description from the Author does not need to be completed by descriptions offered from inside the story. This is also the framework's answer to the mystic, who claims a word beyond the Word. See Sola Scriptura, Authority of Scripture, Special revelation, Divine spark / Christ-consciousness, and Chapter 26.
+
+<!-- ED2:START -->
+
+**Sufficient for all, efficient for the elect.** The formula of the medieval schools: Christ's death was enough to pay for every sinner, but it saves only the elect. Calvin granted that it "is true" and denied that it explains 1 John 2:2. The framework holds that the atonement was aimed, not merely applied: Christ died for the sheep (John 10:15). See Particular redemption, Limited atonement, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Sunecho.** Greek word in 2 Corinthians 5:14, "constraineth." To be hemmed in, pressed from every side. The love of Christ produces obedience from the inside out. See Chapter 20.
 
