@@ -219,7 +219,21 @@ Chapter 16 says the Spirit flashes the firmware before the sinner believes, Chap
 | Polity | Congregational | Presbyterian | Presbyterian | Congregational (plural elders) | Presbyterian/Reformed | Presbyterian | Pastoral rule by the Word -- congregational rule rejected | Participatory - no one-man pulpit |
 | Baptism | Believer's, immersion | Infant, sprinkling | Infant, sprinkling | Believer's | Infant | Infant, sprinkling or pouring | Believer's, immersion | Believer's - mode is conscience. The sign is the Spirit. |
 | Baptismal regeneration | Denied | Denied | Denied | Denied | Denied | Denied | Denied | Denied - the error this framework exists to refute |
-| Women in ministry | Complementarian | Complementarian | Complementarian | Complementarian | Complementarian | Complementarian -- no women elders or deacons | Complementarian -- no women preachers or deaconesses | Complementarian - but the pulpit shouldn't exist for anyone |
+| Women in ministry | Complementarian -- leans to deacons' wives in 1 Tim 3:11, grants deaconesses in the early churches[^i-wom-gill] | Complementarian | Complementarian -- "deacons and deaconesses are mentioned repeatedly in the Bible"[^i-wom-berkhof] | Complementarian -- women deacons where deacons don't govern[^i-wom-grudem] | Complementarian | Complementarian -- no women elders or deacons[^i-wom-reymond] | Complementarian -- no women preachers or deaconesses[^i-wom-fortner] | Complementarian - but the pulpit shouldn't exist for anyone. Women serve as deacons (App A5) |
+
+<!-- ED2:START "Women in ministry" chart notes, added in the Second Edition, December 2026 -->
+
+[^i-wom-gill]: On 1 Timothy 3:11 Gill grants that "some instead of 'wives' read 'women', and understand them of deaconesses, such as were in the primitive churches," but holds that "it is better to interpret the words of the wives of the deacons." On Romans 16:1 he calls Phebe "a minister or deacon," thinks it likelier that she served "out of her own substance" than as an appointed deaconess, and adds that "among the ancient Christians there were women servants who were called ministers." John Gill, *An Exposition of the New Testament*, on Romans 16:1 and 1 Timothy 3:11. *New in the upcoming Second Edition.*
+
+[^i-wom-berkhof]: "Deacons and deaconesses are mentioned repeatedly in the Bible, Rom. 16:1; Phil. 1:1; I Tim. 3:8-12." Louis Berkhof, *Systematic Theology*, Part Four, "The Power of the Church," on the ministry of benevolence. *New in the upcoming Second Edition.*
+
+[^i-wom-grudem]: "If deacons simply have delegated administrative responsibility for certain aspects of the ministry of the church, then there seems to be no good reason to prevent women from functioning as deacons." And: "we must be careful not to prohibit what the New Testament does not prohibit." He reads 1 Timothy 3:11 as the deacons' wives and calls Phebe a "servant." Wayne Grudem, *Systematic Theology*, chap. 47. *New in the upcoming Second Edition.*
+
+[^i-wom-reymond]: Men and women both bear God's image, but "only men are to be elected to the offices of elder and deacon in Christ's church," from Acts 6:3 (*andras*) and 1 Timothy 3:12. Phebe was "a godly 'servant' and 'helper,'" and the women of 1 Timothy 3:11 "are best understood to be deacons' wives." Reymond, *A New Systematic Theology*, chap. 23, "The Government of the Church," notes. Answered in Appendix A5. *New in the upcoming Second Edition.*
+
+[^i-wom-fortner]: "Those chosen to fill the deacon's office are to be men, not women... the Word of God never gives women any position of authority or rule, either in the home or in the church." Don Fortner, *The Church of God*, 97-98. Answered in Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START "The Spirit's Gifts" chart, added in the Second Edition, December 2026 -->
 

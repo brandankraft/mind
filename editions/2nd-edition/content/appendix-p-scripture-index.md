@@ -1656,6 +1656,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 3:8 - App. A5 (Ed. 2)
 - 1 Timothy 3:8-10 - App. A5 (Ed. 2)
 - 1 Timothy 3:8-13 - App. A5 (Ed. 2)
+- 1 Timothy 3:8-9 - App. A5 (Ed. 2)
 - 1 Timothy 3:10 - App. A5 (Ed. 2)
 - 1 Timothy 3:11 - Ch. 24 (Ed. 2), App. A5 (Ed. 2)
 - 1 Timothy 3:12 - App. A5 (Ed. 2)
