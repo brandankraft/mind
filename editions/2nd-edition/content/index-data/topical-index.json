@@ -70877,5 +70877,80 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Paid clergy",
+  "sub": "pastors who work a trade",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Don Fortner thought a working pastor was the church's failure.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Paid clergy",
+  "sub": "stipend versus salary",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A full salary is something else.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Fortner, Don",
+  "sub": "on supporting the ministry",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "a shameful reproach upon the churches",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Tentmaking",
+  "sub": "Paul's pattern for elders",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "But Paul didn't call his tents a reproach.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Paid clergy"
+  ]
+ },
+ {
+  "term": "Kraft, Brandan",
+  "sub": "preaches without pay",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I've worked for a living my whole life and written this book at night.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "One-man rule",
+  "sub": "and the salaried pastor",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "And the salary and the one-man rule grow up together.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
  }
 ]

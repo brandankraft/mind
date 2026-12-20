@@ -289,6 +289,28 @@ The truth is free. This book is free. Paul's tent-making was the prototype. And 
 
 **For further study:** Acts 18:3; Acts 20:33-35; 1 Cor. 9:1-18; 2 Cor. 11:7-9; 2 Cor. 12:14; 1 Thess. 2:9; 2 Thess. 3:7-9; 1 Tim. 5:17-18; 1 Pet. 5:2; John 10:12-13; Matt. 10:8.
 
+<!-- ED2:START "On Pastors Who Work" section, added in the Second Edition, December 2026 -->
+
+## On Pastors Who Work
+
+*This section is new in the upcoming Second Edition.*
+
+Don Fortner thought a working pastor was the church's failure. He granted that "There were times when Paul and his companions were required to make tents," and that "It was an honourable thing for them to do so." Then he wrote, "But the fact that God's messenger had to spend his time and efforts making tents was a shameful reproach upon the churches." His rule was plain: "No man who preaches the gospel of the grace of God should be required to provide for himself or his family." A church should "pay the pastor at least as much as the average income of the working men in the congregation, and then add enough to cover his additional expenses," and keep him "in a comfortable life-style."[^a5-fortner-support] He was right about a good deal around it. He wanted no tithe law, no pledges and no bake sales, and he said that giving "must be free and voluntary, or it is unacceptable." I agree with every word of that.
+
+But Paul didn't call his tents a reproach. He called them his glory: *"it were better for me to die, than that any man should make my glorying void"* (1 Corinthians 9:15), and *"no man shall stop me of this boasting in the regions of Achaia"* (2 Corinthians 11:10). And he didn't keep the work to himself as an apostle's private sacrifice. He held it up to elders as their pattern. When he called the elders of Ephesus to Miletus, he said, *"Yea, ye yourselves know, that these hands have ministered unto my necessities, and to them that were with me. I have shewed you all things, how that so labouring ye ought to support the weak, and to remember the words of the Lord Jesus, how he said, It is more blessed to give than to receive"* (Acts 20:34-35). He told the Thessalonians that he worked *"to make ourselves an ensample unto you to follow us"* (2 Thessalonians 3:9). In 2002 I wrote on my forum that Paul "is giving the elders an example that they too were meant to earn their living from a job in order to enable them to 'help the weak.'"[^a5-brandan-tents]
+
+Fortner's proof text was *"No man that warreth entangleth himself with the affairs of this life"* (2 Timothy 2:4). Paul wrote that to Timothy, and Paul made tents. Whatever it means to be entangled, it can't mean having a trade, or Paul broke his own rule.
+
+None of this means a church can't give. *"Let him that is taught in the word communicate unto him that teacheth in all good things"* (Galatians 6:6), and the elders who labor in the word are *"worthy of double honour"* (1 Timothy 5:17). The Philippians sent to Paul's need *"once and again,"* and he thanked them (Philippians 4:16). A church can help an elder who is in need, pay what the work costs him, and give him a stipend when he gives it days he could have spent earning. That is sharing, and it is good. A full salary is something else. It makes the church his employer and his whole living, and I said in 2002 that such sharing "is a far cry from having a career clergyman."
+
+And the salary and the one-man rule grow up together. When one man is paid to do the ministry, everyone else learns that the ministry is his job. I wrote then, "Paying an elder can provide an excuse for the rest of the brothers to slack off from their responsibility to help their brothers because they can always say it's the pastor's job." The man who is paid to do all of it soon does all of it, and then he rules all of it. Fortner's salaried pastor and Fortner's captain of the ship are the same man. Peter told the elders to feed the flock *"not for filthy lucre, but of a ready mind"* (1 Peter 5:2). A man who works a trade all week and still shows up at the hospital, on the phone and in the Word has shown his mind is ready.
+
+I've worked for a living my whole life and written this book at night. For the past several months I've preached on Wednesday nights, and I won't accept anything for it, because my conscience won't let me. If a door ever closes, I'll go on preaching on my podcast for nothing, and this book will stay free. I want to build up the church of God, not live off it. I think I understand a little of how Paul felt when he wrote, *"I seek not yours, but you,"* and *"I will very gladly spend and be spent for you; though the more abundantly I love you, the less I be loved"* (2 Corinthians 12:14-15).
+
+**For further study:** Acts 18:1-4; Acts 20:17-35; 1 Cor. 4:12; 1 Cor. 9:1-18; 2 Cor. 11:7-10; 2 Cor. 12:13-15; Gal. 6:6; Phil. 4:10-19; 1 Thess. 2:9; 2 Thess. 3:7-10; 1 Tim. 5:17-18; 2 Tim. 2:4; 1 Pet. 5:2.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Sermon" section, added in the Second Edition, December 2026 -->
 
 ## On the Sermon
@@ -728,6 +750,10 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-spurgeon-every]: C. H. Spurgeon, *An All-Round Ministry: Addresses to Ministers and Students*, "The Preacher's Power, and the Conditions of Obtaining It." *New in the upcoming Second Edition.*
 
 [^a5-spurgeon-deaconess]: C. H. Spurgeon, "Helps," *Metropolitan Tabernacle Pulpit*, no. 777, on 1 Corinthians 12:28; and "Romans, But Not Romanists," *Metropolitan Tabernacle Pulpit*, no. 1113, on Romans 16:1. *New in the upcoming Second Edition.*
+
+[^a5-fortner-support]: Fortner, *The Church of God*, "The Financial Support of the Gospel Ministry," 209-215. *New in the upcoming Second Edition.*
+
+[^a5-brandan-tents]: Brandan Kraft, post on the Pristine Grace forum, September 28, 2002, thread "What is the Church?" *New in the upcoming Second Edition.*
 
 [^a5-pliny]: Pliny the Younger, *Letters* 10.96, to the Emperor Trajan, about A.D. 112. The Latin is *ministrae*, the feminine of the word for servants. *New in the upcoming Second Edition.*
 
