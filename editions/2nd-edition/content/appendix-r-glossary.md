@@ -475,6 +475,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Connectionalism.** The Presbyterian teaching that local churches are bound together under a common government of graded courts: the session, the presbytery and the general assembly. Its chief text is the council at Jerusalem (Acts 15). The framework answers that the council's letter carried the authority of the apostles in the room, that Jerusalem was answering for teachers who had gone out from its own church, and that Christ writes to each church directly (Revelation 2-3). The check Scripture gives is consensus inside the church, and fellowship between churches is the pattern, not rule of one church over another. See Congregational consensus, Denomination, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Conscience.** The decisive arbiter in the space Scripture leaves open. In matters of liberty -- holy days, dress, food, the marriage bed -- *"let every man be fully persuaded in his own mind"* (Romans 14:5), and *"he that doubteth is damned if he eat"* (Romans 14:23). Conscience binds the individual but does not manufacture universal law: the framework refuses to bind what Scripture did not bind and refuses to bless what Scripture condemns. Against the state, conscience overrides submission where the government commands what God forbids (Acts 5:29). The law is not the believer's rule; the indwelling Spirit is the inward rule the external law could never be. See Liberty (Christian), Antinomianism, Sola Scriptura, and Chapters 20 and 21 and Appendix A7.
 
 **Conscious Realism.** Donald Hoffman's positive theory that consciousness, not matter, is the ground floor of reality, and that the physical world is derived from a network of interacting "conscious agents." The framework agrees that consciousness is fundamental and matter derived, and parts ways at the exit: Hoffman's ground is impersonal and finite minds are fragments of it, where the framework's ground is the personal Author and we are thoughts distinct from Him. See Hoffman (Donald), Interface Theory of Perception, Pantheism, and Appendix J.
@@ -578,6 +584,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Deism.** The belief that God created the universe and then withdrew. Rejected in the framework, which holds that God actively sustains all reality at every moment. See Chapters 1 and 6.
 
 **Demonology.** The doctrine of evil spirits. The framework holds the demonic real but never independent: demons are not God's enemies but His instruments, malware quarantined and used, never a rival kingdom God must defeat in a fair fight. Satan is a tool in the hand of God, not a party with rights. See Angelology, Seed of the serpent / Seed of the woman, Quarantined, Ransom theory of atonement, and Appendix A2.
+
+<!-- ED2:START -->
+
+**Denomination.** A body of churches that gives up part of each church's authority to a common structure, usually named for a teacher, a practice or a form of government. The framework finds no such structure in the New Testament, where churches greeted one another, read one another's letters and helped one another's poor, and no church ruled another. Bob Higby called denominationalism heretical "by the very definition of heresy as schism." Paul's question to the parties at Corinth still stands: *"Is Christ divided?"* (1 Corinthians 1:13). See Connectionalism and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 

@@ -427,6 +427,30 @@ The night before He died, Jesus prayed for His apostles, and then He prayed *"fo
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Presbyteries and Denominations" section, added in the Second Edition, December 2026 -->
+
+## On Presbyteries and Denominations
+
+*This section is new in the upcoming Second Edition.*
+
+Rome puts one man over every church. Presbyterians put a court over every church instead, and plenty of Baptists build something like it out of conventions and associations. Robert Reymond makes the case as well as anyone. He says the churches of the New Testament were "connected or bound together by a common government," and his main text is the council at Jerusalem in Acts 15, whose letter went to the churches of Syria and Cilicia "with every expectation that its instructions would be heeded and viewed as church law by all these churches." "Clearly," he wrote, "these congregations were not independent and autonomous." He quotes Louis Berkhof for the danger on the other side: "There is no appeal from any of the decisions of the local church."[^a5-reymond-connectional]
+
+Look at who was in the room at Jerusalem. The apostles were there, and the letter said, *"it seemed good to the Holy Ghost, and to us"* (Acts 15:28). Luke calls what Paul and Silas carried through the cities *"the decrees for to keep, that were ordained of the apostles and elders which were at Jerusalem"* (Acts 16:4). When Reymond turns the same council against Rome, he asks why its decision went out as "an 'apostolic' decree" and not from Peter alone.[^a5-reymond-decree] He's right about that, and it cuts both ways. No presbytery since has been able to write that sentence about the Holy Ghost, because no presbytery since has had an apostle in it. Look also at why Antioch went to Jerusalem. The trouble had come from there. *"Certain men which came down from Judaea"* had been telling the brethren they had to be circumcised (15:1), and the letter disowns them: *"certain which went out from us have troubled you with words... to whom we gave no such commandment"* (15:24). Jerusalem wasn't a higher court hearing an appeal. It was a church answering for its own men, and as I showed above, the whole church agreed (15:22).
+
+When the Lord Himself wrote to the churches of Asia, He wrote to each one directly. He walks *"in the midst of the seven golden candlesticks"* (Revelation 2:1), and every letter ends, *"He that hath an ear, let him hear what the Spirit saith unto the churches."* Thyatira tolerated *"that woman Jezebel"* (2:20), and He didn't tell Ephesus to put Thyatira on trial. He dealt with Thyatira Himself. Each church answers to its Head, and Scripture puts no court in between.
+
+Berkhof's worry is a real one. A church that answers to nobody can go wrong and stay wrong. But the check Scripture gives isn't a court over the church. It's consensus inside the church: the whole body under the Word, praying and listening, unwilling to move until it can move together. A court can be captured by a few men, and then it carries their error into every church under it. In 2002 I wrote, "We've seen whole denominations go down in flames in recent times; and this is partially because churches have relinquished their autonomy along with their protection."[^a5-brandan-autonomy]
+
+History can't settle this, because we look to the Word alone. But it shows what a court does when it goes wrong. In 1935 J. Gresham Machen's own presbytery tried him and suspended him from the ministry. His offense was refusing to leave an independent missions board he had helped start in protest against unbelief on the church's own board.[^a5-machen-trial] The court that was supposed to guard the faith put out the ablest defender it had. Less than ten years later, men in the church Machen helped found filed a complaint in the Presbytery of Philadelphia against Gordon Clark's ordination.[^a5-clark-complaint]
+
+Bob Higby went further than I had at the time. In 2003 he wrote that he was "convicted in the Lord" that "denominationalism is heretical (by the very definition of heresy as schism)." He gave the reason denominations divide: "denominational history evidences that men virtually always go beyond this 'common faith' in setting up the rule of judgment. Beliefs and practices that are not as sure and certain as the gospel are made out to be such."[^a5-bob-denominations] Paul had a word for churches that sorted themselves by their teachers: *"every one of you saith, I am of Paul; and I of Apollos; and I of Cephas; and I of Christ. Is Christ divided?"* (1 Corinthians 1:12-13).
+
+None of that leaves a church on its own. The churches of the New Testament greeted one another (*"The churches of Christ salute you,"* Romans 16:16), read one another's letters (Colossians 4:16), sent money to one another's poor (2 Corinthians 8-9), and chose men together to carry it (*"chosen of the churches to travel with us,"* 2 Corinthians 8:19). Fellowship between churches is the pattern in Scripture, and one church ruling another is not. I said it in 2002: "I don't see pattern in Scripture that takes authority from one church and gives it to another... I don't have a problem with loose affiliations though, and that is what I see in the NT."[^a5-brandan-autonomy]
+
+**For further study:** Matt. 18:15-20; Acts 8:14; Acts 15:1-31; Acts 16:4-5; Rom. 16:16; 1 Cor. 1:10-13; 1 Cor. 3:3-7; 2 Cor. 8:18-24; Col. 4:16; Rev. 2:1-7; Rev. 2:18-29.
+
+<!-- ED2:END -->
+
 ## On Creeds and Confessions
 
 I don't sign confessions. That's the campless identity (Preface), not because confessions are worthless; they're not. The Westminster Confession, the London Baptist Confession, the Heidelberg Catechism: these are serious, careful theological work. I respect them.
@@ -792,3 +816,15 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-bob-elder]: Bob Higby, post on the Pristine Grace forum, August 20, 2006, thread "Where do we find the church?" *New in the upcoming Second Edition.*
 
 [^a5-brandan-elders]: Brandan Kraft, "Letter which I wrote to my Elder(s)," post on the Pristine Grace forum, December 16, 2001. *New in the upcoming Second Edition.*
+
+[^a5-reymond-connectional]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed. (Nashville: Thomas Nelson, 1998), chap. 23, "The Government of the Church," under "Presbyterian Connectionalism." Berkhof is quoted there from his *Systematic Theology*. *New in the upcoming Second Edition.*
+
+[^a5-reymond-decree]: Reymond, *A New Systematic Theology*, chap. 20, "The Nature and Foundation of the Church." *New in the upcoming Second Edition.*
+
+[^a5-brandan-autonomy]: Brandan Kraft, post on the Pristine Grace forum, October 2, 2002, thread "Pragmatic Churches vs. Biblical Churches." *New in the upcoming Second Edition.*
+
+[^a5-machen-trial]: The Presbytery of New Brunswick found Machen guilty on March 29, 1935. See "March 29: Machen Found Guilty (1935)," This Day in Presbyterian History, PCA Historical Center, https://thisday.pcahistory.org/2016/03/march-29-3/. *New in the upcoming Second Edition.*
+
+[^a5-clark-complaint]: The complaint was filed in 1944 in the Presbytery of Philadelphia of the Orthodox Presbyterian Church. See Douglas J. Douma, *The Presbyterian Philosopher: The Authorized Biography of Gordon H. Clark*. Bob Higby recalled it on the Pristine Grace forum, December 10, 2003. *New in the upcoming Second Edition.*
+
+[^a5-bob-denominations]: Bob Higby, posts on the Pristine Grace forum, October 21, 2003, thread "Baptism: For Believer or Unbeliever?", and August 8, 2003, thread "Determination of the Canon and Sola Scriptura." *New in the upcoming Second Edition.*

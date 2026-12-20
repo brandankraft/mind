@@ -71265,5 +71265,175 @@
   "see_also": [
    "Tolerant Calvinism"
   ]
+ },
+ {
+  "term": "Connectionalism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Presbyterians put a court over every church instead",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Council of Jerusalem",
+   "Denominations",
+   "Consensus in the church"
+  ]
+ },
+ {
+  "term": "Denominations",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Bob Higby went further than I had at the time.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Connectionalism"
+  ]
+ },
+ {
+  "term": "Denominations",
+  "sub": "loose affiliation, not rule",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "None of that leaves a church on its own.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Council of Jerusalem",
+  "sub": "not a higher court",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Look at who was in the room at Jerusalem.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Connectionalism"
+  ]
+ },
+ {
+  "term": "Jerusalem council",
+  "sub": "not a higher court",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Look at who was in the room at Jerusalem.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Connectionalism"
+  ]
+ },
+ {
+  "term": "Local church, autonomy of",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Each church answers to its Head, and Scripture puts no court in between.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Connectionalism"
+  ]
+ },
+ {
+  "term": "Consensus in the church",
+  "sub": "the check, not a court above",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Berkhof's worry is a real one.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Connectionalism"
+  ]
+ },
+ {
+  "term": "Machen, J. Gresham",
+  "sub": "suspended by his presbytery",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "presbytery tried him and suspended him from the ministry",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Connectionalism"
+  ]
+ },
+ {
+  "term": "Clark, Gordon",
+  "sub": "the 1944 complaint against his ordination",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "filed a complaint in the Presbytery of Philadelphia",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Reymond, Robert L.",
+  "sub": "on Presbyterian connectionalism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Robert Reymond makes the case as well as anyone.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Connectionalism"
+  ]
+ },
+ {
+  "term": "Berkhof, Louis",
+  "sub": "no appeal from the local church",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Berkhof's worry is a real one.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "sub": "denominationalism as schism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Bob Higby went further than I had at the time.",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Denominations"
+  ]
  }
 ]

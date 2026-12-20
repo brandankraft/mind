@@ -258,7 +258,7 @@ Cunningham, William. *The Reformers and the Theology of the Reformation.* Edinbu
 
 <!-- ED2:END -->
 
-Douma, Douglas. *The Presbyterian Philosopher: The Authorized Biography of Gordon H. Clark.* Eugene, OR: Wipf and Stock, 2017. The documentation of Clark's life and thought, including his unpublished Berkeleyan metaphysics; referenced in Appendices I and J.
+Douma, Douglas. *The Presbyterian Philosopher: The Authorized Biography of Gordon H. Clark.* Eugene, OR: Wipf and Stock, 2017. The documentation of Clark's life and thought, including his unpublished Berkeleyan metaphysics; referenced in Appendices I and J. Its account of the 1944 complaint against Clark's ordination is cited in Appendix A5, On Presbyteries and Denominations, Second Edition.
 
 <!-- ED2:START -->
 
@@ -426,7 +426,7 @@ Poythress, Vern S. *In the Beginning Was the Word: Language -- A God-Centered Ap
 
 *Present Truth* Magazine. "The Order of Justification and Regeneration." Volume 27, article 3. https://www.presenttruthmag.com/archive/XXVII/27-3.htm. Reprints Gordon Clark's 1973 statement that regeneration comes before faith, with the editors' reply; the reply is quoted in Appendix I, in the Salvation Applied chart. *New in the upcoming Second Edition.*
 
-Reymond, Robert L. *A New Systematic Theology of the Christian Faith.* 2nd ed., revised and updated. Nashville: Thomas Nelson, 1998. A Reformed systematic theology the author worked through for the Second Edition. Quoted in several chapters and appendices, among them Chapter 28 on the renewal of the creation. *New in the upcoming Second Edition.*
+Reymond, Robert L. *A New Systematic Theology of the Christian Faith.* 2nd ed., revised and updated. Nashville: Thomas Nelson, 1998. A Reformed systematic theology the author worked through for the Second Edition. Quoted in several chapters and appendices, among them Chapter 28 on the renewal of the creation. His case for Presbyterian connectionalism (chap. 23), with Berkhof quoted there, is answered in Appendix A5, On Presbyteries and Denominations. *New in the upcoming Second Edition.*
 
 Rufinus of Aquileia. *Commentary on the Apostles' Creed.* Circa 400. https://www.newadvent.org/fathers/2711.htm. Section 18 says that the descent into hell was not in the creed of Rome or the creeds of the East. Cited in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*
 
@@ -539,6 +539,8 @@ Pristine Grace forum. Online discussion forum founded by Brandan Kraft and run o
 Bibile, Nick. "Are All Arminians Lost." sounddoctrine.net. A sermon on whether a man can be saved before he holds the doctrines of grace. Quoted in Chapter 30, Christ Saves Through the Cracks, with the passages it quotes from J. Gresham Machen and Thomas Watson. *New in the upcoming Second Edition.*
 
 Jacobsson, Marc P. "Carpenterism." Sovereign Redeemer Books. https://sovereignredeemerbooks.com/carpenterism/. Quoted in Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
+
+PCA Historical Center. "March 29: Machen Found Guilty (1935)." *This Day in Presbyterian History.* https://thisday.pcahistory.org/2016/03/march-29-3/. Cited in Appendix A5, On Presbyteries and Denominations. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

@@ -1115,10 +1115,14 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 14:16 - Ch. 19 (Ed. 2)
 - Acts 14:21-23 - App. A5 (Ed. 2)
 - Acts 14:23 - App. A5, App. A10 (Ed. 2)
+- Acts 15:1 - App. A5 (Ed. 2)
 - Acts 15:6 - App. A5 (Ed. 2)
 - Acts 15:18 - Ch. 2
 - Acts 15:22 - App. A5 (Ed. 2)
+- Acts 15:24 - App. A5 (Ed. 2)
 - Acts 15:25 - App. A5 (Ed. 2)
+- Acts 15:28 - App. A5 (Ed. 2)
+- Acts 16:4 - App. A5 (Ed. 2)
 - Acts 16:14 - Ch. 25, App. A10, App. A7 (Ed. 2)
 - Acts 16:25 - Ch. 17 (Ed. 2)
 - Acts 16:30-31 - Ch. 30
@@ -1305,9 +1309,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 16:1-2 - Ch. 24 (Ed. 2)
 - Romans 16:2 - App. A5 (Ed. 2)
 - Romans 16:5 - App. A5 (Ed. 2)
+- Romans 16:16 - App. A5 (Ed. 2)
 
 **1 Corinthians**
 
+- 1 Corinthians 1:12-13 - App. A5 (Ed. 2)
 - 1 Corinthians 1:17 - Ch. 22 (Ed. 2)
 - 1 Corinthians 1:23-24 - Ch. 25
 - 1 Corinthians 1:27-29 - App. A10
@@ -1450,6 +1456,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 5:20 - Ch. 19
 - 2 Corinthians 5:21 - Ch. 15, App. A1, App. J (Ed. 2)
 - 2 Corinthians 8:9 - App. A8 (Ed. 2)
+- 2 Corinthians 8:19 - App. A5 (Ed. 2)
 - 2 Corinthians 9:7 - App. A8, App. A8 (Ed. 2), Preface
 - 2 Corinthians 10:4 - App. A8
 - 2 Corinthians 11:3 - Ch. 30 (Ed. 2), App. A1
@@ -1621,6 +1628,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 3:21 - App. A7 (Ed. 2)
 - Colossians 3:23 - App. N (Ed. 2)
 - Colossians 4:14 - App. A7 (Ed. 2)
+- Colossians 4:16 - App. A5 (Ed. 2)
 
 **1 Thessalonians**
 
@@ -1957,8 +1965,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 1:17 - App. A10 (Ed. 2)
 - Revelation 1:18 - App. A3 (Ed. 2), App. A9 (Ed. 2)
 - Revelation 1:20 - Ch. 13, Ch. 23 (Ed. 2), App. A2
+- Revelation 2:1 - App. A5 (Ed. 2)
 - Revelation 2:2 - Ch. 23 (Ed. 2)
 - Revelation 2:4-5 - Ch. 23 (Ed. 2)
+- Revelation 2:7 - App. A5 (Ed. 2)
+- Revelation 2:20 - App. A5 (Ed. 2)
 - Revelation 3:7 - App. A5 (Ed. 2)
 - Revelation 3:12 - App. A1
 - Revelation 3:18 - App. A6
