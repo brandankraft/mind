@@ -205,6 +205,38 @@ I know where that road ends. I know of three men who held that teaching and took
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Fellowship on the Fence" and "Brothers Either Way" sections, added in the Second Edition, December 2026 -->
+
+## Fellowship on the Fence
+
+*This section is new in the upcoming Second Edition.*
+
+A friend told me he once heard one sovereign grace pastor pay another the highest compliment he knew: "He sure does hate false religion." It struck my friend as off years before he could say why. I can say why. Their fellowship is held together by what they're against, not by what they're for. They have a religion of hating false religion. Ask a man in that tribe who he's resting in, and if he answers with a list of the men he opposes, he has told you where his rest is. Nobody is ever known as one of His by what he hates.
+
+My own tribe isn't the only one that does this. I told the same friend, "Many fellowship on the fence, not around the Lamb. Freewillers and tolerant Calvinists as well. They all love to build fences and formulas." The freewiller tribe gathers around its rejection of Calvinism, the confessional tribe around its confession, and the charismatic tribe around its experiences. Every tribe mistakes its fence for its Lamb. Take the fence away and the fellowship falls apart, because the fence was doing the work the Lamb should have been doing.
+
+Don't expect the gate to be kept only by cruel men. Gatekeeping is a position, not a personality, and the kind men inside a closed system are its best guards. A cruel gatekeeper gives you the anger you need to push past him. Nobody storms a gate kept by a man he likes. The nice gatekeeper doesn't think of himself as one. He thinks of himself as humble, as a man who knows his place, and he'd be hurt to hear it called a gate. But a gate doesn't care whether its guard is proud or humble. It only cares that he stands there.
+
+Two kinds of preaching make me angry, and they make me angry in different ways. The Arminian message makes me angry because it takes glory from God and gives it to the will of man. But the people sitting under it are mostly sheep nobody ever fed, and the Lord pitied that kind: *"he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd"* (Matthew 9:36). The other anger comes when I hear a man with the truth use it as a weapon. He doesn't preach the gospel. He uses it to go after his enemies, and the room laughs while he does it. That is Matthew 23: *"For they bind heavy burdens and grievous to be borne, and lay them on men's shoulders"* (23:4). I count both kinds of preacher as wolves. One scatters the flock with error. The other chews it up with the truth and teaches the sheep to bite, and Paul warned where that ends: *"But if ye bite and devour one another, take heed that ye be not consumed one of another"* (Galatians 5:15). Even so, the Lord's anger at the Pharisees came with grief. *"He had looked round about on them with anger, being grieved for the hardness of their hearts"* (Mark 3:5), and then He healed the man in front of them anyway.
+
+Listen for warmth, too. The Spirit is the Comforter, and the father in the parable ran (Luke 15:20). The prophets preached fire with tears: *"Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people!"* (Jeremiah 9:1). Paul warned the Ephesians *"night and day with tears"* (Acts 20:31). Warmth is what the gospel does to the man who preaches it. A sermon can have every proposition right and still be cold all the way through, and when it is, something between the man and Christ has come loose. There's no warmth in the preaching of the men who have the most to say about me, and that bothers me more than anything they say.
+
+So here is where I stand, and it cuts both ways. I have zero tolerance for Arminianism. I hate it. But I love Arminians. With my own sovereign grace brethren it runs the other way: I love their doctrine, and I have zero tolerance for the way many of them treat people. I probably should loosen up some. Some days it feels like I'm dealing with the Sanhedrin. The Sanhedrin had the right Bible, the right God and the right orthodoxy, and they handed over the Christ. The Lord's own posture toward them had four parts, and I haven't learned all four yet. He told them the truth to their faces in Matthew 23. He wept over their city: *"O Jerusalem, Jerusalem... how often would I have gathered thy children together"* (Matthew 23:37). Before the high priest, *"Jesus held his peace"* (Matthew 26:63). And from the cross He prayed, *"Father, forgive them; for they know not what they do"* (Luke 23:34).
+
+## Brothers Either Way
+
+*This section is new in the upcoming Second Edition.*
+
+At Advent this year I sat for an hour in a Baptist church in Huntington, among people singing, praying from a page, lighting candles and sending their children up front to pray, and I couldn't tell who was His. Not one of them. I guess that's the point. That's how He built the room. The glass of 1 Corinthians 13:12 works in both directions (Chapter 28). It keeps me from seeing Him face to face, and it keeps me from seeing into the man in the next pew. *"Man looketh on the outward appearance, but the LORD looketh on the heart"* (1 Samuel 16:7), and the foundation doesn't rest on my reading of the room: *"The Lord knoweth them that are his"* (2 Timothy 2:19). I can judge the doctrine. I can't judge the soul.
+
+So I treat every man as a brother, either in Christ or in Adam. If he's His, he's my brother in Christ. If he isn't, he's still my brother of the same blood, because God *"hath made of one blood all nations of men"* (Acts 17:26). Either way he's treated as a brother, and the sorting stays with the Lord. The Lord left one window in the glass, and He named it Himself: *"By this shall all men know that ye are my disciples, if ye have love one to another"* (John 13:35).
+
+I can love anyone because I know what I am, and I just can't help it. Paul's present tense fits me: *"Christ Jesus came into the world to save sinners; of whom I am chief"* (1 Timothy 1:15). A man who knows he's the chief can't look down on anybody, because there's no one lower to look at. The Pharisee at the head of Simon's table loved little because he thought he owed little (Luke 7:47). The same knowledge makes me kind to everybody, the homosexual and the drug addict included. My convictions about their sin stay right where they are. The kindness comes out of what I am, and kindness that has to be earned is only a wage. *"The goodness of God leadeth thee to repentance"* (Romans 2:4). The kindness comes first.
+
+If you've come out of the gate and you can see now that you misjudged people, here is what I told a friend who was coming out: "Run to them and embrace them. Reconciliation is a beautiful thing. You don't have to agree on doctrine down the line." Then make it physical. "Be kind and loving to everyone. Cut your neighbor's lawn! Give of yourself, pray for them, weep with them, care for them. Speak the truth and rest in Christ, trusting Him to sort the wheat from the tares." You can't keep a man in the lost column in your head while you're mowing his yard.
+
+<!-- ED2:END -->
+
 ## When Grace Becomes Law
 
 The deeper diagnosis is older than Calvinism. It is older than Arminianism. It is as old as Galatians.
