@@ -254,6 +254,8 @@ Clark, Gordon H. "The Christian and the Law." 1957. In *Essays on Ethics and Pol
 
 Crampton, W. Gary. "Does the Bible Contain Paradox?" *The Trinity Review* 76, November/December 1990. https://www.trinityfoundation.org/journal.php?id=76. Argues with Clark that Scripture contains no real paradox, and quotes Van Til and Clark on the question. The source of the Van Til and Clark quotations in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
 
+Cunningham, William. *The Reformers and the Theology of the Reformation.* Edinburgh: T. and T. Clark, 1866. https://archive.org/details/reformerstheolog00cunn. Essay III, "The Reformers and the Doctrine of Assurance," on saving faith as trust and not mere assent, and Essay I, "The Leaders of the Reformation," on not setting up the Reformers "as guides or oracles," are quoted in Chapter 30, in the "Saving faith is assent" objection. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Douma, Douglas. *The Presbyterian Philosopher: The Authorized Biography of Gordon H. Clark.* Eugene, OR: Wipf and Stock, 2017. The documentation of Clark's life and thought, including his unpublished Berkeleyan metaphysics; referenced in Appendices I and J.
@@ -328,7 +330,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. His comments on 2 John 1:9-10, 1 Corinthians 3:12-15, Philippians 3:15, Romans 14:1 and Revelation 12:15 are quoted in Appendix I, in the Chapter 30 chart. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. His comments on 2 John 1:9-10, 1 Corinthians 3:12-15, Philippians 3:15, Romans 14:1 and Revelation 12:15 are quoted in Appendix I, in the Chapter 30 chart. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. His comment on Acts 16:31 is quoted in Chapter 30, Christ Saves Through the Cracks. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 
@@ -440,7 +442,7 @@ Spurgeon, Charles H. "The Warrant of Faith." September 20, 1863. *Metropolitan T
 
 Spurgeon, Charles H. *An All-Round Ministry: Addresses to Ministers and Students.* London: Passmore and Alabaster, 1900. Addresses "Stewards," "The Minister in These Times," and "The Preacher's Power, and the Conditions of Obtaining It." Appendix A5, On One-Man Rule. *New in the upcoming Second Edition.*
 
-Spurgeon, Charles H. *Autobiography.* Compiled by Susannah Spurgeon and Joseph Harrald. Vol. 3, chap. 61, "Deacons and Elders; Pastors and Teachers": plural elders elected by the church at New Park Street, 1859. Appendix A5. *New in the upcoming Second Edition.*
+Spurgeon, Charles H. *Autobiography.* Compiled by Susannah Spurgeon and Joseph Harrald. Vol. 1, chap. 16, "A Defence of Calvinism": on the saved "who do not hold our views," on John Wesley, and on his own conversion, quoted in Chapter 30. Vol. 3, chap. 61, "Deacons and Elders; Pastors and Teachers": plural elders elected by the church at New Park Street, 1859. Appendix A5. *New in the upcoming Second Edition.*
 
 Spurgeon, Charles H. "Helps." *Metropolitan Tabernacle Pulpit,* no. 777, on 1 Corinthians 12:28. On the deaconess as "an office that most certainly was recognized in the Apostolic Churches." Appendix A5, On Deacons and Deaconesses. *New in the upcoming Second Edition.*
 
@@ -527,6 +529,10 @@ Kraft, Brandan. Various articles on sovereign grace theology, 2005-2026. pristin
 <!-- ED2:START -->
 
 Pristine Grace forum. Online discussion forum founded by Brandan Kraft and run on and off from 2001 to 2021 under three names: the Predestinarian Network (predestinarian.net), 5solas (5solas.org), and Pristine Grace (pristinegrace.org). Posts by Brandan Kraft, Bob Higby and others are cited in the notes by author, date and thread. *New in the upcoming Second Edition.*
+
+Bibile, Nick. "Are All Arminians Lost." sounddoctrine.net. A sermon on whether a man can be saved before he holds the doctrines of grace. Quoted in Chapter 30, Christ Saves Through the Cracks, with the passages it quotes from J. Gresham Machen and Thomas Watson. *New in the upcoming Second Edition.*
+
+Jacobsson, Marc P. "Carpenterism." Sovereign Redeemer Books. https://sovereignredeemerbooks.com/carpenterism/. Quoted in Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

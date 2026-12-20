@@ -181,7 +181,25 @@ The hard man among my sovereign grace brethren has Romans 9 and has lost the ver
 
 I hold Paul's mechanics and Paul's heart together, so I end up nearer to whichever camp keeps the half the other one dropped. Often that has been some of the Arminians. My doctrine stays where it was. What has moved is my heart toward the man caught in the error, and the error is the very thing I hate. David said of the Lord's enemies, *"I hate them with perfect hatred"* (Psalm 139:22). The Lord wept over the city that would not have Him (Luke 19:41). Jude put both halves in one sentence: *"And others save with fear, pulling them out of the fire; hating even the garment spotted by the flesh"* (Jude 23). Hate the garment, and pull the man out of the fire.
 
+Spurgeon held both, and he put it in print. Asked whether he held the doctrinal views of John Calvin, he answered, "I reply, I do in the main hold them, and rejoice to avow it. But far be it from me even to imagine that Zion contains none but Calvinistic Christians within her walls, or that there are none saved who do not hold our views." Of John Wesley he wrote, "while I detest many of the doctrines which he preached, yet for the man himself I have a reverence second to no Wesleyan." Then he went further: "I believe there are multitudes of men who cannot see these truths, or, at least, cannot see them in the way in which we put them, who nevertheless have received Christ as their Saviour, and are as dear to the heart of the God of grace as the soundest Calvinist in or out of Heaven."[^c30-spurgeon-defence] He set the Arminian no deadline for seeing it. Wesley lived and died an Arminian, and Spurgeon said that if two apostles were wanted to add to the twelve, he knew of no two men more fit than George Whitefield and John Wesley.
+
 There is a danger here, and I keep watch over it. A man who has been wounded by one camp can start to read the other camp's doctrine more kindly than it deserves. So I've set an alarm for myself. If I ever find myself ready to give up a point of doctrine because the people who hold the wrong one were kind to me, the alarm has gone off. Until it does, being closer to them in heart is the fruit of the doctrine I believe.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "Where the Gate Ends" section, added in the Second Edition, December 2026 -->
+
+## Where the Gate Ends
+
+*This section is new in the upcoming Second Edition.*
+
+In January 2004 I invited Marc Carpenter of *Outside the Camp* onto my forum. He had anathematized John Robbins, Gordon Clark, the Protestant Reformed Church, John Calvin, Charles Spurgeon and Arthur Pink, and I listed them when I opened the thread. Every one of them had written somewhere that some Arminians are saved while they are still Arminians. He hadn't anathematized me, because by then I believed every Arminian was lost. My sin, as he saw it, was that I still called those men my brothers.[^c30-forum-carpenter] He came, and he put his test in three lines: "(1) Every regenerate person believes the gospel. (2) All who believe that Jesus Christ died for everyone without exception (universal atonement) are unregenerate. (3) All who believe that universal atonement advocates are saved are unregenerate (including those who say they believed universal atonement for a time after they were regenerated)."[^c30-carpenter-test]
+
+A man on the forum who went by WildBoar, one of the men Carpenter had anathematized, saw where it led before the rest of us did: "So if someone is tolerant of tolerant Calvinists but occasionally becomes a tolerant Calvinist themselves does that mean they were never regenerated or that they are in the process of regeneration or that they lost their regeneration?... This is all very silly."[^c30-wildboar] He was mocking it, but that is exactly how it works. The gatekeeper always finds something else to shut a man out over. First the Arminian is lost, then the Calvinist who calls him a brother, then the man who won't condemn that Calvinist. In time Carpenter put me outside the camp too.
+
+Marc Jacobsson saw it from the inside. "I embraced that defining principle myself," he wrote. Once he had left it, he could see where it moves a man's assurance: "Salvation no longer rests simply and entirely in Christ Himself, but in one's conscious recognition of having believed the right doctrine at the right time." He answered it in one sentence: "Scripture never places life in the moment a believer attains clarity, but in Christ alone, who finished the work before we ever understood it." What was meant as a safeguard, he said, "becomes a gate, and the gospel, once proclaimed as good news, comes to function as a test."[^c30-jacobsson]
+
+I know where that road ends. I know of three men who held that teaching and took their own lives. I can't see into any man's last hour, and I leave each of them with the Lord. But I believe I know what the teaching did to them. It taught them to have no mercy for anyone who disagreed with them, and when they came to the end of themselves they found no mercy for themselves either. Judas went back to the priests with his sin, and all they would say was *"see thou to that"* (Matthew 27:4). That is the gatekeeper's whole answer to a broken man. If you are reading this at the end of yourself, the mercy those men were never offered is yours: *"him that cometh to me I will in no wise cast out"* (John 6:37).[^c30-988]
 
 <!-- ED2:END -->
 
@@ -238,6 +256,16 @@ Christ saves through the cracks in bad theology just as easily as He saves throu
 If I have argued anything in this book, I have argued that God is sovereign over *everything*. That nothing happens outside His will. That nothing catches Him off guard. That He authors every frame of the story, including the frames where His children hold confused and incomplete theology. And if that is true, then Christ's blood does not become less effectual because the person it was shed for cannot explain the five points of Calvinism. The blood works. The righteousness is imputed. The Spirit regenerates. And He does all of it without consulting our doctrinal statements.
 
 Doctrine is about propositions. Saving faith is about *personal trust*. A person can have genuine, personal, saving trust in Christ while still being confused about the propositions that describe how that trust came to be. Doctrine knows that all men are sinful. Saving faith believes that *I* am the sinner, the chief of sinners. Doctrine knows that Christ died for sinners. Saving faith believes that the only way the sin of a sinner like me could be forgiven is if Christ died for *me*. The trust is what matters. The trust is the evidence of the Spirit's work. Not the theological vocabulary.
+
+<!-- ED2:START Nick Bibile, Gill, Spurgeon, Machen and Watson, two paragraphs added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+Nick Bibile came to Christ out of Buddhism and went on to preach as a missionary in the Philippines, and the gatekeepers' formula made him ask about himself: "Was I saved before I embraced the doctrines of grace or after? ... Was I saved finally believing all the five points or the four points that I believed for a while? ... Was I not saved when I came from darkness of Buddhism to the light of Christianity?" He went back to the Philippian jailer. Paul didn't hand the man five points. He said, *"Believe on the Lord Jesus Christ, and thou shalt be saved"* (Acts 16:31). John Gill wrote on that verse that Paul didn't mean "a bare historical faith," because "there may be such a faith and no salvation," but faith that would "look unto him alone for life and salvation, to rely upon him, and trust in him." Spurgeon could have answered Bibile from his own conversion: "When I was coming to Christ, I thought I was doing it all myself, and though I sought the Lord earnestly, I had no idea the Lord was seeking me. I do not think the young convert is at first aware of this." J. Gresham Machen said it of every believer: "At the beginning it is true, there may be much that we cannot understand; there are things about the way of salvation that we may at first have to take in the fullest sense 'on faith.'"[^c30-bibile]
+
+Bibile named what had gone wrong in his own circle. "We were quick to judge our own Calvinist brothers," he wrote, and he quoted the Puritan Thomas Watson: "God is an impartial Judge. He judgeth the Cause. Men often judge the person, but not the cause; which is not justice, but malice." He left the gatekeepers a warning worth keeping: "the doctrinal sword, which seeks to slay others, can destroy the one who wields it much like Goliath had his head taken by his own sword."[^c30-bibile-watson]
+
+<!-- ED2:END -->
 
 Don Fortner said it plainly, quoting his friend Henry Mahan: "You don't get to Christ by doctrine. You get to doctrine by Christ." Then Fortner added, "Saving knowledge is not what you know, but *who*."[^c30-fortner]
 
@@ -403,6 +431,8 @@ Christ saves through the cracks. He always has. He always will. Sovereign grace 
 
 John Robbins put it sharply: "'trust in a person' is a meaningless phrase unless it means assenting to certain propositions about a person."[^c30-robbins] I'll grant more of that than he might expect. Nobody trusts a Christ he has never heard of, and Romans 10:14 settles it: the Person has to be named. But look at which proposition saving faith believes. Doctrine believes that Christ died for sinners, and anyone can hold that sentence. Saving faith believes that He died for *me*. Paul said it in the first person, *"who loved me, and gave himself for me"* (Galatians 2:20), and only a man the Spirit has taught can say it that way. The devils *"believe, and tremble"* (James 2:19), but what James says they believe is *"that there is one God."* Not one of them can believe the promise is his. So if you want to call saving faith assent, I won't fight over the word. The assent that saves is the one no devil can give, and the Spirit gives it to men who couldn't define *propitiation*. That is what I mean by trust.
 
+William Cunningham, the nineteenth-century Scottish Calvinist, answered the same question the way the Reformers did. "There is an appearance of greater simplicity and metaphysical accuracy in representing faith as in itself a mere assent to truth," he wrote. "But the right question is, What is the meaning attached in Scripture to the faith which justifies and saves? Upon this question we agree with the Reformers in thinking, that in Scripture usage faith is applied, in its highest and most important sense, only to a state of mind of which trust in Christ as a Saviour is a necessary constituent element." He didn't lean on the Reformers as an authority, either. "We do not set up the Reformers as guides or oracles; we do not invest them with any authority, or believe anything because they believed it. There is, indeed, no authority in religion but that of God."[^c30-cunningham] Neither do I.
+
 <!-- ED2:END -->
 
 **"If Arminians can be saved, there's no reason to preach sovereign grace at all."**
@@ -530,3 +560,21 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c30-robbins]: John W. Robbins, "What Is Faith?" *The Trinity Review* (January/February 1983), https://www.trinityfoundation.org/journal.php?id=53. *New in the upcoming Second Edition.*
 
 [^c30-robbins-carpenterism]: John W. Robbins, "Carpenterism," from his Scripturalist email list, posted at pristinegrace.org, May 23, 2020, https://www.pristinegrace.org/article.php?id=20004. *New in the upcoming Second Edition.*
+
+[^c30-spurgeon-defence]: C. H. Spurgeon, *Autobiography*, vol. 1, chap. 16, "A Defence of Calvinism." *New in the upcoming Second Edition.*
+
+[^c30-bibile]: Nick Bibile, "Are All Arminians Lost," sounddoctrine.net. John Gill, *An Exposition of the New Testament*, on Acts 16:31. C. H. Spurgeon, *Autobiography*, vol. 1, chap. 16, "A Defence of Calvinism." The Gill and Spurgeon passages came to me through Bibile's article and are quoted here from the originals. Machen is quoted in Bibile. *New in the upcoming Second Edition.*
+
+[^c30-bibile-watson]: Bibile, "Are All Arminians Lost." Thomas Watson is quoted in Bibile. *New in the upcoming Second Edition.*
+
+[^c30-cunningham]: William Cunningham, *The Reformers and the Theology of the Reformation* (Edinburgh: T. and T. Clark, 1866), Essay III, "The Reformers and the Doctrine of Assurance," and Essay I, "The Leaders of the Reformation." I owe the passages to Nick Bibile's "Are All Arminians Lost." *New in the upcoming Second Edition.*
+
+[^c30-forum-carpenter]: Brandan Kraft, post on the Pristine Grace forum, January 14, 2004, thread "Are tolerant calvinists (tc) unregenerate?" *New in the upcoming Second Edition.*
+
+[^c30-carpenter-test]: Marc D. Carpenter, post on the Pristine Grace forum, January 25, 2004, same thread. *New in the upcoming Second Edition.*
+
+[^c30-wildboar]: WildBoar, post on the Pristine Grace forum, January 14, 2004, same thread. *New in the upcoming Second Edition.*
+
+[^c30-jacobsson]: Marc P. Jacobsson, "Carpenterism," Sovereign Redeemer Books, https://sovereignredeemerbooks.com/carpenterism/. *New in the upcoming Second Edition.*
+
+[^c30-988]: If you are in that place now, don't stay there alone. In the United States you can call or text 988, the Suicide and Crisis Lifeline, at any hour. Or call someone who loves you, tonight. *New in the upcoming Second Edition.*

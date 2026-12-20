@@ -67510,6 +67510,11 @@
     "phrase": "So I've set an alarm for myself",
     "section": "Chapter 30",
     "edition": 2
+   },
+   {
+    "phrase": "Spurgeon held both, and he put it in print.",
+    "section": "Chapter 30",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -70989,6 +70994,233 @@
     "section": "Appendix A5",
     "edition": 2
    }
+  ]
+ },
+ {
+  "term": "Carpenter, Marc",
+  "sub": "the 2004 forum test",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I invited Marc Carpenter",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gatekeeping",
+   "Tolerant Calvinism"
+  ]
+ },
+ {
+  "term": "Tolerant Calvinism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So if someone is tolerant of tolerant Calvinists",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gatekeeping",
+   "Carpenter, Marc"
+  ]
+ },
+ {
+  "term": "Gatekeeping",
+  "sub": "always finds something else to exclude",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The gatekeeper always finds something else to shut a man out over.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Gatekeeping",
+  "sub": "where the road ends",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I know where that road ends.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Judas Iscariot",
+   "Suicide"
+  ]
+ },
+ {
+  "term": "Suicide",
+  "sub": "three men who held the gatekeeping teaching",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I know of three men who held that teaching and took their own lives.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gatekeeping"
+  ]
+ },
+ {
+  "term": "Judas Iscariot",
+  "sub": "the priests' answer, see thou to that",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Judas went back to the priests with his sin",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Jacobsson, Marc",
+  "sub": "on Carpenterism from the inside",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Marc Jacobsson saw it from the inside.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gatekeeping"
+  ]
+ },
+ {
+  "term": "Bibile, Nick",
+  "sub": "saved before the doctrines of grace?",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Nick Bibile came to Christ out of Buddhism",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Saving faith"
+  ]
+ },
+ {
+  "term": "Gill, John",
+  "sub": "on Acts 16:31, not a bare historical faith",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Gill wrote on that verse",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Saving faith"
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "the saved who do not hold our views",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Spurgeon held both, and he put it in print.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Wesley, John"
+  ]
+ },
+ {
+  "term": "Spurgeon, Charles",
+  "sub": "his own conversion",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Spurgeon could have answered Bibile from his own conversion",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Wesley, John",
+  "sub": "Spurgeon's reverence for the man",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Wesley lived and died an Arminian",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Spurgeon, Charles"
+  ]
+ },
+ {
+  "term": "Machen, J. Gresham",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "J. Gresham Machen said it of every believer",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Saving faith"
+  ]
+ },
+ {
+  "term": "Watson, Thomas",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "he quoted the Puritan Thomas Watson",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Cunningham, William",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "William Cunningham, the nineteenth-century Scottish Calvinist",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Saving faith"
+  ]
+ },
+ {
+  "term": "Saving faith",
+  "sub": "trust, not mere assent (Cunningham)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "William Cunningham, the nineteenth-century Scottish Calvinist",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Assent without belief"
   ]
  }
 ]

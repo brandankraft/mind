@@ -7381,5 +7381,32 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Carpenterism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I invited Marc Carpenter",
+    "section": "Chapter 30",
+    "edition": 2
+   },
+   {
+    "phrase": "Marc Jacobsson saw it from the inside.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Tolerant Calvinist",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "then the Calvinist who calls him a brother",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
  }
 ]

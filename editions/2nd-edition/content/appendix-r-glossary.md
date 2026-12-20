@@ -351,6 +351,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Cappadocian fathers.** Fourth-century Greek theologians (Basil of Caesarea, Gregory of Nyssa, Gregory Nazianzus) who refined Origen's emanationist Trinitarian articulation -- Origen being Plotinus's contemporary in the same Alexandrian Platonist milieu -- into what became the Nicene-Constantinopolitan formulation, including eternal generation. The framework honors their fight against Arius while rejecting the Plotinian template they used to mount the defense. See Appendix A1.
 
+<!-- ED2:START -->
+
+**Carpenterism.** The teaching associated with Marc Carpenter's *Outside the Camp*: every Arminian is lost, and so is every man who believes an Arminian can be saved, including a man who says he was saved while he still held the error. John Robbins named it in a piece called "Carpenterism." The framework answers that it makes a man's salvation depend on judging other men correctly, which is adding to the gospel, and that the gate it builds always finds one more man to shut out. See Gatekeeping, Tolerant Calvinist, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Ceremonial law.** The sacrifices, priesthood, dietary rules, and festal regulations of Sinai. The framework grants that they are fulfilled in Christ but refuses to treat "ceremonial" as a separate tier the believer is selectively freed from. It was part of the one Sinai works-overlay and ended with all the rest when Christ fulfilled every jot and tittle. See Tripartite division of the law, Moral law, Civil law, Covenant of works, and Chapters 8 and 20.
 
 **Ceremony.** The visible, temporal expression of an invisible, eternal reality. The wedding is the ceremony of the marriage. The cross is the ceremony of justification. Water baptism is the ceremony of Spirit baptism. The substance always precedes the ceremony. See Chapter 10.
@@ -2524,6 +2530,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Time as a creature.** The teaching that time belongs to creation and not to God. Paul puts *"things present"* and *"things to come"* on a list that ends with *"any other creature"* (Romans 8:38-39). God made time and is not in it, though the Son entered it when He was *"made of a woman"* (Galatians 4:4). For the saints, time goes on in the new creation and does not run out. How far its present constraints will still apply there, the framework does not say. See Eternality, Filmstrip, Rendering constraints, and Chapters 2 and 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Tolerant Calvinist.** The gatekeeper's label for a Calvinist who calls some Arminians brothers. In the gatekeeping scheme he is unregenerate too, and in time so is anyone who won't condemn him. The framework reads the label as the gate itself at work. See Carpenterism, Gatekeeping, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
