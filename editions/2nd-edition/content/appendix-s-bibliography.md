@@ -206,9 +206,9 @@ Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveri
 
 *Catechism of the Catholic Church.* https://www.vatican.va/archive/ENG0015/_INDEX.HTM. Paragraphs 424, 553 and 881, on the rock, the keys, and binding and loosing. Quoted and answered in Appendix A5, On the Keys and the Rock. Paragraphs 77 and 860, on bishops as the apostles' successors and on what cannot be transmitted, are quoted in On Apostolic Succession. Paragraph 1516, on who may anoint the sick, is quoted in Appendix A4, On Praying for the Sick. Paragraphs 1364, 1366, 1367 and 1371, on the Eucharist as a sacrifice, are quoted and answered in Chapter 10, The Mass and the Divine Liturgy. Paragraphs 1030-1031, 1471 and 1479, on purgatory and indulgences, are quoted and answered in Appendix A3, On Purgatory and Indulgences. *New in the upcoming Second Edition.*
 
-Chrysostom, John. *Homilies on First Timothy.* Late fourth century. Homily 11, on 1 Timothy 3:11: "He is speaking of those who hold the rank of Deaconesses." In *Nicene and Post-Nicene Fathers*, 1st series, vol. 13. https://www.newadvent.org/fathers/230611.htm. Appendix A5, On Deacons, offered with the disclaimer that history settles no doctrine. *New in the upcoming Second Edition.*
+Chrysostom, John. *Homilies on First Timothy.* Late fourth century. Homily 11, on 1 Timothy 3:11: "He is speaking of those who hold the rank of Deaconesses." In *Nicene and Post-Nicene Fathers*, 1st series, vol. 13. https://www.newadvent.org/fathers/230611.htm. Appendix A5, On Deacons and Deaconesses, offered with the disclaimer that history settles no doctrine. *New in the upcoming Second Edition.*
 
-Council of Nicaea (325). Canon 19, which mentions deaconesses. In *Nicene and Post-Nicene Fathers*, 2nd series, vol. 14. https://www.newadvent.org/fathers/3801.htm. Appendix A5, On Deacons. *New in the upcoming Second Edition.*
+Council of Nicaea (325). Canon 19, which mentions deaconesses. In *Nicene and Post-Nicene Fathers*, 2nd series, vol. 14. https://www.newadvent.org/fathers/3801.htm. Appendix A5, On Deacons and Deaconesses. *New in the upcoming Second Edition.*
 
 Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. Canon 30, on the debt of temporal punishment, is quoted in Appendix A3, On Purgatory and Indulgences. *New in the upcoming Second Edition.*
 
@@ -440,7 +440,7 @@ Spurgeon, Charles H. *An All-Round Ministry: Addresses to Ministers and Students
 
 Spurgeon, Charles H. *Autobiography.* Compiled by Susannah Spurgeon and Joseph Harrald. Vol. 3, chap. 61, "Deacons and Elders; Pastors and Teachers": plural elders elected by the church at New Park Street, 1859. Appendix A5. *New in the upcoming Second Edition.*
 
-Spurgeon, Charles H. "Helps." *Metropolitan Tabernacle Pulpit,* no. 777, on 1 Corinthians 12:28. On the deaconess as "an office that most certainly was recognized in the Apostolic Churches." Appendix A5, On Deacons. *New in the upcoming Second Edition.*
+Spurgeon, Charles H. "Helps." *Metropolitan Tabernacle Pulpit,* no. 777, on 1 Corinthians 12:28. On the deaconess as "an office that most certainly was recognized in the Apostolic Churches." Appendix A5, On Deacons and Deaconesses. *New in the upcoming Second Edition.*
 
 Spurgeon, Charles H. "Romans, But Not Romanists." *Metropolitan Tabernacle Pulpit,* no. 1113, on Romans 16:1. On Phebe. Appendix A5 and Chapter 24. *New in the upcoming Second Edition.*
 
@@ -764,7 +764,7 @@ Plato. *Symposium,* *Phaedo,* *Phaedrus,* and *Timaeus.* Translated by Benjamin 
 
 <!-- ED2:START -->
 
-Pliny the Younger. *Letters,* Book 10, letter 96, to the Emperor Trajan. About A.D. 112. Mentions two Christian slave women "who were called deaconesses" (*ministrae*). Quoted in Appendix A5, On Deacons. *New in the upcoming Second Edition.*
+Pliny the Younger. *Letters,* Book 10, letter 96, to the Emperor Trajan. About A.D. 112. Mentions two Christian slave women "who were called deaconesses" (*ministrae*). Quoted in Appendix A5, On Deacons and Deaconesses. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

@@ -953,7 +953,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Fortner, Don.** Sovereign grace Baptist preacher (1950-2020), pastor of Grace Baptist Church in Danville, Kentucky, for forty years, and author of *Basic Bible Doctrine* and the *Discovering Christ* commentaries. He rejected common grace, the offer and progressive sanctification, and held justification from the Father's decree in eternity. He also taught that free-will religion is "another gospel," which puts him on the other side of Chapter 30 from this book. See Common grace, Justification from eternity, Appendix I, and Chapter 30. *New in the upcoming Second Edition.*
+**Fortner, Don.** Sovereign grace Baptist preacher (1950-2020), pastor of Grace Baptist Church in Danville, Kentucky, for forty years, and author of *Basic Bible Doctrine* and the *Discovering Christ* commentaries. He rejected common grace, the offer and progressive sanctification, and held justification from the Father's decree in eternity. What puts him on the other side of Chapter 30 from this book is what he said about the people who believe free will. "Others may overlook the blasphemous heresies of freewillism as 'a minor error in doctrine,' and embrace freewillers as brethren, if they like," he wrote. "All who preach it are false prophets. And all who believe it are lost in the darkness of that Satanic delusion." This book calls free will a false doctrine too, and still calls the man who rests on Christ while he is confused about it a brother. Appendix A5 answers him on women deacons and on one-man rule. See Common grace, Justification from eternity, Appendices I and A5, and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

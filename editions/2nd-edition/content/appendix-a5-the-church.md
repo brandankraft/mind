@@ -185,9 +185,9 @@ And I am writing it because the flock has a Shepherd who never once stopped doin
 
 <!-- ED2:END -->
 
-<!-- ED2:START "On Deacons" section, added in the Second Edition, December 2026 -->
+<!-- ED2:START "On Deacons and Deaconesses" section, added in the Second Edition, December 2026 -->
 
-## On Deacons
+## On Deacons and Deaconesses
 
 *This section is new in the upcoming Second Edition.*
 
