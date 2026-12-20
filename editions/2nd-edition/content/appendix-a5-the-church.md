@@ -67,6 +67,30 @@ So what do elders do? They teach, they guide, and they go first. When Paul speak
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On One-Man Rule" section, added in the Second Edition, December 2026 -->
+
+## On One-Man Rule
+
+*This section is new in the upcoming Second Edition.*
+
+Don Fortner held the other view as plainly as anyone, and he was far from alone. "The commonly accepted practice of congregational rule is without foundation, either by precept or precedent, in the Word of God," he wrote. "The church of God is not to be ruled by the voice of the people, but by the voice of God through his messenger." The messenger is the pastor, and there is one of him. "Once a man has been called as pastor, the church has placed herself under his rule."[^a5-fortner-rule] In his commentary on Hebrews he called the pastor "the captain of the ship" and wrote, "Every aspect of the worship and work of the church should be carried out in accordance with the pastor's instruction." The members were to "Do what he tells you to do, even if you do not really understand why."[^a5-fortner-captain] If they couldn't, he gave them two ways out: ask God to remove the man and wait, or quietly leave. "But do not ever dare to assume that it is your responsibility to remove your pastor!"[^a5-fortner-rule2]
+
+He saw the danger. "I am aware of the fact that giving one man so much power over so many can be a very dangerous thing," he wrote, and "Many have suffered greatly by the abuse of pastoral authority." But his cure was "not to restrict the pastoral office, but rather to exercise great care in choosing and calling a pastor." That cure doesn't hold together. A congregation that isn't fit to govern itself is trusted to choose the one man who will govern it, and once it has chosen, it may never undo the choice.
+
+He gave four examples of a congregation that governed itself and went wrong, and every one of them turns around when you read it. At Sinai the people asked for a god, but the one man left in charge made it. *"Aaron said unto them, Break off the golden earrings... and bring them unto me"* (Exodus 32:2), and Moses saw *"that the people were naked; (for Aaron had made them naked unto their shame among their enemies:)"* (32:25). Korah wasn't a congregation voting against a prophet. He was a Levite at the head of *"two hundred and fifty princes of the assembly, famous in the congregation, men of renown"* (Numbers 16:2), and Moses named what he wanted: *"seek ye the priesthood also?"* (16:10). David asked *"all the congregation"* about bringing up the ark, and *"the thing was right in the eyes of all the people"* (1 Chronicles 13:2-4). The breach came because they carried it on a cart, and David said so afterward: *"we sought him not after the due order"* (15:13). And Fortner said that in Acts 1 the church chose an apostle God had not ordained. They prayed, *"Thou, Lord, which knowest the hearts of all men, shew whether of these two thou hast chosen,"* and when the lot fell on Matthias *"he was numbered with the eleven apostles"* (Acts 1:24-26). Five chapters later Luke calls them *"the twelve"* (6:2). Scripture never says God didn't choose him.
+
+The plainest case of a whole church choosing, he had to talk his way around. In Acts 6 *"the saying pleased the whole multitude: and they chose Stephen"* (6:5). Fortner wrote, "I doubt that he means us to understand that all the thousands of disciples came together," and supposed that the apostles called only "the preachers from the various congregations."[^a5-fortner-multitude] Luke didn't say that. Fortner needed it.
+
+Jesus settled the question when His own disciples were arguing about who would rule. *"Ye know that the princes of the Gentiles exercise dominion over them, and they that are great exercise authority upon them. But it shall not be so among you: but whosoever will be great among you, let him be your minister"* (Matthew 20:25-26). *Minister* there is *diakonos*. He told the men who wanted to rule to become deacons. Peter told the elders, *"Neither as being lords over God's heritage, but being ensamples to the flock"* (1 Peter 5:3). And the one man in the New Testament who ran a church by himself has a name: *"Diotrephes, who loveth to have the preeminence among them, receiveth us not... neither doth he himself receive the brethren, and forbiddeth them that would, and casteth them out of the church"* (3 John 9-10). Fortner put Diotrephes on his own list of preachers who were lost.[^a5-fortner-diotrephes] He saw the man clearly. He didn't see that he had built the chair Diotrephes sat in.
+
+I said it on my forum in 2002, and I'd say it again: "An elder's job is not to be an authoritative figure; but a helper, an overseer... a servant, a slave." I wrote that elders who make decisions for their congregations are "barely distinguishable from the leaders you will find in the secular world."[^a5-brandan-servant]
+
+And a good man in that chair still does harm. He can preach Christ every week and love his people, and the arrangement still tells everybody else to sit down. *"When ye come together, every one of you hath a psalm, hath a doctrine"* (1 Corinthians 14:26). *"As every man hath received the gift, even so minister the same one to another"* (1 Peter 4:10). One man can't minister a whole church's gifts for them. So the gifts go unused, and the people learn that they are there to listen. Some of them are told in so many words that they're pew warmers. I sat under it for years, and I suffocated. Fortner's cure was to choose the one man carefully. The cure in Scripture is to have no one man at all.
+
+**For further study:** Num. 16:1-11; 1 Chron. 13:1-4; 1 Chron. 15:11-15; Matt. 20:20-28; Matt. 23:8-11; Mark 10:42-45; Luke 22:24-27; Acts 1:15-26; Acts 6:1-6; Acts 15:22-25; Rom. 12:4-8; 1 Cor. 12:12-27; 1 Cor. 14:26-33; 1 Pet. 4:10-11; 1 Pet. 5:1-5; 3 John 9-11.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Raising Up Elders" section, added in the Second Edition, December 2026 -->
 
 ## On Raising Up Elders
@@ -191,7 +215,7 @@ Here is where I think Fortner went wrong, and I'll give him this much. He read t
 
 His premise fails too. He said the Word of God "never gives women any position of authority or rule, either in the home or in the church." In the same letter that lists the deacons, Paul tells the younger women to *"guide the house"* (1 Timothy 5:14), and the Greek word means to rule a household. It is built on the word for the master of a house. The fifth commandment puts the mother's authority beside the father's: *"Honour thy father and thy mother"* (Exodus 20:12). Solomon told his son, *"forsake not the law of thy mother"* (Proverbs 1:8), and the virtuous woman *"looketh well to the ways of her household"* (Proverbs 31:27). Fortner knew it, too. In the same reading where he forbade women deacons, he wrote that "children are to be in subjection to their parents," and a mother is a parent.[^a5-fortner-day2] A woman has real authority in her home, under her husband, and Scripture says so. Once the premise is false, the conclusion built on it has nothing under it.
 
-And even if the premise were true, a deacon doesn't rule. Fortner said so in that same reading: "deacons, elders, and churches are to be in subjection to their pastors." Then he wrote, "In the house of God women serve in subjection to men." That sentence describes a woman deacon exactly. She serves, she serves under the elders, and she has authority over no one.
+And even if the premise were true, a deacon doesn't rule. Fortner said so in that same reading: "deacons, elders, and churches are to be in subjection to their pastors." Then he wrote, "In the house of God women serve in subjection to men." That sentence describes a woman deacon exactly. She serves, she serves under the elders, and she has authority over no one. In his commentary on Hebrews he made it plainer still: "Elders are to serve the church in obedience to the pastor. Deacons are to serve the church in obedience to the pastor."[^a5-fortner-hebrews] In *The Church of God* he set aside government by "a board of deacons" along with every other form but his own, and said that none of them "has any biblical foundation."[^a5-fortner-board] So in Fortner's own church no deacon ruled anybody, and a woman who served there as a deacon wouldn't have ruled anybody either. He was arguing against a deacon his own church didn't have.
 
 The word settles it. Paul called himself and Apollos *"ministers by whom ye believed"* (1 Corinthians 3:5), and the word is *diakonos*. He called Christ *"a minister of the circumcision"* (Romans 15:8), and it's the same word. The word names a servant's office. Christ took that office, and Paul said Phebe filled it (Romans 16:1). Fortner listed Phebe among the "elect ladies" in whom grace caused them "to gladly serve the Master by serving his people,"[^a5-fortner-mark] and he never once said what Paul said, that she served the church at Cenchrea as its deacon. Paul said it, and then he told the church at Rome to *"assist her in whatsoever business she hath need of you"* (16:2).
 
@@ -667,6 +691,18 @@ The institutional church has drifted in many directions. The framework corrects 
 
 [^a5-wcf-worship]: Westminster Confession of Faith (1646), chapter XXI, section 1, https://www.ccel.org/ccel/anonymous/westminster3.i.xxiii.html. *New in the upcoming Second Edition.*
 
+[^a5-fortner-rule]: Don Fortner, *The Church of God* (Danville, KY: Grace Baptist Church of Danville, 2011), 26-29. *New in the upcoming Second Edition.*
+
+[^a5-fortner-captain]: Fortner, *Discovering Christ in Hebrews*, on Hebrews 13:17, 596-598. *New in the upcoming Second Edition.*
+
+[^a5-fortner-rule2]: Fortner, *The Church of God*, 26-30. *New in the upcoming Second Edition.*
+
+[^a5-fortner-multitude]: Fortner, *The Church of God*, 97. *New in the upcoming Second Edition.*
+
+[^a5-fortner-diotrephes]: Fortner, *The Church of God*, 51: "Judas, Simon Magus, Demas, Diotrephes, Hymenaeus and Philetus all had three things in common: all were preachers; all were lost, and all lost their own souls in hell!" *New in the upcoming Second Edition.*
+
+[^a5-brandan-servant]: Brandan Kraft, posts on the Pristine Grace forum, September 25, 2002, thread "What is the Church?" *New in the upcoming Second Edition.*
+
 [^a5-pliny]: Pliny the Younger, *Letters* 10.96, to the Emperor Trajan, about A.D. 112. The Latin is *ministrae*, the feminine of the word for servants. *New in the upcoming Second Edition.*
 
 [^a5-fortner-church]: Don Fortner, *The Church of God* (Danville, KY: Grace Baptist Church of Danville, 2011), 97-98. *New in the upcoming Second Edition.*
@@ -682,6 +718,10 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-grudem2]: Grudem, *Systematic Theology*, chap. 47. *New in the upcoming Second Edition.*
 
 [^a5-fortner-day2]: Fortner, *Discovering Christ Day by Day*, reading for October 16. *New in the upcoming Second Edition.*
+
+[^a5-fortner-hebrews]: Don Fortner, *Discovering Christ in Hebrews* (Danville, KY: Grace Baptist Church of Danville), on Hebrews 13:17. *New in the upcoming Second Edition.*
+
+[^a5-fortner-board]: Fortner, *The Church of God*, 26-27. *New in the upcoming Second Edition.*
 
 [^a5-fortner-mark]: Don Fortner, *Discovering Christ in Mark* (Danville, KY: Grace Baptist Church of Danville). *New in the upcoming Second Edition.*
 
