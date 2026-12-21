@@ -257,6 +257,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Ban, the.** Luther's word, and the old church's, for excommunication: putting a person out of the Supper and out of the church's company. Luther said its purpose is "only the correction of our neighbor." See Luther, Martin, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Baptism.** See *Baptizo*, Spirit baptism, Infant baptism, and Baptismal regeneration. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1572,6 +1578,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Lucifer myth.** The narrative (rejected) that Satan was a beautiful angel who fell through pride. Built on decontextualized readings of Isaiah 14 and Ezekiel 28. See Chapter 13.
+
+<!-- ED2:START -->
+
+**Luther, Martin.** German Reformer (1483-1546), whose recovery of justification by faith alone began the Reformation. In *The Bondage of the Will* (1525) he denied free will and said that God works in everything, the wicked included. He called the whole law abrogated to the Christian, ranked the books of the canon, and said that the fire of hell is lit by the sight of God. He also taught that baptism regenerates and that Christ's body is in the Supper, and he wrote wickedly against the Jews. The framework stands with him on the first list and against him on the second. See Simul justus et peccator, Deus absconditus / Deus revelatus, Theologia crucis / Theologia gloriae, Consubstantiation, Baptismal regeneration, Erasmus, Desiderius, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 

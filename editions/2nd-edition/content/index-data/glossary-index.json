@@ -7551,5 +7551,27 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Luther, Martin",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Augustinian friar, then professor of Scripture at Wittenberg",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Ban, the",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He quoted 2 John 10 on excommunication",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ]
  }
 ]

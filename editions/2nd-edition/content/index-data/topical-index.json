@@ -31698,7 +31698,7 @@
   "term": "Liberalism, theological",
   "locations": [
    {
-    "phrase": "Strauss's mythical Gospels, Baur's T\u00fcbingen school",
+    "phrase": "Strauss's mythical Gospels, Baur's Tübingen school",
     "section": "Appendix J"
    },
    {
@@ -52636,7 +52636,7 @@
   "term": "Spiritism",
   "locations": [
    {
-    "phrase": "S\u00e9ances, mediums, spirit communication, channeling -- all of these are the same abomination",
+    "phrase": "Séances, mediums, spirit communication, channeling -- all of these are the same abomination",
     "section": "Appendix A9"
    },
    {
@@ -52648,7 +52648,7 @@
     "section": "Appendix A8"
    }
   ],
-  "sub": "s\u00e9ances, mediums, channeling",
+  "sub": "séances, mediums, channeling",
   "see_also": [
    "Sorcery",
    "Spiritual discernment"
@@ -54302,7 +54302,7 @@
     "section": "Appendix A6"
    },
    {
-    "phrase": "The Greek verbs are \u03b3\u03b1\u03bc\u03bf\u1fe6\u03c3\u03b9\u03bd (marry) and \u1f10\u03ba\u03b3\u03b1\u03bc\u03af\u03b6\u03bf\u03bd\u03c4\u03b1\u03b9",
+    "phrase": "The Greek verbs are γαμοῦσιν (marry) and ἐκγαμίζονται",
     "section": "Appendix A6"
    },
    {
@@ -66110,12 +66110,12 @@
   ]
  },
  {
-  "term": "Amyraut, Mo\u00efse",
+  "term": "Amyraut, Moïse",
   "edition": 2,
   "sub": "hypothetical universalism",
   "locations": [
    {
-    "phrase": "In 1634 Mo\u00efse Amyraut, a professor at Saumur, published a treatise on predestination",
+    "phrase": "In 1634 Moïse Amyraut, a professor at Saumur, published a treatise on predestination",
     "section": "Chapter 19",
     "edition": 2
    }
@@ -66141,7 +66141,7 @@
    }
   ],
   "see_also": [
-   "Amyraut, Mo\u00efse",
+   "Amyraut, Moïse",
    "Universal atonement",
    "Particular redemption"
   ]
@@ -66514,7 +66514,7 @@
   ]
  },
  {
-  "term": "Amyraut, Mo\u00efse",
+  "term": "Amyraut, Moïse",
   "edition": 2,
   "sub": "never renounced his view",
   "locations": [
@@ -69200,7 +69200,7 @@
   "edition": 2,
   "locations": [
    {
-    "phrase": "These three questions divide the eleven men more sharply than any row above",
+    "phrase": "These three questions divide the twelve men more sharply than any row above",
     "section": "Appendix I",
     "edition": 2
    }
@@ -72480,6 +72480,201 @@
   ],
   "see_also": [
    "Sproul, R.C."
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "his column in the comparison charts",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Augustinian friar, then professor of Scripture at Wittenberg",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "the creatures as words of God",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That is very near the sentence of this book, though he never made it the ground of a system",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "God working in the wicked",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "God works evil in us, that is, by us, not from the fault of God",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Free will"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "on Adam's sin, against being damned for another's",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He asks the question this book asks of federal headship",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Federal headship"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "on the extent of the atonement",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The lectures were not published in his lifetime",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Limited atonement",
+   "Particular redemption"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "the whole law abrogated",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "which to a Christian is utterly abrogated, for he is dead unto it",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Moral law",
+   "Threefold division of the law"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "affirmed baptismal regeneration",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He is the only man in this chart who affirms it",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Baptismal regeneration"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "the image of God lost and restored",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So the image belongs to Adam before the fall and to the believer after it",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Image of God"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "Isaiah 14 and the king of Babylon",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He held the fall and refused the proof text",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Isaiah 14 / Ezekiel 28",
+   "Lucifer myth"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "hell's fire lit by the sight of God",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "One presence, sweet to some and horrible to others",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Fire of God's presence",
+   "Hell"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "on the glass of 1 Corinthians 13:12",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "For Luther the glass hides God from us and never hid us from God",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "The glass (metaphor)"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "on saints who taught free will",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "are to be judged of, more from what they feel, than from what they say",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Arminianism",
+   "Free will"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "on excommunication (the ban)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The church puts a man out the way a mother corrects her son",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Excommunication",
+   "Church discipline"
   ]
  }
 ]

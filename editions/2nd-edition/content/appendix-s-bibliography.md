@@ -424,6 +424,34 @@ Luther, Martin. Preface to *The German Mass and Order of Divine Service.* Januar
 
 Luther, Martin. *Ninety-five Theses.* 1517. English translation at https://www.luther.de/en/95thesen.html. Theses 27 and 82, on the selling of indulgences, are quoted in Appendix A3, On Purgatory and Indulgences. *New in the upcoming Second Edition.*
 
+Luther, Martin. *The Bondage of the Will.* 1525. Translated by Henry Cole, 1823; edited by Henry Atherton, 1931. Quoted by section in the Luther column of Appendix I, on the decrees, the author of sin, Adam's sin, the offer, preservation, and free will's defenders. *New in the upcoming Second Edition.*
+
+Luther, Martin. *Commentary on Genesis.* Vol. 1, *Luther on the Creation.* Translated by John Nicholas Lenker. Minneapolis: Lutherans in All Lands, 1904. https://www.gutenberg.org/ebooks/48193. Quoted in Appendix I, on the creatures as words of God, the image of God, Isaiah 14, and the two seeds. *New in the upcoming Second Edition.*
+
+Luther, Martin. *A Commentary on St. Paul's Epistle to the Galatians.* 1535. The English translation first printed in 1575. https://archive.org/details/commentaryonsain00luth. Quoted in Appendix I, on the law, Sinai, the atonement, assurance, and "for me." *New in the upcoming Second Edition.*
+
+Luther, Martin. *Commentary on the First Twenty-Two Psalms.* Translated by Henry Cole. Vol. 2. London, 1826. https://archive.org/details/completecommenta02luth. The comment on Psalm 21:9, that hell's fire is lit by the sight of God, is quoted in Appendix I. *New in the upcoming Second Edition.*
+
+Luther, Martin. *The Small Catechism* and *The Large Catechism*, 1529, and *The Smalcald Articles*, 1537. The Large Catechism and the Articles translated by F. Bente and W. H. T. Dau in *Triglot Concordia* (St. Louis: Concordia, 1921); the Small Catechism from Project Wittenberg. Quoted in Appendix I, on common grace, faith as duty, baptism, the Sabbath, the Word, and preservation. *New in the upcoming Second Edition.*
+
+Luther, Martin. *Works of Martin Luther.* Vols. 2-6. Philadelphia: A. J. Holman, 1915-32. Quoted in Appendix I from *The Babylonian Captivity of the Church* and *A Treatise Concerning the Ban* (vol. 2), *Defense and Explanation of All the Articles* and *The Magnificat* (vol. 3), *The Right and Power of a Christian Congregation* (vol. 4), *On the Councils and the Churches* (vol. 5), and the prefaces to Romans, Hebrews, James, Jude and Revelation (vol. 6). *New in the upcoming Second Edition.*
+
+Luther, Martin. *Sermons.* Edited and translated by John Nicholas Lenker and others. Vols. 2, 3, 6, 7 and 8. Quoted in Appendix I, on the faith of infants, women, the signs, active obedience, prophecy, and the glass of 1 Corinthians 13:12. *New in the upcoming Second Edition.*
+
+Luther, Martin. *The Epistles of St. Peter and St. Jude Preached and Explained.* Translated by E. H. Gillett. New York: Anson D. F. Randolph, 1859. Quoted in Appendix I, on women and preaching. *New in the upcoming Second Edition.*
+
+Luther, Martin. *Concerning Christian Liberty.* 1520. https://www.gutenberg.org/ebooks/1911. Quoted in Appendix I, on the reign of the saints. *New in the upcoming Second Edition.*
+
+Luther, Martin. *Table Talk.* Translated by William Hazlitt. Sayings written down by his students. Quoted in Appendix I, on predestination, reason, and the new earth. *New in the upcoming Second Edition.*
+
+Luther, Martin. *How Christians Should Regard Moses.* 1525. Translated by E. Theodore Bachmann. In *Luther's Works,* vol. 35 (Philadelphia: Muhlenberg, 1960). Quoted in Appendix I, on the law. *New in the upcoming Second Edition.*
+
+Luther, Martin. *Comfort for Women Who Have Had a Miscarriage.* 1542. In *Luther's Works,* vol. 43. Quoted in Appendix I, on infants who die. *New in the upcoming Second Edition.*
+
+Luther, Martin. *Lectures on Romans.* 1515-16. Translated by Wilhelm Pauck. Philadelphia: Westminster, 1961. Quoted in Appendix I from James Swan, "Luther on Limited Atonement Revisited," Beggars All, December 12, 2009, https://beggarsallreformation.blogspot.com/2009/12/luther-on-limited-atonement-revisted.html. *New in the upcoming Second Edition.*
+
+*Luther's Correspondence and Other Contemporary Letters.* Translated by Preserved Smith and Charles M. Jacobs. Vol. 2. Philadelphia: Lutheran Publication Society, 1918. Luther's letter to his wife from Marburg is quoted in Appendix I. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 Mahan, Henry T. *Bible Class Commentary.* Multi-volume New Testament series. Darlington, England: Evangelical Press. Sovereign-grace preacher quoted in Chapters 6 and 30.

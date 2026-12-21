@@ -11,17 +11,19 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Genesis 1:1 - Ch. 4, App. A1, App. N
 - Genesis 1:3 - Ch. 3
+- Genesis 1:3-5 - App. I (Ed. 2)
+- Genesis 1:6 - App. I (Ed. 2)
 - Genesis 1:21 - App. A1 (Ed. 2)
-- Genesis 1:26 - Ch. 12, Ch. 17
+- Genesis 1:26 - Ch. 12, Ch. 17, App. I (Ed. 2)
 - Genesis 1:27 - App. A12, App. A6, App. N (Ed. 2)
 - Genesis 1:28 - App. A7
 - Genesis 1:29-30 - App. A1
 - Genesis 1:30 - Ch. 3, App. A1
 - Genesis 1:31 - Ch. 11, App. J
-- Genesis 2:2 - App. A1
+- Genesis 2:2 - App. A1, App. I (Ed. 2)
 - Genesis 2:7 - App. A4
-- Genesis 2:9 - Ch. 13
-- Genesis 2:17 - Ch. 11, App. B
+- Genesis 2:9 - Ch. 13, App. I (Ed. 2)
+- Genesis 2:17 - Ch. 11, App. B, App. I (Ed. 2)
 - Genesis 2:18 - App. A6 (Ed. 2)
 - Genesis 2:19 - App. A1
 - Genesis 2:24 - Ch. 10, Ch. 29, App. A11 (Ed. 2), App. A6, App. A7, App. N
@@ -36,7 +38,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 3:15 - Ch. 8, Ch. 12, Ch. 26, App. A1, App. A2, App. I
 - Genesis 3:16 - Ch. 3
 - Genesis 3:17-18 - Ch. 3
-- Genesis 3:19 - Ch. 3, App. A11, App. A6 (Ed. 2)
+- Genesis 3:19 - Ch. 3, App. A11, App. A6 (Ed. 2), App. I (Ed. 2)
 - Genesis 3:20 - App. A9 (Ed. 2)
 - Genesis 3:21 - App. A1, App. A6
 - Genesis 3:22 - Ch. 11, App. A1, App. A9 (Ed. 2)
@@ -372,6 +374,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 17:15 - Ch. 17 (Ed. 2), App. A6 (Ed. 2)
 - Psalm 19:1 - Ch. 4, Ch. 25 (Ed. 2)
 - Psalm 19:12 - App. A10 (Ed. 2)
+- Psalm 21:9 - App. I (Ed. 2)
 - Psalm 22:9-10 - Ch. 17 (Ed. 2)
 - Psalm 22:24 - App. A1 (Ed. 2)
 - Psalm 23:4 - App. A7
@@ -699,6 +702,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 7:20 - Ch. 30, App. A10
 - Matthew 7:23 - App. A3 (Ed. 2), App. L, App. O
 - Matthew 7:24 - App. A5 (Ed. 2)
+- Matthew 8:1-13 - App. I (Ed. 2)
 - Matthew 8:15 - App. A5 (Ed. 2)
 - Matthew 8:24 - App. A1 (Ed. 2)
 - Matthew 8:29 - App. A2 (Ed. 2)
@@ -843,6 +847,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Mark 15:37 - App. A1
 - Mark 15:39 - App. A1
 - Mark 16:9 - Ch. 24, App. A1 (Ed. 2)
+- Mark 16:14-20 - App. I (Ed. 2)
 - Mark 16:16 - Ch. 12, Ch. 22 (Ed. 2)
 
 **Luke**
@@ -906,6 +911,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 20:36 - App. A6 (Ed. 2), App. I (Ed. 2)
 - Luke 22:18 - Ch. 10, App. A7, App. N
 - Luke 22:19 - Ch. 10, App. N (Ed. 2)
+- Luke 22:20 - App. I (Ed. 2)
 - Luke 22:24 - App. A5 (Ed. 2)
 - Luke 22:26 - App. A5 (Ed. 2)
 - Luke 22:30 - App. A5 (Ed. 2), App. A6 (Ed. 2)
@@ -1003,7 +1009,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 10:27 - App. O
 - John 10:27-28 - Ch. 30, App. A3
 - John 10:27-29 - Ch. 25
-- John 10:28 - App. A3 (Ed. 2)
+- John 10:28 - App. A3 (Ed. 2), App. I (Ed. 2)
 - John 11:11 - App. A3
 - John 11:26 - App. A9 (Ed. 2)
 - John 11:33 - App. E
@@ -1306,6 +1312,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 11:36 - Ch. 6 (Ed. 2), App. J (Ed. 2)
 - Romans 12:2 - Ch. 16, Ch. 17, Ch. 29 (Ed. 2)
 - Romans 12:4 - App. A5 (Ed. 2)
+- Romans 12:6 - App. I (Ed. 2)
 - Romans 12:8 - App. I (Ed. 2)
 - Romans 12:13 - App. A5 (Ed. 2)
 - Romans 12:15 - App. A5 (Ed. 2), App. A10
@@ -1417,6 +1424,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 11:26 - Ch. 10, Ch. 27, App. A6 (Ed. 2), App. N
 - 1 Corinthians 11:27 - App. A5 (Ed. 2)
 - 1 Corinthians 11:32 - App. A9 (Ed. 2)
+- 1 Corinthians 12:1-11 - App. I (Ed. 2)
 - 1 Corinthians 12:10 - App. I (Ed. 2)
 - 1 Corinthians 12:11 - App. A1, App. A5, App. A5 (Ed. 2)
 - 1 Corinthians 12:12 - Ch. 23
@@ -1507,21 +1515,23 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 1:6-7 - Ch. 9
 - Galatians 1:8 - Ch. 21, App. A2, App. A2 (Ed. 2), App. L
 - Galatians 1:8-9 - Ch. 30
-- Galatians 1:11-12 - Ch. 9
+- Galatians 1:11-12 - Ch. 9, App. I (Ed. 2)
 - Galatians 1:15 - App. A3
 - Galatians 1:20 - App. A8 (Ed. 2)
 - Galatians 2:10 - App. A5 (Ed. 2)
 - Galatians 2:11 - App. A5 (Ed. 2)
 - Galatians 2:11-14 - App. A6, App. A8 (Ed. 2)
 - Galatians 2:16 - Ch. 9, App. A3 (Ed. 2)
-- Galatians 2:20 - Ch. 15 (Ed. 2), Ch. 30 (Ed. 2), App. A3 (Ed. 2), App. J (Ed. 2)
+- Galatians 2:19 - App. I (Ed. 2)
+- Galatians 2:20 - Ch. 15 (Ed. 2), Ch. 30 (Ed. 2), App. A3 (Ed. 2), App. I (Ed. 2), App. J (Ed. 2)
 - Galatians 3:3 - App. A3 (Ed. 2)
+- Galatians 3:6 - App. I (Ed. 2)
 - Galatians 3:8 - App. A8 (Ed. 2)
 - Galatians 3:10 - Ch. 8, Ch. 12
-- Galatians 3:13 - Ch. 8, Ch. 12, Ch. 20, App. A1
+- Galatians 3:13 - Ch. 8, Ch. 12, Ch. 20, App. A1, App. I (Ed. 2)
 - Galatians 3:15 - Ch. 15 (Ed. 2)
 - Galatians 3:16 - App. A8 (Ed. 2)
-- Galatians 3:19 - Ch. 8, Ch. 20
+- Galatians 3:19 - Ch. 8, Ch. 20, App. I (Ed. 2)
 - Galatians 3:24 - Ch. 8, Ch. 20
 - Galatians 3:25 - Ch. 20
 - Galatians 3:27 - App. A3 (Ed. 2)
@@ -1530,10 +1540,12 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:29 - App. A8 (Ed. 2)
 - Galatians 4:4 - Ch. 2 (Ed. 2)
 - Galatians 4:5 - App. A1
-- Galatians 4:6 - Ch. 15, App. J (Ed. 2)
+- Galatians 4:6 - Ch. 15, App. I (Ed. 2), App. J (Ed. 2)
+- Galatians 4:8-9 - App. I (Ed. 2)
 - Galatians 4:9 - Ch. 6 (Ed. 2), Ch. 21, App. O
 - Galatians 4:19 - Ch. 30
 - Galatians 4:24 - App. I (Ed. 2)
+- Galatians 4:24-25 - App. I (Ed. 2)
 - Galatians 4:25 - App. A7 (Ed. 2)
 - Galatians 5:1 - Ch. 20, Ch. 21, App. M, Preface
 - Galatians 5:2 - Ch. 30
@@ -1901,7 +1913,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 1:20 - Ch. 15, App. N (Ed. 2)
 - 1 Peter 1:23 - App. I (Ed. 2)
 - 1 Peter 2:4-6 - App. A5 (Ed. 2)
-- 1 Peter 2:5 - Ch. 10 (Ed. 2), Ch. 23 (Ed. 2), App. N (Ed. 2)
+- 1 Peter 2:5 - Ch. 10 (Ed. 2), Ch. 23 (Ed. 2), App. I (Ed. 2), App. N (Ed. 2)
 - 1 Peter 2:7-8 - Ch. 12 (Ed. 2)
 - 1 Peter 2:9 - Ch. 23 (Ed. 2), App. A7 (Ed. 2), App. N
 - 1 Peter 2:24 - Ch. 15, App. A1, App. N (Ed. 2)
