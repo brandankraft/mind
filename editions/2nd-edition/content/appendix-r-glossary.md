@@ -2811,7 +2811,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Redemption.** The atoning aspect that addresses bondage. Christ paid the ransom price to deliver the elect from the bondage of sin and the curse of the law. The kinsman-redeemer (*Goel*) of Chapter 9 is the substance Calvary rendered. See Chapter 15 and Appendix A1.
 
-**Regeneration.** The Spirit's act of overwriting the corrupt firmware. The firmware flash. Precedes faith. The person wakes up different without knowing why. See Chapters 15 and 16.
+**Regeneration.** The Spirit's act of overwriting the corrupt firmware. The firmware flash. It comes before faith, but so close to it that nobody can pinpoint where one ends and the other begins. The person can't say when it happened or how, but he knows who did it. See Chapters 15 and 16 and Appendix A4.
 
 <!-- ED2:START -->
 
