@@ -1500,6 +1500,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 11:7 - App. N
 - 1 Corinthians 11:15 - Ch. 24
 - 1 Corinthians 11:16 - Ch. 24
+- 1 Corinthians 11:19 - Ch. 30 (Ed. 2)
 - 1 Corinthians 11:21 - Ch. 10 (Ed. 2)
 - 1 Corinthians 11:23 - App. A5 (Ed. 2)
 - 1 Corinthians 11:26 - Ch. 10, Ch. 27, App. A6 (Ed. 2), App. N
