@@ -133,7 +133,7 @@ def section_from_slug(slug):
 
 retargeted = [0]
 _SEP = r'(?:\s*(?:,\s*and|and|,|[-–—])\s*)'
-_APPTOK = r'A1[0-2]|A[1-9]|[B-T](?![a-z])'
+_APPTOK = r'A1[0-2]|A[1-9]|[B-U](?![a-z])'
 
 
 def _retarget_entry(em):

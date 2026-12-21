@@ -136,6 +136,14 @@ Second, apologetics can *present the truth*. The Spirit uses means. He uses the 
 
 Faith comes by hearing. The hearing is the means. The Spirit is the cause. The apologist provides the hearing. The Spirit produces the faith. We clear the ground. He plants the seed.
 
+<!-- ED2:START "Appendix U" pointer paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+You can watch this happen in Appendix U. An atheist who loves science reads this chapter and argues with it, and he makes some good points.
+
+<!-- ED2:END -->
+
 ## Not Invented in a Library
 
 I should tell you how I came to this position, because it wasn't through reading Van Til or Bahnsen. I didn't learn presuppositionalism from a textbook. I learned it from decades of arguing with people and watching every argument fail to change a single mind.

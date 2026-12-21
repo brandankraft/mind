@@ -70,7 +70,7 @@ Most systematic theologies reach theology and ethics. Some reach epistemology. T
 | **Pastoral theology** | How do we comfort the suffering? | App. A9, A10, A11 |
 | **Medical / bioethics** | Depression, ADHD, disability, addiction, euthanasia | App. A7, A9, A11, A12 |
 | **Political theology / civil life** | How does the Christian live in society? | App. A8 |
-| **Apologetics** | How do we engage the secular mind? | App. G, H, I, J, O |
+| **Apologetics** | How do we engage the secular mind? | App. G, H, I, J, O, U |
 | **Physics** | How does reality behave at its foundations? | Chs. 3, 4; App. G, H |
 | **Psychology** | How does the mind work? | Chs. 16, 17; App. E |
 | **Spirit world** | What about angels, demons, dreams, the occult? | Chs. 13, 17; App. A2, A9 |
@@ -212,6 +212,12 @@ The appendices are not ornaments. They are the framework applied to specific dom
 **Appendix N: The Platonic Floor.** The master diagnosis. Thirty-one costumes of Platonic contamination cataloged across every domain of Christian thought. The appendix that names the wrong floor, so Appendix O can name the right one. The longest appendix in the B-through-O series. The diagnostic backbone of the entire framework.
 
 **Appendix O: The Floor Under This Book.** The positive counterpart to Appendix N. Doctrine is not the substrate. The Author is. The framework's floor is ontological, not propositional. Fellowship stops being a doctrinal exam. The pastor becomes a gardener. The theologian becomes a worshipper. The structural case for Chapter 30's widest arms. The last appendix, because it is the floor under the whole book, named explicitly only after everything else has been said.
+
+<!-- ED2:START "Appendix U" entry, added in the Second Edition, December 2026 -->
+
+**Appendix U: The Forecaster.** The ontological clause carried into a conversation with an atheist who loves science. Chapter 25 states the method, and this appendix shows it at work, objections and all. Why tomorrow keeps its word, why two and two hold, why a mind can know the truth, and why cruelty is really wrong all rest on a Mind that thinks the world. The covenant clause supplies what no argument could, which is what Christ did for His people. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 ### Every appendix traces back
 

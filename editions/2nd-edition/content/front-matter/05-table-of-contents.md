@@ -658,6 +658,10 @@ title: Table of Contents
 <div class="toc-sub-entry"><a href="#part-v-the-mirror----test-your-own-floor">Part V: The Mirror</a></div>
 <div class="toc-sub-entry"><a href="#who-knows-you">Who Knows You</a></div>
 <div class="toc-entry"><a href="#appendix-t-a-thought-before-it-was-a-book---how-this-book-came-to-be">T. A Thought Before It Was a Book — How This Book Came to Be</a></div>
+<div class="toc-entry"><a href="#appendix-u-the-forecaster---a-conversation-with-an-atheist-friend">U. The Forecaster — A Conversation with an Atheist Friend</a></div>
+<div class="toc-sub-entry"><a href="#before-the-conversation">Before the Conversation</a></div>
+<div class="toc-sub-entry"><a href="#the-conversation">The Conversation</a></div>
+<div class="toc-sub-entry"><a href="#what-were-left-with">What We're Left With</a></div>
 </div>
 
 <div class="toc-section toc-keep">

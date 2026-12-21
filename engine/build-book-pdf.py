@@ -171,9 +171,9 @@ def collect_appendices():
     # conventional order: Glossary (r), Bibliography (s), Scripture Index (p),
     # Topical Index (q). Indexes come last. Filenames keep their letters; only the
     # ordering and the (de-lettered) titles change.
-    # Appendix T (Edition 2, "A Thought Before It Was a Book") is lettered after S so
-    # nothing renumbers, but it sits with the content appendices, after O.
-    for letter in "bcdefghijklmnotrspq":
+    # Appendices T and U (Edition 2) are lettered after S so
+    # nothing renumbers, but they sit with the content appendices, after O.
+    for letter in "bcdefghijklmnoturspq":
         matches = sorted(glob.glob(os.path.join(book_dir, f"appendix-{letter}*.md")))
         if matches:
             result.append(os.path.basename(matches[0]))
@@ -2295,7 +2295,7 @@ def extract_chapter_starts(pdf_path):
         'e': 'App. E', 'f': 'App. F', 'g': 'App. G', 'h': 'App. H',
         'i': 'App. I', 'j': 'App. J', 'k': 'App. K', 'l': 'App. L',
         'm': 'App. M', 'n': 'App. N', 'o': 'App. O', 'p': 'App. P',
-        'q': 'App. Q', 'r': 'App. R', 's': 'App. S', 't': 'App. T',
+        'q': 'App. Q', 'r': 'App. R', 's': 'App. S', 't': 'App. T', 'u': 'App. U',
     }
     for letter, ref in app_names.items():
         search_targets[ref] = f"Appendix {letter.upper()}"
@@ -2565,7 +2565,7 @@ def build_section_ranges(pdf_path, index_start):
         targets[f'Ch. {i}'] = f'Chapter {i}:'        # colon disambiguates 1 vs 12
     for n in range(1, 13):
         targets[f'App. A{n}'] = f'Appendix A{n}:'
-    for letter in 'bcdefghijklmnopqrst':
+    for letter in 'bcdefghijklmnopqrstu':
         targets[f'App. {letter.upper()}'] = f'Appendix {letter.upper()}:'
     targets['App. P'] = 'Appendix P:'
     targets['App. Q'] = 'Appendix Q:'
@@ -2801,7 +2801,7 @@ def find_term_real_pages(search_term, _pages_data=None, _max_printed=None):
         flat.extend(pages)
     return sorted(set(flat))
 
-_REF_RE = re3.compile(r'(Ch\. \d+|App\. A\d+|App\. [B-T]|Preface|Prologue|Epilogue|Afterword|Acknowledgments|Dedication|How This Book Talks)')
+_REF_RE = re3.compile(r'(Ch\. \d+|App\. A\d+|App\. [B-U]|Preface|Prologue|Epilogue|Afterword|Acknowledgments|Dedication|How This Book Talks)')
 
 
 def resolve_topical(term, old_refs):

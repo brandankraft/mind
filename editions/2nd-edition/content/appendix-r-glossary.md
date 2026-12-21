@@ -1271,6 +1271,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Hume, David.** Scottish philosopher (1711-1776). He showed that nobody can prove from experience that the future will be like the past, because every such proof already assumes it. The framework agrees with him about the circle and answers that nature holds steady because God keeps it. Hume also argued that no testimony is enough to establish a miracle. See Presuppositionalism, Appendix H, and Appendix U. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Humiliation of Christ.** The first of Christ's two states: His self-subjection to the constraints of His own rendering -- born, hungering, weeping, dying -- without ceasing for one instant to be God. *"But made himself of no reputation, and took upon him the form of a servant"* (Philippians 2:7). The framework reads the humiliation not as a subtraction of deity but as the Author voluntarily binding Himself to the rendering constraints He authored, the divine nature sustaining the universe from inside the body that was dying. The lowness was real; the deity never dimmed. See States of Christ (humiliation and exaltation), Kenosis, Communicatio idiomatum, Rendering constraints, and Chapter 6.
 
 **Hyper-Calvinism.** A label applied by critics (notably Phil Johnson in 2005 against Pristine Grace) to theological systems that hold divine sovereignty at its sharpest: equal ultimacy, denial of the well-meant offer, denial of duty faith. The author's response when the label was pinned on him was, *"Hyper-Calvinism is the Truth!"* The framework owns the label when it names sharp sovereignty and rejects it when it is weaponized to dismiss the system without engagement. Scripture teaches what the label caricatures. See Chapter 19 and Appendix K.

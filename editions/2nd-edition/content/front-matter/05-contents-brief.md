@@ -125,6 +125,7 @@ title: Contents in Brief
 <div class="toc-entry"><a href="#appendix-n-the-platonic-floor-the-master-diagnosis-behind-every-other-critique">N. The Platonic Floor — The Master Diagnosis</a></div>
 <div class="toc-entry"><a href="#appendix-o-the-floor-under-this-book---where-doctrine-actually-sits">O. The Floor Under This Book — Where Doctrine Actually Sits</a></div>
 <div class="toc-entry"><a href="#appendix-t-a-thought-before-it-was-a-book---how-this-book-came-to-be">T. A Thought Before It Was a Book — How This Book Came to Be</a></div>
+<div class="toc-entry"><a href="#appendix-u-the-forecaster---a-conversation-with-an-atheist-friend">U. The Forecaster — A Conversation with an Atheist Friend</a></div>
 </div>
 
 <div class="toc-section toc-keep">

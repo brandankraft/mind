@@ -10,6 +10,14 @@ This appendix is not written for theologians. It is written for the person who h
 
 If you are a materialist who believes consciousness is an accident of chemistry, this appendix is not for you. You've already decided, and nothing I say will change your boot parameters. But if you are one of the growing number of people who look at the structure of reality and think "this looks designed" or "this looks like a simulation" or "information seems more fundamental than matter," then this appendix is for you, because you are closer to the truth than you think. And the truth has a name.
 
+<!-- ED2:START "Appendix U" pointer paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+If you're the convinced materialist, turn to Appendix U. It's a conversation with an atheist who loves science, and I gave him the best arguments I could.
+
+<!-- ED2:END -->
+
 ## The Question the World Is Asking
 
 In 2003, philosopher Nick Bostrom published "Are You Living in a Computer Simulation?" and proposed that at least one of three propositions must be true: civilizations go extinct before creating simulations, advanced civilizations choose not to run simulations, or we are almost certainly living in a simulation.[^g-bostrom] The argument is statistical. If simulated realities outnumber base reality, the odds that we're in the original are vanishingly small.

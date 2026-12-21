@@ -396,7 +396,7 @@ Hoeksema, Herman. "The Righteousness of God Manifested." *The Standard Bearer* 1
 
 Hoeksema, Herman. *The Triple Knowledge: An Exposition of the Heidelberg Catechism.* Serialized in *The Standard Bearer,* 1943-1956. Lord's Days 7, 12, 20, 25 and 50, on faith and assurance, the prophetic office of believers, the gifts of the early church, regeneration, and healing, are quoted in Appendix I, in the Salvation Applied and Spirit's Gifts charts. *New in the upcoming Second Edition.*
 
-Hume, David. *An Enquiry Concerning Human Understanding.* 1748. https://www.gutenberg.org/ebooks/9662. Section 10, "Of Miracles": "no testimony is sufficient to establish a miracle." Answered in Appendix H, Objections and Answers. *New in the upcoming Second Edition.*
+Hume, David. *An Enquiry Concerning Human Understanding.* 1748. https://www.gutenberg.org/ebooks/9662. Section 10, "Of Miracles": "no testimony is sufficient to establish a miracle." Answered in Appendix H, Objections and Answers. Section 4, on arguing "in a circle" from the past to the future, is quoted in Appendix U. *New in the upcoming Second Edition.*
 
 Irenaeus of Lyons. *Against Heresies.* Circa 180. Translated by Alexander Roberts and William Rambaut. https://www.newadvent.org/fathers/0103303.htm. Book III, chapter 3, where he answers the secret teaching of the heretics with the lists of bishops. Quoted in Appendix A5, On Apostolic Succession. Book I, chapter 21, and Book II, chapter 26, on salvation by knowledge and on love, are quoted in Appendix A10, On the Other Half of Gnosticism. *New in the upcoming Second Edition.*
 
@@ -789,6 +789,8 @@ Cranmer, Thomas. *The Book of Common Prayer.* London, 1549; revised 1662. Drawin
 Darby, John Nelson. *The Collected Writings of J. N. Darby.* Edited by William Kelly. 34 vols. London: G. Morrish, 1867-1900. The originator of modern dispensationalism, who spread the pretribulational rapture, engaged in Chapter 27 and Appendix A6.
 
 <!-- ED2:START -->
+
+Darwin, Charles. Letter to William Graham, July 3, 1881. Darwin Correspondence Project, letter 13230. https://www.darwinproject.ac.uk/letter/DCP-LETT-13230.xml. His "horrid doubt" about whether a mind that came from the lower animals can be trusted. Quoted in Appendix U. *New in the upcoming Second Edition.*
 
 Edwards, Morgan. *Two Academical Exercises on Subjects Bearing the Following Titles; Millennium, Last-Novelties.* Philadelphia, 1788. Text at https://pre-trib.org. A Baptist who put the rapture three and a half years before the millennium. Quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
 

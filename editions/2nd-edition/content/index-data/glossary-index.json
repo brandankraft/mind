@@ -7650,5 +7650,21 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Hume, David",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "David Hume made the argument in 1748",
+    "section": "Appendix H",
+    "edition": 2
+   },
+   {
+    "phrase": "It's Hume's problem",
+    "section": "Appendix U",
+    "edition": 2
+   }
+  ]
  }
 ]

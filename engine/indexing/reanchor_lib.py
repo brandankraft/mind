@@ -79,7 +79,7 @@ def _section_file(section):
     if m:
         pat = 'appendix-%s-' % m.group(1).lower()
         return next((f for n, f in base.items() if n.startswith(pat)), None)
-    m = re.match(r'Appendix ([B-T])$', section or '')
+    m = re.match(r'Appendix ([B-U])$', section or '')
     if m:
         pat = 'appendix-%s-' % m.group(1).lower()
         return next((f for n, f in base.items() if n.startswith(pat)), None)
