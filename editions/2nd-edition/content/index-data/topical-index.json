@@ -73073,5 +73073,66 @@
    "Modified Covenant Theology",
    "Active obedience of Christ"
   ]
+ },
+ {
+  "term": "Gnosticism",
+  "sub": "saved by what a man knows",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "They believed that a man is saved by what he knows",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Duty knowledge"
+  ]
+ },
+ {
+  "term": "Neo-Gnosticism",
+  "sub": "among sovereign grace men",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "But the door into their brotherhood is knowledge",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Duty knowledge",
+   "Gnosticism"
+  ]
+ },
+ {
+  "term": "Duty knowledge",
+  "sub": "as neo-Gnosticism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Gnostic said that knowledge redeems a man",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Neo-Gnosticism"
+  ]
+ },
+ {
+  "term": "Irenaeus",
+  "sub": "on knowledge and love",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Irenaeus wrote about them around the year 180",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gnosticism"
+  ]
  }
 ]

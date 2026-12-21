@@ -1420,6 +1420,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 7:23 - App. A8 (Ed. 2)
 - 1 Corinthians 7:32 - App. A7
 - 1 Corinthians 7:39 - App. A6, App. A7 (Ed. 2), App. A8 (Ed. 2)
+- 1 Corinthians 8:1-3 - App. A10 (Ed. 2)
 - 1 Corinthians 8:2-3 - App. N (Ed. 2)
 - 1 Corinthians 8:3 - Ch. 6 (Ed. 2)
 - 1 Corinthians 8:4 - Ch. 21 (Ed. 2)
@@ -1780,6 +1781,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 6:6-7 - App. A10 (Ed. 2)
 - 1 Timothy 6:10 - App. I
 - 1 Timothy 6:16 - App. N (Ed. 2)
+- 1 Timothy 6:20 - App. A10 (Ed. 2)
 
 **2 Timothy**
 

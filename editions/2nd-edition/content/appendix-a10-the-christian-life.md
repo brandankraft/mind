@@ -270,6 +270,28 @@ The framework's answer to heresy hunting is simple. Present the truth softly and
 
 **For further study:** Prov. 6:16-19; Prov. 10:12; Prov. 11:13; Prov. 16:28; Prov. 17:9; Prov. 18:8; Prov. 26:20-22; Matt. 7:1-5; Matt. 18:15-17; Rom. 14:4; Rom. 14:10; 1 Cor. 4:5; 1 Cor. 13:4-7; Gal. 5:15; Gal. 6:1; Eph. 4:29; Eph. 4:31-32; Phil. 4:8; Col. 3:12-13; 1 Thess. 4:11; 2 Tim. 2:23-26; Tit. 3:2; Tit. 3:9-11; James 3:14-16; James 4:11-12; 1 Pet. 4:8.
 
+<!-- ED2:START "On the Other Half of Gnosticism" section, added in the Second Edition, December 2026 -->
+
+## On the Other Half of Gnosticism
+
+*This section is new in the upcoming Second Edition.*
+
+Most people who know anything about the Gnostics know that they despised the body. I answered that in Chapter 29. But they had another error, and it's the one I've met in person. They believed that a man is saved by what he knows. Irenaeus wrote about them around the year 180, and he said that some held "that the knowledge of the unspeakable Greatness is itself perfect redemption."[^a10-irenaeus-know]
+
+In 2020 I wrote an article about the sovereign grace men who do the same thing. I called it neo-Gnosticism.[^a10-neognostic] They don't despise the body, and most of what they say about grace is true. That's what makes it so hard to see. But the door into their brotherhood is knowledge, and you have to have enough of it, said the right way. I said it was the freewiller's error over again. He makes a man's choice the condition, and they make it his understanding. I was among them for a long time before I saw it.
+
+These days I call it *duty knowledge* (Appendix N). They deny duty faith, and they're right to, because a dead man has no duty to produce what only God can give. Then they make knowing the duty. The Gnostic said that knowledge redeems a man. The duty-knowledge man says that Christ redeems him, and that he isn't a brother until he can explain how. The door is the same door.
+
+Paul told Timothy to avoid the *"oppositions of science falsely so called"* (1 Timothy 6:20), and the word there is *gnosis*, knowledge. He told the Corinthians, *"Knowledge puffeth up, but charity edifieth,"* and then he turned the whole thing around: *"if any man love God, the same is known of him"* (1 Corinthians 8:1-3). The knowing that saves is God's. *"The Lord knoweth them that are his"* (2 Timothy 2:19).
+
+Somebody will tell me that eternal life is to know God, because Jesus said so (John 17:3). He did, and what He said is to know *Him*. A child knows his father long before he can explain him.
+
+I know how this sounds coming from a man who wrote a book this long. I love knowledge, and I want you to have all of it you can hold. But nobody gets in by it. Irenaeus said that it's better to have no knowledge at all of why things were made, and to believe in God and continue in His love, than to be "puffed up through knowledge" and fall away from that love.[^a10-irenaeus-love] I'd trade this whole book for that.
+
+**For further study:** Matt. 11:25-27; Luke 10:21; John 5:39-40; John 17:3; Acts 8:9-24; 1 Cor. 8:1-3; 1 Cor. 13:1-2; Gal. 4:9; Col. 2:2-10; 1 Tim. 1:3-7; 1 Tim. 6:3-5; 1 Tim. 6:20-21; 2 Tim. 2:19; 2 Pet. 3:18; 1 John 4:7-8.
+
+<!-- ED2:END -->
+
 ## On Gatekeeping
 
 Heresy hunting is offensive. You go out looking for error to expose. Gatekeeping is defensive. You stand at the door and decide who gets in. They are different sins with the same root: the conviction that you have the authority to determine who belongs to Christ and who doesn't.
@@ -477,5 +499,11 @@ The Christian inside this framework does not have to wait for heaven to be amaze
 ## A Final Word
 
 The Christian life inside the framework is a walk under the watchful eye of a Father who authored every step. The doubts are authored, the grief, the comfort. The cautions against weaponizing theology are authored too, and they cut the closest, because they cut the writer.
+
+[^a10-irenaeus-know]: Irenaeus, *Against Heresies*, Book I, chap. 21, sect. 4, trans. Alexander Roberts and William Rambaut. *New in the upcoming Second Edition.*
+
+[^a10-neognostic]: Brandan Kraft, "The Insidious Rise of High Grace Predestinarian Neo-Gnosticism," pristinegrace.org, June 29, 2020; followed by "More Tell-Tale Signs That You're Dealing with a Neo-Gnostic," April 30, 2021. *New in the upcoming Second Edition.*
+
+[^a10-irenaeus-love]: Irenaeus, *Against Heresies*, Book II, chap. 26, sect. 1. *New in the upcoming Second Edition.*
 
 [^a10-gill-fear]: John Gill, *A Body of Practical Divinity* (1770), Book I, chap. 5, "Of the Fear of God." *New in the upcoming Second Edition.*

@@ -707,7 +707,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Duty knowledge.** The author's name for the rule that a true believer must know the gospel correctly and state it in the camp's own words before he may be called a brother. Rejected as duty faith moved from the heart to the head. Resting in Christ is the brother test. See Duty faith, Gatekeeping, Chapter 30, and Appendix N, Costume 10. *New in the upcoming Second Edition.*
+**Duty knowledge.** The author's name for the rule that a true believer must know the gospel correctly and state it in the camp's own words before he may be called a brother. Rejected as duty faith moved from the heart to the head. Resting in Christ is the brother test. See Duty faith, Neo-Gnosticism, Gatekeeping, Chapter 30, Appendix A10, and Appendix N, Costume 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1079,7 +1079,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Glorification.** The final step in the ordo salutis. The removal of the old firmware, the higher resolution body, and the full rendering upgrade. As certain as justification. See Chapter 15.
 
-**Gnosticism.** The heresy that matter is evil and salvation is escape from the body. The framework is anti-Gnostic: the body is upgraded, not discarded. See Chapters 1 and 29.
+**Gnosticism.** The heresy that matter is evil and salvation is escape from the body. The framework is anti-Gnostic: the body is upgraded, not discarded. Its other half was the belief that a man is saved by what he knows, from the Greek *gnosis*, knowledge. The framework rejects that too: *"if any man love God, the same is known of him"* (1 Corinthians 8:3). See Neo-Gnosticism, Duty knowledge, Chapters 1 and 29, and Appendix A10. *Revised in the upcoming Second Edition.*
 
 **Goel.** Hebrew for "kinsman-redeemer." The near relative who has the right and obligation to redeem his kinsman's lost inheritance, marry his widow, and avenge his blood. Boaz in the book of Ruth is the primary picture. Christ is the substance. See Chapter 9.
 
@@ -1812,6 +1812,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Necromancy.** Seeking contact with the dead, through mediums, séances or channeling. Scripture calls it an abomination (Deuteronomy 18:10-12), and Saul died in part for it (1 Chronicles 10:13-14). The framework rejects it at the root. The dead are in God's hands and not available to the living, and whatever answers a medium is not the dead. See Appendix A9, On Communication with the Dead and On the Psychic Medium. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Neo-Gnosticism.** The author's name, from a 2020 article, for the teaching among some sovereign grace men that a person must know the gospel well enough, and say it correctly enough, to be counted saved. It keeps the old Gnostics' belief that a man is saved by what he knows, and leaves behind their contempt for the body. He now calls the same thing duty knowledge. Rejected: it puts a man's understanding where the freewiller puts his choice. See Gnosticism, Duty knowledge, Carpenterism, Gatekeeping, Appendix A10, and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

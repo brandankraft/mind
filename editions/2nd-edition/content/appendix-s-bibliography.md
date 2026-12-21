@@ -398,7 +398,9 @@ Hoeksema, Herman. *The Triple Knowledge: An Exposition of the Heidelberg Catechi
 
 Hume, David. *An Enquiry Concerning Human Understanding.* 1748. https://www.gutenberg.org/ebooks/9662. Section 10, "Of Miracles": "no testimony is sufficient to establish a miracle." Answered in Appendix H, Objections and Answers. *New in the upcoming Second Edition.*
 
-Irenaeus of Lyons. *Against Heresies.* Circa 180. Translated by Alexander Roberts and William Rambaut. https://www.newadvent.org/fathers/0103303.htm. Book III, chapter 3, where he answers the secret teaching of the heretics with the lists of bishops. Quoted in Appendix A5, On Apostolic Succession. *New in the upcoming Second Edition.*
+Irenaeus of Lyons. *Against Heresies.* Circa 180. Translated by Alexander Roberts and William Rambaut. https://www.newadvent.org/fathers/0103303.htm. Book III, chapter 3, where he answers the secret teaching of the heretics with the lists of bishops. Quoted in Appendix A5, On Apostolic Succession. Book I, chapter 21, and Book II, chapter 26, on salvation by knowledge and on love, are quoted in Appendix A10, On the Other Half of Gnosticism. *New in the upcoming Second Edition.*
+
+Kraft, Brandan. "The Insidious Rise of High Grace Predestinarian Neo-Gnosticism." pristinegrace.org, June 29, 2020. https://www.pristinegrace.org/articles/20309. The article that named the teaching discussed in Appendix A10, On the Other Half of Gnosticism. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
