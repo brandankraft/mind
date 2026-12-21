@@ -1063,6 +1063,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Gill, John.** English Particular Baptist pastor and theologian (1697-1771), who served one London congregation for more than fifty years and wrote a commentary on the whole Bible, *The Cause of God and Truth*, and *A Body of Doctrinal Divinity*. He taught that justification is an immanent act of God from eternity, and he denied common grace and the well-meant offer. He also kept federal headship, a covenant of works in Eden, progressive sanctification, and the moral law as the believer's rule. The framework grew out of the first list and leaves the second behind, and it calls him the closest historical predecessor to MCT. See Immanent act, Justification from eternity, Mass of sin, Filial fear, Coryphaeus, Hyper-Calvinism, Appendix I, and Appendix T. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Glass, the.** A metaphor for the barrier between the conscious mind and unmediated reality, including God's presence. In this life, even the elect see "through a glass, darkly" (1 Corinthians 13:12). In the higher resolution rendering, the glass comes down for everyone permanently. For the elect, this is glory, they have Christ's covering and new firmware to handle the exposure. For the reprobate, this is horror, they have neither covering nor upgrade. The glass comes down and they wish it hadn't. See Chapter 28.
 
 **Glorification.** The final step in the ordo salutis. The removal of the old firmware, the higher resolution body, and the full rendering upgrade. As certain as justification. See Chapter 15.

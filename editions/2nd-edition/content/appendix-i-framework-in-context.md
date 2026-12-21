@@ -55,6 +55,16 @@ The comparison is organized by doctrine. Each row identifies a major theological
 
 [^i-gill-supra-bio]: A label Gill wore loosely -- "for my own part, I think both may be taken in." See the fuller note at the Order of decrees row of the comparison table.
 
+<!-- ED2:START second John Gill paragraph in "The Systems Compared," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Gill pastored one London congregation for more than fifty years, from 1719 until his death. He had little schooling, taught himself Hebrew, and wrote a commentary on the whole Bible. *The Cause of God and Truth* (1735-38) takes up the Arminian's texts one at a time, and it helped bring the author of this book out of freewillism. Gill called justification an immanent act of God that "entirely resides in the divine mind," and the road to this book's sentence starts there (Appendix T). He stopped short of the end of it. He held that a person has to exist before he can be made holy, so he left sanctification in time. He also kept Adam as federal head, a covenant of works in Eden, and the moral law as the believer's rule. Counted doctrine by doctrine, Don Fortner agrees with MCT more often. Gill is called its closest predecessor because it grew out of him. Near his death he wrote that he depended on "the free, sovereign, eternal, unchangeable and everlasting love of God" for "my whole salvation."[^i-gill-letter]
+
+[^i-gill-letter]: The letter is quoted more fully in Appendix A3, On Conditional Time Salvation. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 <!-- ED2:START Charles Spurgeon paragraph in "The Systems Compared," added in the Second Edition, December 2026 -->
 
 *The next paragraph is new in the upcoming Second Edition.*
