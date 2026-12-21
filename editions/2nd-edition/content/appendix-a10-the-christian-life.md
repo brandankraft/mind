@@ -426,6 +426,12 @@ A case can be made that the church carried this over from the old covenant. The 
 
 When Jesus was asked about fasting, the next thing He talked about was new wine: *"Neither do men put new wine into old bottles"* (Matthew 9:17). And no letter to the churches ever commands a fast. So if you never fast, you haven't failed at anything.
 
+Somebody will point out that the Holy Ghost spoke to the church at Antioch while they were fasting (Acts 13:2). He did. He also came down at Pentecost while they were keeping one of the feasts of Moses (Acts 2:1-4), and nobody tells me that I have to keep it. Luke says what they were doing when He spoke. He doesn't say that He spoke because of it. The Spirit has never waited for His people to get everything sorted out before He talks to them, and I'm glad, because I'd still be waiting.
+
+And Paul tells a husband and wife that they may be apart for a while, *"that ye may give yourselves to fasting and prayer"* (1 Corinthians 7:5). Read the next verse: *"But I speak this by permission, and not of commandment"* (7:6). The word *fasting* isn't in the oldest manuscripts there, but I don't need to lean on that. He's letting two people do something for a little while, if they both agree to it. That's liberty, and I've got nothing against it.
+
+The verse people quote the most is *"this kind goeth not out but by prayer and fasting"* (Matthew 17:21). The oldest manuscripts of Matthew don't have that verse, and in Mark the old copies disagree about whether Jesus mentioned fasting at all (Mark 9:29). But take it the way the King James has it. Jesus said it to men who had tried to do the work without asking God, and He'd just told them why it failed: *"Because of your unbelief"* (Matthew 17:20). Going without food doesn't add any strength to a man's prayer. If he fasts, it's because he knows that he hasn't got any.
+
 God also told Israel what kind of fast He wants most. *"Is not this the fast that I have chosen? to loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke? Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house?"* (Isaiah 58:6-7). A man who skips a meal and still won't feed his neighbor has missed the point of the meal he skipped.
 
 **For further study:** Lev. 16:29-31; 2 Sam. 12:16-23; Ezra 8:21-23; Neh. 1:4; Esther 4:16; Ps. 35:13; Isa. 58:1-12; Joel 2:12-13; Jonah 3:5-10; Matt. 4:1-2; Matt. 6:16-18; Matt. 9:14-15; Luke 2:37; Luke 18:12; Acts 13:2-3; Acts 14:23; Col. 2:20-23.

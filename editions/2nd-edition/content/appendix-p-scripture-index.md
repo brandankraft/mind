@@ -770,6 +770,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 17:5 - Ch. 29 (Ed. 2)
 - Matthew 17:8 - Ch. 29 (Ed. 2)
 - Matthew 17:9 - Ch. 29 (Ed. 2)
+- Matthew 17:20 - App. A10 (Ed. 2)
+- Matthew 17:21 - App. A10 (Ed. 2)
 - Matthew 18:10 - App. A12
 - Matthew 18:15 - App. A10, App. A10 (Ed. 2), App. A5
 - Matthew 18:17 - App. A5
@@ -858,6 +860,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Mark 9:2 - Ch. 29 (Ed. 2)
 - Mark 9:3 - Ch. 29 (Ed. 2)
 - Mark 9:24 - App. A10, App. A11
+- Mark 9:29 - App. A10 (Ed. 2)
 - Mark 9:38-39 - App. N (Ed. 2)
 - Mark 9:44 - App. A6
 - Mark 10:11 - App. A7 (Ed. 2)
@@ -1125,6 +1128,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 1:21 - App. A5 (Ed. 2)
 - Acts 1:24-26 - App. A5 (Ed. 2)
 - Acts 1:26 - Ch. 23 (Ed. 2)
+- Acts 2:1-4 - App. A10 (Ed. 2)
 - Acts 2:5-11 - App. A8 (Ed. 2)
 - Acts 2:6-11 - App. I (Ed. 2)
 - Acts 2:6-8 - App. A4
@@ -1177,6 +1181,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 10:41 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
 - Acts 11:14 - App. A9 (Ed. 2)
 - Acts 11:18 - Ch. 19 (Ed. 2)
+- Acts 13:2 - App. A10 (Ed. 2)
 - Acts 13:2-3 - App. A10 (Ed. 2)
 - Acts 13:33 - App. A1, App. N
 - Acts 13:48 - Ch. 25
@@ -1429,7 +1434,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 6:19-20 - App. A7
 - 1 Corinthians 7:3-5 - App. A7
 - 1 Corinthians 7:4 - App. A7 (Ed. 2)
-- 1 Corinthians 7:5 - App. A7
+- 1 Corinthians 7:5 - App. A10 (Ed. 2), App. A7
+- 1 Corinthians 7:6 - App. A10 (Ed. 2)
 - 1 Corinthians 7:7 - App. A7
 - 1 Corinthians 7:8 - App. A7
 - 1 Corinthians 7:9 - App. A7
