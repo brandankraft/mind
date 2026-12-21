@@ -1028,8 +1028,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 6:39-40 - Ch. 25
 - John 6:44 - Ch. 19 (Ed. 2), Ch. 25
 - John 6:44-45 - Ch. 25
+- John 6:60 - Ch. 25 (Ed. 2)
 - John 6:63 - App. A9
 - John 6:65 - Ch. 25
+- John 6:65-66 - Ch. 25 (Ed. 2)
 - John 6:70 - App. A5 (Ed. 2), App. A9
 - John 7:3 - App. A3
 - John 7:24 - App. N (Ed. 2)

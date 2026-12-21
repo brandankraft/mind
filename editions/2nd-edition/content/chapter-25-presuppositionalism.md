@@ -196,7 +196,7 @@ If all reasoning is circular, then the honest person admits it. He doesn't prete
 
 If only the Spirit can change boot parameters, then humility is the only posture for the apologist. You are not the hero of the conversation. You are not going to save anyone with your clever arguments. You present truth. You expose false assumptions. You clear the ground. And you wait on the Lord, because the Lord is the only one with root access, and root access is what this problem requires.
 
-If the system predicts its own rejection, then the Christian is not surprised or threatened when people call the gospel foolishness. Paul told you they would. The rejection is not evidence against the system. The rejection is *predicted by* the system. And a system that accurately predicts the behavior of those who reject it is a system that accounts for reality better than the alternative.
+If the system predicts its own rejection, then the Christian is not surprised or threatened when people call the gospel foolishness. Paul told you they would. Jesus watched it happen. He told the crowd that *"no man can come unto me, except it were given unto him of my Father,"* and *"From that time many of his disciples went back, and walked with him no more"* (John 6:65-66). They had called it *"an hard saying"* (John 6:60), and He let them go. The rejection is not evidence against the system. The rejection is *predicted by* the system. And a system that accurately predicts the behavior of those who reject it is a system that accounts for reality better than the alternative.
 
 And if the Christian presupposition accounts for consciousness, reason, morality, order, information, beauty, and the intelligibility of the universe, while the materialist presupposition cannot account for any of them without borrowing from the Christian framework, then the honest mind knows which boot parameters produce a coherent rendering of the world.
 
@@ -302,7 +302,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **Only the Spirit changes presuppositions -- root access:** John 3:3-8; John 6:44; John 6:63; John 6:65; Phil. 2:13; 1 Cor. 12:3; 2 Cor. 3:5; Eph. 2:1-5; Col. 2:13; Ezek. 37:1-14; Deut. 29:4; Matt. 16:17.
 
-**The system predicting its own rejection:** Matt. 11:25-27; Matt. 13:10-17; John 10:26; John 12:37-40; Acts 28:25-27; 2 Cor. 2:15-16; 2 Tim. 4:3-4; 2 Pet. 3:3-5.
+**The system predicting its own rejection:** Matt. 11:25-27; Matt. 13:10-17; John 6:60-66; John 10:26; John 12:37-40; Acts 28:25-27; 2 Cor. 2:15-16; 2 Tim. 4:3-4; 2 Pet. 3:3-5.
 
 **Faith coming by hearing, through means ordained by God:** Rom. 10:14-17; 1 Cor. 1:21; 1 Cor. 3:5-7; 2 Tim. 3:15; 1 Pet. 1:23-25; Isa. 55:10-11; James 1:18; John 17:20.
 
