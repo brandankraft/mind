@@ -91,6 +91,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Amyraut, Moïse.** See *Amyraldianism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Anabaptists.** From the Greek for "rebaptizers," a name their enemies gave to the sixteenth-century believers who baptized adults on their profession of faith and refused infant baptism. They called themselves brethren. Both Rome and the Protestant reformers persecuted them; Zurich drowned Felix Manz in 1527. See Infant baptism, Paedobaptism, Pacifism, and Appendix A8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -189,6 +195,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Apollinarianism.** The fourth-century heresy that in Christ the divine Logos replaced the human mind or soul, leaving Him less than fully human. Rejected, with Chalcedon honored: the humanity Christ took on remains real humanity. He hungered, He thirsted, He died; the rendering constraints applied to the human nature, which was neither absorbed into the divine nor left incomplete. A truncated humanity could not bear what was imputed to it. See Hypostatic union, Chalcedonian Definition, Diophysite Christology, Docetism, and Appendix A1.
 
+<!-- ED2:START -->
+
+**Apollinaris.** Fourth-century bishop of Laodicea and a friend of Athanasius. He fought for the deity of Christ as hard as anybody alive, and then he left the human mind out of Him. Gregory of Nazianzus gave the answer: *"For that which He has not assumed He has not healed."* The framework says that Christ took a whole human nature, mind included. See Apollinarianism, Hypostatic union, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Apologetics.** The defense of the faith. The framework is presuppositional, not classical or evidentialist: there is no neutral ground, and the apologist's only two jobs are to expose the other's presuppositions and to present the truth. Apologetics clears the ground but cannot plant the seed; only the Spirit has root access. The old anti-atheist arsenal is largely spent, and the live work is now answering the mystic. See Presuppositionalism, Classical apologetics, Total inability, Boot parameters, and Chapter 25.
 
 **Apostasy.** The visible departure from Christian profession. In the framework, those who truly fall away were never of the elect (1 John 2:19). The elect persevere because the Author does not abandon the thoughts He has begun to think (Phil 1:6). What looks like apostasy in the professing church is the separation of the seed of the woman from the seed of the serpent under the pressure of truth. See Chapters 12 and 30, and Appendix A3.
@@ -213,6 +225,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Arminius, Jacobus.** Dutch theologian (1560-1609) whose followers, the Remonstrants, were answered at the Synod of Dort after he died. Chapter 11 says that he only had to take the free will the Reformed gave to Adam and hand it back to Adam's children. The framework traces the free-will gospel back long before him, to Plato, and it believes that plenty of people who hold it are resting in Christ. See Arminianism, Dort, Synod of, Law of Plato, Chapter 11, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Artificial insemination.** Medical help for a couple who cannot conceive. The framework sees nothing wrong with it between husband and wife, counsels against a donor, and holds that an embryo made by in vitro fertilization is a person who should not be thrown away. It commends adoption, the adoption of embryos included, because adoption takes in a child God has already made. A child who came by any of these ways was authored by God. See Adoption and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -232,6 +250,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Athanasius.** Fourth-century champion of the Son's full deity against Arius. The framework's posture toward his era is consistent: it upholds the defense of the Son's deity without reservation while declining the eternal-generation language the Nicene settlement used to mount it, treating that structure as a Plotinian template rather than a Scriptural necessity. Honored for the fight; released from the borrowed scaffolding. See Arius / Arianism, Nicaea, Council of / Nicene Creed, Eternal generation, Cappadocian fathers, and Appendix A1.
 
 **Atheism.** The worldview that there is no Author at all. The framework holds it structurally self-refuting -- materialism saws off the branch it sits on, unable to ground consciousness, information, or truth -- and strategically spent. For three hundred years the church built its whole defense around the atheist, and that war is nearly over. He is losing, and not to us. He is losing to the mystic. The atheist was a stranger at the door; the mystic is a forgery of the family portrait. See Materialism, Pantheism, Conscious Realism, and the Afterword.
+
+<!-- ED2:START -->
+
+**Athenagoras.** Second-century Christian apologist from Athens, and a fair candidate for the first man to join the Greek immortal soul to the Christian resurrection. The framework rejects that floor. It keeps the everlasting shame of the reprobate on other ground, because the Author goes on thinking them. See Immortality of the soul, Eternal conscious torment (ECT), Annihilationism, and Chapter 28. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -279,7 +303,31 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Barclay, Robert.** See *Inner light*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Barth, Karl.** Twentieth-century Swiss theologian who put Jesus Christ at the center of election and wrote that the only truly rejected man is God's own Son. He stopped short of teaching that everyone is saved. The framework agrees that grace has no conditions and parts with him where he takes election off of individual people. See Universalism, Election, Two seeds, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Basil of Caesarea.** See *Cappadocian fathers*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Baur, Ferdinand Christian.** German theologian (1792-1860) and head of the Tübingen school, which read the New Testament through Hegel's philosophy. See Hegel, G. W. F., and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Bavinck, Herman.** Dutch Reformed theologian (1854-1921). He held that the proofs for God are testimonies and not arguments, and this book uses them the same way. See Classical apologetics and Appendix I. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -307,13 +355,31 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Berkhof, Hendrikus.** Dutch theologian (1914-1995) who wrote that a world ruled by the same laws everywhere has no room for heaven or hell. He is not Louis Berkhof. The framework answers that the laws are the Author's constraints, and He lifts them whenever He wills. See Rendering constraints and Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Berkhof, Louis.** Dutch-American Reformed theologian (1873-1957), who taught at Calvin Theological Seminary for almost forty years and wrote *Systematic Theology*, the standard Reformed textbook for most of the twentieth century. He was an infralapsarian who affirmed common grace, the well-meant offer, a covenant of works, infant baptism and progressive sanctification, and he said that God permits evil. The framework rejects each of those. It agrees with him that the new birth is God's immediate act, because the Word as an instrument "has no effect on the dead," and it shares his amillennialism. In the charts of Appendix I he speaks for the Reformed mainstream. See Common grace, Covenant of works, Immediate regeneration, Infralapsarianism, Well-meant offer, Hoeksema, Herman, and Appendix I. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 <!-- ED2:START -->
 
+**Berkouwer, G. C.** Dutch Reformed theologian (1903-1996) in Amsterdam, under whom R. C. Sproul studied. See Sproul, R. C., and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Best of all possible worlds.** Gottfried Leibniz's claim, in his *Theodicy* of 1710, that a perfectly wise and good God must have chosen the best world He could have made, so the evil in this one belongs to the best. Voltaire mocked it in *Candide*. The framework answers that there are no other worlds to hold this one up against. There are no "what ifs" with God, and this is the world He wanted. See Appendix A1.
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Beza, Theodore.** French Reformer (1519-1605) who followed Calvin at Geneva. He put the decree to save before the decree of the fall, and he still taught that Adam was made righteous and that Satan was a fallen angel. The framework keeps his order and rejects the other two. See Supralapsarianism, Adam created sinful (not righteous), and Appendix D. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -339,6 +405,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Bradford, John.** English Reformer (1510-1555), burned at the stake under Queen Mary. "There but for the grace of God go I" is credited to him. See Chapter 12. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Brine, John.** English Particular Baptist minister (1703-1765) in London and a close friend of John Gill. He wrote a defense of justification from eternity. Men who call that doctrine heresy today still honor Gill, who held it too. See Justification from eternity, Gill, John, and Chapter 15. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -352,6 +424,18 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Brute fact.** A thing that exists with no reason at all. It simply is, and no further question can be asked of it. Materialism ends its chain of explanation at a brute fact, whether matter, energy, or physical law, and Plato's Forms are a brute fact in a philosopher's robe. God is not a brute fact. He is His own reason, known to Himself and named by Himself: *"I AM THAT I AM"* (Exodus 3:14). See Aseity, Self-known, Regress, and Chapter 6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Bucer, Martin.** Reformer of Strasbourg (1491-1551) who negotiated with Rome at Regensburg in 1541. See Canon and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Buddha, the.** Siddhartha Gautama, a teacher in ancient India. He taught that there is no lasting self, and he set aside the question of a Creator. The framework answers that suffering has an Author and a purpose. See Anatta, Nirvana, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -465,6 +549,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Chrysostom, John.** Preacher and archbishop of Constantinople (c. 347-407). He told husbands to love their wives even if it meant being "cut into pieces ten thousand times," and he told them that no offense could ever make it right to strike a wife. He also read 1 Timothy 3:11 as speaking of deaconesses. See Complementarianism, Deacon, Divine Liturgy, and Appendices A5 and A7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Church.** See *Ekklesia*, *Kuriakon*, and Ecclesiology. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -478,6 +568,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Clark, Gordon.** Twentieth-century Presbyterian presuppositionalist and supralapsarian logician, the framework's most-honored modern influence. Clark's axiom is epistemological -- the Bible is the Word of God -- where the framework's is ontological: all reality is a thought. Clark located the thought in logic; the framework locates it in a Person. Clark built a fortress; the framework builds a bridge. The author calls himself a Clarkian who went further down the same tracks, departing on the image of God (elect only), the third use of the law (rejected), and pre-propositional information. See Presuppositionalism, Rationalism, Pre-propositional information, Idealism, and Chapter 25 and Appendix I.
 
 **Classical apologetics.** The apologetic method that claims to follow evidence from neutral ground to God. The framework rejects neutral ground and holds that classical apologetics is dishonest about its own presuppositions. See Chapter 25.
+
+<!-- ED2:START -->
+
+**Climacus, John.** Monk of Sinai (seventh century) who wrote *The Ladder of Divine Ascent* in thirty steps. The framework says that the Reformers threw out the ladder and kept the climb. See Ladder, the, Progressive sanctification, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -545,6 +641,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Constantine.** Roman emperor (c. 272-337) under whom the church and the state began to join hands. He wasn't baptized until he lay dying. See Infant baptism, Eusebius, and Chapter 22. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Consubstantial / consubstantiality.** From the Latin, "of one substance," the Latin church's word for the Greek *homoousios*. The Son is consubstantial with the Father: the same God, of the same being. The word has nothing to do with *consubstantiation*, the Lutheran teaching about the Supper. See Homoousios / Homoiousios and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -595,6 +697,18 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Craig, William Lane.** American philosopher (born 1949) and the best-known defender of middle knowledge today. The framework answers that God never picked from a list of worlds with the creatures' choices already on it. If there were such a list, somebody besides God would have written it. See Middle knowledge, Molinism, Classical apologetics, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Cranmer, Thomas.** See *Sarum Use* and *Till death do us part*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Creation out of nothing.** See *Ex nihilo*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -606,6 +720,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Critical text.** The reconstructed Greek New Testament based on older manuscripts discovered since the nineteenth century (represented by the Nestle-Aland and United Bible Societies editions). The framework holds that the Author preserved His Word across both the critical-text manuscript family and the Textus Receptus family, and that elevating either tradition to the status of THE Text runs the Platonic one-Form move diagnosed in Appendix N Costume 23. See Appendix A1 and Appendix N Costume 23.
+
+<!-- ED2:START -->
+
+**Cunningham, William.** Scottish theologian (1805-1861) and a founder of the Free Church of Scotland. He defended trust in Christ as part of saving faith, and he wouldn't lean on the Reformers to do it: "There is, indeed, no authority in religion but that of God." See Faith; Notitia, assensus, fiducia; Sandemanianism; and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Curator.** The part of the application layer that manages what is revealed and what is hidden. Every person curates, selecting what to show the world and what to suppress. The curator produces the managed version of the self that others see. It was born in Genesis 3:7 when Adam and Eve covered themselves and hid from God. The glass is the curator's wall. In the higher resolution rendering, the curator is dismissed and the glass comes down permanently for everyone. See Chapter 28.
 
@@ -745,6 +865,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Dualism.** The philosophical position that two independent forces (good and evil) exist in eternal conflict. Rejected. There is one Author who creates both. See Chapters 1 and 12.
 
+<!-- ED2:START -->
+
+**Dunn, James.** See *New Perspective on Paul*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Duty faith.** The doctrine (rejected in this book, a denial that sets MCT against most of the Reformed tradition) that all men have a duty to savingly believe the gospel. The framework holds that faith is a gift of the Spirit, not a duty imposed on the unregenerate. See Chapter 19.
 
 <!-- ED2:START -->
@@ -773,6 +899,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Eck, Johann.** German Catholic theologian (1486-1543), Luther's opponent and Rome's negotiator at Regensburg in 1541. See Canon, Trent, Council of, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Ecumenism.** The attempt to build a visible unity among churches by agreeing to stop saying the things that divide them. Rejected, because the unity of the church is already made by the Spirit and the saints are told to keep it (Ephesians 4:3). Owning a man as a brother because he rests in Christ alone is a different thing, and it gives up no doctrine. See Gatekeeping and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -780,6 +912,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Edwards, Jonathan.** New England pastor and theologian (1703-1758), the one figure in Reformed history who came close to operational idealism. In his private notebooks he wrote that physical things are essentially ideas in God's mind and that God creates the world anew every moment. He never built a system on it, and his heirs left it in the drawer. The author read those writings only after the framework was built. The framework also honors his *Religious Affections* (1746), and it rejects the line he drew in *Freedom of the Will* (1754) between natural and moral ability. See Operational idealism, Natural and moral ability, Chapter 19, and Appendices E and J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Edwards, Morgan.** Baptist pastor in America (1722-1792) who published a rapture before the millennium in 1788, twelve years before Darby was born. He is not Jonathan Edwards. See Pretribulation rapture, Darby, John Nelson, and Appendix A6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -905,6 +1043,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Eusebius.** Bishop of Caesarea (c. 260-339) and the first great historian of the church. He sorted the books of the New Testament into the acknowledged and the disputed. He also wrote that Christ gave His church "two ways of life," one for the holy few and a lower one for people with families and trades. The framework uses his list and rejects his ladder. See Antilegomena, Homologoumena, Higher calling, Two-class Christianity, Chapters 22 and 26, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Eutyches.** Fifth-century Constantinopolitan archimandrite whose teaching that Christ's human nature was swallowed up and absorbed into the divine was condemned at Chalcedon as monophysite heresy. The framework distinguishes Eutyches' strict monophysitism from Cyril of Alexandria's miaphysite formulation, which the Oriental Orthodox have always held and which does not absorb the humanity into the divinity. The conflation of the two positions in older polemics has caused fifteen hundred years of avoidable rupture. See Monophysitism, Miaphysite Christology, and Appendix A1.
 
 **Eutychianism.** See *Eutyches*. The heresy that Christ's human nature was absorbed into the divine, leaving one mixed nature. Rejected: the rendering constraints fell on a real humanity that was neither swallowed nor blended. See Eutyches, Monophysitism, Chalcedonian Definition, and Appendix A1.
@@ -973,6 +1117,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Farel, William.** French Reformer (1489-1565) who begged Calvin to stay in Geneva in 1536. See Calvin, John, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Fasting.** Abstaining from food for a season for the sake of prayer and devotion. The framework treats it where it treats every such practice: as a matter of Christian liberty and conscience, never a meritorious work that moves God or earns standing. *"Let every man be fully persuaded in his own mind"* (Romans 14:5). The substance is the heart turned toward Christ; the empty stomach is only the ceremony, and the ceremony saves no one and impresses no one in heaven. See Liberty (Christian), Conscience, Ceremony, and Chapters 20 and 21.
 
 <!-- ED2:START -->
@@ -994,6 +1144,18 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Fellowship.** See *Koinonia*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Fénelon, François.** See *Quietism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Feuerbach, Ludwig.** German philosopher (1804-1872) who said that God is only man's picture of himself. The framework says it the other way around. Man is the thought, and God is the Thinker. See Hegel, G. W. F., Atheism, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1021,6 +1183,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Finney, Charles.** American revivalist (1792-1875) who made the altar call popular and taught entire sanctification at Oberlin. The framework rejects both. Walking to the front of a room never saved anybody, and no believer reaches perfection in this life. See Altar call, Perfectionism, Chapter 18, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Firmware.** The second layer of the human mind in the four-layer model. The boot-parameter layer -- the presuppositions installed beneath awareness -- that sits between the hardware (brain) and the operating system (the subconscious mind). In the framework, regeneration is a "firmware flash," the Spirit overwriting the corrupt boot parameters. See Chapter 16.
 
 **Firmware flash.** The framework's term for regeneration. The Holy Spirit overwrites the boot parameters of the subconscious, changing the person's deepest presuppositions beneath conscious awareness. Faith follows as the application layer becomes aware of the change. See Chapters 15 and 16.
@@ -1044,6 +1212,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Flat earth.** The belief that the earth is a flat plane, defended by some Christians as the teaching of the Bible. Rejected. The earth is round, and the verses about its corners, pillars and foundations are ordinary figures of speech. Making it a requirement for fellowship adds something to Christ. See Gatekeeping, Chapters 4 and 30, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Flavel, John.** English Puritan preacher (c. 1627-1691) at Dartmouth. The Act of Uniformity put him out of his pulpit in 1662, and he went on preaching in private. Arthur Pink read him, and Pink's personal set of Flavel's writings now belongs to the author. See Pink, Arthur W., and Providence. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1077,6 +1251,18 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Fox, George.** See *Inner light*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Frame, John.** American Reformed theologian (born 1939) and a student of Van Til. He inherited Van Til's middle path between realism and idealism, and the framework says that the path never names its own floor. See Van Til, Cornelius, Presuppositionalism, Realism (philosophical), and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Frame (of the filmstrip).** The framework's term for a single moment of temporal experience. The filmstrip is composed of frames. God sees every frame simultaneously from eternity. Characters experience them sequentially from within the rendering. See Filmstrip and Chapter 2.
 
 **Framework.** The complete theological system derived from the sentence. The sentence is the seed; the framework is the tree. See Chapter 1.
@@ -1091,6 +1277,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Fudge, Edward.** American theologian and lawyer (1944-2017) whose *The Fire That Consumes* built the modern case that the wicked are finally destroyed. The framework says that his destruction texts carry more weight than the immortal soul ever did, and that they land on the curse and on death. They never reach the thought that God goes on thinking. See Annihilationism, Second death, Two-consequences position, and Chapter 28. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Full preterism.** The position (rejected) that all prophecy was fulfilled by AD 70, including the resurrection. Paul called it cancer (2 Timothy 2:17-18). See Appendix A6.
 
 <!-- ED2:START -->
@@ -1099,7 +1291,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Gadsby, William.** English Strict Baptist preacher and hymn writer (1773-1844), a poor ribbon weaver who pastored in Manchester for almost forty years and started *The Gospel Standard* in 1835. The author found his way into the doctrines of grace through the writings of Gadsby, Gill, and Toplady. The Baptists who gathered around Gadsby refused duty faith and offers of grace, and they held that the gospel is the believer's rule and not the law. The framework stands with them on all of it. See Gospel Standard Baptists, Duty faith, Free offer, the Preface, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Gatekeeping.** The practice of standing at the door of fellowship and deciding who belongs to Christ based on doctrinal vocabulary rather than fruit. Distinguished from heresy hunting (which is offensive -- going out to find error) in that gatekeeping is defensive -- controlling who gets in. The framework rejects both. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. The Spirit has root access. The gatekeeper does not. See Chapter 30 and Appendix A10.
+
+<!-- ED2:START -->
+
+**Gaunilo.** Eleventh-century monk who answered Anselm *On Behalf of the Fool*. He said that picturing a perfect island doesn't put it in the sea. See Anselm, Ontological argument, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1116,6 +1320,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **General revelation.** What God discloses of Himself through creation, so that the reprobate are *"without excuse"* (Romans 1:20). The framework affirms the revelation and denies the neutrality usually attached to it. There is no neutral ground and no autonomous reason that reads nature to an honest verdict; the natural man suppresses the truth in unrighteousness. The evidence is the same evidence, the world the same world -- the difference is in the firmware, not the data. Knowledge starts ontologically, not epistemologically. See Special revelation, Presuppositionalism, Classical apologetics, Boot parameters, and Chapter 25 and Appendix I.
+
+<!-- ED2:START -->
+
+**Gerstner, John.** American Presbyterian theologian (1914-1996) and R. C. Sproul's teacher. They wrote *Classical Apologetics* together with Arthur Lindsley. See Sproul, R. C., Classical apologetics, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1136,6 +1346,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Gnosticism.** The heresy that matter is evil and salvation is escape from the body. The framework is anti-Gnostic: the body is upgraded, not discarded. Its other half was the belief that a man is saved by what he knows, from the Greek *gnosis*, knowledge. The framework rejects that too: *"if any man love God, the same is known of him"* (1 Corinthians 8:3). See Neo-Gnosticism, Duty knowledge, Chapters 1 and 29, and Appendix A10. *Revised in the upcoming Second Edition.*
 
 **Goel.** Hebrew for "kinsman-redeemer." The near relative who has the right and obligation to redeem his kinsman's lost inheritance, marry his widow, and avenge his blood. Boaz in the book of Ruth is the primary picture. Christ is the substance. See Chapter 9.
+
+<!-- ED2:START -->
+
+**Goff, Philip.** See *Panpsychism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1183,7 +1399,31 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Gregory of Nazianzus.** See *Cappadocian fathers* and *Apollinaris*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Gregory of Nyssa.** See *Cappadocian fathers*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Gregory the Great.** Bishop of Rome from 590 to 604. He fixed the nine choirs of angels in the Latin West and put Lucifer at the top of them before his fall. The framework finds no such fall in Scripture. See Lucifer myth, Angelology, Pseudo-Dionysius, and Chapter 13. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Grudem, Wayne.** American evangelical theologian (b. 1948), general editor of the *ESV Study Bible* and author of *Systematic Theology* (1994), the most widely used systematic theology in contemporary evangelicalism. It was the first theology book the author of this one ever read, and it helped bring him out of dispensationalism and Arminianism. Grudem affirms common grace, the well-meant offer and progressive sanctification, and he holds that every gift of the Spirit continues except the office of apostle. He also holds that the Son submits to the Father from all eternity, and the framework rejects that, because there is no hierarchy within the Godhead. He says that the Son is equal to the Father in being and differs only in role. The framework agrees with him that the law of Moses ended as a whole, that baptism is for believers, and that women may serve as deacons where deacons don't govern. See Cessationism, Common grace, Complementarianism, Deacon, Subordinationism, Appendix A1, Appendix A5, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Guyon, Madame.** See *Quietism*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1223,6 +1463,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Hatch, Edwin.** English scholar (1835-1889) who traced the form of the sermon to the Greek schools of rhetoric. See Sermon and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Head covering.** See *Katakalupto* and *Peribolaion*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1240,6 +1486,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Hell.** See *Gehenna*, *Hades*, *Sheol*, *Tartarus*, and Eternal conscious torment (ECT). *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Hendriksen, William.** Dutch-born New Testament scholar (1900-1982) who taught at Calvin Theological Seminary. His *More Than Conquerors* (1939) reads Revelation as seven sections that run side by side. The framework agrees with him about the millennium. It keeps the historicist reading, in which the book is a story going somewhere. See Progressive parallelism, Historicism, Amillennialism, and Appendix I. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1369,6 +1621,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Humiliation of Christ.** The first of Christ's two states: His self-subjection to the constraints of His own rendering -- born, hungering, weeping, dying -- without ceasing for one instant to be God. *"But made himself of no reputation, and took upon him the form of a servant"* (Philippians 2:7). The framework reads the humiliation not as a subtraction of deity but as the Author voluntarily binding Himself to the rendering constraints He authored, the divine nature sustaining the universe from inside the body that was dying. The lowness was real; the deity never dimmed. See States of Christ (humiliation and exaltation), Kenosis, Communicatio idiomatum, Rendering constraints, and Chapter 6.
 
+<!-- ED2:START -->
+
+**Huss, John.** Bohemian Reformer (c. 1369-1415), burned at the stake a century before Luther. He is one of those who saw antichrist in the papacy. See Historicism, Antichrist, and Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Hyper-Calvinism.** A label applied by critics (notably Phil Johnson in 2005 against Pristine Grace) to theological systems that hold divine sovereignty at its sharpest: equal ultimacy, denial of the well-meant offer, denial of duty faith. The author's response when the label was pinned on him was, *"Hyper-Calvinism is the Truth!"* The framework owns the label when it names sharp sovereignty and rejects it when it is weaponized to dismiss the system without engagement. Scripture teaches what the label caricatures. See Chapter 19 and Appendix K.
 
 **Hypostasis.** Greek word in Hebrews 11:1, meaning "standing under," a foundation. Faith IS the hypostasis. Faith is not a step toward assurance; faith is the assurance itself. See Chapter 21.
@@ -1388,6 +1646,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Idealism.** The philosophical position that mind precedes matter. The invisible is more real than the visible. In the framework, this is not abstract philosophy but "operational idealism," the operating system for daily life. See Chapter 1.
+
+<!-- ED2:START -->
+
+**Ignatius.** Bishop of Antioch and martyr, early in the second century. Jerome claimed him for the perpetual virginity of Mary. See Jerome, Perpetual virginity of Mary, and the Foreword. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Image of God.** In the framework, this belongs to the elect only, not to all humanity universally. The image of God is the authored spiritual reality that makes the elect actual reflections of the Author -- a matter of authorship, not architecture; the reprobate possess the same four-layer machine without bearing the image. The reprobate bear the image of the serpent. See Chapter 12.
 
@@ -1511,6 +1775,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Irenaeus.** Second-century bishop of Lyons who wrote *Against Heresies* to answer the Gnostics. The framework stands with him when he says that it is better to know nothing of why things were made, and to believe God and continue in His love, than to be puffed up with knowledge. It doesn't follow him when he answers heretics with a list of bishops. See Gnosticism, Neo-Gnosticism, Regula fidei, Apostolic succession, and Appendices A5 and A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Irving, Edward.** Scottish preacher (1792-1834) who taught that Christ took our fallen human nature and, by the Spirit, never sinned in it. Rejected. God authors each person's nature directly, and He authored a holy one for His Son in the womb of Mary (Luke 1:35). *"The likeness of sinful flesh"* (Romans 8:3) means that the flesh was real and that the sin was not His. See Impeccability, Virgin birth, Chapter 11, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1524,6 +1794,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **It is finished.** See *Tetelestai*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Jansen, Cornelius.** See *Jansenism*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1543,11 +1819,23 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Jerome.** Priest and scholar (c. 345-420) who translated the Bible into Latin. He claimed that second-century fathers had taught the perpetual virginity of Mary, and Bob Higby answers in the Foreword that no manuscript shows it. See Perpetual virginity of Mary, Protoevangelium of James, and the Foreword. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Jesus Prayer.** The Orthodox prayer *"Lord Jesus Christ, Son of God, have mercy on me, a sinner,"* repeated many times, often in time with the breath. Its words come from the publican's cry, *"God be merciful to me a sinner"* (Luke 18:13), and from blind Bartimaeus (Mark 10:47). The framework has no quarrel with the words, which any believer may pray. It rejects the method, which turns them into a technique for reaching an experience of God. See Hesychasm, Essence and energies, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 **Johnson, Phil.** Executive director of Grace to You who in 2005 publicly listed pristinegrace.org as "hyper-Calvinism of the most virulent kind," said it was doing more to degrade the doctrines of grace than nearly any other site, and called the author "naturally drawn to radical ideas" -- all without ever contacting him. The author, then in his late twenties with no seminary or backing, answered point by point in a piece titled "Hyper-Calvinism is the Truth!" Johnson never responded, and the framework reads that silence as vindication. The author still holds every doctrine Johnson attacked, and has added more since. See Hyper-Calvinism, Common grace, MacArthur, John, and the Prologue and Appendix K.
+
+<!-- ED2:START -->
+
+**Josephus.** Jewish historian (c. 37-100) who went over to Rome during the Jewish War and wrote its history. He recorded the siege of Jerusalem in AD 70. He also recorded that the Essenes believed God's determination governs everything, while the Pharisees left some room for free will and the Sadducees left it all. See Great tribulation, Partial preterism, Dead Sea Scrolls, and Appendices A6 and F. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1601,6 +1889,18 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Kelly, William.** Irish-born writer of the Plymouth Brethren (1821-1906) who edited Darby's works. He denied that Darby got the rapture from Edward Irving's church. See Darby, John Nelson, Irving, Edward, and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Kendall, R. T.** American preacher (born 1935) who pastored Westminster Chapel in London for twenty-five years. He has an Oxford doctorate, and his advice to young men was to skip seminary and know the Bible. See Clarity of Scripture and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Kenosis.** From Philippians 2:7. Christ did not empty Himself of divine attributes but submitted to rendering constraints. The emptying was of reputation and privilege, not of nature. See Chapter 6.
 
 <!-- ED2:START -->
@@ -1620,6 +1920,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Kingdom of God / Kingdom of heaven.** God's present, spiritual reign from the right hand of the Father, not a future earthly regime. The framework is amillennial: the thousand years of Revelation 20 is the current church age, and the binding of Satan a rendering constraint on his power to deceive the nations, not his inactivity. In the believer's experience the kingdom is *"righteousness, and peace, and joy in the Holy Ghost"* (Romans 14:17) -- a party, not a treadmill. The kingdom is not a democracy; the kingdom is a reign, and the Ruler has already been chosen. See Amillennialism, Historicism, Liberty (Christian), and Chapter 27 and Appendix A6.
 
 **Kinsman-Redeemer.** See *Goel*.
+
+<!-- ED2:START -->
+
+**Knox, John.** Scottish Reformer (c. 1514-1572) who held the historicist reading of Revelation. See Historicism and Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1643,6 +1949,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Kuyper, Abraham.** Dutch theologian and prime minister (1837-1920). He taught a common grace, by which God shows favor to all men and holds back sin. The framework denies it, and says that what falls on the wicked is forbearance and not favor. See Common grace and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Ladder, the.** The picture of holiness as a climb toward God, traced from Plato's *Symposium* to the monks and on to progressive sanctification. The framework rejects the climb, because Christ came down and is Himself the sanctification of His people. See Progressive sanctification, Chapter 18, and Appendix N, Costume 25. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1659,7 +1971,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Legalism.** The imposition of law-based requirements on believers as the condition of acceptance, growth, or standing. In the framework, a recurring Platonic costume: the abstract form of righteousness policed over the embodied saint. The believer is dead to the law, married to Christ, and led by the Spirit. Any addition to the gospel is another floor of Plato. See Chapters 20 and 21, and Appendix N Costumes 2 and 3.
 
+<!-- ED2:START -->
+
+**Leibniz, Gottfried.** German philosopher (1646-1716) who argued that a perfectly wise and good God must have chosen the best world He could have made. The framework answers that God had no list of worlds to choose from. This is the world He wanted. See Best of all possible worlds, Middle knowledge, Theodicy, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Levirate marriage.** The Mosaic provision (Deuteronomy 25:5-10) requiring a man to marry his dead brother's widow and raise up seed in his brother's name. The Sadducees built their resurrection trap out of this provision in Matthew 22:23-33. Jesus answered by stating that new marriages are not contracted in the resurrection, not by dissolving the covenants already authored. See Chapter 29 and Appendix A6.
+
+<!-- ED2:START -->
+
+**Lewis, C. S.** English writer (1898-1963) and author of *Mere Christianity*. He argued that every man appeals to a standard of right and wrong that he didn't invent, and that such a law points to a Lawgiver. The framework says that he was right as far as he went, and that the argument shows a man what he is already holding down. See Moral argument, Presuppositionalism, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1678,6 +2002,18 @@ This glossary defines the key terms used throughout this book, including both tr
 **Limbo.** The Roman Catholic hypothesis of a borderland for souls excluded from heaven through no personal fault -- unbaptized infants, or the righteous who died before Christ. The framework dismisses it as a problem invented by a false premise. Once baptismal regeneration is gone, the unbaptized infant needs no waiting room: those who die in infancy are elect, saved by the blood of Christ, not stranded for lack of water. Limbo solves a crisis that exists only if the rite saves. See Baptismal regeneration, Age of accountability, Ex opere operato, and Chapter 22 and Appendix A3.
 
 **Limited atonement.** See *Particular redemption*. The third petal of TULIP: Christ died for the elect specifically and effectually, not for all men ineffectually. The framework prefers *particular redemption* because the point is not a limit on the atonement's power but the precision of its target. See Particular redemption, Universal atonement, and TULIP.
+
+<!-- ED2:START -->
+
+**Lindsey, Hal.** American writer (1929-2024) whose *The Late Great Planet Earth* (1970) made dispensationalism a bestseller. The author devoured him in high school and college and became an expert on dispensational theology, and then the Lord brought him out of it. See Dispensationalism, Pretribulation rapture, Scofield, C.I., Chapter 27, and Appendix T. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Lloyd-Jones, Martyn.** Welsh preacher (1899-1981) who left medicine for the pulpit and preached for almost thirty years at Westminster Chapel in London. See Kendall, R. T., and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Local realism.** The common-sense view that the physical world is made of independent objects carrying definite, mind-independent properties whether or not anyone observes them, with no influence traveling faster than light. The position Einstein defended and that Bell's Theorem, confirmed by experiment, ruled out. In the framework, local realism is materialism's floor, never the framework's: operational idealism denies independent matter from the outset, so Bell removes a foundation the framework never stood on. See Bell's Theorem, Realism (philosophical), and Appendix H.
 
@@ -1751,11 +2087,29 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Malebranche, Nicolas.** See *Occasionalism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Manichaeism.** An ancient religion teaching two independent cosmic powers. The framework rejects the charge: there is one Author who creates both seeds. See Chapter 12.
 
 <!-- ED2:START -->
 
+**Manz, Felix.** See *Anabaptists*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Maranatha.** Aramaic, usually read *marana tha*, "O Lord, come," and possibly *maran atha*, "our Lord has come." Paul writes it untranslated at the end of 1 Corinthians: *"let him be Anathema Maranatha"* (16:22). The King James runs the two words together, so readers took them as one curse, but *Maranatha* is a prayer. The last prayer of the Bible says it in Greek: *"Even so, come, Lord Jesus"* (Revelation 22:20). See Second coming of Christ and Parousia. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Marcion.** See *Marcionism*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1766,6 +2120,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Marrow Men.** The twelve ministers of the Church of Scotland who protested when the General Assembly of 1720 condemned *The Marrow of Modern Divinity.* The Assembly called the book's instruction to tell every man "Christ is dead for him" a universal redemption. The framework agrees with the Assembly about that sentence and honors the Marrow Men's wish to preach Christ freely, with nothing a sinner must do first. See Free offer, Particular redemption, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Marx, Karl.** German philosopher (1818-1883) and the father of communism. His famous sentence sounds like Acts 2, and the framework says that he "wanted Jerusalem without Pentecost." See Stewardship and Appendix A8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1799,6 +2159,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Maximus the Confessor.** Greek monk and theologian (c. 580-662). The framework counts him among those who carried the Platonic floor into the Eastern church. See Platonic floor, Eastern Orthodox Church, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Maya.** Sanskrit, "illusion" or "appearance." In Advaita Vedanta, the world of many things laid over the one reality of Brahman, so that the world is finally unreal. The framework rejects it. The world is a rendering of a thought God meant, and He called it *"very good"* (Genesis 1:31). He will raise it, not dissolve it. See Advaita Vedanta, Rendering, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1806,6 +2172,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **MCT (Modified Covenant Theology).** The theological system named by the author, built on the framework of this book. Distinct from Covenant Theology, Dispensationalism, and New Covenant Theology. See Appendix C.
 
 **Mediator.** The one Person who stands between God and man and joins them, because He is both. *"For there is one God, and one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5). The framework needs no go-between in the sense of a third party negotiating across a gap, because the Author did not send a delegate -- He stepped into the rendering Himself. The Mediator is the Author as character, the single point where the infinite Mind and the finite creature meet in one Person. See Christology, Incarnation, Hypostatic union, Solus Christus, and Chapter 6.
+
+<!-- ED2:START -->
+
+**Melanchthon, Philipp.** German Reformer (1497-1560) and Luther's closest coworker, who negotiated with Rome at Regensburg in 1541. See Luther, Martin, Canon, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1849,7 +2221,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Midtribulation rapture.** The variant holding that the church is caught up midway through the seven-year tribulation. The framework rejects it with the other rapture schemes: there is no secret catching-away separated from the one visible return, and no seven-year tribulation to bisect. See Pretribulation rapture, Posttribulational rapture, Great tribulation, Second coming of Christ, and Appendix A6.
 
+<!-- ED2:START -->
+
+**Miller, William.** American farmer and preacher (1782-1849) who did the arithmetic on Daniel 8 and expected Christ in his own lifetime. His followers settled on October 22, 1844. When the day passed, some of them decided that Christ had begun an investigation in heaven instead. See Investigative judgment and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Milton, John / *Paradise Lost*.** The 17th-century English Puritan poet whose 1667 epic supplied the imaginative shape of Satan's pre-temporal angelic rebellion that Augustinian theology required but Scripture does not narrate. Milton's stated mission to *"justify the ways of God to men"* (Paradise Lost I.26) is the law of Plato in iambic pentameter. The framework identifies *Paradise Lost* as the literary half of the Augustine-Milton pipeline that produced the popular Christian doctrine of Satan's fall through pride and envy at the Son's exaltation, including the iconic *"Better to reign in Hell than serve in Heaven"* (I.263) and the narrative reading of Revelation 12:4 as a "third of the angels falling." Milton was a master of English verse. His verse is not Scripture. See Chapter 13 and the Bibliography.
+
+<!-- ED2:START -->
+
+**Minucius Felix.** Roman lawyer and Christian writer of about the third century. His *Octavius* explains why Christians buried their dead. See Burial and cremation and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Modalism.** The heresy that the Father, Son, and Spirit are one person in three sequential roles. Rejected: three simultaneous persons, not sequential modes. See Chapter 6.
 
@@ -1857,7 +2241,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Molina, Luis de.** See *Middle knowledge*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Molinism.** See *Middle knowledge*.
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Molinos, Miguel de.** See *Quietism*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1888,6 +2284,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Multiverse.** The hypothesis (rejected) of a vast or infinite collection of universes, invoked by secular science to explain the fine-tuning of our universe without naming an Author. The framework holds that the multiverse is less parsimonious than one Mind and unknown to Scripture, which knows one creation, one rendering, one Author (Colossians 1:16). See Anthropic principle and Appendix A12.
+
+<!-- ED2:START -->
+
+**Murray, John.** Scottish-born theologian (1898-1975) who taught at Westminster Theological Seminary. He held that God desires the salvation of men He never decreed to save, and he helped write the Orthodox Presbyterian report of 1948 that said so. The framework rejects it, and so did Robert Reymond, who said that it "imputes irrationality to God." See Free offer, Necessity of the atonement, Reymond, Robert L., Chapter 25, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Mutation.** Random change in the genetic code, offered as the engine of biological novelty. The framework rejects it on the programmer's principle that randomness degrades information rather than creating it: randomly change bytes in a working program and you do not get a better program, you get a crash. DNA did not crash. The apparent depth in nature is the Author writing with depth, the way a novelist gives a story backstory, not a ledger of accumulated accidents. See Evolution, Natural selection, DNA, and Chapter 3.
 
@@ -2093,11 +2495,23 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Packer, J. I.** English-born Anglican theologian (1926-2020). He said that the classical arguments for God are "logically loose" and "can all be argued against indefinitely," and the framework agrees with him. See Five ways, Ontological argument, Classical apologetics, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Pactum salutis.** Latin, "the covenant of salvation." See *Covenant of redemption*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 **Paedobaptism.** Baptizing infants on the basis that water replaces circumcision. Rejected: the Spirit, not water, is the sign. See Chapter 22.
+
+<!-- ED2:START -->
+
+**Palamas, Gregory.** See *Essence and energies* and *Hesychasm*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Panentheism.** The view that the world is part of God's being, or that God depends on the world to be fully God. Rejected, and carefully distinguished from the framework, because it is the charge the framework most anticipates. There are three categories, not two: identity (pantheism), extension (panentheism), and authorship (operational idealism). God does not become the creation and is not extended into it -- He *thinks* it. The Thinker is not the thought; the Author is not the novel. Aseity seals the line: panentheism requires divine dependence on creation, and authorship refuses it at the root. See Pantheism, Aseity, Operational idealism, Author, the, and Appendix J.
 
@@ -2189,7 +2603,25 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Pink, Arthur W.** English Bible teacher (1886-1952), author of *The Sovereignty of God* (1918) and editor of *Studies in the Scriptures*. Marc Carpenter anathematized him because he had written that some Arminians are saved while they are still Arminians. The author thanks him in the Acknowledgments. See Carpenterism, Tolerant Calvinist, and Chapter 30. *New in the upcoming Second Edition.*
+**Philo.** Jewish philosopher of Alexandria (c. 20 BC-c. AD 50) who used the word *Logos* during the lifetime of Jesus. The framework says that John got his Word from Genesis. See Logos and Chapter 1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Philpot, J. C.** English Strict Baptist preacher (1802-1869). He was an Oxford scholar who walked out of the Church of England in 1835, and he edited *The Gospel Standard* until he died. "I agree on Philpot - he's wonderful," the author wrote on his forum in 2004. The framework honors him for preaching sovereign grace to the heart. It parts with the Gospel Standard's articles where they make a man feel lost enough before the gospel is for him. See Gospel Standard Baptists, Sensible sinner, Duty faith, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Pink, Arthur W.** English Bible teacher (1886-1952), author of *The Sovereignty of God* (1918) and editor of *Studies in the Scriptures*. Marc Carpenter anathematized him because he had written that some Arminians are saved while they are still Arminians. The author thanks him in the Acknowledgments, and he owns Pink's personal set of John Flavel's writings. See Flavel, John, Carpenterism, Tolerant Calvinist, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Piper, John.** American Baptist pastor and author (born 1946). His paper *What We Believe About the Five Points of Calvinism* was handed to the author after a small group meeting, and it set him on the road to this book. The framework rejects his infralapsarian order of the decrees, and the author remains grateful for his pastoral warmth. See TULIP, Infralapsarianism, Chapter 5, and the Acknowledgments. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2213,6 +2645,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Polycarp.** Bishop of Smyrna and martyr in the second century. Jerome claimed him for the perpetual virginity of Mary. See Jerome, Perpetual virginity of Mary, and the Foreword. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Polygamy.** Having more than one wife at once. Rejected. Marriage renders Christ and His one bride, and Jesus said that *"they twain"* shall be one flesh (Matthew 19:5). The patriarchs practiced it and God recorded it; He never approved of it. See One-flesh union, Remarriage after the death of a spouse, Chapter 10, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2224,6 +2662,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Postmillennialism.** The position (rejected) that the gospel will progressively triumph until Christ returns to a Christianized world. Inconsistent with Scripture's description of perilous last days. See Chapter 27.
 
 **Posttribulational rapture.** The view that the church is caught up at the end of the tribulation, at Christ's visible return. The framework comes closest to this on the sequence -- one return, no separate secret coming -- but still rejects the apparatus, since it reads the tribulation as historicized rather than as a future seven-year period. The catching-up of 1 Thessalonians 4:17 is the resurrection at the last trump, the same event as the second coming, not a distinct rapture stage. See Pretribulation rapture, Midtribulation rapture, Second coming of Christ, Amillennialism, and Appendix A6.
+
+<!-- ED2:START -->
+
+**Poythress, Vern.** American New Testament scholar (born 1946) who has written that the laws of nature are God's speech. He leaned toward this book's floor and never said that the physical world is a rendering of God's thought. See Information theory, Operational idealism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2298,6 +2742,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Providence.** God's active sustaining and directing of all events. Not watching the machine run, but thinking the machine into existence at every instant. See Chapter 5.
 
 **Providential grace.** One of two sub-types of prevenient grace. The grace by which the Spirit orders the circumstances of the elect's life to bring them under the means of grace at the appointed time. Car breakdowns, conversations overheard, books recommended, doors closed and opened. Not saving grace in itself, but saving grace's delivery mechanism. Distinguished from preparatory grace. See Prevenient grace and Appendix A3.
+
+<!-- ED2:START -->
+
+**Pseudo-Dionysius.** An unknown Christian Neoplatonist of about the year 500 who wrote under the name of Paul's convert in Athens (Acts 17:34). He arranged the angels in nine choirs and the soul's climb to God in three steps. The framework counts him as the man who did for the Greek East what Augustine did for the Latin West, and it rejects the ladder. See Plotinus / Neoplatonism, Platonic floor, Chapter 13, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Psyche.** Greek for soul or natural life. The "natural body" (1 Corinthians 15:44) is animated by the psyche, the old firmware. See Chapter 29.
 
@@ -2453,6 +2903,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Rufinus.** Monk and translator (c. 344-412) who noticed that "he descended into hell" was missing from Rome's creed and from the creeds of the East. See Descent into hell and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Rule of faith.** See *Regula fidei*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2487,11 +2943,29 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Sandeman, Robert.** See *Sandemanianism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Sanders, E. P.** See *New Perspective on Paul*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Sarum Use.** The medieval English-Latin rite before the Reformation. Its marriage liturgy contained the phrase *"till death us depart,"* where the Middle English verb *depart* meant *separate.* Cranmer's 1549 Book of Common Prayer preserved the wording. When English drifted on the word *depart* by the seventeenth century, the 1662 revision reworded to *"till death us do part"* to preserve the original meaning (the familiar *"till death do us part"* is a later colloquial reordering). The underlying theology carries a medieval sacramental-dissolution view of marriage that the framework diagnoses as Platonic. See Appendix N Costume 22.
 
 <!-- ED2:START -->
 
 **Sarx.** Greek, "flesh." It can mean the body with no sin in view: *"the Word was made flesh"* (John 1:14). Paul also uses it for the old nature still at work in the believer: *"in me (that is, in my flesh,) dwelleth no good thing"* (Romans 7:18). In the framework that flesh is the old firmware, still running in the house while the new man hates it (Chapter 18). See Firmware, Wretched man, the, Positional sanctification, and Chapter 18. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Schaeffer, Francis.** American Presbyterian pastor (1912-1984) and founder of L'Abri. He said that men can have true knowledge without having exhaustive knowledge, and the framework agrees. See Univocal knowledge and Chapter 25. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2569,6 +3043,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Servetus, Michael.** Spanish physician and theologian (c. 1511-1553) who denied the Trinity. Geneva burned him at the stake on October 27, 1553, after Calvin had asked for a more humane death. He was wrong about the Trinity, and nobody should have burned him. See Trinity, Calvin, John, Heresy, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Seven sacraments.** Rome's count of the rites it holds were instituted by Christ to give grace: baptism, confirmation, the Eucharist, penance, the anointing of the sick, holy orders, and matrimony. The Council of Florence (1439) listed them, and Trent (1547) condemned anyone who counted more or fewer. The Eastern Orthodox and the Copts and other Oriental churches count the same seven as the holy mysteries. The framework rejects the system. No rite gives grace by being performed, and the framework uses the word *sacrament* only for what renders an invisible reality. See Sacrament, Ex opere operato, Chrismation, Penance, Last rites, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2601,6 +3081,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Shankara.** See *Advaita Vedanta*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Shema.** Hebrew, "Hear," the first word of Deuteronomy 6:4: *"Hear, O Israel: The LORD our God is one LORD."* The verse and the commands after it are Israel's confession, and Jesus quoted it as the first commandment (Mark 12:29). The word for *one* is *echad*. The framework honors the Shema without reservation: one God, three Persons, no hierarchy in the Godhead (Appendix A1). See Trinity, Eternal generation, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2612,6 +3098,18 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Shibboleth.** A phrase that identifies group membership. Originally from Judges 12, where 42,000 men died over pronunciation. In the framework, the sovereign grace world uses theological vocabulary the same way. See Appendix A10.
+
+<!-- ED2:START -->
+
+**Shinran.** See *Pure Land Buddhism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Simpson, A. B.** Canadian-born preacher (1843-1919) who founded the Christian and Missionary Alliance. He taught that Christ carried off sickness the same way He carried sin, so that a man's suffering comes down to his unbelief. The framework agrees that Christ bought a body with nothing wrong with it. That body comes at the resurrection, and no funeral is anybody's fault for lack of faith. See Praying for the sick, Cessationism, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2636,6 +3134,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Socinianism.** The sixteenth-century anti-Trinitarian movement that denied the deity of Christ, the Trinity, and penal substitution. Rejected on every count. The framework affirms the triune God, the eternal deity of the Son, and the cross as real penal substitution -- the blood satisfaction that turned away the Father's wrath for the elect. See Trinity, Penal substitutionary atonement, Propitiation, Arius / Arianism, and Chapters 6 and 15 and Appendix A1.
+
+<!-- ED2:START -->
+
+**Socrates.** Athenian philosopher (c. 470-399 BC) and the teacher of Plato, who made him the speaker in his dialogues. In the *Phaedo* he argues that the soul existed before birth and can't die. The framework denies both. See Plato, Pre-existence of souls, Immortality of the soul, Chapter 2, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Sola Fide.** *"Faith alone."* The Reformation principle that the sinner is justified through faith alone, apart from works. The framework affirms it and guards it from the usual misreading: faith is not a work the sinner contributes but a fruit of the Spirit (Galatians 5:22), the *experience* of salvation rather than its cause. Faith is the instrument that receives, never the ground that earns -- the ground is Christ's righteousness imputed. Justification is by faith alone because faith looks away from itself to Christ alone. See Faith, Justification from eternity, Solus Christus, Sola Gratia, Monergism, and Chapters 15 and 30.
 
@@ -2686,6 +3190,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Stoicism.** The Greek philosophy of impersonal fate governing all things. The framework distinguishes its sovereignty from Stoic fate and treats Stoic determinism as part of the Hellenistic air that softened Hebrew hard-sovereignty into a fate-and-free-will synergism by the second century before Christ. Fatalism says nothing matters, so do nothing; sovereignty says everything matters, because the Author wrote it all. Fatalism removes meaning; authorship infuses it, because the conversation is part of the story. See Sovereignty, Compatibilism, Determinism, Dead Sea Scrolls, and Chapters 9 and 21.
+
+<!-- ED2:START -->
+
+**Strauss, David Friedrich.** German theologian (1808-1874) who treated the miracles of the Gospels as myths. See Hegel, G. W. F., and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Subordinationism.** The error that the Son (and the Spirit) are ontologically inferior to the Father -- lesser in being, ranked beneath Him -- rather than merely distinct in person. The framework rejects it without reservation: one God, three eternally distinct Persons, full deity in each, no hierarchy within the Godhead, the persons distinguished by their eternal activities (the Father decrees, the Son accomplishes, the Spirit applies), not by derivation. The Son's submission -- *"I came down from heaven, not to do mine own will, but the will of him that sent me"* (John 6:38) -- is the harmony of one Mind and the voluntary self-binding of the incarnate Author, never a lower rank in eternity. The framework presses further than the usual defense: it judges that eternal generation itself smuggles a Plotinian ladder into the Godhead, and that dropping the borrowed hierarchy removes the subordinationist pressure more cleanly than the Nicene qualifications ever did. See Trinity, Eternal generation, Cappadocian fathers, Arius / Arianism, and Chapter 6 and Appendix A1.
 
@@ -2793,6 +3303,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Thich Nhat Hanh.** Vietnamese Buddhist monk (1926-2022) who kept images of Buddha and Jesus on one altar. The framework honors his gentleness, and it answers that a Christ who can share a shelf with the Buddha has been made into one more teacher. See Buddha, the, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Thinker, the.** The framework's personal expression for the Author when the emphasis is on the ontological distinction between Mind and content. The Thinker is not the thought. The Creator-creature distinction is preserved not by spatial separation but by the ontological distinction between the Thinker and the thought He thinks. See Authorship, Author, the, Chapter 1, and Appendix J.
 
 **Third use of the law.** The Reformed doctrine that the moral law, though it cannot justify, remains a rule of life to guide the believer. The framework rejects it entirely. The believer is dead to all the law; Christ is the rule, not the law. The third use survived the Reformation intact, smuggled through every major confession, and the framework treats finishing the revolution as following Solus Christus past it. The Spirit, controlling the boot parameters, makes an external rule unnecessary for the regenerate. See Moral law, Tripartite division of the law, Antinomianism, Liberty (Christian), Solus Christus, and Chapters 20 and 21 and Appendix M.
@@ -2846,6 +3362,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Transubstantiation.** The doctrine (rejected) that communion bread literally becomes Christ's body. Making the ceremony the substance. See Chapter 10.
+
+<!-- ED2:START -->
+
+**Tregelles, S. P.** English biblical scholar (1813-1875) among the Plymouth Brethren who traced the secret rapture to an "utterance" in Edward Irving's church. See Irving, Edward, Pretribulation rapture, and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2923,6 +3445,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Vasubandhu.** See *Yogacara*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Veneration.** The honor that Rome, the Eastern Orthodox and the Oriental churches give to saints, relics and icons, which they distinguish from worship. In the language of the medieval schools, *latria* is the worship due to God alone, *dulia* is the honor given to saints, and *hyperdulia* is the higher honor given to Mary. The framework rejects the distinction. Scripture knows of no bowing before an image that is not worship (Exodus 20:5), and when Cornelius fell at Peter's feet, Peter lifted him up and said, *"Stand up; I myself also am a man"* (Acts 10:26). See Icon, Relics, Intercession of the saints, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2933,7 +3461,37 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Virgin birth.** The Author entering the story by bypassing normal biological mechanisms. The Author's signature declaring this character has a different origin. See Chapter 6.
 
+<!-- ED2:START -->
+
+**Vivekananda, Swami.** Hindu monk (1863-1902) who brought Vedanta to America at the World's Parliament of Religions in Chicago in 1893. He said that the soul was never created and that it is a sin to call a man a sinner. The framework answers that God made us, and that Christ came to save sinners, so the word he called a libel is the one the Savior came looking for. See Advaita Vedanta, Karma, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Voluntary choices.** See *Free choices*. The framework affirms that the creature's choices are genuinely willing and uncoerced, and denies that willingness makes them independent of the Author who thinks the willer. See Free choices, Compatibilism, Determinism, and Chapters 5 and 11.
+
+<!-- ED2:START -->
+
+**Vos, Geerhardus.** Dutch-American theologian at Princeton (1862-1949), often called the father of Reformed biblical theology, who taught Louis Berkhof. See Biblical theology, Berkhof, Louis, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Warfield, B. B.** American Presbyterian theologian (1851-1921) at Princeton. He kept the phrase "only begotten" and read it as uniqueness, with no derivation and no subordination in it. The framework reads it the same way. See Monogenes, Eternal generation, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Watson, Thomas.** English Puritan preacher (c. 1620-1686). He wrote that God judges the cause, while men often judge the person and not the cause, "which is not justice, but malice." See Gatekeeping and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Watts, Isaac.** English minister and hymn writer (1674-1748), author of "When I Survey the Wondrous Cross." See Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Wave function collapse.** The quantum process by which superposition resolves into a definite state upon observation. The rendering engine rendering on demand. See Appendix H.
 
@@ -2950,6 +3508,18 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Wheeler, John Archibald.** Twentieth-century Princeton physicist who proposed "it from bit," that reality is fundamentally information. Honored as a non-Christian witness whose physics confirms the framework's ontology one step short of its source: "Wheeler said 'it from bit'; the framework says bit from God." The author treats the physics as confirmation, not proof -- the theology rests on Scripture and would not change if the model were superseded. See It from bit, Information theory, Quantum mechanics, Simulation hypothesis, and Chapter 3 and Appendix G.
+
+<!-- ED2:START -->
+
+**White, Ellen G.** See *Investigative judgment*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Whitefield, George.** English evangelist (1714-1770), a Calvinist and John Wesley's friend. Spurgeon said that no two men were fitter to be added to the twelve apostles. See Wesley, John, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2979,7 +3549,25 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Wright, N. T.** English New Testament scholar and former bishop of Durham (born 1948), the best-known teacher of the New Perspective on Paul. He says that no righteousness of Christ is counted to the believer, and the framework answers that it is the only thing a believer has to wear. The author thinks he is inconsistent, is glad of it, and calls him a brother. See New Perspective on Paul, Imputation, Justification, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Wycliffe, John.** English scholar (c. 1328-1384) whose followers gave England the Bible in its own language. He saw antichrist in the papacy long before Luther did. See Historicism, Bible translations, and Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Yogacara.** The "consciousness-only" school of Buddhism shaped by Vasubandhu in the fourth or fifth century, which holds that what we take for external objects are projections of the mind. It is the closest Buddhism comes to idealism. The framework rejects it, because it has a stream of mind with no Thinker behind it. See Idealism, Anatta, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Yogananda, Paramahansa.** Hindu monk (1893-1952) who founded the Self-Realization Fellowship and taught Americans that Jesus manifested a universal Christ Consciousness. The framework answers that Christ is a Man who died and rose, and no state of mind ever did that for anybody. See Divine spark / Christ-consciousness, Advaita Vedanta, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
