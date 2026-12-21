@@ -256,11 +256,13 @@ The framework explains why heresy hunting fails and why the tactics are dishones
 
 **False implications.** The hunter takes a statement, traces what he believes to be its logical implications, and then condemns the person for believing the implication rather than the statement. But the implication is the hunter's derivation, not the target's belief. And a man cannot be held accountable for conclusions he has not drawn. Chapter 30 addresses this directly: the confusion is not the rebellion. A man who uses imprecise language is not the same as a man who believes a false gospel. And the hunter who cannot tell the difference has lost the right to judge.
 
-<!-- ED2:START "Two planks" paragraph in "On Heresy Hunting," added in the Second Edition, December 2026 -->
+<!-- ED2:START "Two planks" and "The monstrous charge" paragraphs in "On Heresy Hunting," added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next two paragraphs are new in the upcoming Second Edition.*
 
 It takes two planks to get from what a man said to something ugly. He laid the first one, and you brought the second yourself. I say that God creates evil, because Isaiah said it (Isaiah 45:7). You say that whoever authors a thing must be that thing, and you arrive at a wicked God. The second plank is yours, and I don't believe it. The man who writes a murder mystery isn't a murderer. They did this to Paul. He preached grace, and they reported that he taught, *"Let us do evil, that good may come,"* and he called it slander (Romans 3:8). If you can walk a man to the cliff on nothing but his own lumber, show him. Then ask him if he'll stand there. If he says no, believe him.
+
+**The monstrous charge.** A small accusation has to be explained, and a horrible one doesn't. A pastor I counted as a friend walked up to me once and said, "You believe Christ is a sinner." He didn't ask me. He told me. I've rested my whole believing life on the holiness of that Lamb, and I said so to his face. But a charge like that vouches for itself. People think that nobody would make up a thing so awful about a brother, so it must be true. Then the denial sounds like what a guilty man would say. *"He that answereth a matter before he heareth it, it is folly and shame unto him"* (Proverbs 18:13). I've done it too. When I was younger I was quick to believe a damning thing about a man whose doctrine I didn't like, and quicker to pass it along. The council *"sought false witness against Jesus"* (Matthew 26:59), and Peter says that when He was reviled He *"reviled not again"* but *"committed himself to him that judgeth righteously"* (1 Peter 2:23). Tell the truth as plainly as you can, once or twice, and then leave the record with Him.
 
 <!-- ED2:END -->
 
@@ -269,6 +271,14 @@ It takes two planks to get from what a man said to something ugly. He laid the f
 **Crusading.** The hunter builds his entire platform on the exposure of others. His content is not positive teaching but negative polemic. Without an enemy, his religion collapses. I wrote a song about this called "Cannibal!" (the church eating its own). And "Has Jesus Been Lost in Your TULIP?" asks what happens when doctrine becomes the object of worship instead of Christ. And "Your Knowledge Won't Save You" addresses the fatal assumption that correct articulation of the gospel is what saves, when in fact it is Christ alone. A religion that requires an enemy to function is not Christianity. It is the Pharisee in Luke 18, needing the publican in order to feel righteous.
 
 **Nit pickery.** The hunter finds heresy in every sermon, every article, every prayer. Nothing the target says is worthy. Every word is scrutinized for error. This is the pride monster from Chapter 14, feeding on the failures of others. And it is the opposite of Paul's instruction: *"Finally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things"* (Philippians 4:8). Think on what is good. Not on what you can destroy.
+
+<!-- ED2:START "Freezing a man in place" paragraph in "On Heresy Hunting," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+**Freezing a man in place.** The hunter finds the worst thing a teacher ever wrote, and he holds him to it forever. It doesn't matter if the man was twenty-eight when he wrote it, or if he spent the next forty years learning better. When Apollos came to Ephesus he was *"fervent in the spirit,"* and he knew *"only the baptism of John."* Aquila and Priscilla didn't expose him. They took him home *"and expounded unto him the way of God more perfectly"* (Acts 18:25-26). Paul wouldn't take John Mark along on a journey because he had quit on them once (Acts 15:38), and years later he wrote, *"Take Mark, and bring him with thee: for he is profitable to me for the ministry"* (2 Timothy 4:11). I need that kind of mercy as much as anybody. In January of 2004 I wrote that Arminians are lost, and I said it more than once, with my name and the date on it. If you froze me there, you'd have the wrong man. The Lord isn't finished with your brother, and He wasn't finished with Luther on the day Luther wrote the sentence you're holding.
+
+<!-- ED2:END -->
 
 The root of all of it is pride. The heresy hunter has substituted the love of truth for the love of being right. And the difference between the two is the difference between Chapter 30 and the Pharisee. One produces the widest arms. The other produces the sharpest sword aimed at the nearest brother.
 

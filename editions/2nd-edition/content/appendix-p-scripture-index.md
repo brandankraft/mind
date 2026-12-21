@@ -466,7 +466,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Proverbs 15:29 - App. A9 (Ed. 2)
 - Proverbs 16:4 - Ch. 5, Ch. 6 (Ed. 2), Ch. 11, Ch. 13
 - Proverbs 16:18 - Ch. 14
-- Proverbs 18:13 - App. N (Ed. 2)
+- Proverbs 18:13 - App. A10 (Ed. 2), App. N (Ed. 2)
 - Proverbs 18:17 - Preface
 - Proverbs 20:9 - Ch. 18 (Ed. 2)
 - Proverbs 22:1 - App. A8 (Ed. 2)
@@ -818,6 +818,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 26:41 - Ch. 17 (Ed. 2)
 - Matthew 26:44 - Ch. 17 (Ed. 2)
 - Matthew 26:52 - App. A8
+- Matthew 26:59 - App. A10 (Ed. 2)
 - Matthew 26:63-64 - App. A8 (Ed. 2)
 - Matthew 26:63 - Ch. 30 (Ed. 2)
 - Matthew 27:3 - App. A1
@@ -1175,6 +1176,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 15:24 - App. A5 (Ed. 2)
 - Acts 15:25 - App. A5 (Ed. 2)
 - Acts 15:28 - App. A5 (Ed. 2)
+- Acts 15:38 - App. A10 (Ed. 2)
 - Acts 16:4 - App. A5 (Ed. 2)
 - Acts 16:14 - Ch. 25, App. A10, App. A7 (Ed. 2)
 - Acts 16:25 - Ch. 17 (Ed. 2)
@@ -1190,6 +1192,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:28 - Ch. 1, Ch. 3, App. A3 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N, App. J (Ed. 2)
 - Acts 17:30 - Ch. 19 (Ed. 2), App. I
 - Acts 18:24-26 - App. A7 (Ed. 2)
+- Acts 18:25-26 - App. A10 (Ed. 2)
 - Acts 18:26 - Ch. 24
 - Acts 20:7 - App. A1 (Ed. 2), App. A5 (Ed. 2)
 - Acts 20:17 - App. A5 (Ed. 2)
@@ -1805,6 +1808,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Timothy 3:16 - Ch. 26, App. A1
 - 2 Timothy 3:16-17 - App. A12
 - 2 Timothy 4:2 - App. A5 (Ed. 2)
+- 2 Timothy 4:11 - App. A10 (Ed. 2)
 - 2 Timothy 4:13 - App. A10 (Ed. 2)
 - 2 Timothy 4:16-17 - Epilogue
 - 2 Timothy 4:20 - App. A4 (Ed. 2)
@@ -1950,6 +1954,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 2:5 - Ch. 10 (Ed. 2), Ch. 23 (Ed. 2), App. I (Ed. 2), App. N (Ed. 2)
 - 1 Peter 2:7-8 - Ch. 12 (Ed. 2)
 - 1 Peter 2:9 - Ch. 23 (Ed. 2), App. A7 (Ed. 2), App. N
+- 1 Peter 2:23 - App. A10 (Ed. 2)
 - 1 Peter 2:24 - Ch. 15, App. A1, App. N (Ed. 2)
 - 1 Peter 3:1 - App. A5 (Ed. 2)
 - 1 Peter 3:3-4 - Ch. 21
