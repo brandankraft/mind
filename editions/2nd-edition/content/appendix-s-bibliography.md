@@ -378,6 +378,10 @@ Hoeksema, Herman. *Reformed Dogmatics.* Grand Rapids: Reformed Free Publishing A
 
 <!-- ED2:START -->
 
+Hoeksema, Herman. *Whosoever Will.* 2nd ed. Reformed Free Publishing Association, 2002. "Before the face of God there is no Arminian" (page 80) is quoted in Appendix I from https://agrammatos.org/2016/05/02/arminian-prayer. *New in the upcoming Second Edition.*
+
+Swierenga, Robert P. "Disloyal Dutch? Herman Hoeksema and the 'Flag in Church' Controversy during World War I." *Origins* 25, no. 2 (Fall 2007): 28-35. https://www.swierenga.com/DisloyalDutch_pap.html. Referenced in Appendix I. *New in the upcoming Second Edition.*
+
 Hoeksema, Herman. *The Clark-Van Til Controversy.* Editorials from *The Standard Bearer.* Reprinted in *The Trinity Review,* November/December 2005. https://www.trinityfoundation.org/journal.php?id=220. Quotes the 1944 Complaint against Gordon Clark at length. The source of the Complaint's wording in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
 
 Hoeksema, Herman. *Believers and Their Seed: Children in the Covenant.* 1927. Reprinted in *The Standard Bearer,* 1970-71. https://sb.rfpa.org/believers-and-their-seed-chapter-xi-cont/. Chapter 11, on covenant children who die in infancy, is quoted in Appendix I, in the Salvation Applied chart. *New in the upcoming Second Edition.*

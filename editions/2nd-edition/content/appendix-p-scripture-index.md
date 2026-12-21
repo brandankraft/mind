@@ -529,6 +529,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 45:7 - Ch. 1, Ch. 5, Ch. 7, Ch. 11, Ch. 12, Ch. 13, App. A3, App. A9, App. D, App. I, App. J, App. M, App. N, App. O
 - Isaiah 45:9 - App. A7 (Ed. 2)
 - Isaiah 45:18 - App. A1 (Ed. 2)
+- Isaiah 45:22 - App. I (Ed. 2)
 - Isaiah 45:23 - App. A3 (Ed. 2)
 - Isaiah 45:24 - App. A3 (Ed. 2)
 - Isaiah 46:4 - Ch. 17 (Ed. 2)
