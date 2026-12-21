@@ -221,7 +221,7 @@ It didn't start at Bethlehem. Before the world began, the Son agreed to everythi
 
 That's why Paul calls it *"the righteousness of God without the law"* (Romans 3:21). He says that *"if there had been a law given which could have given life, verily righteousness should have been by the law"* (Galatians 3:21). Daniel was told that the Messiah would *"bring in everlasting righteousness"* (Daniel 9:24), and God says of His servants, *"their righteousness is of me"* (Isaiah 54:17).
 
-Somebody will hear that and think I'm saying we become divine. A Lutheran named Andreas Osiander taught something like that in 1550. He said that we're righteous because Christ's divine nature lives in us, and John Calvin answered him at length.[^c15-osiander] I'm with Calvin. This righteousness is counted to us, and it's never poured into us. Bob said it the same week: "Christ's DIVINE righteousness will never be infused into us." A bride wears the dress. She doesn't turn into it.
+Somebody will hear that and think I'm saying we become divine. A Lutheran named Andreas Osiander taught something like that in 1550. He said that we're righteous because Christ's divine nature lives in us, and John Calvin answered him at length.[^c15-osiander] On that much I'm with Calvin. This righteousness is counted to us, and it's never poured into us. Bob said it the same week: "Christ's DIVINE righteousness will never be infused into us." A bride wears the dress. She doesn't turn into it. But I go further than Calvin did. He said that Christ worked all of it out in His human nature, and John Gill said that it isn't the righteousness that belongs to Him as God.[^c15-gill-essential] I don't mean that God hands us one of His attributes. I mean something the Son did. He made a promise before the world began, and He kept it, and that's counted to us along with the thirty-three years.
 
 If all I had was a perfect record of rules kept, I'd be thankful for it, and it would be a servant's record. What I have is the righteousness of the Son. The Father loved Him *"before the foundation of the world"* (John 17:24), and when He looks at me, that's who He sees. *"In the LORD shall all the seed of Israel be justified, and shall glory"* (Isaiah 45:25).
 
@@ -395,5 +395,7 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c15-brandan-sinai]: Brandan Kraft, post on the Pristine Grace forum, December 13, 2004, thread "active/passive obedience": "It was a DIVINE obedience - obedience to the Father's will in everything. It involved the obedience found in the covenant of redemption." *New in the upcoming Second Edition.*
 
 [^c15-osiander]: Andreas Osiander, *De Justificatione* (1550); John Calvin, *Institutes of the Christian Religion* III.11.5-12. *New in the upcoming Second Edition.*
+
+[^c15-gill-essential]: Calvin, *Institutes* III.11.9, trans. Henry Beveridge: "Did he obey in any other way than by assuming the form of a servant?" Gill, *A Body of Doctrinal Divinity*, "Of Justification": "it is not that righteousness which is essential to him as God." *New in the upcoming Second Edition.*
 
 [^c15-brandan-heresy]: Brandan Kraft, post on the Pristine Grace forum, July 19, 2004, thread "The Ultimate 'Anti-Duty-Faith' Thread." *New in the upcoming Second Edition.*
