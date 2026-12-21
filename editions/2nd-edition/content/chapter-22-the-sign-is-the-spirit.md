@@ -173,6 +173,16 @@ He did, and He went on: *"but he that believeth not shall be damned"* (Mark 16:1
 
 <!-- ED2:END -->
 
+<!-- ED2:START "baptized for the dead" (1 Corinthians 15:29) objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Paul speaks of people 'baptized for the dead.' The Mormons do it in their temples. Doesn't that make baptism do something?"**
+
+Read who Paul says does it. *"Else what shall they do which are baptized for the dead, if the dead rise not at all? why are they then baptized for the dead?"* (1 Corinthians 15:29). They, not we, and not you. In the very next breath he switches back to himself: *"And why stand we in jeopardy every hour?"* (1 Corinthians 15:30). Paul is arguing for the resurrection, and he points to a practice some people kept to show that even they assumed the dead would rise. He doesn't command it, he doesn't commend it, and no one else in Scripture mentions it. Nobody today knows for sure what it was. A man who builds a sacrament for the dead on one verse that nobody can explain has the method upside down. The clear interprets the unclear (Appendix A5), and the clear is that *"it is appointed unto men once to die, but after this the judgment"* (Hebrews 9:27).
+
+<!-- ED2:END -->
+
 **"Without baptism, there's no way to join a church."**
 
 Church membership is a formality. You're in the body of Christ by regeneration, not by water or church vote. The thief on the cross was in the body of Christ with no baptism, no church membership, no pastor, no congregation, and no formality of any kind. He was in the body because the Spirit put him there. And that's how every believer enters: through the invisible work of God, not through the visible procedures of men.

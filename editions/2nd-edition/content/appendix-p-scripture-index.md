@@ -1541,6 +1541,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 15:25 - App. A1 (Ed. 2)
 - 1 Corinthians 15:26 - App. A1 (Ed. 2), App. A6, App. A9 (Ed. 2)
 - 1 Corinthians 15:28 - App. A1 (Ed. 2)
+- 1 Corinthians 15:29 - Ch. 22 (Ed. 2)
+- 1 Corinthians 15:30 - Ch. 22 (Ed. 2)
 - 1 Corinthians 15:35-37 - App. A6 (Ed. 2)
 - 1 Corinthians 15:42-44 - Ch. 29
 - 1 Corinthians 15:44 - Ch. 17 (Ed. 2)
@@ -1927,7 +1929,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 9:22 - Ch. 10 (Ed. 2)
 - Hebrews 9:25-26 - Ch. 10 (Ed. 2)
 - Hebrews 9:26 - Ch. 10 (Ed. 2)
-- Hebrews 9:27 - App. A9 (Ed. 2), App. J (Ed. 2)
+- Hebrews 9:27 - Ch. 22 (Ed. 2), App. A9 (Ed. 2), App. J (Ed. 2)
 - Hebrews 9:28 - Ch. 25, Ch. 27, App. I (Ed. 2)
 - Hebrews 10:1 - Ch. 9
 - Hebrews 10:5 - Ch. 9 (Ed. 2)

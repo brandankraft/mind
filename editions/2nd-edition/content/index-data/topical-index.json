@@ -3993,6 +3993,11 @@
     "phrase": "He never says that a believer who hasn't been baptized will be lost",
     "section": "Chapter 22",
     "edition": 2
+   },
+   {
+    "phrase": "A man who builds a sacrament for the dead on one verse that nobody can explain has the method upside down.",
+    "section": "Chapter 22",
+    "edition": 2
    }
   ],
   "sub": "not required for salvation",
@@ -73981,6 +73986,21 @@
    "Firstfruits",
    "Resurrection body",
    "Transfiguration"
+  ]
+ },
+ {
+  "term": "Baptism for the dead (1 Corinthians 15:29)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Read who Paul says does it.",
+    "section": "Chapter 22",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Baptism",
+   "Mormonism"
   ]
  }
 ]
