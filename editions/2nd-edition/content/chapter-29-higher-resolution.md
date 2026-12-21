@@ -158,6 +158,14 @@ So I will say what the exegesis has been saying against the tradition for decade
 
 The specific form at the feast is the Author's to render. Scripture does not hand the church a chart, and I am not pretending to hand one out. What Scripture does positively teach is that the covenant endures, the person is known, the one-flesh is honored, and the companion is still the companion. Whether the specifics of the earthly marriage bed are rendered forward at higher resolution, or whether the covenant companionship is carried into a register the framework cannot picture from this side, the Author will render in a way that is not less than the pointer. He does not dissolve what He authored. That is Plato's god. Not the Author of Scripture.
 
+<!-- ED2:START the physical union, pointer to Appendix A6, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Luther said no to this one for the same reason he took away the table, and I answer him the same way. I believe the physical union of husband and wife goes on, and I can't prove it. The case for it, along with the verses the critic has, is in Appendix A6, under the objection "You're saying the physical union of marriage continues too. Scripture never says that."
+
+<!-- ED2:END -->
+
 I will say one thing plainly because it has landed in my own house. My wife and I spoke forever aloud together in April 2026. We agreed we stay married in the new creation. We agreed that *till death do us part* does not apply to us, and we removed the phrase from the vow we had made each other twenty-seven years earlier, because it imported the small heaven we had not yet learned to diagnose. We agreed that if either of us outlives the other, the survivor will not remarry. We have had our tombstone made already, one stone for the two of us, while we are both still living. The covenant is not frozen in the liturgy of 1999. The covenant is living, and when the framework showed us the old wording was wrong, we amended the wording together. The Author did not waver. The covenant did not crack. It got cleaner. That is what living covenants do when the saints see the costume for what it is and walk out of it.
 
 <figure class="book-figure-center book-figure-pair">
