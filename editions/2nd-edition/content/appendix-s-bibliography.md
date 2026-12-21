@@ -426,7 +426,7 @@ Luther, Martin. *Ninety-five Theses.* 1517. English translation at https://www.l
 
 Luther, Martin. *The Bondage of the Will.* 1525. Translated by Henry Cole, 1823; edited by Henry Atherton, 1931. Quoted by section in the Luther column of Appendix I, on the decrees, the author of sin, Adam's sin, the offer, preservation, and free will's defenders. *New in the upcoming Second Edition.*
 
-Luther, Martin. *Commentary on Genesis.* Vol. 1, *Luther on the Creation.* Translated by John Nicholas Lenker. Minneapolis: Lutherans in All Lands, 1904. https://www.gutenberg.org/ebooks/48193. Quoted in Appendix I, on the creatures as words of God, the image of God, Isaiah 14, and the two seeds. *New in the upcoming Second Edition.*
+Luther, Martin. *Commentary on Genesis.* Vol. 1, *Luther on the Creation.* Translated by John Nicholas Lenker. Minneapolis: Lutherans in All Lands, 1904. https://www.gutenberg.org/ebooks/48193. Quoted in Appendix I, on the creatures as words of God, the image of God, Isaiah 14, and the two seeds, and in Chapter 29, on eating and drinking in the resurrection. *New in the upcoming Second Edition.*
 
 Luther, Martin. *A Commentary on St. Paul's Epistle to the Galatians.* 1535. The English translation first printed in 1575. https://archive.org/details/commentaryonsain00luth. Quoted in Appendix I, on the law, Sinai, the atonement, assurance, and "for me," and in Appendix M, on the law. *New in the upcoming Second Edition.*
 
@@ -442,7 +442,11 @@ Luther, Martin. *The Epistles of St. Peter and St. Jude Preached and Explained.*
 
 Luther, Martin. *Concerning Christian Liberty.* 1520. https://www.gutenberg.org/ebooks/1911. Quoted in Appendix I, on the reign of the saints. *New in the upcoming Second Edition.*
 
-Luther, Martin. *Table Talk.* Translated by William Hazlitt. Sayings written down by his students. Quoted in Appendix I, on predestination, reason, and the new earth. *New in the upcoming Second Edition.*
+Luther, Martin. *Table Talk.* Translated by William Hazlitt. Sayings written down by his students. Quoted in Appendix I, on predestination and reason. *New in the upcoming Second Edition.*
+
+Luther, Martin. Sermons on 1 Corinthians 15. First printed 1534. In *Sämmtliche Schriften*, vol. 8. St. Louis: Concordia, 1892. Paraphrased in Chapter 29 and Appendix I, on the risen body. *New in the upcoming Second Edition.*
+
+Smith, Preserved. *The Life and Letters of Martin Luther.* Boston: Houghton Mifflin, 1911. https://archive.org/details/lifelettersofmar00smitrich. Luther's saying about dogs in the new earth, pages 362-63, is quoted in Chapter 29 and Appendix I. *New in the upcoming Second Edition.*
 
 Luther, Martin. *How Christians Should Regard Moses.* 1525. Translated by E. Theodore Bachmann. In *Luther's Works,* vol. 35 (Philadelphia: Muhlenberg, 1960). Quoted in Appendix I, on the law. *New in the upcoming Second Edition.*
 

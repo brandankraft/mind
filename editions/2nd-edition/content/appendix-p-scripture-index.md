@@ -23,6 +23,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 2:2 - App. A1, App. I (Ed. 2)
 - Genesis 2:7 - App. A4
 - Genesis 2:9 - Ch. 13, App. I (Ed. 2)
+- Genesis 2:16 - Ch. 29 (Ed. 2)
 - Genesis 2:17 - Ch. 11, App. B, App. I (Ed. 2)
 - Genesis 2:18 - App. A6 (Ed. 2)
 - Genesis 2:19 - App. A1
@@ -88,6 +89,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 18:8 - App. A2
 - Genesis 18:20 - Ch. 14
 - Genesis 18:25 - App. A1 (Ed. 2), App. A3 (Ed. 2)
+- Genesis 19:3 - Ch. 29 (Ed. 2)
 - Genesis 20:12 - App. A9 (Ed. 2)
 - Genesis 22:1 - Ch. 13 (Ed. 2)
 - Genesis 22:14 - App. A1
@@ -738,6 +740,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 13:34 - Ch. 21 (Ed. 2)
 - Matthew 13:55 - App. A3
 - Matthew 15:19 - Ch. 17 (Ed. 2)
+- Matthew 15:27 - Ch. 29 (Ed. 2)
 - Matthew 16:18 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
 - Matthew 16:19 - App. A5 (Ed. 2)
 - Matthew 16:23 - App. A5 (Ed. 2), App. A9 (Ed. 2)
@@ -800,7 +803,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 26:22 - App. A5 (Ed. 2)
 - Matthew 26:24 - App. A3 (Ed. 2), App. A9
 - Matthew 26:26 - Ch. 22 (Ed. 2), App. A5 (Ed. 2)
-- Matthew 26:29 - Ch. 27, App. A6 (Ed. 2)
+- Matthew 26:29 - Ch. 27, Ch. 29 (Ed. 2), App. A6 (Ed. 2)
 - Matthew 26:30 - Ch. 17 (Ed. 2)
 - Matthew 26:37 - Ch. 17 (Ed. 2)
 - Matthew 26:38 - Ch. 17 (Ed. 2), App. A1 (Ed. 2)
@@ -942,6 +945,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 24:31 - Ch. 29
 - Luke 24:39 - Ch. 29, App. A2, App. A6
 - Luke 24:39-43 - App. A6 (Ed. 2)
+- Luke 24:41 - Ch. 29 (Ed. 2)
 - Luke 24:41-43 - Ch. 29
 - Luke 24:42-43 - App. A6, App. I, App. J
 - Luke 24:45 - App. A1 (Ed. 2)
@@ -1099,6 +1103,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 2:40 - App. A3 (Ed. 2)
 - Acts 2:44-45 - App. A8 (Ed. 2)
 - Acts 3:1 - Ch. 9
+- Acts 3:21 - Ch. 29 (Ed. 2)
 - Acts 4:12 - App. J (Ed. 2)
 - Acts 4:13 - App. A1 (Ed. 2)
 - Acts 4:24 - App. A3 (Ed. 2)
@@ -1133,7 +1138,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 10:34 - App. A8 (Ed. 2)
 - Acts 10:35 - App. A9 (Ed. 2)
 - Acts 10:37 - App. A9 (Ed. 2)
-- Acts 10:41 - App. A6 (Ed. 2)
+- Acts 10:41 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
 - Acts 11:14 - App. A9 (Ed. 2)
 - Acts 11:18 - Ch. 19 (Ed. 2)
 - Acts 13:2-3 - App. A10 (Ed. 2)

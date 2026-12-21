@@ -1243,6 +1243,11 @@
    {
     "phrase": "A dog had found a spot under the head of the feast table and had fallen asleep",
     "section": "Appendix L"
+   },
+   {
+    "phrase": "even the snakes and toads will be",
+    "section": "Chapter 29",
+    "edition": 2
    }
   ],
   "sub": "the sleeping dog at the feast",
@@ -72695,6 +72700,53 @@
   "see_also": [
    "Excommunication",
    "Church discipline"
+  ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "on dogs, eating and drinking in the new earth",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Martin Luther had a little dog named Tölpel",
+    "section": "Chapter 29",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Animals in the new creation",
+   "Resurrection body"
+  ]
+ },
+ {
+  "term": "Higby, Bob",
+  "sub": "on eating, sex, and dogs in the new earth",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Two years earlier he had said that three questions of this kind",
+    "section": "Chapter 29",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Animals in the new creation",
+   "New earth"
+  ]
+ },
+ {
+  "term": "Resurrection body",
+  "sub": "eating without hunger",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Hunger is a rendering constraint, and it comes off",
+    "section": "Chapter 29",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "New earth"
   ]
  }
 ]

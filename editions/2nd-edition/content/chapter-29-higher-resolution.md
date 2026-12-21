@@ -118,6 +118,24 @@ Coming down, Jesus told them, *"Tell the vision to no man, until the Son of man 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Luther's Golden Dog" section, added in the Second Edition, December 2026 -->
+
+## Luther's Golden Dog
+
+*This section is new in the upcoming Second Edition.*
+
+Martin Luther had a little dog named Tölpel. Somebody at his table asked him once whether there would be dogs in the kingdom, and he said, "Certainly there will be, for Peter calls that day the time of the restitution of all things." God would create a new heaven and a new earth, he said, and "He will also create new Clownies with skin of gold and hair of pearls." Clownie is what the dog's name means in English. "No animal will eat any other," and even the snakes and toads will be "pleasing and nice to play with."[^c29-luther-dog]
+
+He got a good deal more right than that. Preaching on 1 Corinthians 15, he told his people that the body that rises is a true body of flesh and blood, that God made us male and female and will not change His creature, and that we will play with the sun and the moon and all the creatures.[^c29-luther-body] Up to there he could have written this chapter. Then he took away the table. "For in the resurrection we shall neither eat nor drink nor are given in marriage."[^c29-luther-eat] Eating belonged to what he called the animal life. A body eats because it runs down, and a risen body never runs down, so he said we will be so full of God that we never think of food.
+
+It's a good objection, and he is right about half of it. The need does end. But look at the prototype. On the evening of the resurrection Jesus had a body that could never die again, and He asked, *"Have ye here any meat?"* (Luke 24:41). They gave Him fish and honeycomb, and He ate it in front of them. Peter was still telling people years later that they *"did eat and drink with him after he rose from the dead"* (Acts 10:41). He didn't need the food, and He ate it. Hunger is a rendering constraint, and it comes off. The table is older than hunger. God told Adam, *"Of every tree of the garden thou mayest freely eat"* (Genesis 2:16), before anything had ever died.
+
+Luther's proof was that we will be *"as the angels of God in heaven"* (Matthew 22:30). Jesus said that about marrying, and He said nothing there about eating. When two angels came to Lot's house in Sodom, *"he made them a feast, and did bake unleavened bread, and they did eat"* (Genesis 19:3). Bob Higby put the rest of the answer on my old forum in 2006: "we will not be like the angels in all respects or we would not be human beings! Since there will be a real material New Earth there will be physical realities experienced by redeemed humanity that are not experienced by angels." Two years earlier he had said that three questions of this kind "have continuously popped up in the history of dogma": whether there will be eating, sex, and dogs in the new earth.[^c29-bob-three] Luther answered all three. He said no to the first two and yes to the dogs.
+
+I think that is Plato's floor again (Appendix N). Luther let the body into heaven and then told it not to do what bodies do. But Jesus promised His disciples *"I will not drink henceforth of this fruit of the vine, until that day when I drink it new with you in my Father's kingdom"* (Matthew 26:29), and somebody has to set that table. A woman once told Him that *"the dogs eat of the crumbs which fall from their masters' table"* (Matthew 15:27). If Luther gets his dog, I expect the table will be there too. The other half of his sentence, the marriage, is the next section.
+
+<!-- ED2:END -->
+
 ## The Covenant Companion at the Feast
 
 *"For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in heaven."* (Matthew 22:30)
@@ -222,6 +240,14 @@ The following passages speak to the themes of this chapter and are commended to 
 **The Transfiguration -- the higher resolution shown before the cross:** Matt. 17:1-9; Mark 9:2-10; Luke 9:28-36; John 1:14; Ex. 33:20; Ex. 34:29; Deut. 18:15; Heb. 10:20; 2 Pet. 1:15-19; Rom. 12:2; 2 Cor. 3:18; Phil. 3:21.
 
 <!-- ED2:END -->
+
+[^c29-luther-dog]: Luther at table, in Preserved Smith, *The Life and Letters of Martin Luther* (Boston: Houghton Mifflin, 1911), 362-63. Written down by his students. Peter's words are in Acts 3:21. *New in the upcoming Second Edition.*
+
+[^c29-luther-body]: Luther's sermons on 1 Corinthians 15, first printed in 1534, on verses 35-38 and 42-44, in *Sämmtliche Schriften*, vol. 8 (St. Louis: Concordia, 1892). Given here in paraphrase. *New in the upcoming Second Edition.*
+
+[^c29-luther-eat]: Luther, *Commentary on Genesis*, vol. 1, *Luther on the Creation*, trans. John Nicholas Lenker (1904), on 2:17. He says it again on 1:26. *New in the upcoming Second Edition.*
+
+[^c29-bob-three]: Robert R. Higby, posts on the Pristine Grace forum: February 28, 2006, thread "reproduction in new heaven and earth"; April 28, 2004, thread "Van Impe and Pets In Heaven!" Of the pets he said that God "has not revealed anything whatsoever about the issue" (April 29, 2004). *New in the upcoming Second Edition.*
 
 [^c29-reymond-cloud]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 15, "The Supernatural Christ of History," in the section on the Transfiguration, "The Voice from the Cloud." *New in the upcoming Second Edition.*
 
