@@ -532,6 +532,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 45:22 - App. I (Ed. 2)
 - Isaiah 45:23 - App. A3 (Ed. 2)
 - Isaiah 45:24 - App. A3 (Ed. 2)
+- Isaiah 45:25 - Ch. 15 (Ed. 2)
 - Isaiah 46:4 - Ch. 17 (Ed. 2)
 - Isaiah 46:10 - Ch. 1, Ch. 5, Ch. 19 (Ed. 2), App. A1 (Ed. 2), App. A11, App. J (Ed. 2)
 - Isaiah 46:11 - Ch. 5 (Ed. 2)
@@ -545,6 +546,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 53:10 - App. A1 (Ed. 2)
 - Isaiah 53:12 - App. I (Ed. 2)
 - Isaiah 54:5 - Ch. 9, App. A1 (Ed. 2)
+- Isaiah 54:17 - Ch. 15 (Ed. 2)
 - Isaiah 55:7 - Ch. 25 (Ed. 2)
 - Isaiah 55:8 - Ch. 25 (Ed. 2)
 - Isaiah 55:8-9 - App. A12
@@ -614,6 +616,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Daniel 7:22 - App. I
 - Daniel 8:13 - App. A3 (Ed. 2)
 - Daniel 8:21-23 - App. A3 (Ed. 2)
+- Daniel 9:24 - Ch. 15 (Ed. 2)
 - Daniel 12:2 - Ch. 28, App. A1, App. A3 (Ed. 2), App. A6, App. A6 (Ed. 2), App. I
 
 **Hosea**
@@ -668,6 +671,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 1:21 - Ch. 25, App. A3 (Ed. 2)
 - Matthew 2:13-14 - App. A8 (Ed. 2)
 - Matthew 3:9 - App. A5 (Ed. 2)
+- Matthew 3:15 - Ch. 15 (Ed. 2)
 - Matthew 3:16-17 - Ch. 6 (Ed. 2)
 - Matthew 3:17 - Ch. 6 (Ed. 2)
 - Matthew 4:1 - Ch. 13 (Ed. 2)
@@ -912,7 +916,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 16:26 - Ch. 28 (Ed. 2), App. A3 (Ed. 2)
 - Luke 16:28-31 - App. A9 (Ed. 2)
 - Luke 16:31 - App. H (Ed. 2)
-- Luke 17:10 - App. A3 (Ed. 2)
+- Luke 17:10 - Ch. 15 (Ed. 2), App. A3 (Ed. 2)
 - Luke 17:21 - Ch. 27
 - Luke 18:9-14 - App. A7, App. N (Ed. 2)
 - Luke 18:10-14 - Ch. 14
@@ -1072,7 +1076,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 17:20 - App. A5 (Ed. 2)
 - John 17:21 - Ch. 6 (Ed. 2), Ch. 30 (Ed. 2)
 - John 17:23 - Ch. 6 (Ed. 2)
-- John 17:24 - Ch. 6 (Ed. 2), App. J (Ed. 2)
+- John 17:24 - Ch. 6 (Ed. 2), Ch. 15 (Ed. 2), App. J (Ed. 2)
 - John 17:26 - Ch. 6 (Ed. 2)
 - John 18:36 - Ch. 27, App. A8 (Ed. 2)
 - John 19:11 - Ch. 14, Ch. 14 (Ed. 2), App. N (Ed. 2)
@@ -1219,6 +1223,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 3:10-12 - Ch. 25
 - Romans 3:18 - App. A9 (Ed. 2)
 - Romans 3:20 - Ch. 19 (Ed. 2), App. A3 (Ed. 2)
+- Romans 3:21 - Ch. 15 (Ed. 2)
 - Romans 3:22 - App. A3 (Ed. 2)
 - Romans 3:23 - Ch. 14
 - Romans 3:24 - Ch. 15 (Ed. 2)
@@ -1551,6 +1556,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:15 - Ch. 15 (Ed. 2)
 - Galatians 3:16 - App. A8 (Ed. 2)
 - Galatians 3:19 - Ch. 8, Ch. 20, App. I (Ed. 2)
+- Galatians 3:21 - Ch. 15 (Ed. 2)
 - Galatians 3:24 - Ch. 8, Ch. 20
 - Galatians 3:25 - Ch. 20
 - Galatians 3:27 - App. A3 (Ed. 2)
@@ -1558,6 +1564,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:28-29 - Ch. 27, App. A6
 - Galatians 3:29 - App. A8 (Ed. 2)
 - Galatians 4:4 - Ch. 2 (Ed. 2)
+- Galatians 4:4-5 - Ch. 15 (Ed. 2)
 - Galatians 4:5 - App. A1
 - Galatians 4:6 - Ch. 15, App. I (Ed. 2), App. J (Ed. 2)
 - Galatians 4:8-9 - App. I (Ed. 2)
@@ -1866,6 +1873,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 10:1 - Ch. 9
 - Hebrews 10:5 - Ch. 9 (Ed. 2)
 - Hebrews 10:5-10 - App. N (Ed. 2)
+- Hebrews 10:7 - Ch. 15 (Ed. 2)
 - Hebrews 10:11-12 - Ch. 10 (Ed. 2)
 - Hebrews 10:12 - App. A3 (Ed. 2)
 - Hebrews 10:14 - Ch. 14, Ch. 15 (Ed. 2), Ch. 18, Ch. 18 (Ed. 2), App. A3 (Ed. 2)

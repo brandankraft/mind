@@ -23,7 +23,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Accountability (distinguished from responsibility).** The doctrine that sinners are answerable to God for their sin and rebellion, but are not duty-bound to savingly believe a gospel that was never intended for them. See Chapter 19.
 
-**Active obedience.** Christ's perfect obedience to the Father's will across His entire life under the law, not merely His death. This obedience is imputed to the elect as the positive righteousness required by the law's "do this and live." See Chapter 15 and Appendix A1.
+**Active obedience.** Christ's perfect obedience to the Father's will across His entire life under the law, not merely His death. This obedience is imputed to the elect as the positive righteousness required by the law's "do this and live." It is far more than law-keeping. It takes in His faithfulness to the covenant of redemption and His obedience to the Father in everything, and it is counted to the elect as the righteousness of God Himself. See Chapter 15 and Appendix A1. *Revised in the upcoming Second Edition.*
 
 <!-- ED2:START -->
 
@@ -1928,6 +1928,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Original pollution.** See *Inherited sin (original pollution)*. The corrupt nature, authored directly in each person rather than inherited from Adam -- temporary firmware in the elect, permanent in the reprobate. See Inherited sin (original pollution), Original sin, Inherited guilt, and Chapters 11 and 12.
 
 **Original sin.** Traditionally, the guilt and corruption all humanity inherits from Adam's first transgression. The framework keeps the term and recasts it. Adam's fall was a revealing, not a manufacturing -- it disclosed the sinful nature the Author had already installed, *"in the day that thou eatest"* (Genesis 2:17), not *"if."* Read that way, original sin is the picture of how the *elect* fall: authored sinful, brought to the moment their sinfulness is revealed to them, and made to recognize that they are truly sinners who cannot save themselves -- *"for by the law is the knowledge of sin"* (Romans 3:20). The reprobate do not have original sin in this sense. They were authored in permanent sin, never revealed to themselves, never brought to recognize what they are, and never redeemed. One fall in Adam as the picture; two seeds underneath it. See Adam created sinful (not righteous), Inherited sin (original pollution), Inherited guilt, Two seeds, Firmware, and Chapters 11 and 12.
+
+<!-- ED2:START -->
+
+**Osiander, Andreas.** Lutheran theologian (1498-1552), who taught in 1550 that a believer is righteous because the divine nature of Christ lives in him. John Calvin answered him in the *Institutes*. The framework stands with Calvin that the righteousness of Christ is counted to His people and never poured into them. See Imputation, Extra nos, Active obedience, and Chapter 15. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 

@@ -205,6 +205,28 @@ And this is the rest of the answer for the man lying awake at night, because for
 
 It is His *name*. Not a title He earned late, not a role He performs on request. The LORD our righteousness. And the name was given through Jeremiah six hundred years before Bethlehem, because the righteousness, like the justification it secures, was never waiting on time.
 
+<!-- ED2:START "More Than Sinai" section, added in the Second Edition, December 2026 -->
+
+## More Than Sinai
+
+*This section is new in the upcoming Second Edition.*
+
+I said that Christ's obedience was far more than keeping the law of Moses. I want to say how much more, because it's what His people are wearing.
+
+In December of 2004 the men on my forum were arguing about it. Some said that only His death is counted to us. Others said that He earned our righteousness by keeping Moses. I wrote one morning that I'd been "thinking about this all night - even woke up early and couldn't go back to sleep," and in that same post I gave Modified Covenant Theology its name (Appendix T). Three days later Bob Higby wrote, "Not in a million years do I believe that the just life of Christ imputed consists of mere conformity to external law." He called the law-keeping "a very meager portion of the human side of it."[^c15-bob-sinai] I've believed that ever since.
+
+Christ did keep the law. He was *"made under the law, to redeem them that were under the law"* (Galatians 4:4-5), and He never broke a word of it. His people owed that, and He paid it. But the law can't measure Him. When a man has done everything he was commanded, the most he can say is, *"we have done that which was our duty to do"* (Luke 17:10). No commandment at Sinai told anybody to leave heaven, or to be made sin for the people who hated Him. Moses never commanded John's baptism either, and Jesus went down into the water and said, *"thus it becometh us to fulfil all righteousness"* (Matthew 3:15).
+
+It didn't start at Bethlehem. Before the world began, the Son agreed to everything He would do for us (Chapter 7). *"Lo, I come (in the volume of the book it is written of me,) to do thy will, O God"* (Hebrews 10:7). In 2004 I called that "a DIVINE obedience."[^c15-brandan-sinai] Today I'd call the eternal side of it faithfulness. As God He was under nobody's command, so when He kept that covenant, God was keeping His own word (Appendix A1). Then He became a man and came under command, and as a man He obeyed to the end. One Person did both, and all of it is counted to His people.
+
+That's why Paul calls it *"the righteousness of God without the law"* (Romans 3:21). He says that *"if there had been a law given which could have given life, verily righteousness should have been by the law"* (Galatians 3:21). Daniel was told that the Messiah would *"bring in everlasting righteousness"* (Daniel 9:24), and God says of His servants, *"their righteousness is of me"* (Isaiah 54:17).
+
+Somebody will hear that and think I'm saying we become divine. A Lutheran named Andreas Osiander taught something like that in 1550. He said that we're righteous because Christ's divine nature lives in us, and John Calvin answered him at length.[^c15-osiander] I'm with Calvin. This righteousness is counted to us, and it's never poured into us. Bob said it the same week: "Christ's DIVINE righteousness will never be infused into us." A bride wears the dress. She doesn't turn into it.
+
+If all I had was a perfect record of rules kept, I'd be thankful for it, and it would be a servant's record. What I have is the righteousness of the Son. The Father loved Him *"before the foundation of the world"* (John 17:24), and when He looks at me, that's who He sees. *"In the LORD shall all the seed of Israel be justified, and shall glory"* (Isaiah 45:25).
+
+<!-- ED2:END -->
+
 <!-- ED2:START "Grace and the Gifts of Grace" section, added in the Second Edition, December 2026 -->
 
 ## Grace and the Gifts of Grace
@@ -367,5 +389,11 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c15-gill-bond]: Gill, *Body of Doctrinal Divinity*, Book II, chap. 4. *New in the upcoming Second Edition.*
 
 [^c15-gill-testament]: Gill, *Body of Doctrinal Divinity*, Book II, chap. 13, "Of Christ, the Testator of the Covenant." *New in the upcoming Second Edition.*
+
+[^c15-bob-sinai]: Brandan Kraft, post on the Pristine Grace forum, December 9, 2004; Bob Higby, post of December 12, 2004, both in the thread "active/passive obedience." Bob's words on infusion, quoted below, are from the same post. *New in the upcoming Second Edition.*
+
+[^c15-brandan-sinai]: Brandan Kraft, post on the Pristine Grace forum, December 13, 2004, thread "active/passive obedience": "It was a DIVINE obedience - obedience to the Father's will in everything. It involved the obedience found in the covenant of redemption." *New in the upcoming Second Edition.*
+
+[^c15-osiander]: Andreas Osiander, *De Justificatione* (1550); John Calvin, *Institutes of the Christian Religion* III.11.5-12. *New in the upcoming Second Edition.*
 
 [^c15-brandan-heresy]: Brandan Kraft, post on the Pristine Grace forum, July 19, 2004, thread "The Ultimate 'Anti-Duty-Faith' Thread." *New in the upcoming Second Edition.*
