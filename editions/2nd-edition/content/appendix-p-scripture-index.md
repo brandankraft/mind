@@ -161,6 +161,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Leviticus 10:1-2 - App. A5 (Ed. 2)
 - Leviticus 16:5 - App. A3 (Ed. 2)
 - Leviticus 16:22 - Ch. 9
+- Leviticus 16:29 - App. A10 (Ed. 2)
 - Leviticus 18:6 - App. A9 (Ed. 2)
 - Leviticus 18:9 - App. A9 (Ed. 2)
 - Leviticus 18:12 - App. A9 (Ed. 2)
@@ -726,6 +727,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 8:32 - App. A9 (Ed. 2)
 - Matthew 9:12 - App. A7
 - Matthew 9:15 - App. A10 (Ed. 2)
+- Matthew 9:17 - App. A10 (Ed. 2)
 - Matthew 9:36 - Ch. 30 (Ed. 2)
 - Matthew 10:15 - App. A6
 - Matthew 10:23 - App. A8 (Ed. 2)
@@ -840,6 +842,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 28:18 - Ch. 27
 - Matthew 28:19 - Ch. 6
 - Matthew 28:19-20 - App. A5
+- Matthew 28:20 - App. A10 (Ed. 2)
 
 **Mark**
 
@@ -1078,6 +1081,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 16:12-13 - Ch. 9
 - John 16:13-14 - App. A4 (Ed. 2)
 - John 16:15 - App. A1 (Ed. 2)
+- John 16:22 - App. A10 (Ed. 2)
 - John 16:23 - App. A9 (Ed. 2)
 - John 16:32 - App. A3 (Ed. 2)
 - John 17:3 - Ch. 6 (Ed. 2)
@@ -1213,6 +1217,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 20:33-34 - App. A5
 - Acts 20:34-35 - App. A5 (Ed. 2)
 - Acts 21:9 - Ch. 24
+- Acts 21:20 - App. A10 (Ed. 2)
 - Acts 22:12 - Ch. 22 (Ed. 2)
 - Acts 22:16 - Ch. 22 (Ed. 2)
 - Acts 26:8 - App. H (Ed. 2)
@@ -1883,6 +1888,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 8:5 - App. A5 (Ed. 2)
 - Hebrews 8:6-7 - App. I (Ed. 2)
 - Hebrews 8:10 - Ch. 20
+- Hebrews 9:10 - App. A10 (Ed. 2)
 - Hebrews 9:12 - Ch. 2, Ch. 6, Ch. 15, Ch. 25
 - Hebrews 9:14 - Ch. 17 (Ed. 2)
 - Hebrews 9:15-17 - Ch. 15 (Ed. 2)

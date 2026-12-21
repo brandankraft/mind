@@ -416,15 +416,19 @@ Paul also tells us who teaches a man to live this way. *"For the grace of God th
 
 *This section is new in the upcoming Second Edition.*
 
-Jesus said, *"Moreover when ye fast,"* and He didn't say *if* (Matthew 6:16). He took it for granted that His people would do it. When John's disciples asked why His disciples didn't fast, He said that nobody mourns at a wedding: *"but the days will come, when the bridegroom shall be taken from them, and then shall they fast"* (Matthew 9:15). We live in those days.
+Jesus said, *"Moreover when ye fast,"* and He didn't say *if* (Matthew 6:16). He was talking to Jews who still kept the law, and in the same sermon He told them how to bring a gift to the altar (Matthew 5:23-24). When John's disciples asked why His disciples didn't fast, He said that nobody mourns at a wedding: *"but the days will come, when the bridegroom shall be taken from them, and then shall they fast"* (Matthew 9:15). Bob Higby believed that those days were the ones between the cross and the empty tomb.[^a10-bob-fasting] Jesus told the same men, *"ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you"* (John 16:22). The Bridegroom came back, and He said, *"I am with you alway"* (Matthew 28:20).
 
 He also told us how. *"But thou, when thou fastest, anoint thine head, and wash thy face; That thou appear not unto men to fast, but unto thy Father which is in secret"* (Matthew 6:17-18). The hypocrites fasted to be seen, and Jesus said that being seen was all the reward they would get. A fast is between a man and his Father.
 
-The church at Antioch fasted while they sought the Lord, and then they sent Barnabas and Saul out with prayer and fasting (Acts 13:2-3). When Paul and Barnabas ordained elders, they *"had prayed with fasting"* (Acts 14:23). Nobody in the New Testament fasts to change God's mind, and nobody earns anything by it. It's a way of setting the body's wants aside for a while so that a man can give himself to the Lord. Paul warned against the kind of *"neglecting of the body"* that only looks holy (Colossians 2:23), and Scripture never sets a day or a number. As I said in Chapter 21, it's a matter of liberty.
+The church at Antioch fasted while they sought the Lord, and then they sent Barnabas and Saul out with prayer and fasting (Acts 13:2-3). When Paul and Barnabas ordained elders, they *"had prayed with fasting"* (Acts 14:23). Nobody in the New Testament fasts to change God's mind, and nobody earns anything by it. It's a way of setting the body's wants aside for a while so that a man can give himself to the Lord. Paul warned against the kind of *"neglecting of the body"* that only looks holy (Colossians 2:23), and the New Testament never sets a day or a number. As I said in Chapter 21, it's a matter of liberty.
+
+A case can be made that the church carried this over from the old covenant. The law commanded one fast, on the day of atonement, when Israel was to *"afflict your souls"* (Leviticus 16:29), and Christ has made that atonement. The first believers were Jews who had fasted all their lives, and they were still learning what the gospel had done. They kept going to the temple, and years later there were thousands of them *"all zealous of the law"* (Acts 21:20). I said in Chapter 22 that they brought water baptism with them the same way, and that the Spirit was patient with them. Hebrews puts the two together. It says that the old worship *"stood only in meats and drinks, and divers washings, and carnal ordinances, imposed on them until the time of reformation"* (Hebrews 9:10), and the word for *washings* is the word for baptisms.
+
+When Jesus was asked about fasting, the next thing He talked about was new wine: *"Neither do men put new wine into old bottles"* (Matthew 9:17). And no letter to the churches ever commands a fast. So if you never fast, you haven't failed at anything.
 
 God also told Israel what kind of fast He wants most. *"Is not this the fast that I have chosen? to loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke? Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house?"* (Isaiah 58:6-7). A man who skips a meal and still won't feed his neighbor has missed the point of the meal he skipped.
 
-**For further study:** 2 Sam. 12:16-23; Ezra 8:21-23; Neh. 1:4; Esther 4:16; Ps. 35:13; Isa. 58:1-12; Joel 2:12-13; Jonah 3:5-10; Matt. 4:1-2; Matt. 6:16-18; Matt. 9:14-15; Luke 2:37; Luke 18:12; Acts 13:2-3; Acts 14:23; Col. 2:20-23.
+**For further study:** Lev. 16:29-31; 2 Sam. 12:16-23; Ezra 8:21-23; Neh. 1:4; Esther 4:16; Ps. 35:13; Isa. 58:1-12; Joel 2:12-13; Jonah 3:5-10; Matt. 4:1-2; Matt. 6:16-18; Matt. 9:14-15; Luke 2:37; Luke 18:12; Acts 13:2-3; Acts 14:23; Col. 2:20-23.
 
 <!-- ED2:END -->
 
@@ -539,6 +543,8 @@ The Christian inside this framework does not have to wait for heaven to be amaze
 ## A Final Word
 
 The Christian life inside the framework is a walk under the watchful eye of a Father who authored every step. The doubts are authored, the grief, the comfort. The cautions against weaponizing theology are authored too, and they cut the closest, because they cut the writer.
+
+[^a10-bob-fasting]: Bob Higby, post on the Pristine Grace forum, August 13, 2006, thread "Fasting": "Christ's prophecy that his disciples would fast in his absence refers to the days between his death and resurrection--and no other." *New in the upcoming Second Edition.*
 
 [^a10-irenaeus-know]: Irenaeus, *Against Heresies*, Book I, chap. 21, sect. 4, trans. Alexander Roberts and William Rambaut. *New in the upcoming Second Edition.*
 
