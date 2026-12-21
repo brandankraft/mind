@@ -252,6 +252,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Samuel 2:6-7 - Ch. 13
 - 1 Samuel 2:7 - App. A8
 - 1 Samuel 2:8 - App. A1 (Ed. 2)
+- 1 Samuel 2:25 - Ch. 19 (Ed. 2)
 - 1 Samuel 9:21 - App. A1 (Ed. 2)
 - 1 Samuel 15:11 - App. A1 (Ed. 2)
 - 1 Samuel 15:29 - App. A1 (Ed. 2)
@@ -368,6 +369,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Psalm**
 
 - Psalm 1:2 - App. J (Ed. 2)
+- Psalm 2:4 - Ch. 19 (Ed. 2)
 - Psalm 2:7 - App. A1
 - Psalm 5:5 - App. N
 - Psalm 6:5 - App. A6 (Ed. 2)
