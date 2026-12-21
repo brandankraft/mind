@@ -2047,10 +2047,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 1 John 1:5 - Ch. 13 (Ed. 2)
 - 1 John 1:7 - Ch. 14
-- 1 John 1:8 - Ch. 18 (Ed. 2)
+- 1 John 1:8 - Ch. 18 (Ed. 2), Ch. 21 (Ed. 2)
 - 1 John 1:9 - Ch. 15 (Ed. 2), App. A10 (Ed. 2)
-- 1 John 2:1 - Ch. 15 (Ed. 2), App. A10 (Ed. 2)
+- 1 John 2:1 - Ch. 15 (Ed. 2), Ch. 21 (Ed. 2), App. A10 (Ed. 2)
 - 1 John 2:2 - App. A1, App. A3 (Ed. 2), App. I (Ed. 2)
+- 1 John 2:3 - Ch. 21 (Ed. 2)
 - 1 John 2:18 - App. A6
 - 1 John 2:19 - App. A3 (Ed. 2)
 - 1 John 2:27 - Ch. 20
@@ -2061,6 +2062,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 3:12 - Ch. 12 (Ed. 2)
 - 1 John 3:14 - Ch. 23 (Ed. 2), Ch. 30
 - 1 John 3:20 - Ch. 17 (Ed. 2)
+- 1 John 3:23 - Ch. 21 (Ed. 2)
 - 1 John 4:1 - App. A12
 - 1 John 4:2 - Ch. 30 (Ed. 2)
 - 1 John 4:4 - App. A2
@@ -2073,7 +2075,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 5:3 - Ch. 20 (Ed. 2)
 - 1 John 5:7 - Ch. 6
 - 1 John 5:10 - App. A4 (Ed. 2)
-- 1 John 5:13 - App. A3
+- 1 John 5:13 - Ch. 21 (Ed. 2), App. A3
 - 1 John 5:14 - App. A9 (Ed. 2)
 - 1 John 5:20 - App. A1 (Ed. 2)
 

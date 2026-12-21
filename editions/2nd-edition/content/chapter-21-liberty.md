@@ -306,6 +306,16 @@ If someone's heart is unchanged by the Spirit, no amount of law will make them g
 
 I understand the weight of this objection. James has been in the canon for two thousand years, and "faith without works is dead" is one of the most quoted verses in the New Testament. I'm not dismissing it. I'm asking where it sits in relation to the clearest voices in Scripture. James 2:17 is the most weaponized verse in every system that wants to graft human effort quietly back into the assurance of salvation. And as we'll develop more fully in Chapter 26, James is the weakest self-authenticating book in the canon, the one Luther called "an epistle of straw," and the one most consistently used to override the clearest statements of the homologoumena. Paul says, repeatedly, across multiple letters, in the clearest possible language, that justification is by faith apart from works (Romans 4:5). That the righteousness of Christ is imputed, not earned. That your works are filthy rags (Isaiah 64:6). You don't use James to override Romans. You use Romans to interpret James. And when you do, "faith without works is dead" becomes a description of what false profession looks like from the outside, not a condition placed on the believer's assurance. Your assurance rests on Christ's work, not yours. If you look at your works for assurance, you'll despair. Assurance comes from looking at Christ, not at yourself.
 
+<!-- ED2:START "hereby we do know" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"John says, 'hereby we do know that we know him, if we keep his commandments.' That's assurance by obedience, and you can't call 1 John straw."**
+
+No, I can't, and I won't. John is one of the clearest voices in the canon, and his words have to be heard on their own. John tells us what his commandments are before the letter is over: *"And this is his commandment, That we should believe on the name of his Son Jesus Christ, and love one another, as he gave us commandment"* (1 John 3:23). Believe on Christ, and love His people. That's the whole list. It isn't Sinai, and it isn't a ladder. The same John says, *"If we say that we have no sin, we deceive ourselves"* (1 John 1:8), so keeping His commandments can't mean keeping them perfectly, and he tells the man who sins that *"we have an advocate with the Father, Jesus Christ the righteous"* (1 John 2:1). Gill says that what John gives us here is *"not the knowledge itself, but the knowledge of that knowledge."*[^c21-gill-know] Love is what a believer looks like, and it was never what made him one. And John wrote the whole letter to the man who already believes: *"These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life"* (1 John 5:13). He wrote so that we may know, and he pointed us to Christ to know it.
+
+<!-- ED2:END -->
+
 **"Prayer under sovereignty is just fatalism dressed up."**
 
 Fatalism says "nothing matters, so do nothing." Sovereignty says "everything matters, because the Author wrote it all." The character in the novel who talks to the Author isn't engaging in a meaningless exercise. The conversation is part of the story. God ordained the prayer AND the answer AND the relationship that grows through the praying. Fatalism removes meaning. Sovereignty infuses it. The pray-er knows that God didn't need the prayer. But God wanted the communion. And so did the pray-er. That's not fatalism. That's love.
@@ -378,3 +388,5 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c21-brandan-assurance]: Brandan Kraft, posts on the Pristine Grace forum, April 10 and 11, 2006, thread "What is 'Dead Faith?'", and January 25 and 31, 2007, thread "What is Assurance?" *New in the upcoming Second Edition.*
 
 [^c21-bob-chairs]: Bob Higby, post on the Pristine Grace forum, January 29, 2007, thread "What is Assurance?" *New in the upcoming Second Edition.*
+
+[^c21-gill-know]: John Gill, *Exposition of the Old and New Testaments*, on 1 John 2:3. *New in the upcoming Second Edition.*
