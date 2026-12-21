@@ -1376,7 +1376,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 11:13 - App. A5 (Ed. 2)
 - Romans 11:18 - App. A8 (Ed. 2)
 - Romans 11:25-26 - App. A6 (Ed. 2)
+- Romans 11:26 - App. A3 (Ed. 2)
 - Romans 11:29 - App. A1 (Ed. 2)
+- Romans 11:30-31 - App. A3 (Ed. 2)
+- Romans 11:32 - App. A3 (Ed. 2)
 - Romans 11:33-34 - Ch. 6 (Ed. 2)
 - Romans 11:33-36 - App. A12
 - Romans 11:34 - Ch. 17
