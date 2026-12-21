@@ -295,6 +295,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Berkeley, George.** Irish bishop and philosopher (1685-1753) who taught that things exist because they are perceived: *esse est percipi*. The framework agrees that matter depends on mind, and it says that things exist because they are authored. Berkeley's God keeps the tree in steady order, but Berkeley never says why the tree matters to Him. See Idealism, Operational idealism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Berkhof, Louis.** Dutch-American Reformed theologian (1873-1957), who taught at Calvin Theological Seminary for almost forty years and wrote *Systematic Theology*, the standard Reformed textbook for most of the twentieth century. He was an infralapsarian who affirmed common grace, the well-meant offer, a covenant of works, infant baptism and progressive sanctification, and he said that God permits evil. The framework rejects each of those. It agrees with him that the new birth is God's immediate act, because the Word as an instrument "has no effect on the dead," and it shares his amillennialism. In the charts of Appendix I he speaks for the Reformed mainstream. See Common grace, Covenant of works, Immediate regeneration, Infralapsarianism, Well-meant offer, Hoeksema, Herman, and Appendix I. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -324,6 +330,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Blessedness.** The condition of the one to whom God has chosen to be gracious. *"Blessed is the man unto whom the LORD imputeth not iniquity"* (Psalm 32:2). In the framework blessedness is not a reward for performance but the felt edge of imputation: the non-reckoning of sin to the elect, decreed in eternity and rendered into experience. The blessed man is blessed because of a transaction settled in the Mind of God before he drew breath. See Imputation, Justification from eternity, Double imputation, and Chapter 15.
 
 **Boot parameters.** The deepest presuppositions installed in a person's subconscious, beneath conscious awareness. They determine how all incoming information is processed. In the unregenerate, the boot parameters are corrupt. In regeneration, the Spirit flashes the firmware and overwrites the boot parameters. See Chapters 16 and 25.
+
+<!-- ED2:START -->
+
+**Brinsmead, Robert.** Australian writer (born 1933) whose magazine *Present Truth* turned many readers in the 1970s from law-based religion toward justification by faith. The author never drew on him directly, but he learned from men who had. Brinsmead's theology turned liberal in the early 1980s, and the thanks in this book are for the early work. See Justification, Legalism, and the Acknowledgments. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -735,6 +747,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Edwards, Jonathan.** New England pastor and theologian (1703-1758), the one figure in Reformed history who came close to operational idealism. In his private notebooks he wrote that physical things are essentially ideas in God's mind and that God creates the world anew every moment. He never built a system on it, and his heirs left it in the drawer. The author read those writings only after the framework was built. The framework also honors his *Religious Affections* (1746), and it rejects the line he drew in *Freedom of the Will* (1754) between natural and moral ability. See Operational idealism, Natural and moral ability, Chapter 19, and Appendices E and J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Effectual calling.** In MCT, absorbed into regeneration. The means the Spirit uses to accomplish the firmware flash. Not a separate step but the means side of the same event. See Chapter 15.
 
 **Egalitarianism.** The position that men and women have identical roles in the church. Rejected on the basis of 1 Timothy 2:12-13. See Chapter 24.
@@ -802,6 +820,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Erasmus, Desiderius.** Dutch humanist scholar (c. 1466-1536) who edited the Greek New Testament that became the basis of the Textus Receptus. In *On the Freedom of the Will* (1524) he defended free will against Luther and said he would go over to the Skeptics if Scripture and the church allowed it. Luther answered in *The Bondage of the Will* (1525): "Take away assertions, and you take away Christianity." The framework reads their quarrel as the paradox controversy four centuries early, with Erasmus where Van Til stood and Luther where Clark stood. See Paradox theology, Clark, Gordon, Van Til, Cornelius, Textus Receptus, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Erkel, Darryl.** Writer whose articles on Pristine Grace shaped the author's view of the church more than any other single influence. He argued for a gathering where every member takes part, and he preferred the house to the church building. See Participatory ecclesiology, Ekklesia, Altar call, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1167,6 +1191,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Hegel, G. W. F.** German philosopher (1770-1831) who taught that an Absolute Spirit becomes aware of itself through history. The framework rejects it. That Spirit is no Person, and it never loves anyone. His system became the backbone of liberal Protestant theology, and the Reformed world threw out idealism along with him. See Idealism, Operational idealism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Hegeomai.** Greek word translated "rule" in Hebrews 13:17. It means to lead or guide, not to command or exercise institutional authority. See Chapter 23.
 
 **Helel.** Hebrew word in Isaiah 14:12, meaning "shining one." A title for the king of Babylon, not a proper name for a pre-temporal angel. The Lucifer myth is built on decontextualized reading. See Chapter 13.
@@ -1207,6 +1237,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Higby, Bob.** Robert R. Higby, the author's friend and teacher, and the greatest theological influence on his life. He found the author's church in an online house church directory and showed up that Sunday. The author told him that he was a supralapsarian, and Bob said, "Me too." He posted on the author's forum under the name "BillTwisse," wrote "A Shut Door," and wrote the Foreword to this book. The author learned from him the two seeds, the creation of Satan as evil, the problem with federal headship, the theology of the Dead Sea Scrolls, and the Greek philosophy at the bottom of everything in Christendom. The Epilogue says it in five words: "Bob gave me the bricks." See Two seeds, Dead Sea Scrolls, Law of Plato, MCT (Modified Covenant Theology), the Foreword, and the Epilogue. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Higher calling.** The belief that church work is holier than other work. The framework rejects it as a Platonic costume, because God authored the carpenter's bench and the pulpit alike. See Costume (Platonic) and Appendix N, Costume 27. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1231,6 +1267,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Hodge, Charles.** Presbyterian theologian (1797-1878) who taught at Princeton and wrote a three-volume *Systematic Theology*. He judged that Edwards's doctrine of continued creation "in its consequences, is essentially pantheistic." The framework answers that the Thinker is never His thought, so the Creator and the creature stay distinct with no gap between them. Hodge also taught common grace, which the framework denies. See Pantheism, Common grace, Edwards, Jonathan, Chapter 19, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Hoeksema, Herman.** Dutch-American pastor and theologian (1886-1965), a founder of the Protestant Reformed Churches and author of *Reformed Dogmatics*. In 1924 he refused the three points on common grace adopted by the Christian Reformed Church, and it cost him his place there. He was a supralapsarian who held justification from eternity in God's decree, denied the well-meant offer, and rejected the covenant of works. He taught that God's covenant is a living friendship with His elect. He also defended Gordon Clark against Van Til. The framework stands with him on all of that and parts with him on infant baptism, faith as a duty, progressive sanctification and federal headship. He wrote, "Before the face of God there is no Arminian," and Chapter 30 stands with him there too. See Common grace, Counsel of peace, Engelsma, David J., Supralapsarianism, Well-meant offer, Clark, Gordon, Appendix I, and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1250,6 +1292,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Homoousios / Homoiousios.** Greek, "of the same substance" and "of like substance." The Council of Nicaea (325) confessed the Son *homoousios* with the Father against Arius. A party later in the fourth century proposed *homoiousios*, and the church refused it, because a Son who is only like God is not God. The Cappadocians later stated the doctrine as one *ousia*, "being," in three *hypostaseis*, "persons." The framework confesses the Son *homoousios* with the Father and parts with Nicaea only on eternal generation. See Nicaea, Council of / Nicene Creed, Eternal generation, Arius / Arianism, Trinity, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Horton, Michael.** Contemporary American Reformed theologian. In 2016 he warned that Edwards's idealism leans toward panentheism and leaves God as the only one who really acts. The framework answers that creatures truly act inside the story their Author is telling, and that God doesn't depend on the story. See Panentheism, Creation out of nothing, Edwards, Jonathan, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1537,6 +1585,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Kraft, Brandan.** The author of this book (born 1975), so this definition may be biased. He is a computer programmer from Potosi, Missouri, with no seminary degree. He founded Pristine Grace, gave Modified Covenant Theology its name in 2004, and spent about thirty years finding out that everything he believed came from one sentence. See The sentence, Operational idealism, MCT (Modified Covenant Theology), Campless, Wretched man, the, and Appendix T. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Kuriakon.** Greek word meaning "the Lord's house," from which "church" derives. Distinguished from ekklesia. See Chapter 23.
 
 <!-- ED2:START -->
@@ -1634,6 +1688,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Magisterium.** The teaching office of the Roman Catholic Church, the pope and the bishops in communion with him, which Rome holds alone gives the authentic interpretation of Scripture and Tradition. The framework rejects it. Scripture authenticates itself to the regenerate reader, and an office that claims the last word over the text has put itself in Moses' seat, the place Christ said the scribes and the Pharisees had taken (Matthew 23:2). See Sacred Tradition, Papacy, Ex cathedra, Sola Scriptura, Self-authentication, and Appendix M. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Mahan, Henry.** Sovereign grace Baptist preacher (1926-2019), called as pastor of Thirteenth Street Baptist Church in Ashland, Kentucky, when it was formed in 1955. He served there for about half a century, and he preached Christ crucified as the news of a finished work. He used to say, "You don't get to Christ by doctrine. You get to doctrine by Christ." He also asked the question that Chapter 30 can't shake: "Where can I go this Lord's Day and hear the mercy of God and not the mechanics of grace?" The framework honors him for keeping the gospel audible, and it adds that the cross also secured everything still ahead of the saints. See Gospel, Gatekeeping, Fortner, Don, and Chapters 6, 27, and 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2237,6 +2297,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Reisinger, John.** American Baptist preacher (1920/24-2018) and a pioneer of New Covenant Theology. His periodical *Sound of Grace* helped the author early on. It was the bridge he walked from Dispensationalism into New Covenant Theology, and from there into Modified Covenant Theology. See New Covenant Theology (NCT), MCT (Modified Covenant Theology), Dispensationalism, and the Acknowledgments. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Relics.** The bodies, bones and belongings of saints, kept and venerated by Rome, the Eastern Orthodox, and the Copts and the other Oriental churches. The framework rejects the veneration of relics as the visible standing in for the invisible. When Israel burned incense to the brass serpent that Moses made, Hezekiah broke it in pieces and called it *"Nehushtan"* (2 Kings 18:4), a thing of brass, although God Himself had commanded it to be made. See Icon, Veneration, Canonization, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2316,6 +2382,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Rutherford, Samuel.** Scottish Presbyterian (c. 1600-1661), a commissioner to the Westminster Assembly and the author of *Lex, Rex*. He held that punishing sin is a free act of God's will, and Owen answered him by name in 1653. See Necessity of the atonement and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Ryle, J. C.** English evangelical (1816-1900), the first Anglican bishop of Liverpool and the author of *Holiness* (1877). He taught that sanctification grows by degrees, and the framework answers that view in Chapter 18. The author names him with thanks in the Acknowledgments. See Progressive sanctification and Chapter 18. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2561,6 +2633,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Supralapsarianism.** The doctrine that God's decrees proceed from the end to the beginning. God started with the final destination (the glory of Christ) and authored everything to serve that end, including the fall. MCT is, in the author's view, the only true supralapsarian system. See Chapter 5.
 
+<!-- ED2:START -->
+
+**Swindoll, Charles.** American pastor and radio preacher (born 1934), heard on *Insight for Living* since 1979. The author grew up listening to him in the car with his mother. The framework rejects his dispensationalism and thanks God for his tenderness, which set the author's boot parameters and beats underneath Chapter 30. See Boot parameters, Dispensationalism, the Preface, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Synergism.** The doctrine (rejected) that salvation involves cooperation between God and man. See Chapters 16 and 19.
 
 **Systematic theology.** The discipline that organizes the whole of biblical teaching into a coherent body of doctrine. The framework offers one, but reverses the usual order: Scripture first, theology derived, philosophy generated -- every doctrine a derivation of one sentence rather than a topic assembled from outside. The appendices are its systematic statement. See Biblical theology, Historical theology, Metaphysics, Framework, and Appendices A1 through A12.
@@ -2775,6 +2853,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Wesley, John.** English preacher (1703-1791) and founder of Methodism. He taught that a believer can be made perfect in love in this life, and he made room for it by declining to call involuntary transgressions sin. The framework rejects his perfectionism and his Arminianism. It also keeps Spurgeon's judgment that no two men were fitter to be added to the twelve apostles than George Whitefield and John Wesley. See Perfectionism, Arminianism, Prayers of the lost, Chapters 18 and 30, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Wheeler, John Archibald.** Twentieth-century Princeton physicist who proposed "it from bit," that reality is fundamentally information. Honored as a non-Christian witness whose physics confirms the framework's ontology one step short of its source: "Wheeler said 'it from bit'; the framework says bit from God." The author treats the physics as confirmation, not proof -- the theology rests on Scripture and would not change if the model were superseded. See It from bit, Information theory, Quantum mechanics, Simulation hypothesis, and Chapter 3 and Appendix G.
 
 <!-- ED2:START -->
@@ -2804,4 +2888,10 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Yom.** Hebrew word translated "day" in Genesis 1. Can mean a literal day or a period of unspecified length. The ambiguity is intentional: the point is the Author, not the clock. See Chapter 4.
+
+<!-- ED2:START -->
+
+**Zens, Jon.** American writer on the church, editor since 1978 of the magazine that became *Searching Together* in 1982. He recovered the participatory church of the New Testament for readers who had only ever seen clergy and laity. Chapter 23 stands partly on his work. See Participatory ecclesiology, Ekklesia, and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 </div>

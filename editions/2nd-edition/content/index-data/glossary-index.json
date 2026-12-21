@@ -7666,5 +7666,144 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Berkeley, George",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Berkeley said things exist because they are perceived",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Edwards, Jonathan",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Jonathan Edwards is the one figure in Reformed history who came close",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "Jonathan Edwards, Religious Affections (1746)",
+    "section": "Appendix E",
+    "edition": 2
+   },
+   {
+    "phrase": "Jonathan Edwards drew this line in",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Erkel, Darryl",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the ecclesiology that Darryl Erkel articulated",
+    "section": "Chapter 23",
+    "edition": 2
+   },
+   {
+    "phrase": "Darryl Erkel quotes a line from John Newton",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Hegel, G. W. F.",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Hegel took idealism in a different direction",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Hodge, Charles",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Horton cited Charles Hodge's older warning",
+    "section": "Appendix J",
+    "edition": 2
+   },
+   {
+    "phrase": "in America Charles Hodge and Louis Berkhof",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Horton, Michael",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Michael Horton, in Modern Reformation, warned",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Mahan, Henry",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Henry Mahan used to say",
+    "section": "Chapter 6",
+    "edition": 2
+   },
+   {
+    "phrase": "Henry Mahan made a lifework out of it",
+    "section": "Chapter 27",
+    "edition": 2
+   },
+   {
+    "phrase": "Henry Mahan once asked a question",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Wesley, John",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Wesley taught that a believer can be made perfect",
+    "section": "Chapter 18",
+    "edition": 2
+   },
+   {
+    "phrase": "Wesley lived and died an Arminian",
+    "section": "Chapter 30",
+    "edition": 2
+   },
+   {
+    "phrase": "John Wesley thought he knew what that meant",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Zens, Jon",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "that Jon Zens has labored over for decades",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ]
  }
 ]

@@ -645,6 +645,6 @@ The following passages speak to the themes of this chapter and are commended to 
 <!-- ED2:END -->
 
 
-[^c6-mahan]: Attributed to the preaching of Henry T. Mahan (1926-2013), sovereign-grace Baptist pastor; see his *Bible Class Commentary* series (Darlington, England: Evangelical Press).
+[^c6-mahan]: Attributed to the preaching of Henry T. Mahan (1926-2019), sovereign-grace Baptist pastor; see his *Bible Class Commentary* series (Darlington, England: Evangelical Press).
 
 [^c6-parkinson]: Joel Parkinson, "The Intellectual Triunity of God," *The Trinity Review* (January 1992), https://www.trinityfoundation.org/journal.php?id=70, quoting Gordon H. Clark, *The Trinity* (1985), 105-107. *New in the upcoming Second Edition.*
