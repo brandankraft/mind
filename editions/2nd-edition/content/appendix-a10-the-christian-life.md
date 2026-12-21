@@ -288,6 +288,28 @@ The framework's answer to heresy hunting is simple. Present the truth softly and
 
 **For further study:** Prov. 6:16-19; Prov. 10:12; Prov. 11:13; Prov. 16:28; Prov. 17:9; Prov. 18:8; Prov. 26:20-22; Matt. 7:1-5; Matt. 18:15-17; Rom. 14:4; Rom. 14:10; 1 Cor. 4:5; 1 Cor. 13:4-7; Gal. 5:15; Gal. 6:1; Eph. 4:29; Eph. 4:31-32; Phil. 4:8; Col. 3:12-13; 1 Thess. 4:11; 2 Tim. 2:23-26; Tit. 3:2; Tit. 3:9-11; James 3:14-16; James 4:11-12; 1 Pet. 4:8.
 
+<!-- ED2:START "On Keeping a File on Your Brother" section, added in the Second Edition, December 2026 -->
+
+## On Keeping a File on Your Brother
+
+*This section is new in the upcoming Second Edition.*
+
+I found out once that people were clipping the things I posted online, marking them up, and passing them around with their comments. Nobody told me. I pieced it together from conversations with a pastor. Some of the people doing it would have said they were worried about me. They watched me for a long time, and I was the only one who didn't get a copy. It stopped when I left the church they were trying to protect, and my doctrine hadn't changed that day.
+
+It isn't new. David said, *"Every day they wrest my words,"* and *"they mark my steps"* (Psalm 56:5-6). Jeremiah had it from his friends: *"All my familiars watched for my halting"* (Jeremiah 20:10). The Pharisees followed the Lord around, *"seeking to catch something out of his mouth, that they might accuse him"* (Luke 11:54). When they finally had Him in front of the high priest, He said, *"I spake openly to the world . . . and in secret have I said nothing"* (John 18:20). He was the one talking in the open. They were the ones with the secret.
+
+If a man says something in public, you can answer him in public. Quote him fairly, disagree with him, and let him read it. That's an argument, and I've had plenty of them. But if you're worried about him, the Lord told you what to do: *"go and tell him his fault between thee and him alone"* (Matthew 18:15). Solomon said it too: *"Debate thy cause with thy neighbour himself; and discover not a secret to another"* (Proverbs 25:9). Concern that talks to everybody but the man himself is gossip, however sad its face is.
+
+And look at what a file is for. Paul says that charity *"thinketh no evil"* (1 Corinthians 13:5). The word means to reckon, to put something down to a man's account. It's the same word he uses for the gospel: *"Blessed is the man to whom the Lord will not impute sin"* (Romans 4:8). God could have kept a file on me that nobody could answer. *"If thou, LORD, shouldest mark iniquities, O Lord, who shall stand?"* (Psalm 130:3). He put it on His Son instead. A man who's been forgiven like that has no business keeping one on his brother.
+
+If you've got one, delete it. Then pick up the phone.
+
+If somebody has one on you, David's psalm is yours. The men who marked his steps weren't the only ones keeping a record. *"Put thou my tears into thy bottle: are they not in thy book?"* (Psalm 56:8). And a little further on he says, *"this I know; for God is for me"* (56:9).
+
+**For further study:** Ps. 32:1-2; Ps. 41:5-9; Ps. 56:1-13; Ps. 130:3-4; Prov. 11:13; Prov. 16:28; Prov. 17:9; Prov. 25:9-10; Prov. 26:20-22; Jer. 20:10-13; Matt. 18:15-17; Luke 11:53-54; Luke 20:20; John 18:19-21; Rom. 4:6-8; 1 Cor. 13:4-7; Gal. 2:4; Gal. 2:11; Col. 2:13-14; 1 Pet. 4:15.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Other Half of Gnosticism" section, added in the Second Edition, December 2026 -->
 
 ## On the Other Half of Gnosticism

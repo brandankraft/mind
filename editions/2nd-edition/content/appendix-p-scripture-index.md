@@ -403,6 +403,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 51:6 - App. E
 - Psalm 51:11 - App. J (Ed. 2)
 - Psalm 51:12 - App. A10 (Ed. 2)
+- Psalm 56:5-6 - App. A10 (Ed. 2)
+- Psalm 56:8 - App. A10 (Ed. 2)
+- Psalm 56:9 - App. A10 (Ed. 2)
 - Psalm 59:10 - App. A3
 - Psalm 62:2 - App. A3 (Ed. 2)
 - Psalm 68:5-6 - App. A7
@@ -431,6 +434,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 119:160 - App. A12
 - Psalm 121:4 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Psalm 127:3 - App. A7
+- Psalm 130:3 - App. A10 (Ed. 2)
 - Psalm 130:3-4 - Ch. 15 (Ed. 2)
 - Psalm 130:4 - App. A10 (Ed. 2)
 - Psalm 139:7 - App. J (Ed. 2)
@@ -475,6 +479,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Proverbs 23:2 - App. A7
 - Proverbs 23:7 - Ch. 25, Ch. 28, App. E
 - Proverbs 23:21 - App. A7
+- Proverbs 25:9 - App. A10 (Ed. 2)
 - Proverbs 29:25 - App. A11
 - Proverbs 30:5-6 - App. A12
 - Proverbs 31:16 - App. A7 (Ed. 2)
@@ -568,6 +573,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Jeremiah 16:2 - App. A7
 - Jeremiah 17:9 - Ch. 17, Ch. 25, App. A4 (Ed. 2), App. A7 (Ed. 2)
 - Jeremiah 17:10 - Ch. 17 (Ed. 2)
+- Jeremiah 20:10 - App. A10 (Ed. 2)
 - Jeremiah 23:6 - Ch. 15, App. A1
 - Jeremiah 29:11 - Ch. 6 (Ed. 2)
 - Jeremiah 31:3 - App. A7
@@ -760,7 +766,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 17:8 - Ch. 29 (Ed. 2)
 - Matthew 17:9 - Ch. 29 (Ed. 2)
 - Matthew 18:10 - App. A12
-- Matthew 18:15 - App. A10, App. A5
+- Matthew 18:15 - App. A10, App. A10 (Ed. 2), App. A5
 - Matthew 18:17 - App. A5
 - Matthew 18:18 - App. A5 (Ed. 2)
 - Matthew 18:20 - App. N (Ed. 2), Epilogue
@@ -903,6 +909,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 10:37 - App. A5 (Ed. 2)
 - Luke 11:27-28 - App. A3 (Ed. 2)
 - Luke 11:52 - App. A5 (Ed. 2)
+- Luke 11:54 - App. A10 (Ed. 2)
 - Luke 12:32 - App. A10 (Ed. 2)
 - Luke 12:47-48 - Ch. 14 (Ed. 2), Ch. 28, App. A6, App. N (Ed. 2)
 - Luke 13:4-5 - App. A9
@@ -1081,6 +1088,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 17:23 - Ch. 6 (Ed. 2)
 - John 17:24 - Ch. 6 (Ed. 2), Ch. 15 (Ed. 2), App. J (Ed. 2)
 - John 17:26 - Ch. 6 (Ed. 2)
+- John 18:20 - App. A10 (Ed. 2)
 - John 18:36 - Ch. 27, App. A8 (Ed. 2)
 - John 19:11 - Ch. 14, Ch. 14 (Ed. 2), App. N (Ed. 2)
 - John 19:25 - App. A3 (Ed. 2)
@@ -1240,7 +1248,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 4:6 - Ch. 15 (Ed. 2)
 - Romans 4:6-8 - Ch. 8, Ch. 9
 - Romans 4:7-8 - Ch. 15 (Ed. 2)
-- Romans 4:8 - Ch. 2
+- Romans 4:8 - Ch. 2, App. A10 (Ed. 2)
 - Romans 4:10 - Ch. 22 (Ed. 2)
 - Romans 4:11 - Ch. 22 (Ed. 2)
 - Romans 4:16 - App. A3 (Ed. 2)
@@ -1466,6 +1474,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 13:1-2 - Ch. 30
 - 1 Corinthians 13:1-3 - App. N (Ed. 2)
 - 1 Corinthians 13:2 - Ch. 23 (Ed. 2)
+- 1 Corinthians 13:5 - App. A10 (Ed. 2)
 - 1 Corinthians 13:8 - App. I (Ed. 2)
 - 1 Corinthians 13:9-12 - App. A12
 - 1 Corinthians 13:12 - Ch. 6 (Ed. 2), Ch. 9, Ch. 17 (Ed. 2), Ch. 28, Ch. 30 (Ed. 2), App. A12, App. I
