@@ -69200,7 +69200,7 @@
   "edition": 2,
   "locations": [
    {
-    "phrase": "These three questions divide the ten men more sharply than any row above",
+    "phrase": "These three questions divide the eleven men more sharply than any row above",
     "section": "Appendix I",
     "edition": 2
    }
@@ -72377,6 +72377,109 @@
   "see_also": [
    "Spurgeon, Charles",
    "Gill, John"
+  ]
+ },
+ {
+  "term": "Sproul, R.C.",
+  "sub": "his column in the comparison charts",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Founder of Ligonier Ministries and first minister of preaching",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Classical apologetics"
+  ]
+ },
+ {
+  "term": "Sproul, R.C.",
+  "sub": "against equal ultimacy",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Such a view is indeed a monstrous assault on the integrity of God",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Equal ultimacy",
+   "Preterition"
+  ]
+ },
+ {
+  "term": "Sproul, R.C.",
+  "sub": "prayed in tongues, then left the movement",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I sought the gift and soon was able to join my friends in praying in tongues",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Tongues, gift of"
+  ]
+ },
+ {
+  "term": "Sproul, R.C.",
+  "sub": "God present in hell",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The problem with hell is not that God isn't there",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Sproul, R.C.",
+  "sub": "Arminians saved \"by a happy inconsistency\"",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I certainly hope that Arminians are saved",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Arminianism"
+  ]
+ },
+ {
+  "term": "Preterition",
+  "sub": "Sproul's \"divine permission\"",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "view the decree of preterition in terms of divine permission",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Reprobation"
+  ]
+ },
+ {
+  "term": "Classical apologetics",
+  "sub": "Sproul on where a defense begins",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the first step in any apologetic has to be self-awareness",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sproul, R.C."
   ]
  }
 ]

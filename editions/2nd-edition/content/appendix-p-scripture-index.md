@@ -201,6 +201,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Deuteronomy 31:19 - Ch. 17 (Ed. 2)
 - Deuteronomy 31:21 - Ch. 17 (Ed. 2)
 - Deuteronomy 32:6 - App. A3 (Ed. 2)
+- Deuteronomy 32:17 - App. I (Ed. 2)
 - Deuteronomy 32:39 - Ch. 13, App. N
 - Deuteronomy 34:5-6 - App. A6 (Ed. 2)
 
@@ -1366,6 +1367,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 5:4 - App. A5 (Ed. 2)
 - 1 Corinthians 5:7 - Ch. 9
 - 1 Corinthians 6:2-3 - Ch. 28, App. I
+- 1 Corinthians 6:2-5 - App. I (Ed. 2)
 - 1 Corinthians 6:9 - Ch. 14, App. A7
 - 1 Corinthians 6:12 - Ch. 21 (Ed. 2)
 - 1 Corinthians 6:13 - App. A6 (Ed. 2)
@@ -1897,6 +1899,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 1:18-19 - App. A1
 - 1 Peter 1:19 - App. A1 (Ed. 2)
 - 1 Peter 1:20 - Ch. 15, App. N (Ed. 2)
+- 1 Peter 1:23 - App. I (Ed. 2)
 - 1 Peter 2:4-6 - App. A5 (Ed. 2)
 - 1 Peter 2:5 - Ch. 10 (Ed. 2), Ch. 23 (Ed. 2), App. N (Ed. 2)
 - 1 Peter 2:7-8 - Ch. 12 (Ed. 2)
@@ -1937,7 +1940,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Peter 3:4 - Ch. 27 (Ed. 2)
 - 2 Peter 3:6-7 - Ch. 28 (Ed. 2), App. A1
 - 2 Peter 3:8 - Ch. 6 (Ed. 2), App. A12
-- 2 Peter 3:9 - App. A3 (Ed. 2), App. A6 (Ed. 2)
+- 2 Peter 3:9 - App. A3 (Ed. 2), App. A6 (Ed. 2), App. I (Ed. 2)
 - 2 Peter 3:10 - Ch. 28 (Ed. 2)
 - 2 Peter 3:13 - Ch. 28 (Ed. 2)
 - 2 Peter 3:16 - App. A1 (Ed. 2)
@@ -1987,6 +1990,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **3 John**
 
+- 3 John 1:5 - App. I (Ed. 2)
 - 3 John 1:8 - Ch. 30 (Ed. 2)
 - 3 John 1:9-10 - App. A5 (Ed. 2)
 

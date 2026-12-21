@@ -2067,6 +2067,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Presuppositionalism.** The apologetic method that holds all reasoning proceeds from presuppositions that cannot be proved from within any system. The question is which axiom accounts for reality. See Chapter 25.
 
+<!-- ED2:START -->
+
+**Preterition.** From the Latin for "passing by." The teaching that God, in reprobation, passes the non-elect by and leaves them in their sin. R. C. Sproul said that infralapsarians and supralapsarians alike "view the decree of preterition in terms of divine permission." The framework rejects the permission and holds that God decrees both ends actively. See Reprobation / the reprobate, Permission / Permissive will, Equal ultimacy, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Pretribulation rapture.** The dispensational teaching that Christ will secretly remove the church before a seven-year tribulation, returning visibly only later. The framework rejects it. Versions of it were in print in 1788 and 1830, and Darby carried it to the churches. Scripture gives one return, one trumpet, one resurrection: *"the dead in Christ shall rise first: then we which are alive and remain shall be caught up together with them in the clouds"* (1 Thessalonians 4:16-17) -- the catching-up is the second coming, not a secret prequel. See Dispensational premillennialism, Darby, John Nelson, Second coming of Christ, Imminent, and Chapter 27 and Appendix A6.
 
 **Prevenient grace.** The grace that precedes and prepares the way for saving grace. Rooted in the KJV's older sense of "prevent" as "to go before" (Psalm 59:10). Distinguished from the Arminian version: the framework affirms prevenient grace as particular to the elect, operating within the sovereign decree, preparing the vessel for effectual call without being saving in itself. Two sub-types: providential grace (ordering the affairs of the elect's life) and preparatory grace (preparing the soil before the seed falls). Don Fortner's formulation adopted. See Appendix A3.
@@ -2453,6 +2459,8 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Sproul, R. C.** American Presbyterian teacher (1939-2017), founder of Ligonier Ministries, general editor of the *Reformation Study Bible*, and author of *The Holiness of God* and *Chosen by God*. He was an infralapsarian who called the "positive-positive" view of double predestination "a monstrous assault on the integrity of God," and this book affirms the equal ultimacy he rejected. He was also a classical apologist who opposed presuppositionalism. He held that Arminians are saved, "but by a happy inconsistency." See Classical apologetics, Equal ultimacy, Infralapsarianism, Preterition, and Appendix I. *New in the upcoming Second Edition.*
+
 **Spurgeon, Charles Haddon.** English Particular Baptist preacher (1834-1892), pastor from 1854 until his death of the London church John Gill had served, at New Park Street and then the Metropolitan Tabernacle. He called Gill "the Coryphaeus of hyper-Calvinism" and, from Gill's own pulpit, preached duty faith, the free offer and God's "wish that all men should be saved," while holding particular redemption. He led the Downgrade Controversy and would not "imagine that Zion contains none but Calvinistic Christians." The book honors his pastoral heart and answers his offer. See Coryphaeus, Downgrade Controversy, Duty faith, Free offer, Appendix I, and Chapters 19 and 30. *New in the upcoming Second Edition.*
 
 **State of Israel.** The modern nation founded in 1948. The framework holds that it is a nation like any other, ordained as all governments are, and not the fulfillment of God's promise to Abraham, whose seed is Christ (Galatians 3:16). This gives no one a reason to hate Jews. See Dispensationalism, Chapter 27, and Appendix A8. *New in the upcoming Second Edition.*
@@ -2636,6 +2644,8 @@ This glossary defines the key terms used throughout this book, including both tr
 **TULIP.** The five points of Calvinism. The framework affirms all five but holds that correct articulation of them is not a condition of saving faith. See Chapter 30.
 
 <!-- ED2:START -->
+
+**Turretin, Francis.** Reformed theologian of Geneva (1623-1687), author of the *Institutes of Elenctic Theology* and an infralapsarian. R. C. Sproul, who spelled the name Turrettini, said he favored the infralapsarian view along Turretin's lines. See Infralapsarianism, Sproul, R. C., Appendix A1, and Appendix I. *New in the upcoming Second Edition.*
 
 **Twisse, William.** English Puritan (c. 1578-1646), prolocutor of the Westminster Assembly and a supralapsarian. He held that the necessity of the cross came from God's decree, and Owen, who answered him, still called him "the very learned Twisse." See Necessity of the atonement, Supralapsarianism, Chapter 11, and Appendix A1. *New in the upcoming Second Edition.*
 

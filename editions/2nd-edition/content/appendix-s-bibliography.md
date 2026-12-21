@@ -318,6 +318,8 @@ Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the 
 
 <!-- ED2:START -->
 
+Frame, John M. "Van Til and the Ligonier Apologetic." *Westminster Theological Journal* 47 (1985). https://frame-poythress.org/van-till-and-the-ligonier-apologetic/. A review of *Classical Apologetics*, quoted in Appendix I. *New in the upcoming Second Edition.*
+
 Fox, George. *Journal.* London, 1694. https://archive.org/details/georgefoxsjourn00nicogoog. The voice he heard in 1647, "There is one, even Christ Jesus, that can speak to thy condition." Appendix A4, On the Inner Light. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -449,6 +451,16 @@ Sandeman, Robert. *Letters on Theron and Aspasio.* Edinburgh, 1757. His letters 
 Spurgeon, Charles H. Sermons and occasional writings, including his 1874 public defense of smoking in *The Daily Telegraph* (London). Spurgeon's posture toward Christian liberty and toward the doctrines of grace is engaged in Chapters 27, 28, and 30 and in Appendix A7.
 
 <!-- ED2:START -->
+
+Sproul, R. C. "Double Predestination." Excerpted from a longer dissertation. https://www.monergism.com/thethreshold/sdg/Double-Predestination.pdf. Quoted in Appendix I, on the decrees. *New in the upcoming Second Edition.*
+
+Sproul, R. C. Articles, answers and talks published by Ligonier Ministries at learn.ligonier.org, quoted or drawn on in the Sproul column of the comparison charts in Appendix I: "Are Arminians saved?"; "Are There Degrees of Sin?"; "The Blueprint of Redemption"; "Can a person be 100% sure of his or her salvation?"; "The Covenant of Works"; "Defining the Debate," on the Sabbath; "Do We Still Bear the Image of God?"; "Does R.C. Sproul Believe in Miracles?"; "The Ground of Our Assurance"; "How many wills does God have?"; "If 'no one seeks for God,' why did Paul call his listeners to seek God?"; "Is God justified in punishing us for Adam's sin?"; "Is God present in hell?"; "The New Birth"; "No Maverick Molecule"; "Resurrection and Justification"; "The Resurrection," a sermon on Mark; "TULIP and Reformed Theology," on limited atonement and on perseverance; "What Is Hell?"; "What is conveyed to an infant at baptism?"; "What Is Saving Faith?"; "What parts of the law are still relevant to us today?"; "Which Laws Apply?"; "Zeal without Knowledge." *New in the upcoming Second Edition.*
+
+Sproul, R. C. Other sources quoted in Appendix I: address at the 2010 Ligonier National Conference, as reported on the Ligonier blog; "Common Grace," *Renewing Your Mind*, transcript at truthnetwork.com; "Tough Questions with RC Sproul," Bible Gateway, on the canon and on children who die; "Understanding Eschatology," transcript at The Gospel Coalition; "Where Do We Start?" *Modern Reformation*; "Women's Ordination and R.C. Sproul," *Tabletalk*, January 27, 2020, with excerpts from *Now, That's a Good Question!* and *Truths We Confess*; *The Last Days According to Jesus* (1998), as typed out on the Pristine Grace forum. *New in the upcoming Second Edition.*
+
+Sproul, R. C., general editor, and Keith Mathison, associate editor. *The Reformation Study Bible Notes.* Orlando, FL: Ligonier Ministries. Olive Tree edition. Paraphrased in Appendix I, on the Word in regeneration, the two seeds, the reign of the saints, the demons, and 2 John 10. Its article on sanctification is quoted from Ligonier's reprint. *New in the upcoming Second Edition.*
+
+Sproul, R. C., John Gerstner, and Arthur Lindsley. *Classical Apologetics: A Rational Defense of the Christian Faith and a Critique of Presuppositional Apologetics.* Grand Rapids: Zondervan, 1984. Cited in Appendix I through John Frame's review. *New in the upcoming Second Edition.*
 
 Spurgeon, Charles H. "Public Meeting of Our London Baptist Brethren." April 2, 1861. *Metropolitan Tabernacle Pulpit*, vol. 7, no. 376. https://www.spurgeon.org/sermons/public-meeting-of-our-london-baptist-brethren. His claim that Baptists have an unbroken line to the apostles is quoted and rejected in Appendix A5, On Apostolic Succession. *New in the upcoming Second Edition.*
 
