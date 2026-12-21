@@ -496,7 +496,9 @@ A man who believes that God only permits evil can't obey that verse with a strai
 
 This isn't a verse to hand to a man at a graveside. I said earlier in this appendix that the grieving need a body next to theirs before they need a doctrine. It's a verse for the man himself, later, when he can say it to God on his own. And Paul tells us how the thanks gets there. It goes *"in the name of our Lord Jesus Christ,"* the same way the prayers go. The thanks is as clean as the One it goes through.
 
-**For further study:** Ps. 34:1; Ps. 100:4; Ps. 107:1; Ps. 136:1; Dan. 6:10; Luke 17:15-18; Rom. 1:21; Rom. 8:28; 2 Cor. 4:15; 2 Cor. 9:15; Eph. 5:20; Phil. 4:6; Col. 3:15-17; 1 Thess. 5:16-18; 1 Tim. 4:4-5; Heb. 13:15.
+The whole story includes my own sins. I'm thankful for the sin God wrote into my life, because He wrote it there for good and for His glory. Christ answered for every one of those sins, and every one of them has shown me more of what I owed and more of the One who paid it. Paul saw the abuse of this coming: *"Shall we continue in sin, that grace may abound? God forbid"* (Romans 6:1-2). A man who loves Christ doesn't go back to the sin because God meant it for good. But when I look back over what He wrote, I don't wish He'd written me a cleaner story.
+
+**For further study:** Ps. 34:1; Ps. 100:4; Ps. 107:1; Ps. 136:1; Dan. 6:10; Luke 17:15-18; Rom. 1:21; Rom. 6:1-2; Rom. 8:28; 2 Cor. 4:15; 2 Cor. 9:15; Eph. 5:20; Phil. 4:6; Col. 3:15-17; 1 Thess. 5:16-18; 1 Tim. 4:4-5; Heb. 13:15.
 
 <!-- ED2:END -->
 
