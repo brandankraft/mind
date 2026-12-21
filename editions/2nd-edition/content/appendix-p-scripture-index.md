@@ -350,6 +350,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Job 2:13 - App. A10
 - Job 5:13 - Ch. 26 (Ed. 2)
 - Job 11:7 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2)
+- Job 14:1 - Ch. 11 (Ed. 2)
+- Job 14:4 - Ch. 11 (Ed. 2)
 - Job 14:5 - App. A7, App. A9 (Ed. 2)
 - Job 15:14-16 - Ch. 14
 - Job 15:16 - App. A7
@@ -897,7 +899,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 1:15 - Ch. 17 (Ed. 2)
 - Luke 1:28 - App. A3 (Ed. 2)
 - Luke 1:33 - App. A1 (Ed. 2)
-- Luke 1:35 - App. A1 (Ed. 2)
+- Luke 1:35 - Ch. 11 (Ed. 2), App. A1 (Ed. 2)
 - Luke 1:38 - App. A1, App. A3 (Ed. 2)
 - Luke 1:41-42 - App. A3 (Ed. 2)
 - Luke 1:44 - Ch. 17 (Ed. 2), App. E
@@ -1624,7 +1626,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:28 - Ch. 24, App. A6, App. A7 (Ed. 2), App. N (Ed. 2)
 - Galatians 3:28-29 - Ch. 27, App. A6
 - Galatians 3:29 - App. A8 (Ed. 2)
-- Galatians 4:4 - Ch. 2 (Ed. 2)
+- Galatians 4:4 - Ch. 2 (Ed. 2), Ch. 11 (Ed. 2)
 - Galatians 4:4-5 - Ch. 15 (Ed. 2)
 - Galatians 4:5 - App. A1
 - Galatians 4:6 - Ch. 15, App. I (Ed. 2), App. J (Ed. 2)

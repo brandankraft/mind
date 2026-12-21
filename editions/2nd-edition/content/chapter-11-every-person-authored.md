@@ -186,6 +186,16 @@ It has a better one. God authors each soul directly for His sovereign purpose. P
 
 And original sin, rightly understood, is not a stain transmitted from Adam to everyone alike. It is the pattern of how the elect fall. Each of the elect is authored sinful, and at the appointed moment that sin is revealed: the law exposes it, the eyes open, the leaves come out, and the man recognizes for the first time that he is truly a sinner who cannot cover himself. That is what happened to Adam. His first recorded sin was not his first sin; it was his first overt one, the revealing one, the moment he saw himself before God, reached for the leaves, and was then clothed by God in the righteousness of Christ. Every elect soul after him walks the same path. The reprobate do not. They are authored in sin too, but they never have this revealing; their sin is permanent, never shown to them as a shame to be redeemed from, never met with the clothing of Christ. They are not Adam falling and recognizing what he is; they are what they were made to be all the way down, with no garden moment to drive them to a Savior.
 
+<!-- ED2:START "clean thing out of an unclean" (Job 14:4) objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"Job says, 'Who can bring a clean thing out of an unclean? not one.' Sin comes down from the parents."**
+
+Read the verse in its place. *"Man that is born of a woman is of few days, and full of trouble"* (Job 14:1). Job is mourning what every man is, short-lived and unclean, and he asks who can make a clean man out of that. *"Who can bring a clean thing out of an unclean? not one"* (Job 14:4). No man can. Job doesn't say how the uncleanness got there. And if it came down from the mother, then Christ, *"made of a woman"* (Galatians 4:4), would have come out unclean too. Rome saw that, and it had to make Mary clean first, by a conception Scripture never mentions. The angel gave the real answer: *"that holy thing which shall be born of thee shall be called the Son of God"* (Luke 1:35). God authored that Man holy, and He authors every other man as He pleases. The clean thing came out of the unclean because God brought it, and no one else ever could.
+
+<!-- ED2:END -->
+
 **"This makes God the author of sin."**
 
 Yes. And as we established in Chapter 1, Isaiah 45:7 says God creates evil. The phrase "God is not the author of sin" is Plato, not Scripture. God will never *sin*, because sin is rebellion against God, and God will never rebel against Himself. But He can and does *create* beings who sin, for His purposes, by His design, according to His plan. The charge of "authoring sin" only stings if you've accepted the law of Plato as a premise. Reject the premise, and the charge evaporates.
