@@ -30,6 +30,14 @@ The traditional answer is the same answer they give for Adam: free will. Satan h
 
 So either Satan was created with a nature inclined toward pride and rebellion (in which case he was created evil, which is what I'm arguing) or the traditional narrative has a hole in it that no amount of theological patching can repair.
 
+<!-- ED2:START "formed the crooked serpent" paragraph in "The Impossibility Argument," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Scripture says which. *"By his spirit he hath garnished the heavens; his hand hath formed the crooked serpent"* (Job 26:13). The hand that garnished the heavens formed the serpent, and formed him crooked. Isaiah calls leviathan *"that crooked serpent"* (Isaiah 27:1), and John calls the dragon *"that old serpent, called the Devil, and Satan"* (Revelation 12:9). Newer translations read "pierced the fleeing serpent." The Hebrew letters allow either reading, and the King James chose "formed," the same English word it gives Moses for God's forming of the earth (Psalm 90:2). Either way the serpent is in God's hand. And Jesus said the devil *"was a murderer from the beginning, and abode not in the truth, because there is no truth in him"* (John 8:44). From the beginning, there was no truth in him.
+
+<!-- ED2:END -->
+
 God created Satan evil. That's the answer. Not fallen, not corrupted, not a once-good angel who went wrong. God created him evil, on purpose and for a purpose.
 
 ## Isaiah 14: Read the Context

@@ -358,6 +358,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Job 22:5 - App. N (Ed. 2)
 - Job 23:13 - App. A3
 - Job 26:7 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
+- Job 26:13 - Ch. 13 (Ed. 2)
 - Job 36:27-28 - App. U (Ed. 2)
 - Job 38:1 - App. A9
 - Job 38:26 - App. A1 (Ed. 2)
@@ -420,7 +421,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 68:5-6 - App. A7
 - Psalm 73:24 - App. A6 (Ed. 2)
 - Psalm 89:34 - Ch. 2
-- Psalm 90:2 - Ch. 2, Ch. 6 (Ed. 2), App. A1
+- Psalm 90:2 - Ch. 2, Ch. 6 (Ed. 2), Ch. 13 (Ed. 2), App. A1
 - Psalm 91:4 - App. A1 (Ed. 2)
 - Psalm 92:7 - Ch. 19, App. A3, App. I, App. M
 - Psalm 94:9 - App. U (Ed. 2)
@@ -531,6 +532,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 25:6 - App. A7, App. I, App. L
 - Isaiah 25:6-8 - Ch. 10, App. A6
 - Isaiah 26:19 - App. A6 (Ed. 2)
+- Isaiah 27:1 - Ch. 13 (Ed. 2)
 - Isaiah 33:14 - Ch. 28, App. I
 - Isaiah 34:10 - Ch. 28
 - Isaiah 40:8 - App. A1
@@ -1039,7 +1041,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 8:28 - App. A1 (Ed. 2)
 - John 8:34 - Ch. 25
 - John 8:37 - App. A8 (Ed. 2)
-- John 8:44 - Ch. 12, Ch. 26, App. A8 (Ed. 2), App. A9, App. I
+- John 8:44 - Ch. 12, Ch. 13 (Ed. 2), Ch. 26, App. A8 (Ed. 2), App. A9, App. I
 - John 8:56 - Ch. 8, Ch. 9
 - John 8:58 - Ch. 2 (Ed. 2), Ch. 6 (Ed. 2)
 - John 8:59 - App. A8 (Ed. 2)
@@ -2143,7 +2145,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 11:15 - App. A1 (Ed. 2)
 - Revelation 12:4 - Ch. 13, App. A2
 - Revelation 12:7-9 - Ch. 13, App. A2
-- Revelation 12:9 - App. A2
+- Revelation 12:9 - Ch. 13 (Ed. 2), App. A2
 - Revelation 12:10-11 - App. A2
 - Revelation 12:12 - App. A2 (Ed. 2)
 - Revelation 12:15 - App. I (Ed. 2)
