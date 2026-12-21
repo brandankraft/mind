@@ -8370,6 +8370,11 @@
     "phrase": "I read Harry Potter out loud to my son",
     "section": "Chapter 21",
     "edition": 2
+   },
+   {
+    "phrase": "My son Cole is a philosophy major",
+    "section": "Chapter 25",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -73463,6 +73468,103 @@
   ],
   "see_also": [
    "Consciousness"
+  ]
+ },
+ {
+  "term": "Philosophy",
+  "sub": "why it is worth studying",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I think philosophy is important",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Philosophy",
+  "sub": "what it can't tell you",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The best philosophers will tell you that themselves",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "Kant found a wall",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Self-authentication of Scripture"
+  ]
+ },
+ {
+  "term": "Kant, Immanuel",
+  "sub": "the limits of reason",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Immanuel Kant opened his most famous book",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Nietzsche, Friedrich",
+  "sub": "the madman and the death of God",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He wrote about a madman who runs into the market",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Morality, objective"
+  ]
+ },
+ {
+  "term": "Nietzsche, Friedrich",
+  "sub": "his last years",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I feel sorrow for him.",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Wittgenstein, Ludwig",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Ludwig Wittgenstein went further than either of them",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Wittgenstein, Ludwig",
+  "sub": "on the resurrection",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "in 1937 he wrote himself a note about the resurrection",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Resurrection of Christ"
   ]
  }
 ]

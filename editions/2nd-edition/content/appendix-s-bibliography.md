@@ -822,6 +822,8 @@ Johnson, Phil. Correspondence regarding pristinegrace.org and the charge of "hyp
 
 *Joint Federal Vision Profession, A.* 2007. Signed by John Barach, Randy Booth, Tim Gallant, Mark Horne, James Jordan, Peter Leithart, Rich Lusk, Jeff Meyers, Ralph Smith, Steve Wilkins and Douglas Wilson. https://archive.org/details/ajointfederalvisionprofession. Answered in Appendix A3, On the Federal Vision. *New in the upcoming Second Edition.*
 
+Kant, Immanuel. *Critique of Pure Reason.* 1781; second edition, 1787. Translated by J. M. D. Meiklejohn. https://www.gutenberg.org/ebooks/4280. Reason meets questions it can neither decline nor answer. Discussed in Chapter 25, What Philosophy Can't Tell You. *New in the upcoming Second Edition.*
+
 Kant, Immanuel. "On a Supposed Right to Tell Lies from Benevolent Motives." 1797. In *Kant's Critique of Practical Reason and Other Works on the Theory of Ethics*, translated by Thomas Kingsmill Abbott. Written against Benjamin Constant, whom it quotes. Rejected in Appendix A8, On Rahab's Lie. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -853,6 +855,14 @@ Milton, John. *Paradise Lost.* 1667. Public-domain text via Project Gutenberg, h
 *Morning Watch, The; or, Quarterly Journal on Prophecy, and Theological Review.* Vol. 2. London, 1830. https://archive.org/details/1830-morning-watch-v-2. The prophecy journal of Edward Irving's circle. The September issue, page 514, is quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
 
 Nayaswami, Asha (formerly Asha Praver). Teaching on her YouTube channel (@ashanayaswami), Ananda Sangha, in the line of Paramahansa Yogananda. Quoted in Appendix J, The Oldest Idealists. *New in the upcoming Second Edition.*
+
+Nietzsche, Friedrich. *Beyond Good and Evil.* 1886. Translated by Helen Zimmern. https://www.gutenberg.org/ebooks/4363. The preface calls Christianity "Platonism for the 'people.'" Quoted in Chapter 25, What Philosophy Can't Tell You. *New in the upcoming Second Edition.*
+
+Nietzsche, Friedrich. *The Joyful Wisdom.* 1882. Translated by Thomas Common. https://www.gutenberg.org/ebooks/52881. Section 125 is the madman in the market. Quoted in Chapter 25, What Philosophy Can't Tell You. *New in the upcoming Second Edition.*
+
+Nietzsche, Friedrich. *The Twilight of the Idols.* 1889. Translated by Anthony M. Ludovici. https://www.gutenberg.org/ebooks/52263. On giving up Christian morality along with the Christian faith. Quoted in Chapter 25, What Philosophy Can't Tell You. *New in the upcoming Second Edition.*
+
+"Nietzsche's Life and Works." *Stanford Encyclopedia of Philosophy.* https://plato.stanford.edu/entries/nietzsche-life-works/. The source for his last years in Chapter 25, What Philosophy Can't Tell You. *New in the upcoming Second Edition.*
 
 Orthodox Presbyterian Church. "Report of the Committee on the Free Offer of the Gospel." Majority report by Arthur W. Kuschke Jr., John Murray and Ned B. Stonehouse, with a minority report, presented to the Fifteenth General Assembly, 1948. https://opc.org/GA/free_offer.html. Quoted in Chapter 25, Paradox Theology and the Clark Controversy. *New in the upcoming Second Edition.*
 
@@ -917,6 +927,10 @@ White, Ellen G. *The Acts of the Apostles.* Mountain View, CA: Pacific Press, 19
 White, Ellen G. *The Great Controversy Between Christ and Satan.* 1911 edition. https://www.gutenberg.org/ebooks/25833. Chapter 23, on the sanctuary and the scapegoat, and chapter 28, on the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
 
 Winslett, Benjamin. "Temporal Salvation Through the Centuries." February 1, 2020. https://marchtozion.com/?p=649. A collection from writers who teach it, and the source for the Fulton Confession of Faith (1900) as quoted in Appendix A3, On Conditional Time Salvation. *New in the upcoming Second Edition.*
+
+Wittgenstein, Ludwig. *Culture and Value.* Edited by G. H. von Wright. Translated by Peter Winch. Chicago: University of Chicago Press, 1980. The 1937 note on the resurrection is quoted in Chapter 25, What Philosophy Can't Tell You. *New in the upcoming Second Edition.*
+
+Wittgenstein, Ludwig. *Tractatus Logico-Philosophicus.* Translated by C. K. Ogden. London: Kegan Paul, 1922. https://www.gutenberg.org/ebooks/5740. Quoted in Chapter 25, What Philosophy Can't Tell You. *New in the upcoming Second Edition.*
 
 Wright, N. T. "Justification: Yesterday, Today, and Forever." *Journal of the Evangelical Theological Society* 54, no. 1 (March 2011): 49-63. Clears up what he meant by a final justification "on the basis of" works. Answered in Appendix A3, On the New Perspective on Paul. *New in the upcoming Second Edition.*
 

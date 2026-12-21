@@ -7805,5 +7805,43 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Kant, Immanuel",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Immanuel Kant opened his most famous book",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "Kant went further",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Nietzsche, Friedrich",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Friedrich Nietzsche was a pastor's son",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Wittgenstein, Ludwig",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Ludwig Wittgenstein went further than either of them",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ]
  }
 ]

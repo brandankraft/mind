@@ -347,7 +347,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Job 2:10 - Ch. 13, App. A9 (Ed. 2), App. A10 (Ed. 2), App. N
 - Job 2:13 - App. A10
 - Job 5:13 - Ch. 26 (Ed. 2)
-- Job 11:7 - Ch. 6 (Ed. 2)
+- Job 11:7 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2)
 - Job 14:5 - App. A7, App. A9 (Ed. 2)
 - Job 15:14-16 - Ch. 14
 - Job 15:16 - App. A7
@@ -994,8 +994,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 1:1 - Ch. 1, Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A1, App. I
 - John 1:1-3 - App. G
 - John 1:3 - App. A12
-- John 1:14 - Ch. 6, Ch. 29 (Ed. 2), App. G, App. J, App. N, App. U (Ed. 2)
-- John 1:18 - Ch. 6, Ch. 28 (Ed. 2), App. A1 (Ed. 2)
+- John 1:14 - Ch. 6, Ch. 25 (Ed. 2), Ch. 29 (Ed. 2), App. G, App. J, App. N, App. U (Ed. 2)
+- John 1:18 - Ch. 6, Ch. 25 (Ed. 2), Ch. 28 (Ed. 2), App. A1 (Ed. 2)
 - John 1:51 - App. N (Ed. 2)
 - John 2:5 - App. A3 (Ed. 2)
 - John 2:10 - App. A7
@@ -1210,12 +1210,12 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 16:31 - Ch. 30 (Ed. 2), App. O
 - Acts 17:2 - Ch. 15 (Ed. 2), App. A5 (Ed. 2)
 - Acts 17:11 - Ch. 23 (Ed. 2), App. A1 (Ed. 2), App. A5 (Ed. 2), App. A12, App. N (Ed. 2)
-- Acts 17:18 - Ch. 5 (Ed. 2)
+- Acts 17:18 - Ch. 5 (Ed. 2), Ch. 25 (Ed. 2)
 - Acts 17:24 - App. A5 (Ed. 2)
 - Acts 17:25 - Ch. 6 (Ed. 2)
 - Acts 17:26 - Ch. 30 (Ed. 2), App. A8 (Ed. 2), App. A9 (Ed. 2)
 - Acts 17:27 - App. A9 (Ed. 2)
-- Acts 17:28 - Ch. 1, Ch. 3, App. A3 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N, App. J (Ed. 2)
+- Acts 17:28 - Ch. 1, Ch. 3, Ch. 25 (Ed. 2), App. A3 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N, App. J (Ed. 2)
 - Acts 17:30 - Ch. 19 (Ed. 2), App. I
 - Acts 18:24-26 - App. A7 (Ed. 2)
 - Acts 18:25-26 - App. A10 (Ed. 2)
@@ -1401,6 +1401,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 1 Corinthians 1:12-13 - App. A5 (Ed. 2)
 - 1 Corinthians 1:17 - Ch. 22 (Ed. 2)
+- 1 Corinthians 1:21 - Ch. 25 (Ed. 2)
 - 1 Corinthians 1:23-24 - Ch. 25
 - 1 Corinthians 1:27-29 - App. A10
 - 1 Corinthians 1:30 - Ch. 18, Ch. 18 (Ed. 2), App. M, App. N (Ed. 2)
@@ -1720,7 +1721,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 1:20 - App. A3 (Ed. 2)
 - Colossians 1:21-22 - App. A1, App. N (Ed. 2)
 - Colossians 1:26 - Ch. 6 (Ed. 2)
-- Colossians 2:8 - App. N
+- Colossians 2:3 - Ch. 25 (Ed. 2)
+- Colossians 2:8 - Ch. 25 (Ed. 2), App. N
 - Colossians 2:9 - Ch. 6
 - Colossians 2:10 - Ch. 20
 - Colossians 2:11 - App. A5 (Ed. 2)
@@ -1868,7 +1870,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Hebrews**
 
-- Hebrews 1:1-2 - Ch. 26 (Ed. 2)
+- Hebrews 1:1-2 - Ch. 25 (Ed. 2), Ch. 26 (Ed. 2)
 - Hebrews 1:2 - App. A9 (Ed. 2)
 - Hebrews 1:3 - Ch. 1, Ch. 6, App. A1, App. A3 (Ed. 2), App. J
 - Hebrews 1:5 - App. A1, App. N

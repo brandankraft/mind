@@ -116,6 +116,36 @@ Now, is that unfalsifiable? In one sense, yes, from *within the materialist syst
 
 The system doesn't claim to be falsifiable by materialist criteria. It claims to be *self-authenticating* by its own criteria. And so does materialism. The difference is that the Christian system accounts for why the materialist rejects it. The materialist system cannot account for why the Christian accepts it, except by calling the Christian irrational, which is itself a presupposition about what counts as rational.
 
+<!-- ED2:START "What Philosophy Can't Tell You" section, added in the Second Edition, December 2026 -->
+
+## What Philosophy Can't Tell You
+
+*This section is new in the upcoming Second Edition.*
+
+My son Cole is a philosophy major at Marshall University, and I'm glad he is. I think philosophy is important. Everybody has a philosophy, and the man who tells you that he just reads his Bible has one too. He's never looked at it. Philosophy teaches you to look. It teaches you to say what you mean, to follow an argument all the way to the end, and to find the assumption hiding underneath it. In 2005 a man asked my old forum about philosophy, and I told him that we may not enjoy studying it, but "we do certainly 'use it.'"[^c25-brandan-use]
+
+Some Christians are afraid of it, and they quote Paul: *"Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ"* (Colossians 2:8). The philosophy he warns about is the kind that comes from the tradition of men and leaves out Christ. Paul himself met the Epicureans and the Stoics in Athens, and he quoted their own poets back to them (Acts 17:18, 28). He knew what they had written, and he wouldn't build on it, because he knew where the treasure was. In Christ *"are hid all the treasures of wisdom and knowledge"* (Colossians 2:3).
+
+So study it, and learn how far it goes. The best philosophers will tell you that themselves.
+
+Immanuel Kant opened his most famous book by admitting that reason has a trouble it can't get out of. It is "called upon to consider questions, which it cannot decline, as they are presented by its own nature, but which it cannot answer, as they transcend every faculty of the mind."[^c25-kant] He said that the mind doesn't take in the world the way a camera does. It comes with space and time and cause already installed, and it shapes whatever we see. That's close to what I call boot parameters. It also means that we only know things as they appear to us, and that God and the soul lie past the edge of what reason can reach. Kant wasn't trying to get rid of God. "I must, therefore, abolish *knowledge*, to make room for *belief*," he wrote. Then he filled the room with duty. His God is Somebody that morality needs, and nobody in Kant's system ever hears from Him.
+
+Friedrich Nietzsche was a pastor's son. He gave up the faith, and he was more honest about it than most men who do. He wrote about a madman who runs into the market with a lantern, crying that he's looking for God. The people standing there don't believe in God either, and they laugh at him. "God is dead!" he tells them. "And we have killed him!" He asks them what they did "when we loosened this earth from its sun," and they stare at him.[^c25-nietzsche-madman] They thought that they could put God away and keep everything He gave them. Nietzsche knew better. "When we renounce the Christian faith," he wrote, "we abandon all right to Christian morality."[^c25-nietzsche-morality] This chapter has been telling the materialist the same thing, and Nietzsche said it from the other side. He also called Christianity "Platonism for the 'people,'"[^c25-nietzsche-plato] and he was right about the costume (Appendix N). He took the costume for the Man, and he threw out both.
+
+I feel sorrow for him. His father died when he was four. In January of 1889, when he was forty-four, his mind broke in Turin, and he never got it back. The story goes that he saw a man whipping a horse in the street, and that he threw his arms around the horse's neck and fell down. It was told years afterward, and it may not have happened. His mother took him home and cared for him until she died, and then his sister did. He lived more than eleven years that way.[^c25-nietzsche-life] I won't use it against him. I don't know what God did with him in those years, and I can't know. He is buried beside the church where his father was the pastor.
+
+Ludwig Wittgenstein went further than either of them, and Cole is the one who told me to read him. He wrote his *Tractatus* as a soldier in the First World War. A sentence, he said, is a picture of a fact, and whatever isn't a fact in the world can't be put into one. Then he looked at what was left over, and it was everything that matters to a man at a graveside. "We feel that even if *all possible* scientific questions be answered, the problems of life have still not been touched at all." He said that "the sense of the world must lie outside the world." And he closed the book with one line: "Whereof one cannot speak, thereof one must be silent."[^c25-wittgenstein]
+
+He came to reject much of that book. But in 1937 he wrote himself a note about the resurrection. If Christ didn't rise, he said, then "he is a teacher like any other and can no longer help; and once more we are orphaned and alone." Then he wrote, "But if I am to be *really* saved, -- what I need is *certainty* -- not wisdom, dreams or speculation -- and this certainty is faith."[^c25-wittgenstein-note] I can't tell you that he had it. On the same page he says that he can't call Jesus *Lord*. But he knew what he needed, and he knew that wisdom wasn't it.
+
+Kant found a wall. Nietzsche saw what it costs to live on this side of it with nobody on the other. Wittgenstein stood in front of it and went quiet. He was right that the sense of the world lies outside the world, and that no man can climb out and bring it back. *"Canst thou by searching find out God?"* (Job 11:7). But the wall only ever stopped us. God *"spake in time past unto the fathers by the prophets,"* and He *"hath in these last days spoken unto us by his Son"* (Hebrews 1:1-2). *"No man hath seen God at any time; the only begotten Son, which is in the bosom of the Father, he hath declared him"* (John 1:18). Wittgenstein said that we must be silent, and *"the Word was made flesh"* (John 1:14).
+
+A philosopher will tell me that this is philosophy too, and he'll be right. I took part of my floor from Plato, and Chapter 1 says so. Then he'll ask me Kant's question: how do I know that the voice came from outside, and that I'm not hearing my own? I can't prove it to him from in here. The Word authenticates itself, and the Spirit opens the ear (Chapter 26). Philosophy can teach a man to ask that question well, and I'm grateful for it. It can't forgive him, and it can't raise his dead. *"For after that in the wisdom of God the world by wisdom knew not God, it pleased God by the foolishness of preaching to save them that believe"* (1 Corinthians 1:21).
+
+So read Kant, and read Wittgenstein, and be kind to Nietzsche. And when you come to the wall, be quiet long enough to hear Who is speaking from the other side of it.
+
+<!-- ED2:END -->
+
 ## The Firmware and the Application Layer
 
 And here is where everything connects back to the framework of this book.
@@ -315,3 +345,19 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c25-reymond-proofs]: Reymond, *A New Systematic Theology*, chap. 6, "Introduction to the Doctrine of God," in "Why I Believe in the God of the Bible" (Gaunilo, Kant, Aquinas and Packer). *New in the upcoming Second Edition.*
 
 [^c25-brandan-faith]: Brandan Kraft, post on the Pristine Grace forum, May 3, 2002, thread "kermie vs. smugg." *New in the upcoming Second Edition.*
+
+[^c25-brandan-use]: Brandan Kraft, post on the Pristine Grace forum, April 22, 2005, thread "Philosophy." *New in the upcoming Second Edition.*
+
+[^c25-kant]: Immanuel Kant, *Critique of Pure Reason*, trans. J. M. D. Meiklejohn. The first quotation opens the preface to the first edition (1781). The second is from the preface to the second edition (1787). *New in the upcoming Second Edition.*
+
+[^c25-nietzsche-madman]: Friedrich Nietzsche, *The Joyful Wisdom* (1882), sect. 125, trans. Thomas Common. *New in the upcoming Second Edition.*
+
+[^c25-nietzsche-morality]: Nietzsche, *The Twilight of the Idols* (1889), "Skirmishes in a War with the Age," sect. 5, trans. Anthony M. Ludovici. *New in the upcoming Second Edition.*
+
+[^c25-nietzsche-plato]: Nietzsche, *Beyond Good and Evil* (1886), preface, trans. Helen Zimmern. *New in the upcoming Second Edition.*
+
+[^c25-nietzsche-life]: "Nietzsche's Life and Works," *Stanford Encyclopedia of Philosophy*, which says that the episode with the horse "could be anecdotal." *New in the upcoming Second Edition.*
+
+[^c25-wittgenstein]: Ludwig Wittgenstein, *Tractatus Logico-Philosophicus*, trans. C. K. Ogden (London: Kegan Paul, 1922), 6.52, 6.41 and 7. *New in the upcoming Second Edition.*
+
+[^c25-wittgenstein-note]: Wittgenstein, *Culture and Value*, ed. G. H. von Wright, trans. Peter Winch (Chicago: University of Chicago Press, 1980), 33e. *New in the upcoming Second Edition.*

@@ -383,6 +383,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Carpenter, Marc.** See *Carpenterism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Carpenterism.** The teaching associated with Marc Carpenter's *Outside the Camp*: every Arminian is lost, and so is every man who believes an Arminian can be saved, including a man who says he was saved while he still held the error. The name is the author's. He gave it as the title when he posted John Robbins's comment against the teaching on Pristine Grace. The framework answers that it makes a man's salvation depend on judging other men correctly, which is adding to the gospel, and that the gate it builds always finds one more man to shut out. See Gatekeeping, Tolerant Calvinist, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1529,6 +1535,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Kant, Immanuel.** German philosopher (1724-1804). He taught that the mind shapes whatever it sees, so that we know things as they appear to us and never as they are in themselves, and that God lies past the reach of reason. The framework agrees that the mind comes with something already installed. It answers that God has spoken from the other side of the wall Kant found. It rejects his rule that a lie is never allowed. See Boot parameters, Moral argument, Lying, Chapter 25, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Kaphar / Kippur.** Hebrew, "to atone," usually explained as "to cover." The same word is used for Noah's pitch: he was to *"pitch it within and without with pitch"* (Genesis 6:14). *Yom Kippur* is the Day of Atonement (Leviticus 16), and the *kapporet* is the mercy seat. *"It is the blood that maketh an atonement for the soul"* (Leviticus 17:11). See Expiation, Propitiation, Hilasterion, and Chapter 9. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1908,6 +1920,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Nicaea, Council of / Nicene Creed.** The first ecumenical council (325) and the creed associated with it and its Constantinopolitan revision (381), which confessed the full deity of the Son against Arius. The framework upholds what Nicaea defended -- one God, three persons, the Son fully and eternally divine -- while declining the eternal-generation language at the technical level as a Plotinian structure the Cappadocians borrowed. *This costs me Nicene language at the technical level. It does not cost me the Trinity.* See Arius / Arianism, Eternal generation, Cappadocian fathers, and Appendix A1.
+
+<!-- ED2:START -->
+
+**Nietzsche, Friedrich.** German philosopher (1844-1900), a pastor's son who gave up the faith. He saw that a man who gives up God gives up Christian morality with Him, and he called Christianity "Platonism for the 'people.'" The framework agrees with him about the Platonism, and it answers that he threw out Christ along with the costume. The author feels sorrow for him. See Atheism, Platonic floor, Chapter 25, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2860,6 +2878,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Wheeler, John Archibald.** Twentieth-century Princeton physicist who proposed "it from bit," that reality is fundamentally information. Honored as a non-Christian witness whose physics confirms the framework's ontology one step short of its source: "Wheeler said 'it from bit'; the framework says bit from God." The author treats the physics as confirmation, not proof -- the theology rests on Scripture and would not change if the model were superseded. See It from bit, Information theory, Quantum mechanics, Simulation hypothesis, and Chapter 3 and Appendix G.
+
+<!-- ED2:START -->
+
+**Wittgenstein, Ludwig.** Austrian philosopher (1889-1951). In the *Tractatus* he argued that language can only picture facts in the world, so that God, right and wrong, and the meaning of life can't be put into words: "Whereof one cannot speak, thereof one must be silent." The framework agrees that the sense of the world lies outside the world, and it answers that the One outside has spoken. See Logos, Self-authentication, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
