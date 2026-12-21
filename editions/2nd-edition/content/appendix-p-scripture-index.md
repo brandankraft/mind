@@ -846,6 +846,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 27:4 - Ch. 30 (Ed. 2)
 - Matthew 27:19 - App. A2
 - Matthew 27:46 - App. A1, App. A3 (Ed. 2)
+- Matthew 27:52-53 - Ch. 29 (Ed. 2)
 - Matthew 27:55 - App. A5 (Ed. 2)
 - Matthew 27:62-66 - App. U (Ed. 2)
 - Matthew 27:63-64 - App. A9 (Ed. 2)
@@ -1527,6 +1528,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 15:17 - Ch. 19, App. U (Ed. 2)
 - 1 Corinthians 15:18 - App. N (Ed. 2)
 - 1 Corinthians 15:19 - App. A6
+- 1 Corinthians 15:20 - Ch. 29 (Ed. 2)
 - 1 Corinthians 15:22 - Ch. 11
 - 1 Corinthians 15:23 - App. A3 (Ed. 2)
 - 1 Corinthians 15:24 - App. A1 (Ed. 2)

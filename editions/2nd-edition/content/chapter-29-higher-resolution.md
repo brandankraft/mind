@@ -116,6 +116,8 @@ Peter was there, and he says so. *"For we have not followed cunningly devised fa
 
 Coming down, Jesus told them, *"Tell the vision to no man, until the Son of man be risen again from the dead"* (Matthew 17:9). The mountain was sealed until the resurrection could explain it, and it is the preview of ours too. The other two times the New Testament uses *metamorphoo*, it is the believer: *"be ye transformed by the renewing of your mind"* (Romans 12:2), and *"changed into the same image from glory to glory"* (2 Corinthians 3:18). It starts in the mind, where the Spirit flashes the firmware (Chapter 16). The body waits. He *"shall change our vile body, that it may be fashioned like unto his glorious body"* (Philippians 3:21). Then what three men saw for a little while on a mountain will be the permanent resolution of every one of the elect, and nobody will have to wake up to see it.
 
+Matthew records a second preview, and hardly anybody preaches it. When Christ died, *"the graves were opened; and many bodies of the saints which slept arose, And came out of the graves after his resurrection, and went into the holy city, and appeared unto many"* (Matthew 27:52-53). The graves opened at the cross, but nobody came out until He had. He is *"the firstfruits of them that slept"* (1 Corinthians 15:20), and the firstfruits come first. Gill reads it that they rose in the same bodies they had lived in, not to die again like Lazarus, and that they stayed until the ascension and went up with Him, *"as trophies of his victory over sin, Satan, death, and the grave."*[^c29-gill-saints] The Author let a few of His people step into the higher resolution early, the same week the prototype came off the line, so that Jerusalem could see what was coming for all of them.
+
 <!-- ED2:END -->
 
 <!-- ED2:START "Luther's Golden Dog" section, added in the Second Edition, December 2026 -->
@@ -231,7 +233,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **The resurrection body as physical, unconstrained, and glorified:** John 20:19; John 20:15-16; Luke 24:15-16; Luke 24:30-31; Acts 1:9; 1 Cor. 15:35-44; 1 Cor. 15:49-54; 2 Cor. 5:1-4; Phil. 3:20-21; 1 John 3:2; Rom. 8:11; Rom. 8:23; Dan. 12:3; Matt. 13:43.
 
-**Christ's resurrection as the prototype and firstfruits:** 1 Cor. 15:20-23; 1 Cor. 15:45-49; Col. 1:18; Rev. 1:5; Acts 26:23; Rom. 6:5; Rom. 6:9; 2 Cor. 4:14.
+**Christ's resurrection as the prototype and firstfruits:** Matt. 27:52-53; 1 Cor. 15:20-23; 1 Cor. 15:45-49; Col. 1:18; Rev. 1:5; Acts 26:23; Rom. 6:5; Rom. 6:9; 2 Cor. 4:14.
 
 **The new heaven and new earth -- creation renewed, not destroyed:** Isa. 65:17; Isa. 66:22; 2 Pet. 3:13; Rev. 21:1-5; Rom. 8:19-22; Acts 3:21; Ps. 102:25-27; Heb. 1:10-12; Heb. 12:26-28.
 
@@ -259,3 +261,4 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c29-reymond-cloud]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 15, "The Supernatural Christ of History," in the section on the Transfiguration, "The Voice from the Cloud." *New in the upcoming Second Edition.*
 
+[^c29-gill-saints]: John Gill, *Exposition of the Old and New Testaments*, on Matthew 27:52-53. *New in the upcoming Second Edition.*
