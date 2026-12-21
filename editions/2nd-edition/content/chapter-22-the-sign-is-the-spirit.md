@@ -215,7 +215,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 <!-- ED2:START "verses that seem to make the water save" study group, added in the Second Edition, December 2026 -->
 
-**The verses that seem to make the water save (new in the upcoming Second Edition):** Mark 16:16; Acts 2:38; Acts 9:10-18; Acts 10:44-48; Acts 22:12-16; Acts 26:15-18; Rom. 10:13; 1 Cor. 1:14-17; 1 Cor. 6:11; Titus 3:5; Heb. 9:13-14; 1 Pet. 3:20-21; Rev. 1:5.
+**The verses that seem to make the water save (new in the upcoming Second Edition):** Mark 16:16; Acts 2:38; Acts 9:10-18; Acts 10:44-48; Acts 22:12-16; Acts 26:15-18; Rom. 10:13; 1 Cor. 1:14-17; 1 Cor. 6:11; 1 Cor. 15:29; Titus 3:5; Heb. 9:13-14; 1 Pet. 3:20-21; Rev. 1:5.
 
 <!-- ED2:END -->
 
