@@ -256,6 +256,14 @@ The framework explains why heresy hunting fails and why the tactics are dishones
 
 **False implications.** The hunter takes a statement, traces what he believes to be its logical implications, and then condemns the person for believing the implication rather than the statement. But the implication is the hunter's derivation, not the target's belief. And a man cannot be held accountable for conclusions he has not drawn. Chapter 30 addresses this directly: the confusion is not the rebellion. A man who uses imprecise language is not the same as a man who believes a false gospel. And the hunter who cannot tell the difference has lost the right to judge.
 
+<!-- ED2:START "Two planks" paragraph in "On Heresy Hunting," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+It takes two planks to get from what a man said to something ugly. He laid the first one, and you brought the second yourself. I say that God creates evil, because Isaiah said it (Isaiah 45:7). You say that whoever authors a thing must be that thing, and you arrive at a wicked God. The second plank is yours, and I don't believe it. The man who writes a murder mystery isn't a murderer. They did this to Paul. He preached grace, and they reported that he taught, *"Let us do evil, that good may come,"* and he called it slander (Romans 3:8). If you can walk a man to the cliff on nothing but his own lumber, show him. Then ask him if he'll stand there. If he says no, believe him.
+
+<!-- ED2:END -->
+
 **Sensationalizing.** The hunter needs an audience. The exposure must be public. The scalp must be displayed. This is the opposite of Matthew 18:15: go to your brother privately first. And it is the opposite of 1 Thessalonians 4:11: study to be quiet. The hunter who posts his rebuke on YouTube before picking up the phone has revealed his motive. He is not seeking restoration. He is seeking applause.
 
 **Crusading.** The hunter builds his entire platform on the exposure of others. His content is not positive teaching but negative polemic. Without an enemy, his religion collapses. I wrote a song about this called "Cannibal!" (the church eating its own). And "Has Jesus Been Lost in Your TULIP?" asks what happens when doctrine becomes the object of worship instead of Christ. And "Your Knowledge Won't Save You" addresses the fatal assumption that correct articulation of the gospel is what saves, when in fact it is Christ alone. A religion that requires an enemy to function is not Christianity. It is the Pharisee in Luke 18, needing the publican in order to feel righteous.

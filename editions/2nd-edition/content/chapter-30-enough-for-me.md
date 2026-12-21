@@ -249,6 +249,14 @@ Fallen from grace. Not fallen from doctrine. Not fallen into heresy. Fallen from
 
 This is the same move our tribe makes. The Pharisee took the law and made it a fence. The Gospelist takes the gospel and makes it a fence. Same heart. Different fence material. The fence-building instinct does not care what material it has. Give the Pharisee Sinai, he will build a fence. Give the Gospelist Romans 9, he will build a fence. The fence is the *heart's posture*, not the *doctrine's content*. And when the doctrine of free grace becomes the post that holds the fence, the doctrine has been converted into law. The vocabulary is grace. The function is law. The two move in opposite directions and the holder does not notice because the words are the same.
 
+<!-- ED2:START "The hymnal" paragraph in "When Grace Becomes Law," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+I once sat in a church where somebody had gone through the hymnals with a pen. Page after page, the word *faith* was struck out and *grace* was written in above it, to keep the singing safe from anything that sounded like man's part. They were correcting Newton and Watts and Toplady. They'd have had to correct Paul too, because he put both words in one verse: *"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God"* (Ephesians 2:8). The man with the pen thought he was guarding grace, and he was crossing out its gift.
+
+<!-- ED2:END -->
+
 And here is the diagnostic that exposes the conversion. It is the cleanest test the framework offers, and it is the one I have learned to ask of myself first before I ask it of anyone else.
 
 *If your doctrine of grace makes you harder on people who do not get it yet, you have made grace into law.*
@@ -288,6 +296,14 @@ In Joshua 22, the tribes of Israel nearly went to war with the children of Reube
 How many times have we done this in the sovereign grace world? How many times have we heard someone use the wrong phrase, seen them hold the wrong position on some secondary matter, and immediately marched into battle without ever sitting down to ask them what they actually believe?
 
 I know I have. And it grieves me.
+
+<!-- ED2:START "Lost" paragraph in "The Confusion, Not the Rebellion," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+And listen to how we use the word *lost*. Among sovereign grace people it's a verdict. A man is saved or he's lost, and once you've called him lost you're done with him. Jesus said that He was sent to *"the lost sheep of the house of Israel"* (Matthew 15:24), and that He came *"to seek and to save that which was lost"* (Luke 19:10). The shepherd with a hundred sheep goes after the one that is lost *"until he find it"* (Luke 15:4), and it was his sheep the whole time it was gone. Paul does use the word for men who perish (2 Corinthians 4:3). But I can't tell from here which kind of lost I'm looking at, and neither can you.
+
+<!-- ED2:END -->
 
 ## Christ Saves Through the Cracks
 
