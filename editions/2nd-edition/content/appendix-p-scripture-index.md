@@ -241,6 +241,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Samuel 1:8 - App. A11 (Ed. 2)
 - 1 Samuel 1:10 - App. A11 (Ed. 2)
 - 1 Samuel 1:19-20 - App. A7
+- 1 Samuel 2:1-10 - App. A3 (Ed. 2)
 - 1 Samuel 2:6 - App. N
 - 1 Samuel 2:6-7 - Ch. 13
 - 1 Samuel 2:7 - App. A8
@@ -857,17 +858,24 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Luke 1:6-7 - App. A11 (Ed. 2)
 - Luke 1:15 - Ch. 17 (Ed. 2)
+- Luke 1:28 - App. A3 (Ed. 2)
 - Luke 1:33 - App. A1 (Ed. 2)
 - Luke 1:35 - App. A1 (Ed. 2)
-- Luke 1:38 - App. A1
+- Luke 1:38 - App. A1, App. A3 (Ed. 2)
+- Luke 1:41-42 - App. A3 (Ed. 2)
 - Luke 1:44 - Ch. 17 (Ed. 2), App. E
+- Luke 1:45 - App. A3 (Ed. 2)
 - Luke 1:47 - App. A1 (Ed. 2)
+- Luke 1:47-48 - App. A3 (Ed. 2)
+- Luke 1:49 - App. A3 (Ed. 2)
 - Luke 2:1 - App. A3 (Ed. 2)
 - Luke 2:21 - App. A6 (Ed. 2)
 - Luke 2:29 - App. A3 (Ed. 2)
 - Luke 2:34 - Ch. 12 (Ed. 2)
+- Luke 2:35 - App. A3 (Ed. 2)
 - Luke 2:38 - App. A7 (Ed. 2)
 - Luke 2:46 - App. A5 (Ed. 2)
+- Luke 2:50-51 - App. A3 (Ed. 2)
 - Luke 2:51 - App. A7 (Ed. 2)
 - Luke 2:52 - App. A1 (Ed. 2)
 - Luke 4:21 - App. A9 (Ed. 2)
@@ -886,6 +894,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 10:29 - App. A5 (Ed. 2)
 - Luke 10:34 - App. A4 (Ed. 2)
 - Luke 10:37 - App. A5 (Ed. 2)
+- Luke 11:27-28 - App. A3 (Ed. 2)
 - Luke 11:52 - App. A5 (Ed. 2)
 - Luke 12:32 - App. A10 (Ed. 2)
 - Luke 12:47-48 - Ch. 14 (Ed. 2), Ch. 28, App. A6, App. N (Ed. 2)
@@ -958,6 +967,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 1:14 - Ch. 6, Ch. 29 (Ed. 2), App. G, App. J, App. N
 - John 1:18 - Ch. 6, Ch. 28 (Ed. 2), App. A1 (Ed. 2)
 - John 1:51 - App. N (Ed. 2)
+- John 2:5 - App. A3 (Ed. 2)
 - John 2:10 - App. A7
 - John 2:15 - App. A5 (Ed. 2)
 - John 2:23-24 - App. A3 (Ed. 2)
@@ -1064,6 +1074,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 17:26 - Ch. 6 (Ed. 2)
 - John 18:36 - Ch. 27, App. A8 (Ed. 2)
 - John 19:11 - Ch. 14, Ch. 14 (Ed. 2), App. N (Ed. 2)
+- John 19:25 - App. A3 (Ed. 2)
 - John 19:26-27 - App. A7 (Ed. 2)
 - John 19:28 - App. A1
 - John 19:30 - Ch. 9, Ch. 15, Ch. 19, Ch. 20, Ch. 30, App. A3 (Ed. 2)
@@ -1085,6 +1096,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 1:7 - App. A1 (Ed. 2), App. A6
 - Acts 1:9 - Ch. 29
 - Acts 1:11 - Ch. 27, App. A6
+- Acts 1:14 - App. A3 (Ed. 2)
 - Acts 1:20-26 - App. A5 (Ed. 2)
 - Acts 1:21 - App. A5 (Ed. 2)
 - Acts 1:24-26 - App. A5 (Ed. 2)

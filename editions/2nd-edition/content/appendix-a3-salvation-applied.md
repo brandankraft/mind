@@ -549,9 +549,31 @@ Whether Mary remained a virgin after the birth of Christ is not essential. It is
 
 Scripture mentions "his brethren" repeatedly (Matthew 13:55, Mark 6:3, John 7:3). Rome explains these as cousins or Joseph's children from a prior marriage and builds the perpetual virginity into a dogma. Some Protestants argue the "brethren" are biological siblings and use it to attack Rome. Both sides treat the question as if something important depends on the answer.
 
-Nothing does. Whether Mary had other children or didn't has no bearing on the deity of Christ, the atonement, the resurrection, or any doctrine in this book. The virgin birth matters because the Author entered the rendering supernaturally. What Mary did after the Author arrived is not the point of the story. The framework acknowledges the question, holds it with open hands, and moves on.
+Nothing does. Whether Mary had other children or didn't has no bearing on the deity of Christ, the atonement, the resurrection, or any doctrine in this book. The virgin birth matters because the Author entered the rendering supernaturally. Whether she had other children is not the point of the story. The framework acknowledges the question, holds it with open hands, and moves on.
 
 **For further study:** Matt. 1:18-25; Matt. 12:46-50; Matt. 13:55-56; Mark 3:31-35; Mark 6:3; Luke 1:34-35; John 2:12; John 7:3-5; Acts 1:14; Gal. 1:19.
+
+<!-- ED2:START "On Honoring Mary" section, added in the Second Edition, December 2026 -->
+
+## On Honoring Mary
+
+*This section is new in the upcoming Second Edition.*
+
+Some Protestants are so afraid of praying to Mary that they never say anything good about her. Elisabeth didn't have that problem. She was filled with the Holy Ghost when she said, *"Blessed art thou among women"* (Luke 1:41-42).
+
+The angel called Mary *"highly favoured"* before she had said a word (1:28). She asked him one question, and he told her that the Holy Ghost would do it. Then she said, *"Behold the handmaid of the Lord; be it unto me according to thy word"* (1:38). That's what faith sounds like. God had spoken, and she rested in what He said. Even her believing was His gift, and Elisabeth called her blessed for it: *"blessed is she that believed"* (1:45).
+
+Then she sang, and her song sounds so much like Hannah's (1 Samuel 2:1-10) that she must have known it by heart. She called God *"my Saviour"* and spoke of her own *"low estate,"* and in the same breath she said that *"all generations shall call me blessed"* (Luke 1:47-48). She could say both, because she knew who had done it: *"he that is mighty hath done to me great things"* (1:49).
+
+It cost her. Simeon told her that a sword would pierce through her own soul (2:35). She didn't always understand her Son, but she *"kept all these sayings in her heart"* (2:50-51). When they crucified Him, she was standing there (John 19:25). The last time we see her, she is praying with the church (Acts 1:14), and nobody in that room is praying to her.
+
+A woman once called out to Jesus that His mother was blessed for bearing Him. He said, *"Yea rather, blessed are they that hear the word of God, and keep it"* (Luke 11:27-28). That takes nothing away from Mary. She had heard the word and kept it before He was born.
+
+So I honor her, and I'm glad to be one of the generations that call her blessed. I don't pray to her (Appendix A9). The last words of hers that Scripture gives us are what she told the servants at Cana, and I think she'd say the same to anybody who prays to her now: *"Whatsoever he saith unto you, do it"* (John 2:5).
+
+**For further study:** 1 Sam. 2:1-10; Luke 1:26-55; Luke 2:19; Luke 2:34-35; Luke 2:48-51; Luke 11:27-28; John 2:1-11; John 19:25-27; Acts 1:14; 1 Tim. 2:5.
+
+<!-- ED2:END -->
 
 ## A Final Word
 

@@ -2591,7 +2591,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Theotokos.** Greek, "God-bearer." The Council of Ephesus (431) confirmed the title for Mary against Nestorius. It is first a statement about Christ: the One born of Mary is one Person, and that Person is God. Elizabeth called her *"the mother of my Lord"* (Luke 1:43). The framework holds the title gladly. Mary was a chosen saint whom God used mightily, *"highly favoured"* (Luke 1:28), and she said of herself, *"from henceforth all generations shall call me blessed"* (Luke 1:48). She holds a place in the history of redemption that no other woman holds. The framework honors her and stops short of devotion to her, keeping prayer and worship for God alone. See Nestorius / Nestorianism, Cyril of Alexandria, Hypostatic union, Perpetual virginity of Mary, and Appendix A1. *New in the upcoming Second Edition.*
+**Theotokos.** Greek, "God-bearer." The Council of Ephesus (431) confirmed the title for Mary against Nestorius. It is first a statement about Christ: the One born of Mary is one Person, and that Person is God. Elizabeth called her *"the mother of my Lord"* (Luke 1:43). The framework holds the title gladly. Mary was a chosen saint whom God used mightily, *"highly favoured"* (Luke 1:28), and she said of herself, *"from henceforth all generations shall call me blessed"* (Luke 1:48). She holds a place in the history of redemption that no other woman holds. The framework honors her and stops short of devotion to her, keeping prayer and worship for God alone. See Nestorius / Nestorianism, Cyril of Alexandria, Hypostatic union, Perpetual virginity of Mary, Appendix A1, and Appendix A3. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
