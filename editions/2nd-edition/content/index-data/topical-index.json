@@ -10635,7 +10635,7 @@
     "section": "Appendix A1"
    },
    {
-    "phrase": "compares four major covenant systems across the thirteen theological distinctives",
+    "phrase": "compares four major covenant systems across the fourteen theological distinctives",
     "section": "Appendix C"
    },
    {
@@ -12656,7 +12656,7 @@
     "section": "Preface"
    },
    {
-    "phrase": "compares four major covenant systems across the thirteen theological distinctives",
+    "phrase": "compares four major covenant systems across the fourteen theological distinctives",
     "section": "Appendix C"
    },
    {
@@ -32696,7 +32696,7 @@
     "section": "Preface"
    },
    {
-    "phrase": "the thirteen theological distinctives that define Modified Covenant Theology",
+    "phrase": "the fourteen theological distinctives that define Modified Covenant Theology",
     "section": "Appendix C"
    },
    {
@@ -32724,7 +32724,7 @@
     "section": "Chapter 8"
    },
    {
-    "phrase": "thirteen specific MCT positions against CT, DT, and NCT",
+    "phrase": "fourteen specific MCT positions against CT, DT, and NCT",
     "section": "Appendix B"
    },
    {
@@ -35826,7 +35826,7 @@
     "section": "Chapter 23"
    },
    {
-    "phrase": "compares four major covenant systems across the thirteen theological distinctives",
+    "phrase": "compares four major covenant systems across the fourteen theological distinctives",
     "section": "Appendix C"
    },
    {
@@ -73051,6 +73051,27 @@
   ],
   "see_also": [
    "Subordinationism"
+  ]
+ },
+ {
+  "term": "Righteousness of Christ",
+  "sub": "the fourteenth distinctive of MCT",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "What is counted to the elect is far more than Christ's keeping of the law of Moses",
+    "section": "Appendix C",
+    "edition": 2
+   },
+   {
+    "phrase": "This is one of the distinctives of this book, the fourteenth in Appendix C",
+    "section": "Chapter 15",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Modified Covenant Theology",
+   "Active obedience of Christ"
   ]
  }
 ]

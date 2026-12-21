@@ -562,7 +562,7 @@ title: Table of Contents
 <div class="toc-sub-entry"><a href="#the-third-position">The Third Position</a></div>
 <div class="toc-sub-entry"><a href="#harder-not-softer">Harder, Not Softer</a></div>
 <div class="toc-sub-entry"><a href="#the-test-1">The Test</a></div>
-<div class="toc-entry"><a href="#appendix-c-modified-covenant-theology---the-13-distinctives">C. Modified Covenant Theology — The 13 Distinctives</a></div>
+<div class="toc-entry"><a href="#appendix-c-modified-covenant-theology---the-14-distinctives">C. Modified Covenant Theology — The 14 Distinctives</a></div>
 <div class="toc-sub-entry"><a href="#the-core-distinction">The Core Distinction</a></div>
 <div class="toc-entry"><a href="#appendix-d-infralapsarianism-vs.-supralapsarianism---selection-vs.-election">D. Infralapsarianism vs. Supralapsarianism — Selection vs. Election</a></div>
 <div class="toc-sub-entry"><a href="#the-key-insight">The Key Insight</a></div>

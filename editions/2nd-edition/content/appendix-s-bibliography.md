@@ -380,6 +380,8 @@ Hoeksema, Herman. *Reformed Dogmatics.* Grand Rapids: Reformed Free Publishing A
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. III.11.5-12, the answer to Andreas Osiander's *De Justificatione* (1550) and his "essential righteousness." Referenced in Chapter 15, More Than Sinai. *New in the upcoming Second Edition.*
 
+Owen, John. *The Doctrine of Justification by Faith.* London, 1677. https://www.ccel.org/ccel/owen/just.xvi.html. On the imputation of Christ's obedience, and "the compact between the Father and the Son"; quoted in Chapter 15, More Than Sinai. *New in the upcoming Second Edition.*
+
 McGeown, Martyn. "The Error of Eternal Functional Subordination: An Evangelical Debate." *The Standard Bearer* 93, no. 9, February 1, 2017. https://sb.rfpa.org/the-error-of-eternal-functional-subordination-an-evangelical-debate/. The source of Wayne Grudem's words on the Son's eternal submission in Appendix A1. *New in the upcoming Second Edition.*
 
 Hoeksema, Herman. *Whosoever Will.* 2nd ed. Reformed Free Publishing Association, 2002. "Before the face of God there is no Arminian" (page 80) is quoted in Appendix I from https://agrammatos.org/2016/05/02/arminian-prayer. *New in the upcoming Second Edition.*

@@ -1,11 +1,11 @@
 ---
-title: "Appendix C: Modified Covenant Theology -- The 13 Distinctives"
+title: "Appendix C: Modified Covenant Theology -- The 14 Distinctives"
 status: draft
 ---
 
-# Appendix C: Modified Covenant Theology -- The 13 Distinctives
+# Appendix C: Modified Covenant Theology -- The 14 Distinctives
 
-The following chart compares four major covenant systems across the thirteen theological distinctives that define Modified Covenant Theology. MCT was articulated around 2004 and named by Brandan Kraft. The theological raw material came largely from Bob Higby and from Scripture. The framework was stress-tested against a Reformed theologian and defended against Phil Johnson. The ontological framework that undergirds this book, the derivation from a single sentence, the rendering engine vocabulary, the four-layer model of the mind, and the eschatological vision of Chapters 28 and 29, are original to this book and extend beyond MCT into territory no prior system has entered.
+The following chart compares four major covenant systems across the fourteen theological distinctives that define Modified Covenant Theology. MCT was articulated around 2004 and named by Brandan Kraft. The theological raw material came largely from Bob Higby and from Scripture. The framework was stress-tested against a Reformed theologian and defended against Phil Johnson. The ontological framework that undergirds this book, the derivation from a single sentence, the rendering engine vocabulary, the four-layer model of the mind, and the eschatological vision of Chapters 28 and 29, are original to this book and extend beyond MCT into territory no prior system has entered.
 
 | # | Distinctive | CT | DT | NCT | MCT |
 |---|---|---|---|---|---|
@@ -22,6 +22,9 @@ The following chart compares four major covenant systems across the thirteen the
 | 11 | **Common Grace** | Affirmed | Affirmed | Varies | Denied |
 | 12 | **Covenant of Redemption** | Affirmed | Not emphasized | Not emphasized | Affirmed |
 | 13 | **Progressive Revelation** | Progressive administration of one covenant | Progressive dispensations | New fulfills and replaces old | Progressive rendering, not covenant |
+| 14 | **Imputed Righteousness** | Christ's law-keeping and His death | Varies (some, His death only) | Varies (some, His death only) | Far more than Sinai -- the Son's faithfulness to the covenant of redemption, and His obedience as a man in everything |
+
+*The fourteenth distinctive is new in the upcoming Second Edition.*
 
 **The framework's distinctive positions, expanded.**
 
@@ -30,6 +33,12 @@ The following chart compares four major covenant systems across the thirteen the
 [^c-supra-only]: Supralapsarianism is a minority position -- historically fewer than five percent of all Calvinists -- and it lives entirely inside the Reformed/Covenant tradition. It does not appear in Dispensationalism, which is not creedally Calvinistic (its adherents range from Arminian to, less often, infralapsarian Calvinist), nor in New Covenant Theology, which is Calvinistic in soteriology but infralapsarian where the lapsarian question is engaged at all. Covenant Theology is the only system here with a genuine supralapsarian wing, and Chapter 5 argues that even those supralapsarians are not consistent.
 
 *Justification from eternity.* God never viewed His people as condemned. Justification is not a verdict pronounced at faith; it is the eternal status the cross renders into time.
+
+<!-- ED2:START "The righteousness imputed," the fourteenth distinctive, added in the Second Edition, December 2026 -->
+
+*The righteousness imputed.* What is counted to the elect is far more than Christ's keeping of the law of Moses. It takes in the Son's faithfulness to the covenant of redemption from eternity and His obedience as a man in everything, and it is imputed, never infused. See Chapter 15, More Than Sinai. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 *Sanctification.* Christ IS the believer's sanctification. There is no progressive holiness on the believer's status. There is continuous growth in knowledge and experience.
 

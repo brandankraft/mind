@@ -742,7 +742,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Materialism (rejected as ontological foundation)** -- Ch. 1, Ch. 3, Ch. 17, Ch. 20, Ch. 25, App. H, App. I, App. J
 
-- **MCT 13 Distinctives (comparison chart with CT, DT, NCT)** -- Ch. 5, App. C
+- **MCT 14 Distinctives (comparison chart with CT, DT, NCT)** -- Ch. 5, App. C
 
 - **Measurement independence / freedom-of-choice loophole (the Bell assumption the framework comfortably denies; the experimenter's choice is authored; science rests on God's immutability, not human autonomy)** -- App. H
 

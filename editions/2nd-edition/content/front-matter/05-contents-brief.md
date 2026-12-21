@@ -111,7 +111,7 @@ title: Contents in Brief
 <div class="toc-entry"><a href="#appendix-a12-what-only-this-framework-answers">A12. What Only This Framework Answers</a></div>
 
 <div class="toc-entry"><a href="#appendix-b-the-derivation-map---how-each-chapter-follows-from-the-sentence">B. The Derivation Map</a></div>
-<div class="toc-entry"><a href="#appendix-c-modified-covenant-theology---the-13-distinctives">C. Modified Covenant Theology — The 13 Distinctives</a></div>
+<div class="toc-entry"><a href="#appendix-c-modified-covenant-theology---the-14-distinctives">C. Modified Covenant Theology — The 14 Distinctives</a></div>
 <div class="toc-entry"><a href="#appendix-d-infralapsarianism-vs.-supralapsarianism---selection-vs.-election">D. Infralapsarianism vs. Supralapsarianism — Selection vs. Election</a></div>
 <div class="toc-entry"><a href="#appendix-e-the-feelings-architecture">E. The Feelings Architecture</a></div>
 <div class="toc-entry"><a href="#appendix-f-the-dead-sea-scrolls---grace-gems-and-the-teacher-of-righteousness">F. The Dead Sea Scrolls</a></div>

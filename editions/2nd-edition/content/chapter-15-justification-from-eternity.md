@@ -223,6 +223,8 @@ That's why Paul calls it *"the righteousness of God without the law"* (Romans 3:
 
 Somebody will hear that and think I'm saying we become divine. A Lutheran named Andreas Osiander taught something like that in 1550. He said that we're righteous because Christ's divine nature lives in us, and John Calvin answered him at length.[^c15-osiander] On that much I'm with Calvin. This righteousness is counted to us, and it's never poured into us. Bob said it the same week: "Christ's DIVINE righteousness will never be infused into us." A bride wears the dress. She doesn't turn into it. But I go further than Calvin did. He said that Christ worked all of it out in His human nature, and John Gill said that it isn't the righteousness that belongs to Him as God.[^c15-gill-essential] I don't mean that God hands us one of His attributes. I mean something the Son did. He made a promise before the world began, and He kept it, and that's counted to us along with the thirty-three years.
 
+This is one of the distinctives of this book, the fourteenth in Appendix C. As far as I've found, Calvin, Owen and Gill never say that the Son's faithfulness before the world began is counted to His people. Owen comes nearest, because he ties the whole work to the covenant between the Father and the Son.[^c15-owen-compact] Bob saw it before I did. It was in the first chart I ever made of Modified Covenant Theology, in December of 2004, and it belongs with justification from eternity. If the verdict is from eternity, the righteousness it rests on has to be from eternity too.
+
 If all I had was a perfect record of rules kept, I'd be thankful for it, and it would be a servant's record. What I have is the righteousness of the Son. The Father loved Him *"before the foundation of the world"* (John 17:24), and when He looks at me, that's who He sees. *"In the LORD shall all the seed of Israel be justified, and shall glory"* (Isaiah 45:25).
 
 <!-- ED2:END -->
@@ -397,5 +399,7 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c15-osiander]: Andreas Osiander, *De Justificatione* (1550); John Calvin, *Institutes of the Christian Religion* III.11.5-12. *New in the upcoming Second Edition.*
 
 [^c15-gill-essential]: Calvin, *Institutes* III.11.9, trans. Henry Beveridge: "Did he obey in any other way than by assuming the form of a servant?" Gill, *A Body of Doctrinal Divinity*, "Of Justification": "it is not that righteousness which is essential to him as God." *New in the upcoming Second Edition.*
+
+[^c15-owen-compact]: John Owen, *The Doctrine of Justification by Faith* (1677), where he speaks of "the compact between the Father and the Son as unto his undertaking for us." *New in the upcoming Second Edition.*
 
 [^c15-brandan-heresy]: Brandan Kraft, post on the Pristine Grace forum, July 19, 2004, thread "The Ultimate 'Anti-Duty-Faith' Thread." *New in the upcoming Second Edition.*

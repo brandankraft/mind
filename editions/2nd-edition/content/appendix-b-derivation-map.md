@@ -187,7 +187,7 @@ The appendices are not ornaments. They are the framework applied to specific dom
 
 **Appendix B: The Derivation Map.** This appendix. Meta-structure. Shows the derivation of every other chapter and appendix from the sentence.
 
-**Appendix C: Modified Covenant Theology Distinctives.** The purpose clause and the covenant clause applied as thirteen specific MCT positions against CT, DT, and NCT. Supralapsarianism. Justification from eternity. Positional sanctification. Total law-abolition. Liberty. No federal headship. Adam created sinful. Satan created evil. Two ontological seeds. Proclamation not offer. No common grace. Covenant of redemption. Progressive rendering not progressive covenant. Every distinctive is MCT extended from the sentence.
+**Appendix C: Modified Covenant Theology Distinctives.** The purpose clause and the covenant clause applied as fourteen specific MCT positions against CT, DT, and NCT. Supralapsarianism. Justification from eternity. Positional sanctification. Total law-abolition. Liberty. No federal headship. Adam created sinful. Satan created evil. Two ontological seeds. Proclamation not offer. No common grace. Covenant of redemption. Progressive rendering not progressive covenant. Every distinctive is MCT extended from the sentence.
 
 **Appendix D: Infralapsarianism vs. Supralapsarianism.** The purpose clause applied to the decrees. Eleven distinctions between selection (infralapsarian) and election (supralapsarian), with the framework affirming supralapsarianism. Bob Higby's analytic lens, adopted and extended.
 

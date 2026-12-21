@@ -37,7 +37,7 @@ title: Table of Contents
 <div class="toc-part">Supporting Appendices</div>
 
 <div class="toc-entry"><a href="#appendix-b-the-derivation-map">B. The Derivation Map</a></div>
-<div class="toc-entry"><a href="#appendix-c-modified-covenant-theology">C. Modified Covenant Theology &mdash; The 13 Distinctives</a></div>
+<div class="toc-entry"><a href="#appendix-c-modified-covenant-theology">C. Modified Covenant Theology &mdash; The 14 Distinctives</a></div>
 <div class="toc-entry"><a href="#appendix-d-election-vs-selection">D. Election vs. Selection</a></div>
 <div class="toc-entry"><a href="#appendix-e-feelings-architecture">E. Feelings Architecture</a></div>
 <div class="toc-entry"><a href="#appendix-f-dead-sea-scrolls">F. Dead Sea Scrolls</a></div>
