@@ -753,6 +753,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 12:31 - App. A3
 - Matthew 12:34 - App. E
 - Matthew 12:40 - App. A9 (Ed. 2)
+- Matthew 12:49-50 - App. A6 (Ed. 2)
 - Matthew 13:3-9 - App. A3
 - Matthew 13:8 - App. A3
 - Matthew 13:20-21 - App. A3 (Ed. 2)
@@ -823,6 +824,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 25:32 - App. A6 (Ed. 2)
 - Matthew 25:34 - App. A2
 - Matthew 25:35 - App. A8 (Ed. 2)
+- Matthew 25:37 - App. A6 (Ed. 2)
+- Matthew 25:40 - App. A6 (Ed. 2)
 - Matthew 25:41 - Ch. 13, App. A2
 - Matthew 25:46 - App. A3 (Ed. 2), App. A6
 - Matthew 26:22 - App. A5 (Ed. 2)
@@ -920,6 +923,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 10:19 - App. A2
 - Luke 10:21 - App. A1 (Ed. 2)
 - Luke 10:29 - App. A5 (Ed. 2)
+- Luke 10:33-37 - App. A6 (Ed. 2)
 - Luke 10:34 - App. A4 (Ed. 2)
 - Luke 10:37 - App. A5 (Ed. 2)
 - Luke 11:27-28 - App. A3 (Ed. 2)
@@ -1183,7 +1187,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 9:15 - Ch. 22 (Ed. 2)
 - Acts 9:25 - App. A8 (Ed. 2)
 - Acts 10:2 - App. A9 (Ed. 2)
-- Acts 10:34 - App. A8 (Ed. 2)
+- Acts 10:34 - App. A6 (Ed. 2), App. A8 (Ed. 2)
 - Acts 10:35 - App. A9 (Ed. 2)
 - Acts 10:37 - App. A9 (Ed. 2)
 - Acts 10:41 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
@@ -1629,6 +1633,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 6:2 - Ch. 30
 - Galatians 6:6 - App. A5 (Ed. 2)
 - Galatians 6:7 - App. J (Ed. 2)
+- Galatians 6:10 - App. A6 (Ed. 2)
 
 **Ephesians**
 
@@ -1962,6 +1967,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 1:18 - App. E
 - James 1:22-24 - App. A5 (Ed. 2)
 - James 1:25 - App. A5 (Ed. 2)
+- James 1:27 - App. A6 (Ed. 2)
+- James 2:1-4 - App. A6 (Ed. 2)
 - James 2:17 - Ch. 21, Ch. 26
 - James 2:19 - Ch. 16, Ch. 30 (Ed. 2), App. A2 (Ed. 2)
 - James 2:25 - App. A8 (Ed. 2)

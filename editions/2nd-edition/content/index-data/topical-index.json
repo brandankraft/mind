@@ -18533,6 +18533,11 @@
    {
     "phrase": "a final exam on propositions",
     "section": "Appendix O"
+   },
+   {
+    "phrase": "Nobody on the right hand brought a list.",
+    "section": "Appendix A6",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -22121,6 +22126,11 @@
    {
     "phrase": "If He ordained the works, then He isn't waiting to see whether I'll do them",
     "section": "Appendix A3",
+    "edition": 2
+   },
+   {
+    "phrase": "they never thought of it as a work",
+    "section": "Appendix A6",
     "edition": 2
    }
   ],
@@ -73911,6 +73921,35 @@
   ],
   "see_also": [
    "Salvation of those who never hear the gospel"
+  ]
+ },
+ {
+  "term": "Least of these my brethren (Matthew 25:40)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "His brethren are His people",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Final judgment",
+   "Good works"
+  ]
+ },
+ {
+  "term": "Respect of persons",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "and His people shouldn't be either",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Least of these my brethren (Matthew 25:40)"
   ]
  }
 ]
