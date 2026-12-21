@@ -24,10 +24,12 @@ The comparison is organized by doctrine. Each row identifies a major theological
 <figure><img src="luther-gallery-portrait.jpg" alt="Martin Luther" /><figcaption>Martin Luther<br/>(1483-1546)</figcaption></figure>
 <figure><img src="calvin-gallery-portrait.jpg" alt="John Calvin" /><figcaption>John Calvin<br/>(1509-1564)</figcaption></figure>
 <figure><img src="gill-engraving.jpg" alt="John Gill" /><figcaption>John Gill<br/>(1697-1771)</figcaption></figure>
+<figure><img src="spurgeon-gallery-portrait.jpg" alt="Charles Haddon Spurgeon" /><figcaption>Charles H. Spurgeon<br/>(1834-1892)</figcaption></figure>
 <figure><img src="berkhof-portrait.jpg" alt="Louis Berkhof" /><figcaption>Louis Berkhof<br/>(1873-1957)</figcaption></figure>
 <figure><img src="hoeksema-portrait.jpg" alt="Herman Hoeksema" /><figcaption>Herman Hoeksema<br/>(1886-1965)</figcaption></figure>
 <figure><img src="clark-portrait.jpg" alt="Gordon Clark" /><figcaption>Gordon H. Clark<br/>(1902-1985)</figcaption></figure>
 <figure><img src="reymond-portrait.jpg" alt="Robert L. Reymond" /><figcaption>Robert L. Reymond<br/>(1932-2013)</figcaption></figure>
+<figure><img src="sproul-gallery-portrait.jpg" alt="R. C. Sproul" /><figcaption>R. C. Sproul<br/>(1939-2017)</figcaption></figure>
 <figure><img src="grudem-portrait.jpg" alt="Wayne Grudem" /><figcaption>Wayne Grudem<br/>(b. 1948)</figcaption></figure>
 <figure><img src="fortner-portrait.jpg" alt="Don Fortner" /><figcaption>Don Fortner<br/>(1950-2020)</figcaption></figure>
 <figure><img src="kraft-portrait.jpg" alt="Brandan Kraft" /><figcaption>Brandan Kraft<br/>(b. 1975)</figcaption></figure>
