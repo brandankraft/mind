@@ -37,6 +37,16 @@ Chapter 30 says: *"Christ saves through the cracks in bad theology just as easil
 
 This doesn't eliminate the preaching mandate. We preach because God told us to. The preacher is the means. But the security of the elect doesn't depend on human logistics. It depends on the Spirit who has root access and has never failed to flash the firmware of every soul the Father gave to the Son.
 
+<!-- ED2:START "Bob's question" paragraphs in "On Those Who Never Hear the Gospel," added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+Years ago Bob Higby started a thread on my old forum with a question I still can't settle: has God predestined any of His elect to salvation who never hear the gospel in this life?[^a3-never-heard] Everything I've said here assumes the Spirit finds them before they die, and I believe that's His way. Scripture shows Him doing it over and over in this life. It never shows a man brought to faith after death, so I won't teach that. And for the man who heard the gospel and died hating it, nothing changes on the other side. God settled every man's end before the world began, and death doesn't reopen it.
+
+But I won't assume that every man who died without hearing a preacher is in hell, either. That's as much a guess as the other. I said so in that thread, and I'll say it again: whatever God decided for that man before the world began is right, and the elect will rejoice in it when it's revealed. Bob closed the thread with a line I've never improved on: *"the Lord does right in all of His works and will not lose one of His elect of whatever age they exit this life!"* He never has.
+
+<!-- ED2:END -->
+
 **For further study:** Gen. 15:6; Ps. 19:1-4; Ps. 98:3; Isa. 45:22; Isa. 49:6; Luke 23:42-43; John 6:37-39; John 10:16; Acts 10:34-35; Acts 17:26-27; Rom. 1:19-20; Rom. 2:14-15; Heb. 11:6.
 
 ## On Infants Who Die
@@ -626,3 +636,5 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-fortner-bbd]: Don Fortner, *Basic Bible Doctrine* (Danville, KY: Grace Baptist Church of Danville), chap. 42, "Questions About Forgiveness." *New in the upcoming Second Edition.*
 
 [^a3-itc-limbo]: International Theological Commission, *The Hope of Salvation for Infants Who Die Without Being Baptised* (Vatican City, 2007). *New in the upcoming Second Edition.*
+
+[^a3-never-heard]: Bob Higby, posts on the Pristine Grace forum, January 26, 2010, and February 13, 2010, thread "Has God Predestined Any Humans to Salvation Who Don't Hear the Gospel in this Life?" My replies are in the same thread, January 27, 2010. *New in the upcoming Second Edition.*
