@@ -79,7 +79,7 @@ Rain on the wicked is not grace. It is common bounty, the sustaining of the stag
 
 ## Solus Christus -- Christ Alone, Not Christ Plus the Moral Law
 
-The Reformers said *Solus Christus* and then kept the moral law as a binding rule for believers. The "third use of the law" survived the Reformation intact, carried through in every major confession. The believer is justified by Christ but guided by the Decalogue. The cross saves but the law rules. Christ is the Savior but Moses is the daily guide.
+The Reformed said *Solus Christus* and then kept the moral law as a binding rule for believers.[^m-luther-law] The "third use of the law" survived the Reformation intact, carried through in every major confession. The believer is justified by Christ but guided by the Decalogue. The cross saves but the law rules. Christ is the Savior but Moses is the daily guide.
 
 This book says: the believer is dead to ALL the law (Chapter 20). Not just the ceremonial law. Not just the civil law. All of it. The moral law included. The Ten Commandments included. *"Ye also are become dead to the law by the body of Christ"* (Romans 7:4). Christ is the rule, not the law. The love of Christ constrains (2 Corinthians 5:14), not the written code.
 
@@ -130,6 +130,8 @@ The following passages speak to the themes of this appendix and are commended to
 **Against tradition replacing Scripture:** Matt. 15:1-9; Mark 7:1-13; Col. 2:8; Gal. 1:6-9; Gal. 1:14; 1 Tim. 4:1-5; Tit. 1:14; 2 Thess. 2:15; Acts 5:29.
 
 [^m-solas]: The Reformers taught what all five say, but none of them wrote the five down as one list. In 1916 the Lutheran professor Theodore Engelder wrote of "The Three Principles of the Reformation: Sola Scriptura, Sola Gratia, Sola Fides," and the five were gathered together only in the twentieth century. Bob Higby put it this way: "Though these were not all 'packaged' together as a unitary confessional teaching until the 20th century, all were part and parcel of what has been called the Reformation." Theodore Engelder, in W. H. T. Dau, ed., *Four Hundred Years* (St. Louis: Concordia, 1916), 97; Bob Higby, "The End of the Five Solas Reformation," pristinegrace.org, 2019. *New in the upcoming Second Edition.*
+
+[^m-luther-law]: The First Edition said "The Reformers." Luther wrote that "the whole law, whether it be ceremonial or moral," is "utterly abrogated" to a Christian, "for he is dead unto it." Martin Luther, *A Commentary on St. Paul's Epistle to the Galatians* (1535), on 2:19. See Appendix I. *Corrected in the upcoming Second Edition.*
 
 [^m-bob-westminster]: Bob Higby, "The Westminster Confession of Faith," pristinegrace.org, 2019. *New in the upcoming Second Edition.*
 

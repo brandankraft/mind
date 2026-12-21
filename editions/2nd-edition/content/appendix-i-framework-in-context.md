@@ -8,11 +8,20 @@ part: Appendices
 
 This appendix places the framework of this book alongside some of the major Reformed systematic theologies in history. The goal is not to attack these systems. It is to show the reader where the framework agrees, where it departs, and why. Every system listed below contains truth. Every system listed below contains error. Including this one. This book holds its positions with open hands and invites the reader to find the contradiction.
 
+<!-- ED2:START why Luther is in the charts, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+One man in these charts was not Reformed. Martin Luther is here because the Reformation begins with him, and because on the law, on the image of God and on the fire of hell he stands nearer this book than most of the Reformed men do.
+
+<!-- ED2:END -->
+
 The comparison is organized by doctrine. Each row identifies a major theological question and shows how each system answers it. Where the framework agrees with a system, it says so. Where it disagrees, it says why.
 
 ## The Systems Compared
 
 <div class="portrait-gallery">
+<figure><img src="luther-gallery-portrait.jpg" alt="Martin Luther" /><figcaption>Martin Luther<br/>(1483-1546)</figcaption></figure>
 <figure><img src="calvin-gallery-portrait.jpg" alt="John Calvin" /><figcaption>John Calvin<br/>(1509-1564)</figcaption></figure>
 <figure><img src="gill-engraving.jpg" alt="John Gill" /><figcaption>John Gill<br/>(1697-1771)</figcaption></figure>
 <figure><img src="berkhof-portrait.jpg" alt="Louis Berkhof" /><figcaption>Louis Berkhof<br/>(1873-1957)</figcaption></figure>
@@ -36,7 +45,7 @@ The comparison is organized by doctrine. Each row identifies a major theological
 
 *The next paragraph is new in the upcoming Second Edition.*
 
-**John Calvin (1509-1564).** French Reformer, pastor in Geneva. Author of the *Institutes of the Christian Religion* (first edition 1536, last 1559) and of commentaries on most of the Bible, though never on Revelation. Every man in this chart stands downstream of him. Called the decree of the fall "dreadful" and refused to soften it into "bare permission." Held one covenant of grace in two administrations and named no covenant of works, yet said God stripped the whole race "in the person of Adam." Taught that faith is "a firm and sure knowledge of the divine favor," and so carries its own assurance. Read Isaiah 14 of the king of Babylon, not of Satan. The framework keeps his soteriology and replaces the ground he built it on.
+**John Calvin (1509-1564).** French Reformer, pastor in Geneva. Author of the *Institutes of the Christian Religion* (first edition 1536, last 1559) and of commentaries on most of the Bible, though never on Revelation. Every Reformed man in this chart stands downstream of him. Called the decree of the fall "dreadful" and refused to soften it into "bare permission." Held one covenant of grace in two administrations and named no covenant of works, yet said God stripped the whole race "in the person of Adam." Taught that faith is "a firm and sure knowledge of the divine favor," and so carries its own assurance. Read Isaiah 14 of the king of Babylon, not of Satan. The framework keeps his soteriology and replaces the ground he built it on.
 
 <!-- ED2:END -->
 
@@ -680,7 +689,9 @@ Clark held the traditional Reformed position: the image of God belongs to all hu
 
 Clark would have objected to this. His commitment to the universal image of God was connected to his view of human rationality: all humans are rational beings, and rationality is the image. But the framework distinguishes between biological rationality (which all humans share) and the spiritual image (which belongs to the elect). The application layer is present in all humans. The image of God is more than the application layer.
 
-This is one of the sharpest departures from Clark and from every other system in the comparison. And it follows from the two seeds framework that Clark never developed.
+This is one of the sharpest departures from Clark and from every Reformed system in the comparison.[^i-luther-departure] And it follows from the two seeds framework that Clark never developed.
+
+[^i-luther-departure]: The First Edition said "every other system." Luther said that the image was lost by sin and is restored in believers; see his entry in the Image of God row. *Corrected in the upcoming Second Edition.*
 
 ### The Incarnation
 
@@ -698,7 +709,9 @@ The framework rejects the third use entirely (Chapter 20). The believer is dead 
 
 Clark was a historic premillennialist. The framework is amillennial, a point of departure, though a narrow one.
 
-But Clark never proposed that heaven and hell are the same reality experienced through different firmware. Clark never wrote about "the glass." Clark never distinguished the curse of the law (measured, ending) from the condemnation of the gospel (eternal, shame). The framework's eschatology goes further than any system in the comparison, not because it speculates more, but because it derives more from the ontology. If reality is a rendering, the final state is a rendering upgrade. If firmware determines experience, the elect and reprobate experience the same God differently. None of the other systems have the vocabulary for this. The framework does, because the sentence generates the vocabulary.
+But Clark never proposed that heaven and hell are the same reality experienced through different firmware. Clark never wrote about "the glass." Clark never distinguished the curse of the law (measured, ending) from the condemnation of the gospel (eternal, shame). The framework's eschatology goes further than any system in the comparison, not because it speculates more, but because it derives more from the ontology. If reality is a rendering, the final state is a rendering upgrade. If firmware determines experience, the elect and reprobate experience the same God differently. None of the other systems have the vocabulary for this. The framework does, because the sentence generates the vocabulary. Luther came nearest. He said the fire of hell is lit by the sight of God, and that the same day is sweet to the saints and horrible to the ungodly.[^i-luther-nearest]
+
+[^i-luther-nearest]: On Psalm 21:9; his words are in the note at the Nature of the fire row. *The last two sentences are new in the upcoming Second Edition.*
 
 ### The Secular Reader
 

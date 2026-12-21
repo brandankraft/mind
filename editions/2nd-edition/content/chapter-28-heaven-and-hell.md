@@ -262,6 +262,14 @@ The verse has been in the canon for two thousand years. Every theologian who has
 
 Nobody asked what the glass IS. Nobody asked whether it blocks vision in both directions. Nobody asked what it would feel like for the glass to come down. They read Paul's word as a poetic illustration of partial knowledge and walked past it.
 
+<!-- ED2:START Luther on the glass, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+I have to except one man. Luther preached on this verse, and he asked what the glass is. He said it is faith, which shows us an image of God and not His face. He looked in both directions, too, and he said that no veil hides us from God, only God from us, and that at the end "God's face and our own shall be mutually and clearly revealed."[^c28-luther-glass] He came that close and went on to the next verse.
+
+<!-- ED2:END -->
+
 But read the whole verse. *"Then shall I know even as also I am known."* The glass is not one-directional. It blocks seeing AND being seen. When it comes down, both barriers dissolve at the same moment. And that single detail, which any literate believer can see the moment he reads the verse honestly, generates the entire eschatology of this chapter. The final state is exposure. For everyone. The curator is dismissed. The fig leaves are gone. The hiding is over. And the only thing that determines whether the exposure is glory or horror is the covering and the firmware underneath it.
 
 Paul wrote that line in the first century. The church has been reading it ever since. And no systematic theology I have been able to find has built an eschatology out of it. The verse is quoted in devotional books. It is quoted at weddings and funerals. It is printed on greeting cards. And it has been treated as decoration, not architecture, by every man who has ever handled the canon.
@@ -414,6 +422,8 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c28-orthodox]: On the Eastern "river of fire" reading -- the same divine presence experienced as glory by the saved and as torment by the lost -- see Isaac of Nineveh (Isaac the Syrian), *Ascetical Homilies* (e.g., Homily 28), and Gregory of Nyssa, *On the Soul and the Resurrection*. The popular modern statement is Alexandre Kalomiros, "The River of Fire" (1980).
 
 [^c28-athenagoras]: Athenagoras of Athens, *On the Resurrection of the Dead* (2nd c.). The attribution of the "first dogmatizing" to him is the objector's framing, hedged with "arguably."
+
+[^c28-luther-glass]: Martin Luther, *Sermons*, trans. John Nicholas Lenker, vol. 7, Sunday before Lent, on 1 Corinthians 13:12. See Appendix I. *New in the upcoming Second Edition.*
 
 [^c28-fudge]: Edward William Fudge, *The Fire That Consumes: A Biblical and Historical Study of the Doctrine of Final Punishment,* 3rd ed. (Eugene, OR: Cascade Books, 2011). The standard modern statement of conditional immortality (annihilationism), arguing the final punishment is the irreversible destruction of the whole person from the *apollumi* and *olethros* texts, the consuming fire of Isaiah 66:24, and the Edom-smoke of Isaiah 34:10 behind Revelation 14:11. The objection above is built from Fudge's exegetical case.
 

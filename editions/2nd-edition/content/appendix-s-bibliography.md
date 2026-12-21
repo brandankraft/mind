@@ -428,7 +428,7 @@ Luther, Martin. *The Bondage of the Will.* 1525. Translated by Henry Cole, 1823;
 
 Luther, Martin. *Commentary on Genesis.* Vol. 1, *Luther on the Creation.* Translated by John Nicholas Lenker. Minneapolis: Lutherans in All Lands, 1904. https://www.gutenberg.org/ebooks/48193. Quoted in Appendix I, on the creatures as words of God, the image of God, Isaiah 14, and the two seeds. *New in the upcoming Second Edition.*
 
-Luther, Martin. *A Commentary on St. Paul's Epistle to the Galatians.* 1535. The English translation first printed in 1575. https://archive.org/details/commentaryonsain00luth. Quoted in Appendix I, on the law, Sinai, the atonement, assurance, and "for me." *New in the upcoming Second Edition.*
+Luther, Martin. *A Commentary on St. Paul's Epistle to the Galatians.* 1535. The English translation first printed in 1575. https://archive.org/details/commentaryonsain00luth. Quoted in Appendix I, on the law, Sinai, the atonement, assurance, and "for me," and in Appendix M, on the law. *New in the upcoming Second Edition.*
 
 Luther, Martin. *Commentary on the First Twenty-Two Psalms.* Translated by Henry Cole. Vol. 2. London, 1826. https://archive.org/details/completecommenta02luth. The comment on Psalm 21:9, that hell's fire is lit by the sight of God, is quoted in Appendix I. *New in the upcoming Second Edition.*
 
@@ -436,7 +436,7 @@ Luther, Martin. *The Small Catechism* and *The Large Catechism*, 1529, and *The 
 
 Luther, Martin. *Works of Martin Luther.* Vols. 2-6. Philadelphia: A. J. Holman, 1915-32. Quoted in Appendix I from *The Babylonian Captivity of the Church* and *A Treatise Concerning the Ban* (vol. 2), *Defense and Explanation of All the Articles* and *The Magnificat* (vol. 3), *The Right and Power of a Christian Congregation* (vol. 4), *On the Councils and the Churches* (vol. 5), and the prefaces to Romans, Hebrews, James, Jude and Revelation (vol. 6). *New in the upcoming Second Edition.*
 
-Luther, Martin. *Sermons.* Edited and translated by John Nicholas Lenker and others. Vols. 2, 3, 6, 7 and 8. Quoted in Appendix I, on the faith of infants, women, the signs, active obedience, prophecy, and the glass of 1 Corinthians 13:12. *New in the upcoming Second Edition.*
+Luther, Martin. *Sermons.* Edited and translated by John Nicholas Lenker and others. Vols. 2, 3, 6, 7 and 8. Quoted in Appendix I, on the faith of infants, women, the signs, active obedience, prophecy, and the glass of 1 Corinthians 13:12, and in Chapter 28, on the glass. *New in the upcoming Second Edition.*
 
 Luther, Martin. *The Epistles of St. Peter and St. Jude Preached and Explained.* Translated by E. H. Gillett. New York: Anson D. F. Randolph, 1859. Quoted in Appendix I, on women and preaching. *New in the upcoming Second Edition.*
 
@@ -917,6 +917,12 @@ Martin Luther as an Augustinian monk (posthumous portrait, after 1546), Appendix
 Bishop George Berkeley (c. 1730), portrait by John Smibert, Appendix J. *Credit:* John Smibert (1688-1751); public domain (PD-Art). National Portrait Gallery, London (NPG 653), via the Google Art Project. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:John_Smibert_-_Bishop_George_Berkeley_-_Google_Art_Project.jpg.
 
 John Gill, D.D. (1697-1771), eighteenth-century engraving, Appendix I. *Credit:* Engraving published by George Keith, London; public domain (the work was published in the eighteenth century). Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:John_Gill,_PA04574.jpg. Cropped from the original.
+
+<!-- ED2:START -->
+
+Martin Luther (1528), portrait by Lucas Cranach the Elder, Appendix I. *Credit:* Lucas Cranach the Elder (1472-1553); public domain (PD-Art). Veste Coburg. Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg)_(cropped).jpg. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 John Calvin (1509-1564), portrait by the French School, Appendix I. *Credit:* French School (anonymous, sixteenth century); public domain (PD-Art). Source: Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Portrait_of_John_Calvin,_French_School.jpg.
 
