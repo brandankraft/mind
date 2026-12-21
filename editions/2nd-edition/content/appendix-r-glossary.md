@@ -295,6 +295,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Berkhof, Louis.** Dutch-American Reformed theologian (1873-1957), who taught at Calvin Theological Seminary for almost forty years and wrote *Systematic Theology*, the standard Reformed textbook for most of the twentieth century. He was an infralapsarian who affirmed common grace, the well-meant offer, a covenant of works, infant baptism and progressive sanctification, and he said that God permits evil. The framework rejects each of those. It agrees with him that the new birth is God's immediate act, because the Word as an instrument "has no effect on the dead," and it shares his amillennialism. In the charts of Appendix I he speaks for the Reformed mainstream. See Common grace, Covenant of works, Immediate regeneration, Infralapsarianism, Well-meant offer, Hoeksema, Herman, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Best of all possible worlds.** Gottfried Leibniz's claim, in his *Theodicy* of 1710, that a perfectly wise and good God must have chosen the best world He could have made, so the evil in this one belongs to the best. Voltaire mocked it in *Candide*. The framework answers that there are no other worlds to hold this one up against. There are no "what ifs" with God, and this is the world He wanted. See Appendix A1.
 
 <!-- ED2:END -->
@@ -1123,6 +1129,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Grudem, Wayne.** American evangelical theologian (b. 1948), general editor of the *ESV Study Bible* and author of *Systematic Theology* (1994), the most widely used systematic theology in contemporary evangelicalism. It was the first theology book the author of this one ever read, and it helped bring him out of dispensationalism and Arminianism. Grudem affirms common grace, the well-meant offer and progressive sanctification, and he holds that every gift of the Spirit continues except the office of apostle. He also holds that the Son submits to the Father from all eternity, and the framework rejects that, because there is no hierarchy within the Godhead. He says that the Son is equal to the Father in being and differs only in role. The framework agrees with him that the law of Moses ended as a whole, that baptism is for believers, and that women may serve as deacons where deacons don't govern. See Cessationism, Common grace, Complementarianism, Deacon, Subordinationism, Appendix A5, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Hades.** Greek, the realm of the dead. The Septuagint uses it for the Hebrew *Sheol*, and Peter quotes Psalm 16:10 with it: *"thou wilt not leave my soul in hell"* (Acts 2:27). In Revelation it is one of the things that end: *"death and hell were cast into the lake of fire"* (Revelation 20:14). The framework reads that as the end of the machinery of the first death (Chapter 28). See Sheol, Gehenna, Second death, Chapter 28, and Appendix A3 (On the Intermediate State). *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1216,6 +1228,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **History of redemption.** The redemptive-historical unfolding of God's saving work across Scripture. In the framework this unfolding is progressive rendering: not new content added era by era, but one eternal covenant of grace disclosed at rising resolution from Genesis 3:15 to the New Covenant. *"Your father Abraham rejoiced to see my day: and he saw it, and was glad"* (John 8:56) -- he saw the same Christ, at lower resolution. The story does not develop; the picture sharpens. See Progressive rendering, Biblical theology, Covenant of grace, Typology, and Chapter 9.
 
 **Hodayot (Thanksgiving Hymns).** The collection of hymns from the Qumran community, dating to roughly the second century BC and saturated with sovereign grace theology (*"You alone have created the righteous one... from the womb You established him"*). Among the principal Dead Sea Scrolls the framework cites alongside the Community Rule as sustained predestinarian argument written two centuries before Christ. See Dead Sea Scrolls, Community Rule, Teacher of Righteousness, and Appendix F.
+
+<!-- ED2:START -->
+
+**Hoeksema, Herman.** Dutch-American pastor and theologian (1886-1965), a founder of the Protestant Reformed Churches and author of *Reformed Dogmatics*. In 1924 he refused the three points on common grace adopted by the Christian Reformed Church, and it cost him his place there. He was a supralapsarian who held justification from eternity in God's decree, denied the well-meant offer, and rejected the covenant of works. He taught that God's covenant is a living friendship with His elect. He also defended Gordon Clark against Van Til. The framework stands with him on all of that and parts with him on infant baptism, faith as a duty, progressive sanctification and federal headship. He wrote, "Before the face of God there is no Arminian," and Chapter 30 stands with him there too. See Common grace, Counsel of peace, Engelsma, David J., Supralapsarianism, Well-meant offer, Clark, Gordon, Appendix I, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Hoffman, Donald.** Cognitive scientist (University of California, Irvine) whose Interface Theory of Perception and Conscious Realism argue, from evolutionary game theory, that spacetime and physical objects are not fundamental and that consciousness is the floor. The framework honors his demolition of materialism and rejects his pantheist exit: in his speculative reach the fundamental consciousness is impersonal and finite minds are fragments of it. The rigorous secular front edge of the coming consciousness-first rival. See Interface Theory of Perception, Conscious Realism, Pantheism, Appendix H, Appendix J, and the Bibliography.
 
