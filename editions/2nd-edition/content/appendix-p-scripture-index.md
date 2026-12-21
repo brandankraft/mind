@@ -126,6 +126,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 7:3 - Ch. 13, App. A9
 - Exodus 7:11 - App. A2 (Ed. 2)
 - Exodus 7:12 - App. A2 (Ed. 2)
+- Exodus 12:6 - Ch. 9 (Ed. 2)
 - Exodus 12:13 - Ch. 9
 - Exodus 12:48 - App. A5 (Ed. 2)
 - Exodus 15:26 - App. A1
@@ -556,7 +557,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 53:5 - App. A11, App. A3 (Ed. 2), App. A9, App. U (Ed. 2)
 - Isaiah 53:5-6 - App. N (Ed. 2)
 - Isaiah 53:6 - App. A1, App. A3 (Ed. 2)
-- Isaiah 53:10 - App. A1 (Ed. 2)
+- Isaiah 53:10 - Ch. 9 (Ed. 2), App. A1 (Ed. 2)
 - Isaiah 53:12 - App. I (Ed. 2)
 - Isaiah 54:5 - Ch. 9, App. A1 (Ed. 2)
 - Isaiah 54:17 - Ch. 15 (Ed. 2)
@@ -1141,12 +1142,13 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 2:8 - App. I (Ed. 2)
 - Acts 2:14-36 - App. A5 (Ed. 2)
 - Acts 2:21 - Ch. 22 (Ed. 2)
-- Acts 2:23 - Ch. 5, Ch. 14, App. A9
+- Acts 2:23 - Ch. 5, Ch. 9 (Ed. 2), Ch. 14, App. A9
 - Acts 2:27 - App. A3 (Ed. 2)
 - Acts 2:36 - Ch. 19
 - Acts 2:37 - App. A5 (Ed. 2)
 - Acts 2:38 - Ch. 9
 - Acts 2:40 - App. A3 (Ed. 2)
+- Acts 2:41 - Ch. 9 (Ed. 2)
 - Acts 2:44-45 - App. A8 (Ed. 2)
 - Acts 3:1 - Ch. 9
 - Acts 3:21 - Ch. 29 (Ed. 2)
