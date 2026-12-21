@@ -381,6 +381,30 @@ None of that makes Him less than God. As God He was never under anybody, and the
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Eternal Submission of the Son" section, added in the Second Edition, December 2026 -->
+
+## On the Eternal Submission of the Son
+
+*This section is new in the upcoming Second Edition.*
+
+The old subordinationism said that the Son was less than the Father in His being. Almost nobody I read says that now. The new kind says that He is equal in being, and that He has always been under the Father's authority. Wayne Grudem, whose book was the first theology I ever read, put it this way: "God the Father has eternally had a role of leadership, initiation, and primary authority among the members of the Trinity, and the Son has eternally been subject to the Father's authority."[^a1-grudem-submit] He believes that Jesus is fully God, and I don't question it. But I think he's wrong about this.
+
+The first trouble is that it takes two wills to submit. One gives the order, and the other gives up what He wanted. God has one Mind and one will (Chapter 6), so there was nothing in the Son that had to bow to the Father before the world was. In the garden there was. *"Nevertheless not my will, but thine, be done"* (Luke 22:42). That was a man's will, and He had it because He had become a man.
+
+Scripture also tells us when He began to obey. He *"took upon him the form of a servant,"* and He *"became obedient unto death"* (Philippians 2:7-8). He took a form that He didn't have before. Hebrews says, *"Though he were a Son, yet learned he obedience by the things which he suffered"* (Hebrews 5:8). If He had been obeying from all eternity, there would have been nothing to learn, and the *though* wouldn't make any sense. It's a surprise that a Son like this one should ever have had to obey.
+
+Grudem's best argument is that the Father sent the Son, so the Father must have had the authority to send Him. The Father did send Him. But the sending was a covenant within one Mind (Chapter 6), and the Son said of His own life, *"No man taketh it from me, but I lay it down of myself"* (John 10:18). The Father decrees and the Son accomplishes. That's an order in what They do, and nobody has to outrank anybody for it to be so.
+
+Some of the men who teach this want it for the sake of marriage. They say that a wife submits to her husband the way the Son submits to the Father. Paul does say that *"the head of Christ is God"* (1 Corinthians 11:3), and he says it of Christ, the Man who came to serve. When he tells a wife what her pattern is, he points her somewhere else: *"as the church is subject unto Christ"* (Ephesians 5:24). I hold to what Paul says about husbands and wives, and the heavier weight in it falls on the husband, who is told to die for her (Appendix A7). None of it needs a ladder in heaven to lean on.
+
+I answered this on my forum in January of 2008. "Christ is only eternally subject to the Father in the created world - in His humanity," I wrote. Bob Higby agreed, and he said that to put the Son under the Father outside of time is "to unduly speculate on the self-existence of the Godhead."[^a1-bob-submit]
+
+It matters to me because of the towel. John says that Jesus knew *"that the Father had given all things into his hands, and that he was come from God, and went to God,"* and then He got up from supper and washed their feet (John 13:3-5). If He had always been the one who takes orders, that would be one more order. But He had never been under anybody. The One on His knees with the basin was God, and He was there because He loved them.
+
+**For further study:** Isa. 42:1; Luke 22:39-46; John 5:17-23; John 6:38; John 10:17-18; John 10:30; John 13:1-17; John 14:28; John 17:5; 1 Cor. 11:3; 1 Cor. 15:24-28; Eph. 5:22-33; Phil. 2:5-11; Heb. 5:7-9; Heb. 10:5-9.
+
+<!-- ED2:END -->
+
 ## On the Substitutionary Work of Christ -- Made Sin and Imputation
 
 I have lived inside the made-sin controversy. I have been called a heretic for affirming what John Gill affirmed about 2 Corinthians 5:21. I have watched brothers split over how strongly the imputation can be stated without crossing into ontological confusion. I have written articles on it and watched the same accusations roll back. *And after all of it, I still hold the position I have always held.* The imputation is real. The bearing was real. The substitution went all the way to the body. And the man who reads the verse softly to protect Christ from the scandal of the cross has, in my opinion, missed the depth of what Paul actually said.
@@ -1036,6 +1060,10 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-gregory-cledonius]: Gregory of Nazianzus, *To Cledonius the Priest against Apollinarius* (Epistle 101), in *Nicene and Post-Nicene Fathers*, Series 2, vol. 7. *New in the upcoming Second Edition.*
 
 [^a1-fortner-end]: Don Fortner, *Basic Bible Doctrine* (Danville, KY: Grace Baptist Church of Danville), chap. 77, "The End." *New in the upcoming Second Edition.*
+
+[^a1-grudem-submit]: Wayne Grudem, "Biblical Evidence for the Eternal Submission of the Son to the Father," in *The New Evangelical Subordinationism?*, ed. Dennis W. Jowers and H. Wayne House (Eugene, OR: Pickwick, 2012), as quoted in Martyn McGeown, "The Error of Eternal Functional Subordination: An Evangelical Debate," *The Standard Bearer* 93, no. 9 (February 1, 2017). *New in the upcoming Second Edition.*
+
+[^a1-bob-submit]: Brandan Kraft and Bob Higby, posts on the Pristine Grace forum, January 24, 2008, thread "Who was begotten of God?" *New in the upcoming Second Edition.*
 
 [^a1-gill-day]: John Gill, *A Body of Practical Divinity* (1770), Book III, chap. 8, "Of the Circumstances of Public Worship, as to Place and Time." *New in the upcoming Second Edition.*
 

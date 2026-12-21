@@ -933,7 +933,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 22:33 - Ch. 17 (Ed. 2)
 - Luke 22:36 - App. A8
 - Luke 22:38 - App. A8
-- Luke 22:42 - App. A1, App. A4 (Ed. 2)
+- Luke 22:42 - App. A1, App. A1 (Ed. 2), App. A4 (Ed. 2)
 - Luke 22:43 - Ch. 17 (Ed. 2)
 - Luke 22:44 - Ch. 17 (Ed. 2), App. E
 - Luke 22:54-55 - Ch. 17 (Ed. 2)
@@ -1017,7 +1017,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 10:14-15 - Ch. 25
 - John 10:15 - Ch. 6 (Ed. 2), Ch. 15, Ch. 19, App. A1
 - John 10:16 - App. A10, App. A6 (Ed. 2), App. A7 (Ed. 2)
-- John 10:18 - Ch. 9 (Ed. 2)
+- John 10:18 - Ch. 9 (Ed. 2), App. A1 (Ed. 2)
 - John 10:22-23 - App. A3 (Ed. 2)
 - John 10:26-28 - Ch. 25
 - John 10:26-29 - Ch. 25
@@ -1038,6 +1038,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 12:27 - App. A1 (Ed. 2)
 - John 12:31 - App. A2, App. A2 (Ed. 2)
 - John 12:39 - Ch. 19 (Ed. 2)
+- John 13:3-5 - App. A1 (Ed. 2)
 - John 13:4-5 - Ch. 24, Ch. 24 (Ed. 2)
 - John 13:5 - App. A5 (Ed. 2)
 - John 13:7 - App. A5 (Ed. 2)
@@ -1432,7 +1433,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 10:21 - App. A5 (Ed. 2)
 - 1 Corinthians 10:23 - Ch. 21 (Ed. 2)
 - 1 Corinthians 10:31 - Ch. 21 (Ed. 2), App. N
-- 1 Corinthians 11:3 - Ch. 24
+- 1 Corinthians 11:3 - Ch. 24, App. A1 (Ed. 2)
 - 1 Corinthians 11:5 - App. A5 (Ed. 2), App. A7 (Ed. 2)
 - 1 Corinthians 11:7 - App. N
 - 1 Corinthians 11:15 - Ch. 24
@@ -1621,6 +1622,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 5:20 - App. A10 (Ed. 2)
 - Ephesians 5:21 - App. A7, App. A7 (Ed. 2)
 - Ephesians 5:22 - App. A7
+- Ephesians 5:24 - App. A1 (Ed. 2)
 - Ephesians 5:25 - Ch. 25, App. A3, App. A6 (Ed. 2), App. A7
 - Ephesians 5:30 - Ch. 15 (Ed. 2)
 - Ephesians 5:31 - App. A6, App. A7 (Ed. 2)
@@ -1641,6 +1643,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:2 - App. A5 (Ed. 2)
 - Philippians 2:5-7 - Ch. 6
 - Philippians 2:7 - Ch. 6, App. A1 (Ed. 2)
+- Philippians 2:7-8 - App. A1 (Ed. 2)
 - Philippians 2:8 - App. A3 (Ed. 2)
 - Philippians 2:9 - App. A1
 - Philippians 2:10 - App. A1, App. A3 (Ed. 2)

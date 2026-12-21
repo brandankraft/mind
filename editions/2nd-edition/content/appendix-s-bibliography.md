@@ -378,6 +378,8 @@ Hoeksema, Herman. *Reformed Dogmatics.* Grand Rapids: Reformed Free Publishing A
 
 <!-- ED2:START -->
 
+McGeown, Martyn. "The Error of Eternal Functional Subordination: An Evangelical Debate." *The Standard Bearer* 93, no. 9, February 1, 2017. https://sb.rfpa.org/the-error-of-eternal-functional-subordination-an-evangelical-debate/. The source of Wayne Grudem's words on the Son's eternal submission in Appendix A1. *New in the upcoming Second Edition.*
+
 Hoeksema, Herman. *Whosoever Will.* 2nd ed. Reformed Free Publishing Association, 2002. "Before the face of God there is no Arminian" (page 80) is quoted in Appendix I from https://agrammatos.org/2016/05/02/arminian-prayer. *New in the upcoming Second Edition.*
 
 Swierenga, Robert P. "Disloyal Dutch? Herman Hoeksema and the 'Flag in Church' Controversy during World War I." *Origins* 25, no. 2 (Fall 2007): 28-35. https://www.swierenga.com/DisloyalDutch_pap.html. Referenced in Appendix I. *New in the upcoming Second Edition.*
