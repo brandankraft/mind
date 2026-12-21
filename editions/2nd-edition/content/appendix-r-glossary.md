@@ -285,6 +285,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Beatific vision.** The classical hope of seeing God face to face in the final state. The framework affirms it and renders it concrete rather than abstract: *"now we see through a glass, darkly; but then face to face"* (1 Corinthians 13:12). It is the glass coming down permanently -- full sight and full exposure at once -- and for the elect, clothed in Christ, the unveiling is glory rather than shame. Not a disembodied soul contemplating an idea of God, but the covenant people seeing the Author at full resolution. See Glass, the, Higher resolution rendering, Re-rendering, and Chapters 28 and 29.
 
+<!-- ED2:START -->
+
+**Beebe, Gilbert.** Old School Baptist preacher (1800-1881) who edited the *Signs of the Times* from 1832 for nearly fifty years. He read the "angels that sinned" of 2 Peter 2:4 as false preachers, and the framework follows him. He also answered the brethren who made foot washing an ordinance, and he wouldn't fall out with them over it. See Foot washing and Appendices A2 and A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Bell's Theorem.** The 1964 proof by physicist John Stewart Bell that no theory can be simultaneously local (no faster-than-light influence), realist (particles carry definite properties independent of measurement), and measurement-independent (the experimenter's choice uncorrelated with the system). Bell-test experiments (Clauser, Aspect, and the loophole-free tests honored with the 2022 Nobel Prize) violate the inequality, ruling out local realism. The framework reads this as the death of materialism's home assumption, not its own: realism it never held, locality it dissolves through the no-gap (entangled particles are one thought rendered in two places), and measurement independence it denies because every "choice" is authored. The result is consonance with operational idealism, not proof of it. See Local realism, Entanglement, Observer effect, and Appendix H.
 
 <!-- ED2:START -->
@@ -333,6 +339,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Brine, John.** English Particular Baptist minister (1703-1765) in London and a close friend of John Gill. He wrote a defense of justification from eternity. Men who call that doctrine heresy today still honor Gill, who held it too. See Justification from eternity, Gill, John, and Chapter 15. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Brinsmead, Robert.** Australian writer (born 1933) whose magazine *Present Truth* turned many readers in the 1970s from law-based religion toward justification by faith. The author never drew on him directly, but he learned from men who had. Brinsmead's theology turned liberal in the early 1980s, and the thanks in this book are for the early work. See Justification, Legalism, and the Acknowledgments. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -346,6 +358,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Bultmann, Rudolf.** German New Testament scholar (1884-1976) who taught that the New Testament speaks in the language of myth, and that the myth must be stripped away ("demythologized") to reach a message that calls a man to decide for authentic existence here and now. The framework rejects it. The world is not a closed box of laws, the rendering constraints are the Author's to lift, and the last things are in God's hands, not in a man's decision. See Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Bunyan, John.** English preacher (1628-1688) and author of *The Pilgrim's Progress*. He sat twelve years in the Bedford jail because he preached without permission. He thought that infant baptism was wrong, and he still shared the Supper with people who believed in it: "I will not let Water-baptism be the Rule, the Door, the Bolt, the Bar, the Wall of Division between the Righteous, & the Righteous." See Infant baptism, Closed communion, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -626,6 +644,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Deism.** The belief that God created the universe and then withdrew. Rejected in the framework, which holds that God actively sustains all reality at every moment. See Chapters 1 and 6.
+
+<!-- ED2:START -->
+
+**Deity of Christ.** The truth that Jesus Christ is God. The New Testament calls Him *God* with the same word it uses for the Father, and Thomas said it to His face: *"My Lord and my God"* (John 20:28). The framework says that the Author stepped into His own story without ceasing to be the Author. The Son is God of Himself, and His deity doesn't rest on a begetting in eternity. No council made it true. The hope was already written in the Dead Sea Scrolls before He came. See Theos, Autotheos, Granville Sharp rule, Incarnation, Eternal generation, Chapter 6, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Demonology.** The doctrine of evil spirits. The framework holds the demonic real but never independent: demons are not God's enemies but His instruments, malware quarantined and used, never a rival kingdom God must defeat in a fair fight. Satan is a tool in the hand of God, not a party with rights. See Angelology, Seed of the serpent / Seed of the woman, Quarantined, Ransom theory of atonement, and Appendix A2.
 
@@ -1193,6 +1217,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Hassell, Sylvester.** Primitive Baptist elder and historian (1842-1928) who finished his father's *History of the Church of God* (1886). He was right to condemn Daniel Parker's eternal devil. His own answer was that sin began in the abuse of the creature's free will, and the framework rejects that too, because Isaiah gives evil to God. See Parker, Daniel, Two seeds, and Chapter 12. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Head covering.** See *Katakalupto* and *Peribolaion*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1210,6 +1240,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Hell.** See *Gehenna*, *Hades*, *Sheol*, *Tartarus*, and Eternal conscious torment (ECT). *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Henry, Matthew.** Nonconformist minister (1662-1714), born in Wales, whose *Commentary on the Whole Bible* is still on shelves everywhere. When he came to the question of where Ananias went, he left it with "secret things belong not to us." The framework leans a little further and takes Ananias and Sapphira for tares, though Luke never says so outright. See Ananias and Sapphira and Appendix A9. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1695,6 +1731,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **MacArthur, John.** Prominent American pastor of Grace Community Church and Grace to You. He appears in the book only as the ministry leader Phil Johnson served under; he never personally engaged or criticized the author, and the framework makes no claim that he did. See Johnson, Phil, and the Prologue and Appendix K.
 
+<!-- ED2:START -->
+
+**Machen, J. Gresham.** American Presbyterian scholar (1881-1937) who fought unbelief in his own denomination. His presbytery suspended him from the ministry in 1935, and he helped found Westminster Theological Seminary and the Orthodox Presbyterian Church. The framework takes his trial as a lesson in what church courts do when they go wrong. See Connectionalism, Clark, Gordon, Chapter 30, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Made sin.** The framework reading of 2 Corinthians 5:21, drawing on John Gill: Christ was treated by the justice of God as if He had been the totality of elect sin. Not actually a sinner. Not in His person made sinful. But the imputation was so real, so complete, so total, that the body of the Son bore the consequences in real flesh. Stronger than "made a sinner." See Chapter 15 and Appendix A1.
 
 <!-- ED2:START -->
@@ -1867,6 +1909,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Nash, Ronald H.** American evangelical philosopher (1936-2006) who edited *The Philosophy of Gordon H. Clark*. He told his students that Clark was an idealist in Berkeley's line and that he kept it out of print. His testimony is secondhand, and it is the best evidence that Clark had privately taken the step this book takes in the open. See Clark, Gordon, Berkeley, George, Operational idealism, and Appendices I and J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Natural and moral ability.** Jonathan Edwards's distinction, in *Freedom of the Will* (1754), between the faculties a sinner has, which he called natural ability, and the willingness he lacks, which he called moral ability, so that the sinner can believe but won't. Andrew Fuller built his case for duty faith on it. The framework answers that Scripture says the sinner *cannot* (John 6:44), and that a won't which goes all the way down is a can't. See Chapter 19.
 
 <!-- ED2:END -->
@@ -1916,6 +1964,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **New Perspective on Paul.** The reading of Paul taught since about 1977 by E. P. Sanders, James Dunn, N. T. Wright and others: that *works of the law* means mainly the marks that set Jews apart, and that justification is God's announcement of who belongs to Abraham's family. The framework grants that Galatians 2 is about a divided table, and it rejects the denial that Christ's righteousness is imputed to His people. See Imputation, Active obedience, Chapter 15, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Newton, John.** English minister and hymn writer (1725-1807), once a slave-ship captain, and the author of "Amazing Grace." He told the man who worships under a steeple not to condemn the man who worships under a chimney. See Slavery, Church, Chapter 30, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2132,6 +2186,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Perseverance of the saints.** The fifth point of Calvinism. The elect never finally fall away from saving grace, because the Author does not abandon the thoughts He has thought. Distinguished from Arminian "perseverance" conditioned on human faithfulness. In the framework, perseverance is the signature of the decree, not of the creature's stamina. See TULIP and Appendix A3.
 
 **Personal covenants of love.** The terminal clause of the sentence: reality is *"held together by personal covenants of love."* Not impersonal laws. Not blind forces. Not probabilistic cause-and-effect. The ontology of reality is relational. Every bond in the rendering (husband and wife, father and child, friend and friend, saint and Savior) is a rendering of the covenantal love in the Mind that thinks them. See The sentence, Chapter 1, and Chapter 7.
+
+<!-- ED2:START -->
+
+**Pink, Arthur W.** English Bible teacher (1886-1952), author of *The Sovereignty of God* (1918) and editor of *Studies in the Scriptures*. Marc Carpenter anathematized him because he had written that some Arminians are saved while they are still Arminians. The author thanks him in the Acknowledgments. See Carpenterism, Tolerant Calvinist, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2757,6 +2817,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Toplady, Augustus.** English preacher (1740-1778), John Wesley's sharpest Calvinist opponent, and the author of "Rock of Ages." The author calls him one of the best teachers of grace he has ever read. When Toplady came to the rock, he came with nothing: "Nothing in my hand I bring; simply to thy cross I cling; naked, come to thee for dress." See Wesley, John, the Preface, and Chapters 28 and 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Torah.** Hebrew, "instruction," "teaching," "law." It names the five books of Moses and, more widely, all God's teaching. *"His delight is in the law of the LORD"* (Psalm 1:2). The framework holds that the believer is not under Moses. Christ is the rule, and the law's ceremonies were shadows of Him (Chapter 20). See Moral law, Ceremonial law, Mosaic covenant, Tripartite division of the law, and Chapter 20. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2812,6 +2878,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Two-class Christianity.** The notion of two tiers of believer -- the ordinary "carnal" Christian and a higher "spiritual" or fully surrendered class. The framework rejects it flatly. There are two seeds, elect and reprobate, and no third category between them or above them. Among the elect there are no ranks: all are equally justified, equally clothed in Christ's righteousness, equally sons. The framework even denies degrees of reward in glory. The carnal-versus-spiritual ladder is a works hierarchy smuggled back in after grace threw it out. See Two seeds, Justification from eternity, Sanctification, Election, and Appendix A3.
 
 **Two-consequences position.** The framework's named third position on the final state, distinct from both traditional eternal conscious torment and annihilationism. The curse of the law (active wrath) is measured and ends when the payment is complete -- the Matthew 5:26 terminus is real. The condemnation of the gospel (eternal shame and exposure, Daniel 12:2) continues forever, because the reprobate thought persists in the Mind of God by His sustained authoring. Same God. Two seeds. Two registers. One eternity, two consequences. See Curse of the law, Condemnation of the gospel, Eternal conscious torment, Annihilationism, and Chapter 28.
+
+<!-- ED2:START -->
+
+**Tyndale, William.** English translator (c. 1494-1536) who wanted the plow boy to have the Scriptures in English. He printed the New Testament in 1526, and ten years later he was put to death for it. Most of the King James New Testament is his. See Bible translations, Clarity of Scripture, Chapter 27, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Type.** The Old Testament rendering of Christ at lower resolution. Not a preacher's later metaphor; a rendering of the substance authored into the early frames of the filmstrip. The Author authored both the type and the antitype. See Chapter 9.
 
@@ -2916,6 +2988,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Zens, Jon.** American writer on the church, editor since 1978 of the magazine that became *Searching Together* in 1982. He recovered the participatory church of the New Testament for readers who had only ever seen clergy and laity. Chapter 23 stands partly on his work. See Participatory ecclesiology, Ekklesia, and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Zwingli, Huldrych.** Swiss Reformer of Zurich (1484-1531). He taught that the bread and wine are only reminders of Christ, and the framework answers that they render Him. Felix Manz had followed him, and Zurich drowned Manz in 1527 over believers' baptism. Zwingli himself died in battle. See Memorialism, Anabaptists, Chapter 10, and Appendix A8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 </div>
