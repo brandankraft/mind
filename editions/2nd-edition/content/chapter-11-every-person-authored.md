@@ -48,7 +48,7 @@ And David was not saying anything new. The men who lived at Qumran two centuries
 
 From the womb. Both seeds: the righteous and the wicked, each created directly by God, each set apart from the womb according to His purpose. There was no federal head, no legal mechanism, no imputed guilt from a representative six thousand years back. The Author authored each soul as the specific thought He intended that soul to be.
 
-The men who copied this hymn in the Judean wilderness were writing two centuries before Augustine was born. The directly-authored sin nature is not a Reformed-breakaway novelty. It is the older Hebrew theology, the one Plato never touched, the one preserved in scrolls hidden in clay jars by a community that read the same Scriptures we read and arrived at the same conclusion this chapter is arguing, with no church council in between to tell them what to think. See Appendix F for the broader argument and the full passages.
+The men who copied this hymn in the Judean wilderness were writing centuries before Augustine was born. The directly-authored sin nature is not a Reformed-breakaway novelty. It is the older Hebrew theology, the one Plato never touched, the one preserved in scrolls hidden in clay jars by a community that read the same Scriptures we read and arrived at the same conclusion this chapter is arguing, with no church council in between to tell them what to think. See Appendix F for the broader argument and the full passages.
 
 <!-- ED2:START "Free Will Before the Fall" section, added in the Second Edition, December 2026 -->
 
@@ -224,7 +224,7 @@ Read Ezekiel 18. The whole chapter exists to repudiate the very proverb federal 
 
 **"The doctrine of directly-authored sin nature is a recent invention."**
 
-It is older than Augustine. The Jewish community at Qumran, two centuries before Christ, sang it in the Thanksgiving Hymns. *You alone have created the righteous one, and from the womb You established him*, and *the wicked You created for the time of Your wrath, and from the womb You set them apart for the day of slaughter.* Two seeds, each created directly from the womb, with no federal head between them and the Author. The men who copied this hymn lived two centuries before Augustine was born. The directly-authored view is the older Hebrew theology. The federal-headship reading is the late innovation, imported into Western soteriology by Augustine through Platonic categories, and made systematic by the Reformed tradition centuries later. The position of this chapter is a recovery, not an invention. See Appendix F for the broader DSS witness.
+It is older than Augustine. The Jewish community at Qumran, two centuries before Christ, sang it in the Thanksgiving Hymns. *You alone have created the righteous one, and from the womb You established him*, and *the wicked You created for the time of Your wrath, and from the womb You set them apart for the day of slaughter.* Two seeds, each created directly from the womb, with no federal head between them and the Author. The men who copied this hymn lived centuries before Augustine was born. The directly-authored view is the older Hebrew theology. The common fall is the late innovation, brought into Western soteriology by Augustine through Platonic categories, and the Reformed tradition built federal headship on top of it centuries later. The position of this chapter is a recovery, not an invention. See Appendix F for the broader DSS witness.
 
 <!-- ED2:START "Souls come from our parents" objection, added in the Second Edition, December 2026 -->
 

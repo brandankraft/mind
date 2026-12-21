@@ -1221,7 +1221,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Dead Sea Scrolls, 1QH 9.24-25 (Thanksgiving Psalms, "everything is engraved before You with the ink of remembrance for all the times of eternity" -- the eternal decree)** -- Ch. 5, App. F
 
-- **Dead Sea Scrolls, 1QHodayot 7 (Thanksgiving Hymns, "from the womb You established him . . . from the womb You set them apart" -- directly-authored sin nature and the two seeds, two centuries before Augustine)** -- Prologue, Ch. 9, Ch. 11, App. F
+- **Dead Sea Scrolls, 1QHodayot 7 (Thanksgiving Hymns, "from the womb You established him . . . from the womb You set them apart" -- directly-authored sin nature and the two seeds, centuries before Augustine)** -- Prologue, Ch. 9, Ch. 11, App. F
 
 - **Dead Sea Scrolls, 1QHodayot IX (Thanksgiving Hymns, "nothing is done without thee")** -- Ch. 13, App. F, App. N
 

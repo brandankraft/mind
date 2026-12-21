@@ -949,7 +949,7 @@ Augustine was a Neoplatonist before he was a Christian. He studied Plotinus. He 
 
 Augustine taught that Adam was created perfectly righteous and fell by the exercise of free will. This book has addressed that error in Chapter 11. A perfectly righteous being cannot sin. The impossibility argument did not originate with this framework, but the framework follows it further than Augustine was willing to go.
 
-Augustine taught that original sin is transmitted genetically from Adam to his descendants through federal headship. This book has rejected that mechanism entirely in Chapters 7 and 11. God creates each person sinful directly. No intermediary. No legal machinery. No federal head.
+Augustine taught that every one of us was in Adam when he sinned, and that original sin passes from Adam to his descendants by natural generation. The Reformed later added federal headship, with Adam as the legal representative whose guilt is charged to the whole race. This book has rejected both mechanisms entirely in Chapters 7 and 11. God creates each person sinful directly. No intermediary. No legal machinery. No federal head.
 
 Augustine taught baptismal regeneration, that the sacrament of water baptism is the means by which the Spirit destroys original sin and restores free will. This book has addressed that error in Chapter 22. The sign is the Spirit, not the water.
 
