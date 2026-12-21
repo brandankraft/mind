@@ -60,7 +60,7 @@ Now here is where I need to be more honest than most people are comfortable with
 
 Not all 66 books self-authenticate at the same volume.
 
-The early church recognized this. They had a classification for it. The *homologoumena* were the undisputed books, the ones everyone agreed were Scripture from the beginning: Romans, Genesis, John, Isaiah, the Psalms. These books announce themselves. They land with authority the moment you read them. The self-authentication is immediate and overwhelming. You don't need a council to tell you Romans is the Word of God. Romans tells you.
+The early church recognized this. They had a classification for it. The *homologoumena* were the undisputed books, the ones everyone agreed were Scripture from the beginning: Romans, Genesis, John, Isaiah, the Psalms. These books announce themselves. They land with authority the moment you read them. The self-authentication is immediate and overwhelming. You don't need a council to tell you Romans is the Word of God. Romans tells you. And Christ named the core of the Old Testament Himself, the night He opened the disciples' understanding: *"all things must be fulfilled, which were written in the law of Moses, and in the prophets, and in the psalms, concerning me"* (Luke 24:44).
 
 The *antilegomena* were the disputed books, the ones some churches accepted and others questioned. These are the books that self-authenticate less clearly. Not falsely. Not without value. But with less force, less immediacy, less of that unmistakable quality that makes the homologoumena impossible to dismiss.
 

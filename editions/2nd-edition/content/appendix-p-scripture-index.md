@@ -1000,6 +1000,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 24:41 - Ch. 29 (Ed. 2)
 - Luke 24:41-43 - Ch. 29
 - Luke 24:42-43 - App. A6, App. I, App. J
+- Luke 24:44 - Ch. 26 (Ed. 2)
 - Luke 24:45 - App. A1 (Ed. 2)
 
 **John**
