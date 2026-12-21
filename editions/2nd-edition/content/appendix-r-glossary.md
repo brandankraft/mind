@@ -1415,6 +1415,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Jansenism.** The movement in the Roman Catholic Church that followed Cornelius Jansen (1585-1638), bishop of Ypres, whose *Augustinus* (1640) argued that Rome had left Augustine on grace. Innocent X condemned five statements said to come from the book (1653), among them that Christ did not die for all men, and Clement XI condemned a hundred and one more from Pasquier Quesnel (1713). The nuns of Port-Royal, who held to it, were scattered and their convent was destroyed. The framework honors what they saw of sovereign grace. They stayed under the pope, and Jansen rejected justification by faith alone, so they did not have the finished verdict. See Gottschalk of Orbais, Irresistible grace, Particular redemption, Semi-Pelagianism, Justification from eternity, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Jealousy of God.** God's covenant love when something tries to come between Him and His people. *"The LORD, whose name is Jealous, is a jealous God"* (Exodus 34:14). It is the jealousy of a husband and has no insecurity in it. See Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

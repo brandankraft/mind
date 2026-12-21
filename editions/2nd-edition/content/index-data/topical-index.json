@@ -72763,5 +72763,47 @@
   "see_also": [
    "New earth"
   ]
+ },
+ {
+  "term": "Jansenism",
+  "edition": 2,
+  "sub": "condemned by Rome in 1653 and 1713",
+  "locations": [
+   {
+    "phrase": "a Catholic bishop went back to Augustine and came out in nearly the same place",
+    "section": "Chapter 5",
+    "edition": 2
+   },
+   {
+    "phrase": "The nuns at Port-Royal, outside Paris",
+    "section": "Chapter 5",
+    "edition": 2
+   },
+   {
+    "phrase": "I wrote about these men on my old forum in January of 2002",
+    "section": "Chapter 5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gottschalk of Orbais",
+   "Particular redemption",
+   "Roman Catholicism"
+  ]
+ },
+ {
+  "term": "Persecution",
+  "edition": 2,
+  "sub": "of the nuns of Port-Royal",
+  "locations": [
+   {
+    "phrase": "the dead were dug out of the cemetery and hauled off",
+    "section": "Chapter 5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Jansenism"
+  ]
  }
 ]

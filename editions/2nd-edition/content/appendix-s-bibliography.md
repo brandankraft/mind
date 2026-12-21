@@ -726,6 +726,14 @@ Nickelsburg, George W. E. *1 Enoch 1.* Hermeneia. Minneapolis: Fortress, 2001. T
 
 <!-- ED2:START -->
 
+Clement XI. *Unigenitus.* 1713. https://www.papalencyclicals.net/clem11/c11unige.htm. The condemnation of a hundred and one statements from Pasquier Quesnel's commentary on the New Testament; quoted in Chapter 5. *New in the upcoming Second Edition.*
+
+Forget, Jacques. "Jansenius and Jansenism." *The Catholic Encyclopedia,* vol. 8. New York: Robert Appleton, 1910. https://www.newadvent.org/cathen/08285a.htm. On Cornelius Jansen, the five statements condemned in 1653, and the nuns of Port-Royal; quoted in Chapter 5. *New in the upcoming Second Edition.*
+
+"Jansenism." *Encyclopaedia Britannica,* 11th ed. 1911. On Jansen's rejection of justification by faith; quoted in Chapter 5. *New in the upcoming Second Edition.*
+
+Lataste, Joseph. "Port-Royal." *The Catholic Encyclopedia,* vol. 12. New York: Robert Appleton, 1911. https://www.newadvent.org/cathen/12295a.htm. On the suppression and destruction of the convent; referenced in Chapter 5. *New in the upcoming Second Edition.*
+
 Pohle, Joseph. "Predestinarianism." *The Catholic Encyclopedia,* vol. 12. New York: Robert Appleton, 1911. On Lucidus and the Synod of Arles (c. 473) and the canons of Valence (855); referenced in Chapter 5. *New in the upcoming Second Edition.*
 
 Schaff, Philip. *History of the Christian Church.* Vol. 4, *Mediaeval Christianity, A.D. 590-1073.* §§120-121, on Gottschalk of Orbais, his condemnation at Mainz (848) and Quierzy (849), and his imprisonment at Hautvillers; referenced in Chapter 5. *New in the upcoming Second Edition.*

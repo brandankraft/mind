@@ -136,9 +136,9 @@ As I mentioned in the preface, I stress-tested this framework against one of the
 
 The system holds. And it holds because it starts where God starts: at the end.
 
-<!-- ED2:START "Condemned Before: Lucidus, Orange, and Gottschalk" section, added in the Second Edition, December 2026 -->
+<!-- ED2:START "Condemned Before: Lucidus, Orange, Gottschalk, and Jansen" section, added in the Second Edition, December 2026 -->
 
-## Condemned Before: Lucidus, Orange, and Gottschalk
+## Condemned Before: Lucidus, Orange, Gottschalk, and Jansen
 
 *This section is new in the upcoming Second Edition.*
 
@@ -154,7 +154,13 @@ In 848 a synod at Mainz, with Rabanus presiding, condemned him. In 849 the synod
 
 My brother Gottschalk still stopped short of what this chapter teaches. His shorter confession says God predestined the reprobate to eternal death "on account of their own most certainly foreknown evil merits."[^c5-gottschalk-conf] He predestined them to punishment for sins God foresaw, and the confession never says that God authored the sin itself. This chapter does. In 855 the Synod of Valence gave what became the settled answer: God foresaw the sins of the reprobate from eternity and did not foreordain them.[^c5-valence] That is permission again, the same plausible deniability this chapter has already answered.
 
-So the next time somebody tells me this doctrine is new, I can show him how old the anathemas are. A synod can curse a doctrine, and a synod can flog a monk, and neither one can make a verse say less than it says. *"I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things"* (Isaiah 45:7).
+Almost eight hundred years after Gottschalk, a Catholic bishop went back to Augustine and came out in nearly the same place. Cornelius Jansen, the bishop of Ypres, wrote a book called *Augustinus* to show that Rome had left Augustine on grace. He died in 1638, and his friends printed it in 1640. In 1653 Pope Innocent X condemned five statements said to come from it. One was that fallen man never resists the inward grace of God. The last was this: *"To say that Christ died or shed His blood for all men, is Semipelagianism."*[^c5-jansen-five] Lucidus had been made to take back nearly the same thing twelve hundred years before.
+
+The nuns at Port-Royal, outside Paris, wouldn't put their names to a paper that said Jansen had taught heresy. The pope suppressed their house, and in 1709 the king's men took the last of them away. Then the buildings were torn down, and the dead were dug out of the cemetery and hauled off.[^c5-port-royal] In 1713 Clement XI condemned a hundred and one more statements, these from a commentary by Pasquier Quesnel. One was *"All whom God wishes to save through Christ, are infallibly saved."* Another was *"The reading of Sacred Scripture is for all."*[^c5-unigenitus]
+
+I wrote about these men on my old forum in January of 2002. I said that their doctrines closely resembled Calvinism, but that they "always vehemently proclaimed their attachment to Catholicism."[^c5-brandan-jansen] That's where they stopped short. Jansen's last wish was printed in the front of his book, and it said that if Rome wanted anything changed, "I am an obedient son, and I submit."[^c5-jansen-submit] He also rejected justification by faith alone, and taught that conversion was only the start of a long and gradual justification.[^c5-jansen-justif] So a man could sit in that church and know that grace does everything, and still not know that it was finished. The verdict he was waiting for was in before the world began (Chapter 15). I expect that some of them were resting in Christ anyway, and those are my brothers too (Chapter 30).
+
+So the next time somebody tells me this doctrine is new, I can show him how old the anathemas are. A pope can curse a doctrine, a synod can flog a monk, and a king can tear down a convent, and none of them can make a verse say less than it says. *"I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things"* (Isaiah 45:7).
 
 <!-- ED2:END -->
 
@@ -234,3 +240,15 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c5-gottschalk-conf]: Gottschalk of Orbais, *Shorter Confession* (Patrologia Latina 121, cols. 347-350), trans. Victor Genke (2003). *New in the upcoming Second Edition.*
 
 [^c5-valence]: Pohle, "Predestinarianism," citing the canons of Valence (855). *New in the upcoming Second Edition.*
+
+[^c5-jansen-five]: Innocent X, *Cum occasione* (May 31, 1653), as translated in Jacques Forget, "Jansenius and Jansenism," *The Catholic Encyclopedia*, vol. 8 (New York: Robert Appleton, 1910). Rome condemned the fifth statement as heresy if it meant that Christ died only for the predestined. Jansen's defenders answered that the five were not in his book in the sense condemned. *New in the upcoming Second Edition.*
+
+[^c5-port-royal]: Forget, "Jansenius and Jansenism"; Joseph Lataste, "Port-Royal," *The Catholic Encyclopedia*, vol. 12 (New York: Robert Appleton, 1911). *New in the upcoming Second Edition.*
+
+[^c5-unigenitus]: Clement XI, *Unigenitus* (1713), condemned statements 30 and 80. *New in the upcoming Second Edition.*
+
+[^c5-brandan-jansen]: Brandan Kraft, post on the Pristine Grace forum, January 26, 2002, thread "Two Questions." *New in the upcoming Second Edition.*
+
+[^c5-jansen-submit]: Quoted in Forget, "Jansenius and Jansenism." Some have questioned whether the statement is genuine; Forget defends it. *New in the upcoming Second Edition.*
+
+[^c5-jansen-justif]: "Jansenism," *Encyclopaedia Britannica*, 11th ed. (1911): Jansen "vehemently rejected their doctrine of justification by faith; conversion might be instantaneous, but it was only the beginning of a long and gradual process of justification." *New in the upcoming Second Edition.*
