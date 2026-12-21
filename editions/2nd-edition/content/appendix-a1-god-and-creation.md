@@ -685,7 +685,7 @@ The MCT ordo salutis (Chapter 15) lists: eternal justification, regeneration (ef
 
 **Repentance** requires a distinction that most theology ignores. There is legal repentance, and there is evangelical repentance. They are not the same thing.
 
-Legal repentance is sorrow for sin motivated by fear of punishment. Judas had it. He was "seized with remorse" (Matthew 27:3) and returned the thirty pieces of silver. But his sorrow produced death, not life. Legal repentance is the application layer reacting to consequences without any change in the firmware. The boot parameters are unchanged. The man is sorry he got caught, not sorry he sinned. Or he is sorry he sinned because he fears hell, not because he loves Christ. This is not saving repentance. This is self-preservation dressed in religious clothing.
+Legal repentance is sorrow for sin motivated by fear of punishment. Judas had it. He was "seized with remorse" (Matthew 27:3) and returned the thirty pieces of silver. But his sorrow produced death, not life. *"For godly sorrow worketh repentance to salvation not to be repented of: but the sorrow of the world worketh death"* (2 Corinthians 7:10). Legal repentance is the application layer reacting to consequences without any change in the firmware. The boot parameters are unchanged. The man is sorry he got caught, not sorry he sinned. Or he is sorry he sinned because he fears hell, not because he loves Christ. This is not saving repentance. This is self-preservation dressed in religious clothing.
 
 Evangelical repentance is something else entirely. It is the turning of the whole person from false religion toward Christ. Not merely from sin in general, but from the false system. From works. From duty. From the offer. From the tower of Babel. From every religious structure that puts the mechanism of salvation in human hands. Evangelical repentance is not a separate act from faith. It IS faith, seen from the other direction. Faith looks toward Christ. Repentance looks away from the false religion that was never Christ. They are the same motion. You cannot turn toward Christ without turning away from what you were facing before. And you cannot turn away from false religion without turning toward the true Gospel. The two are inseparable because they are one movement of the regenerate soul.
 
@@ -693,7 +693,7 @@ In the framework, evangelical repentance is the application layer's response to 
 
 *"Him hath God exalted with his right hand to be a Prince and a Saviour, for to give repentance to Israel, and forgiveness of sins"* (Acts 5:31). To GIVE repentance. It is a gift. Like faith. Like every other fruit of the Spirit. The man who "repents" out of fear has not repented evangelically. The man who turns to Christ has repented, whether he uses the word or not.
 
-**For further study:** Jer. 31:18-19; Ezek. 36:31; Matt. 11:25-27; John 6:37; John 6:44; John 6:65; John 10:27; Acts 2:39; Acts 11:18; Acts 13:48; Acts 16:14; Rom. 1:6-7; Rom. 8:28-30; Rom. 9:24; 1 Cor. 1:9; 1 Cor. 1:24; Gal. 1:15; Eph. 1:18; Eph. 4:1; 2 Thess. 2:13-14; 2 Tim. 1:9; 2 Tim. 2:25; Heb. 3:1; 1 Pet. 2:9; 2 Pet. 3:9.
+**For further study:** Jer. 31:18-19; Ezek. 36:31; Matt. 11:25-27; John 6:37; John 6:44; John 6:65; John 10:27; Acts 2:39; Acts 11:18; Acts 13:48; Acts 16:14; Rom. 1:6-7; Rom. 8:28-30; Rom. 9:24; 1 Cor. 1:9; 1 Cor. 1:24; 2 Cor. 7:10; Gal. 1:15; Eph. 1:18; Eph. 4:1; 2 Thess. 2:13-14; 2 Tim. 1:9; 2 Tim. 2:25; Heb. 3:1; 1 Pet. 2:9; 2 Pet. 3:9.
 
 ## On God's Rest and the Sabbath
 

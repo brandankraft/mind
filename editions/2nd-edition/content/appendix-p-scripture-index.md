@@ -1570,6 +1570,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 5:19 - App. I (Ed. 2)
 - 2 Corinthians 5:20 - Ch. 19
 - 2 Corinthians 5:21 - Ch. 15, App. A1, App. J (Ed. 2)
+- 2 Corinthians 7:10 - App. A1 (Ed. 2)
 - 2 Corinthians 8:9 - App. A8 (Ed. 2)
 - 2 Corinthians 8:19 - App. A5 (Ed. 2)
 - 2 Corinthians 9:7 - App. A8, App. A8 (Ed. 2), Preface
