@@ -66,6 +66,14 @@ This is what the higher resolution rendering preserves: not the surface appearan
 
 Mary recognized Him by His voice. The Emmaus disciples recognized Him in the breaking of bread. The higher resolution body preserves the *signature*, not the surface.
 
+<!-- ED2:START "saints raised at the crucifixion" paragraph in "The Prototype," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+Christ wasn't the only one who came out of a grave that week. Matthew records it, and hardly anybody preaches it. When Christ died, *"the graves were opened; and many bodies of the saints which slept arose, And came out of the graves after his resurrection, and went into the holy city, and appeared unto many"* (Matthew 27:52-53). The graves opened at the cross, but nobody came out until He had. He is *"the firstfruits of them that slept"* (1 Corinthians 15:20), and the firstfruits come first. Gill reads it that they rose in the same bodies they had lived in, not to die again like Lazarus, and that they stayed until the ascension and went up with Him, *"as trophies of his victory over sin, Satan, death, and the grave."*[^c29-gill-saints] The Author let a few of His people step into the higher resolution early, the same week the prototype came off the line, so that Jerusalem could see what was coming for all of them.
+
+<!-- ED2:END -->
+
 ## What the Resurrection IS
 
 Now let me say what this is in the language of the framework.
@@ -115,8 +123,6 @@ Peter had wanted to keep them there. *"Master, it is good for us to be here: and
 Peter was there, and he says so. *"For we have not followed cunningly devised fables, when we made known unto you the power and coming of our Lord Jesus Christ, but were eyewitnesses of his majesty"* (2 Peter 1:16). His word for *majesty* is the one Luke uses a few verses after the mountain, when the crowd below *"were all amazed at the mighty power of God"* (Luke 9:43). And the man who saw it puts the written word above what he saw: *"We have also a more sure word of prophecy; whereunto ye do well that ye take heed, as unto a light that shineth in a dark place, until the day dawn, and the day star arise in your hearts"* (2 Peter 1:19). Monks have spent their whole lives on Mount Athos trying to see the light Peter saw (see Hesychasm in the Glossary). Peter saw it, and he sent us to the book.
 
 Coming down, Jesus told them, *"Tell the vision to no man, until the Son of man be risen again from the dead"* (Matthew 17:9). The mountain was sealed until the resurrection could explain it, and it is the preview of ours too. The other two times the New Testament uses *metamorphoo*, it is the believer: *"be ye transformed by the renewing of your mind"* (Romans 12:2), and *"changed into the same image from glory to glory"* (2 Corinthians 3:18). It starts in the mind, where the Spirit flashes the firmware (Chapter 16). The body waits. He *"shall change our vile body, that it may be fashioned like unto his glorious body"* (Philippians 3:21). Then what three men saw for a little while on a mountain will be the permanent resolution of every one of the elect, and nobody will have to wake up to see it.
-
-Matthew records a second preview, and hardly anybody preaches it. When Christ died, *"the graves were opened; and many bodies of the saints which slept arose, And came out of the graves after his resurrection, and went into the holy city, and appeared unto many"* (Matthew 27:52-53). The graves opened at the cross, but nobody came out until He had. He is *"the firstfruits of them that slept"* (1 Corinthians 15:20), and the firstfruits come first. Gill reads it that they rose in the same bodies they had lived in, not to die again like Lazarus, and that they stayed until the ascension and went up with Him, *"as trophies of his victory over sin, Satan, death, and the grave."*[^c29-gill-saints] The Author let a few of His people step into the higher resolution early, the same week the prototype came off the line, so that Jerusalem could see what was coming for all of them.
 
 <!-- ED2:END -->
 
