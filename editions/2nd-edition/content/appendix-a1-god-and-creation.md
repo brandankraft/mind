@@ -791,7 +791,7 @@ Most systematic theologies skip animals. They address the human soul and move on
 
 The timeline has five states:
 
-*Pre-Fall (Genesis 1:30):* All herbivores. No fear. No predation. Adam names them (Genesis 2:19). The full rendering.
+*Pre-Fall (Genesis 1:30):* All herbivores. No fear. No predation. Adam names them (Genesis 2:19). The original rendering.
 
 *Post-Fall, Pre-Flood (Genesis 3:14-21):* The ground is cursed. The serpent is cursed *"above all cattle"* (Genesis 3:14), implying some degree of curse on all animals, but less than the serpent. God makes coats of skins (Genesis 3:21), the first animal death in Scripture, initiated by God Himself. Scripture doesn't say whether the animals' diet changed here.
 
