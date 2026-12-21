@@ -146,6 +146,14 @@ The condemnation of the gospel is the *sorer* punishment. It exceeds the curse o
 
 This distinction matters because it eliminates the confusion about whether Christ's atonement is "sufficient for all but efficient for the elect." No. Christ's atonement is specifically and exclusively for the elect. The curse He bore was the curse of the law. The condemnation of the gospel remains for the reprobate, unbearable, unrelieved, eternal.
 
+<!-- ED2:START "seeing they may see" paragraph in "The Curse and the Condemnation," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+The gospel condemns the reprobate, and Jesus said He meant it to. When the disciples asked Him about the parables, He told them, *"Unto you it is given to know the mystery of the kingdom of God: but unto them that are without, all these things are done in parables: That seeing they may see, and not perceive; and hearing they may hear, and not understand; lest at any time they should be converted, and their sins should be forgiven them"* (Mark 4:11-12). It was the same story in every ear in the crowd. It opened to the disciples and closed on the rest, and He told it so that it would. Bob Higby called this *"the clearest statement of Christ on a positive reprobation."*[^c12-bob-mark4] John says the same of the crowds who watched His miracles: *"Therefore they could not believe, because that Esaias said again, He hath blinded their eyes, and hardened their heart"* (John 12:39-40). When the gospel hardens a man, it is doing what the Author sent it to do.
+
+<!-- ED2:END -->
+
 ## This Is Not Manichaeism
 
 I know the charge is coming. I can hear it forming in the reader's mind. "This is Manichaeism. Two seeds. Two kinds of people. Two spiritual fathers. You've created a cosmic dualism with God on one side and Satan on the other."
@@ -250,3 +258,5 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c12-parker-views]: Daniel Parker, *Views on the Two Seeds: Taken from Genesis, 3d Chapter, and Part of the 15th Verse* (Vandalia, Ill.: Robert Blackwell, 1826), 4. The non-elect "were not created in Adam": 7. *New in the upcoming Second Edition.*
 
 [^c12-hassell]: Cushing Biggs Hassell and Sylvester Hassell, *History of the Church of God, from the Creation to A.D. 1885* (Middletown, N.Y.: Gilbert Beebe's Sons, 1886), 636. *New in the upcoming Second Edition.*
+
+[^c12-bob-mark4]: Bob Higby, post on the Pristine Grace forum, January 11, 2005, thread "Article: The Two Seeds." *New in the upcoming Second Edition.*
