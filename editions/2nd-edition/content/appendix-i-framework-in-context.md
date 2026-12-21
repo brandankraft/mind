@@ -39,7 +39,7 @@ The comparison is organized by doctrine. Each row identifies a major theological
 
 *The next paragraph is new in the upcoming Second Edition.*
 
-**Martin Luther (1483-1546).** German Reformer. Augustinian friar, then professor of Scripture at Wittenberg. Not Reformed, and the only man in these charts who taught that baptism regenerates. Author of *The Bondage of the Will* (1525), the 1535 commentary on Galatians, two catechisms and the Smalcald Articles (1537). Taught that God "foresees, purposes, and does all things according to His immutable, eternal, and infallible will," and that He works even in Satan and the wicked, though the fault is theirs. Called the whole law, "whether it be ceremonial or moral," abrogated to the Christian. Read Isaiah 14 of the king of Babylon, and called the sun, the moon, Peter and Paul "words of God." Would not put James "among the chief books." What he wrote against the Jews in 1543 was wicked, and Appendix A8 says so.
+**Martin Luther (1483-1546).** German Reformer. Augustinian friar, then professor of Scripture at Wittenberg. Not Reformed, and the only man in these charts who taught that baptism regenerates. Author of *The Bondage of the Will* (1525), the 1535 commentary on Galatians, two catechisms and the Smalcald Articles (1537). Taught that God "foresees, purposes, and does all things according to His immutable, eternal, and infallible will," and that He works even in Satan and the wicked, though the fault is theirs. Called the whole law, "whether it be ceremonial or moral," abrogated to the Christian. Read Isaiah 14 of the king of Babylon, and called the sun, the moon, Peter and Paul "words of God." Would not put James "among the chief books."
 
 <!-- ED2:END -->
 
