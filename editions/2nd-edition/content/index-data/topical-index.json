@@ -73239,5 +73239,50 @@
   "see_also": [
    "Slander and reproach"
   ]
+ },
+ {
+  "term": "One-man rule",
+  "sub": "hard to see from the outside; Jethro saw it in a day",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "It took his father-in-law one day of watching",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Baptist pope"
+  ]
+ },
+ {
+  "term": "One-man rule",
+  "sub": "only one ear to reach",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "there's only one ear that anybody has to reach",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Slander and reproach"
+  ]
+ },
+ {
+  "term": "Baptist pope",
+  "sub": "nobody beside him and nobody over him",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "there's nobody beside him and nobody over him",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "One-man rule"
+  ]
  }
 ]

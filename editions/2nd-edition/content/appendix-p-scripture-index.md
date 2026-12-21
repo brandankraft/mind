@@ -128,6 +128,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 12:48 - App. A5 (Ed. 2)
 - Exodus 15:26 - App. A1
 - Exodus 17:15 - App. A1
+- Exodus 18:14-17 - App. A5 (Ed. 2)
+- Exodus 18:18 - App. A5 (Ed. 2)
 - Exodus 20:4 - App. A5
 - Exodus 20:4-5 - App. N (Ed. 2)
 - Exodus 20:12 - App. A5 (Ed. 2), App. A7 (Ed. 2)
@@ -170,7 +172,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Numbers 1:3 - App. A8 (Ed. 2)
 - Numbers 6:25 - App. A3 (Ed. 2)
 - Numbers 12:1-10 - App. A8 (Ed. 2)
-- Numbers 12:3 - App. A7 (Ed. 2)
+- Numbers 12:3 - App. A5 (Ed. 2), App. A7 (Ed. 2)
 - Numbers 16:2 - App. A5 (Ed. 2)
 - Numbers 16:10 - App. A5 (Ed. 2)
 - Numbers 21:4-9 - Ch. 9
@@ -461,6 +463,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Proverbs 8:31 - App. J (Ed. 2)
 - Proverbs 9:10 - App. A10 (Ed. 2)
 - Proverbs 11:13 - App. A10 (Ed. 2)
+- Proverbs 11:14 - App. A5 (Ed. 2)
 - Proverbs 12:10 - App. A1
 - Proverbs 12:22 - App. A8 (Ed. 2)
 - Proverbs 13:24 - App. A7
