@@ -1289,7 +1289,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 5:18 - Ch. 11, Ch. 15 (Ed. 2), App. A3 (Ed. 2), App. I (Ed. 2)
 - Romans 5:19 - Ch. 15, App. A1, App. A3 (Ed. 2), App. N (Ed. 2)
 - Romans 5:20 - Ch. 11, Ch. 20, App. A1
-- Romans 6:1-2 - App. A10 (Ed. 2)
+- Romans 6:1-2 - Ch. 18 (Ed. 2), App. A10 (Ed. 2)
 - Romans 6:7 - Ch. 20
 - Romans 6:14 - Ch. 20, App. A11
 - Romans 6:23 - App. N (Ed. 2)
