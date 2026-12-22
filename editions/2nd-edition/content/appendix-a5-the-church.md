@@ -357,6 +357,30 @@ So hear the way the Bereans did. Bring a Bible, search out whether these things 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Eating the Meat and Spitting Out the Bones" section, added in the Second Edition, December 2026 -->
+
+## On Eating the Meat and Spitting Out the Bones
+
+*This section is new in the upcoming Second Edition.*
+
+*"Prove all things; hold fast that which is good"* (1 Thessalonians 5:21).
+
+For years people have written to me about the authors on my website. They like the material, but I've quoted a man they consider a heretic, and some of them tell me that I've ruined my whole ministry by doing it. In 2021 I answered them with an old saying: eat the meat and spit out the bones.[^a5-bones]
+
+Henry Mahan said it better. "There is not a preacher – living or dead – with whom you cannot find fault," he wrote, and then, "Don't chew on the briars in a message or an article. Even a donkey knows enough to eat the hay and spit out the briars!"[^a5-mahan-briars]
+
+Paul ate this way. He stood up in Athens and quoted a pagan poet, *"For we are also his offspring"* (Acts 17:28), because the line was true. He didn't stop to warn the crowd about the rest of the poem.
+
+Luther baptized babies. Gill taught federal headship. I've learned from both of them, and I'd be a poorer man if I had let somebody take them off my shelf. God is the Author of every true sentence, and He has put a good many of them in the mouths of men who were wrong about something else. Quoting a man doesn't mean that I endorse everything he ever said. I don't endorse everything *I* ever said. I read what I wrote twenty years ago and cringe.
+
+You do have to know a bone when you bite one. *"But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil"* (Hebrews 5:14). That comes by use, with the Scriptures open and the Spirit teaching (1 John 2:27). And some plates have poison on them. When a man preaches another gospel, Paul doesn't tell the Galatians to pick through it for the good parts (Galatians 1:8-9).
+
+So don't let another man tell you who you're allowed to read. Read this book the same way. You'll find a bone in it somewhere. Spit it out, and keep eating.
+
+**For further study:** Prov. 18:17; Acts 17:11; Acts 17:22-28; Rom. 14:4; 1 Cor. 3:21-23; Gal. 1:8-9; 1 Thess. 5:19-21; Titus 1:12-13; Heb. 5:12-14; 1 John 2:27; 1 John 4:1.
+
+<!-- ED2:END -->
+
 ## On Church Discipline
 
 In participatory ecclesiology (Chapter 23), discipline doesn't come from institutional hierarchy. It comes from the body.
@@ -820,6 +844,10 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-retractations]: Augustine, *The Retractations*, 20.1, in *The Fathers of the Church* (Washington, D.C.: Catholic University of America Press, 1968).
 
 [^a5-ccc-succession]: *Catechism of the Catholic Church*, 77. On what cannot be transmitted, see 860.
+
+[^a5-bones]: Brandan Kraft, "Eat the Meat and Spit out the Bones!" pristinegrace.org, March 4, 2021. *New in the upcoming Second Edition.*
+
+[^a5-mahan-briars]: Henry Mahan, "Don't Chew on the Briars," pristinegrace.org, https://www.pristinegrace.org/articles/19190. *New in the upcoming Second Edition.*
 
 [^a5-brandan-raise]: Brandan Kraft, post on the Pristine Grace forum, May 14, 2002, thread "Please Stop Calling Prophets...Jezebel! (Despising Prophets and Prophesyings)." *New in the upcoming Second Edition.*
 

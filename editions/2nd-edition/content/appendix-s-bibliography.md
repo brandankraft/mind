@@ -482,6 +482,12 @@ Mahan, Henry T. *Bible Class Commentary.* Multi-volume New Testament series. Dar
 
 <!-- ED2:START -->
 
+Mahan, Henry. "Don't Chew on the Briars." pristinegrace.org. https://www.pristinegrace.org/articles/19190. Quoted in Appendix A5, On Eating the Meat and Spitting Out the Bones. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 Marx, Karl. *Critique of the Gotha Programme.* 1875. https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm. Part I: "From each according to his ability, to each according to his needs!" Appendix A8, On Having All Things Common. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -599,6 +605,12 @@ Reisinger, John G. *Sound of Grace.* Periodical. New Covenant Media. Reisinger's
 Kraft, Brandan. "Grace Gems from the Dead Sea Scrolls." pristinegrace.org.
 
 Kraft, Brandan. "Modified Covenant Theology." pristinegrace.org.
+
+<!-- ED2:START -->
+
+Kraft, Brandan. "Eat the Meat and Spit out the Bones!" pristinegrace.org, March 4, 2021. Cited in Appendix A5, On Eating the Meat and Spitting Out the Bones. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 

@@ -1255,7 +1255,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:25 - Ch. 6 (Ed. 2)
 - Acts 17:26 - Ch. 30 (Ed. 2), App. A8 (Ed. 2), App. A9 (Ed. 2)
 - Acts 17:27 - App. A9 (Ed. 2)
-- Acts 17:28 - Ch. 1, Ch. 3, Ch. 25 (Ed. 2), App. A3 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N, App. J (Ed. 2)
+- Acts 17:28 - Ch. 1, Ch. 3, Ch. 25 (Ed. 2), App. A3 (Ed. 2), App. A5 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N, App. J (Ed. 2)
 - Acts 17:30 - Ch. 19 (Ed. 2), App. I
 - Acts 18:24-26 - App. A7 (Ed. 2)
 - Acts 18:25-26 - App. A10 (Ed. 2)
@@ -1637,7 +1637,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 1:6 - Ch. 21
 - Galatians 1:6-7 - Ch. 9
 - Galatians 1:8 - Ch. 21, App. A2, App. A2 (Ed. 2), App. L
-- Galatians 1:8-9 - Ch. 30
+- Galatians 1:8-9 - Ch. 30, App. A5 (Ed. 2)
 - Galatians 1:11-12 - Ch. 9, App. I (Ed. 2)
 - Galatians 1:12 - App. A5 (Ed. 2)
 - Galatians 1:15 - App. A3, App. A9 (Ed. 2)
@@ -1830,7 +1830,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Thessalonians 5:9 - Ch. 12 (Ed. 2)
 - 1 Thessalonians 5:18 - App. A10 (Ed. 2)
 - 1 Thessalonians 5:19-21 - App. A4 (Ed. 2)
-- 1 Thessalonians 5:21 - Ch. 23 (Ed. 2), App. A12, App. A5
+- 1 Thessalonians 5:21 - Ch. 23 (Ed. 2), App. A12, App. A5, App. A5 (Ed. 2)
 - 1 Thessalonians 5:23 - App. N
 - 1 Thessalonians 5:23-24 - Ch. 25
 
@@ -1966,6 +1966,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 4:16 - Ch. 17 (Ed. 2), Ch. 23 (Ed. 2)
 - Hebrews 5:7 - App. A10 (Ed. 2)
 - Hebrews 5:8 - App. A1 (Ed. 2), App. A11, App. A9
+- Hebrews 5:14 - App. A5 (Ed. 2)
 - Hebrews 6:1-2 - App. A5 (Ed. 2)
 - Hebrews 6:4-6 - App. A3
 - Hebrews 6:13 - Ch. 6 (Ed. 2), App. A8 (Ed. 2)
@@ -2121,7 +2122,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 2:3 - Ch. 21 (Ed. 2)
 - 1 John 2:18 - App. A6
 - 1 John 2:19 - App. A3 (Ed. 2)
-- 1 John 2:27 - Ch. 20
+- 1 John 2:27 - Ch. 20, App. A5 (Ed. 2)
 - 1 John 3:1 - App. A1
 - 1 John 3:2 - Ch. 6 (Ed. 2), Ch. 17 (Ed. 2), Ch. 18 (Ed. 2), Ch. 28 (Ed. 2)
 - 1 John 3:8 - Ch. 11 (Ed. 2)

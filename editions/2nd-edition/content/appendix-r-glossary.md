@@ -893,6 +893,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Eat the meat and spit out the bones.** An old saying about reading men who are wrong about something, which is every man. Keep what is true and leave the rest on the plate. Henry Mahan said it with a donkey, the hay and the briars. The saying stops at another gospel (Galatians 1:8-9). See Mahan, Henry, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Ebionitism.** The early Jewish-Christian sect that denied the deity and virgin birth of Christ, treating Him as a righteous man only. Rejected. The framework holds the eternal deity of the Son and the virgin birth as the Author entering the story by bypassing the normal mechanism, declaring this character a different origin. See Adoptionism, Incarnation, Virgin birth, Arius / Arianism, and Chapter 6 and Appendix A1.
 
 **Ecclesiology.** The doctrine of the church. The framework holds a participatory ecclesiology: the church is the gathered body exercising its gifts, not a one-man pulpit, and its ordinances are ceremonies that render an invisible substance. The visible church is mixed, the two seeds growing together until the harvest. See Participatory ecclesiology, Ekklesia, Sacrament, Two seeds, and Chapter 23 and Appendix A5.
@@ -2095,7 +2101,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Mahan, Henry.** Sovereign grace Baptist preacher (1926-2019), called as pastor of Thirteenth Street Baptist Church in Ashland, Kentucky, when it was formed in 1955. He served there for about half a century, and he preached Christ crucified as the news of a finished work. He used to say, "You don't get to Christ by doctrine. You get to doctrine by Christ." He also asked the question that Chapter 30 can't shake: "Where can I go this Lord's Day and hear the mercy of God and not the mechanics of grace?" The framework honors him for keeping the gospel audible, and it adds that the cross also secured everything still ahead of the saints. See Gospel, Gatekeeping, Fortner, Don, and Chapters 6, 27, and 30. *New in the upcoming Second Edition.*
+**Mahan, Henry.** Sovereign grace Baptist preacher (1926-2019), called as pastor of Thirteenth Street Baptist Church in Ashland, Kentucky, when it was formed in 1955. He served there for about half a century, and he preached Christ crucified as the news of a finished work. He used to say, "You don't get to Christ by doctrine. You get to doctrine by Christ." He also asked the question that Chapter 30 can't shake: "Where can I go this Lord's Day and hear the mercy of God and not the mechanics of grace?" The framework honors him for keeping the gospel audible, and it adds that the cross also secured everything still ahead of the saints. See Gospel, Gatekeeping, Fortner, Don, Chapters 6, 27, and 30, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
