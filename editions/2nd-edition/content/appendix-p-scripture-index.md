@@ -906,6 +906,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Luke**
 
+- Luke 1:1-2 - App. A5 (Ed. 2)
 - Luke 1:6-7 - App. A11 (Ed. 2)
 - Luke 1:15 - Ch. 17 (Ed. 2)
 - Luke 1:28 - App. A3 (Ed. 2)
@@ -1627,6 +1628,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 1:8 - Ch. 21, App. A2, App. A2 (Ed. 2), App. L
 - Galatians 1:8-9 - Ch. 30
 - Galatians 1:11-12 - Ch. 9, App. I (Ed. 2)
+- Galatians 1:12 - App. A5 (Ed. 2)
 - Galatians 1:15 - App. A3
 - Galatians 1:20 - App. A8 (Ed. 2)
 - Galatians 2:10 - App. A5 (Ed. 2)
@@ -1831,6 +1833,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Thessalonians 2:15 - Ch. 23 (Ed. 2)
 - 2 Thessalonians 3:8 - App. A5
 - 2 Thessalonians 3:9 - App. A5 (Ed. 2)
+- 2 Thessalonians 3:17 - App. A5 (Ed. 2)
 
 **1 Timothy**
 
@@ -1896,7 +1899,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Timothy 3:16 - Ch. 26, App. A1
 - 2 Timothy 3:16-17 - App. A12
 - 2 Timothy 4:2 - App. A5 (Ed. 2)
-- 2 Timothy 4:11 - App. A10 (Ed. 2)
+- 2 Timothy 4:11 - App. A5 (Ed. 2), App. A10 (Ed. 2)
 - 2 Timothy 4:13 - App. A10 (Ed. 2)
 - 2 Timothy 4:16-17 - Epilogue
 - 2 Timothy 4:20 - App. A4 (Ed. 2)
@@ -1932,6 +1935,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 1:5 - App. A1, App. N
 - Hebrews 1:8 - App. A1 (Ed. 2)
 - Hebrews 1:14 - App. A2, App. A8
+- Hebrews 2:3 - App. A5 (Ed. 2)
 - Hebrews 2:9 - App. A3 (Ed. 2)
 - Hebrews 2:10 - App. A1 (Ed. 2)
 - Hebrews 2:13 - App. A1 (Ed. 2)
@@ -1975,7 +1979,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 10:7 - Ch. 15 (Ed. 2)
 - Hebrews 10:11-12 - Ch. 10 (Ed. 2)
 - Hebrews 10:12 - App. A3 (Ed. 2)
-- Hebrews 10:14 - Ch. 14, Ch. 15 (Ed. 2), Ch. 18, Ch. 18 (Ed. 2), App. A3 (Ed. 2)
+- Hebrews 10:14 - Ch. 14, Ch. 15 (Ed. 2), Ch. 18, Ch. 18 (Ed. 2), App. A3 (Ed. 2), App. A5 (Ed. 2)
 - Hebrews 10:18 - Ch. 10 (Ed. 2), App. A6 (Ed. 2)
 - Hebrews 10:20 - Ch. 29 (Ed. 2)
 - Hebrews 10:22 - App. I (Ed. 2)
@@ -2006,6 +2010,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 13:10 - App. A5
 - Hebrews 13:15 - Ch. 10 (Ed. 2)
 - Hebrews 13:17 - Ch. 23, App. A5 (Ed. 2)
+- Hebrews 13:23 - App. A5 (Ed. 2)
 
 **James**
 

@@ -503,6 +503,24 @@ The framework restores what the confessions set down. The clear interprets the u
 
 **For further study:** 2 Pet. 3:15-16; Acts 17:11; Isa. 8:20; Luke 24:27; Luke 24:44; Rom. 4:5; James 2:17; Heb. 5:12-14; 2 Tim. 3:16-17; Rev. 22:18-19.
 
+<!-- ED2:START "On Who Wrote Hebrews" section, added in the Second Edition, December 2026 -->
+
+## On Who Wrote Hebrews
+
+*This section is new in the upcoming Second Edition.*
+
+Nobody signed it. Many old Bibles print Paul's name over the top, and plenty of good people believe he wrote it. In this book I've just said *the writer to the Hebrews*, and here is why.
+
+Paul told the Thessalonians that he signed every letter with his own hand, and that it was his *"token in every epistle"* (2 Thessalonians 3:17). There's no such token on this one. The writer also says that the great salvation *"was confirmed unto us by them that heard him"* (Hebrews 2:3). Somebody else had told him. Paul said the opposite about himself: *"I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ"* (Galatians 1:12).
+
+Whoever he was, he knew Timothy (Hebrews 13:23), and he sounds like a man who had spent years around Paul. Bob Higby believed that he was Luke. Luke was with Paul near the end (2 Timothy 4:11), the Greek is like the Greek in Luke and Acts, and Luke also starts his Gospel by saying that he got it from the eyewitnesses (Luke 1:1-2).[^a5-bob-hebrews] I think that's a good guess. Others have guessed Barnabas, and Luther guessed Apollos.[^a5-luther-apollos] Origen looked into it in the third century and said, "But who wrote the epistle, in truth, God knows."[^a5-origen-hebrews]
+
+It bothered some of the early churches that they couldn't put an apostle's name on it, and that's part of why it was disputed. It doesn't bother me. A book isn't Scripture because of the name at the top. I know the voice in this one (Chapter 26). *"For by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14). I don't need to know who was holding the pen to know who said that.
+
+**For further study:** Luke 1:1-4; John 10:27; Acts 18:24-28; Gal. 1:11-12; 2 Thess. 3:17; 2 Tim. 4:11; Heb. 1:1-2; Heb. 2:3-4; Heb. 13:22-25; 2 Pet. 1:20-21.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Regulative Principle" section, added in the Second Edition, December 2026 -->
 
 ## On the Regulative Principle
@@ -780,6 +798,12 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-retractations]: Augustine, *The Retractations*, 20.1, in *The Fathers of the Church* (Washington, D.C.: Catholic University of America Press, 1968).
 
 [^a5-ccc-succession]: *Catechism of the Catholic Church*, 77. On what cannot be transmitted, see 860.
+
+[^a5-bob-hebrews]: Robert R. Higby, post on the Pristine Grace forum, November 2, 2005, thread "The Multi-Level Canon." He still held it in a post there on October 31, 2020. *New in the upcoming Second Edition.*
+
+[^a5-luther-apollos]: Martin Luther, on Genesis 48:20 and in a sermon on 1 Corinthians 3:4. *D. Martin Luthers Werke* (Weimar edition), vol. 44, 709, and vol. 45, 389. *New in the upcoming Second Edition.*
+
+[^a5-origen-hebrews]: Origen, *Homilies on Hebrews*, quoted in Eusebius, *Ecclesiastical History* 6.25.14, trans. Arthur Cushman McGiffert. *New in the upcoming Second Edition.*
 
 [^a5-gill-hands]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on Hebrews 6:2. *New in the upcoming Second Edition.*
 
