@@ -578,6 +578,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 56:5 - App. A11 (Ed. 2)
 - Isaiah 57:15 - Ch. 6 (Ed. 2)
 - Isaiah 58:6-7 - App. A10 (Ed. 2)
+- Isaiah 59:17 - App. A2 (Ed. 2)
 - Isaiah 61:10 - App. A3 (Ed. 2)
 - Isaiah 64:6 - Ch. 21, App. A3
 - Isaiah 66:13 - App. A1 (Ed. 2)
@@ -703,6 +704,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 4:1 - Ch. 13 (Ed. 2)
 - Matthew 4:2 - App. A1
 - Matthew 4:2-3 - App. A1 (Ed. 2)
+- Matthew 4:10-11 - App. A2 (Ed. 2)
 - Matthew 5:4 - App. A10
 - Matthew 5:12 - App. A3
 - Matthew 5:18 - Ch. 20
@@ -975,7 +977,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 22:24 - App. A5 (Ed. 2)
 - Luke 22:26 - App. A5 (Ed. 2)
 - Luke 22:30 - App. A5 (Ed. 2), App. A6 (Ed. 2)
-- Luke 22:31-32 - Ch. 30 (Ed. 2)
+- Luke 22:31-32 - Ch. 30 (Ed. 2), App. A2 (Ed. 2)
 - Luke 22:32 - Ch. 15 (Ed. 2), App. A3 (Ed. 2)
 - Luke 22:33 - Ch. 17 (Ed. 2)
 - Luke 22:36 - App. A8
@@ -1719,8 +1721,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 6:4 - App. A7 (Ed. 2)
 - Ephesians 6:5 - App. A8 (Ed. 2)
 - Ephesians 6:9 - App. A8 (Ed. 2)
+- Ephesians 6:11 - App. A2 (Ed. 2)
+- Ephesians 6:11-14 - App. A2 (Ed. 2)
 - Ephesians 6:12 - App. A2
 - Ephesians 6:16 - App. A2
+- Ephesians 6:18 - App. A2 (Ed. 2)
 
 **Philippians**
 
@@ -2010,6 +2015,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 3:1 - Ch. 14 (Ed. 2), App. A5 (Ed. 2)
 - James 3:2 - Ch. 18 (Ed. 2)
 - James 3:9 - Ch. 12, Ch. 26
+- James 4:7 - App. A2 (Ed. 2)
 - James 4:15 - App. A4 (Ed. 2)
 - James 5:4 - App. A8 (Ed. 2)
 - James 5:7 - App. A10

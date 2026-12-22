@@ -167,6 +167,30 @@ Satan doesn't understand the gospel. He knows a judgment is coming. The demons a
 
 **For further study:** Gen. 3:24; Gen. 19:1; Gen. 28:12; Ex. 23:20-23; 2 Kings 6:16-17; Ps. 34:7; Ps. 91:11-12; Ps. 148:2-5; Isa. 14:12-15; Ezek. 28:13-17; Matt. 4:1-11; Matt. 25:34; Matt. 25:41; Luke 10:17-20; John 12:31; Col. 2:15; 1 Tim. 3:6; 2 Cor. 4:4; 2 Cor. 11:14; Eph. 2:2; Gal. 1:8; 2 Thess. 2:11; Heb. 13:2; Jude 4-6; 2 Pet. 2:1-4; Rev. 1:20; Rev. 12:4; Rev. 12:7-12.
 
+<!-- ED2:START "On Resisting the Devil" section, added in the Second Edition, December 2026 -->
+
+## On Resisting the Devil
+
+*This section is new in the upcoming Second Edition.*
+
+*"Submit yourselves therefore to God. Resist the devil, and he will flee from you"* (James 4:7).
+
+Chapter 13 says that the devil is God's instrument, and that he does what he was made to do. So why would God tell us to resist him?
+
+God wrote the resisting too. He writes the temptation, and He writes the saint who stands up under it, and He uses the one to show the other. Jesus let Peter see how it works. *"Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not"* (Luke 22:31-32). Satan had to ask. Christ had already prayed. Peter fell hard that night, and his faith was still there in the morning.
+
+Notice where James starts. He says *"Submit yourselves therefore to God"* before he says a word about the devil. John Gill said that when Satan meets "a poor humble believer," he "knows not what to do with him."[^a2-gill-resist] Pride gives the devil something to hold on to.
+
+Paul tells us to *"put on the whole armour of God"* (Ephesians 6:11), and he means that it's God's own. Isaiah saw the LORD wearing it first: *"he put on righteousness as a breastplate, and an helmet of salvation upon his head"* (Isaiah 59:17). So the breastplate isn't my good behavior. It's the righteousness of Christ, imputed to me, and an accuser can't get through that. Truth, the gospel of peace, faith, salvation and the word of God are the rest of it, and every piece was given to us. Then Paul tells us what to do in it, and he says it three times: *stand* (Ephesians 6:11-14). He never tells us to charge.
+
+When the devil came to Jesus in the wilderness, Jesus answered him with *"it is written,"* and *"Then the devil leaveth him"* (Matthew 4:10-11). He didn't shout at him, and He didn't hold a ceremony. He quoted Deuteronomy.
+
+And remember who the fight is with. *"We wrestle not against flesh and blood"* (Ephesians 6:12). The man who slanders you isn't the enemy. If you spend your strength on him, you've missed the one you were told to resist. Pray for the man. Paul ends the whole passage with prayer (Ephesians 6:18).
+
+**For further study:** Job 1:6-12; Isa. 11:5; Isa. 59:15-17; Matt. 4:1-11; Luke 22:31-34; Rom. 13:12-14; Rom. 16:20; 2 Cor. 2:10-11; 2 Cor. 10:3-5; Eph. 4:26-27; Eph. 6:10-18; James 4:6-10; 1 Pet. 5:6-10; Rev. 12:10-11.
+
+<!-- ED2:END -->
+
 ## On the Nephilim
 
 *"The sons of God saw the daughters of men that they were fair; and they took them wives of all which they chose"* (Genesis 6:2).
@@ -216,3 +240,5 @@ So don't follow a man because something happened when he prayed. Ask what he's p
 The spirit world is authored the same way the physical world is authored. Angels are thoughts. Demons are thoughts with a purpose. Dreams are the operating system running without application-layer supervision. None of this is mystical. All of it is inside the sentence.
 
 [^a2-beebe]: Gilbert Beebe, editorials in *Signs of the Times* (Old School Baptist), reading the "angels that sinned" of 2 Peter 2:4 and Jude 6 as false teachers. Collected in *A Compilation of Editorial Articles Copied from the "Signs of the Times,"* 7 vols. (Salisbury, MD: Welsh Tract Publications).
+
+[^a2-gill-resist]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on James 4:7. *New in the upcoming Second Edition.*
