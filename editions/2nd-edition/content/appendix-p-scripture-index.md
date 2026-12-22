@@ -163,6 +163,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Leviticus 10:1-2 - App. A5 (Ed. 2)
 - Leviticus 16:5 - App. A3 (Ed. 2)
+- Leviticus 16:21 - App. A5 (Ed. 2)
 - Leviticus 16:22 - Ch. 9
 - Leviticus 16:29 - App. A10 (Ed. 2)
 - Leviticus 18:6 - App. A9 (Ed. 2)
@@ -872,6 +873,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Mark**
 
+- Mark 1:40-41 - App. A5 (Ed. 2)
 - Mark 2:17 - App. J (Ed. 2)
 - Mark 2:27 - App. N (Ed. 2)
 - Mark 3:5 - Ch. 30 (Ed. 2), App. A1 (Ed. 2)
@@ -890,6 +892,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Mark 9:44 - App. A6
 - Mark 10:11 - App. A7 (Ed. 2)
 - Mark 10:13-16 - Ch. 24
+- Mark 10:16 - App. A5 (Ed. 2)
 - Mark 10:18 - App. A9 (Ed. 2), App. U (Ed. 2)
 - Mark 10:45 - App. A5 (Ed. 2)
 - Mark 11:22 - App. A3 (Ed. 2)
@@ -1202,6 +1205,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 8:5 - App. A5 (Ed. 2)
 - Acts 8:13 - App. A3 (Ed. 2)
 - Acts 8:14 - App. A5 (Ed. 2)
+- Acts 8:14-17 - App. A5 (Ed. 2)
+- Acts 8:19 - App. A5 (Ed. 2)
 - Acts 8:36 - App. O
 - Acts 9:10 - App. A5 (Ed. 2)
 - Acts 9:15 - Ch. 22 (Ed. 2)
@@ -1211,11 +1216,12 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 10:35 - App. A9 (Ed. 2)
 - Acts 10:37 - App. A9 (Ed. 2)
 - Acts 10:41 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
+- Acts 10:44 - App. A5 (Ed. 2)
 - Acts 11:14 - App. A9 (Ed. 2)
 - Acts 11:18 - Ch. 19 (Ed. 2)
 - Acts 12:15 - App. A2 (Ed. 2)
 - Acts 13:2 - App. A10 (Ed. 2)
-- Acts 13:2-3 - App. A10 (Ed. 2)
+- Acts 13:2-3 - App. A5 (Ed. 2), App. A10 (Ed. 2)
 - Acts 13:33 - App. A1, App. N
 - Acts 13:48 - Ch. 25
 - Acts 14:16 - Ch. 19 (Ed. 2)
@@ -1942,6 +1948,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 4:16 - Ch. 17 (Ed. 2), Ch. 23 (Ed. 2)
 - Hebrews 5:7 - App. A10 (Ed. 2)
 - Hebrews 5:8 - App. A1 (Ed. 2), App. A11, App. A9
+- Hebrews 6:1-2 - App. A5 (Ed. 2)
 - Hebrews 6:4-6 - App. A3
 - Hebrews 6:13 - Ch. 6 (Ed. 2), App. A8 (Ed. 2)
 - Hebrews 6:16 - App. A8 (Ed. 2)

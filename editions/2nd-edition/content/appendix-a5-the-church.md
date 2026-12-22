@@ -433,6 +433,28 @@ The night before He died, Jesus prayed for His apostles, and then He prayed *"fo
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Laying On of Hands" section, added in the Second Edition, December 2026 -->
+
+## On the Laying On of Hands
+
+*This section is new in the upcoming Second Edition.*
+
+Hebrews lists the *"laying on of hands"* among the first principles of the doctrine of Christ, right beside repentance, faith and the resurrection (Hebrews 6:1-2). Most of us have never heard a sermon on it.
+
+It was a Jewish custom long before it was a Christian one. On the Day of Atonement the priest laid both his hands on the head of the live goat, and confessed the people's sins over it, *"putting them upon the head of the goat"* (Leviticus 16:21). John Gill thought that this is what Hebrews means, and that the hands taught "the doctrine of the imputation of sin to Christ."[^a5-gill-hands] If he's right, it belongs on that list. The hands were a picture of our sin going onto Somebody else.
+
+In Acts the hands are on people. In 2006 I told my old forum that it "resembled a confirmation," and I still see it that way.[^a5-brandan-hands] When the church at Antioch laid hands on Barnabas and Saul, the Holy Ghost had already called them (Acts 13:2-3). The hands said amen to it.
+
+The hard place is Samaria. The people there believed and were baptized, and the Holy Ghost didn't fall on them until Peter and John came down and laid hands on them (Acts 8:14-17). Some churches have built a second blessing on that, and others have built a bishop's confirmation on it. But Jews and Samaritans had hated each other for centuries, and God had the apostles there to see it with their own eyes. He was patient with what they understood so far (Chapter 9). Two chapters later Peter was still talking when the Holy Ghost fell on a house full of Gentiles, and nobody had touched them (Acts 10:44).
+
+A man named Simon watched what happened in Samaria, and he offered the apostles money for it: *"Give me also this power, that on whomsoever I lay hands, he may receive the Holy Ghost"* (Acts 8:19). He thought that the power was in the hands. People still think so, and some of them still send money.
+
+So should we do it? We're free to, and we're free not to. I have no doubt that it was partly the custom of that time and place, the way the holy kiss was (Romans 16:16). Jesus took the children up in His arms and *"put his hands upon them, and blessed them"* (Mark 10:16), and He touched a leper nobody else would touch (Mark 1:40-41). If your brother is sick and he'd welcome a hand on his shoulder while you pray, put it there. But know the people you're with. Some of them aren't used to it, and a hand they didn't expect won't comfort them. There are other ways to be with somebody. You can sit down next to him, or bring supper, or just stay. Nothing passes through your fingers anyway. What he needs to know is that you're with him.
+
+**For further study:** Lev. 1:4; Lev. 16:20-22; Num. 27:18-23; Mark 1:40-41; Mark 10:13-16; Acts 6:5-6; Acts 8:14-24; Acts 9:10-18; Acts 10:44-48; Acts 13:1-3; Acts 19:1-7; Acts 28:8; Rom. 16:16; 1 Tim. 4:14; 1 Tim. 5:22; 2 Tim. 1:6; Heb. 6:1-2.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Presbyteries and Denominations" section, added in the Second Edition, December 2026 -->
 
 ## On Presbyteries and Denominations
@@ -758,6 +780,10 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-retractations]: Augustine, *The Retractations*, 20.1, in *The Fathers of the Church* (Washington, D.C.: Catholic University of America Press, 1968).
 
 [^a5-ccc-succession]: *Catechism of the Catholic Church*, 77. On what cannot be transmitted, see 860.
+
+[^a5-gill-hands]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on Hebrews 6:2. *New in the upcoming Second Edition.*
+
+[^a5-brandan-hands]: Brandan Kraft, post on the Pristine Grace forum, March 30, 2006, thread "Acts." *New in the upcoming Second Edition.*
 
 [^a5-irenaeus]: Irenaeus, *Against Heresies*, III.3.1, trans. Alexander Roberts and William Rambaut.
 
