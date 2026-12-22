@@ -369,6 +369,8 @@ For years people have written to me about the authors on my website. They like t
 
 Henry Mahan said it better. "There is not a preacher – living or dead – with whom you cannot find fault," he wrote, and then, "Don't chew on the briars in a message or an article. Even a donkey knows enough to eat the hay and spit out the briars!"[^a5-mahan-briars]
 
+John Newton said it with an apple. He had sent a friend some books, and in 1795 he wrote to him about how to read them. "I would be cautious of swallowing a system by wholesale," he said. "I wish to prize a truth if I found it in Hume or Bolingbroke; and not to adopt a mistake, because supported by a man whose writings I approve in the main." Hume and Bolingbroke were famous unbelievers. Then he gave his rule: "When we eat an apple, we usually first pare it, then cut out the specks, eat what is good, and lastly throw the core away. Such a rule I would observe in reading *human* authors,–the best may be defective, and the wisest mistaken. We are not only permitted, but enjoined, to call no *man* master."[^a5-newton-apple]
+
 Paul ate this way. He stood up in Athens and quoted a pagan poet, *"For we are also his offspring"* (Acts 17:28), because the line was true. He didn't stop to warn the crowd about the rest of the poem.
 
 Luther baptized babies. Gill taught federal headship. I've learned from both of them, and I'd be a poorer man if I had let somebody take them off my shelf. God is the Author of every true sentence, and He has put a good many of them in the mouths of men who were wrong about something else. Quoting a man doesn't mean that I endorse everything he ever said. I don't endorse everything *I* ever said. I read what I wrote twenty years ago and cringe.
@@ -848,6 +850,8 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-bones]: Brandan Kraft, "Eat the Meat and Spit out the Bones!" pristinegrace.org, March 4, 2021. *New in the upcoming Second Edition.*
 
 [^a5-mahan-briars]: Henry Mahan, "Don't Chew on the Briars," pristinegrace.org, https://www.pristinegrace.org/articles/19190. *New in the upcoming Second Edition.*
+
+[^a5-newton-apple]: John Newton, Letter XXVI, March 4, 1795, in *Sixty-Six Letters from the Rev. John Newton to a Clergyman and His Family* (London: Simpkin, Marshall & Co., 1844), 88. The clergyman was James Coffin. *New in the upcoming Second Edition.*
 
 [^a5-brandan-raise]: Brandan Kraft, post on the Pristine Grace forum, May 14, 2002, thread "Please Stop Calling Prophets...Jezebel! (Despising Prophets and Prophesyings)." *New in the upcoming Second Edition.*
 

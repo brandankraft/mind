@@ -2395,7 +2395,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Newton, John.** English minister and hymn writer (1725-1807), once a slave-ship captain, and the author of "Amazing Grace." He told the man who worships under a steeple not to condemn the man who worships under a chimney. See Slavery, Church, Chapter 30, and Appendix A5. *New in the upcoming Second Edition.*
+**Newton, John.** English minister and hymn writer (1725-1807), once a slave-ship captain, and the author of "Amazing Grace." He told the man who worships under a steeple not to condemn the man who worships under a chimney. He read human authors the way he ate an apple, and threw the core away. See Eat the meat and spit out the bones, Slavery, Church, Chapter 30, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

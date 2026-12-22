@@ -492,6 +492,12 @@ Marx, Karl. *Critique of the Gotha Programme.* 1875. https://www.marxists.org/ar
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+Newton, John. *Sixty-Six Letters from the Rev. John Newton to a Clergyman and His Family, Between the Years 1791 and 1801.* London: Simpkin, Marshall & Co., 1844. Letter XXVI, on reading human authors, is quoted in Appendix A5, On Eating the Meat and Spitting Out the Bones. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Poythress, Vern S. *In the Beginning Was the Word: Language -- A God-Centered Approach.* Wheaton: Crossway, 2009. The closest contemporary Reformed thinker to operational idealism, though Poythress never commits to the idealist position. See Appendix J.
 
 <!-- ED2:START -->
