@@ -253,6 +253,12 @@ And the rest of the Old Testament confirms it:
 
 *"Out of the mouth of the most High proceedeth not evil and good?"* (Lamentations 3:38)
 
+*"...so let him curse, because the LORD hath said unto him, Curse David."* (2 Samuel 16:10)
+
+*"...deliver my soul from the wicked, which is thy sword: From men which are thy hand, O LORD."* (Psalm 17:13-14)
+
+*"Consider the work of God: for who can make that straight, which he hath made crooked?"* (Ecclesiastes 7:13)
+
 *"...and an evil spirit from the LORD troubled him."* (1 Samuel 16:14)
 
 An evil spirit *from the Lord*. Not from Satan. From the Lord. God sent it. God authored it. God deployed it. And the church has spent centuries trying to explain that away, because the law of Plato says God can't do that.

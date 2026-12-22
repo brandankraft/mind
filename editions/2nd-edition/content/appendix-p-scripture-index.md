@@ -280,6 +280,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Samuel 12:8 - App. A7 (Ed. 2)
 - 2 Samuel 12:13 - App. A10 (Ed. 2)
 - 2 Samuel 12:23 - App. A3, App. A12, App. I (Ed. 2)
+- 2 Samuel 16:10 - Ch. 13 (Ed. 2)
 - 2 Samuel 24:1 - Ch. 13 (Ed. 2)
 - 2 Samuel 24:10 - Ch. 13 (Ed. 2), App. A7 (Ed. 2)
 
@@ -386,6 +387,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 14:1 - Ch. 25
 - Psalm 16:5 - App. A3
 - Psalm 16:11 - App. A6, App. A6 (Ed. 2)
+- Psalm 17:13-14 - Ch. 13 (Ed. 2)
 - Psalm 17:15 - Ch. 17 (Ed. 2), App. A6 (Ed. 2)
 - Psalm 19:1 - Ch. 4, Ch. 25 (Ed. 2)
 - Psalm 19:12 - App. A10 (Ed. 2)
@@ -506,6 +508,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ecclesiastes 3:11 - Ch. 4, Ch. 6 (Ed. 2), App. A3
 - Ecclesiastes 4:10 - App. A7 (Ed. 2)
 - Ecclesiastes 5:4-5 - App. A8 (Ed. 2)
+- Ecclesiastes 7:13 - Ch. 13 (Ed. 2)
 - Ecclesiastes 7:29 - Ch. 11
 - Ecclesiastes 9:5 - App. A6 (Ed. 2)
 - Ecclesiastes 12:7 - Ch. 11 (Ed. 2)
