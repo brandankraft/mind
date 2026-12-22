@@ -687,15 +687,15 @@ God has saved people who walked an aisle. I'd never tell a man he isn't saved be
 
 *"Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you"* (Matthew 28:19-20).
 
-The command is not ambiguous. Go. Teach. Baptize. Christ gave this to the apostles and through them to the church. The command is to go and preach. The results belong entirely to the Spirit.
+Christ gave this to the eleven, and they did it. Within a generation Paul could write that the gospel had been *"preached to every creature which is under heaven"* (Colossians 1:23), and that *"their sound went into all the earth"* (Romans 10:18). The commission was theirs, and they finished it.
 
-Some in the sovereign grace world have used election as an excuse to sit still. If God has already determined who will be saved, why preach? Why go? Why bother? The answer is that Christ commanded it. And Christ does not issue optional instructions. The command to go and preach is as binding as any commandment in Scripture. Election doesn't cancel obedience. It grounds it.
+Some in the sovereign grace world have used election as an excuse to sit still. If God has already determined who will be saved, why preach? Why go? Why bother? Because we follow the apostles. Paul handed the work to the men after him: *"Preach the word; be instant in season, out of season"* (2 Timothy 4:2), and *"the same commit thou to faithful men, who shall be able to teach others also"* (2 Timothy 2:2). And the Lord puts it in the hearts of His people. Paul said, *"necessity is laid upon me; yea, woe is unto me, if I preach not the gospel!"* (1 Corinthians 9:16). Jeremiah said the word was *"in mine heart as a burning fire shut up in my bones"* (Jeremiah 20:9). Election is what sets that fire, and it has never put one out.
 
 **Itinerant preaching is the biblical model.** Christ was an itinerant preacher. He went from town to town, village to village. The apostles followed the same pattern. Paul traveled the known world. Philip ran to the Ethiopian on a desert road. Peter went to Cornelius. The early church did not sit in buildings waiting for the elect to wander in. They went out.
 
-And this is precisely what distinguishes itinerant preaching from the modern "missionary" enterprise. The itinerant preacher goes because Christ said go. He preaches because Christ said preach. He baptizes because Christ said baptize. The results are not his to manufacture. The Spirit applies the word. The preacher delivers it.
+And this is precisely what distinguishes itinerant preaching from the modern "missionary" enterprise. The itinerant preacher goes the way the apostles went. He preaches what they preached, and he baptizes as they baptized. The results are not his to manufacture. The Spirit applies the word. The preacher delivers it.
 
-The modern enterprise often inverts this. It measures success by conversions, counts decisions, reports numbers. It treats the preacher as a salesman and the sinner as a customer. But the Great Commission says nothing about quotas. It says go, teach, and baptize. The imperative is obedience, not results.
+The modern enterprise often inverts this. It measures success by conversions, counts decisions, reports numbers. It treats the preacher as a salesman and the sinner as a customer. But the Great Commission says nothing about quotas. It says go, teach, and baptize. The apostles never counted decisions, and the work is faithfulness, not results.
 
 **We preach to everyone because we don't know who is elect.** The decree is hidden. The Book of Life is not published. I cannot look at a man and know whether God wrote his name in it before the foundation of the world. So I preach to everyone. I teach everyone. I tell the truth to everyone who will hear it. And I trust the Spirit to sort the results.
 
@@ -703,11 +703,11 @@ The modern enterprise often inverts this. It measures success by conversions, co
 
 The Spirit never fails. Not once. Every person God intended to save will be saved. Every name written in the Book of Life will hear the Gospel at the time the Author appointed. Every sheep will hear the Shepherd's voice. *"All that the Father giveth me shall come to me"* (John 6:37). SHALL. Not might. Not could. Shall.
 
-This means the urgency of itinerant preaching is obedience, not rescue. I am not preaching to save people FROM God. I am preaching because God commanded it and because the truth is glorious. The elect don't need me to rescue them. The Spirit will bring them in with or without my participation. But Christ told me to go. And going is not optional.
+This means the urgency of itinerant preaching is love, not rescue. I am not preaching to save people FROM God. I am preaching because *"the love of Christ constraineth us"* (2 Corinthians 5:14) and because the truth is glorious. The elect don't need me to rescue them. The Spirit will bring them in with or without my participation. But He has put it in my heart to go, and I can't stay quiet.
 
-The charge that sovereign grace people don't care about preaching is answered by the Great Commission itself. We preach BECAUSE of sovereignty, not in spite of it. We go BECAUSE the Spirit guarantees the results. We teach BECAUSE the elect will hear. We are not anxious about the outcome because the outcome was settled from eternity. And that freedom, that certainty that the Spirit will not fail, is the greatest motivation for itinerant preaching that exists.
+The charge that sovereign grace people don't care about preaching is answered by the apostles themselves. We preach BECAUSE of sovereignty, not in spite of it. We go BECAUSE the Spirit guarantees the results. We teach BECAUSE the elect will hear. We are not anxious about the outcome because the outcome was settled from eternity. And that freedom, that certainty that the Spirit will not fail, is the greatest motivation for itinerant preaching that exists.
 
-**For further study:** Matt. 10:5-15; Matt. 28:18-20; Mark 16:15; Luke 10:1-12; Luke 24:47; John 10:16; John 17:20; Acts 1:8; Acts 8:26-40; Acts 13:2-4; Acts 16:9-10; Rom. 10:14-17; 1 Cor. 1:21; 1 Cor. 3:5-9; 2 Tim. 4:2.
+**For further study:** Jer. 20:9; Matt. 10:5-15; Matt. 28:18-20; Mark 16:15; Luke 10:1-12; Luke 24:47; John 10:16; John 17:20; Acts 1:8; Acts 8:26-40; Acts 13:2-4; Acts 16:9-10; Rom. 10:14-18; 1 Cor. 1:21; 1 Cor. 3:5-9; 1 Cor. 9:16; 2 Cor. 5:14; Col. 1:23; 2 Tim. 2:2; 2 Tim. 4:2.
 
 ## On Deriving Instead of Defending
 

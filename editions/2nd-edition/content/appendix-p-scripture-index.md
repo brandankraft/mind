@@ -591,6 +591,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Jeremiah 16:2 - App. A7
 - Jeremiah 17:9 - Ch. 17, Ch. 25, App. A4 (Ed. 2), App. A7 (Ed. 2)
 - Jeremiah 17:10 - Ch. 17 (Ed. 2)
+- Jeremiah 20:9 - App. A5 (Ed. 2)
 - Jeremiah 20:10 - App. A10 (Ed. 2)
 - Jeremiah 23:6 - Ch. 15, App. A1
 - Jeremiah 29:11 - Ch. 6 (Ed. 2)
@@ -1375,6 +1376,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 10:13 - Ch. 22 (Ed. 2)
 - Romans 10:14 - Ch. 30, App. A3, App. O
 - Romans 10:17 - Ch. 25, Ch. 30, App. A5 (Ed. 2), App. E, App. O, App. U (Ed. 2)
+- Romans 10:18 - App. A5 (Ed. 2)
 - Romans 11:1 - App. A6 (Ed. 2)
 - Romans 11:2-5 - App. A5 (Ed. 2)
 - Romans 11:5 - App. A6
@@ -1492,6 +1494,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 9:10 - Ch. 21 (Ed. 2)
 - 1 Corinthians 9:14 - App. A5
 - 1 Corinthians 9:15 - App. A5 (Ed. 2)
+- 1 Corinthians 9:16 - App. A5 (Ed. 2)
 - 1 Corinthians 9:18 - App. A5
 - 1 Corinthians 10:4 - Ch. 9, Ch. 28 (Ed. 2)
 - 1 Corinthians 10:13 - Ch. 13 (Ed. 2)
@@ -1581,7 +1584,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 4:16 - App. A11
 - 2 Corinthians 5:8 - App. A11, App. A3, App. A6
 - 2 Corinthians 5:10 - App. A3 (Ed. 2)
-- 2 Corinthians 5:14 - Ch. 15 (Ed. 2), Ch. 20, App. A6, App. M
+- 2 Corinthians 5:14 - Ch. 15 (Ed. 2), Ch. 20, App. A5 (Ed. 2), App. A6, App. M
 - 2 Corinthians 5:18-19 - App. A1
 - 2 Corinthians 5:19 - App. I (Ed. 2)
 - 2 Corinthians 5:20 - Ch. 19
@@ -1751,6 +1754,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 1:17 - Ch. 1, Ch. 3, Ch. 5, App. A1, App. I, App. J, App. M, App. N, App. J (Ed. 2)
 - Colossians 1:20 - App. A3 (Ed. 2)
 - Colossians 1:21-22 - App. A1, App. N (Ed. 2)
+- Colossians 1:23 - App. A5 (Ed. 2)
 - Colossians 1:26 - Ch. 6 (Ed. 2)
 - Colossians 2:3 - Ch. 25 (Ed. 2)
 - Colossians 2:8 - Ch. 25 (Ed. 2), App. N
