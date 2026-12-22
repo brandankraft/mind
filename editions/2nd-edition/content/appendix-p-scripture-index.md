@@ -1193,7 +1193,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 6:5 - App. A5 (Ed. 2)
 - Acts 6:8 - App. A5 (Ed. 2)
 - Acts 7:59 - App. A9 (Ed. 2)
-- Acts 7:60 - App. A10 (Ed. 2)
+- Acts 7:60 - App. A3 (Ed. 2), App. A10 (Ed. 2)
 - Acts 8:1 - App. A5 (Ed. 2), App. A8 (Ed. 2)
 - Acts 8:5 - App. A5 (Ed. 2)
 - Acts 8:13 - App. A3 (Ed. 2)
@@ -2107,6 +2107,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 5:10 - App. A4 (Ed. 2)
 - 1 John 5:13 - Ch. 21 (Ed. 2), App. A3
 - 1 John 5:14 - App. A9 (Ed. 2)
+- 1 John 5:16 - App. A3 (Ed. 2)
+- 1 John 5:18 - App. A3 (Ed. 2)
 - 1 John 5:20 - App. A1 (Ed. 2)
 
 **2 John**

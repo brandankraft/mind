@@ -3131,6 +3131,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Sin unto death.** John's phrase in 1 John 5:16 for a sin he doesn't tell the church to pray about. Some take it as a sin for which God ends a believer's life early. In this book it is the unforgivable sin under another name, and nobody born of God commits it. No man can know for certain that another has committed it. See Appendix A3, On the Unforgivable Sin and On the Sin Unto Death. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Sinless perfection.** The teaching, in various Wesleyan and Holiness forms, that the believer can attain complete freedom from sin in this life. The framework denies it on architectural grounds. Regeneration flashes the firmware, but the old boot parameters keep sending their signals until the body itself is re-rendered: *"For the flesh lusteth against the Spirit, and the Spirit against the flesh"* (Galatians 5:17). The believer's holiness is perfect positionally, in Christ, and never perfected experientially before glory. To claim sinlessness now is to mistake the status for the experience. See Perfectionism, Continuous sanctification, Positional sanctification, Firmware, and Chapters 17 and 18.
 
 <!-- ED2:START -->

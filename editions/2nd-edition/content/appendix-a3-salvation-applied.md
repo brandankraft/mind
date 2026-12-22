@@ -165,6 +165,28 @@ The elect cannot commit it. The new firmware won't allow it. The Spirit who flas
 
 **For further study:** Mark 3:28-30; Luke 12:10; John 16:8-9; Acts 7:51; Heb. 6:4-6; Heb. 10:26-29; 1 John 5:16; Matt. 12:22-32; Isa. 63:10; Eph. 4:30.
 
+<!-- ED2:START "On the Sin Unto Death" section, added in the Second Edition, December 2026 -->
+
+## On the Sin Unto Death
+
+*This section is new in the upcoming Second Edition.*
+
+*"If any man see his brother sin a sin which is not unto death, he shall ask, and he shall give him life for them that sin not unto death. There is a sin unto death: I do not say that he shall pray for it"* (1 John 5:16).
+
+People have lost sleep over that verse. They go looking for the one sin on the list that can kill them, and John never gives them a list.
+
+Some good teachers say that he means physical death, and that God will take a believer home early for a bad enough sin. I've said in Appendices A5 and A9 why I don't believe that. I think that the sin unto death is the unforgivable sin from the last section, under another name. Bob Higby taught it that way for years on my old forum, and John Gill read it that way before him.[^a3-sin-death]
+
+John tells us who he has in mind. Earlier in the letter some people had walked away from Christ, and he said, *"They went out from us, but they were not of us"* (1 John 2:19). Then, two verses after the sin unto death, he says of everyone who is born of God, *"that wicked one toucheth him not"* (1 John 5:18). A brother sins, and John says so. His sin deserves death like any other, but it can't end there, because Christ already died for it.
+
+So what do you do when you see a brother sin? John's answer is to pray for him. People hurry past that to get to the frightening part, and it's the only thing in the verse he tells us to do.
+
+What about the other man? John doesn't forbid us to pray for him. He says, *"I do not say that he shall pray for it,"* and he leaves it there. Gill said that it's "a most difficult point to know when a man has sinned it," and Bob said, "There is no absolute PROOF of the reprobate state of anyone."[^a3-bob-proof] When Stephen was being stoned, he prayed for the men who were killing him: *"Lord, lay not this sin to their charge"* (Acts 7:60). One of the men standing there was named Saul. I can't see into anybody's firmware, so I keep praying.
+
+**For further study:** Jer. 7:16; Matt. 12:31-32; Acts 7:54-60; Acts 8:1; 1 Cor. 11:30-32; 1 Tim. 1:12-16; Heb. 10:26-29; James 5:19-20; 1 John 2:18-19; 1 John 3:9; 1 John 5:13-18.
+
+<!-- ED2:END -->
+
 ## On the Intermediate State
 
 What happens between death and resurrection? The body goes into the ground. The rendering upgrade hasn't happened yet (Chapter 29). So where is the person? What are they experiencing? The framework has a clear answer, and it isn't sleep.
@@ -634,6 +656,10 @@ Salvation applied is still salvation authored. Every border case resolves becaus
 [^a3-luther]: Martin Luther, *Ninety-five Theses* (1517), theses 27 and 82, English translation at luther.de. *New in the upcoming Second Edition.*
 
 [^a3-fortner-bbd]: Don Fortner, *Basic Bible Doctrine* (Danville, KY: Grace Baptist Church of Danville), chap. 42, "Questions About Forgiveness." *New in the upcoming Second Edition.*
+
+[^a3-sin-death]: Robert R. Higby, post on the Pristine Grace forum, January 26, 2007, thread "Unforgivable sin..."; John Gill, *An Exposition of the New Testament* (London, 1746-48), on 1 John 5:16. *New in the upcoming Second Edition.*
+
+[^a3-bob-proof]: Robert R. Higby, post on the Pristine Grace forum, November 23, 2009, thread "Is Evolutionism the Fruit of Autonomous Man?" *New in the upcoming Second Edition.*
 
 [^a3-itc-limbo]: International Theological Commission, *The Hope of Salvation for Infants Who Die Without Being Baptised* (Vatican City, 2007). *New in the upcoming Second Edition.*
 

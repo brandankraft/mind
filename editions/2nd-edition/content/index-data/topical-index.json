@@ -74058,5 +74058,34 @@
    "Progressive sanctification",
    "Sanctification"
   ]
+ },
+ {
+  "term": "Sin unto death (1 John 5:16)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the sin unto death is the unforgivable sin from the last section",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Unforgivable sin"
+  ]
+ },
+ {
+  "term": "Prayer",
+  "sub": "for a brother who sins",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John's answer is to pray for him",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Unforgivable sin"
+  ]
  }
 ]
