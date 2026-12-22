@@ -1664,10 +1664,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:28 - Ch. 24, App. A6, App. A7 (Ed. 2), App. N (Ed. 2)
 - Galatians 3:28-29 - Ch. 27, App. A6
 - Galatians 3:29 - App. A8 (Ed. 2)
+- Galatians 4:1 - Ch. 15 (Ed. 2)
 - Galatians 4:4 - Ch. 2 (Ed. 2), Ch. 11 (Ed. 2)
 - Galatians 4:4-5 - Ch. 15 (Ed. 2)
 - Galatians 4:5 - App. A1
-- Galatians 4:6 - Ch. 15, App. I (Ed. 2), App. J (Ed. 2)
+- Galatians 4:6 - Ch. 15, Ch. 15 (Ed. 2), App. I (Ed. 2), App. J (Ed. 2)
 - Galatians 4:8-9 - App. I (Ed. 2)
 - Galatians 4:9 - Ch. 6 (Ed. 2), Ch. 21, App. O
 - Galatians 4:19 - Ch. 30
@@ -1898,6 +1899,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 2 Timothy 1:5 - App. A7 (Ed. 2)
 - 2 Timothy 1:9 - Ch. 2, Ch. 11, Ch. 15 (Ed. 2), Ch. 19, Ch. 25, App. A3 (Ed. 2), App. M
+- 2 Timothy 1:9-10 - Ch. 15 (Ed. 2)
 - 2 Timothy 1:10 - Ch. 15 (Ed. 2), App. A6 (Ed. 2)
 - 2 Timothy 1:12 - Ch. 25
 - 2 Timothy 1:15 - App. A6

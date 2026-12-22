@@ -174,6 +174,12 @@ Beebe, Gilbert. Editorials in *Signs of the Times.* Old School (Primitive) Bapti
 
 <!-- ED2:START -->
 
+Beebe, Gilbert. *Editorials of Elder Gilbert Beebe.* Vols. 5 and 7. Editorials of May 1, 1862, and April 1, 1868, on the eternal vital union of Christ and the church. Quoted in Chapter 15, One with Him Before the World Began. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 Beebe, Gilbert. "Washing the Saints' Feet." Middletown, New York, October 15, 1858. https://www.bibleportal.com/sermon/Gilbert-Beebe/washing-the-saints-feet. Takes the washing as an example of service and leaves the literal practice to each church. Quoted in Appendix A5, On Washing Feet. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -824,7 +830,7 @@ Fraser, Matt. Interviews in *Miami Living Magazine*, *The List* (two interviews)
 
 Goff, Philip. *Galileo's Error: Foundations for a New Science of Consciousness.* New York: Pantheon, 2019. The case for panpsychism, answered in Appendix J, The Oldest Idealists. *New in the upcoming Second Edition.*
 
-Hassell, Cushing Biggs, and Sylvester Hassell. *History of the Church of God, from the Creation to A.D. 1885.* Middletown, N.Y.: Gilbert Beebe's Sons, 1886. https://archive.org/details/cu31924029245128. A Primitive Baptist history. Page 636 condemns Daniel Parker's teaching and traces sin to the abuse of free will. Quoted and answered in the Chapter 12 objection on Daniel Parker. *New in the upcoming Second Edition.*
+Hassell, Cushing Biggs, and Sylvester Hassell. *History of the Church of God, from the Creation to A.D. 1885.* Middletown, N.Y.: Gilbert Beebe's Sons, 1886. https://archive.org/details/cu31924029245128. A Primitive Baptist history. Page 636 condemns Daniel Parker's teaching and traces sin to the abuse of free will. Quoted and answered in the Chapter 12 objection on Daniel Parker. Page 915, on the Texas association that denounced eternal union, is quoted in Chapter 15. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

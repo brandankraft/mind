@@ -335,7 +335,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Beebe, Gilbert.** Old School Baptist preacher (1800-1881) who edited the *Signs of the Times* from 1832 for nearly fifty years. He read the "angels that sinned" of 2 Peter 2:4 as false preachers, and the framework follows him. He also answered the brethren who made foot washing an ordinance, and he wouldn't fall out with them over it. See Foot washing and Appendices A2 and A5. *New in the upcoming Second Edition.*
+**Beebe, Gilbert.** Old School Baptist preacher (1800-1881) who edited the *Signs of the Times* from 1832 for nearly fifty years. He read the "angels that sinned" of 2 Peter 2:4 as false preachers, and the framework follows him. He also answered the brethren who made foot washing an ordinance, and he wouldn't fall out with them over it. He defended the eternal vital union of Christ and His people. See Eternal vital union, Foot washing, Chapter 15, and Appendices A2 and A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1026,6 +1026,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Eternal law.** The idea that a standard of justice stands over God, and that He has to satisfy it before He can save. Rejected. God's justice is who He is, and the cross was necessary because He decreed it. Not to be confused with the law of Moses, which God gave and Christ fulfilled. See Anselm, Propitiation, Law of Plato, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Eternal vital union.** The Old School Baptist name for the union of Christ and His people before the world began, defended by Gilbert Beebe. The framework holds that the union is eternal and that the life of the elect was theirs in Christ by birthright. They don't possess it until regeneration, when the Spirit gives them new firmware and they come to know it experimentally. See Union with Christ, Beebe, Gilbert, Regeneration, and Chapter 15. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3459,7 +3465,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Union with Christ.** The believer's real and ontological oneness with the risen Christ. In the framework, union with Christ is not a separate doctrine added to justification; it IS the name for the Author's thought that includes both the believer and Christ in one indivisible content. Justification, sanctification, and glorification are all aspects of the one union rendered across the filmstrip. *"I in them, and thou in me, that they may be made perfect in one"* (John 17:23). See Mystical union, Chapters 15 and 22, and Appendix A7.
+**Union with Christ.** The believer's real and ontological oneness with the risen Christ. In the framework, union with Christ is not a separate doctrine added to justification; it IS the name for the Author's thought that includes both the believer and Christ in one indivisible content. That thought is eternal, and so is the union. Justification, sanctification, and glorification are all aspects of the one union rendered across the filmstrip. *"I in them, and thou in me, that they may be made perfect in one"* (John 17:23). See Mystical union, Eternal vital union, Chapters 15 and 22, and Appendix A7.
 
 **Universal atonement.** The doctrine (rejected) that Christ died for all people. An atonement that saves only some of its intended targets is a failure. See Chapters 12 and 15.
 

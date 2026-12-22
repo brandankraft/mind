@@ -127,6 +127,10 @@ The framework stands with Gill, and the sentence tells us why. Union with Christ
 
 I said this on my old forum in 2004, and I got excited saying it. I was comparing Christ and His church to a husband and wife: "They were joined together in ETERNITY. There was a vital union that took place in the Eternal decree, and from before the foundation of the world, Christ was joined to the Church." And then: "When Christ died, His people died with Him. They were put on that cross and crucified. When He was resurrected, His people were resurrected."[^c15-brandan-union] Paul calls the marriage a picture of this: *"For we are members of his body, of his flesh, and of his bones,"* and *"This is a great mystery: but I speak concerning Christ and the church"* (Ephesians 5:30, 32).
 
+I said "vital," and I meant it. The Old School Baptists had a doctrine by that name, eternal vital union, and Gilbert Beebe defended it for decades. The members of Christ's body were in Him before the foundation of the world, he said, and "upon this union rests the eternal salvation of all who are or ever can be saved."[^c15-beebe-union] People fought over it. In 1856 an association in Texas denounced "Eternal Union, Eternal Children and Eternal Justification" as heresies, and two churches and part of a third walked out.[^c15-hassell-union]
+
+I'm with Beebe on the union, and here is how I'd say the rest. The life was mine by birthright before there was a world, and I didn't possess it yet. Paul says that grace *"was given us in Christ Jesus before the world began, But is now made manifest"* (2 Timothy 1:9-10). He also says that *"the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all"* (Galatians 4:1). That was me. I was born dead in myself, with an inheritance in Christ that I knew nothing about. Then the Spirit quickened me (Ephesians 2:1), and what was mine by birthright became mine experimentally, as the old writers used to say. They meant that a man had come to know it by living it. Beebe said that the new birth is there to "implant in the subjects of grace a life which was given them in Christ Jesus, before the foundation of the world."[^c15-beebe-life] The implanting is the new firmware (Chapter 16), and that's the end of it Gill meant when he called regeneration the vital union. I wasn't made a son that day. *"Because ye are sons, God hath sent forth the Spirit of his Son into your hearts"* (Galatians 4:6).
+
 Somebody always asks whether an eternal union makes the cross a formality. Bob Higby answered that in 2006, and he wouldn't let either half go: "If some are determined to believe that the doctrine of the eternal union of Christ with his elect negates any historical union accomplished and secured at the cross, how can we persuade them that they are wrong?"[^c15-bob-union] The eternal thought and the historical cross are one union, the second the rendering of the first (see the first objection below). The summer before, I had put the believer's side of it in one line: "Of course, the elect are in eternity, but they don't realize it until regeneration and conversion."[^c15-brandan-realize] Faith is where you find out who you're married to.
 
 This is where the comfort is. If my faith had made the union, my faith would have to hold it together, and some days I can hardly find my faith. Gill said the bond is love, and that *"This bond of union is indissoluble by the joint power of men and devils."*[^c15-gill-bond] Paul said the same thing about the same love. Nothing *"shall be able to separate us from the love of God, which is in Christ Jesus our Lord"* (Romans 8:39). The love is in Christ, and I was put in Him before I was born.
@@ -383,6 +387,12 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c15-gill-union]: John Gill, *A Body of Doctrinal Divinity* (1769), Book II, chap. 4, "Of the Eternal Union of the Elect of God unto Him." *New in the upcoming Second Edition.*
 
 [^c15-brandan-union]: Brandan Kraft, post on the Pristine Grace forum, December 8, 2004, thread "active/passive obedience." *New in the upcoming Second Edition.*
+
+[^c15-beebe-union]: Gilbert Beebe, editorial of May 1, 1862, in *Editorials of Elder Gilbert Beebe*, vol. 5, 111. *New in the upcoming Second Edition.*
+
+[^c15-hassell-union]: Hassell and Hassell, *History of the Church of God*, 915. *New in the upcoming Second Edition.*
+
+[^c15-beebe-life]: Gilbert Beebe, editorial of April 1, 1868, in *Editorials of Elder Gilbert Beebe*, vol. 7, 105. *New in the upcoming Second Edition.*
 
 [^c15-bob-union]: Bob Higby, post on the Pristine Grace forum, April 20, 2006, thread "The cross of Christ." *New in the upcoming Second Edition.*
 

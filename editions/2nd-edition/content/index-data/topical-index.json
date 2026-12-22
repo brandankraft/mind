@@ -4369,6 +4369,11 @@
     "phrase": "Beebe noticed that none of the men in that room ever told a church to keep it up",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "The Old School Baptists had a doctrine by that name, eternal vital union",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -46649,6 +46654,11 @@
     "phrase": "The Spirit is thinking the machine",
     "section": "Appendix J",
     "edition": 2
+   },
+   {
+    "phrase": "what was mine by birthright became mine experimentally",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ],
   "sub": "as firmware flash",
@@ -67642,6 +67652,11 @@
     "phrase": "Faith is where you find out who you're married to",
     "section": "Chapter 15",
     "edition": 2
+   },
+   {
+    "phrase": "The Old School Baptists had a doctrine by that name, eternal vital union",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -73681,6 +73696,11 @@
     "phrase": "The Primitive Baptist historian Sylvester Hassell condemned",
     "section": "Chapter 12",
     "edition": 2
+   },
+   {
+    "phrase": "In 1856 an association in Texas denounced",
+    "section": "Chapter 15",
+    "edition": 2
    }
   ]
  },
@@ -74328,6 +74348,26 @@
   "see_also": [
    "Discernment",
    "Mahan, Henry"
+  ]
+ },
+ {
+  "term": "Eternal vital union",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Old School Baptists had a doctrine by that name, eternal vital union",
+    "section": "Chapter 15",
+    "edition": 2
+   },
+   {
+    "phrase": "what was mine by birthright became mine experimentally",
+    "section": "Chapter 15",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Union with Christ",
+   "Beebe, Gilbert"
   ]
  }
 ]
