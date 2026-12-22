@@ -275,6 +275,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **2 Samuel**
 
 - 2 Samuel 2:5 - App. A6 (Ed. 2)
+- 2 Samuel 6:16-21 - App. A5 (Ed. 2)
 - 2 Samuel 9:1 - App. A5 (Ed. 2)
 - 2 Samuel 11:15 - App. A8 (Ed. 2)
 - 2 Samuel 12:7 - Ch. 21 (Ed. 2)
@@ -337,6 +338,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Nehemiah**
 
 - Nehemiah 4:17 - App. A8
+- Nehemiah 8:6 - App. A5 (Ed. 2)
 - Nehemiah 8:8 - App. A1
 
 **Esther**
@@ -454,6 +456,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 130:3 - App. A10 (Ed. 2)
 - Psalm 130:3-4 - Ch. 15 (Ed. 2)
 - Psalm 130:4 - App. A10 (Ed. 2)
+- Psalm 134:2 - App. A5 (Ed. 2)
 - Psalm 139:7 - App. J (Ed. 2)
 - Psalm 139:7-8 - Ch. 28
 - Psalm 139:13-16 - App. A12
@@ -722,8 +725,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 5:44 - App. A10 (Ed. 2)
 - Matthew 5:45 - Ch. 19, App. A10 (Ed. 2)
 - Matthew 5:48 - Ch. 18 (Ed. 2), Ch. 20
-- Matthew 6:5 - Ch. 21
-- Matthew 6:6 - Ch. 21
+- Matthew 6:5 - Ch. 21, App. A5 (Ed. 2)
+- Matthew 6:6 - Ch. 21, App. A5 (Ed. 2)
 - Matthew 6:8 - Ch. 21, App. A11
 - Matthew 6:9 - App. A1 (Ed. 2), App. A9
 - Matthew 6:13 - Ch. 13 (Ed. 2)
@@ -1503,6 +1506,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 8:4 - Ch. 21 (Ed. 2)
 - 1 Corinthians 8:6 - App. J (Ed. 2)
 - 1 Corinthians 8:7 - Ch. 17 (Ed. 2)
+- 1 Corinthians 8:9 - App. A5 (Ed. 2)
 - 1 Corinthians 8:11 - App. A3 (Ed. 2)
 - 1 Corinthians 8:12 - Ch. 17 (Ed. 2), App. A3 (Ed. 2)
 - 1 Corinthians 8:13 - App. A7 (Ed. 2)
@@ -1845,6 +1849,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Timothy 2:4-6 - App. A3 (Ed. 2)
 - 1 Timothy 2:5 - Ch. 23 (Ed. 2), App. A1 (Ed. 2), App. A9, App. N (Ed. 2)
 - 1 Timothy 2:5-6 - Ch. 12
+- 1 Timothy 2:8 - App. A5 (Ed. 2)
 - 1 Timothy 2:9-10 - Ch. 21
 - 1 Timothy 2:11-12 - App. A5 (Ed. 2)
 - 1 Timothy 2:12 - Ch. 23, Ch. 24, App. A5 (Ed. 2), App. A7

@@ -551,6 +551,28 @@ There is no sacred style. There is no profane instrument. God is not honored by 
 
 **For further study:** Ex. 15:1-2; 1 Chron. 16:9; 2 Chron. 5:13; Ps. 33:1-3; Ps. 96:1-2; Ps. 98:4-6; Ps. 100:1-2; Ps. 150:1-6; Eph. 5:19; Col. 3:16; Heb. 2:12; James 5:13; Rev. 5:9; Rev. 14:3; Rev. 15:3.
 
+<!-- ED2:START "On Raising Hands" section, added in the Second Edition, December 2026 -->
+
+## On Raising Hands
+
+*This section is new in the upcoming Second Edition.*
+
+In 2002 I wrote on my old forum that I'd never understood why people who aren't charismatic have a problem with raising their hands. I said that I didn't have a problem with it, and that I "love to raise my hands when I pray and sing to God."[^a5-brandan-raise]
+
+It's in the Bible. *"Lift up your hands in the sanctuary, and bless the LORD"* (Psalm 134:2). When Ezra opened the book, the people answered *"Amen, Amen, with lifting up their hands"* (Nehemiah 8:6). Paul wanted men to pray *"every where, lifting up holy hands, without wrath and doubting"* (1 Timothy 2:8). People argue over the lifting, and Paul put the weight on the rest of it. A man can have both arms in the air and be furious with somebody two rows up.
+
+It's a matter of liberty (Chapter 21). You're free to raise them, and you're free not to. But check your own motives. Some people raise their hands so that others will see how spiritual they are. Jesus knew men who loved to pray standing up in public, *"that they may be seen of men"* (Matthew 6:5). It works the other way too. A man can keep his hands at his sides so that everybody will know he isn't one of *those* people, and he's putting on a show for a quieter crowd.
+
+And think about the people around you. If it would trouble them or pull their eyes off Christ and onto you, love can keep its hands down for an hour. *"Take heed lest by any means this liberty of yours become a stumblingblock to them that are weak"* (1 Corinthians 8:9).
+
+The motives to check are your own. When David danced before the ark, his wife watched him through a window, and she was sure that he was showing off for the girls. He told her, *"It was before the LORD"* (2 Samuel 6:16-21). You can't tell from across the room why a woman has her hands up. She may have buried her husband in March.
+
+What you do in your own prayer closet is between you and the Lord. Shut the door (Matthew 6:6), and raise them as high as you like.
+
+**For further study:** Ex. 17:11-12; 1 Sam. 16:7; 2 Sam. 6:12-23; Neh. 8:5-6; Ps. 63:3-4; Ps. 134:1-3; Ps. 141:2; Matt. 6:1-6; Luke 24:50; Rom. 14:1-13; Rom. 14:22; 1 Cor. 8:9-13; 1 Tim. 2:8.
+
+<!-- ED2:END -->
+
 ## On Religious Relics and Physical Worship
 
 *"We have an altar, whereof they have no right to eat which serve the tabernacle"* (Hebrews 13:10).
@@ -798,6 +820,8 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-retractations]: Augustine, *The Retractations*, 20.1, in *The Fathers of the Church* (Washington, D.C.: Catholic University of America Press, 1968).
 
 [^a5-ccc-succession]: *Catechism of the Catholic Church*, 77. On what cannot be transmitted, see 860.
+
+[^a5-brandan-raise]: Brandan Kraft, post on the Pristine Grace forum, May 14, 2002, thread "Please Stop Calling Prophets...Jezebel! (Despising Prophets and Prophesyings)." *New in the upcoming Second Edition.*
 
 [^a5-bob-hebrews]: Robert R. Higby, post on the Pristine Grace forum, November 2, 2005, thread "The Multi-Level Canon." He still held it in a post there on October 31, 2020. *New in the upcoming Second Edition.*
 
