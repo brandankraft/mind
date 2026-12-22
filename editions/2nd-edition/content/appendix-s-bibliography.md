@@ -204,6 +204,8 @@ Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveri
 
 Calvin, John. *Commentary on Romans.* https://biblehub.com/commentaries/calvin/romans/11.htm. On Romans 11:26, where he extends *Israel* to all the people of God. Quoted in Appendix A6, On "All Israel Shall Be Saved." *New in the upcoming Second Edition.*
 
+Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. I.14.7, that God's angels "all with one consent watch for our safety." Quoted in Appendix A2, On Guardian Angels. *New in the upcoming Second Edition.*
+
 Calvin, John. *Institutes of the Christian Religion.* I.16.8, answering the charge that providence is the Stoics' fate. Cited in Chapter 5. *New in the upcoming Second Edition.*
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. II.16.10, on the creed's descent into hell. Quoted in Appendix A3, On "He Descended into Hell." *New in the upcoming Second Edition.*

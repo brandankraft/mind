@@ -1423,6 +1423,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Guardian angels.** The belief that each person, or each believer, has an angel of his own. It rests on Matthew 18:10 and Acts 12:15, and neither verse settles it. God does send His angels to serve *"them who shall be heirs of salvation"* (Hebrews 1:14). They aren't to be prayed to or worshipped. See Angelology, and Appendix A2, On Guardian Angels. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Guyon, Madame.** See *Quietism*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

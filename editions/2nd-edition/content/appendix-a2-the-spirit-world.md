@@ -191,6 +191,28 @@ And remember who the fight is with. *"We wrestle not against flesh and blood"* (
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Guardian Angels" section, added in the Second Edition, December 2026 -->
+
+## On Guardian Angels
+
+*This section is new in the upcoming Second Edition.*
+
+Does each of us have an angel of his own? Two verses make people think so. Jesus said of the little ones, *"in heaven their angels do always behold the face of my Father which is in heaven"* (Matthew 18:10). And when Peter got out of prison and knocked at the door, the people inside wouldn't believe that it was him. They said, *"It is his angel"* (Acts 12:15).
+
+The first verse says that the little ones have angels. It doesn't say that they have one apiece. The second verse tells us what some frightened people said at the door, and they were wrong about who was standing there. So I don't know whether I have one angel or not. Calvin wouldn't say for certain either. What he did hold for certain is that each of us is cared for "not by one angel merely, but that all with one consent watch for our safety."[^a2-calvin-angels]
+
+I like that better anyway. When Elisha's servant woke up and saw an army around the city, Elisha asked God to open the young man's eyes, *"and, behold, the mountain was full of horses and chariots of fire round about Elisha"* (2 Kings 6:17). They were there before he could see them. That's the rendering again. Most of what God is doing for us is in a layer we don't get to see.
+
+Hebrews says who the angels are sent to help: *"them who shall be heirs of salvation"* (Hebrews 1:14). God doesn't need them for it. He has no distance to cross to get to you (Appendix J). He sends them because He likes to use what He has made, the same way He uses clouds to send the rain.
+
+So don't pray to your angel, and don't try to learn his name. John fell down in front of one, and the angel stopped him: *"See thou do it not: for I am thy fellowservant"* (Revelation 22:9). Paul warned the Colossians about the *"worshipping of angels"* (Colossians 2:18). Thank the One who sent him.
+
+People at funerals sometimes say that heaven gained another angel. They mean it kindly, and I wouldn't correct anybody at a casket. But a believer you've lost is something better than an angel. Christ never died for an angel, and He died for His people.
+
+**For further study:** Gen. 24:7; 2 Kings 6:15-17; Ps. 34:7; Ps. 91:9-12; Dan. 6:22; Dan. 10:10-14; Matt. 18:10; Luke 15:10; Luke 16:22; Acts 5:19; Acts 12:5-16; Col. 2:18; Heb. 1:13-14; Heb. 2:16; Heb. 12:22; Rev. 22:8-9.
+
+<!-- ED2:END -->
+
 ## On the Nephilim
 
 *"The sons of God saw the daughters of men that they were fair; and they took them wives of all which they chose"* (Genesis 6:2).
@@ -242,3 +264,5 @@ The spirit world is authored the same way the physical world is authored. Angels
 [^a2-beebe]: Gilbert Beebe, editorials in *Signs of the Times* (Old School Baptist), reading the "angels that sinned" of 2 Peter 2:4 and Jude 6 as false teachers. Collected in *A Compilation of Editorial Articles Copied from the "Signs of the Times,"* 7 vols. (Salisbury, MD: Welsh Tract Publications).
 
 [^a2-gill-resist]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on James 4:7. *New in the upcoming Second Edition.*
+
+[^a2-calvin-angels]: John Calvin, *Institutes of the Christian Religion,* trans. Henry Beveridge, 1.14.7. *New in the upcoming Second Edition.*

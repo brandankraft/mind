@@ -305,6 +305,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **2 Kings**
 
+- 2 Kings 6:17 - App. A2 (Ed. 2)
 - 2 Kings 6:18 - App. A8 (Ed. 2)
 - 2 Kings 14:6 - Ch. 11
 - 2 Kings 18:27 - Ch. 21 (Ed. 2)
@@ -791,7 +792,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 17:9 - Ch. 29 (Ed. 2)
 - Matthew 17:20 - App. A10 (Ed. 2)
 - Matthew 17:21 - App. A10 (Ed. 2)
-- Matthew 18:10 - App. A12
+- Matthew 18:10 - App. A2 (Ed. 2), App. A12
 - Matthew 18:15 - App. A10, App. A10 (Ed. 2), App. A5
 - Matthew 18:17 - App. A5
 - Matthew 18:18 - App. A5 (Ed. 2)
@@ -1212,6 +1213,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 10:41 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
 - Acts 11:14 - App. A9 (Ed. 2)
 - Acts 11:18 - Ch. 19 (Ed. 2)
+- Acts 12:15 - App. A2 (Ed. 2)
 - Acts 13:2 - App. A10 (Ed. 2)
 - Acts 13:2-3 - App. A10 (Ed. 2)
 - Acts 13:33 - App. A1, App. N
@@ -1777,7 +1779,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 2:15 - App. A2
 - Colossians 2:16-17 - Ch. 21
 - Colossians 2:17 - App. A6 (Ed. 2)
-- Colossians 2:18 - App. A9 (Ed. 2)
+- Colossians 2:18 - App. A2 (Ed. 2), App. A9 (Ed. 2)
 - Colossians 2:20-22 - App. A5 (Ed. 2)
 - Colossians 2:23 - Ch. 21 (Ed. 2), App. A10 (Ed. 2)
 - Colossians 3:1 - App. A10 (Ed. 2)
@@ -2213,7 +2215,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 22:2 - Ch. 2 (Ed. 2)
 - Revelation 22:3 - App. A6
 - Revelation 22:4 - Ch. 21 (Ed. 2), Ch. 28 (Ed. 2)
-- Revelation 22:9 - Ch. 6, App. A2
+- Revelation 22:9 - Ch. 6, App. A2, App. A2 (Ed. 2)
 - Revelation 22:18 - Ch. 26 (Ed. 2)
 - Revelation 22:18-19 - App. A12
 - Revelation 22:20 - App. A9 (Ed. 2)
