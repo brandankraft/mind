@@ -54,6 +54,8 @@ Tertullian. *On Baptism.* Circa 200. Chapter 18 counsels delaying the baptism of
 
 Eusebius of Caesarea. *Life of Constantine.* Book IV.61, Constantine's baptism on his deathbed (337). In *Nicene and Post-Nicene Fathers,* series 2, vol. 1. Quoted in Chapter 22. *New in the upcoming Second Edition.*
 
+Eusebius of Caesarea. *Ecclesiastical History.* Book VI.25, Origen on who wrote Hebrews. Translated by Arthur Cushman McGiffert. In *Nicene and Post-Nicene Fathers,* series 2, vol. 1. https://www.newadvent.org/fathers/250106.htm. Quoted in Appendix A5, On Who Wrote Hebrews. *New in the upcoming Second Edition.*
+
 Council of Carthage (418). Canon 110 of the African Code, on the baptism of infants "for the remission of sins." In *Nicene and Post-Nicene Fathers,* series 2, vol. 14. Quoted in Chapter 22. *New in the upcoming Second Edition.*
 
 Twisse, William. *An Examination of Mr. Cotton's Analysis of Romans Nine.* Seventeenth century. On a fall "from that estate of innocency"; quoted in Chapter 11. *New in the upcoming Second Edition.*
