@@ -2781,6 +2781,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Quenching the Spirit.** Paul's warning in 1 Thessalonians 5:19, given to a church about its meetings. A church quenches the Spirit when it keeps His people from using the gifts He gave them. Nobody can put out the Spirit Himself. See Participatory ecclesiology, Chapter 23, and Appendix A4, On Grieving and Quenching the Spirit. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Quietism.** The seventeenth-century Catholic teaching of Miguel de Molinos, Madame Guyon and Archbishop Fénelon that the soul should become wholly passive in prayer, asking for nothing, even its own salvation, and wait for God to move it. Rome condemned Molinos in 1687 and Fénelon's *Maxims of the Saints* in 1699. See Appendix A4.
 
 <!-- ED2:END -->

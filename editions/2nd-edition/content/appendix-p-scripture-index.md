@@ -545,6 +545,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 40:18 - Ch. 6 (Ed. 2), App. A1 (Ed. 2)
 - Isaiah 40:22 - App. A1 (Ed. 2)
 - Isaiah 41:23 - App. A9 (Ed. 2)
+- Isaiah 42:3 - App. A4 (Ed. 2)
 - Isaiah 43:1 - Ch. 6 (Ed. 2), App. A10 (Ed. 2), App. J (Ed. 2)
 - Isaiah 43:10 - Ch. 6 (Ed. 2)
 - Isaiah 43:25 - Ch. 15 (Ed. 2)
@@ -1698,6 +1699,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 4:25 - App. A1 (Ed. 2), App. A8 (Ed. 2)
 - Ephesians 4:28 - App. A8 (Ed. 2)
 - Ephesians 4:29 - Ch. 21 (Ed. 2)
+- Ephesians 4:29-31 - App. A4 (Ed. 2)
 - Ephesians 4:30 - Ch. 22 (Ed. 2), App. A1, App. A4 (Ed. 2)
 - Ephesians 5:4 - Ch. 21 (Ed. 2)
 - Ephesians 5:16 - App. A8 (Ed. 2)
@@ -1799,6 +1801,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Thessalonians 4:17 - App. A6
 - 1 Thessalonians 5:9 - Ch. 12 (Ed. 2)
 - 1 Thessalonians 5:18 - App. A10 (Ed. 2)
+- 1 Thessalonians 5:19-21 - App. A4 (Ed. 2)
 - 1 Thessalonians 5:21 - Ch. 23 (Ed. 2), App. A12, App. A5
 - 1 Thessalonians 5:23 - App. N
 - 1 Thessalonians 5:23-24 - Ch. 25

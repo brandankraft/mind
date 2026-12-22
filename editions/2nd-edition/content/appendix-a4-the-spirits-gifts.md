@@ -45,6 +45,28 @@ That verse also says, *"grieve not the holy Spirit of God."* A believer can grie
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Grieving and Quenching the Spirit" section, added in the Second Edition, December 2026 -->
+
+## On Grieving and Quenching the Spirit
+
+*This section is new in the upcoming Second Edition.*
+
+If God writes every frame, how can anybody grieve His Spirit, or quench Him?
+
+Take grieving first. *"And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption"* (Ephesians 4:30). Look at what Paul puts on either side of it. Before it he's talking about the *"corrupt communication"* that comes out of our mouths, and after it he lists *"bitterness, and wrath, and anger, and clamour, and evil speaking"* (Ephesians 4:29-31). We grieve the Spirit by the way we talk to each other.
+
+The grief is real. I said in Appendix A1 that God feels, and that nothing ever surprises Him into it. He wrote the frame where I lose my temper with my brother, and He hates what I do in it. An author can write a cruel scene and be grieved by the cruelty. And Paul puts the comfort in the same sentence as the warning. The Spirit we grieve is the seal, and He holds *"unto the day of redemption."* He is grieved, and He stays.
+
+Now the other one. *"Quench not the Spirit. Despise not prophesyings. Prove all things; hold fast that which is good"* (1 Thessalonians 5:19-21). People usually read the first line alone, as a warning about their private walk with God. Paul wrote it to a church, and the next thing he brings up is what happens when they meet. Somebody has a word from the Scriptures, and the others are to hear him out, test it, and keep what's good.
+
+So a church can quench the Spirit by never letting anybody speak. John Gill said that the Spirit's gifts are quenched "when men are restrained from the use of them."[^a4-gill-quench] I know what that's like from the pew. I sat in church year after year, dying inside to be able to speak, and to hear somebody besides the one man in the pulpit. He intentionally kept others out, and he guarded that pulpit like it belonged to him. It just ate away at me. That's one more reason I believe what I do about the meeting (Chapter 23).
+
+Nobody puts the Spirit Himself out. We can throw a wet blanket on a gift, and we do. In 2001 I wrote that "we can resist the influence of the Holy Spirit," but that if it's God's will, we will be "OVERCOME by his influence."[^a4-brandan-resist] I still believe that. Isaiah said of Christ, *"the smoking flax shall he not quench"* (Isaiah 42:3). We quench each other sometimes. He never does it to us.
+
+**For further study:** Ps. 51:10-12; Isa. 42:1-4; Isa. 63:9-10; Matt. 12:18-21; Acts 7:51; Rom. 12:6-8; 1 Cor. 14:26-33; Eph. 4:25-32; 1 Thess. 5:16-24; 2 Tim. 1:6-7; 1 Pet. 4:10-11.
+
+<!-- ED2:END -->
+
 ## On Tongues and Spiritual Gifts
 
 The gifts of the Spirit are real. They are the Spirit's equipping of the church for participation (Chapter 23). And they are widely misunderstood.
@@ -208,6 +230,10 @@ The Spirit's gifts are authored. The Spirit's baptism is authored. The person wh
 [^a4-reymond-time]: Reymond, *A New Systematic Theology*, chap. 19, same section, under "The Nature of the Spirit's Sealing." *New in the upcoming Second Edition.*
 
 [^a4-brandan-seal]: Brandan Kraft, post on the Pristine Grace forum, November 13, 2003, thread "My thoughts on Baptism in the Spirit." *New in the upcoming Second Edition.*
+
+[^a4-gill-quench]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on 1 Thessalonians 5:19. *New in the upcoming Second Edition.*
+
+[^a4-brandan-resist]: Brandan Kraft, post on the Pristine Grace forum, October 24, 2001, thread "I = Irresistable Grace." *New in the upcoming Second Edition.*
 
 [^a4-fox]: George Fox, *Journal* (London, 1694), under the year 1647. *New in the upcoming Second Edition.*
 
