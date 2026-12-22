@@ -570,6 +570,24 @@ Van Til, Cornelius. *Common Grace and the Gospel.* Page 165 says that the truths
 
 ## Articles and Online Resources
 
+<!-- ED2:START -->
+
+"The Black Rock Address." Black Rock, Maryland, September 28, 1832. With the minutes of the 1832 and 1834 meetings, introduced by David Pyles. pristinegrace.org. https://www.pristinegrace.org/articles/778. Quoted in Appendix A1, On the Clarity of Scripture, and in Appendix A5, On the Black Rock Address, On the Altar Call, and On the Great Commission and Itinerant Preaching. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+Higby, Bob. "Dr. Edwin Lee Vrell." pristinegrace.org, December 27, 2018. https://www.pristinegrace.org/articles/1059. Quoted in the Acknowledgments and cited in Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+Vrell, Ed. *The Death of Calvinism.* Named in the Acknowledgments. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Higby, Bob. "Dead Sea Scroll Evidence." pristinegrace.org.
 
 Higby, Bob. "Infralapsarianism vs. Supralapsarianism: Selection vs. Election." pristinegrace.org. The analytic basis of Appendix D's distinction between selection and election.

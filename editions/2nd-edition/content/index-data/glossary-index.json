@@ -2202,6 +2202,11 @@
    {
     "phrase": "Great Commission and Itinerant Preaching \"Go ye therefore, and teach all nations",
     "section": "Appendix A5"
+   },
+   {
+    "phrase": "The Old School Baptists saw this when the mission boards were new",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -5722,6 +5727,11 @@
     "phrase": "the walk itself becomes the point",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "In 1832 the men at Black Rock complained",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -7877,6 +7887,11 @@
     "phrase": "The Old School Baptists had a doctrine by that name, eternal vital union",
     "section": "Chapter 15",
     "edition": 2
+   },
+   {
+    "phrase": "Samuel Trott preached, and he and Gilbert Beebe helped write",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -8895,6 +8910,50 @@
    {
     "phrase": "The Old School Baptists had a doctrine by that name, eternal vital union",
     "section": "Chapter 15",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Black Rock Address",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "In September of 1832 a group of Baptists met at the Black Rock meeting house in Maryland",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Old School Baptists",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "These men called themselves the Old School",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Trott, Samuel",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Samuel Trott preached, and he and Gilbert Beebe helped write",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Vrell, Ed",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The words I use are the ones Ed Vrell said to Bob Higby in 1986",
+    "section": "Chapter 21",
     "edition": 2
    }
   ]

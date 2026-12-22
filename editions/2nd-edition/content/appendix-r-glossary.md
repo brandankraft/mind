@@ -335,7 +335,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Beebe, Gilbert.** Old School Baptist preacher (1800-1881) who edited the *Signs of the Times* from 1832 for nearly fifty years. He read the "angels that sinned" of 2 Peter 2:4 as false preachers, and the framework follows him. He also answered the brethren who made foot washing an ordinance, and he wouldn't fall out with them over it. He defended the eternal vital union of Christ and His people. See Eternal vital union, Foot washing, Chapter 15, and Appendices A2 and A5. *New in the upcoming Second Edition.*
+**Beebe, Gilbert.** Old School Baptist preacher (1800-1881) who edited the *Signs of the Times* from 1832 for nearly fifty years. He read the "angels that sinned" of 2 Peter 2:4 as false preachers, and the framework follows him. He also answered the brethren who made foot washing an ordinance, and he wouldn't fall out with them over it. He defended the eternal vital union of Christ and His people, and he helped write the Black Rock Address. See Black Rock Address, Eternal vital union, Foot washing, Chapter 15, and Appendices A2 and A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -394,6 +394,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Bishop.** See *Presbyteros / Episkopos*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Black Rock Address.** The statement that a meeting of Old School Baptists published at Black Rock, Maryland, in September of 1832. Samuel Trott and Gilbert Beebe helped write it. It turned down tract societies, mission boards, theological schools and revival meetings as machinery that Christ never gave His church. The framework agrees with it about the machinery, and rejects its rule that whatever isn't found in the New Testament has no place in the religion of Christ. See Old School Baptists, Regulative principle, Altar call, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2451,6 +2457,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Old covenant.** The covenant administered at Sinai. The framework refuses the Reformed reading that makes Sinai a gracious administration of the one covenant of grace. Sinai was a works-overlay laid on top of the grace already running -- *"added because of transgressions"* (Galatians 3:19), a curse designed to drive the elect to Christ, not a kinder way of saving them. It ended when Christ fulfilled every jot and tittle. The grace beneath it never depended on it. See Covenant of works, Covenant of grace, Mosaic covenant, New covenant, and Chapters 8 and 20.
 
+<!-- ED2:START -->
+
+**Old School Baptists.** The American Baptists who refused the mission boards and societies of the early 1800s, later called Primitive Baptists. Their stand is set out in the Black Rock Address of 1832, and Gilbert Beebe's *Signs of the Times* was their paper. See Black Rock Address, Beebe, Gilbert, Trott, Samuel, Eternal vital union, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Omnipotence.** God's unlimited power, read in the framework as the Author's authority over His own rendering. The clay has no power the potter did not author; nothing resists the Mind that thinks it. Power is not God straining against an independent reality but the rendering obeying the One who is continuously thinking it. See Divine attributes, Author, the, Providence, and Appendix A1.
 
 **Omnipresence.** God's presence everywhere, read in the framework not as an infinite substance spread through space but as the Author's immediate relation to every point of the rendering. There is no place He must travel to, because every frame is a thought He is thinking. The no-gap: He is nearer to each thing than it is to itself. See Divine attributes, Omniscience, Substrate, and Appendix A1.
@@ -3427,6 +3439,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Trivium.** Grammar, logic, rhetoric. The classical education model that mirrors the Spirit's pedagogy: load the data (grammar), find the patterns (logic), produce the output (rhetoric/faith). See Chapter 16.
 
+<!-- ED2:START -->
+
+**Trott, Samuel.** Old School Baptist preacher who opened the Black Rock meeting of 1832 with a sermon and helped write its Address. He died in 1866. See Black Rock Address, Old School Baptists, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **TULIP.** The five points of Calvinism. The framework affirms all five but holds that correct articulation of them is not a condition of saving faith. See Chapter 30.
 
 <!-- ED2:START -->
@@ -3514,6 +3532,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Vos, Geerhardus.** Dutch-American theologian at Princeton (1862-1949), often called the father of Reformed biblical theology, who taught Louis Berkhof. See Biblical theology, Berkhof, Louis, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Vrell, Ed.** Bible teacher (died 2018) and friend of Bob Higby, and the author of *The Death of Calvinism*. He traced Arminian theology to Plato, and he gave Bob the line this book uses for Christian liberty, "believe in Jesus and do as you please." See Liberty, Platonism, Higby, Bob, Chapter 21, and the Acknowledgments. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

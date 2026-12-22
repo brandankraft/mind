@@ -763,11 +763,33 @@ But it turned into a show. The camp meetings made it a regular practice, Charles
 
 No apostle ever did that. At Pentecost the hearers *"were pricked in their heart,"* and they were the ones who asked, *"what shall we do?"* (Acts 2:37). The verse most often quoted at the altar, *"Behold, I stand at the door, and knock"* (Revelation 3:20), was written to a church.
 
+Some Baptists objected while it was still new. In 1832 the men at Black Rock complained of preachers who judged a man's repentance by his "rising off their seats, coming to anxious seats, or going to a certain place." The New Testament has a different standard, they said, "that of bringing forth fruits meet for repentance."[^a5-black-rock-altar]
+
 I have nothing against a sinner praying, either. The publican said, *"God be merciful to me a sinner"* (Luke 18:13), and nobody had to give him the words.
 
 God has saved people who walked an aisle. I'd never tell a man he isn't saved because he did. I'd tell him that the aisle didn't do it.
 
 **For further study:** Ps. 110:3; Jonah 2:9; Luke 18:9-14; Luke 23:39-43; John 1:12-13; John 6:37; John 6:44; Acts 2:37-41; Acts 13:48; Acts 16:14; Rom. 8:16; Rom. 9:16; Rom. 10:9-10; Eph. 2:8-9; Rev. 3:14-20.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On the Black Rock Address" section, added in the Second Edition, December 2026 -->
+
+## On the Black Rock Address
+
+*This section is new in the upcoming Second Edition.*
+
+In September of 1832 a group of Baptists met at the Black Rock meeting house in Maryland. Samuel Trott preached, and he and Gilbert Beebe helped write what the meeting had to say. The churches around them were filling up with new things: tract societies, mission boards, theological schools, and four-day meetings built to produce converts. These men called themselves the Old School, and they said no to all of it.[^a5-black-rock]
+
+Their word for it was *machinery*, and they were right about the machinery. The mission societies sold memberships. A certain sum made you a member and a larger sum made you a director, so the rich man had a bigger say than the poor one in who was sent to preach. The long meetings were worse. They were held to convert people "by the machinery of these meetings," by "exciting their animal feelings, without any regard to their being born again."
+
+Then they said why it could never work: "We believe the Holy Ghost to be too sacred a being to be trifled with by trying experiments upon him. And 3rd. We believe the Holy Ghost to be God." They said you could as soon get the Father to predestinate somebody by stirring up his feelings. The Spirit flashes the firmware when He pleases (Chapter 16), and no music, no schedule and no budget has ever moved Him to do it.
+
+They weren't against everything. They were for preaching the gospel to every creature. They praised Sunday schools that taught poor children to read, and they said they'd gladly send their own children to college. They had no quarrel with a man who published what he believed and passed it out himself. I've been doing that since 1997.
+
+I don't follow them all the way. They held that anything not found in the New Testament has no place in the religion of Christ, and I've already said what I think of that rule (see On the Regulative Principle). A tract is a piece of paper. God has used stranger things. But when a church starts trusting the machine to do what only the Spirit does, Black Rock is still the answer.
+
+**For further study:** Zech. 4:6; John 1:13; John 3:8; Acts 8:18-20; Acts 13:1-4; Rom. 9:16; 1 Cor. 1:26-31; 1 Cor. 2:1-5; 1 Cor. 3:5-7; Eph. 1:19; James 2:1-4.
 
 <!-- ED2:END -->
 
@@ -784,6 +806,14 @@ Some in the sovereign grace world have used election as an excuse to sit still. 
 And this is precisely what distinguishes itinerant preaching from the modern "missionary" enterprise. The itinerant preacher goes the way the apostles went. He preaches what they preached, and he baptizes as they baptized. The results are not his to manufacture. The Spirit applies the word. The preacher delivers it.
 
 The modern enterprise often inverts this. It measures success by conversions, counts decisions, reports numbers. It treats the preacher as a salesman and the sinner as a customer. But the Great Commission says nothing about quotas. It says go, teach, and baptize. The apostles never counted decisions, and the work is faithfulness, not results.
+
+<!-- ED2:START "Mission boards and Black Rock" paragraph, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+The Old School Baptists saw this when the mission boards were new. They said in 1832 that they regarded the command to preach to every creature "as of the first importance," and that "the gospel order is to extend support to them who preach the gospel; but the mission plan is to hire persons to preach."[^a5-black-rock-missions] See On the Black Rock Address.
+
+<!-- ED2:END -->
 
 **We preach to everyone because we don't know who is elect.** The decree is hidden. The Book of Life is not published. I cannot look at a man and know whether God wrote his name in it before the foundation of the world. So I preach to everyone. I teach everyone. I tell the truth to everyone who will hear it. And I trust the Spirit to sort the results.
 
@@ -852,6 +882,12 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-mahan-briars]: Henry Mahan, "Don't Chew on the Briars," pristinegrace.org, https://www.pristinegrace.org/articles/19190. *New in the upcoming Second Edition.*
 
 [^a5-newton-apple]: John Newton, Letter XXVI, March 4, 1795, in *Sixty-Six Letters from the Rev. John Newton to a Clergyman and His Family* (London: Simpkin, Marshall & Co., 1844), 88. The clergyman was James Coffin. *New in the upcoming Second Edition.*
+
+[^a5-black-rock-altar]: "The Black Rock Address," Black Rock, Maryland, September 28, 1832, on protracted meetings. *New in the upcoming Second Edition.*
+
+[^a5-black-rock]: "The Black Rock Address," Black Rock, Maryland, September 28, 1832, with the minutes of the meeting, in the Pristine Grace library. The quotations below are from the same address. *New in the upcoming Second Edition.*
+
+[^a5-black-rock-missions]: "The Black Rock Address," 1832, on missions. *New in the upcoming Second Edition.*
 
 [^a5-brandan-raise]: Brandan Kraft, post on the Pristine Grace forum, May 14, 2002, thread "Please Stop Calling Prophets...Jezebel! (Despising Prophets and Prophesyings)." *New in the upcoming Second Edition.*
 

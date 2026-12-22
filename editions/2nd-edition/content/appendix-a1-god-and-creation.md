@@ -635,6 +635,8 @@ This is why paradox theology does so much damage (Chapter 25). A man who says th
 
 Teachers are still a gift. He *"gave some, apostles; and some, prophets; and some, evangelists; and some, pastors and teachers; For the perfecting of the saints"* (Ephesians 4:11-12). But a teacher helps you see what is on the page, and the Bereans checked even Paul. The rulers looked at Peter and John and *"perceived that they were unlearned and ignorant men"* (Acts 4:13), and those two men wrote Scripture. In 2006 I wrote on my old forum, "It is said that theology is too complicated for the average person to understand without a seminary education, but this is a ridiculous notion"[^a1-brandan-seminary]. I still think so. R. T. Kendall has an Oxford doctorate, and he preached for twenty-five years from Martyn Lloyd-Jones's old pulpit at Westminster Chapel in London. After seventy years in the ministry he was asked what he would tell the young R. T. Kendall. "I realize that I've got some degrees," he said, "but... I would not recommend seminary." He went to the same verse, Acts 4:13, and gave his whole advice in six words: "Know your Bible and pray a lot." He said that for many preachers "the only time they read the Bible is when they want a sermon," and he told the young man that if he did those two things, "God will use you to exceed all the PhDs and seminary degrees."[^a1-kendall] I read the Bible and the systematic theologies without a day of seminary, and the Author put His truth in front of me the same way He puts it in front of anybody who will open the book.
 
+The Old School Baptists said it harder than I would. In 1832 they called theological schools "a reflection upon the faithfulness of the Holy Ghost," because Christ had promised that the Spirit would guide His people into all truth (John 16:13).[^a1-black-rock]
+
 **For further study:** Deut. 30:11-14; Neh. 8:8; Ps. 19:7; Ps. 119:105; Ps. 119:130; Matt. 11:25; Luke 24:45; Acts 4:13; Acts 17:11; Rom. 10:8; 1 Cor. 2:14; 2 Cor. 3:14-16; 2 Cor. 4:3-4; Eph. 4:11-12; 2 Tim. 3:15; 2 Pet. 3:15-18; 1 John 2:27.
 
 <!-- ED2:END -->
@@ -1054,6 +1056,8 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-luther-obscure]: Luther, *The Bondage of the Will*, Sect. III, trans. Cole. *New in the upcoming Second Edition.*
 
 [^a1-brandan-seminary]: Brandan Kraft, "A Predestinarian Manifesto!", post on the Pristine Grace forum, February 16, 2006. *New in the upcoming Second Edition.*
+
+[^a1-black-rock]: "The Black Rock Address," Black Rock, Maryland, September 28, 1832, on theological schools. See Appendix A5, On the Black Rock Address. *New in the upcoming Second Edition.*
 
 [^a1-kendall]: R. T. Kendall, interview clip posted as "Don't Go to Seminary! MUST WATCH," *Be a Good Berean*, YouTube, May 20, 2025, https://www.youtube.com/shorts/jiQl48qADBA. *New in the upcoming Second Edition.*
 

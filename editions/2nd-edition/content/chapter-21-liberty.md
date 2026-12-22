@@ -322,7 +322,7 @@ Fatalism says "nothing matters, so do nothing." Sovereignty says "everything mat
 
 **"You said 'believe in Jesus and do as you please'; Augustine said it first."**
 
-He did. "Love God and do what you will."[^c21-augustine] And Augustine was right about that one, even if he got other things wrong. The principle is simple: if you truly love God, your will is aligned with His. What you please to do is what He pleases for you to do. Not perfectly, not in this life. But the trajectory is His. The desire is His. The engine that drives the obedience is love, not legislation. And a person driven by love will always outperform a person driven by law, because love doesn't get tired. Law always does.
+He did. "Love God and do what you will."[^c21-augustine] And Augustine was right about that one, even if he got other things wrong. The words I use are the ones Ed Vrell said to Bob Higby in 1986.[^c21-vrell] The principle is simple: if you truly love God, your will is aligned with His. What you please to do is what He pleases for you to do. Not perfectly, not in this life. But the trajectory is His. The desire is His. The engine that drives the obedience is love, not legislation. And a person driven by love will always outperform a person driven by law, because love doesn't get tired. Law always does.
 
 <!-- ED2:START "deny himself" objection, added in the Second Edition, December 2026 -->
 
@@ -376,6 +376,8 @@ The following passages speak to the themes of this chapter and are commended to 
 
 
 [^c21-augustine]: Augustine, *Homilies on the First Epistle of John* (*In Epistolam Ioannis ad Parthos tractatus*), Tractate 7.8: "Dilige, et quod vis fac" -- "Love, and do what you will."
+
+[^c21-vrell]: Bob Higby, "Dr. Edwin Lee Vrell," pristinegrace.org, December 27, 2018. *New in the upcoming Second Edition.*
 
 [^c21-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the Pristine Grace forum on July 27, 2005. *New in the upcoming Second Edition.*
 

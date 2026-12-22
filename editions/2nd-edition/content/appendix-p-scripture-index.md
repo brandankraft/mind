@@ -1121,6 +1121,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 15:19 - App. A3 (Ed. 2)
 - John 16:8-13 - App. A1
 - John 16:12-13 - Ch. 9
+- John 16:13 - App. A1 (Ed. 2)
 - John 16:13-14 - App. A4 (Ed. 2)
 - John 16:15 - App. A1 (Ed. 2)
 - John 16:22 - App. A10 (Ed. 2)

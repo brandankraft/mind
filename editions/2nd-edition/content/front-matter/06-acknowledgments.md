@@ -49,6 +49,16 @@ Every book has acknowledgments. Most of them are formal. This one is going to be
 
 **Don Fortner.** Fortner helped me see clearly that the law was fully abolished. He preached the end of the law with a pastoral clarity most sovereign grace men never reach. No tripartite division. No third use. No new law reinstated in covenant dress. The believer is dead to the law, and Christ is the rule (Romans 7:4, 2 Corinthians 5:14). Fortner held this without bitterness, and his voice was the voice that finally let me stop straining for a standard Christ had already fulfilled on my behalf. Chapter 20 carries his fingerprint. Appendix A3 carries his work on prevenient grace. He freed me from a law that was never mine to carry.
 
+<!-- ED2:START Stanley Phillips and Ed Vrell paragraphs, added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+**Stanley Phillips.** An Old School Baptist elder, and my friend. I found him online in the early days, after I came to believe in sovereign grace, and I talked with him a lot. Later I got to meet him in person. Most of his books are on my shelf in hard copy. He kept the Old School Baptists in print when hardly anybody was asking for them, and a good deal of what I know about them I learned from him. He has gone home to the Lord, and I'm grateful for him.
+
+**Ed Vrell.** Bob's friend, and the man who shook Bob's theology loose. They met in December of 1986, when Ed stayed two days at Bob's house, and Bob wrote that he "became a true supralapsarian that weekend." Ed's parting words to him were "believe in Jesus and do as you please." I came to know Ed through Bob, and Ed used to send me letters in the mail with his writings in them. His book *The Death of Calvinism* sits on my shelf. One of its chapters is called "Plato Is the Source of Arminian Theology," and that book helped me take the Platonism out of my own thinking. Appendix N owes him a debt. Bob wrote that he "was spurned by virtually every congregation he pastored and every theologian he conversed with." He went home to the Lord in October of 2018, and I'm glad to put his name in this book.
+
+<!-- ED2:END -->
+
 **Gordon Clark.** His logic. Clark taught me that all reasoning rests on an axiom you cannot prove from outside it, and that the question is not "can you prove your axiom?" but "which axiom accounts for reality?" He was a presuppositionalist who started with the Bible and derived everything through logic. His method was right, even where his conclusions weren't. Clark showed me that theology is not a collection of independent doctrines. It is a system. And a system has a starting point. Chapter 25 owes its existence to him.
 
 **John Gill.** His scholarship and his justification from eternity. Gill held the doctrine more than two hundred years before I was born, and he held it with a precision the Reformed world has never matched. The eternal justification of Chapter 15 is Gill's theology rendered in the vocabulary of this book. He saw the timelessness of God's decree when most of his contemporaries were still arguing about the order of events in time. I stand on his shoulders.
@@ -105,6 +115,8 @@ What follows is the book in one column. Every name in the long-form above gave o
 - Erkel / Zens / Reisinger: the body / covenants
 - Mahan: the Gospel kept audible
 - Fortner: the abolition
+- Phillips: the Old School
+- Vrell: the floor pulled up
 - Clark: the logic
 - Gill: the scholarship
 - Spurgeon: the heart
