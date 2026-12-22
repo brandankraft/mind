@@ -192,6 +192,26 @@ No. It is the proof of the doctrine. The "perfected for ever" of Hebrews 10:14 i
 
 Read verse 13, the same verse we saw earlier in this chapter. *"For it is God which worketh in you both to will and to do of his good pleasure."* The working OUT is the application layer expressing what God is working IN at the firmware level. Paul doesn't say "work FOR your salvation." He says work it OUT. The salvation is already in you. The Spirit put it there. The working out is the rendering of what is already the substance. And the "fear and trembling" is not fear of losing the salvation. It is awe at having it. The man who understands what was given to him trembles, not because he might drop it, but because he can't believe he's holding it.
 
+<!-- ED2:START Romans 8:13 and 2 Corinthians 7:1 objections, added in the Second Edition, December 2026 -->
+
+*The next two objections are new in the upcoming Second Edition.*
+
+**"Romans 8:13 says, 'if ye through the Spirit do mortify the deeds of the body, ye shall live.' So a man has to put his sin to death to be saved."**
+
+Four verses before this one, Paul tells these people where they already stand: *"ye are not in the flesh, but in the Spirit, if so be that the Spirit of God dwell in you"* (Romans 8:9). And the verse right after it tells us who does the mortifying: *"For as many as are led by the Spirit of God, they are the sons of God"* (Romans 8:14). The mortifying shows whose son a man is. It doesn't make him one.
+
+Look at who does the killing, too. Paul says *"through the Spirit."* The new firmware hates what the old firmware wants, and the believer really does fight. He says no, he confesses, and he gets up again. Paul's verb is in the present tense, because the deeds keep coming and the fight goes on until the resurrection. Bob Higby said that the elect "will obey the promptings of the Spirit toward crucifying the flesh," and he added, "however much we might fail in that process."[^c18-bob-mortify] A man can kill weeds every summer of his life and still have a garden that grows them.
+
+What does Paul mean by *die* and *live*? John Gill thought that a believer could live after the flesh for a while, and that what dies then is his comfort and "the lively exercise of grace."[^c18-gill-mortify] Others think that Paul is describing two kinds of men and where each one ends up. I'm not sure which it is. Either way, the life isn't wages. If it's comfort, it belongs to a man who is already a son. If it's glory, Paul has just said who gives it: *"he that raised up Christ from the dead shall also quicken your mortal bodies by his Spirit that dwelleth in you"* (Romans 8:11).
+
+**"2 Corinthians 7:1 tells us to be 'perfecting holiness in the fear of God.' If holiness is being perfected, it isn't finished."**
+
+Start where Paul starts: *"Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God"* (2 Corinthians 7:1). The promises are a few lines up, and God has already called these people *"the temple of the living God"* and *"my sons and daughters"* (2 Corinthians 6:16-18). A temple is holy before anybody sweeps it. You sweep it because of whose house it is.
+
+The word translated *perfecting* means to carry a thing through to its end. Paul uses the same word in Philippians 1:6, where God is the one doing it: *"he which hath begun a good work in you will perform it until the day of Jesus Christ."* So we do cleanse our hands, and we ought to. What we're carrying out is a holiness we were given in Christ, and God is the one who finishes it.
+
+<!-- ED2:END -->
+
 **"Great theologians taught progressive sanctification."**
 
 Great theologians also taught baptismal regeneration. Great theologians also taught the law of Plato, that God cannot be the author of evil. Great theologians also taught paedobaptism, and a hundred other things that don't survive scrutiny. The length of a tradition does not establish its truth. Scripture establishes truth. And the Scripture we've already walked through in this chapter (Christ IS our sanctification, perfected for ever by one offering, and Paul calling himself chief of sinners in the present tense at the end of his career) all point the same direction. The tradition says you should be getting better. Paul says he was getting more aware of how bad it was. I'll take Paul.
@@ -212,8 +232,18 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **The danger of trusting in your own holiness:** Isa. 64:6; Phil. 3:4-9; Luke 18:9-14; Gal. 2:21; Gal. 5:4; Rom. 10:3; Prov. 30:12; Jer. 2:35; Rev. 3:17.
 
+<!-- ED2:START study group, added in the Second Edition, December 2026 -->
+
+**Mortifying the deeds of the body through the Spirit (new in the upcoming Second Edition):** Rom. 6:11-14; Rom. 8:5-14; 2 Cor. 6:16-18; 2 Cor. 7:1; Gal. 5:24-25; Phil. 1:6; Col. 3:3-10.
+
+<!-- ED2:END -->
+
 [^c18-bob-rome]: Robert R. Higby, post on the Pristine Grace forum, February 3, 2006. *New in the upcoming Second Edition.*
 
 [^c18-wesley]: John Wesley, *A Plain Account of Christian Perfection* (London, 1766). *New in the upcoming Second Edition.*
 
 [^c18-brandan-lower]: Brandan Kraft, post on the Pristine Grace forum, July 16, 2004, thread "The Ultimate 'Anti-Duty-Faith' Thread." *New in the upcoming Second Edition.*
+
+[^c18-bob-mortify]: Robert R. Higby, post on the Pristine Grace forum, September 26, 2006, thread "Making right decisions or choices." *New in the upcoming Second Edition.*
+
+[^c18-gill-mortify]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on Romans 8:13. *New in the upcoming Second Edition.*

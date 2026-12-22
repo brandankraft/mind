@@ -2275,6 +2275,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Mortification.** From the Latin for putting to death. Paul's word for the believer's fight with his own sin: *"if ye through the Spirit do mortify the deeds of the body, ye shall live"* (Romans 8:13). The Spirit does it, through the new firmware, and the believer really does fight. The fight shows that a man is a son of God and doesn't make him one, and it goes on until the resurrection. See Continuous sanctification, Perfectionism, Firmware, and Chapter 18. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Mosaic covenant.** The covenant given at Sinai. In the framework it is the one exception to the rule that every Old Testament covenant renders the covenant of grace. It is not grace but law -- a covenant of works, a temporary curse-overlay added because of transgressions (Galatians 3:19) to shut the elect up to Christ. Two covenants ran at once in the Old Testament: the eternal covenant of grace, in which Abraham and David already stood justified, and this separate works-overlay on top of it. When Christ fulfilled the law, the overlay was removed. See Covenant of works, Covenant of grace, Curse of the law, Tripartite division of the law, and Chapters 8 and 20.
 
 <!-- ED2:START -->

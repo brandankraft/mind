@@ -1323,7 +1323,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:7 - Ch. 19 (Ed. 2)
 - Romans 8:7-8 - Ch. 25
 - Romans 8:8 - App. A9 (Ed. 2)
-- Romans 8:9 - App. A3 (Ed. 2), App. J (Ed. 2)
+- Romans 8:9 - Ch. 18 (Ed. 2), App. A3 (Ed. 2), App. J (Ed. 2)
+- Romans 8:11 - Ch. 18 (Ed. 2)
+- Romans 8:13 - Ch. 18 (Ed. 2)
+- Romans 8:14 - Ch. 18 (Ed. 2)
 - Romans 8:15 - Ch. 15, App. A1, App. A10 (Ed. 2)
 - Romans 8:16 - Ch. 2, App. A1, App. A3, App. A4 (Ed. 2), App. A11, App. E, App. I (Ed. 2)
 - Romans 8:18 - App. A9, App. J (Ed. 2)
@@ -1589,6 +1592,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 5:19 - App. I (Ed. 2)
 - 2 Corinthians 5:20 - Ch. 19
 - 2 Corinthians 5:21 - Ch. 15, App. A1, App. J (Ed. 2)
+- 2 Corinthians 6:16-18 - Ch. 18 (Ed. 2)
+- 2 Corinthians 7:1 - Ch. 18 (Ed. 2)
 - 2 Corinthians 7:10 - App. A1 (Ed. 2)
 - 2 Corinthians 8:9 - App. A8 (Ed. 2)
 - 2 Corinthians 8:19 - App. A5 (Ed. 2)
@@ -1717,7 +1722,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Philippians**
 
-- Philippians 1:6 - Ch. 21, Ch. 25
+- Philippians 1:6 - Ch. 18 (Ed. 2), Ch. 21, Ch. 25
 - Philippians 1:23 - App. A11, App. A3
 - Philippians 2:2 - App. A5 (Ed. 2)
 - Philippians 2:5-7 - Ch. 6
