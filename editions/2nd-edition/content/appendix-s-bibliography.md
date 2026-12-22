@@ -468,6 +468,10 @@ Luther, Martin. *How Christians Should Regard Moses.* 1525. Translated by E. The
 
 Luther, Martin. *Comfort for Women Who Have Had a Miscarriage.* 1542. In *Luther's Works,* vol. 43. Quoted in Appendix I, on infants who die. *New in the upcoming Second Edition.*
 
+Luther, Martin. *Whether One May Flee from a Deadly Plague.* 1527. In *Luther's Works,* vol. 43. https://davenantinstitute.org/whether-one-may-flee-from-a-deadly-plague/. Quoted in Appendix A7, On Vaccines and Disputed Medicine. *New in the upcoming Second Edition.*
+
+Luther, Martin. *The Letters of Martin Luther.* Translated by Margaret A. Currie. London: Macmillan, 1908. The letter to Amsdorf of November 1, 1527, is quoted in Appendix A7, On Vaccines and Disputed Medicine. *New in the upcoming Second Edition.*
+
 Luther, Martin. *Lectures on Romans.* 1515-16. Translated by Wilhelm Pauck. Philadelphia: Westminster, 1961. Quoted in Appendix I from James Swan, "Luther on Limited Atonement Revisited," Beggars All, December 12, 2009, https://beggarsallreformation.blogspot.com/2009/12/luther-on-limited-atonement-revisted.html. *New in the upcoming Second Edition.*
 
 *Luther's Correspondence and Other Contemporary Letters.* Translated by Preserved Smith and Charles M. Jacobs. Vol. 2. Philadelphia: Lutheran Publication Society, 1918. Luther's letter to his wife from Marburg is quoted in Appendix I. *New in the upcoming Second Edition.*

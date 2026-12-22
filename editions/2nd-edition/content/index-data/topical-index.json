@@ -74267,5 +74267,32 @@
     "edition": 2
    }
   ]
+ },
+ {
+  "term": "Luther, Martin",
+  "sub": "the plague of 1527",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Luther lived through something a good deal worse",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Masks"
+  ]
+ },
+ {
+  "term": "Plague, the",
+  "sub": "whether a Christian may flee it",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Some pastors had asked him whether a Christian may run from the plague",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
  }
 ]
