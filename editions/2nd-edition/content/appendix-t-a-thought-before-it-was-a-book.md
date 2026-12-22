@@ -126,7 +126,9 @@ And in February of 2007, welcoming a new member, I wrote: "We believe that all t
 
 That November I reached for a picture I would come back to years later. Nicholas had posted an article called "Reality Check," and I answered it with a movie. "I normally do not use popular culture entertainment to demonstrate truth," I wrote, "but this is such an excellent parallel to the truth of Predestination I cannot let it go without mention." Then I said it: "The truth is we're all part of God's matrix. He is the master programmer that is in complete control of all earthly and heavenly events." I was using the program as a picture of predestination, of who is in control. I had not yet asked what the program is made of.
 
-I was standing at the door of the book and did not know it. I had God's side of reality right. What I did not yet have was an account of creation itself. In my mind there were still two stages: God's ideas first, and then the material world that came after them. That was the missing piece, and it was the reason I could not finish.
+A year later I said more than I knew. A young woman wrote to me privately with an atheist's argument that a mind can't exist without a brain to hold it, so God's mind would need matter to contain it. I wrote back, "We and all of creation including time are dependent upon God's mind. WE and ALL events are GOD'S THOUGHT (singular)." And then, "We are contained by God's thought. God has no containment."
+
+I was standing at the door of the book and did not know it. I had said it in a private letter and walked right past it. Most of the time I still thought in two stages: God's ideas first, and then the material world that came after them. That was the missing piece, and it was the reason I could not finish.
 
 ## Satan, Adam, and Plato
 
