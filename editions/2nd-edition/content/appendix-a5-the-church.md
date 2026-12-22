@@ -697,7 +697,7 @@ And this is precisely what distinguishes itinerant preaching from the modern "mi
 
 The modern enterprise often inverts this. It measures success by conversions, counts decisions, reports numbers. It treats the preacher as a salesman and the sinner as a customer. But the Great Commission says nothing about quotas. It says go, teach, and baptize. The imperative is obedience, not results.
 
-**We preach to everyone because we don't know who is elect.** The decree is hidden. The Book of Life is not published. I cannot look at a man and know whether God wrote his name in it before the foundation of the world. So I preach to everyone. I teach everyone. I offer the truth to everyone who will hear it. And I trust the Spirit to sort the results.
+**We preach to everyone because we don't know who is elect.** The decree is hidden. The Book of Life is not published. I cannot look at a man and know whether God wrote his name in it before the foundation of the world. So I preach to everyone. I teach everyone. I tell the truth to everyone who will hear it. And I trust the Spirit to sort the results.
 
 *"So then neither is he that planteth any thing, neither he that watereth; but God that giveth the increase"* (1 Corinthians 3:7).
 
