@@ -1096,6 +1096,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 12:19 - App. A3 (Ed. 2)
 - John 12:20 - App. A3 (Ed. 2)
 - John 12:27 - App. A1 (Ed. 2)
+- John 12:28-29 - App. A9 (Ed. 2)
 - John 12:31 - App. A2, App. A2 (Ed. 2)
 - John 12:39 - Ch. 19 (Ed. 2)
 - John 12:39-40 - Ch. 12 (Ed. 2)
@@ -1212,6 +1213,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 8:14-17 - App. A5 (Ed. 2)
 - Acts 8:19 - App. A5 (Ed. 2)
 - Acts 8:36 - App. O
+- Acts 9:4 - App. A9 (Ed. 2)
+- Acts 9:7 - App. A9 (Ed. 2)
 - Acts 9:10 - App. A5 (Ed. 2)
 - Acts 9:15 - Ch. 22 (Ed. 2)
 - Acts 9:25 - App. A8 (Ed. 2)
@@ -1266,10 +1269,13 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 20:34-35 - App. A5 (Ed. 2)
 - Acts 21:9 - Ch. 24
 - Acts 21:20 - App. A10 (Ed. 2)
+- Acts 22:9 - App. A9 (Ed. 2)
 - Acts 22:12 - Ch. 22 (Ed. 2)
 - Acts 22:16 - Ch. 22 (Ed. 2)
 - Acts 26:8 - App. H (Ed. 2)
+- Acts 26:9 - App. A9 (Ed. 2)
 - Acts 26:10 - App. A7
+- Acts 26:11 - App. A9 (Ed. 2)
 - Acts 28:8 - App. A4 (Ed. 2)
 
 **Romans**
@@ -1618,6 +1624,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 11:3 - Ch. 30 (Ed. 2), App. A1
 - 2 Corinthians 11:10 - App. A5 (Ed. 2)
 - 2 Corinthians 11:14 - App. A2, App. A9 (Ed. 2)
+- 2 Corinthians 11:23-27 - App. A9 (Ed. 2)
 - 2 Corinthians 12:7 - App. A2
 - 2 Corinthians 12:8-9 - App. A9 (Ed. 2)
 - 2 Corinthians 12:9 - App. A4 (Ed. 2), App. A9
@@ -1633,8 +1640,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 1:8-9 - Ch. 30
 - Galatians 1:11-12 - Ch. 9, App. I (Ed. 2)
 - Galatians 1:12 - App. A5 (Ed. 2)
-- Galatians 1:15 - App. A3
+- Galatians 1:15 - App. A3, App. A9 (Ed. 2)
 - Galatians 1:20 - App. A8 (Ed. 2)
+- Galatians 1:23 - App. A9 (Ed. 2)
 - Galatians 2:10 - App. A5 (Ed. 2)
 - Galatians 2:11 - App. A5 (Ed. 2)
 - Galatians 2:11-14 - App. A6, App. A8 (Ed. 2)
@@ -1756,6 +1764,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Philippians 2:12 - Ch. 18, App. A3 (Ed. 2)
 - Philippians 2:13 - Ch. 2, Ch. 16, Ch. 18, Ch. 21, Ch. 25, App. E, Epilogue
 - Philippians 2:27 - App. A4 (Ed. 2)
+- Philippians 3:6 - App. A9 (Ed. 2)
 - Philippians 3:8 - Ch. 21 (Ed. 2)
 - Philippians 3:9 - App. A3 (Ed. 2)
 - Philippians 3:12 - Ch. 18 (Ed. 2)

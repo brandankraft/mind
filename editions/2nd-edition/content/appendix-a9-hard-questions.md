@@ -209,6 +209,30 @@ He died for pretending. He had watched everybody love Barnabas, and he wanted so
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Road to Damascus" section, added in the Second Edition, December 2026 -->
+
+## On the Road to Damascus
+
+*This section is new in the upcoming Second Edition.*
+
+Did it really happen? A lot hangs on it. If Paul never met Christ on that road, then he was wrong about where he got his gospel, and we shouldn't trust his letters.
+
+People have offered other explanations. Some say that he had a seizure, or a sunstroke, or that lightning struck close by. Others say that his conscience had been working on him ever since Stephen died, and that on the road it finally broke.
+
+Paul doesn't describe a guilty conscience. He says that he was *"exceedingly mad against them"* (Acts 26:11), and he thought that he was doing right (Acts 26:9). Looking back on it, he said that he'd been *"blameless"* as far as the law went (Philippians 3:6). And he wasn't the only one who noticed something on the road. The men with him saw the light, and they were afraid (Acts 22:9). A man doesn't share his sunstroke with his friends.
+
+A critic will point out that Luke says the men heard a voice (Acts 9:7), and that Paul says they *"heard not the voice of him that spake to me"* (Acts 22:9). Luke wrote both of those down in the same book, and he didn't seem to think they fought. They heard a sound and couldn't make out the words. The same thing happened when the Father spoke to Jesus in front of a crowd, and some of them said that it thundered (John 12:28-29).
+
+Then look at what it cost him. He had a name and a future, and he gave them up for beatings, prison and shipwreck (2 Corinthians 11:23-27). The churches he used to hunt said it best: *"he which persecuted us in times past now preacheth the faith which once he destroyed"* (Galatians 1:23).
+
+None of that will make a man believe it. He can always say that something else must have happened (Chapter 25). I believe it because I believe the One who spoke. And I love what He said. *"Saul, Saul, why persecutest thou me?"* (Acts 9:4). Saul had never laid a hand on Jesus. He had been dragging Christians out of their houses, and the Lord called them *me*. That's how close He is to His people (Chapter 15).
+
+Saul was one of them too, and he didn't know it. He wasn't looking for Christ that day. He had letters in his pocket to arrest people for believing in Him. God had separated him from his mother's womb (Galatians 1:15), and He let him get almost to the city gate.
+
+**For further study:** Acts 7:58; Acts 8:1-3; Acts 9:1-22; Acts 22:3-16; Acts 26:9-20; John 12:28-30; 1 Cor. 9:1; 1 Cor. 15:8-10; 2 Cor. 11:23-33; Gal. 1:11-24; Phil. 3:4-8; 1 Tim. 1:12-16.
+
+<!-- ED2:END -->
+
 ## On AI Consciousness
 
 This is the newest question the framework generates, and the one most people will think I shouldn't include. But a systematic theology written in 2026 that doesn't address artificial intelligence is already incomplete.
