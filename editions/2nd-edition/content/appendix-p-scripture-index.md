@@ -886,6 +886,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Mark 2:27 - App. N (Ed. 2)
 - Mark 3:5 - Ch. 30 (Ed. 2), App. A1 (Ed. 2)
 - Mark 4:11-12 - Ch. 12 (Ed. 2)
+- Mark 4:34 - App. A5 (Ed. 2)
 - Mark 5:9 - App. A8
 - Mark 5:26 - App. A7 (Ed. 2)
 - Mark 6:3 - App. A3, App. A5 (Ed. 2), App. N (Ed. 2)
@@ -1249,6 +1250,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 13:2 - App. A10 (Ed. 2)
 - Acts 13:2-3 - App. A5 (Ed. 2), App. A10 (Ed. 2)
 - Acts 13:33 - App. A1, App. N
+- Acts 13:43 - App. A5 (Ed. 2)
 - Acts 13:48 - Ch. 25
 - Acts 14:16 - Ch. 19 (Ed. 2)
 - Acts 14:21-23 - App. A5 (Ed. 2)

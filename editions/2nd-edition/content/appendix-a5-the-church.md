@@ -797,9 +797,11 @@ Some Baptists objected while it was still new. In 1832 the men at Black Rock com
 
 I have nothing against a sinner praying, either. The publican said, *"God be merciful to me a sinner"* (Luke 18:13), and nobody had to give him the words.
 
+So I'd keep the invitation and get rid of the show. Every preacher ought to be open to talking after the sermon, and he ought to encourage it, because most people won't come up to him unless he asks them to. *"Come talk to me. Call me this week. Ask me anything."* He doesn't have to say it every time as if it were a rule, especially when he knows everybody in the room. When Paul finished preaching at Antioch and the congregation broke up, many of them *"followed Paul and Barnabas: who, speaking to them, persuaded them to continue in the grace of God"* (Acts 13:43). Jesus did it too. After He taught the crowds in parables, *"when they were alone, he expounded all things to his disciples"* (Mark 4:34). A preacher who slips out the side door has told people something, whether he meant to or not. And when somebody does come, nobody needs to hurry him into a prayer or count him as a decision. Sit down with him, listen to him, and tell him about Christ. The Spirit can do His work on a Tuesday at a kitchen table.
+
 God has saved people who walked an aisle. I'd never tell a man he isn't saved because he did. I'd tell him that the aisle didn't do it.
 
-**For further study:** Ps. 110:3; Jonah 2:9; Luke 18:9-14; Luke 23:39-43; John 1:12-13; John 6:37; John 6:44; Acts 2:37-41; Acts 13:48; Acts 16:14; Rom. 8:16; Rom. 9:16; Rom. 10:9-10; Eph. 2:8-9; Rev. 3:14-20.
+**For further study:** Ps. 110:3; Jonah 2:9; Mark 4:33-34; Luke 18:9-14; Luke 23:39-43; John 1:12-13; John 6:37; John 6:44; Acts 2:37-41; Acts 13:42-48; Acts 16:14; Rom. 8:16; Rom. 9:16; Rom. 10:9-10; Eph. 2:8-9; Rev. 3:14-20.
 
 <!-- ED2:END -->
 

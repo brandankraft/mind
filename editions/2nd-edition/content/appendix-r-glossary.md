@@ -77,7 +77,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Altar call.** The practice of calling people to the front at the end of a sermon to be saved. The framework sees nothing wrong with a preacher inviting anyone who wants to talk to come and see him, and it rejects the show in which the walk becomes the point and a man is told he is saved because he came. God has saved people who walked an aisle, and the aisle did not do it. See Evangelism, Free offer, and Appendix A5. *New in the upcoming Second Edition.*
+**Altar call.** The practice of calling people to the front at the end of a sermon to be saved. The framework says that every preacher ought to be open to talking after the sermon and encourage it, and it rejects the show in which the walk becomes the point and a man is told he is saved because he came. God has saved people who walked an aisle, and the aisle did not do it. See Evangelism, Free offer, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
