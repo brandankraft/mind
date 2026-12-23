@@ -340,6 +340,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Nehemiah 4:17 - App. A8
 - Nehemiah 8:6 - App. A5 (Ed. 2)
 - Nehemiah 8:8 - App. A1
+- Nehemiah 9:14 - App. A5 (Ed. 2)
 
 **Esther**
 
@@ -1005,7 +1006,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 23:39-43 - App. A10
 - Luke 23:42 - Ch. 22, App. O
 - Luke 23:42-43 - Ch. 30
-- Luke 23:43 - Ch. 22, Ch. 23, Ch. 30, App. A3, App. A6, App. A8
+- Luke 23:43 - Ch. 22, Ch. 23, Ch. 30, App. A3, App. A5 (Ed. 2), App. A6, App. A8
 - Luke 23:46 - App. A1 (Ed. 2), App. A6
 - Luke 24:4 - App. A2
 - Luke 24:15-16 - Ch. 29
@@ -1437,7 +1438,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 13:10 - Ch. 20 (Ed. 2), App. A8 (Ed. 2)
 - Romans 14:1 - App. I (Ed. 2)
 - Romans 14:4 - Ch. 30, App. A10, App. N (Ed. 2), App. A8 (Ed. 2)
-- Romans 14:5 - Ch. 22 (Ed. 2), App. A7
+- Romans 14:5 - Ch. 22 (Ed. 2), App. A5 (Ed. 2), App. A7
 - Romans 14:5-6 - Ch. 21
 - Romans 14:9 - Ch. 19
 - Romans 14:12 - App. A8 (Ed. 2)
@@ -1517,6 +1518,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 8:4 - Ch. 21 (Ed. 2)
 - 1 Corinthians 8:6 - App. J (Ed. 2)
 - 1 Corinthians 8:7 - Ch. 17 (Ed. 2)
+- 1 Corinthians 8:8 - App. A5 (Ed. 2)
 - 1 Corinthians 8:9 - App. A5 (Ed. 2)
 - 1 Corinthians 8:11 - App. A3 (Ed. 2)
 - 1 Corinthians 8:12 - Ch. 17 (Ed. 2), App. A3 (Ed. 2)
@@ -1805,7 +1807,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 2:11 - App. A5 (Ed. 2)
 - Colossians 2:11-12 - Ch. 22, App. B
 - Colossians 2:15 - App. A2
-- Colossians 2:16-17 - Ch. 21
+- Colossians 2:16-17 - Ch. 21, App. A5 (Ed. 2)
 - Colossians 2:17 - App. A6 (Ed. 2)
 - Colossians 2:18 - App. A2 (Ed. 2), App. A9 (Ed. 2)
 - Colossians 2:20-22 - App. A5 (Ed. 2)
@@ -1982,7 +1984,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 6:18 - Ch. 9
 - Hebrews 7:3 - App. A9 (Ed. 2)
 - Hebrews 7:21 - App. A9 (Ed. 2)
-- Hebrews 7:25 - Ch. 15 (Ed. 2), Ch. 25
+- Hebrews 7:25 - Ch. 15 (Ed. 2), Ch. 25, App. A5 (Ed. 2)
 - Hebrews 7:26 - App. A1 (Ed. 2)
 - Hebrews 8:5 - App. A5 (Ed. 2)
 - Hebrews 8:6-7 - App. I (Ed. 2)

@@ -3275,6 +3275,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Seventh-day Adventism.** The church that came out of William Miller's movement after 1844, with Ellen White as its prophetess. The framework agrees with it that the soul isn't immortal by nature. It rejects the Saturday Sabbath as a law for Christians, the authority given to White's writings, the unconscious dead, and the investigative judgment. Christ is the rest, and He never stops being the Mediator. See Investigative judgment, Miller, William, Sabbath, Soul sleep, White, Ellen G., and Appendices A3 and A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **The sentence.** The foundational proposition of the entire framework: *"Everything that exists is a thought in the mind of God, sustained by His will, authored by His purpose, and held together by personal covenants of love."* Every chapter is a derivation of this sentence. See Chapter 1.
 
 <!-- ED2:START -->
@@ -3805,7 +3811,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**White, Ellen G.** See *Investigative judgment*. *New in the upcoming Second Edition.*
+**White, Ellen G.** See *Investigative judgment* and *Seventh-day Adventism*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

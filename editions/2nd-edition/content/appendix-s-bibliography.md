@@ -956,7 +956,7 @@ San Martín, Inés. "Tattoos aren't just a fashion statement for Egypt's Copts."
 
 *Second London Baptist Confession of Faith.* 1689. Chapter 9, "Of Free Will," paragraphs 2 and 3, which follow the Westminster Confession on man's will before and after the fall. Cited in Chapter 11, Free Will Before the Fall. *New in the upcoming Second Edition.*
 
-Seventh-day Adventist Church. *28 Fundamental Beliefs.* Belief 24, "Christ's Ministry in the Heavenly Sanctuary." https://www.nadadventist.org/beliefs/christs-ministry-in-the-heavenly-sanctuary/. The church's own statement of the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
+Seventh-day Adventist Church. *28 Fundamental Beliefs.* Belief 24, "Christ's Ministry in the Heavenly Sanctuary." https://www.nadadventist.org/beliefs/christs-ministry-in-the-heavenly-sanctuary/. The church's own statement of the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. Beliefs 18, "The Gift of Prophecy," and 20, "The Sabbath," are quoted in Appendix A5, On the Seventh-day Adventists. *New in the upcoming Second Edition.*
 
 Shinran. *Tannisho* (A Record in Lament of Divergences). In *The Collected Works of Shinran*. Kyoto: Jodo Shinshu Hongwanji-ha, 1997. https://shinranworks.com. Section 3, on self-power and Other Power, quoted in Appendix J, Buddhism: Mind Without a Self. *New in the upcoming Second Edition.*
 
@@ -984,7 +984,7 @@ Wesley, John. *A Plain Account of Christian Perfection.* London, 1766. https://a
 
 White, Ellen G. *The Acts of the Apostles.* Mountain View, CA: Pacific Press, 1911. https://m.egwwritings.org/en/book/127.300. Uses the story of Ananias and Sapphira to teach the tithe. Answered in Appendix A9, On Ananias and Sapphira. *New in the upcoming Second Edition.*
 
-White, Ellen G. *The Great Controversy Between Christ and Satan.* 1911 edition. https://www.gutenberg.org/ebooks/25833. Chapter 23, on the sanctuary and the scapegoat, and chapter 28, on the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. *New in the upcoming Second Edition.*
+White, Ellen G. *The Great Controversy Between Christ and Satan.* 1911 edition. https://www.gutenberg.org/ebooks/25833. Chapter 23, on the sanctuary and the scapegoat, and chapter 28, on the investigative judgment. Quoted and answered in Appendix A3, On the Investigative Judgment. Chapters 24, 25 and 38, on standing without a mediator and on the mark of the beast, are answered in Appendix A5, On the Seventh-day Adventists. *New in the upcoming Second Edition.*
 
 Winslett, Benjamin. "Temporal Salvation Through the Centuries." February 1, 2020. https://marchtozion.com/?p=649. A collection from writers who teach it, and the source for the Fulton Confession of Faith (1900) as quoted in Appendix A3, On Conditional Time Salvation. *New in the upcoming Second Edition.*
 

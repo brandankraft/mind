@@ -827,6 +827,36 @@ Quakers today run from evangelicals with pastors and hymnbooks to people who don
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Seventh-day Adventists" section, added in the Second Edition, December 2026 -->
+
+## On the Seventh-day Adventists
+
+*This section is new in the upcoming Second Edition.*
+
+The Adventists came out of William Miller's movement after Christ didn't return in 1844. I took up what they made of that date in Appendix A3, under the investigative judgment. This section is about the rest of it: the Sabbath, the prophetess, the food, and what all of it does to the gospel. I'm answering what their church teaches on paper and what Ellen White wrote. Plenty of Adventists today hold these things loosely, and some of them have hardly heard of them, so ask the one in front of you what he believes.
+
+Bob Higby called Adventism "a radical Methodist sect," and he said that keeping Saturday in place of Sunday was "a mere re-orientation of 'works.'"[^a5-bob-sda] I think that's right. The day on the calendar is the part that everybody notices, and it isn't the root of the trouble.
+
+On the day itself, they're more consistent than the people who argue with them. Their statement of beliefs says that the fourth commandment "requires the observance of this seventh-day Sabbath."[^a5-sda-sabbath] If that commandment still binds a Christian, then the Adventist has the right day, and the man who calls Sunday the Sabbath has to explain who moved it. In 2007 I asked a man like that, "Then why aren't you a 7th day adventist?"[^a5-brandan-sda]
+
+My answer to both of them is that the commandment was given to Israel. The Adventists trace the Sabbath back to creation, but Genesis says that God rested on the seventh day, and it never says that He told Adam to. Bob pointed out that nobody in Scripture keeps a Sabbath until the manna in Exodus 16.[^a5-bob-sabbath] Nehemiah says when Israel learned about it. God came down on Mount Sinai, *"And madest known unto them thy holy sabbath"* (Nehemiah 9:14). It was a shadow, and Christ is the rest (Appendix A1). *"Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days: Which are a shadow of things to come; but the body is of Christ"* (Colossians 2:16-17).
+
+Ellen White made the day into a test. She taught that Sunday was the sign of Rome's authority, "the mark of the beast." To be fair to her, she said that nobody receives the mark until the issue has been set plainly in front of him and he has to choose.[^a5-white-mark] But Paul said, *"One man esteemeth one day above another: another esteemeth every day alike. Let every man be fully persuaded in his own mind"* (Romans 14:5). He could never have written that if the day were going to separate the saved from the lost. Bob saw the difference between her and the apostles. They "NEVER expressed the judgmental and condemnatory attitude of the sect's 'prophetess.'"[^a5-bob-prophetess]
+
+The church says that White's writings "speak with prophetic authority," and it says that the Bible is still the standard that tests everything.[^a5-sda-prophecy] I'm glad for the second half. But once a prophetess has authority, people read the Book through her, and then it's hard for the Book to correct her. It's the same trouble I found with the inner light (Appendix A4).
+
+They also tell their people to stay away from the unclean foods in Leviticus. Taking care of your body is wise, and if a man wants to leave bacon alone, he's free to. But he's no holier for it. *"Neither, if we eat, are we the better; neither, if we eat not, are we the worse"* (1 Corinthians 8:8).
+
+They got one thing right that most of the church got wrong. They don't believe that the soul is immortal by nature, and I don't either (Appendix N). But they go on to say that the dead are unconscious until the resurrection, and Jesus told the thief, *"To day shalt thou be with me in paradise"* (Luke 23:43).
+
+Here is the root of it. White wrote that when Christ finishes His work in the heavenly sanctuary, the people living on the earth will have to "stand in the sight of a holy God without a mediator." They'll have to be ready for it by "the grace of God and their own diligent effort."[^a5-white-mediator] I can't think of anything more frightening to tell a believer. Hebrews says that Christ is *"able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them"* (Hebrews 7:25). *Ever* means that there will never be a day when I have to stand there without Him.
+
+Adventists will tell you that they believe in grace, and many of them mean it. But Bob used to say that "gospel language is not the gospel."[^a5-bob-language] Somebody once asked him how to warn people about Adventism, and he told him not to get caught up arguing over the side issues. He said that every false doctrine in it is "AUTOMATICALLY exposed when a person comes to know the biblical doctrine of salvation in Christ."[^a5-bob-exposed] So if an Adventist is sitting at your table, you can leave Saturday alone. Tell him that Christ sat down because the work was finished, and that he can rest every day of the week.
+
+**For further study:** Gen. 2:2-3; Ex. 16:22-30; Ex. 31:13-17; Lev. 11:1-8; Neh. 9:13-14; Mark 7:18-19; Luke 23:43; Acts 10:9-16; Rom. 14:1-6; 1 Cor. 8:8; Gal. 4:9-11; Col. 2:16-23; 1 Tim. 4:1-5; Heb. 4:9-10; Heb. 7:25; Heb. 10:11-14.
+
+<!-- ED2:END -->
+
 ## On the Great Commission and Itinerant Preaching
 
 *"Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you"* (Matthew 28:19-20).
@@ -944,6 +974,26 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-barclay-worship]: Barclay, *Apology*, Proposition 11. *New in the upcoming Second Edition.*
 
 [^a5-barclay-justification]: Barclay, *Apology*, Propositions 5, 7 and 8. *New in the upcoming Second Edition.*
+
+[^a5-bob-sda]: Bob Higby, post on the Pristine Grace forum, June 27, 2004, thread "Adventists, SDA, cult or cult not?" *New in the upcoming Second Edition.*
+
+[^a5-sda-sabbath]: Seventh-day Adventist Church, *28 Fundamental Beliefs*, no. 20, "The Sabbath." *New in the upcoming Second Edition.*
+
+[^a5-brandan-sda]: Brandan Kraft, post on the Pristine Grace forum, March 22, 2007, thread "The Sabbath." *New in the upcoming Second Edition.*
+
+[^a5-bob-sabbath]: Bob Higby, post on the Pristine Grace forum, February 10, 2009, thread "The Sabbath?" *New in the upcoming Second Edition.*
+
+[^a5-white-mark]: Ellen G. White, *The Great Controversy Between Christ and Satan* (1911), chapters 25 and 38. *New in the upcoming Second Edition.*
+
+[^a5-bob-prophetess]: Bob Higby, post on the Pristine Grace forum, March 31, 2004, thread "Does it matter?" *New in the upcoming Second Edition.*
+
+[^a5-sda-prophecy]: Seventh-day Adventist Church, *28 Fundamental Beliefs*, no. 18, "The Gift of Prophecy." *New in the upcoming Second Edition.*
+
+[^a5-white-mediator]: White, *The Great Controversy*, chapter 24. *New in the upcoming Second Edition.*
+
+[^a5-bob-language]: Bob Higby, post on the Pristine Grace forum, July 17, 2004, thread "Hey Everyone..." *New in the upcoming Second Edition.*
+
+[^a5-bob-exposed]: Bob Higby, post on the Pristine Grace forum, November 23, 2005, thread "Why is everyone going to church on SUNDAY?" *New in the upcoming Second Edition.*
 
 [^a5-brandan-raise]: Brandan Kraft, post on the Pristine Grace forum, May 14, 2002, thread "Please Stop Calling Prophets...Jezebel! (Despising Prophets and Prophesyings)." *New in the upcoming Second Edition.*
 

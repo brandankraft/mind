@@ -4856,6 +4856,11 @@
    {
     "phrase": "soul sleep. Present. The pronoun remains. Paul is Paul on the other",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "the dead are unconscious until the resurrection",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -8241,6 +8246,11 @@
     "phrase": "William Miller was a farmer who did the",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "The Adventists came out of William Miller's movement",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -9030,6 +9040,11 @@
     "phrase": "The man resting in Christ keeps a Sabbath that never ends",
     "section": "Appendix A1",
     "edition": 2
+   },
+   {
+    "phrase": "nobody in Scripture keeps a Sabbath until the manna",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -9127,6 +9142,17 @@
   "locations": [
    {
     "phrase": "People mix them up with the Shakers",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Seventh-day Adventism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Adventists came out of William Miller's movement",
     "section": "Appendix A5",
     "edition": 2
    }
