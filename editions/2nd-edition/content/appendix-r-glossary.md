@@ -2881,6 +2881,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Pre-propositional information.** Feelings. Information that arrives at the conscious mind before words can form. The amygdala fires before the reasoning cortex catches up. Feelings arrive before thoughts. Always. See Chapter 17.
 
+<!-- ED2:START -->
+
+**Preaching.** Telling people about Christ, from a pulpit or in a conversation. A great deal of the preaching in the Bible is two people talking, and Luke says that Philip *"preached"* to one man in a chariot (Acts 8:35). In that sense every believer is a preacher, though teaching in the church is a gift and an elder has to be able to do it. See Proclamation, Sermon, Participatory ecclesiology, Chapters 19 and 24, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Preceptive will / Will of precept.** God's expressed commands to creatures, distinguished from His decretive will (His eternal determination of all events). The preceptive will is often disobeyed, because creatures resist commands; the decretive will always comes to pass, because it IS the rendering. Both are God's will at different registers. This is not the Arminian or "two wills" attempt to soften unconditional election, which the framework rejects: God has one will, expressed at two levels. See Decretive will / Will of decree, Decree, Sovereignty, Chapter 5, and Appendix A3 (On the Two Wills of God).
 
 **Premillennialism.** The position (rejected) that Christ will return before a literal thousand-year reign. Puts the visible before the invisible. See Chapter 27.

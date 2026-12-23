@@ -313,9 +313,39 @@ None of this means a church can't give. *"Let him that is taught in the word com
 
 And the salary and the one-man rule grow up together. When one man is paid to do the ministry, everyone else learns that the ministry is his job. I wrote then, "Paying an elder can provide an excuse for the rest of the brothers to slack off from their responsibility to help their brothers because they can always say it's the pastor's job." The man who is paid to do all of it soon does all of it, and then he rules all of it. Fortner's salaried pastor and Fortner's captain of the ship are the same man. Peter told the elders to feed the flock *"not for filthy lucre, but of a ready mind"* (1 Peter 5:2). A man who works a trade all week and still shows up at the hospital, on the phone and in the Word has shown his mind is ready.
 
+The salary can change how he preaches, too. Plenty of pastors in small churches barely get by, and I'm not talking about them. But many pastors make a good deal more than the average person in the pews, and Fortner's rule would see to it: pay him at least the average, and then add to it. A man can live that way long enough to forget what it's like to wonder how he's going to put food on the table. He has no foreman, and hardly anybody ever tells him he's wrong. Then his preaching gets an air about it. It turns arrogant and condescending, and he scolds people for being tired when he doesn't know what wore them out. Jesus said of the scribes, *"they bind heavy burdens and grievous to be borne, and lay them on men's shoulders; but they themselves will not move them with one of their fingers"* (Matthew 23:4).
+
+You can see it in his clothes. The job pays for the expensive suits, the shoes and the ties, and he's the best-dressed man in the room every Sunday. There's no sin in a nice suit. But when one man always dresses above everybody else, people learn without being told that he's a different kind of Christian than they are. Rome does it with vestments, and we do it with a tailor. Jesus said, *"Beware of the scribes, which love to go in long clothing, and love salutations in the marketplaces, And the chief seats in the synagogues"* (Mark 12:38-39). James warned the church about giving the good seat to the man *"in goodly apparel"* while the poor man stands (James 2:2-3). It's worse when the man in the goodly apparel is the one behind the pulpit, because then the clothes are preaching too. They say that there are clergy and there are laymen, and the New Testament only has brethren (Matthew 23:8).
+
+And look at who's paying for it. The suit, the nice house and the light bill all come out of the plate, and a lot of what's in the plate came from people who are behind on their own light bill. Ezekiel said it to the shepherds of Israel: *"Ye eat the fat, and ye clothe you with the wool, ye kill them that are fed: but ye feed not the flock"* (Ezekiel 34:3). The next thing Jesus said about those scribes in the long clothing was that they *"devour widows' houses"* (Mark 12:40). Then He sat down across from the treasury and watched a poor widow put in two mites, *"even all her living"* (12:44). That story usually gets preached to get people to give more. I'd like to hear it preached to the man who lives on what she gave.
+
+Maybe if he had to work hard for a tough employer, he wouldn't be so hard on the people he preaches to. A job won't make a proud man humble, because only the Spirit does that. But it would put him back where his people live. Paul could say, *"Even unto this present hour we both hunger, and thirst,"* and that he worked with his own hands (1 Corinthians 4:11-12). And the Lord Himself was known in His hometown as *"the carpenter"* (Mark 6:3). He is *"touched with the feeling of our infirmities"* (Hebrews 4:15), and nobody who came to Him worn out ever got scolded for it.
+
 I've worked for a living my whole life and written this book at night. For the past several months I've preached on Wednesday nights, and I won't accept anything for it, because my conscience won't let me. If a door ever closes, I'll go on preaching on my podcast for nothing, and this book will stay free. I want to build up the church of God, not live off it. I think I understand a little of how Paul felt when he wrote, *"I seek not yours, but you,"* and *"I will very gladly spend and be spent for you; though the more abundantly I love you, the less I be loved"* (2 Corinthians 12:14-15).
 
-**For further study:** Acts 18:1-4; Acts 20:17-35; 1 Cor. 4:12; 1 Cor. 9:1-18; 2 Cor. 11:7-10; 2 Cor. 12:13-15; Gal. 6:6; Phil. 4:10-19; 1 Thess. 2:9; 2 Thess. 3:7-10; 1 Tim. 5:17-18; 2 Tim. 2:4; 1 Pet. 5:2.
+**For further study:** Ezek. 34:2-4; Matt. 23:1-12; Mark 6:3; Mark 12:38-44; Acts 18:1-4; Acts 20:17-35; 1 Cor. 4:11-12; 1 Cor. 9:1-18; 2 Cor. 11:7-10; 2 Cor. 12:13-15; Gal. 6:6; Phil. 4:10-19; 1 Thess. 2:9; 2 Thess. 3:7-10; 1 Tim. 5:17-18; 2 Tim. 2:4; Heb. 4:15; James 2:1-4; 1 Pet. 5:2.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Preaching" section, added in the Second Edition, December 2026 -->
+
+## On Preaching
+
+*This section is new in the upcoming Second Edition.*
+
+When most of us hear the word *preaching*, we picture a man behind a pulpit or a man yelling at people on a street corner. The Bible has sermons in it. Jesus preached one on a mountain, and Peter preached one at Pentecost. But a great deal of the preaching in the Bible is two people talking.
+
+Jesus sat down tired on a well and asked a woman for a drink of water, and by the end of the conversation He had told her who He was (John 4:6-26). Nicodemus came at night with his questions, and out of that talk we got *"For God so loved the world"* (John 3:16). On the road to Emmaus, He asked two sad men what they were talking about (Luke 24:17). Then He walked along with them and *"expounded unto them in all the scriptures the things concerning himself"* (24:27). In 2005 I wrote on my forum, "I personally believe most teaching is done through conversation," and I pointed out that Jesus didn't carry a pulpit around with Him.[^a5-brandan-conversation]
+
+Luke uses the word *preached* for this. Philip ran up to a chariot and asked a man, *"Understandest thou what thou readest?"* (Acts 8:30). The man asked him to climb up and sit down. Then Philip *"began at the same scripture, and preached unto him Jesus"* (8:35). That was one man in a chariot with one other man, and it started with a question. Even Peter's sermon at Pentecost ended with the crowd talking back: *"Men and brethren, what shall we do?"* (Acts 2:37).
+
+And look at who was doing it. When the church at Jerusalem was scattered, the apostles stayed behind (Acts 8:1), and *"they that were scattered abroad went every where preaching the word"* (8:4). Those were ordinary people who had lost their homes, and they talked about Christ wherever they landed. In that sense every believer is a preacher. You do it over the fence, on a lunch break, at a hospital bed, or in the car with your son. Moses told fathers to talk about God's words *"when thou sittest in thine house, and when thou walkest by the way"* (Deuteronomy 6:7). The woman at the well went back to town and said, *"Come, see a man, which told me all things that ever I did"* (John 4:29), and many of the Samaritans believed on Him because of what she said (4:39).
+
+That doesn't make everybody an elder. An elder has to be *"apt to teach"* (1 Timothy 3:2), some have a gift for it that others don't, and I hold to what I said about teaching in the church in Chapter 24. But nobody needs an office to tell a friend about Christ.
+
+If you do stand up in front of people, it ought to sound like the same man talking. Take a passage and let it pick the subject, so that you can't ride your favorite doctrine every week. Find Christ in it. Give them what they can carry home. Remember that they worked all day. Don't send them off with a list of things to do, because a list never gave anybody rest. And when you're done, let them talk. That may be where the best preaching of the night happens.
+
+**For further study:** Deut. 6:4-9; Neh. 8:8; Luke 24:13-35; John 3:1-21; John 4:4-42; Acts 2:37-41; Acts 8:1-4; Acts 8:26-40; Acts 17:17; Acts 18:26; Col. 4:5-6; 1 Tim. 3:2; 2 Tim. 4:2; 1 Pet. 3:15.
 
 <!-- ED2:END -->
 
@@ -1046,6 +1076,8 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-spurgeon-deaconess]: C. H. Spurgeon, "Helps," *Metropolitan Tabernacle Pulpit*, no. 777, on 1 Corinthians 12:28; and "Romans, But Not Romanists," *Metropolitan Tabernacle Pulpit*, no. 1113, on Romans 16:1. *New in the upcoming Second Edition.*
 
 [^a5-fortner-support]: Fortner, *The Church of God*, "The Financial Support of the Gospel Ministry," 209-215. *New in the upcoming Second Edition.*
+
+[^a5-brandan-conversation]: Brandan Kraft, post on the Pristine Grace forum, July 5, 2005, thread "Mission Agencies and Parachurch organizations." *New in the upcoming Second Edition.*
 
 [^a5-brandan-tents]: Brandan Kraft, post on the Pristine Grace forum, September 28, 2002, thread "What is the Church?" *New in the upcoming Second Edition.*
 
