@@ -465,11 +465,23 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Calminian.** A joke name for somebody who tries to be a Calvinist and an Arminian at once, usually by keeping free will at the start and eternal security at the end. See Arminianism, Calvinism, and Free will. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Calvin, John.** French Reformer (1509-1564), pastor in Geneva and author of the *Institutes of the Christian Religion*. Every Reformed system compared in Appendix I stands downstream of him. He called the decree of the fall "dreadful," refused to soften it into "bare permission," held one covenant of grace in two administrations, and taught that faith is "a firm and sure knowledge of the divine favor." The framework keeps his soteriology and replaces the realist ground he built it on. See Calvinism, Sensus divinitatis, Dort, Synod of, Appendix I, and Chapter 27. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 **Calvinism.** The theological tradition associated with the sovereignty of God, unconditional election, and particular redemption. The author holds many Calvinist positions but identifies as campless. See Preface.
+
+<!-- ED2:START -->
+
+**Campbellism.** The teaching of Alexander Campbell (1788-1866), whose followers became the Churches of Christ and the Disciples of Christ, that a believer is baptized in order to receive the forgiveness of sins. Rejected. See Baptismal regeneration and Chapter 22. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Campless.** The author's term for his theological identity. Belonging to no camp, signing no confession, following no tradition uncritically. Truth-based, never group-based. See Preface.
 
@@ -565,6 +577,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Churchianity.** Devotion to the church as an institution, with its buildings, programs and officers, in the place where Christ belongs. A favorite word on the author's old forum. See Ekklesia, Two-class Christianity, Chapter 23, and Appendix N, Costume 7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Circular reasoning.** In the framework, not a logical fallacy but the inevitable shape of a system in which God is the substrate. Every chain of reasoning eventually leads back to God because He is the ground of all being. See Chapter 2.
 
 **Civil law.** The judicial code given to national Israel. Like the ceremonial law, the framework denies it the status of a standing category the believer is partly under. It ended in Christ with the whole law. Questions of justice and government are handled under God's sovereignty over the nations (Genesis 9:6, Romans 13), not by reviving a Mosaic civil code. See Tripartite division of the law, Moral law, Ceremonial law, and Chapter 20 and Appendix A8.
@@ -597,7 +615,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Common bounty.** The framework's replacement term for "common grace." God's provision to the wicked is not grace or love but the sustaining of the creation for the sake of the elect. Every day of the wicked man's provision is another day of accumulating judgment. See Chapter 19.
 
+<!-- ED2:START -->
+
+**Common fall.** The teaching that the elect and the reprobate all fell together in Adam. Bob Higby fought it for years on the author's old forum. Rejected. God authors each person directly, and nobody needs a common fall to be born a sinner. See Federal headship, Original sin, Two seeds, and Chapter 11. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Common grace.** The doctrine (rejected in this book) that God loves all people in some general sense, sending rain and sunshine as expressions of His love even for the reprobate. The framework holds that rain on the wicked is the increase of wrath, not grace. See Chapter 19 and Appendix A3.
+
+<!-- ED2:START -->
+
+**Common wrath.** Bob Higby's name for the teaching that God's wrath rests on the elect until they believe. He called it the counterpart of common grace. Rejected. God never hated His people. See Common grace, Justification from eternity, and Chapter 15. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Communicatio idiomatum.** The Christological rule that what is true of either nature may be predicated of the one Person. Because the Person who suffered and died IS God, the older theologians were right to say God died on the cross and right to say God cannot suffer, at the same time. The framework holds the rule and names the architecture beneath it: one Person operating at two layers, the divine sustaining and the human bearing. See Hypostatic union, Divine impassibility, Chalcedonian Definition, and Chapter 6 and Appendix A1.
 
@@ -757,11 +787,23 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Dead Sea Scrolls.** Ancient Jewish manuscripts discovered near Qumran in 1947, containing predestinarian theology predating Christ by two centuries. Evidence that sovereign grace theology is the original Hebrew theology. See Prologue and Chapter 9.
 
+<!-- ED2:START -->
+
+**Decisionism.** The belief that a person is saved by making a decision for Christ, by walking an aisle or praying a prayer. Also called easy believism. See Altar call, Evangelism, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Decree.** God's eternal, immutable decision. Not a plan that might change. A settled, comprehensive, supralapsarian determination of all events from first frame to last. See Chapter 5.
 
 **Decrees of God.** See *Decree*. The plural names the same reality the framework treats under one head: God's eternal, supralapsarian determination of all events from the first frame to the last, planned from the end backward. See Decree, Supralapsarianism, Equal ultimacy, and Chapter 5.
 
 **Decretive will / Will of decree.** God's eternal, immutable will of determination, distinguished from the preceptive will (His expressed commands to creatures). The decretive will always comes to pass because it IS the rendering. The preceptive will is often disobeyed because creatures resist commands. Both are God's will at different registers. See Preceptive will / Will of precept, Chapter 5, and Appendix A3 (On the Two Wills of God).
+
+<!-- ED2:START -->
+
+**Definite atonement.** See *Particular redemption*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -845,6 +887,18 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Doctrinal regeneration.** The teaching that God gives a man the new birth through sound doctrine, so that nobody is born again until he understands the gospel. The framework calls the gospel the occasion and the Spirit the cause. The flash comes beneath a man's understanding, and the understanding follows. See Immediate regeneration, Duty knowledge, Chapter 16, and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Doctrines of grace.** The older and warmer name for the five points: total depravity, unconditional election, particular redemption, irresistible grace, and the perseverance of the saints. The framework holds all five. Knowing them isn't what saves a man. See TULIP, Sovereign grace, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Dodd, C. H.** British New Testament scholar (1884-1973) who taught "realized eschatology" in *The Parables of the Kingdom* (1935): the kingdom came in Jesus' ministry, and the future coming was added later by the church. The framework agrees that the kingdom is spiritual and present, and rejects the rest, because the same Jesus is coming back (Acts 1:11). See Chapter 27. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -858,6 +912,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Double imputation.** The two-direction transfer the cross accomplished: the sin of the elect imputed to Christ, the righteousness of Christ imputed to the elect. Both reckonings sovereign, both eternal in the decree, both rendered at Calvary and in conversion. 2 Corinthians 5:21 in compressed form. See Chapter 15 and Appendix A1.
+
+<!-- ED2:START -->
+
+**Double predestination.** The teaching that God predestined some to life and others to destruction, and that both were His decision. The framework holds it without softening either half. See Equal ultimacy, Reprobation, Preterition, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Double-slit experiment.** The quantum mechanics experiment demonstrating that particles behave like waves when unobserved and like particles when observed. Evidence that the rendering engine renders on demand. See Chapter 3 and Appendix H.
 
@@ -896,6 +956,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Eastern Orthodox Church.** The communion of self-governing churches, among them Constantinople, Antioch, Russia, Greece and Romania, that honors the Ecumenical Patriarch of Constantinople as first among equals. It parted from Rome in the schism usually dated 1054. It is a different body from the Oriental Orthodox, the Coptic, Armenian, Syriac and Ethiopian churches, which parted from both after Chalcedon in 451. The framework agrees with the Orthodox that heaven and hell are one reality experienced two ways (Chapter 28), and it rejects the ground they give for it, a human disposition, because the difference was authored. It rejects their sacramental system, their icons and their Holy Tradition, and it holds that the filioque dispute that divided them from Rome was a category error on both sides (Appendix A1). See Oriental Orthodox, Coptic Orthodox Church, Filioque, Theosis (deification), Divine Liturgy, and Icon. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Easy believism.** See *Decisionism*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1145,6 +1211,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Fatalism.** The belief that nothing a man does matters, because what will be will be. Sovereignty says that everything matters, because the Author wrote it all. See Fate, Sovereignty, and Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Fate.** The Stoic teaching that everything happens by a chain of causes inside nature. The framework rejects it. God isn't the order of the world. He made the world, and what He decreed for His people was adoption (Ephesians 1:5). See Providence and Chapter 5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1297,6 +1369,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Freewillism.** The belief that a sinner's own choice makes the difference in his salvation. The man who holds it is a freewiller. The author came out of it, hates the doctrine, and loves the people who are still in it. See Free will, Arminianism, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Fudge, Edward.** American theologian and lawyer (1944-2017) whose *The Fire That Consumes* built the modern case that the wicked are finally destroyed. The framework says that his destruction texts carry more weight than the immortal soul ever did, and that they land on the curse and on death. They never reach the thought that God goes on thinking. See Annihilationism, Second death, Two-consequences position, and Chapter 28. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1380,6 +1458,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Gospel.** See *Euangelion*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Gospel regeneration.** See *Immediate regeneration* and *Doctrinal regeneration*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1561,6 +1645,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**High grace.** The forum's name for Calvinism that holds supralapsarianism and rejects common grace and the free offer. *Low grace* was the name for Calvinism that keeps them. The author used both. High grace can still make a gate out of knowledge. See Hyper-Calvinism, Neo-Gnosticism, and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Higher calling.** The belief that church work is holier than other work. The framework rejects it as a Platonic costume, because God authored the carpenter's bench and the pulpit alike. See Costume (Platonic) and Appendix N, Costume 27. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1652,6 +1742,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Hyper-Calvinism.** A label applied by critics (notably Phil Johnson in 2005 against Pristine Grace) to theological systems that hold divine sovereignty at its sharpest: equal ultimacy, denial of the well-meant offer, denial of duty faith. The author's response when the label was pinned on him was, *"Hyper-Calvinism is the Truth!"* The framework owns the label when it names sharp sovereignty and rejects it when it is weaponized to dismiss the system without engagement. Scripture teaches what the label caricatures. See Chapter 19 and Appendix K.
+
+<!-- ED2:START -->
+
+**Hypo-Calvinism.** Less than Calvinism, from the Greek for "under." It was coined as an answer to the charge of hyper-Calvinism, and the author used it for Amyraldianism. See Amyraldianism and Hyper-Calvinism. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Hypostasis.** Greek word in Hebrews 11:1, meaning "standing under," a foundation. Faith IS the hypostasis. Faith is not a step toward assurance; faith is the assurance itself. See Chapter 21.
 
@@ -1758,6 +1854,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Information theory.** The study of information as a fundamental quantity. The framework affirms that reality is fundamentally informational and names the source a personal Mind: where Wheeler said "it from bit," the framework says bit from God. Information requires a processor, and a processor without agency is a contradiction; the regress ends in a mind or it never ends. Physics here is confirmation, not proof -- the theology was there first. See It from bit, Quantum mechanics, Rendering engine, Simulation hypothesis, and Chapter 3 and Appendix H.
 
 **Infralapsarianism.** The doctrine (rejected) that God's decree to save and damn comes after the decree to permit the fall. The framework holds this is selection, not election. See Chapter 5.
+
+<!-- ED2:START -->
+
+**Infusionism.** Bob Higby's name for the teaching that God makes each soul as a pure spirit and then puts it into a body. Rejected. God thinks one whole person. See Creationism (of the soul), Dichotomy, Renderingism, and Chapter 11. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Inherited guilt.** The doctrine that Adam's guilt is legally imputed to all his descendants through federal headship, so that all are born already condemned in him. The framework rejects it. *"The son shall not bear the iniquity of the father"* (Ezekiel 18:20). Guilt is not transmitted down a legal line from a representative; each person is authored sinful directly by God and answers for his own sin, not Adam's. What the tradition explains by inheritance the framework reads as direct authorship. See Federal headship, Original sin, Inherited sin (original pollution), Adam created sinful (not righteous), and Chapter 11.
 
@@ -1985,6 +2087,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Landmarkism.** A movement among Baptists in the South in the 1850s, led by J. R. Graves, which taught that only Baptist churches are true churches and that they go back in an unbroken line to the apostles. Rejected. See Trail of Blood, The, Apostolic succession, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Last rites.** The rites Rome gives to the dying: confession, the anointing of the sick (formerly called extreme unction), and a last communion called viaticum. The Orthodox and Oriental churches also anoint the sick as one of their mysteries. The framework rejects the anointing as a sacrament. James gave the oil and the prayer to the ordinary elders of every church, the oil was the medicine of the day, and no rite at a deathbed adds anything to a salvation that was finished before the man was born. See Seven sacraments, Penance, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2078,6 +2186,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Lovingkindness.** See *Hesed*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Low grace.** See *High grace*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2201,6 +2315,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **MCT (Modified Covenant Theology).** The theological system named by the author, built on the framework of this book. Distinct from Covenant Theology, Dispensationalism, and New Covenant Theology. See Appendix C.
 
+<!-- ED2:START -->
+
+**Means of grace.** The usual name for preaching, prayer, and the ordinances as the channels through which God gives grace. God does use them, and He is the cause every time. See Providential grace, Sacrament, and Immediate regeneration. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Mediator.** The one Person who stands between God and man and joins them, because He is both. *"For there is one God, and one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5). The framework needs no go-between in the sense of a third party negotiating across a gap, because the Author did not send a delegate -- He stepped into the rendering Himself. The Mediator is the Author as character, the single point where the infinite Mind and the finite creature meet in one Person. See Christology, Incarnation, Hypostatic union, Solus Christus, and Chapter 6.
 
 <!-- ED2:START -->
@@ -2295,6 +2415,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Monophysitism.** From Greek *mono* (only) and *physis* (nature). The strict-sense doctrine, associated with Eutyches and condemned at Chalcedon in 451, that Christ's human nature was swallowed up by the divine. An actual heresy. Historically distinct from Cyril of Alexandria's miaphysite formulation, despite the conflation in older polemics. The Oriental Orthodox communions are miaphysite, not monophysite. See Eutyches, Miaphysite Christology, and Appendix A1.
 
+<!-- ED2:START -->
+
+**Montanism.** A second-century movement in Asia Minor around Montanus and two prophetesses, Priscilla and Maximilla, who claimed that the Spirit was giving new revelation through them. Tertullian joined it. See Tertullian, Cessationism, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Moral argument.** The classical argument that objective morality requires God as its ground. The framework affirms the premise and refuses the packaging. Morality is real and does point to God -- the materialist borrowed it from the Christian framework and forgot where it came from -- but the framework will not run it as a neutral proof that reasons an autonomous man up to God across common ground. There is no neutral ground. The moral law is grounded in the Author's nature, not discovered by a will already in rebellion. See Presuppositionalism, Classical apologetics, Natural law, Ontological argument, and Chapter 25.
 
 **Moral law.** The traditional category, usually the Ten Commandments, held by the Reformed tradition to remain binding on the believer as a rule of life. The framework denies it that standing. The believer is dead to all the law by the body of Christ (Romans 7:4), the Decalogue included; Paul's own example of the law that produced sin is the tenth commandment (Romans 7:7). The content of God's righteousness does not change, but it is no longer an external code over the believer: the Spirit produces the same obedience the law demanded, without the law. The rules are the same; the delivery system is entirely different. Christ is the rule. See Tripartite division of the law, Third use of the law, Antinomianism, Liberty (Christian), and Chapter 20.
@@ -2382,6 +2508,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Neo-Gnosticism.** The author's name, from a 2020 article, for the teaching among some sovereign grace men that a person must know the gospel well enough, and say it correctly enough, to be counted saved. It keeps the old Gnostics' belief that a man is saved by what he knows, and leaves behind their contempt for the body. He now calls the same thing duty knowledge. Rejected: it puts a man's understanding where the freewiller puts his choice. See Gnosticism, Duty knowledge, Carpenterism, Gatekeeping, Appendix A10, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Neonomianism.** "New law." The teaching that the gospel is an easier law, and that a man's faith and sincere obedience are the righteousness it asks for. Rejected. The righteousness is Christ's. See Marrow Men, Legalism, Imputation, and Chapter 20. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2853,6 +2985,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Reconstructionism.** See *Theonomy*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Recursion.** A programmer's term for a definition or function that refers to itself instead of reaching outward to something else. The framework uses it for God's self-existence. *"I AM THAT I AM"* is a recursive definition, and God's knowledge of Himself is recursion held complete in one timeless act. A finite machine that recurses without end overflows its stack, but God has no stack, because there is no time in God. The Trinity is mutual recursion: *"I am in the Father, and the Father in me"* (John 14:11). Contrasted with Regress. See Self-known and Chapter 6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2973,7 +3111,25 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Sabbath.** The seventh day, on which Israel was commanded to rest. Christ is the believer's Sabbath. The day was a rendering of the rest that is in Him (Hebrews 4:9-10), and the obligation ended with the law, so no day is required of a believer. See Shadow of things to come, Liberty, Chapter 21, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Sabellianism.** The third-century teaching that Father, Son, and Spirit are not distinct Persons but successive modes of one Person. Rejected. See Modalism, Trinity, and Appendix A1.
+
+<!-- ED2:START -->
+
+**Sacerdotalism.** The belief that grace comes to people through the hands of a priest. Rejected. There is one Mediator (1 Timothy 2:5). See Mediator, Sacrament, and Ex opere operato. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Sacralism.** The joining of church and state, so that everyone born in the land belongs to the church, and the sword guards its doctrine. Rejected. See Constantine, Christian nationalism, Manz, Felix, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Sacrament.** In the framework, a visible rendering at this resolution of an invisible substance that exists at the eternal resolution. The marriage bed renders the union of Christ and the church (Eph 5:31-32). The Lord's Supper renders the eschatological feast. Pleasure rendered in covenant renders the joy of the marriage supper of the Lamb. The sacrament does not BECOME the substance. The sacrament does not CAUSE the substance. The sacrament POINTS to it. Distinguished from the Roman Catholic doctrine of efficient sacramental causation and from bare memorialism. See Chapter 10 and Appendix N Closing Note.
 
@@ -3219,6 +3375,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Soul sleep.** The belief that the dead are unconscious until the resurrection. The framework rejects it. The elect dead are conscious and at rest with the Lord -- *"absent from the body, and... present with the Lord"* (2 Corinthians 5:8), and to the thief, *"To day shalt thou be with me in paradise"* (Luke 23:43), today and not someday. Death is a seam in the filmstrip, not a blackout. The pronoun survives: Paul is still Paul on the far side. See Filmstrip, Glorification, Second coming of Christ, and Chapter 28 and Appendix A6.
 
+<!-- ED2:START -->
+
+**Sovereign grace.** The teaching that salvation is God's work from beginning to end, given to the people He chose, with nothing in them making the difference. It is also the name for the churches and preachers who hold it, and this book came out of that world. See Doctrines of grace, Monergism, Election, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Sovereignty.** God's absolute rule over all that is, read in the framework as authorship rather than permission. Every event in history was authored by God before it happened -- authored, not permitted, not foreseen, not responded to. "Permission" is sovereignty with plausible deniability, and God needs no deniability; He creates even evil (Isaiah 45:7), though ordained never means approved. Sovereignty produces the other attributes: the authorship produces the omnipotence, the sovereignty produces the omniscience. And it is never bare power -- it is held inside personal covenants of love, or it would be a cold and terrifying system, which is not the God of the Bible. See Absolute predestination, Decree, Authorship, Supralapsarianism, Equal ultimacy, Personal covenants of love, and Chapters 1 and 5.
 
 **Special revelation.** God's self-disclosure in His Word and supremely in Christ -- the source from which the framework's whole sentence is derived. Distinguished from general revelation not by greater clarity to a neutral mind (there is no neutral mind) but by being the ontological ground itself: not an axiom merely assumed and not nature read autonomously, but the Word the rendering is a rendering of. See General revelation, Sola Scriptura, Self-authentication, Presuppositionalism, and Chapters 25 and 26 and Appendix I.
@@ -3248,6 +3410,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Strauss, David Friedrich.** German theologian (1808-1874) who treated the miracles of the Gospels as myths. See Hegel, G. W. F., and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Submersionism.** Bob Higby's name for the rule that only immersion counts as baptism. The framework says that the mode is not the substance. See Baptism, Spirit baptism, and Chapter 22. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3337,6 +3505,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Theology proper.** The doctrine of God Himself -- His existence, nature, attributes, and triune being. In the framework every attribute is a derivation of the one sentence rather than a list assembled from outside: the sovereignty produces the omniscience, the authorship produces the omnipotence, the timelessness produces the eternity, the covenant produces the love. See Divine attributes, Trinity, Aseity, Sovereignty, Divine simplicity, and Appendix A1.
 
+<!-- ED2:START -->
+
+**Theonomy.** The teaching that the civil laws of Moses still bind the nations. Christian Reconstructionism is the movement built on it. Rejected, because the believer is dead to all of the law, and Christ's kingdom is not of this world. See Bahnsen, Greg, Christian nationalism, Civil law, and Chapter 20. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Theophany.** A visible, physical appearance of God before the incarnation. The Angel of the LORD in the Old Testament is the primary example -- not a created angel, but God Himself rendered into the physical scene. In the framework, theophanies are previews of the incarnation: the Author stepping briefly into His own story before the permanent entry at Bethlehem. See Chapter 6.
 
 **Theopneustos.** Greek word in 2 Timothy 3:16, "God-breathed." Scripture is breathed out by God through human authors under the Spirit's direction. See Appendix A1.
@@ -3405,6 +3579,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Trail of Blood, The.** J. M. Carroll's booklet of 1931, which runs a line of Baptist churches all the way back to the beginning and counts groups like the Montanists and the Donatists in it. The framework rejects the line. God has always kept a remnant, and He doesn't need an unbroken row of churches to do it. See Landmarkism, Apostolic succession, Donatism, Montanism, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Transfiguration.** The scene on the mountain where Jesus *"was transfigured before them: and his face did shine as the sun"* (Matthew 17:2), with Moses and Elijah talking with Him about His decease at Jerusalem. The Greek word is *metamorphoo*, which the New Testament uses four times: twice for this mountain, and twice for the believer (Romans 12:2; 2 Corinthians 3:18). In the framework it is the higher resolution rendering shown before the cross. Nothing was added to Christ. The rendering stopped subtracting for a little while, and three men were allowed to see the glory His flesh had veiled. See Hesychasm, Kenosis, and Chapter 29. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3436,6 +3616,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Trinity.** One God in three persons. In the framework: one Mind with three personal perspectives on one body of knowledge. See Chapter 6.
 
 **Tripartite division of the law.** The construction (rejected) dividing the Mosaic law into moral, ceremonial, and civil. Paul never makes this division. The believer is dead to all the law. See Chapter 20.
+
+<!-- ED2:START -->
+
+**Tritheism.** The belief in three Gods. The framework confesses one Mind in three persons. See Trinity, Modalism, and Chapter 6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Trivium.** Grammar, logic, rhetoric. The classical education model that mirrors the Spirit's pedagogy: load the data (grammar), find the patterns (logic), produce the output (rhetoric/faith). See Chapter 16.
 
@@ -3485,6 +3671,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Union with Christ.** The believer's real and ontological oneness with the risen Christ. In the framework, union with Christ is not a separate doctrine added to justification; it IS the name for the Author's thought that includes both the believer and Christ in one indivisible content. That thought is eternal, and so is the union. Justification, sanctification, and glorification are all aspects of the one union rendered across the filmstrip. *"I in them, and thou in me, that they may be made perfect in one"* (John 17:23). See Mystical union, Eternal vital union, Chapters 15 and 22, and Appendix A7.
 
+<!-- ED2:START -->
+
+**Unitarianism.** The belief that God is one person, so that Jesus is not God. Rejected. See Trinity, Socinianism, Arius / Arianism, and Chapter 6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Universal atonement.** The doctrine (rejected) that Christ died for all people. An atonement that saves only some of its intended targets is a failure. See Chapters 12 and 15.
 
 **Universalism.** The belief that all people are finally saved. The framework rejects it as the denial of the two seeds. The elect were authored for mercy and the reprobate are *"the vessels of wrath fitted to destruction"* (Romans 9:22); the reprobate do not cease to exist and are not reconciled, but remain under shame and contempt in the presence they refused. Universalism is grace with no object -- a salvation that saves everyone saves no one in particular, and erases the very election that makes grace grace. See Two seeds, Reprobation / the reprobate, Vessels of wrath and vessels of mercy, Limited atonement, Chapter 28, and Appendix A3.
@@ -3520,6 +3712,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Vessels of wrath and vessels of mercy.** The language of Romans 9:22-23 for the two ontological categories of humanity: *"the vessels of wrath fitted to destruction"* and *"the vessels of mercy, which he had afore prepared unto glory."* Not moral grades earned within a life but the nature each was authored to be. The framework reads them as the two seeds under another figure. See Seed of the serpent / Seed of the woman, Two seeds, Reprobation, Election, and Chapter 12.
 
 **Virgin birth.** The Author entering the story by bypassing normal biological mechanisms. The Author's signature declaring this character has a different origin. See Chapter 6.
+
+<!-- ED2:START -->
+
+**Visible and invisible church.** The common distinction between the organized church on earth and the whole number of the elect. The framework rejects it as an invention. Scripture knows one church, the body of Christ, made up of every regenerate believer. See Ekklesia, Ecclesiology, and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
