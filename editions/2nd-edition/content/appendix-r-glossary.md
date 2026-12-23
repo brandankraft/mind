@@ -605,6 +605,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Coffin, Levi.** Quaker shopkeeper (1798-1877) who sheltered runaway slaves on the Underground Railroad with his wife Catharine, first at Newport, Indiana, and later in Cincinnati. See Quakers, Slavery, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Collapse / Collapsed thought.** The process by which God's eternal, timeless thought is expressed in temporal, sequential experience. The invisible becoming visible. The eternal becoming temporal. The substance becoming the ceremony. See Chapter 2.
 
 <!-- ED2:START -->
@@ -1393,6 +1399,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Garrett, Thomas.** Quaker of Wilmington, Delaware (1789-1871), who helped Harriet Tubman bring slaves out of Maryland and was fined heavily for helping runaways. See Quakers, Tubman, Harriet, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Gatekeeping.** The practice of standing at the door of fellowship and deciding who belongs to Christ based on doctrinal vocabulary rather than fruit. Distinguished from heresy hunting (which is offensive -- going out to find error) in that gatekeeping is defensive -- controlling who gets in. The framework rejects both. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. The Spirit has root access. The gatekeeper does not. See Chapter 30 and Appendix A10.
 
 <!-- ED2:START -->
@@ -1867,7 +1879,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Inner light.** The Quaker teaching, from George Fox and Robert Barclay, that the Spirit's voice within a man is the first rule of faith, with the Scriptures "a secondary rule, subordinate to the Spirit." The framework holds that the Spirit inside says what the Book outside says, and that when a voice and the Book disagree, the Book wins (Isaiah 8:20). See Appendix A4.
+**Inner light.** The Quaker teaching, from George Fox and Robert Barclay, that the Spirit's voice within a man is the first rule of faith, with the Scriptures "a secondary rule, subordinate to the Spirit." The framework holds that the Spirit inside says what the Book outside says, and that when a voice and the Book disagree, the Book wins (Isaiah 8:20). See Quakers and Appendix A4.
 
 <!-- ED2:END -->
 
@@ -2943,6 +2955,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Quakers.** The Religious Society of Friends, which began in England in the 1600s with George Fox. A judge gave them the name in 1650 because Fox told him to tremble at the word of the Lord, and they took the name Friends for themselves. The framework commends their silence, their stand for liberty of conscience, and the help that many of them gave to runaway slaves. It rejects their teaching on the inner light, on a saving light in every man, on justification by a birth within, and on perfection in this life, and it keeps the water and the bread that they gave up. See Inner light, Coffin, Levi, Garrett, Thomas, Tubman, Harriet, Chapter 22, and Appendices A4 and A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Quantum mechanics.** The branch of physics dealing with subatomic particles. In the framework, quantum phenomena behave as idealism predicts: reality is information rendered by a Mind. See Chapter 3 and Appendix H.
 
 **Quarantined.** The framework's term for the final state of demons and Satan. Not destroyed, not annihilated, but isolated, still existing in a contained environment, unable to affect the clean system. See Chapter 12 and Appendix A2.
@@ -3274,6 +3292,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Shadow of things to come.** Paul's phrase in Colossians 2:17 for the holy days and sabbaths that pointed to Christ and ended in Him. Hebrews says the same of the priesthood, the tabernacle and the sacrifices. Marriage is also a picture of Christ and the church, but Scripture never calls it a shadow, and the framework holds that it is kept in the new creation and made new. See Type, Antitype, One-flesh union, Chapter 9, and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Shakers.** The United Society of Believers in Christ's Second Appearing, a group that came out of the Quakers in England around 1747 and came to America with Ann Lee in 1774. The name comes from their shaking in worship. They gave up marriage and taught that Christ had made His second appearing in Ann Lee. The framework rejects both. Marriage is God's gift, and Christ will come again bodily, where every eye will see Him (Revelation 1:7). See Quakers, Second coming of Christ, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3628,6 +3652,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Trott, Samuel.** Old School Baptist preacher who opened the Black Rock meeting of 1832 with a sermon and helped write its Address. He died in 1866. See Black Rock Address, Old School Baptists, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Tubman, Harriet.** American woman (died 1913) who escaped slavery in Maryland in 1849 and went back again and again to bring others out. The Quaker Thomas Garrett helped her on many of those trips. See Garrett, Thomas, Quakers, Slavery, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

@@ -4717,6 +4717,11 @@
     "phrase": "Slavery is a terrible evil",
     "section": "Appendix A8",
     "edition": 2
+   },
+   {
+    "phrase": "In 1688 four men at Germantown, Pennsylvania",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -9068,6 +9073,61 @@
    {
     "phrase": "when I was coming out of freewillism and into sovereign grace",
     "section": "Appendix A3",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Quakers",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Quakers came out of England in the 1600s, with George Fox",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Coffin, Levi",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Levi Coffin and his wife Catharine took in more than a hundred",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Garrett, Thomas",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Thomas Garrett, a Quaker in Wilmington, Delaware",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Tubman, Harriet",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Harriet Tubman had help from them too",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Shakers",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "People mix them up with the Shakers",
+    "section": "Appendix A5",
     "edition": 2
    }
   ]

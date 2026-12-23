@@ -512,6 +512,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ecclesiastes 1:2 - Ch. 26
 - Ecclesiastes 3:11 - Ch. 4, Ch. 6 (Ed. 2), App. A3
 - Ecclesiastes 4:10 - App. A7 (Ed. 2)
+- Ecclesiastes 5:2 - App. A5 (Ed. 2)
 - Ecclesiastes 5:4-5 - App. A8 (Ed. 2)
 - Ecclesiastes 7:13 - Ch. 13 (Ed. 2)
 - Ecclesiastes 7:29 - Ch. 11
@@ -586,6 +587,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 59:17 - App. A2 (Ed. 2)
 - Isaiah 61:10 - App. A3 (Ed. 2)
 - Isaiah 64:6 - Ch. 21, App. A3
+- Isaiah 66:2 - App. A5 (Ed. 2)
 - Isaiah 66:13 - App. A1 (Ed. 2)
 - Isaiah 66:24 - Ch. 28, App. A6
 
@@ -1117,6 +1119,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 14:30 - App. A1 (Ed. 2)
 - John 15:1 - App. N (Ed. 2)
 - John 15:13 - Ch. 25
+- John 15:15 - App. A5 (Ed. 2)
 - John 15:16 - Ch. 25, App. A10
 - John 15:19 - App. A3 (Ed. 2)
 - John 16:8-13 - App. A1
@@ -1225,6 +1228,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 10:37 - App. A9 (Ed. 2)
 - Acts 10:41 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
 - Acts 10:44 - App. A5 (Ed. 2)
+- Acts 10:47 - App. A5 (Ed. 2)
 - Acts 11:14 - App. A9 (Ed. 2)
 - Acts 11:18 - Ch. 19 (Ed. 2)
 - Acts 12:15 - App. A2 (Ed. 2)
@@ -1456,7 +1460,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 1:21 - Ch. 25 (Ed. 2)
 - 1 Corinthians 1:23-24 - Ch. 25
 - 1 Corinthians 1:27-29 - App. A10
-- 1 Corinthians 1:30 - Ch. 18, Ch. 18 (Ed. 2), App. M, App. N (Ed. 2)
+- 1 Corinthians 1:30 - Ch. 18, Ch. 18 (Ed. 2), App. A5 (Ed. 2), App. M, App. N (Ed. 2)
 - 1 Corinthians 2:1 - App. A5 (Ed. 2)
 - 1 Corinthians 2:2 - Ch. 30
 - 1 Corinthians 2:4 - App. A5 (Ed. 2)
@@ -1536,7 +1540,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 11:19 - Ch. 30 (Ed. 2)
 - 1 Corinthians 11:21 - Ch. 10 (Ed. 2)
 - 1 Corinthians 11:23 - App. A5 (Ed. 2)
-- 1 Corinthians 11:26 - Ch. 10, Ch. 27, App. A6 (Ed. 2), App. N
+- 1 Corinthians 11:26 - Ch. 10, Ch. 27, App. A5 (Ed. 2), App. A6 (Ed. 2), App. N
 - 1 Corinthians 11:27 - App. A5 (Ed. 2)
 - 1 Corinthians 11:32 - App. A9 (Ed. 2)
 - 1 Corinthians 12:1-11 - App. I (Ed. 2)
@@ -1563,6 +1567,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 14:26 - Ch. 23, Ch. 24, App. A5 (Ed. 2)
 - 1 Corinthians 14:27 - App. A4
 - 1 Corinthians 14:29 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
+- 1 Corinthians 14:30 - App. A5 (Ed. 2)
 - 1 Corinthians 14:34 - App. A5 (Ed. 2), App. A7 (Ed. 2)
 - 1 Corinthians 14:34-35 - App. A5 (Ed. 2)
 - 1 Corinthians 14:37 - Ch. 23 (Ed. 2)
@@ -2131,7 +2136,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 3:8 - Ch. 11 (Ed. 2)
 - 1 John 3:9 - App. A10 (Ed. 2)
 - 1 John 3:12 - Ch. 12 (Ed. 2)
-- 1 John 3:14 - Ch. 23 (Ed. 2), Ch. 30
+- 1 John 3:14 - Ch. 23 (Ed. 2), Ch. 30, App. A5 (Ed. 2)
 - 1 John 3:20 - Ch. 17 (Ed. 2)
 - 1 John 3:23 - Ch. 21 (Ed. 2)
 - 1 John 4:1 - App. A12

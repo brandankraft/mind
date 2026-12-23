@@ -64,6 +64,16 @@ Twisse, William. *An Examination of Mr. Cotton's Analysis of Romans Nine.* Seven
 
 *The Gospel Standard Articles of Faith.* Text at pristinegrace.org. Articles IV, XII, XV, XVI, XXIV, XXVI, XXIX and XXXV quoted in Chapter 19. *New in the upcoming Second Edition.*
 
+Bradford, Sarah H. *Harriet, the Moses of Her People.* New York, 1886. https://docsouth.unc.edu/neh/harriet/harriet.html. On Harriet Tubman and Thomas Garrett. Quoted in Appendix A5, On the Quakers. *New in the upcoming Second Edition.*
+
+Coffin, Levi. *Reminiscences of Levi Coffin, the Reputed President of the Underground Railroad.* 1876; 2nd ed., Cincinnati: Robert Clarke & Co., 1880. https://docsouth.unc.edu/nc/coffin/coffin.html. Quoted in Appendix A5, On the Quakers. *New in the upcoming Second Edition.*
+
+Moore, George H. *Notes on the History of Slavery in Massachusetts.* New York, 1866. Chapter 5 reprints the Germantown protest of 1688. https://en.wikisource.org/wiki/Notes_on_the_History_of_Slavery_in_Massachusetts/Chapter_5. Cited in Appendix A5, On the Quakers. *New in the upcoming Second Edition.*
+
+Rogers, Horatio. *Mary Dyer of Rhode Island: The Quaker Martyr That Was Hanged on Boston Common, June 1, 1660.* Providence: Preston and Rounds, 1896. https://archive.org/details/marydyerofrhodei00roge. Cited in Appendix A5, On the Quakers. *New in the upcoming Second Edition.*
+
+*A Summary View of the Millennial Church, or United Society of Believers (Commonly Called Shakers).* Albany, 1823. https://archive.org/details/asummaryviewmil01wellgoog. The Shakers' own account of their beginnings and their name. Cited in Appendix A5, On the Quakers. *New in the upcoming Second Edition.*
+
 <!-- ED2:END -->
 
 ## The Lineage of the Lucifer Myth
@@ -154,7 +164,7 @@ Aulen, Gustaf. *Christus Victor.* Translated by A. G. Hebert. London: SPCK, 1931
 
 <!-- ED2:START -->
 
-Barclay, Robert. *An Apology for the True Christian Divinity.* Latin, 1676; English, 1678. https://archive.org/details/apologyfortruech00barc_3. Proposition 3: the Scriptures "a secondary rule, subordinate to the Spirit." Answered in Appendix A4, On the Inner Light. *New in the upcoming Second Edition.*
+Barclay, Robert. *An Apology for the True Christian Divinity.* Latin, 1676; English, 1678. https://archive.org/details/apologyfortruech00barc_3. Proposition 3: the Scriptures "a secondary rule, subordinate to the Spirit." Answered in Appendix A4, On the Inner Light. Propositions 5, 7, 8 and 10-14 quoted in Appendix A5, On the Quakers. *New in the upcoming Second Edition.*
 
 Barth, Karl. *Church Dogmatics* II/2, *The Doctrine of God.* Edited by G. W. Bromiley and T. F. Torrance. Edinburgh: T&T Clark. His doctrine of election, quoted through Olson and Koonz in Appendix A3, On Universalism. *New in the upcoming Second Edition.*
 
@@ -330,7 +340,7 @@ Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the 
 
 Frame, John M. "Van Til and the Ligonier Apologetic." *Westminster Theological Journal* 47 (1985). https://frame-poythress.org/van-till-and-the-ligonier-apologetic/. A review of *Classical Apologetics*, quoted in Appendix I. *New in the upcoming Second Edition.*
 
-Fox, George. *Journal.* London, 1694. https://archive.org/details/georgefoxsjourn00nicogoog. The voice he heard in 1647, "There is one, even Christ Jesus, that can speak to thy condition." Appendix A4, On the Inner Light. *New in the upcoming Second Edition.*
+Fox, George. *Journal.* London, 1694. https://archive.org/details/georgefoxsjourn00nicogoog. The voice he heard in 1647, "There is one, even Christ Jesus, that can speak to thy condition." Appendix A4, On the Inner Light. How the Quakers got their name in 1650 is quoted in Appendix A5, On the Quakers. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

@@ -61778,6 +61778,11 @@
     "phrase": "I'm against the draft completely, because I see it as slavery",
     "section": "Appendix A8",
     "edition": 2
+   },
+   {
+    "phrase": "In 1688 four men at Germantown, Pennsylvania",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -70028,6 +70033,11 @@
     "phrase": "In 1647 a young Englishman named George Fox",
     "section": "Appendix A4",
     "edition": 2
+   },
+   {
+    "phrase": "The Quakers came out of England in the 1600s, with George Fox",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -70041,6 +70051,11 @@
    {
     "phrase": "Their great theologian, Robert Barclay",
     "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "Robert Barclay, their theologian",
+    "section": "Appendix A5",
     "edition": 2
    }
   ],
@@ -74543,6 +74558,106 @@
   ],
   "see_also": [
    "Trail of Blood, The"
+  ]
+ },
+ {
+  "term": "Quakers",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Quakers came out of England in the 1600s, with George Fox",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Inner light"
+  ]
+ },
+ {
+  "term": "Coffin, Levi",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Levi Coffin and his wife Catharine took in more than a hundred",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Quakers",
+   "Slavery"
+  ]
+ },
+ {
+  "term": "Garrett, Thomas",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Thomas Garrett, a Quaker in Wilmington, Delaware",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Quakers"
+  ]
+ },
+ {
+  "term": "Tubman, Harriet",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Harriet Tubman had help from them too",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Quakers",
+   "Slavery"
+  ]
+ },
+ {
+  "term": "Dyer, Mary",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the Puritans of Massachusetts hanged Mary Dyer",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Quakers"
+  ]
+ },
+ {
+  "term": "Silence (in worship and prayer)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I like their silence. Sometimes when I pray",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Quakers"
+  ]
+ },
+ {
+  "term": "Shakers",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "People mix them up with the Shakers",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Quakers"
   ]
  }
 ]

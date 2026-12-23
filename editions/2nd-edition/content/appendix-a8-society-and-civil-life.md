@@ -353,7 +353,11 @@ Read on into the next chapter. When Ananias brought part of the price of his lan
 
 Before God I own nothing, as I said above, and I'm a steward of what He has put in my hands. Before men, what He put in my hands is mine to give, and the giving is the point. *"Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver"* (2 Corinthians 9:7). What happened in Jerusalem was the Spirit making a multitude *"of one heart and of one soul"* (Acts 4:32), and every coin laid at the apostles' feet was given.
 
-The state can't do that. In 2008 a man on my forum argued for what he called "socialist safeguards," and I told him that was "just another name for evil (theft)." Then I asked him, "Why should other people be forced to pay for other people's insurance or medical benefits?"[^a8-brandan-theft] A law that takes from one man to give to another is still taking, and it has never made anybody a cheerful giver. Bob Higby saw the other half of it. No government, he wrote, has ever been "PURELY concerned with taking care of the poor through redistributing wealth and not also exercising POWER over the consciences of mankind."[^a8-bob-socialism] The men who promised Jerusalem built prisons. Marx wanted Jerusalem without Pentecost.
+The state can't do that. In 2008 a man on my forum argued for what he called "socialist safeguards," and I told him that was "just another name for evil (theft)." Then I asked him, "Why should other people be forced to pay for other people's insurance or medical benefits?"[^a8-brandan-theft] A law that takes from one man to give to another is still taking, and it has never made anybody a cheerful giver.
+
+I speak only for myself here, but I like paying taxes, because I like the good they do for the people around me. I'm willing to pay into something that everyone else is willing to pay into, and I'd even be for universal healthcare if it could be done that way. What I'm against is forcing the others to pay. I can offer my own money, but my neighbor's money isn't mine to offer.
+
+Bob Higby saw the other half of it. No government, he wrote, has ever been "PURELY concerned with taking care of the poor through redistributing wealth and not also exercising POWER over the consciences of mankind."[^a8-bob-socialism] The men who promised Jerusalem built prisons. Marx wanted Jerusalem without Pentecost.
 
 <!-- ED2:END -->
 

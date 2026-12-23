@@ -793,6 +793,40 @@ I don't follow them all the way. They held that anything not found in the New Te
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Quakers" section, added in the Second Edition, December 2026 -->
+
+## On the Quakers
+
+*This section is new in the upcoming Second Edition.*
+
+The Quakers came out of England in the 1600s, with George Fox. A Quaker is somebody who trembles, and the name started as an insult. Fox wrote that a judge named Bennet "was the first that called us Quakers, because I bid them tremble at the word of the Lord. This was in the year 1650."[^a5-fox-name] The LORD Himself said, *"to this man will I look, even to him that is poor and of a contrite spirit, and trembleth at my word"* (Isaiah 66:2), so there are worse things to be called. They called themselves Friends, and that's a good name too. Jesus told His disciples, *"I have called you friends"* (John 15:15).
+
+People mix them up with the Shakers, who came out of the Quakers in England about a hundred years later. They got their name from the way they shook in worship.[^a5-shakers] They gave up marriage, and they taught that Christ had made His second appearing in a woman named Ann Lee. The Quakers never taught that, and this section isn't about the Shakers. It isn't about the oatmeal either. The Quakers had nothing to do with it. The company borrowed the name because people trusted a Quaker to be honest, and as far as I know, nobody has ever trembled over a bowl of oats.
+
+I took up the Quakers' inner light in Appendix A4, and I think they were wrong about it. But I agree with them about several other things.
+
+They looked at a church where one man did all the talking, and they sat down and waited until the Spirit moved somebody to speak. Paul told Corinth, *"If any thing be revealed to another that sitteth by, let the first hold his peace"* (1 Corinthians 14:30). Robert Barclay, their theologian, said that a man could preach "without human commission or literature," and that he shouldn't use the ministry "as a trade to get money by it."[^a5-barclay-ministry] I believe that a man doesn't need a seminary's permission to preach.
+
+I commend them for their generosity too. In 1688 four men at Germantown, Pennsylvania, sent their Quaker meeting a written protest against slavery. The meetings passed it up the line, and nobody acted on it, but those four men were right.[^a5-germantown] Later on, many Quakers helped slaves get out of the South and on to freedom by the Underground Railroad. Levi Coffin and his wife Catharine took in more than a hundred of them a year at their house in Indiana, and they did it for over twenty years. There would be a quiet knock in the middle of the night, and he'd build a fire while she got up and cooked. When his neighbors were afraid of the law, he told them that "the Bible, in bidding us to feed the hungry and clothe the naked, said nothing about color."[^a5-coffin]
+
+Harriet Tubman had help from them too. She got away from slavery in 1849, and then she kept going back to Maryland to bring others out. Thomas Garrett, a Quaker in Wilmington, Delaware, gave her money and helped her get her people through. He was taken to court for helping runaways, and he was fined heavily for it. Her biographer says that he told the judge, "if anyone knows of a fugitive who wants a shelter, and a friend, send him to Thomas Garrett, and he will befriend him!"[^a5-garrett] That man knew what his name meant.
+
+Barclay also wrote that "all killing, banishing, fining, imprisoning," when it's done to a man for his conscience, comes from "the spirit of Cain, the murderer."[^a5-barclay-cain] He had reason to say so. On June 1, 1660, the Puritans of Massachusetts hanged Mary Dyer because she was a Quaker and wouldn't stay out of their colony.[^a5-dyer] Her judges had a better doctrine of election than she did, and they killed her. *"He that loveth not his brother abideth in death"* (1 John 3:14).
+
+I part with them over the water and the bread. Barclay said that the true baptism is the Spirit's, and I say the same in Chapter 22. Then he said that water was "commanded for a time, and not to continue for ever," and that the bread was a figure the early church used "for a time," for the sake of the weak.[^a5-barclay-ordinances] Peter reasoned the other way. When the Spirit fell on the house of Cornelius, he asked, *"Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?"* (Acts 10:47). They already had the Spirit, and He is the sign of the New Covenant. That was Peter's reason for giving them the ceremony. Paul told us how long to keep the Supper: *"ye do shew the Lord's death till he come"* (1 Corinthians 11:26). He hasn't come yet.
+
+I like their silence. Sometimes when I pray, I pause and just think for a while. Even when I'm leading prayer in public, I like to have several moments of silence. Solomon said, *"God is in heaven, and thou upon earth: therefore let thy words be few"* (Ecclesiastes 5:2). I'm not dogmatic about it, and if another man prays straight through to the amen, that's fine with me.
+
+Barclay was dogmatic about it. He called any prayer or preaching that a man sets about at his own appointment "abominable idolatry."[^a5-barclay-worship] But Paul expected people to come with something: *"every one of you hath a psalm, hath a doctrine"* (1 Corinthians 14:26). The Spirit can move a man on Tuesday to say something on Sunday.
+
+The gospel is where it matters most. Barclay taught that a saving light shines in every man and saves him "if not resisted." That leaves the deciding to the man (Chapter 19). He taught that we are justified by a holy birth inside us, "Jesus Christ formed within us, and working his works in us." And he taught that a man can come "to be free from actual sinning" in this life.[^a5-barclay-justification] Christ does live in His people, but my standing before God never rested on what He is doing in me. It rests on Christ Himself, *"who of God is made unto us wisdom, and righteousness, and sanctification, and redemption"* (1 Corinthians 1:30). If I had to sit in a silent room and look inside myself for my righteousness, I'd never get up from the bench.
+
+Quakers today run from evangelicals with pastors and hymnbooks to people who don't believe in God at all, so ask the one in front of you what he believes. If he's resting in Christ alone, he's my brother, whether he's ever been in the water or not (Chapter 30).
+
+**For further study:** Prov. 20:9; Eccl. 5:2; Matt. 10:8; John 3:8; John 4:23-24; John 15:12-15; Acts 10:44-48; Rom. 4:5; 1 Cor. 1:30; 1 Cor. 11:23-26; 1 Cor. 14:26-33; 2 Cor. 5:21; Eph. 4:4-6; 1 John 1:8; 1 John 3:14-15.
+
+<!-- ED2:END -->
+
 ## On the Great Commission and Itinerant Preaching
 
 *"Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost: Teaching them to observe all things whatsoever I have commanded you"* (Matthew 28:19-20).
@@ -888,6 +922,28 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-black-rock]: "The Black Rock Address," Black Rock, Maryland, September 28, 1832, with the minutes of the meeting, in the Pristine Grace library. The quotations below are from the same address. *New in the upcoming Second Edition.*
 
 [^a5-black-rock-missions]: "The Black Rock Address," 1832, on missions. *New in the upcoming Second Edition.*
+
+[^a5-fox-name]: George Fox, *Journal* (London, 1694), under the year 1650. *New in the upcoming Second Edition.*
+
+[^a5-shakers]: *A Summary View of the Millennial Church, or United Society of Believers (Commonly Called Shakers)* (Albany, 1823), part 1, chapter 1. The Shakers wrote it themselves. *New in the upcoming Second Edition.*
+
+[^a5-barclay-ministry]: Robert Barclay, *An Apology for the True Christian Divinity* (Latin, 1676; English, 1678), Proposition 10. Spelling modernized here and in the notes below. *New in the upcoming Second Edition.*
+
+[^a5-germantown]: The Germantown protest of 1688, first published by Nathan Kite in *The Friend* 17, no. 16 (January 13, 1844), and reprinted in George H. Moore, *Notes on the History of Slavery in Massachusetts* (New York, 1866), chapter 5. *New in the upcoming Second Edition.*
+
+[^a5-coffin]: Levi Coffin, *Reminiscences of Levi Coffin, the Reputed President of the Underground Railroad* (1876; 2nd ed., Cincinnati: Robert Clarke & Co., 1880), 107-113. *New in the upcoming Second Edition.*
+
+[^a5-garrett]: Sarah H. Bradford, *Harriet, the Moses of Her People* (New York, 1886), 53. Bradford had the courtroom story from Oliver Johnson. Garrett's own letter about his help to Tubman, written in June of 1868, is printed in the same book. *New in the upcoming Second Edition.*
+
+[^a5-barclay-cain]: Barclay, *Apology*, Proposition 14. *New in the upcoming Second Edition.*
+
+[^a5-dyer]: Horatio Rogers, *Mary Dyer of Rhode Island: The Quaker Martyr That Was Hanged on Boston Common, June 1, 1660* (Providence, 1896), 59-61. *New in the upcoming Second Edition.*
+
+[^a5-barclay-ordinances]: Barclay, *Apology*, Propositions 12 and 13. *New in the upcoming Second Edition.*
+
+[^a5-barclay-worship]: Barclay, *Apology*, Proposition 11. *New in the upcoming Second Edition.*
+
+[^a5-barclay-justification]: Barclay, *Apology*, Propositions 5, 7 and 8. *New in the upcoming Second Edition.*
 
 [^a5-brandan-raise]: Brandan Kraft, post on the Pristine Grace forum, May 14, 2002, thread "Please Stop Calling Prophets...Jezebel! (Despising Prophets and Prophesyings)." *New in the upcoming Second Edition.*
 
