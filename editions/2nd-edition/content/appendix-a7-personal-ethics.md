@@ -143,6 +143,42 @@ The wife offers herself freely within that covenant. She trusts his care because
 
 Both are dying to self, serving, submitting to Christ. The particular word "submit" is Paul's way of describing her posture within the mutual submission that structures the whole body. It is not a statement of her value. It is a description of the flow of self-giving in a tender marriage.
 
+<!-- ED2:START "Listening to Your Wife" in "On Marriage and Submission," added in the Second Edition, December 2026 -->
+
+### Listening to Your Wife
+
+*This part is new in the upcoming Second Edition.*
+
+Some men hear that the husband is the head and decide that he's always the teacher and she's always the student. Paul did tell the women at Corinth to *"ask their husbands at home"* (1 Corinthians 14:35). He never told the husbands that they had nothing to learn there.
+
+When the Angel of the LORD went up in the flame, Manoah told his wife, *"We shall surely die, because we have seen God"* (Judges 13:22). She answered him, *"If the LORD were pleased to kill us, he would not have received a burnt offering and a meat offering at our hands"* (13:23). He was the head of that house, and she was the one who understood the sacrifice. God had accepted the offering, so He wasn't going to kill the people who brought it. That's the gospel, and Manoah got it from his wife.
+
+God told Abraham, *"in all that Sarah hath said unto thee, hearken unto her voice"* (Genesis 21:12). Somebody will bring up Adam, because God said to him, *"Because thou hast hearkened unto the voice of thy wife, and hast eaten of the tree"* (Genesis 3:17). But Adam's trouble was what he agreed to. God had already told him about that tree.
+
+My wife has taught me so much. I've learned patience from her, and gentleness, and I've learned doctrine from her too. I used to believe that the Bible told parents to spank their children. Angie is the one who brought me the other reading. She reasoned it to me from the Scriptures, and I saw it and agreed. What I say about the rod later in this appendix started with her.
+
+We respect each other as equals, and we learn from each other. Peter calls a husband and wife *"heirs together of the grace of life,"* and he says that a man who won't honor his wife can have his prayers *"hindered"* (1 Peter 3:7). I don't know how you honor somebody you won't listen to.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "Who Decides" in "On Marriage and Submission," added in the Second Edition, December 2026 -->
+
+### Who Decides
+
+*This part is new in the upcoming Second Edition.*
+
+I was at a birthday party once. I wanted to stay, and Angie wanted to go home. The pastor's wife told me that I was the head of the household and that I should make my wife stay. I looked her straight in the eye and said yes, but I'm not to rule over her. Then we left. I'd rather see my wife get what she wanted than get what I wanted.
+
+A lot of people think that headship means the man decides. Paul says that *"the husband is the head of the wife, even as Christ is the head of the church"* (Ephesians 5:23), and then he tells us what Christ did with it. He *"gave himself for it"* (5:25). Jesus told His disciples that the princes of the Gentiles *"exercise dominion over them,"* and He said, *"it shall not be so among you"* (Matthew 20:25-26). That covers a man's own kitchen, too.
+
+Paul does talk about a husband and wife making a decision. It's about whether to stop coming together for a while, and he says not to do it *"except it be with consent"* (1 Corinthians 7:5). Neither one of them gets to decide that alone. They're *"one flesh"* (Genesis 2:24), and one flesh ought to be able to agree on where to live and what to do with the money.
+
+So a husband and wife should struggle together until they reach a consensus, and compromise where they need to. Most things can wait that long. I wrote on my forum in 2006, "The husband may have the last word on a dispute, but oh boy, there better be a lot of talking and a lot of acknowledgement of the other person's point of view."[^a7-brandan-last-word] When all of that is exhausted and something still has to be decided, then the man should make the decision, carefully and prayerfully. I said in Appendix A5 that no elder decides for the church, and somebody will ask why a husband is any different. Paul calls the husband the head of his wife. He never calls an elder the head of a church, because the church already has one.
+
+As a husband, I don't want to make that decision. *"The love of Christ constraineth us"* (2 Corinthians 5:14), and my heart's desire is to put her needs and her wants before my own. If a man has to use that last word very often, something's wrong, and it probably isn't his wife. What headship gives him is the first turn at giving something up. The Head of the church had every right to please Himself, and Paul says, *"even Christ pleased not himself"* (Romans 15:3).
+
+<!-- ED2:END -->
+
 <!-- ED2:START "Two Old Witnesses" (Chrysostom and Spurgeon) in "On Marriage and Submission," added in the Second Edition, December 2026 -->
 
 ### Two Old Witnesses
@@ -205,7 +241,7 @@ And Chapter 30 applies to you too. If you struggle, if you fail, if you get it w
 
 Come. Rest in Him. Offer yourself freely where the covenant is tender. Protect yourself where the covenant is broken. Trust the Author for both.
 
-**For further study:** Gen. 1:27; Gen. 2:18-24; Prov. 31:10-31; Matt. 20:25-28; Mark 10:42-45; John 13:4-17; 1 Cor. 7:1-16; 1 Cor. 11:3-12; Eph. 5:21-33; Col. 3:18-19; 1 Tim. 2:12-15; Tit. 2:4-5; 1 Pet. 3:1-7.
+**For further study:** Gen. 1:27; Gen. 2:18-24; Gen. 21:9-14; Judg. 13:2-23; Prov. 31:10-31; Matt. 20:25-28; Mark 10:42-45; John 13:4-17; Rom. 15:1-3; 1 Cor. 7:1-16; 1 Cor. 11:3-12; 2 Cor. 5:14; Eph. 5:21-33; Col. 3:18-19; 1 Tim. 2:12-15; Tit. 2:4-5; 1 Pet. 3:1-7.
 
 <!-- ED2:START "On Women at Work and in the Church" section, added in the Second Edition, December 2026 -->
 
@@ -675,7 +711,13 @@ And if a child has been edited, for a good reason or a bad one, he isn't a produ
 
 ## On Corporal Punishment and the Rod
 
-The "rod" in Proverbs is the most misapplied word in Christian parenting. *"He that spareth his rod hateth his son: but he that loveth him chasteneth him betimes"* (Proverbs 13:24). Most Christians read that and hear: hit your children. I read it and hear: guide them.
+<!-- ED2:START "On Corporal Punishment and the Rod" note, added in the Second Edition, December 2026 -->
+
+*The last sentence of the next paragraph is new in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+The "rod" in Proverbs is the most misapplied word in Christian parenting. *"He that spareth his rod hateth his son: but he that loveth him chasteneth him betimes"* (Proverbs 13:24). Most Christians read that and hear: hit your children. I read it and hear: guide them. My wife showed me that.
 
 A shepherd's rod was not a weapon for beating sheep into submission. It was an instrument for guiding, directing, and protecting them. David didn't say the rod terrified him. He said it *comforted* him. *"Thy rod and thy staff they comfort me"* (Psalm 23:4). If the rod is a beating stick, that verse makes no sense. If the rod is a guide, it makes perfect sense.
 
@@ -980,6 +1022,8 @@ The body is good. The frame is authored. The pain is real. The grace is bigger. 
 The body is authored. Every ethical question about the body resolves when the framework says: the creature is authored, the creature's body is authored, and the Creator holds the authority to declare the body's purpose. The conscience is real. The constraints are real. And inside those constraints there is freedom in Christ, and outside them there is sin. The framework does not look away from either direction.
 
 [^a7-humanaevitae]: Pope Paul VI, *Humanae Vitae* (1968), sec. 11: "each and every marriage act must remain open to the transmission of life."
+
+[^a7-brandan-last-word]: Brandan Kraft, post on the Pristine Grace forum, June 8, 2006, thread "No Respect for the Authority of Men." *New in the upcoming Second Edition.*
 
 [^a7-chrys-eph]: John Chrysostom, *Homilies on Ephesians*, Homily 20, on Ephesians 5:22-33, in *Nicene and Post-Nicene Fathers*, 1st series, vol. 13. https://www.newadvent.org/fathers/230120.htm. *New in the upcoming Second Edition.*
 

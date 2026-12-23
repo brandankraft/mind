@@ -27,7 +27,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 2:17 - Ch. 11, App. B, App. I (Ed. 2)
 - Genesis 2:18 - App. A6 (Ed. 2)
 - Genesis 2:19 - App. A1
-- Genesis 2:24 - Ch. 10, Ch. 29, App. A11 (Ed. 2), App. A6, App. A7, App. N
+- Genesis 2:24 - Ch. 10, Ch. 29, App. A11 (Ed. 2), App. A6, App. A7, App. A7 (Ed. 2), App. N
 - Genesis 2:25 - Ch. 3, Ch. 28, App. A6
 - Genesis 3:4 - App. A9 (Ed. 2)
 - Genesis 3:5 - App. A9 (Ed. 2), App. J
@@ -39,6 +39,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 3:15 - Ch. 8, Ch. 12, Ch. 26, App. A1, App. A2, App. I
 - Genesis 3:16 - Ch. 3
 - Genesis 3:17-18 - Ch. 3
+- Genesis 3:17 - App. A7 (Ed. 2)
 - Genesis 3:19 - Ch. 3, App. A11, App. A6 (Ed. 2), App. I (Ed. 2)
 - Genesis 3:20 - App. A9 (Ed. 2)
 - Genesis 3:21 - App. A1, App. A6
@@ -93,6 +94,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 18:25 - App. A1 (Ed. 2), App. A3 (Ed. 2)
 - Genesis 19:3 - Ch. 29 (Ed. 2)
 - Genesis 20:12 - App. A9 (Ed. 2)
+- Genesis 21:12 - App. A7 (Ed. 2)
 - Genesis 22:1 - Ch. 13 (Ed. 2)
 - Genesis 22:14 - App. A1
 - Genesis 24:58 - App. A7 (Ed. 2)
@@ -232,7 +234,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Judges 11:30-34 - Ch. 26 (Ed. 2)
 - Judges 13:18 - Ch. 6
 - Judges 13:19-20 - App. A2
-- Judges 13:22 - Ch. 6, App. A2
+- Judges 13:22 - Ch. 6, App. A2, App. A7 (Ed. 2)
+- Judges 13:23 - App. A7 (Ed. 2)
 - Judges 16:30 - App. A3
 - Judges 21:25 - Ch. 26 (Ed. 2)
 
@@ -812,7 +815,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 19:9 - App. A6, App. A7
 - Matthew 19:14 - App. A12
 - Matthew 20:15 - App. A8 (Ed. 2)
-- Matthew 20:25-26 - App. A5 (Ed. 2)
+- Matthew 20:25-26 - App. A5 (Ed. 2), App. A7 (Ed. 2)
 - Matthew 21:13 - App. A10
 - Matthew 21:14 - App. A10
 - Matthew 21:31 - Ch. 14 (Ed. 2)
@@ -1201,7 +1204,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 3:1 - Ch. 9
 - Acts 3:21 - Ch. 29 (Ed. 2)
 - Acts 4:12 - App. J (Ed. 2)
-- Acts 4:13 - App. A1 (Ed. 2)
+- Acts 4:13 - App. A1 (Ed. 2), App. A5 (Ed. 2)
 - Acts 4:24 - App. A3 (Ed. 2)
 - Acts 4:27-28 - Ch. 13, App. N
 - Acts 4:32 - App. A8 (Ed. 2), App. A9 (Ed. 2)
@@ -1279,8 +1282,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:28 - Ch. 1, Ch. 3, Ch. 25 (Ed. 2), App. A3 (Ed. 2), App. A5 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N, App. J (Ed. 2)
 - Acts 17:30 - Ch. 19 (Ed. 2), App. I
 - Acts 18:24-26 - App. A7 (Ed. 2)
+- Acts 18:24 - App. A5 (Ed. 2)
 - Acts 18:25-26 - App. A10 (Ed. 2)
-- Acts 18:26 - Ch. 24
+- Acts 18:26 - Ch. 24, App. A5 (Ed. 2)
 - Acts 20:7 - App. A1 (Ed. 2), App. A5 (Ed. 2)
 - Acts 20:17 - App. A5 (Ed. 2)
 - Acts 20:28 - Ch. 6, Ch. 25, App. A1 (Ed. 2), App. A5 (Ed. 2)
@@ -1460,6 +1464,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 14:15 - App. A3 (Ed. 2)
 - Romans 14:17 - Ch. 21
 - Romans 14:23 - Ch. 21 (Ed. 2), App. A7
+- Romans 15:3 - App. A7 (Ed. 2)
 - Romans 15:7 - App. N (Ed. 2)
 - Romans 15:8 - App. A5 (Ed. 2)
 - Romans 15:14 - Ch. 23 (Ed. 2)
@@ -1515,7 +1520,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 6:19-20 - App. A7
 - 1 Corinthians 7:3-5 - App. A7
 - 1 Corinthians 7:4 - App. A7 (Ed. 2)
-- 1 Corinthians 7:5 - App. A10 (Ed. 2), App. A7
+- 1 Corinthians 7:5 - App. A10 (Ed. 2), App. A7, App. A7 (Ed. 2)
 - 1 Corinthians 7:6 - App. A10 (Ed. 2)
 - 1 Corinthians 7:7 - App. A7
 - 1 Corinthians 7:8 - App. A7
@@ -1588,6 +1593,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 14:30 - App. A5 (Ed. 2)
 - 1 Corinthians 14:34 - App. A5 (Ed. 2), App. A7 (Ed. 2)
 - 1 Corinthians 14:34-35 - App. A5 (Ed. 2)
+- 1 Corinthians 14:35 - App. A7 (Ed. 2)
 - 1 Corinthians 14:37 - Ch. 23 (Ed. 2)
 - 1 Corinthians 14:40 - Ch. 23
 - 1 Corinthians 15:1 - Ch. 19
@@ -1633,7 +1639,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 4:16 - App. A11
 - 2 Corinthians 5:8 - App. A11, App. A3, App. A6
 - 2 Corinthians 5:10 - App. A3 (Ed. 2)
-- 2 Corinthians 5:14 - Ch. 15 (Ed. 2), Ch. 20, App. A5 (Ed. 2), App. A6, App. M
+- 2 Corinthians 5:14 - Ch. 15 (Ed. 2), Ch. 20, App. A5 (Ed. 2), App. A6, App. A7 (Ed. 2), App. M
 - 2 Corinthians 5:18-19 - App. A1
 - 2 Corinthians 5:19 - App. I (Ed. 2)
 - 2 Corinthians 5:20 - Ch. 19
@@ -1757,8 +1763,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Ephesians 5:20 - App. A10 (Ed. 2)
 - Ephesians 5:21 - App. A7, App. A7 (Ed. 2)
 - Ephesians 5:22 - App. A7
+- Ephesians 5:23 - App. A7 (Ed. 2)
 - Ephesians 5:24 - App. A1 (Ed. 2)
-- Ephesians 5:25 - Ch. 25, App. A3, App. A6 (Ed. 2), App. A7
+- Ephesians 5:25 - Ch. 25, App. A3, App. A6 (Ed. 2), App. A7, App. A7 (Ed. 2)
 - Ephesians 5:30 - Ch. 15 (Ed. 2)
 - Ephesians 5:31 - App. A6, App. A7 (Ed. 2)
 - Ephesians 5:31-32 - Ch. 10, Ch. 26, App. A6, App. A7, App. J, App. N
@@ -2098,7 +2105,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 2:24 - Ch. 15, App. A1, App. N (Ed. 2)
 - 1 Peter 3:1 - App. A5 (Ed. 2)
 - 1 Peter 3:3-4 - Ch. 21
-- 1 Peter 3:7 - App. N (Ed. 2)
+- 1 Peter 3:7 - App. A7 (Ed. 2), App. N (Ed. 2)
 - 1 Peter 3:15 - Ch. 21, App. U (Ed. 2)
 - 1 Peter 3:18-20 - App. A3 (Ed. 2)
 - 1 Peter 3:20 - Ch. 22 (Ed. 2)

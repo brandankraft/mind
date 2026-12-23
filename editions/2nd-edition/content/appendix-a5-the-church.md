@@ -345,7 +345,9 @@ That doesn't make everybody an elder. An elder has to be *"apt to teach"* (1 Tim
 
 If you do stand up in front of people, it ought to sound like the same man talking. Take a passage and let it pick the subject, so that you can't ride your favorite doctrine every week. Find Christ in it. Give them what they can carry home. Remember that they worked all day. Don't send them off with a list of things to do, because a list never gave anybody rest. And when you're done, let them talk. That may be where the best preaching of the night happens.
 
-**For further study:** Deut. 6:4-9; Neh. 8:8; Luke 24:13-35; John 3:1-21; John 4:4-42; Acts 2:37-41; Acts 8:1-4; Acts 8:26-40; Acts 17:17; Acts 18:26; Col. 4:5-6; 1 Tim. 3:2; 2 Tim. 4:2; 1 Pet. 3:15.
+And the preacher may learn something, too. The least educated saint in the room has something to teach the most learned man in it, because they both have the same Spirit. Apollos was *"an eloquent man, and mighty in the scriptures"* (Acts 18:24), and a couple who made tents for a living took him aside and *"expounded unto him the way of God more perfectly"* (18:26). To his credit, he listened. The council in Jerusalem looked at Peter and John and saw *"unlearned and ignorant men,"* and they marvelled, because they could tell that these men *"had been with Jesus"* (Acts 4:13). An old woman who never finished school may have buried a husband and two children and rested in Christ through all of it. She knows things about His faithfulness that aren't in my books. If I do all the talking, I'll never hear them.
+
+**For further study:** Deut. 6:4-9; Neh. 8:8; Luke 24:13-35; John 3:1-21; John 4:4-42; Acts 2:37-41; Acts 4:13; Acts 8:1-4; Acts 8:26-40; Acts 17:17; Acts 18:24-28; Col. 4:5-6; 1 Tim. 3:2; 2 Tim. 4:2; 1 Pet. 3:15.
 
 <!-- ED2:END -->
 
