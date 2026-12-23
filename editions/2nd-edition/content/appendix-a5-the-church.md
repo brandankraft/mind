@@ -193,6 +193,24 @@ And I am writing it because the flock has a Shepherd who never once stopped doin
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On How Big the Office Is" section, added in the Second Edition, December 2026 -->
+
+## On How Big the Office Is
+
+*This section is new in the upcoming Second Edition.*
+
+I just spent a whole section on what an elder ought to be, and I meant every word. He'll answer to God for people's souls. But we've made his office a lot bigger than the New Testament does.
+
+Look at who Paul writes to. Of all his letters to churches, only one mentions the elders in the greeting, and they come second: *"to all the saints in Christ Jesus which are at Philippi, with the bishops and deacons"* (Philippians 1:1). The saints come first. Then look at what he tells the saints to do. They're to be *"teaching and admonishing one another"* (Colossians 3:16). They're to comfort each other and build each other up (1 Thessalonians 5:11), and carry each other's burdens (Galatians 6:2). James tells them to confess their faults to each other and pray for each other (James 5:16). Most of the work that we hand to the pastor, the apostles handed to everybody.
+
+So when the whole body is doing its part, the elder's job gets smaller, and that's how it should be. He isn't the one who makes the decisions, he isn't the only one who teaches, and he isn't the main event. He's an older brother who goes first, watches for the ones who are wandering, and helps the rest of them do what God gave them to do. In 2002 I wrote on my forum that an elder is "a servant, a slave," and I asked, "Since when are slaves supposed be the boss?"[^a5-brandan-slaves]
+
+That doesn't mean a church should do without them. Paul told Titus that the churches in Crete still had something *"wanting,"* and he sent him to ordain elders there (Titus 1:5). A family is better off with a grandfather in the house. But it was a family before he moved in, and nobody ought to be afraid to talk at supper because he's sitting there.
+
+**For further study:** Matt. 20:25-28; Rom. 12:3-8; Rom. 15:14; 1 Cor. 12:14-28; Gal. 6:1-2; Eph. 4:11-16; Phil. 1:1; Col. 3:16; 1 Thess. 5:11-14; Titus 1:5; Heb. 10:24-25; James 5:16; 1 Pet. 5:1-5.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Deacons and Deaconesses" section, added in the Second Edition, December 2026 -->
 
 ## On Deacons and Deaconesses
@@ -1080,6 +1098,8 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-spurgeon-deaconess]: C. H. Spurgeon, "Helps," *Metropolitan Tabernacle Pulpit*, no. 777, on 1 Corinthians 12:28; and "Romans, But Not Romanists," *Metropolitan Tabernacle Pulpit*, no. 1113, on Romans 16:1. *New in the upcoming Second Edition.*
 
 [^a5-fortner-support]: Fortner, *The Church of God*, "The Financial Support of the Gospel Ministry," 209-215. *New in the upcoming Second Edition.*
+
+[^a5-brandan-slaves]: Brandan Kraft, post on the Pristine Grace forum, September 25, 2002, thread "What is the Church?" *New in the upcoming Second Edition.*
 
 [^a5-brandan-conversation]: Brandan Kraft, post on the Pristine Grace forum, July 5, 2005, thread "Mission Agencies and Parachurch organizations." *New in the upcoming Second Edition.*
 

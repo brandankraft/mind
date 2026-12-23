@@ -342,6 +342,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Nehemiah**
 
 - Nehemiah 4:17 - App. A8
+- Nehemiah 8:4 - Ch. 24 (Ed. 2)
 - Nehemiah 8:6 - App. A5 (Ed. 2)
 - Nehemiah 8:8 - App. A1
 - Nehemiah 9:14 - App. A5 (Ed. 2)
@@ -1717,7 +1718,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 5:20-21 - Ch. 30 (Ed. 2)
 - Galatians 5:22 - Ch. 15, Ch. 16, Ch. 19, Ch. 25, App. A4, App. E, App. M
 - Galatians 5:22-23 - Ch. 15 (Ed. 2), App. A5 (Ed. 2)
-- Galatians 6:2 - Ch. 30
+- Galatians 6:2 - Ch. 30, App. A5 (Ed. 2)
 - Galatians 6:6 - App. A5 (Ed. 2)
 - Galatians 6:7 - App. J (Ed. 2)
 - Galatians 6:10 - App. A6 (Ed. 2)
@@ -1783,6 +1784,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Philippians**
 
+- Philippians 1:1 - App. A5 (Ed. 2)
 - Philippians 1:6 - Ch. 18 (Ed. 2), Ch. 21, Ch. 25
 - Philippians 1:23 - App. A11, App. A3
 - Philippians 2:2 - App. A5 (Ed. 2)
@@ -1842,7 +1844,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Colossians 3:5 - App. A10 (Ed. 2)
 - Colossians 3:6 - App. A3 (Ed. 2)
 - Colossians 3:9 - App. A8 (Ed. 2)
-- Colossians 3:16 - Ch. 17 (Ed. 2), App. A5
+- Colossians 3:16 - Ch. 17 (Ed. 2), App. A5, App. A5 (Ed. 2)
 - Colossians 3:19 - App. A7 (Ed. 2)
 - Colossians 3:21 - App. A7 (Ed. 2)
 - Colossians 3:23 - App. N (Ed. 2)
@@ -1860,6 +1862,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Thessalonians 4:16 - App. A6 (Ed. 2)
 - 1 Thessalonians 4:17 - App. A6
 - 1 Thessalonians 5:9 - Ch. 12 (Ed. 2)
+- 1 Thessalonians 5:11 - App. A5 (Ed. 2)
 - 1 Thessalonians 5:18 - App. A10 (Ed. 2)
 - 1 Thessalonians 5:19-21 - App. A4 (Ed. 2)
 - 1 Thessalonians 5:21 - Ch. 23 (Ed. 2), App. A12, App. A5, App. A5 (Ed. 2)
@@ -1954,7 +1957,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Titus**
 
 - Titus 1:2 - Ch. 5 (Ed. 2), Ch. 6 (Ed. 2), Ch. 15 (Ed. 2), App. A1 (Ed. 2), App. A8 (Ed. 2)
-- Titus 1:5 - App. A5
+- Titus 1:5 - App. A5, App. A5 (Ed. 2)
 - Titus 2:1 - App. A10 (Ed. 2)
 - Titus 2:3 - App. A7 (Ed. 2)
 - Titus 2:5 - App. A10 (Ed. 2)
@@ -2086,7 +2089,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 5:14 - App. A5 (Ed. 2)
 - James 5:14-15 - App. A4 (Ed. 2)
 - James 5:15 - App. A4 (Ed. 2)
-- James 5:16 - App. A10 (Ed. 2)
+- James 5:16 - App. A5 (Ed. 2), App. A10 (Ed. 2)
 
 **1 Peter**
 

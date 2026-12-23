@@ -28,15 +28,17 @@ This is not a popular position. Egalitarians hate it because it limits women. Co
 
 But I hold it because Paul said it. And Paul grounded it in creation. And I don't get to overrule Paul because the culture has moved on. The culture has moved on from a lot of things Paul said. That doesn't make Paul wrong. It makes the culture wrong.
 
-## But the Pulpit Shouldn't Exist
+## But the Pulpit Shouldn't Be the Main Event
 
-And here is where it gets complicated, because I've just spent an entire chapter arguing that the one-man pulpit is unbiblical, that the participatory model in 1 Corinthians 14 is the New Testament pattern, that the institutional hierarchy of pastor-over-congregation is a human invention, not a biblical mandate. And now I'm saying women shouldn't stand at the front of a thing I don't think should exist.
+And here is where it gets complicated, because I've just spent an entire chapter arguing that the one-man pulpit is unbiblical, that the participatory model in 1 Corinthians 14 is the New Testament pattern, that the institutional hierarchy of pastor-over-congregation is a human invention, not a biblical mandate. And now I'm saying women shouldn't stand at the front of a thing that was never supposed to be the main event.
 
 Fair point. So let me thread the needle.
 
-The principle Paul establishes is not about a pulpit. It's about *teaching and authority*. Those are the two things, teaching and authority over men, that Paul restricts to men. And in a participatory model, where there is no pulpit, where nobody stands at the front, where the body functions as a body with everyone contributing, the question shifts.
+I have nothing against a pulpit. Ezra *"stood upon a pulpit of wood"* to read the law, and there's nothing wrong with a man standing up where people can hear him (Nehemiah 8:4). I preach myself. But when every seat is aimed at one man and everybody else is there to listen, he becomes the event, and it doesn't take long for a pulpit like that to turn into a throne. The church has one throne, and Christ is on it. The rest of us are brethren, and *"every one of you"* has something to bring (1 Corinthians 14:26).
 
-It shifts from "can a woman preach from the pulpit?" to "what does teaching and authority look like when nobody stands at the front?"
+The principle Paul establishes is not about a pulpit. It's about *teaching and authority*. Those are the two things, teaching and authority over men, that Paul restricts to men. And in a participatory model, where the pulpit isn't the main event, where the body functions as a body with everyone contributing, the question shifts.
+
+It shifts from "can a woman preach from the pulpit?" to "what does teaching and authority look like when the whole body takes part?"
 
 And the answer is that teaching and authority still exist in a participatory setting. When a man stands up in a house church and opens the Scriptures and explains what they mean and applies them to the lives of the believers in the room, he is teaching. When a man exercises spiritual leadership by guiding the direction of the meeting, correcting error, and establishing doctrine, he is exercising authority. These functions exist whether there's a pulpit or not.
 
@@ -59,6 +61,14 @@ The modern debate has been warped by the modern structure. When you have a one-m
 *The next paragraph is new in the upcoming Second Edition. The First Edition used the word "governance" in this chapter where this edition says "the office of elder."*
 
 I changed that word because it said more than I believe. Elders are men, and they lead by teaching and by example. But no elder governs the church by himself, and the elders don't govern it as a group either. The decisions belong to the whole congregation, and women have full authority in making them, the same as the men (Appendix A5). That doesn't cross Paul. The authority he keeps for men is teaching men and serving as an elder. Nobody in the church gets to decide for everybody else, so a woman who helps decide isn't usurping anybody. A woman can also lead in prayer, read the Scriptures, lead the singing, teach women and children, and teach a man privately the way Priscilla did (Appendix A7).
+
+<!-- ED2:END -->
+
+<!-- ED2:START "a servant's job" paragraph in "Women in the Participatory Model," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+When a woman hears that she can't be an elder, it sounds like she's being kept from the best seat in the house. The modern church made it the best seat. In the New Testament it's a job for a servant, and most of the work of the church belongs to every saint, women and men alike (Appendix A5). What Paul keeps from her is a narrow thing, and it was never a throne.
 
 <!-- ED2:END -->
 
@@ -147,9 +157,9 @@ I'm not being dismissive. I'm applying the same principle I apply to every other
 
 Paul grounded the command in creation order, not culture, as I showed in the opening section. *"Adam was first formed, then Eve"* (1 Timothy 2:13). That's not a cultural observation. It's an ontological statement. You can't dismiss it as cultural without dismissing the creation account itself. And if Paul was wrong about creation order, you have a bigger problem than women in ministry.
 
-**"If the pulpit shouldn't exist, the question is moot."**
+**"If the pulpit isn't the main event, the question is moot."**
 
-Partly, and I addressed this in the body of the chapter. If there's no pulpit, the pulpit fight is moot. But the *principle* doesn't require a pulpit to apply. It applies wherever teaching and authority happen: house church, Bible study, any setting where the body gathers and the Word is taught with authority. The structure changes. The principle doesn't.
+Partly, and I addressed this in the body of the chapter. If the pulpit isn't the main event, most of the pulpit fight goes away. But the *principle* doesn't require a pulpit to apply. It applies wherever teaching and authority happen: house church, Bible study, any setting where the body gathers and the Word is taught with authority. The structure changes. The principle doesn't.
 
 **"You're being inconsistent, extending grace on doctrine but not on practice."**
 
@@ -173,7 +183,7 @@ If you're a woman who has been told that the kitchen and the nursery are the onl
 
 **"Restricting women from teaching wastes the very gift of tenderness you say they carry."**
 
-It would, if teaching from a pulpit were the only way to serve. It isn't. As the Tenderness section above argues, the participatory model gives women a thousand ways to exercise that gift without standing behind a pulpit that shouldn't exist in the first place. The restriction is narrow. The freedom is wide. And the woman holding the body together while the men argue about doctrine isn't restricted. She's the most important person in the room.
+It would, if teaching from a pulpit were the only way to serve. It isn't. As the Tenderness section above argues, the participatory model gives women a thousand ways to exercise that gift without standing behind a pulpit that was never supposed to be the main event in the first place. The restriction is narrow. The freedom is wide. And the woman holding the body together while the men argue about doctrine isn't restricted. She's the most important person in the room.
 
 ## For Further Study
 

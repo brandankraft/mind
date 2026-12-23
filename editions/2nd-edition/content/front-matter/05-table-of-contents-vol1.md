@@ -267,7 +267,7 @@ title: Table of Contents
 <div class="toc-sub-entry"><a href="#for-further-study-22">For Further Study</a></div>
 <div class="toc-entry"><a href="#chapter-24-women-in-ministry---paul-said-what-he-said">24. Women in Ministry</a></div>
 <div class="toc-sub-entry"><a href="#pauls-command">Paul's Command</a></div>
-<div class="toc-sub-entry"><a href="#but-the-pulpit-shouldnt-exist">But the Pulpit Shouldn't Exist</a></div>
+<div class="toc-sub-entry"><a href="#but-the-pulpit-shouldnt-be-the-main-event">But the Pulpit Shouldn't Be the Main Event</a></div>
 <div class="toc-sub-entry"><a href="#women-in-the-participatory-model">Women in the Participatory Model</a></div>
 <div class="toc-sub-entry"><a href="#incorrect-practice-doesnt-damn">Incorrect Practice Doesn't Damn</a></div>
 <div class="toc-sub-entry"><a href="#the-debate-generates-more-heat-than-light">The Debate Generates More Heat Than Light</a></div>
