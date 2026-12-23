@@ -392,7 +392,11 @@ I answered it on my old forum in 2005, and the answer holds: *"Since I cannot di
 
 Look at the day they killed Stephen. While the stones were hitting him he prayed, *"Lord, lay not this sin to their charge"* (Acts 7:60). The men throwing them had laid their coats at the feet of a young man named Saul, and Saul was glad to see him die. If Stephen had looked over that crowd for somebody to write off, he would have started with the apostle Paul.
 
-God hates the reprobate, and He has never once been wrong about who they are. I can't read that list. *"The Lord knoweth them that are his"* (2 Timothy 2:19), and He hasn't told me. When the servants wanted to pull up the tares, the owner said, *"Nay; lest while ye gather up the tares, ye root up also the wheat with them"* (Matthew 13:29). If I hate a man on God's behalf, I may be hating a man Christ died to save.
+God hates the reprobate, and He has never once been wrong about who they are. I can't read that list. *"The Lord knoweth them that are his"* (2 Timothy 2:19), and He hasn't told me. When the servants wanted to pull up the tares, the owner said,
+
+*"Nay; lest while ye gather up the tares, ye root up also the wheat with them."* (Matthew 13:29)
+
+If I hate a man on God's behalf, I may be hating a man Christ died to save.
 
 Somebody will say that Jesus proves too much. He tells us to love our enemies so that we'll be like our Father, who *"maketh his sun to rise on the evil and on the good"* (Matthew 5:45). Doesn't that mean God loves everybody? It means that He feeds everybody. I call that bounty (Appendix A3). Jesus tells us to copy what our Father does with the sun and the rain. He doesn't tell us to copy the decree, and we couldn't if we tried.
 
@@ -440,7 +444,11 @@ Grace is the teacher, the same grace that saved him. The doctrine is already tru
 
 Jesus said, *"Moreover when ye fast,"* and He didn't say *if* (Matthew 6:16). He was talking to Jews who still kept the law, and in the same sermon He told them how to bring a gift to the altar (Matthew 5:23-24). When John's disciples asked why His disciples didn't fast, He said that nobody mourns at a wedding: *"but the days will come, when the bridegroom shall be taken from them, and then shall they fast"* (Matthew 9:15). Bob Higby believed that those days were the ones between the cross and the empty tomb.[^a10-bob-fasting] Jesus told the same men, *"ye now therefore have sorrow: but I will see you again, and your heart shall rejoice, and your joy no man taketh from you"* (John 16:22). The Bridegroom came back, and He said, *"I am with you alway"* (Matthew 28:20).
 
-He also told us how. *"But thou, when thou fastest, anoint thine head, and wash thy face; That thou appear not unto men to fast, but unto thy Father which is in secret"* (Matthew 6:17-18). The hypocrites fasted to be seen, and Jesus said that being seen was all the reward they would get. A fast is between a man and his Father.
+He also told us how.
+
+*"But thou, when thou fastest, anoint thine head, and wash thy face; That thou appear not unto men to fast, but unto thy Father which is in secret."* (Matthew 6:17-18)
+
+The hypocrites fasted to be seen, and Jesus said that being seen was all the reward they would get. A fast is between a man and his Father.
 
 The church at Antioch fasted while they sought the Lord, and then they sent Barnabas and Saul out with prayer and fasting (Acts 13:2-3). When Paul and Barnabas ordained elders, they *"had prayed with fasting"* (Acts 14:23). Nobody in the New Testament fasts to change God's mind, and nobody earns anything by it. It's a way of setting the body's wants aside for a while so that a man can give himself to the Lord. Paul warned against the kind of *"neglecting of the body"* that only looks holy (Colossians 2:23), and the New Testament never sets a day or a number. As I said in Chapter 21, it's a matter of liberty.
 
@@ -454,7 +462,11 @@ And Paul tells a husband and wife that they may be apart for a while, *"that ye 
 
 The verse people quote the most is *"this kind goeth not out but by prayer and fasting"* (Matthew 17:21). The oldest manuscripts of Matthew don't have that verse, and in Mark the old copies disagree about whether Jesus mentioned fasting at all (Mark 9:29). But take it the way the King James has it. Jesus said it to men who had tried to do the work without asking God, and He'd just told them why it failed: *"Because of your unbelief"* (Matthew 17:20). Going without food doesn't add any strength to a man's prayer. If he fasts, it's because he knows that he hasn't got any.
 
-God also told Israel what kind of fast He wants most. *"Is not this the fast that I have chosen? to loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke? Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house?"* (Isaiah 58:6-7). A man who skips a meal and still won't feed his neighbor has missed the point of the meal he skipped.
+God also told Israel what kind of fast He wants most.
+
+*"Is not this the fast that I have chosen? to loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke? Is it not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house?"* (Isaiah 58:6-7)
+
+A man who skips a meal and still won't feed his neighbor has missed the point of the meal he skipped.
 
 **For further study:** Lev. 16:29-31; 2 Sam. 12:16-23; Ezra 8:21-23; Neh. 1:4; Esther 4:16; Ps. 35:13; Isa. 58:1-12; Joel 2:12-13; Jonah 3:5-10; Matt. 4:1-2; Matt. 6:16-18; Matt. 9:14-15; Luke 2:37; Luke 18:12; Acts 13:2-3; Acts 14:23; Col. 2:20-23.
 
@@ -468,7 +480,11 @@ God also told Israel what kind of fast He wants most. *"Is not this the fast tha
 
 *"The fear of the LORD is the beginning of wisdom: and the knowledge of the holy is understanding"* (Proverbs 9:10).
 
-John says something that sounds like the opposite. *"There is no fear in love; but perfect love casteth out fear: because fear hath torment"* (1 John 4:18). So should a believer fear God, or has love put the fear out of the house?
+John says something that sounds like the opposite.
+
+*"There is no fear in love; but perfect love casteth out fear: because fear hath torment."* (1 John 4:18)
+
+So should a believer fear God, or has love put the fear out of the house?
 
 John Gill answered that with one distinction. There is a fear that belongs to slaves and devils, the dread of the whip and of hell, and there is "a filial fear, such as that of a son to a father."[^a10-gill-fear] The first kind has torment in it, and that's the kind love casts out.
 
@@ -484,9 +500,17 @@ The framework shows why the believer's fear can't turn back into terror. Every s
 
 And God promised to put the right fear in His people Himself. *"And I will make an everlasting covenant with them, that I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me"* (Jeremiah 32:40). The fear is His gift, and it keeps the son at home.
 
-Christ Himself feared His Father. In the garden He prayed *"with strong crying and tears unto him that was able to save him from death, and was heard in that he feared"* (Hebrews 5:7). He honored His Father and bowed to His will while He asked for the cup to pass, and that's the fear Gill meant. It's the beginning of wisdom because a man who has seen who God is can't help but bow. *"Let us have grace, whereby we may serve God acceptably with reverence and godly fear: For our God is a consuming fire"* (Hebrews 12:28-29). He is still a consuming fire, and Chapter 28 says what that fire is to a man with new firmware. It's the light he was made to live in.
+Christ Himself feared His Father. In the garden He prayed *"with strong crying and tears unto him that was able to save him from death, and was heard in that he feared"* (Hebrews 5:7). He honored His Father and bowed to His will while He asked for the cup to pass, and that's the fear Gill meant. It's the beginning of wisdom because a man who has seen who God is can't help but bow.
 
-When John saw the risen Christ, he wrote, *"I fell at his feet as dead. And he laid his right hand upon me, saying unto me, Fear not; I am the first and the last"* (Revelation 1:17). John was on the floor, and the Lord reached down and touched him. The whole doctrine is in that verse: the fear that falls down, and the hand that says *fear not*.
+*"Let us have grace, whereby we may serve God acceptably with reverence and godly fear: For our God is a consuming fire."* (Hebrews 12:28-29)
+
+He is still a consuming fire, and Chapter 28 says what that fire is to a man with new firmware. It's the light he was made to live in.
+
+When John saw the risen Christ, he wrote,
+
+*"I fell at his feet as dead. And he laid his right hand upon me, saying unto me, Fear not; I am the first and the last."* (Revelation 1:17)
+
+John was on the floor, and the Lord reached down and touched him. The whole doctrine is in that verse: the fear that falls down, and the hand that says *fear not*.
 
 **For further study:** Gen. 15:1; Gen. 22:12; Ps. 19:9; Ps. 34:11; Ps. 103:13; Ps. 111:10; Ps. 130:4; Prov. 1:7; Prov. 9:10; Prov. 14:26; Isa. 11:2-3; Isa. 41:10; Isa. 43:1; Jer. 32:40; Mal. 1:6; Matt. 10:28-31; Matt. 14:27; Luke 2:10; Luke 12:4-7; Luke 12:32; Acts 9:31; Rom. 8:15; 2 Cor. 7:1; Heb. 5:7; Heb. 12:28-29; 1 Pet. 1:17; 1 John 4:18; Rev. 1:17-18.
 

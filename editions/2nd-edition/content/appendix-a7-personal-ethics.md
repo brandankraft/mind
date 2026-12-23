@@ -703,7 +703,9 @@ Some parents won't be treating a disease at all. They'll want a taller son or a 
 
 Nobody will ever edit out what is really wrong with us. Sin isn't passed through the genes (Chapter 11). It's in the heart, and *"the heart is deceitful above all things"* (Jeremiah 17:9).
 
-And if a child has been edited, for a good reason or a bad one, he isn't a product. No laboratory got to him before God did. *"Who hath made man's mouth? or who maketh the dumb, or deaf, or the seeing, or the blind? have not I the LORD?"* (Exodus 4:11).
+And if a child has been edited, for a good reason or a bad one, he isn't a product. No laboratory got to him before God did.
+
+*"Who hath made man's mouth? or who maketh the dumb, or deaf, or the seeing, or the blind? have not I the LORD?"* (Exodus 4:11)
 
 **For further study:** Ex. 4:10-12; Job 10:8-12; Job 31:15; Ps. 100:3; Ps. 139:13-16; Eccl. 11:5; Isa. 45:9-12; Jer. 1:5; Matt. 9:12; John 9:1-7; Rom. 9:20-21; 1 Cor. 4:7.
 

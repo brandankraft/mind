@@ -122,7 +122,11 @@ In Chapter 28 Moses stood in a clift of the rock with God's hand over him, and h
 
 Luke tells us what they talked about. Moses and Elijah *"appeared in glory, and spake of his decease which he should accomplish at Jerusalem"* (Luke 9:31). The word for *decease* is *exodos*. Moses, who led the first exodus, talked with Jesus about the one He was going to accomplish. Moses had died in the land of Moab, and Elijah had gone up by a whirlwind, and both of them had been with God for centuries on the strength of a death that had not happened yet. The Lamb was *"slain from the foundation of the world"* (Revelation 13:8), and the frame where it would play was still ahead of them (Chapter 15). Peter never forgot the word. Near the end of his life he wrote, *"Moreover I will endeavour that ye may be able after my decease to have these things always in remembrance"* (2 Peter 1:15), and his word for *decease* is *exodos* again. In the next verse he is back on the mountain.
 
-Peter had wanted to keep them there. *"Master, it is good for us to be here: and let us make three tabernacles; one for thee, and one for Moses, and one for Elias: not knowing what he said"* (Luke 9:33). He meant three booths, with the law and the prophets set up beside Christ. The Father answered him out of the cloud: *"This is my beloved Son, in whom I am well pleased; hear ye him"* (Matthew 17:5). Robert Reymond saw that the voice came "to remove even the remotest notion that these three 'glorious' figures should be regarded in any sense 'equal in power and glory.'"[^c29-reymond-cloud] Moses had said it would come to this himself:
+Peter had wanted to keep them there.
+
+*"Master, it is good for us to be here: and let us make three tabernacles; one for thee, and one for Moses, and one for Elias: not knowing what he said."* (Luke 9:33)
+
+He meant three booths, with the law and the prophets set up beside Christ. The Father answered him out of the cloud: *"This is my beloved Son, in whom I am well pleased; hear ye him"* (Matthew 17:5). Robert Reymond saw that the voice came "to remove even the remotest notion that these three 'glorious' figures should be regarded in any sense 'equal in power and glory.'"[^c29-reymond-cloud] Moses had said it would come to this himself:
 
 *"The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken."* (Deuteronomy 18:15)
 

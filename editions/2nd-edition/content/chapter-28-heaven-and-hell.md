@@ -236,7 +236,11 @@ Then turn the page. In the very next chapter, the man who came down to a naked c
 
 Moses asked to see the glory, and the first thing God gave him was election. Paul quotes this verse in Romans 9:15, in the middle of Jacob and Esau, because he knew what it was. Robert Reymond saw what the word *glory* means here. By it, he wrote, God intended "his goodness (that is, his mercy and compassion), but a mercy and compassion which he sovereignly administers as he wills."[^c28-reymond-glory] The glory Moses asked to see is mercy given to whom God wills. Moses heard what the glory was before he saw any of it.
 
-Then God told him the limit. *"Thou canst not see my face: for there shall no man see me, and live"* (Exodus 33:20). Nine verses earlier the same chapter says that *"the LORD spake unto Moses face to face, as a man speaketh unto his friend"* (Exodus 33:11). Moses had the friendship and the conversation, and the face itself was still behind the glass. That is the elect man in this life. He is as near to God as any man has been, and the glass is still up.
+Then God told him the limit.
+
+*"Thou canst not see my face: for there shall no man see me, and live."* (Exodus 33:20)
+
+Nine verses earlier the same chapter says that *"the LORD spake unto Moses face to face, as a man speaketh unto his friend"* (Exodus 33:11). Moses had the friendship and the conversation, and the face itself was still behind the glass. That is the elect man in this life. He is as near to God as any man has been, and the glass is still up.
 
 So God covered him.
 

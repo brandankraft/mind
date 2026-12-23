@@ -295,7 +295,11 @@ A careful critic will leave Isaiah alone and go to James.
 
 I used to have a quick answer. In 2006 I told a woman on my forum that this verse was "another reason why I reject" the book of James. I don't do that anymore. I hold James, and I read him by the clearer books (Chapter 26). So I owe the verse a better answer.
 
-Start with David. *"The anger of the LORD was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah"* (2 Samuel 24:1). Chronicles tells the same story this way: *"Satan stood up against Israel, and provoked David to number Israel"* (1 Chronicles 21:1). *Moved* and *provoked* are the same word in Hebrew. It was one sin. The LORD moved David to it, Satan moved David to it, and David did it and said, *"I have sinned greatly"* (2 Samuel 24:10). Scripture says all three and never apologizes for any of them.
+Start with David.
+
+*"The anger of the LORD was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah."* (2 Samuel 24:1)
+
+Chronicles tells the same story this way: *"Satan stood up against Israel, and provoked David to number Israel"* (1 Chronicles 21:1). *Moved* and *provoked* are the same word in Hebrew. It was one sin. The LORD moved David to it, Satan moved David to it, and David did it and said, *"I have sinned greatly"* (2 Samuel 24:10). Scripture says all three and never apologizes for any of them.
 
 Matthew puts it in one sentence. Jesus was *"led up of the Spirit into the wilderness to be tempted of the devil"* (Matthew 4:1). The Spirit took Him there for that purpose, and the devil did the tempting. When the time came for Ahab to fall, a lying spirit offered to deceive him, and the LORD said, *"Thou shalt persuade him, and prevail also: go forth, and do so"* (1 Kings 22:22).
 
@@ -307,7 +311,9 @@ The word also has two meanings. God *"did tempt Abraham"* (Genesis 22:1), and He
 
 John says that *"God is light, and in him is no darkness at all"* (1 John 1:5). I believe every word of that. John is telling us what God is like. The darkness is something He thinks, and it isn't what He is. God also says, *"I form the light, and create darkness"* (Isaiah 45:7). A novelist can write a murder without having one in his heart, and God can create darkness and have none in Himself.
 
-So when you're tempted, don't say that God is tempting you. He isn't. Say that He wrote the hour, that He set the limit on it, and that He made the way out before it ever started. *"God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it"* (1 Corinthians 10:13).
+So when you're tempted, don't say that God is tempting you. He isn't. Say that He wrote the hour, that He set the limit on it, and that He made the way out before it ever started.
+
+*"God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it."* (1 Corinthians 10:13)
 
 <!-- ED2:END -->
 

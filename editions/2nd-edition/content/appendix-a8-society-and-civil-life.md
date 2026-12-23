@@ -105,7 +105,11 @@ Even then, I'd run first if I could. There's no shame in it. David ran from Saul
 
 I won't use force over my property. Jesus said, *"him that taketh away thy cloke forbid not to take thy coat also"* (Luke 6:29). The Hebrew believers *"took joyfully the spoiling of"* their goods, because they had something better in heaven (Hebrews 10:34). A thief can have my truck. I'm not going to fight him over it. He may be one of God's elect, and no truck is worth finding out too late.
 
-And never vengeance. *"Avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord"* (Romans 12:19). Once the danger is over, so is my right to raise my hand. What comes after that belongs to God.
+And never vengeance.
+
+*"Avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord."* (Romans 12:19)
+
+Once the danger is over, so is my right to raise my hand. What comes after that belongs to God.
 
 I'm talking about how a man conducts himself. A nation can go to war, and the section above says so. And I believe strongly in the Second Amendment for self-defense. I'd just rather never need it. The brother who won't lift his hand at all, even to save his own life, is still my brother.
 
@@ -205,7 +209,11 @@ Rahab put her own skin at risk. If those men had gone up to the roof, she would 
 
 *This section is new in the upcoming Second Edition.*
 
-*"But I say unto you, Swear not at all"* (Matthew 5:34). James says it again: *"But above all things, my brethren, swear not, neither by heaven, neither by the earth, neither by any other oath: but let your yea be yea; and your nay, nay"* (James 5:12). The Swiss Brethren took those words straight, and in the Schleitheim Confession of 1527 they agreed that a Christian may not swear. The Quakers wouldn't swear either, and both of them paid for it in courts that required an oath.
+*"But I say unto you, Swear not at all"* (Matthew 5:34). James says it again:
+
+*"But above all things, my brethren, swear not, neither by heaven, neither by the earth, neither by any other oath: but let your yea be yea; and your nay, nay."* (James 5:12)
+
+The Swiss Brethren took those words straight, and in the Schleitheim Confession of 1527 they agreed that a Christian may not swear. The Quakers wouldn't swear either, and both of them paid for it in courts that required an oath.
 
 God Himself swore, though. *"For when God made promise to Abraham, because he could swear by no greater, he sware by himself"* (Hebrews 6:13), and the writer tells us why: *"an oath for confirmation is to them an end of all strife"* (6:16). Paul wrote, *"I call God for a record upon my soul"* (2 Corinthians 1:23), and *"before God, I lie not"* (Galatians 1:20). And when the high priest said to Jesus, *"I adjure thee by the living God, that thou tell us whether thou be the Christ, the Son of God,"* Jesus answered him under that oath (Matthew 26:63-64).
 
@@ -265,7 +273,9 @@ The law also said,
 
 *"Thou shalt not deliver unto his master the servant which is escaped from his master unto thee."* (Deuteronomy 23:15)
 
-This country passed laws requiring the opposite. And when God introduced Himself to Moses, He was on the side of the slaves: *"I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows"* (Exodus 3:7).
+This country passed laws requiring the opposite. And when God introduced Himself to Moses, He was on the side of the slaves:
+
+*"I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows."* (Exodus 3:7)
 
 The critic will say the Bible allows slavery, and I won't hide his verses. Leviticus let Israel buy bondmen from the nations around them (Leviticus 25:44-46). Paul told servants to obey their masters (Ephesians 6:5). But Moses also allowed divorce, and Jesus said that was *"because of the hardness of your hearts"* (Matthew 19:8). The law put limits on things it never called good. And no Christian can reach back to Leviticus for permission, because Christ is the end of the law (Chapter 20).
 

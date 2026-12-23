@@ -139,11 +139,19 @@ Nothing. All your knowledge, all your correct theology, all your ability to defe
 
 <!-- ED2:START Titus 3 and Peter's sifting, two paragraphs added in the Second Edition, December 2026 -->
 
-*The next two paragraphs are new in the upcoming Second Edition.*
+*The next six paragraphs are new in the upcoming Second Edition.*
 
-Paul also told us where the gentleness comes from, and he told Titus on purpose. He tells Titus to put the brethren in mind *"To speak evil of no man, to be no brawlers, but gentle, shewing all meekness unto all men"* (Titus 3:2). And then he tells him why: *"For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another. But after that the kindness and love of God our Saviour toward man appeared, Not by works of righteousness which we have done, but according to his mercy he saved us"* (Titus 3:3-5). Paul grounds gentleness toward all men in two memories, the memory of what we were and the memory of what God did. The man who forgets the first will despise the foolish and the deceived. The man who forgets the second will think he climbed out of that pit by himself. Either way, he will become a brawler.
+Paul also told us where the gentleness comes from, and he told Titus on purpose. He tells Titus to put the brethren in mind *"To speak evil of no man, to be no brawlers, but gentle, shewing all meekness unto all men"* (Titus 3:2). And then he tells him why:
 
-Peter learned it the hard way. On the night before the cross, the Lord said to him, *"Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren"* (Luke 22:31-32). Look at the order of it. The Lord prayed for Peter before Peter fell, and He gave Peter his work for afterward before there was any afterward. The denial was real and it was wicked, and Peter *"went out, and wept bitterly"* (Luke 22:62). And what was the restored Peter sent to do? He was sent to strengthen his brethren. Years later the same man wrote, *"be clothed with humility: for God resisteth the proud, and giveth grace to the humble"* (1 Peter 5:5). A man who has been sifted has no appetite for sifting others.
+*"For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another. But after that the kindness and love of God our Saviour toward man appeared, Not by works of righteousness which we have done, but according to his mercy he saved us."* (Titus 3:3-5)
+
+Paul grounds gentleness toward all men in two memories, the memory of what we were and the memory of what God did. The man who forgets the first will despise the foolish and the deceived. The man who forgets the second will think he climbed out of that pit by himself. Either way, he will become a brawler.
+
+Peter learned it the hard way. On the night before the cross, the Lord said to him,
+
+*"Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren."* (Luke 22:31-32)
+
+Look at the order of it. The Lord prayed for Peter before Peter fell, and He gave Peter his work for afterward before there was any afterward. The denial was real and it was wicked, and Peter *"went out, and wept bitterly"* (Luke 22:62). And what was the restored Peter sent to do? He was sent to strengthen his brethren. Years later the same man wrote, *"be clothed with humility: for God resisteth the proud, and giveth grace to the humble"* (1 Peter 5:5). A man who has been sifted has no appetite for sifting others.
 
 <!-- ED2:END -->
 
@@ -489,7 +497,9 @@ Now watch what the gatekeeper does with it. He stretches *"the doctrine of Chris
 
 John Robbins saw that move. He and I part ways on what faith is, as I'll say later in this chapter, but he was right about this. He wrote about men who "even go so far to say that if a man is mistaken in judging another man to be saved, he himself is unsaved. Thus one's own salvation, according to their twisted and Antichristian doctrine, depends on believing the correct things about some sinner's state of mind, and not about Christ. They have added to the Gospel, an error explicitly condemned by Paul."[^c30-robbins-carpenterism] I thank the Lord that my salvation doesn't depend on my ability to judge other people properly.
 
-John wrote his letter to keep a man who denies the incarnation out of the pulpit. Every brother I'm defending in this chapter confesses that Jesus Christ is come in the flesh. Plenty of them can't explain the decrees, and some of them have the wrong words for the Godhead, and they'd die before they'd deny that the Son of God became a man and bled for sinners. John gave the test himself: *"Every spirit that confesseth that Jesus Christ is come in the flesh is of God"* (1 John 4:2).
+John wrote his letter to keep a man who denies the incarnation out of the pulpit. Every brother I'm defending in this chapter confesses that Jesus Christ is come in the flesh. Plenty of them can't explain the decrees, and some of them have the wrong words for the Godhead, and they'd die before they'd deny that the Son of God became a man and bled for sinners. John gave the test himself:
+
+*"Every spirit that confesseth that Jesus Christ is come in the flesh is of God."* (1 John 4:2)
 
 So I keep the door John told me to keep. The man who denies that Christ came in the flesh doesn't preach in my house. The brother who confesses Him, stumbling over his words, gets a seat at the table.
 

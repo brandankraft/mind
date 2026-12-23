@@ -155,7 +155,11 @@ Yes, and I believe Christians should be baptized in water. But the command is *g
 
 Look at the man who heard it. Three days earlier Paul had met the risen Christ on the road and called Him Lord. God had already told Ananias, *"he is a chosen vessel unto me"* (Acts 9:15), and when Ananias walked into the room, the first thing he said was *"Brother Saul"* (22:13). Paul was a brother while he was still dry.
 
-Then look at how the verse ends. *"Arise, and be baptized, and wash away thy sins, calling on the name of the Lord"* (Acts 22:16). Peter had preached at Pentecost that *"whosoever shall call on the name of the Lord shall be saved"* (Acts 2:21), and Paul says the same thing in Romans 10:13 without a drop of water in the chapter. The water was a picture of the washing, and Ananias called the picture by the name of the real thing. Jesus did that too, when He held up a piece of bread and said, *"this is my body"* (Matthew 26:26).
+Then look at how the verse ends.
+
+*"Arise, and be baptized, and wash away thy sins, calling on the name of the Lord."* (Acts 22:16)
+
+Peter had preached at Pentecost that *"whosoever shall call on the name of the Lord shall be saved"* (Acts 2:21), and Paul says the same thing in Romans 10:13 without a drop of water in the chapter. The water was a picture of the washing, and Ananias called the picture by the name of the real thing. Jesus did that too, when He held up a piece of bread and said, *"this is my body"* (Matthew 26:26).
 
 Maybe Ananias tied the two together more tightly than that. He was *"a devout man according to the law"* (Acts 22:12), and he had grown up with washings. Peter sounded the same way at Pentecost (2:38), and God was patient with both of them (Chapter 9). But watch what God did at the house of Cornelius. The Holy Ghost fell on those people before anybody had gone looking for water, and Peter had to ask, *"Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?"* (10:47). The Spirit came first, and the water came after.
 

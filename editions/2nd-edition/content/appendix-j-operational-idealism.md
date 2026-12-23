@@ -125,7 +125,11 @@ This book's whole doctrine of the decree (Chapter 5) and the collapsed thought (
 
 Then there is death. As Kastrup describes it, death is the end of the dissociation. The boundary that made you an alter comes down, and what was you rejoins the one mind. In his terms that is a healing, but the patient doesn't survive it as himself, because the patient was the wound. The framework says the person is a thought the Author chose to think, and He does not stop thinking the ones He loves. Job said it before the Gospels were written: *"yet in my flesh shall I see God: Whom I shall see for myself, and mine eyes shall behold, and not another"* (Job 19:26-27). *For myself*, he said, and *not another*. The end of the story isn't a mind made whole by swallowing its parts. It is two who are not the same, together: *"God himself shall be with them, and be their God"* (Revelation 21:3).
 
-So the floor is the same, and the whole difference is Who. Kastrup's universe is a mind that has come apart and doesn't know it. The universe of this book is a story a Father is telling on purpose, and the Father knows every line. *"He will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing"* (Zephaniah 3:17). An instinct doesn't sing over anyone. The reader who has followed Kastrup all the way to the floor has done the hard part. The rest of the way is a Face.
+So the floor is the same, and the whole difference is Who. Kastrup's universe is a mind that has come apart and doesn't know it. The universe of this book is a story a Father is telling on purpose, and the Father knows every line.
+
+*"He will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing."* (Zephaniah 3:17)
+
+An instinct doesn't sing over anyone. The reader who has followed Kastrup all the way to the floor has done the hard part. The rest of the way is a Face.
 
 <!-- ED2:END -->
 
@@ -183,7 +187,11 @@ From that, the rest follows. Life is suffering, and suffering comes from craving
 
 Buddhism has its own idealists, too. The Yogacara school, which Vasubandhu shaped in the fourth or fifth century, taught that everything is consciousness only, that *"what we believe to be external objects are actually nothing more than mental projections."*[^j-vasubandhu] That is the closest Buddhism comes to this book's floor, and it shows exactly what is missing. It has a stream of mind and no Thinker behind it.
 
-The most surprising branch is the one that comes nearest the gospel. In thirteenth-century Japan, Shinran taught that no one can save himself by his own effort, which he called self-power, and that the only hope is to entrust yourself to the Other Power of Amida Buddha's vow to save all who call on him. *"Even a good person attains birth in the Pure Land,"* he said, *"so it goes without saying that an evil person will."*[^j-shinran] Christian scholars have long noticed how close that sounds to grace, and it is the nearest thing to grace outside the Bible. But it is grace without history. Amida is a figure in a story about a past age, with no body, no date and no grave. The grace of the gospel happened to a Man in a place: *"Christ died for our sins according to the scriptures; And that he was buried, and that he rose again the third day according to the scriptures"* (1 Corinthians 15:3-4). A vow in a legend can describe mercy. Only a cross in history can pay for it.
+The most surprising branch is the one that comes nearest the gospel. In thirteenth-century Japan, Shinran taught that no one can save himself by his own effort, which he called self-power, and that the only hope is to entrust yourself to the Other Power of Amida Buddha's vow to save all who call on him. *"Even a good person attains birth in the Pure Land,"* he said, *"so it goes without saying that an evil person will."*[^j-shinran] Christian scholars have long noticed how close that sounds to grace, and it is the nearest thing to grace outside the Bible. But it is grace without history. Amida is a figure in a story about a past age, with no body, no date and no grave. The grace of the gospel happened to a Man in a place:
+
+*"Christ died for our sins according to the scriptures; And that he was buried, and that he rose again the third day according to the scriptures."* (1 Corinthians 15:3-4)
+
+A vow in a legend can describe mercy. Only a cross in history can pay for it.
 
 In the West, Buddhism's best-known face for half a century was the Vietnamese monk Thich Nhat Hanh, who died in 2022. He wrote a book called *Living Buddha, Living Christ*, and he said of his hermitage that on its altar *"are images of Buddha and Jesus, and I touch both of them as my spiritual ancestors."* He also said that *"When you are a truly happy Christian, you are also a Buddhist. And vice versa."*[^j-tnh] He was a gentle man, and he suffered for peace, and he made the same trade as Yogananda: a Christ who can share a shelf with the Buddha has been made into one more teacher of a way. And when he spoke of death he said, *"I am a continuation, like the rain is a continuation of the cloud."*[^j-tnh-continuation] But the rain is not the cloud kept. The cloud is gone.
 
@@ -464,7 +472,11 @@ In this ontology I'm a thought that God is thinking. Nothing has to be carried a
 
 Now for the hard question. If every man lives in God that way, what is different about a Christian? I put it to myself years ago, in an article that I posted again on my old forum in 2019: *"So if the Holy Spirit is everywhere, how is it that He is able to indwell believers?"* I had just pointed out that whether or not you're one of His chosen people, the Holy Spirit is *"actively holding your eyeballs in your sockets."* He did that much for Judas.
 
-My answer was that He indwells His people by what He makes known to them, and I still say so (Chapter 16). One of the apostles asked Jesus nearly the same question: *"Lord, how is it that thou wilt manifest thyself unto us, and not unto the world?"* (John 14:22). Jesus said that He and His Father would come to the man who loves Him, *"and make our abode with him"* (14:23). He had just said of the Spirit that the world *"seeth him not, neither knoweth him: but ye know him; for he dwelleth with you, and shall be in you"* (14:17). The Spirit fills the world, and the world doesn't know Him. We do.
+My answer was that He indwells His people by what He makes known to them, and I still say so (Chapter 16). One of the apostles asked Jesus nearly the same question:
+
+*"Lord, how is it that thou wilt manifest thyself unto us, and not unto the world?"* (John 14:22)
+
+Jesus said that He and His Father would come to the man who loves Him, *"and make our abode with him"* (14:23). He had just said of the Spirit that the world *"seeth him not, neither knoweth him: but ye know him; for he dwelleth with you, and shall be in you"* (14:17). The Spirit fills the world, and the world doesn't know Him. We do.
 
 That kind of knowing is more than having the facts. It's the way a husband knows his wife. Earlier in this appendix I used the word *indwelling* for the way that all things live in God. This is something more. Every man lives in God, but God lives in His people. *"If any man have not the Spirit of Christ, he is none of his"* (Romans 8:9). To be thought by God is to exist. To have His Spirit is to be loved by Him and to be told so: *"The Spirit itself beareth witness with our spirit, that we are the children of God"* (8:16).
 

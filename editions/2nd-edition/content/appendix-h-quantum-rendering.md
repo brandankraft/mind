@@ -154,7 +154,11 @@ Hume's laws of nature are the materialist's independent constraints, and the ans
 
 *"Why should it be thought a thing incredible with you, that God should raise the dead?"* (Acts 26:8)
 
-Testimony has never converted anybody, either. Abraham told the rich man, *"If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead"* (Luke 16:31). In 2002 I said that if Jesus came in person to a hardened atheist, the man would answer, "So, who's pulling this prank on me. I must be hallucinating."[^h-brandan-evidence] That's Hume's argument in the mouth of an ordinary man. The evidence was always enough, and the boot parameters always said no. Only the Spirit has root access (Chapter 16).
+Testimony has never converted anybody, either. Abraham told the rich man,
+
+*"If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead."* (Luke 16:31)
+
+In 2002 I said that if Jesus came in person to a hardened atheist, the man would answer, "So, who's pulling this prank on me. I must be hallucinating."[^h-brandan-evidence] That's Hume's argument in the mouth of an ordinary man. The evidence was always enough, and the boot parameters always said no. Only the Spirit has root access (Chapter 16).
 
 <!-- ED2:END -->
 

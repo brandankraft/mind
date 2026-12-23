@@ -50,7 +50,9 @@ The second is love. People can meet together because they agree with each other,
 
 *"By this shall all men know that ye are my disciples, if ye have love one to another."* (John 13:35)
 
-John made it the mark of life itself: *"We know that we have passed from death unto life, because we love the brethren"* (1 John 3:14).
+John made it the mark of life itself:
+
+*"We know that we have passed from death unto life, because we love the brethren."* (1 John 3:14)
 
 Ephesus is the warning. Its doctrine was right. Christ told them, *"thou hast tried them which say they are apostles, and are not, and hast found them liars"* (Revelation 2:2). Then He said, *"Nevertheless I have somewhat against thee, because thou hast left thy first love,"* and He warned them that He would *"remove thy candlestick out of his place, except thou repent"* (Revelation 2:4-5). A candlestick is a church: *"the seven candlesticks which thou sawest are the seven churches"* (Revelation 1:20). A church that keeps sound doctrine and loses its love is in danger of being a church no longer. Paul said the same of one man:
 
@@ -186,7 +188,11 @@ I'm not naive about this. I know that house churches can have problems too. Wher
 
 The church is bigger than the people in the room on Sunday. Paul bowed his knees to the Father *"Of whom the whole family in heaven and earth is named"* (Ephesians 3:15). It's one family, with part of it here and part of it home. The old theologians called the part on earth the church militant, because it's still fighting, and the part in heaven the church triumphant.
 
-Hebrews says that when we gather, we've come to both. *"But ye are come unto mount Sion, and unto the city of the living God, the heavenly Jerusalem, and to an innumerable company of angels, To the general assembly and church of the firstborn, which are written in heaven, and to God the Judge of all, and to the spirits of just men made perfect, And to Jesus the mediator of the new covenant"* (Hebrews 12:22-24). The house church with eleven people in it belongs to that assembly, along with every saint who has died in the Lord, and those saints are already finished.
+Hebrews says that when we gather, we've come to both.
+
+*"But ye are come unto mount Sion, and unto the city of the living God, the heavenly Jerusalem, and to an innumerable company of angels, To the general assembly and church of the firstborn, which are written in heaven, and to God the Judge of all, and to the spirits of just men made perfect, And to Jesus the mediator of the new covenant."* (Hebrews 12:22-24)
+
+The house church with eleven people in it belongs to that assembly, along with every saint who has died in the Lord, and those saints are already finished.
 
 That's a comfort when a church is small, and it's a comfort at a graveside. The believer we buried this week hasn't left the church. He has moved to the part of it that's done fighting.
 

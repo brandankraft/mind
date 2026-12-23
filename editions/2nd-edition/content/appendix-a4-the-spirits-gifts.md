@@ -29,7 +29,11 @@ The "filling of the Spirit" is different from the baptism. The filling is the on
 
 *This section is new in the upcoming Second Edition.*
 
-Paul uses a third word for the Spirit's coming, besides baptism and filling. *"In whom also after that ye believed, ye were sealed with that holy Spirit of promise, Which is the earnest of our inheritance until the redemption of the purchased possession, unto the praise of his glory"* (Ephesians 1:13-14). A seal is a mark of ownership. It is pressed into the wax by the owner, and it says whose the thing is. Robert Reymond put it plainly: *"the 'sealing' is the indwelling of the Holy Spirit, who is himself the 'seal.'"*[^a4-reymond-seal]
+Paul uses a third word for the Spirit's coming, besides baptism and filling.
+
+*"In whom also after that ye believed, ye were sealed with that holy Spirit of promise, Which is the earnest of our inheritance until the redemption of the purchased possession, unto the praise of his glory."* (Ephesians 1:13-14)
+
+A seal is a mark of ownership. It is pressed into the wax by the owner, and it says whose the thing is. Robert Reymond put it plainly: *"the 'sealing' is the indwelling of the Holy Spirit, who is himself the 'seal.'"*[^a4-reymond-seal]
 
 The ownership is older than the seal. *"Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his"* (2 Timothy 2:19). God knew His own before the world began. When He sends His Spirit to live in one of them, He has put His mark inside the man.
 
@@ -133,7 +137,11 @@ A voice inside a man is rendered like everything else in him, and it doesn't com
 
 When I'm sick, I ask God to heal me. A man on my old forum asked me in 2003 where I stood on healing, and I told him, *"If I'm sick I ask God to heal me; I will ask my church to pray for me."* That's still where I stand. In 2008 Angie had a stomach bug, and I asked the whole forum to pray for her.
 
-James tells us to do it. *"Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord: And the prayer of faith shall save the sick, and the Lord shall raise him up"* (James 5:14-15). The sick man sends for them, and they come to him. Nobody is standing in line to see a man on a stage. I said back then that if the faith healers want to show off the gift, *"they should go to the hospitals and relieve some of the doctors of their duties."*
+James tells us to do it.
+
+*"Is any sick among you? let him call for the elders of the church; and let them pray over him, anointing him with oil in the name of the Lord: And the prayer of faith shall save the sick, and the Lord shall raise him up."* (James 5:14-15)
+
+The sick man sends for them, and they come to him. Nobody is standing in line to see a man on a stage. I said back then that if the faith healers want to show off the gift, *"they should go to the hospitals and relieve some of the doctors of their duties."*
 
 But James does say *shall*. A. B. Simpson, who founded the Christian and Missionary Alliance, built a lot on that verse. He pointed out that James gave this to the ordinary elders of every church, and he's right, so I can't get around it by saying that the apostles are dead. He also said that Christ carried off our sicknesses "in the same full sense as He has borne our sins." And he said that Jesus "threw the responsibility of man's suffering on his own unbelief."[^a4-simpson]
 

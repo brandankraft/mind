@@ -100,7 +100,11 @@ And this is the first thing the sentence tells us, before we derive anything. Th
 
 ## Where the Pastor Stopped
 
-I don't want to be unfair to the answer I was given, because there is something true in it. Scripture does tell us that some things are not ours to know. *"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever"* (Deuteronomy 29:29). And Zophar asked Job a question that every honest thinker has to sit with:
+I don't want to be unfair to the answer I was given, because there is something true in it. Scripture does tell us that some things are not ours to know.
+
+*"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever."* (Deuteronomy 29:29)
+
+And Zophar asked Job a question that every honest thinker has to sit with:
 
 *"Canst thou by searching find out God? canst thou find out the Almighty unto perfection?"* (Job 11:7)
 
@@ -362,7 +366,11 @@ I need to be honest here, the same way I have tried to be honest everywhere in t
 
 Nobody exists by accident, and nobody exists outside His purpose. Every thought in the mind of God is there for God. Chapter 12 takes up the two seeds and why they differ.
 
-But to His people, God has said something more than *for me*. He has said *with me*. He has made a covenant, and the covenant says He *"will be their God, and they shall be my people"* (Jeremiah 31:33). *"Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine"* (Isaiah 43:1). *"Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee. Behold, I have graven thee upon the palms of my hands"* (Isaiah 49:15-16). And that brings us to the most astonishing thing of all.
+But to His people, God has said something more than *for me*. He has said *with me*. He has made a covenant, and the covenant says He *"will be their God, and they shall be my people"* (Jeremiah 31:33). *"Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine"* (Isaiah 43:1).
+
+*"Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee. Behold, I have graven thee upon the palms of my hands."* (Isaiah 49:15-16)
+
+And that brings us to the most astonishing thing of all.
 
 ## Brought Into the Circle
 
@@ -418,7 +426,11 @@ Nobody made Him. He is the one thought that thinks itself. He exists because He 
 
 And why do I exist? I exist because the God who needed nothing thought me anyway, because He knew me before He formed me, because the thoughts He thinks toward me are thoughts of peace, and because the circle of His own knowing opened, and the Son brought me in.
 
-The question that seemed too big for a little boy turns out to be one the Lord loves to answer for little boys. *"I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes"* (Matthew 11:25). And I've come to see something about that question that I couldn't have seen at eight. The question didn't start with me. The Mind I was asking about was the Mind thinking the boy who asked it. He set the question in my heart so that one day He could answer it. The question was always inside the answer.
+The question that seemed too big for a little boy turns out to be one the Lord loves to answer for little boys.
+
+*"I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes."* (Matthew 11:25)
+
+And I've come to see something about that question that I couldn't have seen at eight. The question didn't start with me. The Mind I was asking about was the Mind thinking the boy who asked it. He set the question in my heart so that one day He could answer it. The question was always inside the answer.
 
 So if I could sit down with that boy, I would tell him what nobody could tell me then.
 

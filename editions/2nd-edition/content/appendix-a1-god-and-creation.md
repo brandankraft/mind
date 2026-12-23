@@ -335,7 +335,11 @@ Irving leaned on Romans 8:3, where Paul says that God sent *"his own Son in the 
 
 Somebody will say that He can't have been a real man, then. Hebrews says that *"in all things it behoved him to be made like unto his brethren"* (Hebrews 2:17). He was made like us in everything that makes a man a man, and sin isn't on that list. I'll still be a man when my old nature is gone (Chapter 29). I'll be more of one.
 
-A lot hangs on this. The lamb had to be *"without blemish and without spot"* (1 Peter 1:19). If Christ had a fallen nature of His own, then He had something of His own to put right, and He'd have needed a priest too. *"For such an high priest became us, who is holy, harmless, undefiled, separate from sinners"* (Hebrews 7:26). There was sin on Him at the cross, and it was all ours. He didn't bring any with Him.
+A lot hangs on this. The lamb had to be *"without blemish and without spot"* (1 Peter 1:19). If Christ had a fallen nature of His own, then He had something of His own to put right, and He'd have needed a priest too.
+
+*"For such an high priest became us, who is holy, harmless, undefiled, separate from sinners."* (Hebrews 7:26)
+
+There was sin on Him at the cross, and it was all ours. He didn't bring any with Him.
 
 **For further study:** Ex. 12:5; Num. 21:4-9; Ps. 22:9-10; Isa. 7:14; Isa. 53:9; Luke 1:26-38; Luke 1:46-47; John 1:14; John 3:14-15; John 14:30; Rom. 8:3; 2 Cor. 5:21; Gal. 4:4; Phil. 2:5-8; Heb. 2:14-18; Heb. 4:15; Heb. 7:26-27; Heb. 10:5; 1 Pet. 1:18-19; 1 Pet. 2:22-24; 1 John 3:5.
 
@@ -361,7 +365,11 @@ The Author knows the last page, because He wrote it, and He never forgot a word 
 
 I didn't come up with this. In the fourth century the Arians used this verse to prove that the Son was a creature, and Athanasius answered them that "as man He is ignorant of it, for ignorance is proper to man."[^a1-athanasius] Matthew's account says *"my Father only"* (Matthew 24:36). If *only* shuts out the Son as God, it shuts out the Holy Spirit too, and Paul says that *"the Spirit searcheth all things, yea, the deep things of God"* (1 Corinthians 2:10).
 
-He knows it now as man, too. As God He never had to learn it. The constraints came off when He rose (Chapter 6). Peter told the risen Christ, *"Lord, thou knowest all things"* (John 21:17). When the disciples asked Him about the time again, He didn't tell them that He didn't know. He told them, *"It is not for you to know the times or the seasons, which the Father hath put in his own power"* (Acts 1:7). That doesn't shut the Son out, because He had already told them, *"All things that the Father hath are mine"* (John 16:15). And in Revelation the Lamb takes the sealed book out of the hand of Him that sits on the throne, and He is worthy to open it (Revelation 5:7-9).
+He knows it now as man, too. As God He never had to learn it. The constraints came off when He rose (Chapter 6). Peter told the risen Christ, *"Lord, thou knowest all things"* (John 21:17). When the disciples asked Him about the time again, He didn't tell them that He didn't know. He told them,
+
+*"It is not for you to know the times or the seasons, which the Father hath put in his own power."* (Acts 1:7)
+
+That doesn't shut the Son out, because He had already told them, *"All things that the Father hath are mine"* (John 16:15). And in Revelation the Lamb takes the sealed book out of the hand of Him that sits on the throne, and He is worthy to open it (Revelation 5:7-9).
 
 Every so often a man announces that he has figured out the day. He's claiming to know more than Jesus did when He preached that sermon. Most of us have a smaller trouble. There's something that God hasn't told us, and we'd like to know how long, or why. Jesus lived with that too. He trusted His Father with the day, and He went on and did the next thing.
 

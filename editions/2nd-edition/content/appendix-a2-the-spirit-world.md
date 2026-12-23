@@ -177,7 +177,11 @@ Satan doesn't understand the gospel. He knows a judgment is coming. The demons a
 
 Chapter 13 says that the devil is God's instrument, and that he does what he was made to do. So why would God tell us to resist him?
 
-God wrote the resisting too. He writes the temptation, and He writes the saint who stands up under it, and He uses the one to show the other. Jesus let Peter see how it works. *"Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not"* (Luke 22:31-32). Satan had to ask. Christ had already prayed. Peter fell hard that night, and his faith was still there in the morning.
+God wrote the resisting too. He writes the temptation, and He writes the saint who stands up under it, and He uses the one to show the other. Jesus let Peter see how it works.
+
+*"Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not."* (Luke 22:31-32)
+
+Satan had to ask. Christ had already prayed. Peter fell hard that night, and his faith was still there in the morning.
 
 Notice where James starts. He says *"Submit yourselves therefore to God"* before he says a word about the devil. John Gill said that when Satan meets "a poor humble believer," he "knows not what to do with him."[^a2-gill-resist] Pride gives the devil something to hold on to.
 
@@ -247,7 +251,11 @@ Dreams today are not new revelation. The canon is closed (Chapter 26). But the O
 
 A miracle doesn't prove that a man is from God. When Aaron threw down his rod before Pharaoh and it became a serpent, *"the magicians of Egypt, they also did in like manner with their enchantments"* (Exodus 7:11). Their rods became serpents too. The difference showed up afterward: *"Aaron's rod swallowed up their rods"* (Exodus 7:12).
 
-God told Israel what to do when a false prophet's sign comes true. *"If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder, And the sign or the wonder come to pass, whereof he spake unto thee, saying, Let us go after other gods, which thou hast not known, and let us serve them; Thou shalt not hearken unto the words of that prophet, or that dreamer of dreams: for the LORD your God proveth you"* (Deuteronomy 13:1-3). The sign really happened. God let it happen, and He tells us why: He was proving His people. The test of the prophet was where he was leading them.
+God told Israel what to do when a false prophet's sign comes true.
+
+*"If there arise among you a prophet, or a dreamer of dreams, and giveth thee a sign or a wonder, And the sign or the wonder come to pass, whereof he spake unto thee, saying, Let us go after other gods, which thou hast not known, and let us serve them; Thou shalt not hearken unto the words of that prophet, or that dreamer of dreams: for the LORD your God proveth you."* (Deuteronomy 13:1-3)
+
+The sign really happened. God let it happen, and He tells us why: He was proving His people. The test of the prophet was where he was leading them.
 
 Jesus warned that it would happen again: *"there shall arise false Christs, and false prophets, and shall shew great signs and wonders; insomuch that, if it were possible, they shall deceive the very elect"* (Matthew 24:24). *If it were possible.* It isn't. Paul says that the man of sin comes *"with all power and signs and lying wonders,"* and then he says who sends the deception that goes with them: *"for this cause God shall send them strong delusion, that they should believe a lie"* (2 Thessalonians 2:9, 11). I said in Chapter 5 that God sent the lying spirit to Ahab's prophets. He authors the counterfeit sign too, and He has His reasons.
 

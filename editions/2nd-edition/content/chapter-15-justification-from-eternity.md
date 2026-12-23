@@ -133,7 +133,9 @@ I said this on my old forum in 2004, and I got excited saying it. I was comparin
 
 I said "vital," and I meant it. The Old School Baptists had a doctrine by that name, eternal vital union, and Gilbert Beebe defended it for decades. The members of Christ's body were in Him before the foundation of the world, he said, and "upon this union rests the eternal salvation of all who are or ever can be saved."[^c15-beebe-union] People fought over it. In 1856 an association in Texas denounced "Eternal Union, Eternal Children and Eternal Justification" as heresies, and two churches and part of a third walked out.[^c15-hassell-union]
 
-I'm with Beebe on the union, and here is how I'd say the rest. The life was mine by birthright before there was a world, and I didn't possess it yet. Paul says that grace *"was given us in Christ Jesus before the world began, But is now made manifest"* (2 Timothy 1:9-10). He also says that *"the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all"* (Galatians 4:1). That was me. I was born dead in myself, with an inheritance in Christ that I knew nothing about. Then the Spirit quickened me (Ephesians 2:1), and what was mine by birthright became mine experimentally, as the old writers used to say. They meant that a man had come to know it by living it. Beebe said that the new birth is there to "implant in the subjects of grace a life which was given them in Christ Jesus, before the foundation of the world."[^c15-beebe-life] The implanting is the new firmware (Chapter 16), and that's the end of it Gill meant when he called regeneration the vital union. I wasn't made a son that day. *"Because ye are sons, God hath sent forth the Spirit of his Son into your hearts"* (Galatians 4:6).
+I'm with Beebe on the union, and here is how I'd say the rest. The life was mine by birthright before there was a world, and I didn't possess it yet. Paul says that grace *"was given us in Christ Jesus before the world began, But is now made manifest"* (2 Timothy 1:9-10). He also says that *"the heir, as long as he is a child, differeth nothing from a servant, though he be lord of all"* (Galatians 4:1). That was me. I was born dead in myself, with an inheritance in Christ that I knew nothing about. Then the Spirit quickened me (Ephesians 2:1), and what was mine by birthright became mine experimentally, as the old writers used to say. They meant that a man had come to know it by living it. Beebe said that the new birth is there to "implant in the subjects of grace a life which was given them in Christ Jesus, before the foundation of the world."[^c15-beebe-life] The implanting is the new firmware (Chapter 16), and that's the end of it Gill meant when he called regeneration the vital union. I wasn't made a son that day.
+
+*"Because ye are sons, God hath sent forth the Spirit of his Son into your hearts."* (Galatians 4:6)
 
 Somebody always asks whether an eternal union makes the cross a formality. Bob Higby answered that in 2006, and he wouldn't let either half go: "If some are determined to believe that the doctrine of the eternal union of Christ with his elect negates any historical union accomplished and secured at the cross, how can we persuade them that they are wrong?"[^c15-bob-union] The eternal thought and the historical cross are one union, the second the rendering of the first (see the first objection below). The summer before, I had put the believer's side of it in one line: "Of course, the elect are in eternity, but they don't realize it until regeneration and conversion."[^c15-brandan-realize] Faith is where you find out who you're married to.
 
@@ -185,11 +187,15 @@ And particular redemption is the only view that takes "It is finished" seriously
 
 <!-- ED2:START "testator" paragraphs in "The Atonement: The Thought Rendered in Blood," added in the Second Edition, December 2026 -->
 
-*The next two paragraphs are new in the upcoming Second Edition.*
+*The next four paragraphs are new in the upcoming Second Edition.*
 
-The same chapter of Hebrews calls the covenant a will. *"And for this cause he is the mediator of the new testament, that by means of death, for the redemption of the transgressions that were under the first testament, they which are called might receive the promise of eternal inheritance. For where a testament is, there must also of necessity be the death of the testator. For a testament is of force after men are dead"* (Hebrews 9:15-17).
+The same chapter of Hebrews calls the covenant a will.
 
-A man writes his will long before he dies, and every name in it is there from the day he signs it. The heirs are heirs before the funeral. The death puts the will in force, and what was always theirs comes into their hands. That's justification from eternity in one picture. The elect were written into the will before the world began, and the cross is the death that put it in force. John Gill said the covenant is called a new testament "not because newly made, but because newly published and declared."[^c15-gill-testament] And nobody can change a will once it's confirmed. *"Though it be but a man's covenant, yet if it be confirmed, no man disannulleth, or addeth thereto"* (Galatians 3:15).
+*"And for this cause he is the mediator of the new testament, that by means of death, for the redemption of the transgressions that were under the first testament, they which are called might receive the promise of eternal inheritance. For where a testament is, there must also of necessity be the death of the testator. For a testament is of force after men are dead."* (Hebrews 9:15-17)
+
+A man writes his will long before he dies, and every name in it is there from the day he signs it. The heirs are heirs before the funeral. The death puts the will in force, and what was always theirs comes into their hands. That's justification from eternity in one picture. The elect were written into the will before the world began, and the cross is the death that put it in force. John Gill said the covenant is called a new testament "not because newly made, but because newly published and declared."[^c15-gill-testament] And nobody can change a will once it's confirmed.
+
+*"Though it be but a man's covenant, yet if it be confirmed, no man disannulleth, or addeth thereto."* (Galatians 3:15)
 
 <!-- ED2:END -->
 
@@ -225,7 +231,11 @@ In December of 2004 the men on my forum were arguing about it. Some said that on
 
 Christ did keep the law. He was *"made under the law, to redeem them that were under the law"* (Galatians 4:4-5), and He never broke a word of it. His people owed that, and He paid it. But the law can't measure Him. When a man has done everything he was commanded, the most he can say is, *"we have done that which was our duty to do"* (Luke 17:10). No commandment at Sinai told anybody to leave heaven, or to be made sin for the people who hated Him. Moses never commanded John's baptism either, and Jesus went down into the water and said, *"thus it becometh us to fulfil all righteousness"* (Matthew 3:15).
 
-It didn't start at Bethlehem. Before the world began, the Son agreed to everything He would do for us (Chapter 7). *"Lo, I come (in the volume of the book it is written of me,) to do thy will, O God"* (Hebrews 10:7). In 2004 I called that "a DIVINE obedience."[^c15-brandan-sinai] Today I'd call the eternal side of it faithfulness. As God He was under nobody's command, so when He kept that covenant, God was keeping His own word (Appendix A1). Then He became a man and came under command, and as a man He obeyed to the end. One Person did both, and all of it is counted to His people.
+It didn't start at Bethlehem. Before the world began, the Son agreed to everything He would do for us (Chapter 7).
+
+*"Lo, I come (in the volume of the book it is written of me,) to do thy will, O God."* (Hebrews 10:7)
+
+In 2004 I called that "a DIVINE obedience."[^c15-brandan-sinai] Today I'd call the eternal side of it faithfulness. As God He was under nobody's command, so when He kept that covenant, God was keeping His own word (Appendix A1). Then He became a man and came under command, and as a man He obeyed to the end. One Person did both, and all of it is counted to His people.
 
 That's why Paul calls it *"the righteousness of God without the law"* (Romans 3:21). He says that *"if there had been a law given which could have given life, verily righteousness should have been by the law"* (Galatians 3:21). Daniel was told that the Messiah would *"bring in everlasting righteousness"* (Daniel 9:24), and God says of His servants, *"their righteousness is of me"* (Isaiah 54:17).
 
@@ -283,7 +293,9 @@ Look at the first psalm I quoted in this chapter. *"Blessed is the man unto whom
 
 **"If the elect were justified from eternity, why does Christ still intercede for them?"**
 
-He does, and Scripture says so twice. *"He is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them"* (Hebrews 7:25).
+He does, and Scripture says so twice.
+
+*"He is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them."* (Hebrews 7:25)
 
 *"Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh intercession for us."* (Romans 8:34)
 
@@ -311,7 +323,11 @@ The Greek word there can mean a passing over, and I'll grant that reading. Now a
 
 Paul is answering a question about God's justice. For centuries before the cross God had called sinners like David blessed, and anyone watching could fairly ask how a just God could do that. The cross is His answer, given in public and in blood. It declared His righteousness. It didn't change His mind about anyone.
 
-And Paul doesn't leave the Old Testament saints in doubt for long. A few verses later he calls David as his witness: *"Blessed are they whose iniquities are forgiven, and whose sins are covered. Blessed is the man to whom the Lord will not impute sin"* (Romans 4:7-8). David says *forgiven*, a thousand years before Calvary, and Paul quotes him to prove that righteousness is counted without works. He would not call David's sins forgiven in chapter 4 if he had just told us in chapter 3 that they were still outstanding.
+And Paul doesn't leave the Old Testament saints in doubt for long. A few verses later he calls David as his witness:
+
+*"Blessed are they whose iniquities are forgiven, and whose sins are covered. Blessed is the man to whom the Lord will not impute sin."* (Romans 4:7-8)
+
+David says *forgiven*, a thousand years before Calvary, and Paul quotes him to prove that righteousness is counted without works. He would not call David's sins forgiven in chapter 4 if he had just told us in chapter 3 that they were still outstanding.
 
 Anyone who presses this verse also has to account for Abraham, who was counted righteous by promise (Genesis 15:6). I agree that he was. But the promise is older than Abraham. It is *"eternal life, which God, that cannot lie, promised before the world began"* (Titus 1:2). When God bore with Abraham, He bore with him for the sake of the Lamb slain from the foundation of the world.
 
@@ -349,7 +365,11 @@ The golden chain (predestinated, called, justified, glorified) describes one tho
 
 **"Jesus said that 'to whom little is forgiven, the same loveth little.' Then some of the elect are forgiven more than others."**
 
-The Lord said it at a Pharisee's dinner table, about a woman everyone in the room had already judged. *"Her sins, which are many, are forgiven; for she loved much: but to whom little is forgiven, the same loveth little"* (Luke 7:47). Every one of God's elect was forgiven everything, fully and forever, in the eternal purpose of God. Nobody in Christ is forgiven a little. So the man who loves little is a man who has seen little of what he owed. The woman saw her debt, and Simon couldn't see his. That is why the light that keeps showing a believer more of his own heart is a mercy (Chapter 18). Every new sight of the debt is a new sight of the mercy that paid it.
+The Lord said it at a Pharisee's dinner table, about a woman everyone in the room had already judged.
+
+*"Her sins, which are many, are forgiven; for she loved much: but to whom little is forgiven, the same loveth little."* (Luke 7:47)
+
+Every one of God's elect was forgiven everything, fully and forever, in the eternal purpose of God. Nobody in Christ is forgiven a little. So the man who loves little is a man who has seen little of what he owed. The woman saw her debt, and Simon couldn't see his. That is why the light that keeps showing a believer more of his own heart is a mercy (Chapter 18). Every new sight of the debt is a new sight of the mercy that paid it.
 
 <!-- ED2:END -->
 

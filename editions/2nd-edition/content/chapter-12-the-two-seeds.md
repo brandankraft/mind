@@ -148,9 +148,13 @@ This distinction matters because it eliminates the confusion about whether Chris
 
 <!-- ED2:START "seeing they may see" paragraph in "The Curse and the Condemnation," added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-The gospel condemns the reprobate, and Jesus said He meant it to. When the disciples asked Him about the parables, He told them, *"Unto you it is given to know the mystery of the kingdom of God: but unto them that are without, all these things are done in parables: That seeing they may see, and not perceive; and hearing they may hear, and not understand; lest at any time they should be converted, and their sins should be forgiven them"* (Mark 4:11-12). It was the same story in every ear in the crowd. It opened to the disciples and closed on the rest, and He told it so that it would. Bob Higby called this *"the clearest statement of Christ on a positive reprobation."*[^c12-bob-mark4] John says the same of the crowds who watched His miracles: *"Therefore they could not believe, because that Esaias said again, He hath blinded their eyes, and hardened their heart"* (John 12:39-40). When the gospel hardens a man, it is doing what the Author sent it to do.
+The gospel condemns the reprobate, and Jesus said He meant it to. When the disciples asked Him about the parables, He told them,
+
+*"Unto you it is given to know the mystery of the kingdom of God: but unto them that are without, all these things are done in parables: That seeing they may see, and not perceive; and hearing they may hear, and not understand; lest at any time they should be converted, and their sins should be forgiven them."* (Mark 4:11-12)
+
+It was the same story in every ear in the crowd. It opened to the disciples and closed on the rest, and He told it so that it would. Bob Higby called this *"the clearest statement of Christ on a positive reprobation."*[^c12-bob-mark4] John says the same of the crowds who watched His miracles: *"Therefore they could not believe, because that Esaias said again, He hath blinded their eyes, and hardened their heart"* (John 12:39-40). When the gospel hardens a man, it is doing what the Author sent it to do.
 
 <!-- ED2:END -->
 
@@ -178,7 +182,7 @@ This is God's glory in absolute impenitence. The reprobate display what God's ju
 
 <!-- ED2:START "stone of stumbling" paragraphs in "The Purpose of Reprobation," added in the Second Edition, December 2026 -->
 
-*The next four paragraphs are new in the upcoming Second Edition.*
+*The next six paragraphs are new in the upcoming Second Edition.*
 
 Peter says it as plainly as Paul does. He quotes Isaiah about the stone that God laid in Zion, and then he tells us what that stone is to two kinds of people.
 
@@ -186,7 +190,11 @@ Peter says it as plainly as Paul does. He quotes Isaiah about the stone that God
 
 *Whereunto also they were appointed.* Peter puts the stumbling inside the decree.
 
-It's the same stone for both. Christ didn't change shape between the man who found Him precious and the man who tripped over Him. Simeon held the baby and said that He was *"set for the fall and rising again of many in Israel"* (Luke 2:34). Chapter 28 puts it this way: the same sun that melts wax hardens clay. And Paul tells the believers, *"God hath not appointed us to wrath, but to obtain salvation by our Lord Jesus Christ"* (1 Thessalonians 5:9). There are two appointments and one stone, and the man who finds Him precious did nothing to land on the right side of it.
+It's the same stone for both. Christ didn't change shape between the man who found Him precious and the man who tripped over Him. Simeon held the baby and said that He was *"set for the fall and rising again of many in Israel"* (Luke 2:34). Chapter 28 puts it this way: the same sun that melts wax hardens clay. And Paul tells the believers,
+
+*"God hath not appointed us to wrath, but to obtain salvation by our Lord Jesus Christ."* (1 Thessalonians 5:9)
+
+There are two appointments and one stone, and the man who finds Him precious did nothing to land on the right side of it.
 
 <!-- ED2:END -->
 

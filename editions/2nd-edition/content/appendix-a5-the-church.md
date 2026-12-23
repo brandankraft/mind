@@ -95,7 +95,11 @@ He gave four examples of a congregation that governed itself and went wrong, and
 
 The plainest case of a whole church choosing, he had to talk his way around. In Acts 6 *"the saying pleased the whole multitude: and they chose Stephen"* (6:5). Fortner wrote, "I doubt that he means us to understand that all the thousands of disciples came together," and supposed that the apostles called only "the preachers from the various congregations."[^a5-fortner-multitude] Luke didn't say that. Fortner needed it.
 
-Jesus settled the question when His own disciples were arguing about who would rule. *"Ye know that the princes of the Gentiles exercise dominion over them, and they that are great exercise authority upon them. But it shall not be so among you: but whosoever will be great among you, let him be your minister"* (Matthew 20:25-26). *Minister* there is *diakonos*. He told the men who wanted to rule to become deacons. Peter told the elders, *"Neither as being lords over God's heritage, but being ensamples to the flock"* (1 Peter 5:3). And the one man in the New Testament who ran a church by himself has a name: *"Diotrephes, who loveth to have the preeminence among them, receiveth us not... neither doth he himself receive the brethren, and forbiddeth them that would, and casteth them out of the church"* (3 John 9-10). Fortner put Diotrephes on his own list of preachers who were lost.[^a5-fortner-diotrephes] He saw the man clearly. He didn't see that he had built the chair Diotrephes sat in.
+Jesus settled the question when His own disciples were arguing about who would rule.
+
+*"Ye know that the princes of the Gentiles exercise dominion over them, and they that are great exercise authority upon them. But it shall not be so among you: but whosoever will be great among you, let him be your minister."* (Matthew 20:25-26)
+
+*Minister* there is *diakonos*. He told the men who wanted to rule to become deacons. Peter told the elders, *"Neither as being lords over God's heritage, but being ensamples to the flock"* (1 Peter 5:3). And the one man in the New Testament who ran a church by himself has a name: *"Diotrephes, who loveth to have the preeminence among them, receiveth us not... neither doth he himself receive the brethren, and forbiddeth them that would, and casteth them out of the church"* (3 John 9-10). Fortner put Diotrephes on his own list of preachers who were lost.[^a5-fortner-diotrephes] He saw the man clearly. He didn't see that he had built the chair Diotrephes sat in.
 
 Fortner quoted Charles Spurgeon all through his books, and Spurgeon didn't run his church Fortner's way. He was no weak pastor. His own elders called him "the Governor." But the Tabernacle elected its officers, and he wanted more than one set of them, because one set of men "who have to do everything" will "often become masters of the church, instead of the servants."[^a5-spurgeon-masters] He told the ministers of his college, "Let us never ride the high horse, nor attempt to be lords over God's heritage; for He will not have it so."[^a5-spurgeon-lords] And he had a word for the pastor Fortner described: "Avoid the way of certain clerics who seem intent on making their people feel that a minister is a dignified individual, and that the rest of the members of the church should hardly venture to differ from him."[^a5-spurgeon-clerics]
 
@@ -113,7 +117,11 @@ It's hard to see from the outside. I was against one-man rule in 2002, and I sti
 
 I learned something else about that chair by living near it. When one man decides everything, there's only one ear that anybody has to reach. If somebody wants a brother gone, he doesn't have to convince the church, and he doesn't have to face the man. He only has to worry the pastor. And nobody else in the building has the standing to ask, "Have you talked to him?" That's how a file gets its power (Appendix A10). *"In the multitude of counsellors there is safety"* (Proverbs 11:14), and some of that safety is for the man being talked about. Even a pastor who's trying not to abuse the chair has to sit in it alone with whatever he's been told.
 
-And a good man in that chair still does harm. He can preach Christ every week and love his people, and the arrangement still tells everybody else to sit down. *"When ye come together, every one of you hath a psalm, hath a doctrine"* (1 Corinthians 14:26). *"As every man hath received the gift, even so minister the same one to another"* (1 Peter 4:10). One man can't minister a whole church's gifts for them. Spurgeon wanted every chapel to be a place "wherein not one man only, but every man is at work for Christ!"[^a5-spurgeon-every] So the gifts go unused, and the people learn that they are there to listen. Some of them are told in so many words that they're pew warmers. I sat under it for years, and I suffocated. Fortner's cure was to choose the one man carefully. The cure in Scripture is to have no one man at all.
+And a good man in that chair still does harm. He can preach Christ every week and love his people, and the arrangement still tells everybody else to sit down. *"When ye come together, every one of you hath a psalm, hath a doctrine"* (1 Corinthians 14:26).
+
+*"As every man hath received the gift, even so minister the same one to another."* (1 Peter 4:10)
+
+One man can't minister a whole church's gifts for them. Spurgeon wanted every chapel to be a place "wherein not one man only, but every man is at work for Christ!"[^a5-spurgeon-every] So the gifts go unused, and the people learn that they are there to listen. Some of them are told in so many words that they're pew warmers. I sat under it for years, and I suffocated. Fortner's cure was to choose the one man carefully. The cure in Scripture is to have no one man at all.
 
 **For further study:** Ex. 18:13-26; Num. 11:14-17; Num. 12:3; Num. 16:1-11; 1 Chron. 13:1-4; 1 Chron. 15:11-15; Matt. 20:20-28; Matt. 23:8-11; Mark 10:42-45; Luke 22:24-27; Acts 1:15-26; Acts 6:1-6; Acts 15:22-25; Rom. 12:4-8; 1 Cor. 12:12-27; 1 Cor. 14:26-33; 1 Pet. 4:10-11; 1 Pet. 5:1-5; 3 John 9-11.
 
@@ -171,7 +179,11 @@ He goes after the one who leaves.
 
 The Lord asked that question as if the answer were obvious, because to a shepherd it is.
 
-He sits with the sick. *"Is any sick among you? let him call for the elders of the church; and let them pray over him"* (James 5:14). The sick man calls, and the elders come to his bed. They *"weep with them that weep"* (Romans 12:15), and they do it in the room, with the family, and not from a platform.
+He sits with the sick.
+
+*"Is any sick among you? let him call for the elders of the church; and let them pray over him."* (James 5:14)
+
+The sick man calls, and the elders come to his bed. They *"weep with them that weep"* (Romans 12:15), and they do it in the room, with the family, and not from a platform.
 
 He warns, and he warns with tears. Paul told the Ephesian elders that for three years he *"ceased not to warn every one night and day with tears"* (Acts 20:31). Every one. Night and day. A man cannot warn every one of his people from behind a pulpit, because the pulpit only reaches the ones who came.
 
@@ -251,7 +263,11 @@ That doesn't mean a church should do without them. Paul told Titus that the chur
 
 *This section is new in the upcoming Second Edition.*
 
-The word *deacon* is the Greek word for a servant. The first ones in Acts were chosen because widows were going hungry. The apostles told the church, *"It is not reason that we should leave the word of God, and serve tables. Wherefore, brethren, look ye out among you seven men of honest report, full of the Holy Ghost and wisdom, whom we may appoint over this business"* (Acts 6:2-3). The whole church chose them, the same way I said a church should make its decisions earlier in this appendix.
+The word *deacon* is the Greek word for a servant. The first ones in Acts were chosen because widows were going hungry. The apostles told the church,
+
+*"It is not reason that we should leave the word of God, and serve tables. Wherefore, brethren, look ye out among you seven men of honest report, full of the Holy Ghost and wisdom, whom we may appoint over this business."* (Acts 6:2-3)
+
+The whole church chose them, the same way I said a church should make its decisions earlier in this appendix.
 
 So a deacon is a servant the church appoints to take care of its practical needs, so that the people who teach can keep teaching. In 2003 I wrote that to ordain "simply means to appoint," and that a local church can appoint people "to serve as pastors and deacons." I still believe that. Paul gives the qualifications in 1 Timothy 3. Deacons must be *"grave, not doubletongued, not given to much wine, not greedy of filthy lucre; Holding the mystery of the faith in a pure conscience. And let these also first be proved"* (1 Timothy 3:8-10). It's a list about character, the same as the elders' list.
 
@@ -379,7 +395,11 @@ And the salary and the one-man rule grow up together. When one man is paid to do
 
 The salary can change how he preaches, too. Plenty of pastors in small churches barely get by, and I'm not talking about them. But many pastors make a good deal more than the average person in the pews, and Fortner's rule would see to it: pay him at least the average, and then add to it. A man can live that way long enough to forget what it's like to wonder how he's going to put food on the table. He has no foreman, and hardly anybody ever tells him he's wrong. Then his preaching gets an air about it. It turns arrogant and condescending, and he scolds people for being tired when he doesn't know what wore them out. Jesus said of the scribes, *"they bind heavy burdens and grievous to be borne, and lay them on men's shoulders; but they themselves will not move them with one of their fingers"* (Matthew 23:4).
 
-You can see it in his clothes. The job pays for the expensive suits, the shoes and the ties, and he's the best-dressed man in the room every Sunday. There's no sin in a nice suit. But when one man always dresses above everybody else, people learn without being told that he's a different kind of Christian than they are. Rome does it with vestments, and we do it with a tailor. Jesus said, *"Beware of the scribes, which love to go in long clothing, and love salutations in the marketplaces, And the chief seats in the synagogues"* (Mark 12:38-39). James warned the church about giving the good seat to the man *"in goodly apparel"* while the poor man stands (James 2:2-3). It's worse when the man in the goodly apparel is the one behind the pulpit, because then the clothes are preaching too. They say that there are clergy and there are laymen, and the New Testament only has brethren (Matthew 23:8).
+You can see it in his clothes. The job pays for the expensive suits, the shoes and the ties, and he's the best-dressed man in the room every Sunday. There's no sin in a nice suit. But when one man always dresses above everybody else, people learn without being told that he's a different kind of Christian than they are. Rome does it with vestments, and we do it with a tailor. Jesus said,
+
+*"Beware of the scribes, which love to go in long clothing, and love salutations in the marketplaces, And the chief seats in the synagogues."* (Mark 12:38-39)
+
+James warned the church about giving the good seat to the man *"in goodly apparel"* while the poor man stands (James 2:2-3). It's worse when the man in the goodly apparel is the one behind the pulpit, because then the clothes are preaching too. They say that there are clergy and there are laymen, and the New Testament only has brethren (Matthew 23:8).
 
 And look at who's paying for it. The suit, the nice house and the light bill all come out of the plate, and a lot of what's in the plate came from people who are behind on their own light bill. Ezekiel said it to the shepherds of Israel:
 
@@ -593,7 +613,11 @@ In Acts the hands are on people. In 2006 I told my old forum that it "resembled 
 
 The hard place is Samaria. The people there believed and were baptized, and the Holy Ghost didn't fall on them until Peter and John came down and laid hands on them (Acts 8:14-17). Some churches have built a second blessing on that, and others have built a bishop's confirmation on it. But Jews and Samaritans had hated each other for centuries, and God had the apostles there to see it with their own eyes. He was patient with what they understood so far (Chapter 9). Two chapters later Peter was still talking when the Holy Ghost fell on a house full of Gentiles, and nobody had touched them (Acts 10:44).
 
-A man named Simon watched what happened in Samaria, and he offered the apostles money for it: *"Give me also this power, that on whomsoever I lay hands, he may receive the Holy Ghost"* (Acts 8:19). He thought that the power was in the hands. People still think so, and some of them still send money.
+A man named Simon watched what happened in Samaria, and he offered the apostles money for it:
+
+*"Give me also this power, that on whomsoever I lay hands, he may receive the Holy Ghost."* (Acts 8:19)
+
+He thought that the power was in the hands. People still think so, and some of them still send money.
 
 So should we do it? We're free to, and we're free not to. I have no doubt that it was partly the custom of that time and place, the way the holy kiss was (Romans 16:16). Jesus took the children up in His arms and *"put his hands upon them, and blessed them"* (Mark 10:16), and He touched a leper nobody else would touch (Mark 1:40-41). If your brother is sick and he'd welcome a hand on his shoulder while you pray, put it there. But know the people you're with. Some of them aren't used to it, and a hand they didn't expect won't comfort them. There are other ways to be with somebody. You can sit down next to him, or bring supper, or just stay. Nothing passes through your fingers anyway. What he needs to know is that you're with him.
 
@@ -657,7 +681,9 @@ The framework restores what the confessions set down. The clear interprets the u
 
 Nobody signed it. Many old Bibles print Paul's name over the top, and plenty of good people believe he wrote it. In this book I've just said *the writer to the Hebrews*, and here is why.
 
-Paul told the Thessalonians that he signed every letter with his own hand, and that it was his *"token in every epistle"* (2 Thessalonians 3:17). There's no such token on this one. The writer also says that the great salvation *"was confirmed unto us by them that heard him"* (Hebrews 2:3). Somebody else had told him. Paul said the opposite about himself: *"I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ"* (Galatians 1:12).
+Paul told the Thessalonians that he signed every letter with his own hand, and that it was his *"token in every epistle"* (2 Thessalonians 3:17). There's no such token on this one. The writer also says that the great salvation *"was confirmed unto us by them that heard him"* (Hebrews 2:3). Somebody else had told him. Paul said the opposite about himself:
+
+*"I neither received it of man, neither was I taught it, but by the revelation of Jesus Christ."* (Galatians 1:12)
 
 Whoever he was, he knew Timothy (Hebrews 13:23), and he sounds like a man who had spent years around Paul. Bob Higby believed that he was Luke. Luke was with Paul near the end (2 Timothy 4:11), the Greek is like the Greek in Luke and Acts, and Luke also starts his Gospel by saying that he got it from the eyewitnesses (Luke 1:1-2).[^a5-bob-hebrews] I think that's a good guess. Others have guessed Barnabas, and Luther guessed Apollos.[^a5-luther-apollos] Origen looked into it in the third century and said, "But who wrote the epistle, in truth, God knows."[^a5-origen-hebrews]
 
@@ -717,7 +743,9 @@ When Ezra opened the book, the people answered *"Amen, Amen, with lifting up the
 
 It's a matter of liberty (Chapter 21). You're free to raise them, and you're free not to. But check your own motives. Some people raise their hands so that others will see how spiritual they are. Jesus knew men who loved to pray standing up in public, *"that they may be seen of men"* (Matthew 6:5). It works the other way too. A man can keep his hands at his sides so that everybody will know he isn't one of *those* people, and he's putting on a show for a quieter crowd.
 
-And think about the people around you. If it would trouble them or pull their eyes off Christ and onto you, love can keep its hands down for an hour. *"Take heed lest by any means this liberty of yours become a stumblingblock to them that are weak"* (1 Corinthians 8:9).
+And think about the people around you. If it would trouble them or pull their eyes off Christ and onto you, love can keep its hands down for an hour.
+
+*"Take heed lest by any means this liberty of yours become a stumblingblock to them that are weak."* (1 Corinthians 8:9)
 
 The motives to check are your own. When David danced before the ark, his wife watched him through a window, and she was sure that he was showing off for the girls. He told her, *"It was before the LORD"* (2 Samuel 6:16-21). You can't tell from across the room why a woman has her hands up. She may have buried her husband in March.
 
@@ -991,7 +1019,9 @@ He could never have written that if the day were going to separate the saved fro
 
 The church says that White's writings "speak with prophetic authority," and it says that the Bible is still the standard that tests everything.[^a5-sda-prophecy] I'm glad for the second half. But once a prophetess has authority, people read the Book through her, and then it's hard for the Book to correct her. It's the same trouble I found with the inner light (Appendix A4).
 
-They also tell their people to stay away from the unclean foods in Leviticus. Taking care of your body is wise, and if a man wants to leave bacon alone, he's free to. But he's no holier for it. *"Neither, if we eat, are we the better; neither, if we eat not, are we the worse"* (1 Corinthians 8:8).
+They also tell their people to stay away from the unclean foods in Leviticus. Taking care of your body is wise, and if a man wants to leave bacon alone, he's free to. But he's no holier for it.
+
+*"Neither, if we eat, are we the better; neither, if we eat not, are we the worse."* (1 Corinthians 8:8)
 
 They got one thing right that most of the church got wrong. They don't believe that the soul is immortal by nature, and I don't either (Appendix N). But they go on to say that the dead are unconscious until the resurrection, and Jesus told the thief, *"To day shalt thou be with me in paradise"* (Luke 23:43).
 

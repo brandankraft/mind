@@ -224,7 +224,11 @@ It didn't change him, though. Two chapters later the same trouble came on Saul w
 
 Inside that limit, music goes deeper than almost anything we have. When God wanted Israel to remember what He had told them, He gave Moses a song. *"Now therefore write ye this song for you, and teach it the children of Israel: put it in their mouths"* (Deuteronomy 31:19). And He told Moses why: *"for it shall not be forgotten out of the mouths of their seed"* (31:21). Most of us have forgotten the sermons we heard as children, and we can still sing the hymns. We never sat down to memorize them. The melody carried the words underneath the application layer, and they stayed there. That's how the woman in the nursing home can still sing them.
 
-Paul tells believers to do it on purpose. *"Be filled with the Spirit; Speaking to yourselves in psalms and hymns and spiritual songs, singing and making melody in your heart to the Lord"* (Ephesians 5:18-19). *Speaking to yourselves* is Psalm 42 again, the application layer preaching to its own soul, set to a tune. And the melody goes *in your heart*, the place the issues of life come out of. He tells the Colossians to teach and admonish one another the same way (Colossians 3:16), and I took that up in Appendix A5. A hymn with sound doctrine in it plants the doctrine deeper than an argument can reach. A hymn with bad doctrine plants that just as deep, which is why it matters what we sing.
+Paul tells believers to do it on purpose.
+
+*"Be filled with the Spirit; Speaking to yourselves in psalms and hymns and spiritual songs, singing and making melody in your heart to the Lord."* (Ephesians 5:18-19)
+
+*Speaking to yourselves* is Psalm 42 again, the application layer preaching to its own soul, set to a tune. And the melody goes *in your heart*, the place the issues of life come out of. He tells the Colossians to teach and admonish one another the same way (Colossians 3:16), and I took that up in Appendix A5. A hymn with sound doctrine in it plants the doctrine deeper than an argument can reach. A hymn with bad doctrine plants that just as deep, which is why it matters what we sing.
 
 That's why I spend so much time on my music at pgsongs.com. I listen to those songs all day long, and the Word just soaks in. The truths of Scripture keep seeping down underneath, to the layer where an argument never reaches.
 
@@ -244,7 +248,9 @@ Paul and Silas sang in the stocks at midnight (Acts 16:25). And Zephaniah says t
 
 Every layer in this chapter is waiting for something. The hardware gets tired and sick and old. The old firmware is still running in every believer, and the operating system carries the war: *"For the flesh lusteth against the Spirit, and the Spirit against the flesh"* (Galatians 5:17). The application layer sees through a glass, darkly. Paul says that even we who have the Spirit *"groan within ourselves, waiting for the adoption, to wit, the redemption of our body"* (Romans 8:23).
 
-The resurrection answers all of it. The hardware is raised: *"It is sown a natural body; it is raised a spiritual body"* (1 Corinthians 15:44). I wrote in Chapter 29 that it's the same body with the constraints taken off. The old firmware is deleted, and in Chapter 28 I said that what's left is pure signal. The operating system doesn't carry a war anymore, because there's only one side left. The first channel goes silent for good, and every feeling that comes up from beneath comes from the new man. *"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain"* (Revelation 21:4).
+The resurrection answers all of it. The hardware is raised: *"It is sown a natural body; it is raised a spiritual body"* (1 Corinthians 15:44). I wrote in Chapter 29 that it's the same body with the constraints taken off. The old firmware is deleted, and in Chapter 28 I said that what's left is pure signal. The operating system doesn't carry a war anymore, because there's only one side left. The first channel goes silent for good, and every feeling that comes up from beneath comes from the new man.
+
+*"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain."* (Revelation 21:4)
 
 And the application layer finally gets to think about thinking with nothing in the way.
 

@@ -119,7 +119,9 @@ They'll bring Philippians 2:12, *"work out your own salvation with fear and trem
 
 Paul asked the Galatians, *"having begun in the Spirit, are ye now made perfect by the flesh?"* (Galatians 3:3). That's my question for the elder. If grace was enough to get me to heaven, why isn't it enough to get me through the week?
 
-I wrote him a letter. I told him, *"if I had to depend upon what I think God is doing in me for my time salvation I'd be a lost man in time."* That's still true. The people this teaching hurts most are the tender ones. They look inside to see if they've obeyed enough to be at peace, and they find what I always find. Then they decide that the peace must be for somebody else. But the peace was never wages. *"Being justified by faith, we have peace with God through our Lord Jesus Christ"* (Romans 5:1).
+I wrote him a letter. I told him, *"if I had to depend upon what I think God is doing in me for my time salvation I'd be a lost man in time."* That's still true. The people this teaching hurts most are the tender ones. They look inside to see if they've obeyed enough to be at peace, and they find what I always find. Then they decide that the peace must be for somebody else. But the peace was never wages.
+
+*"Being justified by faith, we have peace with God through our Lord Jesus Christ."* (Romans 5:1)
 
 I closed the letter with something John Gill wrote to a friend when he was near death. It's my favorite thing he ever said. He depended on "the free, sovereign, eternal, unchangeable and everlasting love of God" for "my whole salvation: and not upon any righteousness of my own, nor any thing in me, or done by me under the influences of the holy Spirit."[^a3-gill-letter] He said *whole*. He wasn't leaning even on what the Spirit had done in him.
 
@@ -141,9 +143,13 @@ What about the passages that warn against falling away? Hebrews 6:4-6. Hebrews 1
 
 <!-- ED2:START "stony ground" and "pretending" paragraphs in "On Apostasy and Perseverance," added in the Second Edition, December 2026 -->
 
-*The next four paragraphs are new in the upcoming Second Edition.*
+*The next six paragraphs are new in the upcoming Second Edition.*
 
-Jesus described one kind of these people in the parable of the sower. *"But he that received the seed into stony places, the same is he that heareth the word, and anon with joy receiveth it; Yet hath he not root in himself, but dureth for a while: for when tribulation or persecution ariseth because of the word, by and by he is offended"* (Matthew 13:20-21). The joy was real. It came up from the operating system the way feelings do, as I described in Chapter 17, and there was no root underneath it. John tells us the same thing about a crowd in Jerusalem: *"many believed in his name, when they saw the miracles which he did. But Jesus did not commit himself unto them, because he knew all men"* (John 2:23-24).
+Jesus described one kind of these people in the parable of the sower.
+
+*"But he that received the seed into stony places, the same is he that heareth the word, and anon with joy receiveth it; Yet hath he not root in himself, but dureth for a while: for when tribulation or persecution ariseth because of the word, by and by he is offended."* (Matthew 13:20-21)
+
+The joy was real. It came up from the operating system the way feelings do, as I described in Chapter 17, and there was no root underneath it. John tells us the same thing about a crowd in Jerusalem: *"many believed in his name, when they saw the miracles which he did. But Jesus did not commit himself unto them, because he knew all men"* (John 2:23-24).
 
 The other kind lives up in the application layer. In 2020 I wrote an article called "Are You Just Pretending?" I said there that in college I passed exams in physics, matrix algebra, and calculus that I didn't care to learn, and that I forgot the material as soon as the course was over. I've known men who treated the gospel the same way. They studied it, debated it, and defended it with a zeal that nobody could deny, and some of them are avowed atheists today. Two of them were close friends of mine, and they fooled me completely. They knew the gospel well enough to pass any test, and they never believed it. Paul describes the type:
 
@@ -301,9 +307,13 @@ The entire concept of degrees of reward makes a believer's own works decide his 
 
 <!-- ED2:START "cast their crowns" paragraph in "On Degrees of Reward in Heaven," added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-John saw what the saints do with whatever crowns they have. *"The four and twenty elders fall down before him that sat on the throne, and worship him that liveth for ever and ever, and cast their crowns before the throne, saying, Thou art worthy, O Lord, to receive glory and honour and power"* (Revelation 4:10-11). Nobody in that room is comparing crowns. They throw them at His feet. Don Fortner taught the same thing I'm teaching here. He called the doctrine of degrees of reward "totally contrary to the gospel of God's free and sovereign grace in Christ."[^a3-fortner-bbd]
+John saw what the saints do with whatever crowns they have.
+
+*"The four and twenty elders fall down before him that sat on the throne, and worship him that liveth for ever and ever, and cast their crowns before the throne, saying, Thou art worthy, O Lord, to receive glory and honour and power."* (Revelation 4:10-11)
+
+Nobody in that room is comparing crowns. They throw them at His feet. Don Fortner taught the same thing I'm teaching here. He called the doctrine of degrees of reward "totally contrary to the gospel of God's free and sovereign grace in Christ."[^a3-fortner-bbd]
 
 <!-- ED2:END -->
 
@@ -431,7 +441,9 @@ He was right about a good deal. He said that God decreed the fall. He said that 
 
 I have to answer him carefully, because my own sentence says that everything that exists is a thought in the mind of God. Every man is in God in that way. So was Judas. But to be thought by God is only to exist. To be in Christ is to be held by His covenant. Paul said that all men live and move in God, and he also said, *"if any man have not the Spirit of Christ, he is none of his"* (Romans 8:9). God told Israel, *"You only have I known of all the families of the earth"* (Amos 3:2), and He had made every family there was. The covenants of love hold the whole story together, because the story is about Christ and His bride. That doesn't put everybody in the story into the marriage.
 
-Karl Barth is the greatest name near this error. He put Jesus Christ at the center of election, and he wrote that the only truly rejected man is God's own Son. If that's so, then nobody else is rejected. Barth saw where that led, and he wouldn't say it. He said we can't claim that all must be saved, and we can't claim that they won't be. But he also refused to let the elect be a *"closed number."*[^a3-barth] Jesus closed it. *"I pray not for the world, but for them which thou hast given me"* (John 17:9).
+Karl Barth is the greatest name near this error. He put Jesus Christ at the center of election, and he wrote that the only truly rejected man is God's own Son. If that's so, then nobody else is rejected. Barth saw where that led, and he wouldn't say it. He said we can't claim that all must be saved, and we can't claim that they won't be. But he also refused to let the elect be a *"closed number."*[^a3-barth] Jesus closed it.
+
+*"I pray not for the world, but for them which thou hast given me."* (John 17:9)
 
 Grace has no conditions. That tells us why God saves a man. It doesn't tell us which man. Paul answers both questions at once. Jacob and Esau weren't born yet, and neither one had done anything good or evil, so there were no conditions to meet. And God said, *"Jacob have I loved, but Esau have I hated"* (Romans 9:13). The passage that takes away every condition is the same one that makes the distinction.
 
@@ -499,7 +511,9 @@ Under that mistake there's a bigger one. They deny "that the decrees 'trump' the
 
 Their best verse is in John 15. *"If a man abide not in me, he is cast forth as a branch, and is withered"* (15:6). Remember what night it was. At supper Jesus had told them, *"ye are clean, but not all"* (13:10), because He knew who would betray Him. Then Judas went out the door. Now Jesus looks at the ones who are left and says, *"Now ye are clean"* (15:3). A branch had just come off, and for years everybody had taken it for a live one. It never bore fruit, because the life of the vine was never in it. John was sitting there that night, and he tells us how to think about a man like that: *"They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us"* (1 John 2:19).
 
-I think about what this does to ordinary people. Their statement says that baptism "obligates such a one to lifelong covenant loyalty." That's a contract, and Chapter 7 was written against it. If I have to look back at my baptism and ask whether I've been loyal enough to stay joined to Christ, I'm finished. God made a better covenant than that, and He keeps both ends of it: *"I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me"* (Jeremiah 32:40).
+I think about what this does to ordinary people. Their statement says that baptism "obligates such a one to lifelong covenant loyalty." That's a contract, and Chapter 7 was written against it. If I have to look back at my baptism and ask whether I've been loyal enough to stay joined to Christ, I'm finished. God made a better covenant than that, and He keeps both ends of it:
+
+*"I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me."* (Jeremiah 32:40)
 
 Some of these men rest in Christ, and they're my brothers. But I won't soften what the teaching does. It tells a man who has only been wet that he has been in Christ, and it tells a man who is in Christ that people like him have been cut off.
 
