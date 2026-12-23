@@ -173,7 +173,7 @@ says so: add the new wording to `MARKER_OVERRIDES` in itmog's `scripts/inject_so
 "marker not found" lines in the engine's own build log don't matter; the reader uses itmog's script.)
 
 **A commit that only moves words (2026-12-23).** What's New dates a line by the commit that last touched it, so a
-layout-only commit (full verses given their own line, `18aa68f`) made 71 sections look added to again. Add such a commit's
+layout-only commit (full verses given their own line, `18aa68f`, `7b4c44a`) made 71 sections look added to again. Add such a commit's
 short hash to `LAYOUT_ONLY` in itmog's `scripts/build_second_edition.py` before syncing: its lines then keep the day their
 words were written. Keep layout and new writing in separate commits, or the new words get no date of their own.
 
