@@ -175,9 +175,15 @@ I hate Arminian doctrine, and in many cases I feel closer to some Arminians than
 
 There's a cartoon that gets passed around. It shows the ark with the door shut and the rain coming down. People are drowning in the water and reaching up toward the boat, and somebody has painted "SMILE, GOD LOVES YOU" on its side. I agree with what it says, and I have posted it myself to make a point. It bothers me now when I see preachers post it, because in their hands the drowning people have become props in an argument between Christians.
 
-The Arminian is the man who wants the drowning people on the boat. His mechanics are wrong, because he thinks a sticker and a smile can get them on board. His wanting is real, though, and it is biblical. Between Romans 9 and Romans 11, Paul wrote, *"Brethren, my heart's desire and prayer to God for Israel is, that they might be saved"* (Romans 10:1).
+The Arminian is the man who wants the drowning people on the boat. His mechanics are wrong, because he thinks a sticker and a smile can get them on board. His wanting is real, though, and it is biblical. Between Romans 9 and Romans 11, Paul wrote,
 
-The hard man among my sovereign grace brethren has Romans 9 and has lost the verse at the top of it. He has the potter and the clay, the vessels of wrath, and the hardening. He has lost the line Paul wrote before any of that: *"That I have great heaviness and continual sorrow in my heart"* (Romans 9:2). He keeps the doctrine and drops the heaviness, and the doctrine becomes a club.
+*"Brethren, my heart's desire and prayer to God for Israel is, that they might be saved."* (Romans 10:1)
+
+The hard man among my sovereign grace brethren has Romans 9 and has lost the verse at the top of it. He has the potter and the clay, the vessels of wrath, and the hardening. He has lost the line Paul wrote before any of that:
+
+*"That I have great heaviness and continual sorrow in my heart."* (Romans 9:2)
+
+He keeps the doctrine and drops the heaviness, and the doctrine becomes a club.
 
 I hold Paul's mechanics and Paul's heart together, so I end up nearer to whichever camp keeps the half the other one dropped. Often that has been some of the Arminians. My doctrine stays where it was. What has moved is my heart toward the man caught in the error, and the error is the very thing I hate. David said of the Lord's enemies, *"I hate them with perfect hatred"* (Psalm 139:22). The Lord wept over the city that would not have Him (Luke 19:41). Jude put both halves in one sentence: *"And others save with fear, pulling them out of the fire; hating even the garment spotted by the flesh"* (Jude 23). Hate the garment, and pull the man out of the fire.
 
@@ -217,9 +223,17 @@ My own tribe isn't the only one that does this. I told the same friend, "Many fe
 
 Don't expect the gate to be kept only by cruel men. Gatekeeping is a position, not a personality, and the kind men inside a closed system are its best guards. A cruel gatekeeper gives you the anger you need to push past him. Nobody storms a gate kept by a man he likes. The nice gatekeeper doesn't think of himself as one. He thinks of himself as humble, as a man who knows his place, and he'd be hurt to hear it called a gate. But a gate doesn't care whether its guard is proud or humble. It only cares that he stands there.
 
-Two kinds of preaching make me angry, and they make me angry in different ways. The Arminian message makes me angry because it takes glory from God and gives it to the will of man. But the people sitting under it are mostly sheep nobody ever fed, and the Lord pitied that kind: *"he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd"* (Matthew 9:36). The other anger comes when I hear a man with the truth use it as a weapon. He doesn't preach the gospel. He uses it to go after his enemies, and the room laughs while he does it. That is Matthew 23: *"For they bind heavy burdens and grievous to be borne, and lay them on men's shoulders"* (23:4). I count both kinds of preacher as wolves. One scatters the flock with error. The other chews it up with the truth and teaches the sheep to bite, and Paul warned where that ends: *"But if ye bite and devour one another, take heed that ye be not consumed one of another"* (Galatians 5:15). Even so, the Lord's anger at the Pharisees came with grief. *"He had looked round about on them with anger, being grieved for the hardness of their hearts"* (Mark 3:5), and then He healed the man in front of them anyway.
+Two kinds of preaching make me angry, and they make me angry in different ways. The Arminian message makes me angry because it takes glory from God and gives it to the will of man. But the people sitting under it are mostly sheep nobody ever fed, and the Lord pitied that kind: *"he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd"* (Matthew 9:36). The other anger comes when I hear a man with the truth use it as a weapon. He doesn't preach the gospel. He uses it to go after his enemies, and the room laughs while he does it. That is Matthew 23: *"For they bind heavy burdens and grievous to be borne, and lay them on men's shoulders"* (23:4). I count both kinds of preacher as wolves. One scatters the flock with error. The other chews it up with the truth and teaches the sheep to bite, and Paul warned where that ends:
 
-Listen for warmth, too. The Spirit is the Comforter, and the father in the parable ran (Luke 15:20). The prophets preached fire with tears: *"Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people!"* (Jeremiah 9:1). Paul warned the Ephesians *"night and day with tears"* (Acts 20:31). Warmth is what the gospel does to the man who preaches it. A sermon can have every proposition right and still be cold all the way through, and when it is, something between the man and Christ has come loose. There's no warmth in the preaching of the men who have the most to say about me, and that bothers me more than anything they say.
+*"But if ye bite and devour one another, take heed that ye be not consumed one of another."* (Galatians 5:15)
+
+Even so, the Lord's anger at the Pharisees came with grief. *"He had looked round about on them with anger, being grieved for the hardness of their hearts"* (Mark 3:5), and then He healed the man in front of them anyway.
+
+Listen for warmth, too. The Spirit is the Comforter, and the father in the parable ran (Luke 15:20). The prophets preached fire with tears:
+
+*"Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people!"* (Jeremiah 9:1)
+
+Paul warned the Ephesians *"night and day with tears"* (Acts 20:31). Warmth is what the gospel does to the man who preaches it. A sermon can have every proposition right and still be cold all the way through, and when it is, something between the man and Christ has come loose. There's no warmth in the preaching of the men who have the most to say about me, and that bothers me more than anything they say.
 
 So here is where I stand, and it cuts both ways. I have zero tolerance for Arminianism. I hate it. But I love Arminians. With my own sovereign grace brethren it runs the other way: I love their doctrine, and I have zero tolerance for the way many of them treat people. I probably should loosen up some. Some days it feels like I'm dealing with the Sanhedrin. The Sanhedrin had the right Bible, the right God and the right orthodoxy, and they handed over the Christ. The Lord's own posture toward them had four parts, and I haven't learned all four yet. He told them the truth to their faces in Matthew 23. He wept over their city: *"O Jerusalem, Jerusalem... how often would I have gathered thy children together"* (Matthew 23:37). Before the high priest, *"Jesus held his peace"* (Matthew 26:63). And from the cross He prayed, *"Father, forgive them; for they know not what they do"* (Luke 23:34).
 
@@ -229,7 +243,9 @@ So here is where I stand, and it cuts both ways. I have zero tolerance for Armin
 
 I once sat for an hour in a church full of people singing and praying, and I couldn't tell who was His. Not one of them. It would have been the same in any church I've ever sat in, my own included. I guess that's the point. That's how He built the room. The glass of 1 Corinthians 13:12 works in both directions (Chapter 28). It keeps me from seeing Him face to face, and it keeps me from seeing into the man in the next pew. *"Man looketh on the outward appearance, but the LORD looketh on the heart"* (1 Samuel 16:7), and the foundation doesn't rest on my reading of the room: *"The Lord knoweth them that are his"* (2 Timothy 2:19). I can judge the doctrine. I can't judge the soul.
 
-So I treat every man as a brother, either in Christ or in Adam. If he's His, he's my brother in Christ. If he isn't, he's still my brother of the same blood, because God *"hath made of one blood all nations of men"* (Acts 17:26). Either way he's treated as a brother, and the sorting stays with the Lord. The Lord left one window in the glass, and He named it Himself: *"By this shall all men know that ye are my disciples, if ye have love one to another"* (John 13:35).
+So I treat every man as a brother, either in Christ or in Adam. If he's His, he's my brother in Christ. If he isn't, he's still my brother of the same blood, because God *"hath made of one blood all nations of men"* (Acts 17:26). Either way he's treated as a brother, and the sorting stays with the Lord. The Lord left one window in the glass, and He named it Himself:
+
+*"By this shall all men know that ye are my disciples, if ye have love one to another."* (John 13:35)
 
 I can love anyone because I know what I am, and I just can't help it. Paul's present tense fits me: *"Christ Jesus came into the world to save sinners; of whom I am chief"* (1 Timothy 1:15). A man who knows he's the chief can't look down on anybody, because there's no one lower to look at. Simon the Pharisee loved little because he thought he owed little (Luke 7:47). The same knowledge makes me kind to everybody, the homosexual and the drug addict included. My convictions about their sin stay right where they are. The kindness comes out of what I am, and kindness that has to be earned is only a wage. *"The goodness of God leadeth thee to repentance"* (Romans 2:4). The kindness comes first.
 
@@ -251,9 +267,13 @@ This is the same move our tribe makes. The Pharisee took the law and made it a f
 
 <!-- ED2:START "The hymnal" paragraph in "When Grace Becomes Law," added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-I once sat in a church where somebody had gone through the hymnals with a pen. Page after page, the word *faith* was struck out and *grace* was written in above it, to keep the singing safe from anything that sounded like man's part. They were correcting Newton and Watts and Toplady. They'd have had to correct Paul too, because he put both words in one verse: *"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God"* (Ephesians 2:8). The man with the pen thought he was guarding grace, and he was crossing out its gift.
+I once sat in a church where somebody had gone through the hymnals with a pen. Page after page, the word *faith* was struck out and *grace* was written in above it, to keep the singing safe from anything that sounded like man's part. They were correcting Newton and Watts and Toplady. They'd have had to correct Paul too, because he put both words in one verse:
+
+*"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God."* (Ephesians 2:8)
+
+The man with the pen thought he was guarding grace, and he was crossing out its gift.
 
 <!-- ED2:END -->
 
@@ -273,9 +293,13 @@ The man with the right doctrine and the wrong operation has nothing the man with
 
 <!-- ED2:START "They worship their doctrine" paragraph, added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-I love doctrine, and I want to get it right. But it isn't the substance. The substance has always been Christ. A man who forgets that ends up worshipping his doctrine. It becomes the thing he trusts, the thing he guards, the thing he makes the test of fellowship, and the Person it describes is moved off to the side. Jesus found that disease in the men with the best Bibles in Israel: *"Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me. And ye will not come to me, that ye might have life"* (John 5:39-40). You don't anathematize men over a Person you love. You anathematize them over an idol you're guarding, and the harder the purge, the bigger the idol. So watch what a man defends hardest. If he defends his doctrine harder than he loves the Christ it describes, his doctrine has become his god, however right his five points are. When Christ holds a man's life, he's free to study doctrine, enjoy it and be corrected by it. That's where I am. I love doctrine, and it matters, but it isn't a life-and-death exercise for me.
+I love doctrine, and I want to get it right. But it isn't the substance. The substance has always been Christ. A man who forgets that ends up worshipping his doctrine. It becomes the thing he trusts, the thing he guards, the thing he makes the test of fellowship, and the Person it describes is moved off to the side. Jesus found that disease in the men with the best Bibles in Israel:
+
+*"Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me. And ye will not come to me, that ye might have life."* (John 5:39-40)
+
+You don't anathematize men over a Person you love. You anathematize them over an idol you're guarding, and the harder the purge, the bigger the idol. So watch what a man defends hardest. If he defends his doctrine harder than he loves the Christ it describes, his doctrine has become his god, however right his five points are. When Christ holds a man's life, he's free to study doctrine, enjoy it and be corrected by it. That's where I am. I love doctrine, and it matters, but it isn't a life-and-death exercise for me.
 
 <!-- ED2:END -->
 
@@ -449,9 +473,17 @@ So I use the word, and I use it carefully. A doctrine that denies the Lord, His 
 
 **"Second John says not to receive a false teacher into your house or bid him God speed. You're bidding God speed to men John told you to shut out."**
 
-John tells us who he means two verses earlier: *"For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist"* (2 John 1:7). The doctrine of Christ in verse 9 is that doctrine, that the Son of God came in a real body. The men John had in mind said He didn't. They taught a Christ who only seemed to be a man, and a Christ who never came in the flesh never bled for anybody.
+John tells us who he means two verses earlier:
 
-Then John tells the church what to do with them. *"If there come any unto you, and bring not this doctrine, receive him not into your house, neither bid him God speed"* (2 John 1:10). In 2002 I wrote that "your house" meant the church assembly, and I still read it that way. The churches met in houses. Teachers traveled from one to the next, and the church that took one in gave him a pulpit, a bed, and a send-off to the next town. In his third letter John praised Gaius for doing that for faithful men: *"We therefore ought to receive such, that we might be fellowhelpers to the truth"* (3 John 1:8). Second John is the other side of the same coin. Don't give the man who denies that Christ came in the flesh your pulpit, and don't pay for his trip.
+*"For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist."* (2 John 1:7)
+
+The doctrine of Christ in verse 9 is that doctrine, that the Son of God came in a real body. The men John had in mind said He didn't. They taught a Christ who only seemed to be a man, and a Christ who never came in the flesh never bled for anybody.
+
+Then John tells the church what to do with them.
+
+*"If there come any unto you, and bring not this doctrine, receive him not into your house, neither bid him God speed."* (2 John 1:10)
+
+In 2002 I wrote that "your house" meant the church assembly, and I still read it that way. The churches met in houses. Teachers traveled from one to the next, and the church that took one in gave him a pulpit, a bed, and a send-off to the next town. In his third letter John praised Gaius for doing that for faithful men: *"We therefore ought to receive such, that we might be fellowhelpers to the truth"* (3 John 1:8). Second John is the other side of the same coin. Don't give the man who denies that Christ came in the flesh your pulpit, and don't pay for his trip.
 
 Now watch what the gatekeeper does with it. He stretches *"the doctrine of Christ"* until it covers every doctrine he holds about Christ, down to the extent of the atonement and the vocabulary of the Godhead. He stretches *"your house"* until it means anybody you're willing to call a brother. Then he reads verse 11, *"he that biddeth him God speed is partaker of his evil deeds,"* and turns it on the man who won't help him shut the door. I've been on the receiving end of that last move. I was called into a discussion that I'd never been part of, and the men in it expected me to agree that a brother of mine had abandoned the faith. I told them that I disagree with him on the Trinity and that he's my brother. They called me an apostate for it.
 
@@ -571,9 +603,13 @@ A pocket watch is simpler than a digital watch, but not because someone removed 
 
 <!-- ED2:START "simplicity that is in Christ" paragraph in the "too intellectual" objection, added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-Paul had a word for this. *"But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ"* (2 Corinthians 11:3). The simplicity is *in Christ*, so whatever adds a condition to Christ corrupts it, whether it's circumcision in Galatia or a vocabulary test on Facebook. I put that verse at the top of an article I wrote against the men who call every "tolerant Calvinist" unregenerate. They've made the gospel complicated in the one place where it has to stay simple, which is the question of who belongs to Christ.
+Paul had a word for this.
+
+*"But I fear, lest by any means, as the serpent beguiled Eve through his subtilty, so your minds should be corrupted from the simplicity that is in Christ."* (2 Corinthians 11:3)
+
+The simplicity is *in Christ*, so whatever adds a condition to Christ corrupts it, whether it's circumcision in Galatia or a vocabulary test on Facebook. I put that verse at the top of an article I wrote against the men who call every "tolerant Calvinist" unregenerate. They've made the gospel complicated in the one place where it has to stay simple, which is the question of who belongs to Christ.
 
 <!-- ED2:END -->
 

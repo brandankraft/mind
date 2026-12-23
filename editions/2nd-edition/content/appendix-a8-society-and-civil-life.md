@@ -213,7 +213,11 @@ So what was the Lord forbidding? He told us in the same breath: *"neither by hea
 
 The framework puts it plainly. Every word is spoken inside the story, in the Author's hearing. An oath doesn't bring God into the room. He was already there, and the oath only says so out loud. That's why a believer can take an oath in a courtroom. He is saying what was already true of his yes and his no.
 
-Vows are the same kind of word, spoken forward. *"When thou vowest a vow unto God, defer not to pay it; for he hath no pleasure in fools: pay that which thou hast vowed. Better is it that thou shouldest not vow, than that thou shouldest vow and not pay"* (Ecclesiastes 5:4-5). A man and a woman make vows at their wedding, and they keep them. Jephthah's vow stands in the book as the warning (Chapter 26). Don't promise God what He never asked of you.
+Vows are the same kind of word, spoken forward.
+
+*"When thou vowest a vow unto God, defer not to pay it; for he hath no pleasure in fools: pay that which thou hast vowed. Better is it that thou shouldest not vow, than that thou shouldest vow and not pay."* (Ecclesiastes 5:4-5)
+
+A man and a woman make vows at their wedding, and they keep them. Jephthah's vow stands in the book as the warning (Chapter 26). Don't promise God what He never asked of you.
 
 <!-- ED2:END -->
 
@@ -257,7 +261,11 @@ Slavery is a terrible evil. One man takes another man's body, his work, his wife
 
 Look at how much that one verse covers. It condemns the man who steals him, the man who sells him, and the man who is found holding him. The American slave trade was built on stolen men. Every plantation that bought one was standing under that sentence, and many of the owners had a Bible in the house.
 
-The law also said, *"Thou shalt not deliver unto his master the servant which is escaped from his master unto thee"* (Deuteronomy 23:15). This country passed laws requiring the opposite. And when God introduced Himself to Moses, He was on the side of the slaves: *"I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows"* (Exodus 3:7).
+The law also said,
+
+*"Thou shalt not deliver unto his master the servant which is escaped from his master unto thee."* (Deuteronomy 23:15)
+
+This country passed laws requiring the opposite. And when God introduced Himself to Moses, He was on the side of the slaves: *"I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows"* (Exodus 3:7).
 
 The critic will say the Bible allows slavery, and I won't hide his verses. Leviticus let Israel buy bondmen from the nations around them (Leviticus 25:44-46). Paul told servants to obey their masters (Ephesians 6:5). But Moses also allowed divorce, and Jesus said that was *"because of the hardness of your hearts"* (Matthew 19:8). The law put limits on things it never called good. And no Christian can reach back to Leviticus for permission, because Christ is the end of the law (Chapter 20).
 
@@ -267,7 +275,11 @@ I believe God authors all things, and that includes this. It doesn't make slaver
 
 And it isn't over. Men, women and children are being bought and sold today, many of them for sex (Appendix A7). The man who pays for it is in the same trade.
 
-Christ bought people too, and He paid with His own blood. *"Ye are bought with a price; be not ye the servants of men"* (1 Corinthians 7:23). Every other buyer took a man's freedom. He gave us ours.
+Christ bought people too, and He paid with His own blood.
+
+*"Ye are bought with a price; be not ye the servants of men."* (1 Corinthians 7:23)
+
+Every other buyer took a man's freedom. He gave us ours.
 
 **For further study:** Gen. 37:26-28; Gen. 50:20; Ex. 3:7-10; Ex. 21:16; Lev. 25:39-46; Deut. 15:12-15; Deut. 23:15-16; Job 31:13-15; Isa. 58:6; Amos 2:6; Matt. 7:12; Luke 4:18; 1 Cor. 7:21-23; Gal. 3:28; Eph. 6:5-9; Col. 4:1; 1 Tim. 1:9-10; Philem. 1:10-19; James 5:4; Rev. 18:11-13.
 
@@ -333,7 +345,11 @@ That starts with money. Provide for your own house, because Paul says that the m
 
 It covers your body and your name, and you only get one of each. I said in Chapter 21 that a tattoo is lawful and unwise, because a face is hard to change and a job is hard to replace. Appendix A7 takes up tobacco, alcohol, and the rest of what we do to the body God gave us. Solomon said, *"A good name is rather to be chosen than great riches"* (Proverbs 22:1).
 
-It covers your time: *"Redeeming the time, because the days are evil"* (Ephesians 5:16). And it covers whatever gift God gave you. Peter says, *"As every man hath received the gift, even so minister the same one to another, as good stewards of the manifold grace of God"* (1 Peter 4:10). The preacher's gift belongs to the people who hear him, and so does the musician's and the bookkeeper's. Each one was given for somebody else.
+It covers your time: *"Redeeming the time, because the days are evil"* (Ephesians 5:16). And it covers whatever gift God gave you. Peter says,
+
+*"As every man hath received the gift, even so minister the same one to another, as good stewards of the manifold grace of God."* (1 Peter 4:10)
+
+The preacher's gift belongs to the people who hear him, and so does the musician's and the bookkeeper's. Each one was given for somebody else.
 
 Paul says that *"every one of us shall give account of himself to God"* (Romans 14:12). For the believer that account has already been answered. Christ was faithful *"as a son over his own house"* (Hebrews 3:6), where every one of us has been unfaithful, and His faithfulness is counted as ours. I said in Appendix A3 that the reward is Christ, and He is the same for every saint. We steward well because the house belongs to Somebody we love, and the people in it are depending on us right now: a wife, the children, a church, the neighbor. *"He that is faithful in that which is least is faithful also in much"* (Luke 16:10).
 
@@ -347,11 +363,21 @@ Paul says that *"every one of us shall give account of himself to God"* (Romans 
 
 *This section is new in the upcoming Second Edition.*
 
-*"And all that believed were together, and had all things common; And sold their possessions and goods, and parted them to all men, as every man had need"* (Acts 2:44-45). Luke says it again two chapters later: *"neither said any of them that ought of the things which he possessed was his own; but they had all things common"* (4:32). Eighteen centuries afterward Karl Marx wrote a sentence that sounds a lot like Luke's: "From each according to his ability, to each according to his needs!"[^a8-marx] Plenty of readers since have taken Acts for the first communism and called on the state to bring it back.
+*"And all that believed were together, and had all things common; And sold their possessions and goods, and parted them to all men, as every man had need."* (Acts 2:44-45)
 
-Read on into the next chapter. When Ananias brought part of the price of his land and claimed it was all of it, Peter said to him, *"Whiles it remained, was it not thine own? and after it was sold, was it not in thine own power?"* (Acts 5:4). The land was his, and so was the money. Nobody made him sell, and nobody made him give. His sin was the lie (Appendix A9). Paul assumes the same thing: *"Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth"* (Ephesians 4:28). A man can't steal from someone who owns nothing, and he can't give what isn't his. *"Thou shalt not steal"* (Exodus 20:15).
+Luke says it again two chapters later: *"neither said any of them that ought of the things which he possessed was his own; but they had all things common"* (4:32). Eighteen centuries afterward Karl Marx wrote a sentence that sounds a lot like Luke's: "From each according to his ability, to each according to his needs!"[^a8-marx] Plenty of readers since have taken Acts for the first communism and called on the state to bring it back.
 
-Before God I own nothing, as I said above, and I'm a steward of what He has put in my hands. Before men, what He put in my hands is mine to give, and the giving is the point. *"Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver"* (2 Corinthians 9:7). What happened in Jerusalem was the Spirit making a multitude *"of one heart and of one soul"* (Acts 4:32), and every coin laid at the apostles' feet was given.
+Read on into the next chapter. When Ananias brought part of the price of his land and claimed it was all of it, Peter said to him, *"Whiles it remained, was it not thine own? and after it was sold, was it not in thine own power?"* (Acts 5:4). The land was his, and so was the money. Nobody made him sell, and nobody made him give. His sin was the lie (Appendix A9). Paul assumes the same thing:
+
+*"Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth."* (Ephesians 4:28)
+
+A man can't steal from someone who owns nothing, and he can't give what isn't his. *"Thou shalt not steal"* (Exodus 20:15).
+
+Before God I own nothing, as I said above, and I'm a steward of what He has put in my hands. Before men, what He put in my hands is mine to give, and the giving is the point.
+
+*"Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver."* (2 Corinthians 9:7)
+
+What happened in Jerusalem was the Spirit making a multitude *"of one heart and of one soul"* (Acts 4:32), and every coin laid at the apostles' feet was given.
 
 The state can't do that. In 2008 a man on my forum argued for what he called "socialist safeguards," and I told him that was "just another name for evil (theft)." Then I asked him, "Why should other people be forced to pay for other people's insurance or medical benefits?"[^a8-brandan-theft] A law that takes from one man to give to another is still taking, and it has never made anybody a cheerful giver.
 
@@ -369,7 +395,11 @@ Bob Higby saw the other half of it. No government, he wrote, has ever been "PURE
 
 Pay people for their work, pay them generously, and don't try to cheat them. If you live in America, tip well. I could stop there, but the Bible has a lot to say about it.
 
-Wages aren't a favor. Paul says, *"Now to him that worketh is the reward not reckoned of grace, but of debt"* (Romans 4:4). He's making a point about justification, and it only works because everybody already knew that a man who did the work is owed the money. James wrote to rich men who had kept back their workers' pay, and he said that the cries of those workers had *"entered into the ears of the Lord of sabaoth"* (James 5:4). The man you hired is a thought in the mind of God, the same as you are, and God knows what you owe him.
+Wages aren't a favor. Paul says,
+
+*"Now to him that worketh is the reward not reckoned of grace, but of debt."* (Romans 4:4)
+
+He's making a point about justification, and it only works because everybody already knew that a man who did the work is owed the money. James wrote to rich men who had kept back their workers' pay, and he said that the cries of those workers had *"entered into the ears of the Lord of sabaoth"* (James 5:4). The man you hired is a thought in the mind of God, the same as you are, and God knows what you owe him.
 
 You can cheat a man without ever breaking the law. Laban changed Jacob's wages ten times (Genesis 31:7), and I imagine he had a reason every time. You can pay late. You can talk somebody down because you know he's desperate. You can wait until the job is finished and then find something wrong with it. Moses told Israel to pay a poor man before the sun went down, *"for he is poor, and setteth his heart upon it"* (Deuteronomy 24:15). Moses knew what a man thinks about on payday. He's trying to live and provide for his family, and he has all kinds of expenses that you'll never hear about.
 
@@ -377,7 +407,11 @@ Then there's generous. Jesus told about a man who hired workers for his vineyard
 
 As of 2026, the federal regulation in America lets a restaurant pay a waitress as little as $2.13 an hour, as long as her tips bring her up to the minimum wage.[^a8-tips] Some states make them pay more. So the tip isn't extra. It's a good part of what she came to work for, and she has a rent payment and a family too. If I can't afford the tip, then I can't afford to eat out. Other countries do it differently, and when you're there you should do what they do. But if you bow your head over your dinner and then stiff the waitress, she'll remember that you prayed. And please don't leave her a gospel tract instead of the money.
 
-My salvation wasn't wages. *"But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness"* (Romans 4:5). Christ was rich, and He became poor for my sake (2 Corinthians 8:9), and I never earned any of it. Somebody who's been treated like that can afford to round up.
+My salvation wasn't wages.
+
+*"But to him that worketh not, but believeth on him that justifieth the ungodly, his faith is counted for righteousness."* (Romans 4:5)
+
+Christ was rich, and He became poor for my sake (2 Corinthians 8:9), and I never earned any of it. Somebody who's been treated like that can afford to round up.
 
 **For further study:** Gen. 31:6-7; Gen. 31:38-42; Lev. 19:9-13; Deut. 15:12-15; Deut. 24:14-15; Ruth 2:8-16; Prov. 3:27-28; Prov. 11:1; Prov. 11:24-25; Jer. 22:13; Mal. 3:5; Matt. 7:12; Matt. 20:1-16; Luke 6:38; Luke 10:7; Rom. 4:4-5; 2 Cor. 8:9; Eph. 4:28; Col. 3:22-24; Col. 4:1; 1 Tim. 5:18; James 5:1-6.
 

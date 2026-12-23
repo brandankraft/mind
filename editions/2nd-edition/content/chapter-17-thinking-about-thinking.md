@@ -28,13 +28,25 @@ Let me lay out the layers, because everything in this chapter and the next sever
 
 *This section is new in the upcoming Second Edition.*
 
-The Bible never uses the word firmware. It uses the word heart, and it uses it loosely, for the whole inner man. But when it names the place a man's life comes out of, it points below the conscious mind. *"Keep thy heart with all diligence; for out of it are the issues of life"* (Proverbs 4:23). Solomon doesn't tell his son to guard his opinions. He tells him to guard the place everything else flows from. Jesus said the same thing: *"For out of the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies"* (Matthew 15:19). The thoughts come *out of* the heart, so the heart sits underneath them, where the boot parameters live.
+The Bible never uses the word firmware. It uses the word heart, and it uses it loosely, for the whole inner man. But when it names the place a man's life comes out of, it points below the conscious mind.
 
-Jeremiah tells us what the old firmware looks like: *"The heart is deceitful above all things, and desperately wicked: who can know it?"* (Jeremiah 17:9). The answer is in the next verse. *"I the LORD search the heart, I try the reins"* (17:10). A man can't read his own firmware, and God reads it plainly. When God means to change a man, He goes straight to that layer: *"A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh"* (Ezekiel 36:26). That's the firmware flash of Chapter 16, in Ezekiel's words.
+*"Keep thy heart with all diligence; for out of it are the issues of life."* (Proverbs 4:23)
+
+Solomon doesn't tell his son to guard his opinions. He tells him to guard the place everything else flows from. Jesus said the same thing: *"For out of the heart proceed evil thoughts, murders, adulteries, fornications, thefts, false witness, blasphemies"* (Matthew 15:19). The thoughts come *out of* the heart, so the heart sits underneath them, where the boot parameters live.
+
+Jeremiah tells us what the old firmware looks like:
+
+*"The heart is deceitful above all things, and desperately wicked: who can know it?"* (Jeremiah 17:9)
+
+The answer is in the next verse. *"I the LORD search the heart, I try the reins"* (17:10). A man can't read his own firmware, and God reads it plainly. When God means to change a man, He goes straight to that layer: *"A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh"* (Ezekiel 36:26). That's the firmware flash of Chapter 16, in Ezekiel's words.
 
 The Word of God reaches that deep too. Hebrews says that it is *"sharper than any twoedged sword"* and that it *"is a discerner of the thoughts and intents of the heart"* (Hebrews 4:12). Thoughts are what the application layer can see. Intents run deeper, and a man often doesn't know his own until something exposes them. The Word discerns both, which is why a sermon can cut a man who agreed with every point in it.
 
-James lays the layers out in order. *"But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death"* (James 1:14-15). I looked at the verse before these in Chapter 13, where James says that God tempts no man. These two verses show the road a temptation travels.
+James lays the layers out in order.
+
+*"But every man is tempted, when he is drawn away of his own lust, and enticed. Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death."* (James 1:14-15)
+
+I looked at the verse before these in Chapter 13, where James says that God tempts no man. These two verses show the road a temptation travels.
 
 It starts with *"his own lust."* That's the old firmware, and James says it belongs to the man. It came from inside him. Then he's *"enticed,"* and the Greek word is the one for baiting a hook. The bait shows up, and the operating system does what it was built to do. It makes the want rise before any words are attached to it. Then *"lust hath conceived."* Conception takes two, so the desire comes up from below and the conscious mind joins it. That's the application layer saying yes. What's born of that union is sin, and sin grows up and *"bringeth forth death."*
 
@@ -66,13 +78,21 @@ Understanding these three channels is the difference between wisdom and confusio
 
 <!-- ED2:START Psalm 42 and Romans 8:26 paragraphs in "Feelings Are Pre-Propositional Information," added in the Second Edition, December 2026 -->
 
-*The next three paragraphs are new in the upcoming Second Edition.*
+*The next seven paragraphs are new in the upcoming Second Edition.*
 
-The psalmist shows us what to do once we know where a feeling came from. *"Why art thou cast down, O my soul? and why art thou disquieted in me? hope thou in God: for I shall yet praise him for the help of his countenance"* (Psalm 42:5). He admits that he's cast down. Then he stands above the feeling and asks it a question, which is the one thing a dog can't do, and he tells it where to look. That's the application layer preaching to its own operating system.
+The psalmist shows us what to do once we know where a feeling came from.
+
+*"Why art thou cast down, O my soul? and why art thou disquieted in me? hope thou in God: for I shall yet praise him for the help of his countenance."* (Psalm 42:5)
+
+He admits that he's cast down. Then he stands above the feeling and asks it a question, which is the one thing a dog can't do, and he tells it where to look. That's the application layer preaching to its own operating system.
 
 He has to preach it more than once. The same words come back in 42:11, and again in 43:5. The first sermon didn't settle the feeling, and when it came back he preached the sermon again. If you're on your third time through that psalm this week, you're in good company.
 
-Sometimes the application layer has nothing to say at all. *"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered"* (Romans 8:26). The third channel runs from the Spirit down to the conscious mind. Here the traffic runs the other way, from beneath words up to the Father, and the next verse tells us who is listening: *"he that searcheth the hearts knoweth what is the mind of the Spirit"* (8:27). He is the same God who told Jeremiah, *"I the LORD search the heart."* On the night you can't find a single word, the Spirit is still praying, and the Father still hears Him. I've written more about those groanings in Appendix E.
+Sometimes the application layer has nothing to say at all.
+
+*"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered."* (Romans 8:26)
+
+The third channel runs from the Spirit down to the conscious mind. Here the traffic runs the other way, from beneath words up to the Father, and the next verse tells us who is listening: *"he that searcheth the hearts knoweth what is the mind of the Spirit"* (8:27). He is the same God who told Jeremiah, *"I the LORD search the heart."* On the night you can't find a single word, the Spirit is still praying, and the Father still hears Him. I've written more about those groanings in Appendix E.
 
 <!-- ED2:END -->
 
@@ -142,13 +162,17 @@ Then they took Jesus to the high priest's house. Peter *"followed afar off"* and
 
 *"And immediately, while he yet spake, the cock crew. And the Lord turned, and looked upon Peter. And Peter remembered the word of the Lord, how he had said unto him, Before the cock crow, thou shalt deny me thrice"* (22:60-61). Luke gives us the order. A sound reached him, then the Lord's eyes, and then a word he had heard that same night came back to him whole. Earlier that evening Jesus had told them that the Holy Ghost would *"bring all things to your remembrance, whatsoever I have said unto you"* (John 14:26). The look and the remembered word went down to the place the fear had come from, and *"Peter went out, and wept bitterly"* (Luke 22:62). I wrote in Chapter 30 about what the Lord sent him to do afterward.
 
-There was one man in that garden with no old firmware at all. I wrote in Appendix A1 that the Son took a whole human mind, every layer of it, and that there was never anything in Him for the devil to take hold of. *"For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin"* (Hebrews 4:15).
+There was one man in that garden with no old firmware at all. I wrote in Appendix A1 that the Son took a whole human mind, every layer of it, and that there was never anything in Him for the devil to take hold of.
+
+*"For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin."* (Hebrews 4:15)
 
 Watch Him in Gethsemane on the night Peter fell. He *"began to be sorrowful and very heavy"* (Matthew 26:37). The feeling came first, the way it does in us. Then He put it into words and told His friends: *"My soul is exceeding sorrowful, even unto death: tarry ye here, and watch with me"* (26:38). The Septuagint, the old Greek translation of the Old Testament, renders *"cast down"* in Psalm 42 with the same word Matthew uses for *"exceeding sorrowful."* He was standing where the psalmist stood. Then He took the feeling to His Father and laid down His human will: *"O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt"* (26:39). He prayed it three times, *"saying the same words"* (26:44).
 
 Luke adds two things. *"And there appeared an angel unto him from heaven, strengthening him"* (Luke 22:43), the way an angel came to Elijah under the juniper tree. And the agony reached all the way to His body: *"his sweat was as it were great drops of blood falling down to the ground"* (22:44). Every layer was in that garden. The sorrow was His, and so were the words, the yielded will, and the sweat. There was no sin anywhere in it.
 
-So when I have a feeling I can't put into words yet, I know where to take it. He has been in the garden. *"Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need"* (Hebrews 4:16).
+So when I have a feeling I can't put into words yet, I know where to take it. He has been in the garden.
+
+*"Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need."* (Hebrews 4:16)
 
 <!-- ED2:END -->
 
@@ -162,7 +186,11 @@ Start with the conscience, because every reader has one. Paul puts it in the lay
 
 An alarm can fail in two ways. It can burn out. Paul writes of men *"having their conscience seared with a hot iron"* (1 Timothy 4:2), and a seared conscience doesn't ring at all. Or it can ring at the wrong things. Some believers at Corinth couldn't eat meat that had been offered to an idol without feeling that they had worshiped the idol, *"and their conscience being weak is defiled"* (1 Corinthians 8:7). The meat was nothing, and the alarm went off anyway. Paul told the strong to leave that alarm alone, because when they *"wound their weak conscience,"* they *"sin against Christ"* (8:12). I've said more about that in Chapter 21.
 
-And sometimes the alarm is right. A man has sinned, and it rings, and no therapy will shut it off, because there's nothing wrong with it. The mechanic can help a man whose alarm rings over nothing. The man whose alarm is telling the truth needs the blood: *"How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?"* (Hebrews 9:14). And for the believer whose conscience keeps ringing after the blood has answered it, John wrote, *"if our heart condemn us, God is greater than our heart, and knoweth all things"* (1 John 3:20).
+And sometimes the alarm is right. A man has sinned, and it rings, and no therapy will shut it off, because there's nothing wrong with it. The mechanic can help a man whose alarm rings over nothing. The man whose alarm is telling the truth needs the blood:
+
+*"How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?"* (Hebrews 9:14)
+
+And for the believer whose conscience keeps ringing after the blood has answered it, John wrote, *"if our heart condemn us, God is greater than our heart, and knoweth all things"* (1 John 3:20).
 
 The two hardest cases come at the two ends of life. The application layer comes online late, and in some of us it goes offline before the end. Earlier in this chapter I said that the image of God was never a layer. It's the authorship, and the authorship doesn't wait for the application layer to arrive or leave when it goes.
 
@@ -172,7 +200,13 @@ So the child who dies before he has a single word isn't out of the Spirit's reac
 
 At the other end, a believer can outlive his application layer. A man who preached for forty years may not know his wife's name. A woman who prayed every morning of her adult life may not remember what prayer is. The family watches it go, and they're afraid to ask out loud whether she still believes.
 
-In Chapter 16 I said that faith is the application layer becoming aware that the firmware has been flashed. The awareness can dim. The flash doesn't come undone, and the One who did it doesn't forget. *"Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee"* (Isaiah 49:15). He said it about old age too: *"And even to your old age I am he; and even to hoar hairs will I carry you: I have made, and I will bear; even I will carry, and will deliver you"* (Isaiah 46:4).
+In Chapter 16 I said that faith is the application layer becoming aware that the firmware has been flashed. The awareness can dim. The flash doesn't come undone, and the One who did it doesn't forget.
+
+*"Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee."* (Isaiah 49:15)
+
+He said it about old age too:
+
+*"And even to your old age I am he; and even to hoar hairs will I carry you: I have made, and I will bear; even I will carry, and will deliver you."* (Isaiah 46:4)
 
 The rendering is failing, and the thought isn't. The woman in that bed is still the thought God has always been thinking. Nurses will tell you that a woman who can't name her children can sometimes still sing every verse of a hymn she learned as a girl, because some things were planted deeper than the layer that's failing. And Paul named the things that can't separate her from the love of God: *"neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, Nor height, nor depth, nor any other creature"* (Romans 8:38-39). Dementia is a thing present. I wrote in Appendix A7 about caring for her until the Author closes the frame. While you do it, remember who is holding her.
 
@@ -194,7 +228,11 @@ Paul tells believers to do it on purpose. *"Be filled with the Spirit; Speaking 
 
 That's why I spend so much time on my music at pgsongs.com. I listen to those songs all day long, and the Word just soaks in. The truths of Scripture keep seeping down underneath, to the layer where an argument never reaches.
 
-On the night He was betrayed, the Lord sang before He went out to pray. *"And when they had sung an hymn, they went out into the mount of Olives"* (Matthew 26:30). Paul and Silas sang in the stocks at midnight (Acts 16:25). And Zephaniah says that God Himself *"will joy over thee with singing"* (Zephaniah 3:17). Music didn't start with us. The Lord sings over His people.
+On the night He was betrayed, the Lord sang before He went out to pray.
+
+*"And when they had sung an hymn, they went out into the mount of Olives."* (Matthew 26:30)
+
+Paul and Silas sang in the stocks at midnight (Acts 16:25). And Zephaniah says that God Himself *"will joy over thee with singing"* (Zephaniah 3:17). Music didn't start with us. The Lord sings over His people.
 
 <!-- ED2:END -->
 
@@ -208,7 +246,11 @@ Every layer in this chapter is waiting for something. The hardware gets tired an
 
 The resurrection answers all of it. The hardware is raised: *"It is sown a natural body; it is raised a spiritual body"* (1 Corinthians 15:44). I wrote in Chapter 29 that it's the same body with the constraints taken off. The old firmware is deleted, and in Chapter 28 I said that what's left is pure signal. The operating system doesn't carry a war anymore, because there's only one side left. The first channel goes silent for good, and every feeling that comes up from beneath comes from the new man. *"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain"* (Revelation 21:4).
 
-And the application layer finally gets to think about thinking with nothing in the way. *"For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known"* (1 Corinthians 13:12). John tells us how it happens: *"we know that, when he shall appear, we shall be like him; for we shall see him as he is"* (1 John 3:2). The seeing does it. The people who were authored to bear His image look at the One whose image it is, and the whole person, every layer of him, is made like Him.
+And the application layer finally gets to think about thinking with nothing in the way.
+
+*"For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known."* (1 Corinthians 13:12)
+
+John tells us how it happens: *"we know that, when he shall appear, we shall be like him; for we shall see him as he is"* (1 John 3:2). The seeing does it. The people who were authored to bear His image look at the One whose image it is, and the whole person, every layer of him, is made like Him.
 
 The psalmist told his soul to hope in God, *"for I shall yet praise him"* (Psalm 42:5). He preached that sermon three times, and every time the *yet* was still out ahead of him. On that day it won't be. David said it for all of us: *"I shall be satisfied, when I awake, with thy likeness"* (Psalm 17:15).
 

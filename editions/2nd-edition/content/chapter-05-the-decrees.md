@@ -160,7 +160,9 @@ The nuns at Port-Royal, outside Paris, wouldn't put their names to a paper that 
 
 I wrote about these men on my old forum in January of 2002. I said that their doctrines closely resembled Calvinism, but that they "always vehemently proclaimed their attachment to Catholicism."[^c5-brandan-jansen] That's where they stopped short. Jansen's last wish was printed in the front of his book, and it said that if Rome wanted anything changed, "I am an obedient son, and I submit."[^c5-jansen-submit] He also rejected justification by faith alone, and taught that conversion was only the start of a long and gradual justification.[^c5-jansen-justif] So a man could sit in that church and know that grace does everything, and still not know that it was finished. The verdict he was waiting for was in before the world began (Chapter 15). I expect that some of them were resting in Christ anyway, and those are my brothers too (Chapter 30).
 
-So the next time somebody tells me this doctrine is new, I can show him how old the anathemas are. A pope can curse a doctrine, a synod can flog a monk, and a king can tear down a convent, and none of them can make a verse say less than it says. *"I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things"* (Isaiah 45:7).
+So the next time somebody tells me this doctrine is new, I can show him how old the anathemas are. A pope can curse a doctrine, a synod can flog a monk, and a king can tear down a convent, and none of them can make a verse say less than it says.
+
+*"I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things."* (Isaiah 45:7)
 
 <!-- ED2:END -->
 

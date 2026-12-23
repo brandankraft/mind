@@ -170,7 +170,11 @@ In 2002 I came down hard on Halloween. Somebody on my old forum, a parent, had s
 
 I didn't have any children when I wrote that. Cole was born in 2004, and when he was big enough, he went trick-or-treating. We never did any of the gory stuff. He wore cute little costumes, like SpongeBob. And yes, we taught him about Santa Claus also.
 
-I'd asked a fair question, though, and Paul answers it. *"Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God"* (1 Corinthians 10:31). I've heard that verse used to take all sorts of things away from people. But Paul was talking about meat, and some of the meat in that market had been offered to idols. He told them to buy it and eat it, *"asking no question for conscience sake: For the earth is the Lord's, and the fulness thereof"* (10:25-26).
+I'd asked a fair question, though, and Paul answers it.
+
+*"Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God."* (1 Corinthians 10:31)
+
+I've heard that verse used to take all sorts of things away from people. But Paul was talking about meat, and some of the meat in that market had been offered to idols. He told them to buy it and eat it, *"asking no question for conscience sake: For the earth is the Lord's, and the fulness thereof"* (10:25-26).
 
 Somebody will say that Halloween has pagan roots. Maybe some of it does. So did the meat, and Paul says that *"an idol is nothing in the world"* (1 Corinthians 8:4). So does the calendar. I said it on the forum in 2004: *"Christmas has a pagan history - but so does Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, and Saturday!"* The devil doesn't own the last night of October. He doesn't own anything. God made him, and God made that night (Chapter 13). A little boy dressed up as a sponge isn't worshipping anybody.
 
@@ -272,7 +276,11 @@ No word is dirty in itself. Words become dirty because men decide they are. Plen
 
 The King James Bible isn't squeamish. It speaks of *"him that pisseth against the wall"* (1 Kings 14:10), and Rabshakeh taunts the men on the wall that they will *"drink their own piss"* (2 Kings 18:27). Paul counts his own righteousness *"but dung"* (Philippians 3:8), and the word he chose was a rough one. Ezekiel describes Israel's idolatry in sexual language no preacher I know would read aloud (Ezekiel 16; 23:20).
 
-What Scripture forbids is a kind of speech. *"Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers"* (Ephesians 4:29). The word for *corrupt* is the word for rotten, the same word Jesus used for the *"corrupt tree"* (Matthew 7:17). Rotten speech tears a man down, curses him, lies about him, or makes a joke of what God made holy (Ephesians 5:4). A man can do all of that without one forbidden word, and a pulpit is no protection against it. Love decides the rest. If a word will wound the person in front of you or close his ears to the gospel, love leaves it unsaid. *"All things are lawful for me, but all things are not expedient"* (1 Corinthians 10:23).
+What Scripture forbids is a kind of speech.
+
+*"Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers."* (Ephesians 4:29)
+
+The word for *corrupt* is the word for rotten, the same word Jesus used for the *"corrupt tree"* (Matthew 7:17). Rotten speech tears a man down, curses him, lies about him, or makes a joke of what God made holy (Ephesians 5:4). A man can do all of that without one forbidden word, and a pulpit is no protection against it. Love decides the rest. If a word will wound the person in front of you or close his ears to the gospel, love leaves it unsaid. *"All things are lawful for me, but all things are not expedient"* (1 Corinthians 10:23).
 
 **For further study:** 1 Kings 14:10; 2 Kings 18:27; Ezek. 16; Ezek. 23:20; Matt. 7:17-18; Matt. 12:34-37; Rom. 14:14; 1 Cor. 10:23; Eph. 4:29; Eph. 5:4; Phil. 3:8; Col. 3:8; Col. 4:6; Titus 1:15; James 3:9-10.
 
@@ -312,7 +320,11 @@ I understand the weight of this objection. James has been in the canon for two t
 
 **"John says, 'hereby we do know that we know him, if we keep his commandments.' That's assurance by obedience, and you can't call 1 John straw."**
 
-No, I can't, and I won't. John is one of the clearest voices in the canon, and his words have to be heard on their own. John tells us what his commandments are before the letter is over: *"And this is his commandment, That we should believe on the name of his Son Jesus Christ, and love one another, as he gave us commandment"* (1 John 3:23). Believe on Christ, and love His people. That's the whole list. It isn't Sinai, and it isn't a ladder. The same John says, *"If we say that we have no sin, we deceive ourselves"* (1 John 1:8), so keeping His commandments can't mean keeping them perfectly, and he tells the man who sins that *"we have an advocate with the Father, Jesus Christ the righteous"* (1 John 2:1). Gill says that what John gives us here is *"not the knowledge itself, but the knowledge of that knowledge."*[^c21-gill-know] Love is what a believer looks like, and it was never what made him one. And John wrote the whole letter to the man who already believes: *"These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life"* (1 John 5:13). He wrote so that we may know, and he pointed us to Christ to know it.
+No, I can't, and I won't. John is one of the clearest voices in the canon, and his words have to be heard on their own. John tells us what his commandments are before the letter is over:
+
+*"And this is his commandment, That we should believe on the name of his Son Jesus Christ, and love one another, as he gave us commandment."* (1 John 3:23)
+
+Believe on Christ, and love His people. That's the whole list. It isn't Sinai, and it isn't a ladder. The same John says, *"If we say that we have no sin, we deceive ourselves"* (1 John 1:8), so keeping His commandments can't mean keeping them perfectly, and he tells the man who sins that *"we have an advocate with the Father, Jesus Christ the righteous"* (1 John 2:1). Gill says that what John gives us here is *"not the knowledge itself, but the knowledge of that knowledge."*[^c21-gill-know] Love is what a believer looks like, and it was never what made him one. And John wrote the whole letter to the man who already believes: *"These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life"* (1 John 5:13). He wrote so that we may know, and he pointed us to Christ to know it.
 
 <!-- ED2:END -->
 
@@ -332,9 +344,17 @@ He did. "Love God and do what you will."[^c21-augustine] And Augustine was right
 
 I believe that verse, and I've written about it. In 2021 I wrote an article called "All Sheep Have a Home!" I had moved my family hundreds of miles to sit under the gospel, and it had cost us. I asked, "Where in the Scriptures are we told to make sure that our brief lives in this world are to be as comfortable as possible?" I still stand by every word of that.
 
-Read what comes after the command. *"For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it"* (Matthew 16:25). The self a believer denies is the self that wants to save his own life. Under the law a man denies himself to earn something. Under grace he denies himself because he wants Christ more than the thing he is giving up, and that want is the Spirit's work in him. In the same article I said the move had been "nothing but a period of *joy* for us!" The cross was heavy and the man carrying it was glad.
+Read what comes after the command.
 
-So "do as you please" stands, because the Spirit has changed what pleases him. Paul draws the line in one sentence: *"For, brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another"* (Galatians 5:13). The cross a believer takes up daily is light, because Christ already carried the one that saves.
+*"For whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it."* (Matthew 16:25)
+
+The self a believer denies is the self that wants to save his own life. Under the law a man denies himself to earn something. Under grace he denies himself because he wants Christ more than the thing he is giving up, and that want is the Spirit's work in him. In the same article I said the move had been "nothing but a period of *joy* for us!" The cross was heavy and the man carrying it was glad.
+
+So "do as you please" stands, because the Spirit has changed what pleases him. Paul draws the line in one sentence:
+
+*"For, brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another."* (Galatians 5:13)
+
+The cross a believer takes up daily is light, because Christ already carried the one that saves.
 
 <!-- ED2:END -->
 

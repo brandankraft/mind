@@ -69,7 +69,11 @@ The strongest verse against me is *"Obey them that have the rule over you, and s
 
 That's consensus, and it's different from a vote. In a vote, fifty-one people can run over forty-nine and call it the will of God. Consensus means the body keeps talking, praying and listening until it can move together. It won't always be possible. But a church that can't agree can usually afford to wait, and *"being of one accord, of one mind"* (Philippians 2:2) is worth waiting for.
 
-So what do elders do? They teach, they guide, and they go first. When Paul speaks of *"the elders that rule well"* (1 Timothy 5:17), Peter tells us what that ruling looks like: *"Neither as being lords over God's heritage, but being ensamples to the flock"* (1 Peter 5:3). A good elder persuades. If he has to give orders, he has already stopped leading.
+So what do elders do? They teach, they guide, and they go first. When Paul speaks of *"the elders that rule well"* (1 Timothy 5:17), Peter tells us what that ruling looks like:
+
+*"Neither as being lords over God's heritage, but being ensamples to the flock."* (1 Peter 5:3)
+
+A good elder persuades. If he has to give orders, he has already stopped leading.
 
 Spurgeon led that way. When his members asked whether they ought to have elders, he didn't decide it for them. "I did not force the question upon them," he wrote. "I only showed them that it was Scriptural." From then on the church elected its elders for a year at a time, and its deacons for life.[^a5-spurgeon-persuade]
 
@@ -97,7 +101,11 @@ Fortner quoted Charles Spurgeon all through his books, and Spurgeon didn't run h
 
 I said it on my forum in 2002, and I'd say it again: "An elder's job is not to be an authoritative figure; but a helper, an overseer... a servant, a slave." I wrote that elders who make decisions for their congregations are "barely distinguishable from the leaders you will find in the secular world."[^a5-brandan-servant]
 
-One-man rule is Baptist popery, and earlier in this appendix I called the man in that chair a Baptist pope. Rome teaches that the pope has "full, supreme, and universal power over the whole Church, a power which he can always exercise unhindered."[^a5-ccc-pope] Fortner's pastor has the same power over one congregation. His instruction governs every part of the church's worship and work, his members obey him when they don't understand him, and no one in the church may remove him. The Baptist chair is smaller than the one in Rome, and it's built the same way. It shows up in other churches too, but among the Reformed and the sovereign grace people, Baptists are the most pernicious about it. A Presbyterian pastor at least has other elders beside him. When a Baptist church puts one man at the top, there's nobody beside him at all, and Fortner made a doctrine out of that. I'm not saying that a presbytery is the answer, and later in this appendix I say why. The cure is inside the church: more than one elder, and a body that decides things together by consensus (see "On Who Makes the Decisions" above). The word *pope* comes from *papa*, father, and Jesus forbade that title to His church long before Rome claimed it: *"But be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren. And call no man your father upon the earth: for one is your Father, which is in heaven"* (Matthew 23:8-9). I love Don Fortner, and I owe him for a ministry that was full and bountiful and edifying to me. But this is the one thing in his theology that I hate more than anything else, and I don't mind saying so. His heart belongs to the Lord, and what I'm answering is the chair his doctrine builds.
+One-man rule is Baptist popery, and earlier in this appendix I called the man in that chair a Baptist pope. Rome teaches that the pope has "full, supreme, and universal power over the whole Church, a power which he can always exercise unhindered."[^a5-ccc-pope] Fortner's pastor has the same power over one congregation. His instruction governs every part of the church's worship and work, his members obey him when they don't understand him, and no one in the church may remove him. The Baptist chair is smaller than the one in Rome, and it's built the same way. It shows up in other churches too, but among the Reformed and the sovereign grace people, Baptists are the most pernicious about it. A Presbyterian pastor at least has other elders beside him. When a Baptist church puts one man at the top, there's nobody beside him at all, and Fortner made a doctrine out of that. I'm not saying that a presbytery is the answer, and later in this appendix I say why. The cure is inside the church: more than one elder, and a body that decides things together by consensus (see "On Who Makes the Decisions" above). The word *pope* comes from *papa*, father, and Jesus forbade that title to His church long before Rome claimed it:
+
+*"But be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren. And call no man your father upon the earth: for one is your Father, which is in heaven."* (Matthew 23:8-9)
+
+I love Don Fortner, and I owe him for a ministry that was full and bountiful and edifying to me. But this is the one thing in his theology that I hate more than anything else, and I don't mind saying so. His heart belongs to the Lord, and what I'm answering is the chair his doctrine builds.
 
 The chair also changes the man who sits in it. A pastor whom nobody may correct soon believes he doesn't need correcting, and that is how one-man rule makes self-righteous men. I've watched that happen up close for at least five years. In one church I was part of, the pastor governed and preached as though he were the pope of that church, while the opposite words were in his mouth. He told us from the pulpit to hate Rome, and in that building he was the papa. As I said in Chapter 23, when the practice and the paper disagree, the practice is the real belief.
 
@@ -157,17 +165,31 @@ So what does a real elder look like? Scripture is not vague about it.
 
 He knows the sheep by name. *"He calleth his own sheep by name, and leadeth them out"* (John 10:3). There is a counterfeit of this, and it is worth naming because it fools so many good people. A man reads your name from the pulpit, asks after your bad back where everyone can hear, and tells the room how dear you are, and you go home feeling bound to him. The Shepherd calls His sheep by name to lead them out. That man calls your name to keep you in.
 
-He goes after the one who leaves. *"What man of you, having an hundred sheep, if he lose one of them, doth not leave the ninety and nine in the wilderness, and go after that which is lost, until he find it?"* (Luke 15:4). The Lord asked that question as if the answer were obvious, because to a shepherd it is.
+He goes after the one who leaves.
+
+*"What man of you, having an hundred sheep, if he lose one of them, doth not leave the ninety and nine in the wilderness, and go after that which is lost, until he find it?"* (Luke 15:4)
+
+The Lord asked that question as if the answer were obvious, because to a shepherd it is.
 
 He sits with the sick. *"Is any sick among you? let him call for the elders of the church; and let them pray over him"* (James 5:14). The sick man calls, and the elders come to his bed. They *"weep with them that weep"* (Romans 12:15), and they do it in the room, with the family, and not from a platform.
 
 He warns, and he warns with tears. Paul told the Ephesian elders that for three years he *"ceased not to warn every one night and day with tears"* (Acts 20:31). Every one. Night and day. A man cannot warn every one of his people from behind a pulpit, because the pulpit only reaches the ones who came.
 
-He is gentle. *"But we were gentle among you, even as a nurse cherisheth her children: So being affectionately desirous of you, we were willing to have imparted unto you, not the gospel of God only, but also our own souls, because ye were dear unto us"* (1 Thessalonians 2:7-8). Paul gave them the gospel and his own soul with it. The sermon was never the whole gift.
+He is gentle.
 
-And he leads by going first. *"Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind; Neither as being lords over God's heritage, but being ensamples to the flock"* (1 Peter 5:2-3).
+*"But we were gentle among you, even as a nurse cherisheth her children: So being affectionately desirous of you, we were willing to have imparted unto you, not the gospel of God only, but also our own souls, because ye were dear unto us."* (1 Thessalonians 2:7-8)
 
-Read the qualifications Paul gave Timothy, and count how many of them are about talking. *"A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach"* (1 Timothy 3:2). One item in that list concerns his mouth. The rest concern his life, his marriage, his self-control and his open door. Paul wanted a man whose table was full before he ever wanted a man whose sermons were good.
+Paul gave them the gospel and his own soul with it. The sermon was never the whole gift.
+
+And he leads by going first.
+
+*"Feed the flock of God which is among you, taking the oversight thereof, not by constraint, but willingly; not for filthy lucre, but of a ready mind; Neither as being lords over God's heritage, but being ensamples to the flock."* (1 Peter 5:2-3)
+
+Read the qualifications Paul gave Timothy, and count how many of them are about talking.
+
+*"A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality, apt to teach."* (1 Timothy 3:2)
+
+One item in that list concerns his mouth. The rest concern his life, his marriage, his self-control and his open door. Paul wanted a man whose table was full before he ever wanted a man whose sermons were good.
 
 Now let me talk about the preacher.
 
@@ -179,15 +201,27 @@ You can hear him in his voice, too. There is a preaching voice, and everybody wh
 
 And you can see him in his silence. I watched a family move their whole life to be near a church, and then fade out of it, and nobody from the pulpit ever asked why. That is the test, and it is a simple one. When a sheep wanders, a shepherd goes looking. When an audience thins out, a preacher keeps preaching to whoever is left. He has a sermon. He doesn't have a phone call.
 
-Our Lord had a word for a man like that. *"But he that is an hireling, and not the shepherd, whose own the sheep are not, seeth the wolf coming, and leaveth the sheep, and fleeth: and the wolf catcheth them, and scattereth the sheep. The hireling fleeth, because he is an hireling, and careth not for the sheep"* (John 10:12-13). The hireling doesn't always run from the wolf. Sometimes he just never notices that the sheep are gone.
+Our Lord had a word for a man like that.
 
-So I will say something hard, and I mean it. It is better for a man never to be an elder than to be one and fail at it the way I have watched a man fail. *"My brethren, be not many masters, knowing that we shall receive the greater condemnation"* (James 3:1). Elders *"watch for your souls, as they that must give account"* (Hebrews 13:17), and God has told us what that account will sound like: *"Behold, I am against the shepherds; and I will require my flock at their hand"* (Ezekiel 34:10). A man can sit in a pew his whole life and never answer for a single soul but his own. The man who takes the office takes the account with it. If he has no intention of feeding, seeking, visiting and weeping, he should leave the office empty. An empty seat at least tells the flock the truth.
+*"But he that is an hireling, and not the shepherd, whose own the sheep are not, seeth the wolf coming, and leaveth the sheep, and fleeth: and the wolf catcheth them, and scattereth the sheep. The hireling fleeth, because he is an hireling, and careth not for the sheep."* (John 10:12-13)
+
+The hireling doesn't always run from the wolf. Sometimes he just never notices that the sheep are gone.
+
+So I will say something hard, and I mean it. It is better for a man never to be an elder than to be one and fail at it the way I have watched a man fail.
+
+*"My brethren, be not many masters, knowing that we shall receive the greater condemnation."* (James 3:1)
+
+Elders *"watch for your souls, as they that must give account"* (Hebrews 13:17), and God has told us what that account will sound like: *"Behold, I am against the shepherds; and I will require my flock at their hand"* (Ezekiel 34:10). A man can sit in a pew his whole life and never answer for a single soul but his own. The man who takes the office takes the account with it. If he has no intention of feeding, seeking, visiting and weeping, he should leave the office empty. An empty seat at least tells the flock the truth.
 
 And the flock can tell the difference, if they will look. *"Ye shall know them by their fruits"* (Matthew 7:16). The fruit of the Spirit is *"love, joy, peace, longsuffering, gentleness, goodness, faith, Meekness, temperance"* (Galatians 5:22-23). A man can act out the fruit for a while, the way an actor plays a part. What he cannot do is keep producing it when no one is watching, at a hospital bed or a kitchen table or on the phone with a family that stopped coming. Love and forgiveness can be performed from a pulpit, but they can only be grown by the Spirit, and the difference shows up wherever the pulpit can't reach.
 
 I am not writing this to tear down every man who stands behind a pulpit. Plenty of them love their people and would be glad to be shown a better way. I am writing it against a structure that turned shepherds into speakers and then wondered why the sheep wandered off.
 
-And I am writing it because the flock has a Shepherd who never once stopped doing the work. *"I am the good shepherd: the good shepherd giveth his life for the sheep"* (John 10:11). When the shepherds of Israel failed, God didn't hire better shepherds. He came Himself: *"Behold, I, even I, will both search my sheep, and seek them out"* (Ezekiel 34:11). He seeks the lost. He brings back the driven away. He binds up the broken and strengthens the sick (Ezekiel 34:16). He knows every one of His sheep by name, and He has never lost one. And when He appears, the men who fed His flock for Him, quietly and without a stage, *"shall receive a crown of glory that fadeth not away"* (1 Peter 5:4).
+And I am writing it because the flock has a Shepherd who never once stopped doing the work.
+
+*"I am the good shepherd: the good shepherd giveth his life for the sheep."* (John 10:11)
+
+When the shepherds of Israel failed, God didn't hire better shepherds. He came Himself: *"Behold, I, even I, will both search my sheep, and seek them out"* (Ezekiel 34:11). He seeks the lost. He brings back the driven away. He binds up the broken and strengthens the sick (Ezekiel 34:16). He knows every one of His sheep by name, and He has never lost one. And when He appears, the men who fed His flock for Him, quietly and without a stage, *"shall receive a crown of glory that fadeth not away"* (1 Peter 5:4).
 
 **For further study:** Ezek. 34:1-16; Luke 15:3-7; John 10:1-16; Acts 20:17-35; Rom. 12:15; 1 Thess. 2:7-12; 1 Tim. 3:1-7; Titus 1:5-9; Heb. 13:17; Jas. 3:1; Jas. 5:14-15; 1 Pet. 5:1-4.
 
@@ -223,7 +257,11 @@ So a deacon is a servant the church appoints to take care of its practical needs
 
 Nobody in Acts treated the job as a step toward something higher. Two of the seven, Stephen and Philip, turned out to be the boldest preachers in the next three chapters (Acts 6:8; Acts 8:5). Serving tables didn't keep them from it.
 
-Women served as deacons too. Paul called Phebe *"a servant of the church which is at Cenchrea"* (Romans 16:1), and the word is *diakonos*, the same word he uses for the deacons. In the middle of the deacons' qualifications he writes, *"Even so must their wives be grave, not slanderers, sober, faithful in all things"* (1 Timothy 3:11). The Greek has no word for *their*. It says *the women*, and I believe that Paul meant the women who serve as deacons. Not long after the last apostle died, a Roman governor named Pliny wrote to the emperor that he had questioned two Christian slave women "who were called deaconesses."[^a5-pliny] A deacon serves. Serving gives nobody authority over the church, so it doesn't cross the line I drew in Chapter 24.
+Women served as deacons too. Paul called Phebe *"a servant of the church which is at Cenchrea"* (Romans 16:1), and the word is *diakonos*, the same word he uses for the deacons. In the middle of the deacons' qualifications he writes,
+
+*"Even so must their wives be grave, not slanderers, sober, faithful in all things."* (1 Timothy 3:11)
+
+The Greek has no word for *their*. It says *the women*, and I believe that Paul meant the women who serve as deacons. Not long after the last apostle died, a Roman governor named Pliny wrote to the emperor that he had questioned two Christian slave women "who were called deaconesses."[^a5-pliny] A deacon serves. Serving gives nobody authority over the church, so it doesn't cross the line I drew in Chapter 24.
 
 The title doesn't matter much. The Lord who *"came not to be ministered unto, but to minister"* (Mark 10:45) set the pattern for all of it.
 
@@ -267,7 +305,11 @@ Fortner gave us the rule that settles all of this. Writing about the prophetesse
 
 And the extra inches teach something. Paul gave one reason for his line, and only one: *"For Adam was first formed, then Eve"* (1 Timothy 2:13). He grounded it in the order of creation. He didn't ground it in what a woman is worth, or in what she can do, or in the gifts the Spirit gave her. So when a church stretches his line past teaching and authority to the deacon's table, the order of creation can't hold the extra weight, and only one ground is left under it, which is that a woman is less. The elders who teach it may never think that, and I believe most of them don't. But a body learns from what it sees more than from what it's told. Week after week it watches the women do the work in the kitchen and the nursery while the men are given the offices, and the children grow up knowing what women are for. Nobody has to say she's lesser, because the arrangement says it for them. That is the Lesser Woman of Appendix N, Costume 28: an order that tells us who does what, mistaken for a ranking of who is worth more.
 
-The Spirit decides where His gifts go. *"But all these worketh that one and the selfsame Spirit, dividing to every man severally as he will"* (1 Corinthians 12:11). In this book every person is a thought in God's mind, written on purpose, and every gift in a woman was put there by the Author who wrote Phebe. A church that won't let her use it is telling the Author He put it in the wrong body. I've sat in a church that put one man at the center and told everyone else to sit down, and I know what that does to a body. *"And the eye cannot say unto the hand, I have no need of thee"* (12:21).
+The Spirit decides where His gifts go.
+
+*"But all these worketh that one and the selfsame Spirit, dividing to every man severally as he will."* (1 Corinthians 12:11)
+
+In this book every person is a thought in God's mind, written on purpose, and every gift in a woman was put there by the Author who wrote Phebe. A church that won't let her use it is telling the Author He put it in the wrong body. I've sat in a church that put one man at the center and told everyone else to sit down, and I know what that does to a body. *"And the eye cannot say unto the hand, I have no need of thee"* (12:21).
 
 And the word is Christ's own. *Diakonos* is what He became when He *"came not to be ministered unto, but to minister"* (Mark 10:45). The same hands that overturned the money changers' tables (John 2:15) washed His disciples' feet (John 13:5), and serving was what He did most. A church that honors the table-turning and sends the foot-washing to the back has turned its Lord upside down. I don't care what anybody calls it, and I said above that the title doesn't matter much. The office matters. Keep a woman from the servant's office, and you've kept her from the one office in the church that looks most like Him.
 
@@ -323,7 +365,11 @@ The truth is free. This book is free. Paul's tent-making was the prototype. And 
 
 Don Fortner thought a working pastor was the church's failure. He granted that "There were times when Paul and his companions were required to make tents," and that "It was an honourable thing for them to do so." Then he wrote, "But the fact that God's messenger had to spend his time and efforts making tents was a shameful reproach upon the churches." His rule was plain: "No man who preaches the gospel of the grace of God should be required to provide for himself or his family." A church should "pay the pastor at least as much as the average income of the working men in the congregation, and then add enough to cover his additional expenses," and keep him "in a comfortable life-style."[^a5-fortner-support] He was right about a good deal around it. He wanted no tithe law, no pledges and no bake sales, and he said that giving "must be free and voluntary, or it is unacceptable." I agree with every word of that.
 
-But Paul didn't call his tents a reproach. He called them his glory: *"it were better for me to die, than that any man should make my glorying void"* (1 Corinthians 9:15), and *"no man shall stop me of this boasting in the regions of Achaia"* (2 Corinthians 11:10). And he didn't keep the work to himself as an apostle's private sacrifice. He held it up to elders as their pattern. When he called the elders of Ephesus to Miletus, he said, *"Yea, ye yourselves know, that these hands have ministered unto my necessities, and to them that were with me. I have shewed you all things, how that so labouring ye ought to support the weak, and to remember the words of the Lord Jesus, how he said, It is more blessed to give than to receive"* (Acts 20:34-35). He told the Thessalonians that he worked *"to make ourselves an ensample unto you to follow us"* (2 Thessalonians 3:9). In 2002 I wrote on my forum that Paul "is giving the elders an example that they too were meant to earn their living from a job in order to enable them to 'help the weak.'"[^a5-brandan-tents]
+But Paul didn't call his tents a reproach. He called them his glory: *"it were better for me to die, than that any man should make my glorying void"* (1 Corinthians 9:15), and *"no man shall stop me of this boasting in the regions of Achaia"* (2 Corinthians 11:10). And he didn't keep the work to himself as an apostle's private sacrifice. He held it up to elders as their pattern. When he called the elders of Ephesus to Miletus, he said,
+
+*"Yea, ye yourselves know, that these hands have ministered unto my necessities, and to them that were with me. I have shewed you all things, how that so labouring ye ought to support the weak, and to remember the words of the Lord Jesus, how he said, It is more blessed to give than to receive."* (Acts 20:34-35)
+
+He told the Thessalonians that he worked *"to make ourselves an ensample unto you to follow us"* (2 Thessalonians 3:9). In 2002 I wrote on my forum that Paul "is giving the elders an example that they too were meant to earn their living from a job in order to enable them to 'help the weak.'"[^a5-brandan-tents]
 
 Fortner's proof text was *"No man that warreth entangleth himself with the affairs of this life"* (2 Timothy 2:4). Paul wrote that to Timothy, and Paul made tents. Whatever it means to be entangled, it can't mean having a trade, or Paul broke his own rule.
 
@@ -335,7 +381,11 @@ The salary can change how he preaches, too. Plenty of pastors in small churches 
 
 You can see it in his clothes. The job pays for the expensive suits, the shoes and the ties, and he's the best-dressed man in the room every Sunday. There's no sin in a nice suit. But when one man always dresses above everybody else, people learn without being told that he's a different kind of Christian than they are. Rome does it with vestments, and we do it with a tailor. Jesus said, *"Beware of the scribes, which love to go in long clothing, and love salutations in the marketplaces, And the chief seats in the synagogues"* (Mark 12:38-39). James warned the church about giving the good seat to the man *"in goodly apparel"* while the poor man stands (James 2:2-3). It's worse when the man in the goodly apparel is the one behind the pulpit, because then the clothes are preaching too. They say that there are clergy and there are laymen, and the New Testament only has brethren (Matthew 23:8).
 
-And look at who's paying for it. The suit, the nice house and the light bill all come out of the plate, and a lot of what's in the plate came from people who are behind on their own light bill. Ezekiel said it to the shepherds of Israel: *"Ye eat the fat, and ye clothe you with the wool, ye kill them that are fed: but ye feed not the flock"* (Ezekiel 34:3). The next thing Jesus said about those scribes in the long clothing was that they *"devour widows' houses"* (Mark 12:40). Then He sat down across from the treasury and watched a poor widow put in two mites, *"even all her living"* (12:44). That story usually gets preached to get people to give more. I'd like to hear it preached to the man who lives on what she gave.
+And look at who's paying for it. The suit, the nice house and the light bill all come out of the plate, and a lot of what's in the plate came from people who are behind on their own light bill. Ezekiel said it to the shepherds of Israel:
+
+*"Ye eat the fat, and ye clothe you with the wool, ye kill them that are fed: but ye feed not the flock."* (Ezekiel 34:3)
+
+The next thing Jesus said about those scribes in the long clothing was that they *"devour widows' houses"* (Mark 12:40). Then He sat down across from the treasury and watched a poor widow put in two mites, *"even all her living"* (12:44). That story usually gets preached to get people to give more. I'd like to hear it preached to the man who lives on what she gave.
 
 Maybe if he had to work hard for a tough employer, he wouldn't be so hard on the people he preaches to. A job won't make a proud man humble, because only the Spirit does that. But it would put him back where his people live. Paul could say, *"Even unto this present hour we both hunger, and thirst,"* and that he worked with his own hands (1 Corinthians 4:11-12). And the Lord Himself was known in His hometown as *"the carpenter"* (Mark 6:3). He is *"touched with the feeling of our infirmities"* (Hebrews 4:15), and nobody who came to Him worn out ever got scolded for it.
 
@@ -397,9 +447,17 @@ I once sat through an ancient liturgy in an Orthodox church, and it was boring. 
 
 *"Take heed therefore how ye hear"* (Luke 8:18).
 
-A sermon has two ends, and the pew holds one of them. James says, *"But be ye doers of the word, and not hearers only, deceiving your own selves. For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass: For he beholdeth himself, and goeth his way, and straightway forgetteth what manner of man he was"* (James 1:22-24). I've had my arguments with James, as Chapter 26 shows, and on this point he and the Lord say the same thing. Jesus ended the Sermon on the Mount with the man *"which built his house upon a rock,"* the one who heard His sayings *"and doeth them"* (Matthew 7:24).
+A sermon has two ends, and the pew holds one of them. James says,
 
-The framework shows how hearing turns into doing. *"So then faith cometh by hearing, and hearing by the word of God"* (Romans 10:17). In a regenerate man the Word lands on new firmware, and what lands there comes back out in the life. James calls it *"the perfect law of liberty"* (James 1:25), and that phrase belongs to Chapter 21 as much as to him. The man who forgets his face in the mirror heard words. The doer heard Christ.
+*"But be ye doers of the word, and not hearers only, deceiving your own selves. For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass: For he beholdeth himself, and goeth his way, and straightway forgetteth what manner of man he was."* (James 1:22-24)
+
+I've had my arguments with James, as Chapter 26 shows, and on this point he and the Lord say the same thing. Jesus ended the Sermon on the Mount with the man *"which built his house upon a rock,"* the one who heard His sayings *"and doeth them"* (Matthew 7:24).
+
+The framework shows how hearing turns into doing.
+
+*"So then faith cometh by hearing, and hearing by the word of God."* (Romans 10:17)
+
+In a regenerate man the Word lands on new firmware, and what lands there comes back out in the life. James calls it *"the perfect law of liberty"* (James 1:25), and that phrase belongs to Chapter 21 as much as to him. The man who forgets his face in the mirror heard words. The doer heard Christ.
 
 So hear the way the Bereans did. Bring a Bible, search out whether these things are so (Acts 17:11), ask the preacher your questions, and then go home and live what was true.
 
@@ -425,7 +483,11 @@ Paul ate this way. He stood up in Athens and quoted a pagan poet, *"For we are a
 
 Luther baptized babies. Gill taught federal headship. I've learned from both of them, and I'd be a poorer man if I had let somebody take them off my shelf. God is the Author of every true sentence, and He has put a good many of them in the mouths of men who were wrong about something else. Quoting a man doesn't mean that I endorse everything he ever said. I don't endorse everything *I* ever said. I read what I wrote twenty years ago and cringe.
 
-You do have to know a bone when you bite one. *"But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil"* (Hebrews 5:14). That comes by use, with the Scriptures open and the Spirit teaching (1 John 2:27). And some plates have poison on them. When a man preaches another gospel, Paul doesn't tell the Galatians to pick through it for the good parts (Galatians 1:8-9).
+You do have to know a bone when you bite one.
+
+*"But strong meat belongeth to them that are of full age, even those who by reason of use have their senses exercised to discern both good and evil."* (Hebrews 5:14)
+
+That comes by use, with the Scriptures open and the Spirit teaching (1 John 2:27). And some plates have poison on them. When a man preaches another gospel, Paul doesn't tell the Galatians to pick through it for the good parts (Galatians 1:8-9).
 
 So don't let another man tell you who you're allowed to read. Read this book the same way. You'll find a bone in it somewhere. Spit it out, and keep eating.
 
@@ -449,7 +511,11 @@ This process works in a participatory model. You don't need a pastor to execute 
 
 *This section is new in the upcoming Second Edition.*
 
-In all the jokes, Peter stands at the gate of heaven with a ring of keys, and he decides who gets in. The picture comes from something that Jesus really said to him: *"And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven"* (Matthew 16:19). A lot of men have claimed those keys since then, and they weren't joking.
+In all the jokes, Peter stands at the gate of heaven with a ring of keys, and he decides who gets in. The picture comes from something that Jesus really said to him:
+
+*"And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven."* (Matthew 16:19)
+
+A lot of men have claimed those keys since then, and they weren't joking.
 
 The keys are the gospel. John Gill said that they are "abilities to open and explain the Gospel truths, and a mission and commission from Christ to make use of them."[^a5-gill-keys] Jesus used the same picture when He told the lawyers, *"ye have taken away the key of knowledge: ye entered not in yourselves, and them that were entering in ye hindered"* (Luke 11:52). Then He gave the key to a fisherman, and you can watch him use it. At Pentecost Peter stood up and preached Christ to the Jews (Acts 2:14-36). Later he walked into a Gentile's house and preached Him there, and the Holy Ghost fell on them before he had finished talking (10:44). Peter said afterward that God had chosen *"that the Gentiles by my mouth should hear the word of the gospel, and believe"* (15:7).
 
@@ -457,7 +523,11 @@ He used them first, but they were never only his. Two chapters later Jesus says 
 
 So what does it mean to bind and to loose? The rabbis used those words for forbidding a thing and allowing it, and Gill thought that Jesus meant only that. But in Matthew 18 He says it right after He tells the church what to do with a brother who won't listen, so I believe it covers discipline too. Either way, I want to know who goes first. The Greek can be read "shall have been bound in heaven," and some translations have it that way. I believe that's the sense. Heaven doesn't wait to hear how the church voted. God settled who His people are before the world began (Chapter 15), and the church says on earth what is already so.
 
-That's also how I read what Jesus told them after He rose: *"Whose soever sins ye remit, they are remitted unto them; and whose soever sins ye retain, they are retained"* (John 20:23). We're heralds, and the amnesty has already been signed. Nobody made us the clerks who decide who gets one.
+That's also how I read what Jesus told them after He rose:
+
+*"Whose soever sins ye remit, they are remitted unto them; and whose soever sins ye retain, they are retained."* (John 20:23)
+
+We're heralds, and the amnesty has already been signed. Nobody made us the clerks who decide who gets one.
 
 It also means that a church can get it wrong. Diotrephes loved to be first, and he was throwing brethren *"out of the church"* (3 John 9-10). He had the building, and I suppose he had the votes. But they were still brethren when they got home. When a church puts out a man who won't turn from open sin, it's agreeing with God. When it puts out a saint because he used the wrong words, nothing has been bound but the church.
 
@@ -591,7 +661,11 @@ Paul told the Thessalonians that he signed every letter with his own hand, and t
 
 Whoever he was, he knew Timothy (Hebrews 13:23), and he sounds like a man who had spent years around Paul. Bob Higby believed that he was Luke. Luke was with Paul near the end (2 Timothy 4:11), the Greek is like the Greek in Luke and Acts, and Luke also starts his Gospel by saying that he got it from the eyewitnesses (Luke 1:1-2).[^a5-bob-hebrews] I think that's a good guess. Others have guessed Barnabas, and Luther guessed Apollos.[^a5-luther-apollos] Origen looked into it in the third century and said, "But who wrote the epistle, in truth, God knows."[^a5-origen-hebrews]
 
-It bothered some of the early churches that they couldn't put an apostle's name on it, and that's part of why it was disputed. It doesn't bother me. A book isn't Scripture because of the name at the top. I know the voice in this one (Chapter 26). *"For by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14). I don't need to know who was holding the pen to know who said that.
+It bothered some of the early churches that they couldn't put an apostle's name on it, and that's part of why it was disputed. It doesn't bother me. A book isn't Scripture because of the name at the top. I know the voice in this one (Chapter 26).
+
+*"For by one offering he hath perfected for ever them that are sanctified."* (Hebrews 10:14)
+
+I don't need to know who was holding the pen to know who said that.
 
 **For further study:** Luke 1:1-4; John 10:27; Acts 18:24-28; Gal. 1:11-12; 2 Thess. 3:17; 2 Tim. 4:11; Heb. 1:1-2; Heb. 2:3-4; Heb. 13:22-25; 2 Pet. 1:20-21.
 
@@ -635,7 +709,11 @@ There is no sacred style. There is no profane instrument. God is not honored by 
 
 In 2002 I wrote on my old forum that I'd never understood why people who aren't charismatic have a problem with raising their hands. I said that I didn't have a problem with it, and that I "love to raise my hands when I pray and sing to God."[^a5-brandan-raise]
 
-It's in the Bible. *"Lift up your hands in the sanctuary, and bless the LORD"* (Psalm 134:2). When Ezra opened the book, the people answered *"Amen, Amen, with lifting up their hands"* (Nehemiah 8:6). Paul wanted men to pray *"every where, lifting up holy hands, without wrath and doubting"* (1 Timothy 2:8). People argue over the lifting, and Paul put the weight on the rest of it. A man can have both arms in the air and be furious with somebody two rows up.
+It's in the Bible.
+
+*"Lift up your hands in the sanctuary, and bless the LORD."* (Psalm 134:2)
+
+When Ezra opened the book, the people answered *"Amen, Amen, with lifting up their hands"* (Nehemiah 8:6). Paul wanted men to pray *"every where, lifting up holy hands, without wrath and doubting"* (1 Timothy 2:8). People argue over the lifting, and Paul put the weight on the rest of it. A man can have both arms in the air and be furious with somebody two rows up.
 
 It's a matter of liberty (Chapter 21). You're free to raise them, and you're free not to. But check your own motives. Some people raise their hands so that others will see how spiritual they are. Jesus knew men who loved to pray standing up in public, *"that they may be seen of men"* (Matthew 6:5). It works the other way too. A man can keep his hands at his sides so that everybody will know he isn't one of *those* people, and he's putting on a show for a quieter crowd.
 
@@ -705,7 +783,9 @@ In October of 2002 I visited a small fellowship in St. Louis for the first time.
 
 They kept the bread and the wine separate from the meal, and I think it ought to be one meal. Jesus took the bread *"as they were eating"* (Matthew 26:26). The bread, the wine and the food belong on the same table, with everybody celebrating (Chapter 10). *"For we being many are one bread, and one body"* (1 Corinthians 10:17).
 
-What those people did for me that day is hospitality. Paul says to be *"given to hospitality"* (Romans 12:13). Peter says to do it *"without grudging"* (1 Peter 4:9), because he knew us. The Greek word means love of strangers, so it's more than having your friends over. *"Be not forgetful to entertain strangers: for thereby some have entertained angels unawares"* (Hebrews 13:2).
+What those people did for me that day is hospitality. Paul says to be *"given to hospitality"* (Romans 12:13). Peter says to do it *"without grudging"* (1 Peter 4:9), because he knew us. The Greek word means love of strangers, so it's more than having your friends over.
+
+*"Be not forgetful to entertain strangers: for thereby some have entertained angels unawares."* (Hebrews 13:2)
 
 It's required of an elder too, and it sits right beside *"apt to teach"* (1 Timothy 3:2). Churches ask a man what he believes. They ought to ask who has eaten at his table.
 
@@ -857,7 +937,11 @@ People mix them up with the Shakers, who came out of the Quakers in England abou
 
 I took up the Quakers' inner light in Appendix A4, and I think they were wrong about it. But I agree with them about several other things.
 
-They looked at a church where one man did all the talking, and they sat down and waited until the Spirit moved somebody to speak. Paul told Corinth, *"If any thing be revealed to another that sitteth by, let the first hold his peace"* (1 Corinthians 14:30). Robert Barclay, their theologian, said that a man could preach "without human commission or literature," and that he shouldn't use the ministry "as a trade to get money by it."[^a5-barclay-ministry] I believe that a man doesn't need a seminary's permission to preach.
+They looked at a church where one man did all the talking, and they sat down and waited until the Spirit moved somebody to speak. Paul told Corinth,
+
+*"If any thing be revealed to another that sitteth by, let the first hold his peace."* (1 Corinthians 14:30)
+
+Robert Barclay, their theologian, said that a man could preach "without human commission or literature," and that he shouldn't use the ministry "as a trade to get money by it."[^a5-barclay-ministry] I believe that a man doesn't need a seminary's permission to preach.
 
 I commend them for their generosity too. In 1688 four men at Germantown, Pennsylvania, sent their Quaker meeting a written protest against slavery. The meetings passed it up the line, and nobody acted on it, but those four men were right.[^a5-germantown] Later on, many Quakers helped slaves get out of the South and on to freedom by the Underground Railroad. Levi Coffin and his wife Catharine took in more than a hundred of them a year at their house in Indiana, and they did it for over twenty years. There would be a quiet knock in the middle of the night, and he'd build a fire while she got up and cooked. When his neighbors were afraid of the law, he told them that "the Bible, in bidding us to feed the hungry and clothe the naked, said nothing about color."[^a5-coffin]
 
@@ -865,7 +949,11 @@ Harriet Tubman had help from them too. She got away from slavery in 1849, and th
 
 Barclay also wrote that "all killing, banishing, fining, imprisoning," when it's done to a man for his conscience, comes from "the spirit of Cain, the murderer."[^a5-barclay-cain] He had reason to say so. On June 1, 1660, the Puritans of Massachusetts hanged Mary Dyer because she was a Quaker and wouldn't stay out of their colony.[^a5-dyer] Her judges had a better doctrine of election than she did, and they killed her. *"He that loveth not his brother abideth in death"* (1 John 3:14).
 
-I part with them over the water and the bread. Barclay said that the true baptism is the Spirit's, and I say the same in Chapter 22. Then he said that water was "commanded for a time, and not to continue for ever," and that the bread was a figure the early church used "for a time," for the sake of the weak.[^a5-barclay-ordinances] Peter reasoned the other way. When the Spirit fell on the house of Cornelius, he asked, *"Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?"* (Acts 10:47). They already had the Spirit, and He is the sign of the New Covenant. That was Peter's reason for giving them the ceremony. Paul told us how long to keep the Supper: *"ye do shew the Lord's death till he come"* (1 Corinthians 11:26). He hasn't come yet.
+I part with them over the water and the bread. Barclay said that the true baptism is the Spirit's, and I say the same in Chapter 22. Then he said that water was "commanded for a time, and not to continue for ever," and that the bread was a figure the early church used "for a time," for the sake of the weak.[^a5-barclay-ordinances] Peter reasoned the other way. When the Spirit fell on the house of Cornelius, he asked,
+
+*"Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?"* (Acts 10:47)
+
+They already had the Spirit, and He is the sign of the New Covenant. That was Peter's reason for giving them the ceremony. Paul told us how long to keep the Supper: *"ye do shew the Lord's death till he come"* (1 Corinthians 11:26). He hasn't come yet.
 
 I like their silence. Sometimes when I pray, I pause and just think for a while. Even when I'm leading prayer in public, I like to have several moments of silence. Solomon said, *"God is in heaven, and thou upon earth: therefore let thy words be few"* (Ecclesiastes 5:2). I'm not dogmatic about it, and if another man prays straight through to the amen, that's fine with me.
 
@@ -891,9 +979,15 @@ Bob Higby called Adventism "a radical Methodist sect," and he said that keeping 
 
 On the day itself, they're more consistent than the people who argue with them. Their statement of beliefs says that the fourth commandment "requires the observance of this seventh-day Sabbath."[^a5-sda-sabbath] If that commandment still binds a Christian, then the Adventist has the right day, and the man who calls Sunday the Sabbath has to explain who moved it. In 2007 I asked a man like that, "Then why aren't you a 7th day adventist?"[^a5-brandan-sda]
 
-My answer to both of them is that the commandment was given to Israel. The Adventists trace the Sabbath back to creation, but Genesis says that God rested on the seventh day, and it never says that He told Adam to. Bob pointed out that nobody in Scripture keeps a Sabbath until the manna in Exodus 16.[^a5-bob-sabbath] Nehemiah says when Israel learned about it. God came down on Mount Sinai, *"And madest known unto them thy holy sabbath"* (Nehemiah 9:14). It was a shadow, and Christ is the rest (Appendix A1). *"Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days: Which are a shadow of things to come; but the body is of Christ"* (Colossians 2:16-17).
+My answer to both of them is that the commandment was given to Israel. The Adventists trace the Sabbath back to creation, but Genesis says that God rested on the seventh day, and it never says that He told Adam to. Bob pointed out that nobody in Scripture keeps a Sabbath until the manna in Exodus 16.[^a5-bob-sabbath] Nehemiah says when Israel learned about it. God came down on Mount Sinai, *"And madest known unto them thy holy sabbath"* (Nehemiah 9:14). It was a shadow, and Christ is the rest (Appendix A1).
 
-Ellen White made the day into a test. She taught that Sunday was the sign of Rome's authority, "the mark of the beast." To be fair to her, she said that nobody receives the mark until the issue has been set plainly in front of him and he has to choose.[^a5-white-mark] But Paul said, *"One man esteemeth one day above another: another esteemeth every day alike. Let every man be fully persuaded in his own mind"* (Romans 14:5). He could never have written that if the day were going to separate the saved from the lost. Bob saw the difference between her and the apostles. They "NEVER expressed the judgmental and condemnatory attitude of the sect's 'prophetess.'"[^a5-bob-prophetess]
+*"Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days: Which are a shadow of things to come; but the body is of Christ."* (Colossians 2:16-17)
+
+Ellen White made the day into a test. She taught that Sunday was the sign of Rome's authority, "the mark of the beast." To be fair to her, she said that nobody receives the mark until the issue has been set plainly in front of him and he has to choose.[^a5-white-mark] But Paul said,
+
+*"One man esteemeth one day above another: another esteemeth every day alike. Let every man be fully persuaded in his own mind."* (Romans 14:5)
+
+He could never have written that if the day were going to separate the saved from the lost. Bob saw the difference between her and the apostles. They "NEVER expressed the judgmental and condemnatory attitude of the sect's 'prophetess.'"[^a5-bob-prophetess]
 
 The church says that White's writings "speak with prophetic authority," and it says that the Bible is still the standard that tests everything.[^a5-sda-prophecy] I'm glad for the second half. But once a prophetess has authority, people read the Book through her, and then it's hard for the Book to correct her. It's the same trouble I found with the inner light (Appendix A4).
 

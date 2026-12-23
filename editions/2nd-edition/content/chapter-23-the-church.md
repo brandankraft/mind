@@ -46,9 +46,15 @@ First a word about the word. Everything above says that *ekklesia* means the peo
 
 I count two marks. The first is the gospel. In 2004 I told my old forum, "For a short time, I thought the only true churches were house churches... Boy was I wrong. The only true churches are GOSPEL churches."[^c23-brandan-gospel] Christ crucified and risen is what makes a gathering a church, because *"other foundation can no man lay than that is laid, which is Jesus Christ"* (1 Corinthians 3:11).
 
-The second is love. People can meet together because they agree with each other, and then what they have is a club with a confession. It can say it believes the gospel and put a cross on the building and still be a country club. Christ gave love as His own mark: *"By this shall all men know that ye are my disciples, if ye have love one to another"* (John 13:35). John made it the mark of life itself: *"We know that we have passed from death unto life, because we love the brethren"* (1 John 3:14).
+The second is love. People can meet together because they agree with each other, and then what they have is a club with a confession. It can say it believes the gospel and put a cross on the building and still be a country club. Christ gave love as His own mark:
 
-Ephesus is the warning. Its doctrine was right. Christ told them, *"thou hast tried them which say they are apostles, and are not, and hast found them liars"* (Revelation 2:2). Then He said, *"Nevertheless I have somewhat against thee, because thou hast left thy first love,"* and He warned them that He would *"remove thy candlestick out of his place, except thou repent"* (Revelation 2:4-5). A candlestick is a church: *"the seven candlesticks which thou sawest are the seven churches"* (Revelation 1:20). A church that keeps sound doctrine and loses its love is in danger of being a church no longer. Paul said the same of one man: *"And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing"* (1 Corinthians 13:2).
+*"By this shall all men know that ye are my disciples, if ye have love one to another."* (John 13:35)
+
+John made it the mark of life itself: *"We know that we have passed from death unto life, because we love the brethren"* (1 John 3:14).
+
+Ephesus is the warning. Its doctrine was right. Christ told them, *"thou hast tried them which say they are apostles, and are not, and hast found them liars"* (Revelation 2:2). Then He said, *"Nevertheless I have somewhat against thee, because thou hast left thy first love,"* and He warned them that He would *"remove thy candlestick out of his place, except thou repent"* (Revelation 2:4-5). A candlestick is a church: *"the seven candlesticks which thou sawest are the seven churches"* (Revelation 1:20). A church that keeps sound doctrine and loses its love is in danger of being a church no longer. Paul said the same of one man:
+
+*"And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing."* (1 Corinthians 13:2)
 
 The Belgic Confession's other two marks are things a church does. The sign of the new covenant is the Spirit, not the water (Chapter 22), and the Supper is the Lord's table for His people (Appendix A5, "On Who May Come to the Table"). Discipline is the body caring for its own members (Appendix A5, "On Church Discipline"). These follow from the gospel and from love, and none of them makes a church by itself.
 
@@ -248,7 +254,9 @@ The "visible church" category was invented to give the institution theological l
 
 **"If the church is the people and not the building, then a believer can stay home on Sunday."**
 
-I asked a form of that question myself. In 2002 I wrote on the forum, "I have met people that believe they can worship God by just staying home on Sunday and turning on the TV. Does liberty mean we can do things just anyway we want?" The writer to the Hebrews had already answered it. *"And let us consider one another to provoke unto love and to good works: Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching"* (Hebrews 10:24-25).
+I asked a form of that question myself. In 2002 I wrote on the forum, "I have met people that believe they can worship God by just staying home on Sunday and turning on the TV. Does liberty mean we can do things just anyway we want?" The writer to the Hebrews had already answered it.
+
+*"And let us consider one another to provoke unto love and to good works: Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another: and so much the more, as ye see the day approaching."* (Hebrews 10:24-25)
 
 Look at what the assembling is for. The saints gather to consider one another and to exhort one another. Nobody can exhort a television, and a television has never stirred anybody up to love. The verse describes the very thing this chapter is about, the body meeting so that every member can give something.
 

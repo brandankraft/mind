@@ -66,11 +66,15 @@ And here is where the simulation hypothesis fails. Not in its architecture. In i
 
 <!-- ED2:START "The Simulation Argument Followed Down to God" paragraphs, added in the Second Edition, December 2026 -->
 
-*The next two paragraphs are new in the upcoming Second Edition.*
+*The next four paragraphs are new in the upcoming Second Edition.*
 
 One philosopher did follow the hypothesis all the way down to God. In 2018 I read a paper by Eric Steinhart called "Theological Implications of the Simulation Argument." He reasons that an endless chain of simulators would still need a reason to exist, so he puts God beneath all of them, and he says God "would be a pure mind, a pure unity, whose self-directed thought processes generate all physical complexity." I could almost sign that sentence. But between that God and us he stacks an endless ladder of simulators, each one running the next, and by the end he says God is "analogous to a mind but God is not a mind." He is honest about where the ladder leads. "Simulationist theology is highly Neoplatonic," he writes, and that is the floor I take up in Appendix N.[^g-steinhart]
 
-He also offers a reason for our existence, which is that the simulators find us interesting. They are more likely to preserve the records of interesting people, so his counsel is, "Lead an interesting life!" That is salvation by works. God loved His people when there was nothing in them to interest Him. *"But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us"* (Romans 5:8). And there is no ladder between God and the world He is thinking. *"For in him we live, and move, and have our being"* (Acts 17:28).
+He also offers a reason for our existence, which is that the simulators find us interesting. They are more likely to preserve the records of interesting people, so his counsel is, "Lead an interesting life!" That is salvation by works. God loved His people when there was nothing in them to interest Him.
+
+*"But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us."* (Romans 5:8)
+
+And there is no ladder between God and the world He is thinking. *"For in him we live, and move, and have our being"* (Acts 17:28).
 
 <!-- ED2:END -->
 

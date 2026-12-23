@@ -273,9 +273,13 @@ This is Plato's sentence, not Scripture's, and the Christian tradition has built
 
 <!-- ED2:START Justin Martyr paragraph of Costume 13, added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-Justin Martyr carried Plato's sentence into the church more than two hundred years before Augustine. He was arguing against fate, and he said that men can't be held accountable unless they have *"the power of avoiding evil and choosing good by free choice."* Then he quoted Plato to prove it: *"The blame is his who chooses, and God is blameless."*[^n-justin] He thought that Plato had borrowed the line from Moses. Moses never wrote it. Once the blame rests on the chooser, the credit does too, and a man who chose his way into sin can choose his way out of it. That is the free-will gospel, and it's a good deal older than Arminius. Paul wrote, *"So then it is not of him that willeth, nor of him that runneth, but of God that sheweth mercy"* (Romans 9:16). Plenty of people who believe in free will are resting in Christ alone, and they are my brothers (Chapter 30). They didn't get the idea from Him.
+Justin Martyr carried Plato's sentence into the church more than two hundred years before Augustine. He was arguing against fate, and he said that men can't be held accountable unless they have *"the power of avoiding evil and choosing good by free choice."* Then he quoted Plato to prove it: *"The blame is his who chooses, and God is blameless."*[^n-justin] He thought that Plato had borrowed the line from Moses. Moses never wrote it. Once the blame rests on the chooser, the credit does too, and a man who chose his way into sin can choose his way out of it. That is the free-will gospel, and it's a good deal older than Arminius. Paul wrote,
+
+*"So then it is not of him that willeth, nor of him that runneth, but of God that sheweth mercy."* (Romans 9:16)
+
+Plenty of people who believe in free will are resting in Christ alone, and they are my brothers (Chapter 30). They didn't get the idea from Him.
 
 <!-- ED2:END -->
 

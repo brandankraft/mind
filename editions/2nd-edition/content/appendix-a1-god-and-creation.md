@@ -31,9 +31,13 @@ And He is **jealous**. *"The LORD, whose name is Jealous, is a jealous God"* (Ex
 
 <!-- ED2:START divine simplicity paragraph in "On the Attributes of God," added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-The old theologians said that God is **simple**, and they meant that He has no parts. His love isn't one piece of Him and His justice another, pulling against each other. I believe that, and Moses said it first: *"Hear, O Israel: The LORD our God is one LORD"* (Deuteronomy 6:4). Thomas Aquinas defended it with Aristotle's act and potency, and I set that machinery aside later in this appendix. The framework gets there by a shorter road. God is one Mind, and every attribute is that same God seen from another side.
+The old theologians said that God is **simple**, and they meant that He has no parts. His love isn't one piece of Him and His justice another, pulling against each other. I believe that, and Moses said it first:
+
+*"Hear, O Israel: The LORD our God is one LORD."* (Deuteronomy 6:4)
+
+Thomas Aquinas defended it with Aristotle's act and potency, and I set that machinery aside later in this appendix. The framework gets there by a shorter road. God is one Mind, and every attribute is that same God seen from another side.
 
 <!-- ED2:END -->
 
@@ -171,9 +175,13 @@ The biblical begotten language fits this reading without strain. *"Thou art my S
 
 <!-- ED2:START "monogenes" paragraph, added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-The word *monogenes* deserves more than a sentence, because the Nicene fathers leaned on it. It is built on *genos*, kind or class, and the verb for begetting, *gennao*, is not in it. Scripture settles the meaning itself. *"By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son"* (Hebrews 11:17). Abraham had begotten Ishmael fourteen years before Isaac was born, so Isaac was never his only begotten son. He was his unique son, the son of the promise, and there was no other like him. Robert Reymond reports "a general consensus among scholars today that *monogenes* does not mean 'only begotten,' alluding to some form of generation, but rather 'one and only' or 'only one of a kind' or 'unique.'" He quotes B. B. Warfield, who kept the old phrase and still read it this way: "The adjective 'only begotten' conveys the idea, not of derivation and subordination, but of uniqueness and consubstantiality: Jesus is all that God is."[^a1-reymond-monogenes] Uniqueness and consubstantiality are what John claims for the Son, and both are true without a begetting in eternity.
+The word *monogenes* deserves more than a sentence, because the Nicene fathers leaned on it. It is built on *genos*, kind or class, and the verb for begetting, *gennao*, is not in it. Scripture settles the meaning itself.
+
+*"By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son."* (Hebrews 11:17)
+
+Abraham had begotten Ishmael fourteen years before Isaac was born, so Isaac was never his only begotten son. He was his unique son, the son of the promise, and there was no other like him. Robert Reymond reports "a general consensus among scholars today that *monogenes* does not mean 'only begotten,' alluding to some form of generation, but rather 'one and only' or 'only one of a kind' or 'unique.'" He quotes B. B. Warfield, who kept the old phrase and still read it this way: "The adjective 'only begotten' conveys the idea, not of derivation and subordination, but of uniqueness and consubstantiality: Jesus is all that God is."[^a1-reymond-monogenes] Uniqueness and consubstantiality are what John claims for the Son, and both are true without a begetting in eternity.
 
 <!-- ED2:END -->
 
@@ -391,7 +399,11 @@ The old subordinationism said that the Son was less than the Father in His being
 
 The first trouble is that it takes two wills to submit. One gives the order, and the other gives up what He wanted. God has one Mind and one will (Chapter 6), so there was nothing in the Son that had to bow to the Father before the world was. In the garden there was. *"Nevertheless not my will, but thine, be done"* (Luke 22:42). That was a man's will, and He had it because He had become a man.
 
-Scripture also tells us when He came under command. He *"took upon him the form of a servant,"* and He *"became obedient unto death"* (Philippians 2:7-8). He took a form that He didn't have before. Hebrews says, *"Though he were a Son, yet learned he obedience by the things which he suffered"* (Hebrews 5:8). If He had been under orders from all eternity, there would have been nothing to learn, and the *though* wouldn't make any sense. It's a surprise that a Son like this one should ever have had to obey.
+Scripture also tells us when He came under command. He *"took upon him the form of a servant,"* and He *"became obedient unto death"* (Philippians 2:7-8). He took a form that He didn't have before. Hebrews says,
+
+*"Though he were a Son, yet learned he obedience by the things which he suffered."* (Hebrews 5:8)
+
+If He had been under orders from all eternity, there would have been nothing to learn, and the *though* wouldn't make any sense. It's a surprise that a Son like this one should ever have had to obey.
 
 That doesn't mean that He did nothing for us before Bethlehem. In the covenant of redemption the Son agreed to all of it, and He was faithful to it from eternity. He was willing before He ever had a body to do it in. But keeping a covenant isn't the same as taking orders. God was being faithful to His own word, and that's part of the righteousness His people wear (Chapter 15).
 
@@ -547,7 +559,11 @@ Owen's argument also starts in a place the framework doesn't start. He begins wi
 
 Bob saw Reymond coming. In 2004 he asked on my forum, "Is Anselm's view of 'pound for pound' substitution, as essential to defending God's honor, the 'biblical view'?" Then he added, "Reymond newly defended it in his recent Systematic Theology."[^a1-bob-reymond] Reymond sided with Owen, but listen to the reason he called the strongest of all. His sixth and *"perhaps, the most telling reason"* was *"simply the eternal and immutable decree of God himself."* On that he and I stand together. Then he went one step further than I'll go. *"A God who might have determined not to create,"* he wrote, *"is simply not the God of Scripture."*[^a1-reymond-decree] Chapter 6 says the opposite. God didn't have to create. He lacked nothing, and that is why the boy in that chapter is loved, and not thrown off like a spark from a fire. The decree is fixed because God willed it, and He willed it freely. Reymond's second reason was that every sin has an infinite disvalue that only an infinite payment can cover. That is the sum I set down earlier in this appendix. God was never working a sum.
 
-So could God have saved His people another way? The question asks about a story He never wrote. He wrote this one, and every frame of it was in His mind before the first one played. When Jesus asked in the garden whether there was another way, the cup stayed (Matthew 26:39). Hebrews gives the reason: *"For it became him, for whom are all things, and by whom are all things, in bringing many sons unto glory, to make the captain of their salvation perfect through sufferings"* (Hebrews 2:10). *It became him.* It suited Him. The cross is what God looks like when He saves, and He wanted to be seen that way.
+So could God have saved His people another way? The question asks about a story He never wrote. He wrote this one, and every frame of it was in His mind before the first one played. When Jesus asked in the garden whether there was another way, the cup stayed (Matthew 26:39). Hebrews gives the reason:
+
+*"For it became him, for whom are all things, and by whom are all things, in bringing many sons unto glory, to make the captain of their salvation perfect through sufferings."* (Hebrews 2:10)
+
+*It became him.* It suited Him. The cross is what God looks like when He saves, and He wanted to be seen that way.
 
 That also answers the best thing Owen's side ever said. Reymond asks whether the Father would have given up His Son if any other way had been possible. I'd turn the question around. The Father gave Him up because this was the way He wanted. *"He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?"* (Romans 8:32). If He wanted the cross, He wants the rest.
 
@@ -563,7 +579,11 @@ That also answers the best thing Owen's side ever said. Reymond asks whether the
 
 In 1710 Gottfried Leibniz argued that a God who is perfectly wise and good must have chosen the best of all the worlds He could have made, so the evil in this one must belong to the best. Voltaire mocked him fifty years later in *Candide*, where a tutor named Pangloss keeps telling his pupil that all is for the best while the world falls in on them. More than a century before Leibniz, a Jesuit named Luis de Molina had given God another kind of knowledge to choose with. God knows, he said, what every free creature would freely do in every circumstance God might put it in, and He picks the world where those choices come out the way He wants. Molina called it middle knowledge, because it sits between God's knowledge of what could be and His knowledge of what will be. William Lane Craig defends it today, and it's the most popular way for an evangelical philosopher to keep both God's foreknowledge and man's free will.
 
-Both men start God in front of a menu. There is a list of possible worlds, each one already full of what its creatures would do, and God looks it over and picks one. Where did the list come from? If the creatures' choices are on it before God decides anything, then something besides God wrote them, and God is only reading. The framework has no such list. *"Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure"* (Isaiah 46:10). He *"worketh all things after the counsel of his own will"* (Ephesians 1:11). Every frame of the story was His thought before the first one played (Chapter 5), and no creature anywhere has a choice that God found already made.
+Both men start God in front of a menu. There is a list of possible worlds, each one already full of what its creatures would do, and God looks it over and picks one. Where did the list come from? If the creatures' choices are on it before God decides anything, then something besides God wrote them, and God is only reading. The framework has no such list.
+
+*"Declaring the end from the beginning, and from ancient times the things that are not yet done, saying, My counsel shall stand, and I will do all my pleasure."* (Isaiah 46:10)
+
+He *"worketh all things after the counsel of his own will"* (Ephesians 1:11). Every frame of the story was His thought before the first one played (Chapter 5), and no creature anywhere has a choice that God found already made.
 
 In 2006 a man on my forum asked whether Christ would have grown old and died if He hadn't gone to the cross. I answered, "I do believe there are bad questions. This is one of them. There is absolutely no need to ponder the 'what ifs' because it is completely impossible for something to happen that had not been determined by God! There are no 'what ifs' with God. Period." A few weeks later I put it in six words: "There are no conditionals with God."[^a1-brandan-ifs] I still say it. Is this the best of all possible worlds? The question asks me to hold this world up against others, and there aren't any others to hold it against. This is the world He wanted, and that is the only measure there is.
 
@@ -627,7 +647,11 @@ The Reformers called their answer the perspicuity of Scripture, its clarity. The
 
 The framework gets there from the sentence. Scripture is God's thought rendered in human language, and He rendered it to be understood. Moses told Israel, *"For this commandment which I command thee this day, it is not hidden from thee, neither is it far off,"* and, *"the word is very nigh unto thee, in thy mouth, and in thy heart, that thou mayest do it"* (Deuteronomy 30:11, 14). Paul took that verse and said it was the gospel he preached (Romans 10:8). When Paul preached in Berea, the Jews there *"searched the scriptures daily, whether those things were so"* (Acts 17:11). They checked an apostle against the book, and Luke calls them noble for it.
 
-Luther saw that clarity comes in two parts. *"The clearness of the Scripture is twofold. The one is external, placed in the ministry of the word; the other internal, placed in the understanding of the heart."* On the page, he said, *"nothing whatever is left obscure or ambiguous."* In the reader it is another matter: *"no man sees one iota in the Scriptures, but he that hath the Spirit of God."*[^a1-luther-clearness] This book has names for those two. The external clarity is the rendering, and the rendering is clear because God doesn't think in fog. The internal clarity is the firmware. *"The natural man receiveth not the things of the Spirit of God"* (1 Corinthians 2:14), and that is a statement about the reader (Chapter 16). Paul says the veil that covered Moses' face now lies over the reader's heart: *"But even unto this day, when Moses is read, the vail is upon their heart. Nevertheless when it shall turn to the Lord, the vail shall be taken away"* (2 Corinthians 3:15-16). The darkness was never in the page. When Jesus taught the disciples after He rose, the Scriptures stayed the same and their understanding changed: *"Then opened he their understanding, that they might understand the scriptures"* (Luke 24:45).
+Luther saw that clarity comes in two parts. *"The clearness of the Scripture is twofold. The one is external, placed in the ministry of the word; the other internal, placed in the understanding of the heart."* On the page, he said, *"nothing whatever is left obscure or ambiguous."* In the reader it is another matter: *"no man sees one iota in the Scriptures, but he that hath the Spirit of God."*[^a1-luther-clearness] This book has names for those two. The external clarity is the rendering, and the rendering is clear because God doesn't think in fog. The internal clarity is the firmware. *"The natural man receiveth not the things of the Spirit of God"* (1 Corinthians 2:14), and that is a statement about the reader (Chapter 16). Paul says the veil that covered Moses' face now lies over the reader's heart:
+
+*"But even unto this day, when Moses is read, the vail is upon their heart. Nevertheless when it shall turn to the Lord, the vail shall be taken away."* (2 Corinthians 3:15-16)
+
+The darkness was never in the page. When Jesus taught the disciples after He rose, the Scriptures stayed the same and their understanding changed: *"Then opened he their understanding, that they might understand the scriptures"* (Luke 24:45).
 
 None of this means every verse is easy. Peter said there are things in Paul's letters *"hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction"* (2 Peter 3:16). Look at what he does next. He tells the same ordinary believers, *"Ye therefore, beloved, seeing ye know these things before, beware,"* and *"grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ"* (2 Peter 3:17-18). He trusts them with the hard places. Luther gave the rule for reading them: *"if the words are obscure in one place, yet they are clear in another."*[^a1-luther-obscure] The clear interprets the unclear, and this book reads that way from the canon (Chapter 26) to the last things.
 
@@ -715,9 +739,13 @@ And Jesus clarified any remaining confusion: *"My Father worketh hitherto, and I
 
 <!-- ED2:START "Come unto me" paragraph in "On God's Rest and the Sabbath," added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-Jesus gave the invitation without the shadow in front of it: *"Come unto me, all ye that labour and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls"* (Matthew 11:28-29). The rest He gives is rest from the work of trying to make ourselves acceptable, and He gives it to the ones who are worn out from trying. That's why no day is required of a believer, as I said in Chapter 21. The man resting in Christ keeps a Sabbath that never ends.
+Jesus gave the invitation without the shadow in front of it:
+
+*"Come unto me, all ye that labour and are heavy laden, and I will give you rest. Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls."* (Matthew 11:28-29)
+
+The rest He gives is rest from the work of trying to make ourselves acceptable, and He gives it to the ones who are worn out from trying. That's why no day is required of a believer, as I said in Chapter 21. The man resting in Christ keeps a Sabbath that never ends.
 
 <!-- ED2:END -->
 
@@ -985,7 +1013,11 @@ The Thomist is not wrong about potency. He is describing the film from inside. T
 
 Aquinas built one more thing on Aristotle, and it reaches all the way into the doctrine of God. He taught that *being* is said of God and of creatures by analogy. God is being itself, and every creature has being in a lesser degree, a little of what God has fully, so that all things stand on one scale from the stones up to God. Catholic theology still calls this the analogy of being, *analogia entis*, and Karl Barth thought it so dangerous that he called it the invention of Antichrist.
 
-The framework shares Barth's alarm, and it can say why. A scale of being is Plato's ladder again (Appendix N, Costume 25), with God on the top rung of the same ladder we stand on. But a creature doesn't have a smaller amount of God's kind of being. A creature is a thought, and God is the Thinker. The difference between them isn't a difference of degree. It is the difference between an author and his story (Appendix J). *"To whom then will ye liken God? or what likeness will ye compare unto him?"* (Isaiah 40:18). There is no scale with Him on it. There is God, and there is everything He thinks.
+The framework shares Barth's alarm, and it can say why. A scale of being is Plato's ladder again (Appendix N, Costume 25), with God on the top rung of the same ladder we stand on. But a creature doesn't have a smaller amount of God's kind of being. A creature is a thought, and God is the Thinker. The difference between them isn't a difference of degree. It is the difference between an author and his story (Appendix J).
+
+*"To whom then will ye liken God? or what likeness will ye compare unto him?"* (Isaiah 40:18)
+
+There is no scale with Him on it. There is God, and there is everything He thinks.
 
 **For further study:** Num. 23:19; Isa. 40:18; Isa. 40:25; Isa. 46:5; Isa. 55:8-9; Acts 17:24-28.
 

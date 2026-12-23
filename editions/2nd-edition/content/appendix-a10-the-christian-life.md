@@ -107,7 +107,11 @@ That is the most honest prayer in the Bible. And the Lord honored it.
 
 *This section is new in the upcoming Second Edition.*
 
-In 2007 a woman on my old forum asked a question that I had answered two years earlier, in another thread. She had been reading, *"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness"* (1 John 1:9). If our sins were already forgiven at the cross, she said, then why does anybody have to confess them? And what about the ones she forgot, or never knew she had done? Does our justification depend on confessing every sin?
+In 2007 a woman on my old forum asked a question that I had answered two years earlier, in another thread. She had been reading,
+
+*"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness."* (1 John 1:9)
+
+If our sins were already forgiven at the cross, she said, then why does anybody have to confess them? And what about the ones she forgot, or never knew she had done? Does our justification depend on confessing every sin?
 
 It's an even better question to ask me, because I say that God never held those sins against His people at all (Chapter 15). The answer to her last part is no. If my justification depended on confessing every sin, I'd be lost, because I could never finish the list. David couldn't either. *"Who can understand his errors?"* he asks. *"Cleanse thou me from secret faults"* (Psalm 19:12).
 
@@ -123,9 +127,15 @@ That's how I confess mine. I go to Christ with them, and I don't need a priest t
 
 What about confessing to each other? If I've wronged somebody, I ought to go and tell him so, and Jesus said to do it before I bring my gift to the altar (Matthew 5:23-24). James goes further: *"Confess your faults one to another, and pray one for another, that ye may be healed"* (James 5:16). He doesn't say to confess all of them, and he doesn't say to do it in public. I confess my sins to God first. If the Spirit compels me to tell a brother, then I tell him. But nothing in Scripture says that I have to air all my dirty laundry in front of other people, and I don't have to report to another man every week. I argued against that on the forum in 2008, and I wrote, *"I do not need to confess my sins to any other man."* Then the man I was arguing with said that he wasn't opposed to confessing a fault to a brother, because it kept him humble. I wrote back, *"Agreed!"*
 
-I've seen what it does. In 2005 a man came to the forum with a long list of his sins, and he wanted to know how he could be God's child and still do those things. I told him that I could *"testify to committing a very bad sin over and over and over and over and over again - even as a Christian."* Another man told him that he wasn't alone. He wrote back that we had made him *"more at peace,"* and that it was God who gave it to him. None of us had pardoned him. A brother can't do that. He can pray for me, and he can tell me what God has already said, the way Nathan told David. I'd pick him carefully, though. *"A talebearer revealeth secrets: but he that is of a faithful spirit concealeth the matter"* (Proverbs 11:13).
+I've seen what it does. In 2005 a man came to the forum with a long list of his sins, and he wanted to know how he could be God's child and still do those things. I told him that I could *"testify to committing a very bad sin over and over and over and over and over again - even as a Christian."* Another man told him that he wasn't alone. He wrote back that we had made him *"more at peace,"* and that it was God who gave it to him. None of us had pardoned him. A brother can't do that. He can pray for me, and he can tell me what God has already said, the way Nathan told David. I'd pick him carefully, though.
 
-There's a verse later in John's letter that scares people worse than the verse that troubled that woman. *"Whosoever is born of God doth not commit sin; for his seed remaineth in him: and he cannot sin, because he is born of God"* (1 John 3:9). John can't mean that Christians never sin. He had just written, *"If we say that we have no sin, we deceive ourselves"* (1:8). Some Bibles make it say that a Christian doesn't make a practice of sinning, and I used to read it that way myself. In 2002 I wrote that he *"cannot continue sinning."* I was wrong. He can, and Paul wrote about his own sin in the present tense. And how many times makes a practice? A man with a tender conscience will count, and he'll lose.
+*"A talebearer revealeth secrets: but he that is of a faithful spirit concealeth the matter."* (Proverbs 11:13)
+
+There's a verse later in John's letter that scares people worse than the verse that troubled that woman.
+
+*"Whosoever is born of God doth not commit sin; for his seed remaineth in him: and he cannot sin, because he is born of God."* (1 John 3:9)
+
+John can't mean that Christians never sin. He had just written, *"If we say that we have no sin, we deceive ourselves"* (1:8). Some Bibles make it say that a Christian doesn't make a practice of sinning, and I used to read it that way myself. In 2002 I wrote that he *"cannot continue sinning."* I was wrong. He can, and Paul wrote about his own sin in the present tense. And how many times makes a practice? A man with a tender conscience will count, and he'll lose.
 
 I think now that John means just what he says about the one who is born of God. What God put in me doesn't sin, and it can't, because it came from Him. Paul said the same thing from the inside: *"it is no more I that do it, but sin that dwelleth in me"* (Romans 7:17). The new man is who I am, and the old firmware is still running in the house (Chapter 18). The new man is also the one who hates it and tells God so. Nobody else in there would ever confess.
 
@@ -298,9 +308,17 @@ I found out once that people were clipping the things I posted online, marking t
 
 It isn't new. David said, *"Every day they wrest my words,"* and *"they mark my steps"* (Psalm 56:5-6). Jeremiah had it from his friends: *"All my familiars watched for my halting"* (Jeremiah 20:10). The Pharisees followed the Lord around, *"seeking to catch something out of his mouth, that they might accuse him"* (Luke 11:54). When they finally had Him in front of the high priest, He said, *"I spake openly to the world . . . and in secret have I said nothing"* (John 18:20). He was the one talking in the open. They were the ones with the secret.
 
-If a man says something in public, you can answer him in public. Quote him fairly, disagree with him, and let him read it. That's an argument, and I've had plenty of them. But if you're worried about him, the Lord told you what to do: *"go and tell him his fault between thee and him alone"* (Matthew 18:15). Solomon said it too: *"Debate thy cause with thy neighbour himself; and discover not a secret to another"* (Proverbs 25:9). Concern that talks to everybody but the man himself is gossip, however sad its face is.
+If a man says something in public, you can answer him in public. Quote him fairly, disagree with him, and let him read it. That's an argument, and I've had plenty of them. But if you're worried about him, the Lord told you what to do: *"go and tell him his fault between thee and him alone"* (Matthew 18:15). Solomon said it too:
 
-And look at what a file is for. Paul says that charity *"thinketh no evil"* (1 Corinthians 13:5). The word means to reckon, to put something down to a man's account. It's the same word he uses for the gospel: *"Blessed is the man to whom the Lord will not impute sin"* (Romans 4:8). God could have kept a file on me that nobody could answer. *"If thou, LORD, shouldest mark iniquities, O Lord, who shall stand?"* (Psalm 130:3). He put it on His Son instead. A man who's been forgiven like that has no business keeping one on his brother.
+*"Debate thy cause with thy neighbour himself; and discover not a secret to another."* (Proverbs 25:9)
+
+Concern that talks to everybody but the man himself is gossip, however sad its face is.
+
+And look at what a file is for. Paul says that charity *"thinketh no evil"* (1 Corinthians 13:5). The word means to reckon, to put something down to a man's account. It's the same word he uses for the gospel:
+
+*"Blessed is the man to whom the Lord will not impute sin."* (Romans 4:8)
+
+God could have kept a file on me that nobody could answer. *"If thou, LORD, shouldest mark iniquities, O Lord, who shall stand?"* (Psalm 130:3). He put it on His Son instead. A man who's been forgiven like that has no business keeping one on his brother.
 
 If you've got one, delete it. Then pick up the phone.
 
@@ -404,7 +422,11 @@ Paul told Titus that some things become sound doctrine, the way a good coat beco
 
 Paul gives a reason that cuts the other way too. The young women were to live so *"that the word of God be not blasphemed"* (Titus 2:5), and Titus was to teach so that *"he that is of the contrary part may be ashamed, having no evil thing to say of you"* (Titus 2:8). A man can hold every point of sovereign grace and still give the world a reason to laugh at it. I've watched it happen online for years, and it grieves me more than any argument against the doctrine ever has.
 
-Paul also tells us who teaches a man to live this way. *"For the grace of God that bringeth salvation hath appeared to all men, Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world"* (Titus 2:11-12). Grace is the teacher, the same grace that saved him. The doctrine is already true. A godly life is the doctrine wearing its Sunday clothes.
+Paul also tells us who teaches a man to live this way.
+
+*"For the grace of God that bringeth salvation hath appeared to all men, Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world."* (Titus 2:11-12)
+
+Grace is the teacher, the same grace that saved him. The doctrine is already true. A godly life is the doctrine wearing its Sunday clothes.
 
 **For further study:** Matt. 5:16; Rom. 2:24; Eph. 4:1; Eph. 5:3; Phil. 1:27; Col. 1:10; 1 Thess. 2:12; 1 Tim. 6:1; Titus 2:1-15; Titus 3:8; 1 Pet. 2:12; 1 Pet. 3:1-2.
 
@@ -448,11 +470,19 @@ God also told Israel what kind of fast He wants most. *"Is not this the fast tha
 
 John says something that sounds like the opposite. *"There is no fear in love; but perfect love casteth out fear: because fear hath torment"* (1 John 4:18). So should a believer fear God, or has love put the fear out of the house?
 
-John Gill answered that with one distinction. There is a fear that belongs to slaves and devils, the dread of the whip and of hell, and there is "a filial fear, such as that of a son to a father."[^a10-gill-fear] The first kind has torment in it, and that's the kind love casts out. *"For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father"* (Romans 8:15). A son who knows he will never be put out of the house is still careful not to grieve the father who loves him.
+John Gill answered that with one distinction. There is a fear that belongs to slaves and devils, the dread of the whip and of hell, and there is "a filial fear, such as that of a son to a father."[^a10-gill-fear] The first kind has torment in it, and that's the kind love casts out.
+
+*"For ye have not received the spirit of bondage again to fear; but ye have received the Spirit of adoption, whereby we cry, Abba, Father."* (Romans 8:15)
+
+A son who knows he will never be put out of the house is still careful not to grieve the father who loves him.
 
 And the Lord says *fear not* to His people all through the Bible. He said it to Abram: *"Fear not, Abram: I am thy shield, and thy exceeding great reward"* (Genesis 15:1). He said it to Israel through Isaiah: *"Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine"* (Isaiah 43:1). The angel said it to the shepherds, and Jesus said it to His disciples on the water and to His little flock: *"Fear not, little flock; for it is your Father's good pleasure to give you the kingdom"* (Luke 12:32). In Matthew 10 He says both things in one breath. *"Fear him which is able to destroy both soul and body in hell,"* He tells them, and three verses later, *"Fear ye not therefore, ye are of more value than many sparrows"* (Matthew 10:28, 31). In between He tells them that not one sparrow falls to the ground without their Father (Matthew 10:29). They fear the One who holds every sparrow, and because He is their Father, nothing else in the world is left for them to be afraid of.
 
-The framework shows why the believer's fear can't turn back into terror. Every sin he will ever commit was charged to Christ before the foundation of the world, as I showed in Chapter 15, and there's no wrath left in the house for him to dread. The psalmist even says that the fear comes from the forgiveness: *"But there is forgiveness with thee, that thou mayest be feared"* (Psalm 130:4). And God promised to put the right fear in His people Himself. *"And I will make an everlasting covenant with them, that I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me"* (Jeremiah 32:40). The fear is His gift, and it keeps the son at home.
+The framework shows why the believer's fear can't turn back into terror. Every sin he will ever commit was charged to Christ before the foundation of the world, as I showed in Chapter 15, and there's no wrath left in the house for him to dread. The psalmist even says that the fear comes from the forgiveness:
+
+*"But there is forgiveness with thee, that thou mayest be feared."* (Psalm 130:4)
+
+And God promised to put the right fear in His people Himself. *"And I will make an everlasting covenant with them, that I will not turn away from them, to do them good; but I will put my fear in their hearts, that they shall not depart from me"* (Jeremiah 32:40). The fear is His gift, and it keeps the son at home.
 
 Christ Himself feared His Father. In the garden He prayed *"with strong crying and tears unto him that was able to save him from death, and was heard in that he feared"* (Hebrews 5:7). He honored His Father and bowed to His will while He asked for the cup to pass, and that's the fear Gill meant. It's the beginning of wisdom because a man who has seen who God is can't help but bow. *"Let us have grace, whereby we may serve God acceptably with reverence and godly fear: For our God is a consuming fire"* (Hebrews 12:28-29). He is still a consuming fire, and Chapter 28 says what that fire is to a man with new firmware. It's the light he was made to live in.
 
@@ -470,13 +500,25 @@ When John saw the risen Christ, he wrote, *"I fell at his feet as dead. And he l
 
 *"Not that I speak in respect of want: for I have learned, in whatsoever state I am, therewith to be content"* (Philippians 4:11).
 
-Paul wrote that from a prison. He had been full and he had been hungry, and he says he learned to be content in both. Then he tells us how: *"I can do all things through Christ which strengtheneth me"* (Philippians 4:13). People print that verse on coffee mugs and gym shirts, and Paul was talking about going hungry.
+Paul wrote that from a prison. He had been full and he had been hungry, and he says he learned to be content in both. Then he tells us how:
+
+*"I can do all things through Christ which strengtheneth me."* (Philippians 4:13)
+
+People print that verse on coffee mugs and gym shirts, and Paul was talking about going hungry.
 
 Contentment is where the sentence of this book meets an ordinary Tuesday. If everything that exists is a thought in the mind of God, then my house, my body, my bank account, and the things I don't have are His thoughts too. Nothing in my lot was left to chance, and nothing was handed to me by mistake. Discontent is a quarrel with the Author about the page He is writing me on.
 
-The writer to the Hebrews gives the reason for contentment in one sentence. *"Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee"* (Hebrews 13:5). The reason he gives is a promise. The Lord said He would never leave us, and a man who has Him has the One who wrote everything else he has.
+The writer to the Hebrews gives the reason for contentment in one sentence.
 
-A content man still asks for things. Paul asked Timothy to bring the cloak he had left at Troas (2 Timothy 4:13). A believer can pray for healing, look for better work, and save for a house, and none of that makes him covetous. He just doesn't believe God shorted him. *"But godliness with contentment is great gain. For we brought nothing into this world, and it is certain we can carry nothing out"* (1 Timothy 6:6-7). Job said it after he had lost everything: *"the LORD gave, and the LORD hath taken away; blessed be the name of the LORD"* (Job 1:21). Both hands on the gift were God's.
+*"Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee."* (Hebrews 13:5)
+
+The reason he gives is a promise. The Lord said He would never leave us, and a man who has Him has the One who wrote everything else he has.
+
+A content man still asks for things. Paul asked Timothy to bring the cloak he had left at Troas (2 Timothy 4:13). A believer can pray for healing, look for better work, and save for a house, and none of that makes him covetous. He just doesn't believe God shorted him.
+
+*"But godliness with contentment is great gain. For we brought nothing into this world, and it is certain we can carry nothing out."* (1 Timothy 6:6-7)
+
+Job said it after he had lost everything: *"the LORD gave, and the LORD hath taken away; blessed be the name of the LORD"* (Job 1:21). Both hands on the gift were God's.
 
 **For further study:** Ps. 16:5-6; Ps. 23:1; Ps. 37:16; Prov. 15:16; Prov. 30:8-9; Eccl. 5:18-20; Matt. 6:25-34; Luke 3:14; Luke 12:15; Phil. 4:10-13; 1 Tim. 6:6-10; 1 Tim. 6:17; Heb. 13:5-6.
 
@@ -510,11 +552,21 @@ The whole story includes my own sins. I'm thankful for the sin God wrote into my
 
 *"Set your affection on things above, not on things on the earth"* (Colossians 3:2).
 
-A Platonist loves this verse. He reads it as an order to despise the body and the world and the supper table, and to long for some place with no matter in it. Appendix N traces that idea back to Athens. Read the verse before it: *"If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God"* (Colossians 3:1). The things above are where Christ is sitting, and He is sitting there in a body. A man who sets his affection above has set it on a Person.
+A Platonist loves this verse. He reads it as an order to despise the body and the world and the supper table, and to long for some place with no matter in it. Appendix N traces that idea back to Athens. Read the verse before it:
 
-Paul also tells us what the things on the earth are, three verses later. *"Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry"* (Colossians 3:5). The earthly things are sins. The earth itself is the Author's render, and He called it very good. And the things above are coming down. *"When Christ, who is our life, shall appear, then shall ye also appear with him in glory"* (Colossians 3:4). The new earth is where the affection ends up.
+*"If ye then be risen with Christ, seek those things which are above, where Christ sitteth on the right hand of God."* (Colossians 3:1)
 
-*"For to be carnally minded is death; but to be spiritually minded is life and peace"* (Romans 8:6). To be spiritually minded is to have the mind the Spirit gives, the firmware of Chapter 16. Jesus said, *"For where your treasure is, there will your heart be also"* (Matthew 6:21). A man whose treasure is Christ can enjoy the steak on the grill more than anybody at the table, because he knows who made it and who is coming back for him.
+The things above are where Christ is sitting, and He is sitting there in a body. A man who sets his affection above has set it on a Person.
+
+Paul also tells us what the things on the earth are, three verses later.
+
+*"Mortify therefore your members which are upon the earth; fornication, uncleanness, inordinate affection, evil concupiscence, and covetousness, which is idolatry."* (Colossians 3:5)
+
+The earthly things are sins. The earth itself is the Author's render, and He called it very good. And the things above are coming down. *"When Christ, who is our life, shall appear, then shall ye also appear with him in glory"* (Colossians 3:4). The new earth is where the affection ends up.
+
+*"For to be carnally minded is death; but to be spiritually minded is life and peace."* (Romans 8:6)
+
+To be spiritually minded is to have the mind the Spirit gives, the firmware of Chapter 16. Jesus said, *"For where your treasure is, there will your heart be also"* (Matthew 6:21). A man whose treasure is Christ can enjoy the steak on the grill more than anybody at the table, because he knows who made it and who is coming back for him.
 
 **For further study:** Ps. 73:25-26; Matt. 6:19-21; John 14:2-3; Rom. 8:5-6; 2 Cor. 4:18; 2 Cor. 5:1-8; Phil. 3:20-21; Col. 3:1-5; 1 Tim. 4:4; Heb. 11:13-16; 1 Pet. 1:3-4; Rev. 21:1-3.
 

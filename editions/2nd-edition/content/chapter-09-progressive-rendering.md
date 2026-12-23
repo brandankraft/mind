@@ -88,19 +88,31 @@ The five do not exhaust the typology. The Tabernacle in its entirety is a render
 
 <!-- ED2:START "bond-servant" paragraphs in "The Old Testament Pictures of Redemption," added in the Second Edition, December 2026 -->
 
-*The next two paragraphs are new in the upcoming Second Edition.*
+*The next six paragraphs are new in the upcoming Second Edition.*
 
-The Hebrew servant with the bored ear shows us how He went to the cross. A Hebrew servant served six years, and *"in the seventh he shall go out free for nothing"* (Exodus 21:2). But if he loved the house, he could stay. *"And if the servant shall plainly say, I love my master, my wife, and my children; I will not go out free: Then his master shall bring him unto the judges; he shall also bring him to the door, or unto the door post; and his master shall bore his ear through with an aul; and he shall serve him for ever"* (Exodus 21:5-6). Nobody put that awl to a man's ear unless he asked for it.
+The Hebrew servant with the bored ear shows us how He went to the cross. A Hebrew servant served six years, and *"in the seventh he shall go out free for nothing"* (Exodus 21:2). But if he loved the house, he could stay.
 
-David wrote, *"Sacrifice and offering thou didst not desire; mine ears hast thou opened"* (Psalm 40:6), and Hebrews puts those words in the Son's mouth as He comes into the world (Hebrews 10:5). Isaiah gives the Servant's own account: *"The Lord GOD hath opened mine ear, and I was not rebellious, neither turned away back. I gave my back to the smiters, and my cheeks to them that plucked off the hair: I hid not my face from shame and spitting"* (Isaiah 50:5-6). Nobody dragged Him to the cross. *"No man taketh it from me, but I lay it down of myself"* (John 10:18). He loved His Father, His bride, and His children, and He would not go out free.
+*"And if the servant shall plainly say, I love my master, my wife, and my children; I will not go out free: Then his master shall bring him unto the judges; he shall also bring him to the door, or unto the door post; and his master shall bore his ear through with an aul; and he shall serve him for ever."* (Exodus 21:5-6)
+
+Nobody put that awl to a man's ear unless he asked for it.
+
+David wrote, *"Sacrifice and offering thou didst not desire; mine ears hast thou opened"* (Psalm 40:6), and Hebrews puts those words in the Son's mouth as He comes into the world (Hebrews 10:5). Isaiah gives the Servant's own account:
+
+*"The Lord GOD hath opened mine ear, and I was not rebellious, neither turned away back. I gave my back to the smiters, and my cheeks to them that plucked off the hair: I hid not my face from shame and spitting."* (Isaiah 50:5-6)
+
+Nobody dragged Him to the cross. *"No man taketh it from me, but I lay it down of myself"* (John 10:18). He loved His Father, His bride, and His children, and He would not go out free.
 
 <!-- ED2:END -->
 
 <!-- ED2:START "Who killed the lamb" paragraph in "The Old Testament Pictures of Redemption," added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-Go back to the Passover and look at who killed the lamb. *"The whole assembly of the congregation of Israel shall kill it in the evening"* (Exodus 12:6). The Egyptians never touched it. God's own people slew the lamb whose blood covered them, and that is the cross. Peter told the crowd at Pentecost that they had done it, and in the same breath he told them who had done it first: *"Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain"* (Acts 2:23). About three thousand souls were added that same day (Acts 2:41). The sins Christ carried up that hill were the sins of His sheep, and mine were among them. My sin put my Savior on the cross. But the hand behind every other hand was God's. *"Yet it pleased the LORD to bruise him; he hath put him to grief"* (Isaiah 53:10). The Father slew His own Lamb to take my sin away.
+Go back to the Passover and look at who killed the lamb. *"The whole assembly of the congregation of Israel shall kill it in the evening"* (Exodus 12:6). The Egyptians never touched it. God's own people slew the lamb whose blood covered them, and that is the cross. Peter told the crowd at Pentecost that they had done it, and in the same breath he told them who had done it first:
+
+*"Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain."* (Acts 2:23)
+
+About three thousand souls were added that same day (Acts 2:41). The sins Christ carried up that hill were the sins of His sheep, and mine were among them. My sin put my Savior on the cross. But the hand behind every other hand was God's. *"Yet it pleased the LORD to bruise him; he hath put him to grief"* (Isaiah 53:10). The Father slew His own Lamb to take my sin away.
 
 <!-- ED2:END -->
 

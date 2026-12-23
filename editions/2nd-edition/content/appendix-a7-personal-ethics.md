@@ -737,13 +737,25 @@ I raise this as a matter of conscience, not as a rule. Each parent stands before
 
 *"Honour thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee"* (Exodus 20:12).
 
-Paul carried that commandment into the new covenant by name. *"Children, obey your parents in the Lord: for this is right. Honour thy father and mother; (which is the first commandment with promise;) That it may be well with thee, and thou mayest live long on the earth"* (Ephesians 6:1-3). Chapter 20 says that Christ is the believer's rule, and here Christ and Moses say the same thing. Jesus Himself went home from the temple with Mary and Joseph *"and was subject unto them"* (Luke 2:51). From the cross He gave His mother to John (John 19:26-27). The Son of God was still taking care of His mother while He died.
+Paul carried that commandment into the new covenant by name.
+
+*"Children, obey your parents in the Lord: for this is right. Honour thy father and mother; (which is the first commandment with promise;) That it may be well with thee, and thou mayest live long on the earth."* (Ephesians 6:1-3)
+
+Chapter 20 says that Christ is the believer's rule, and here Christ and Moses say the same thing. Jesus Himself went home from the temple with Mary and Joseph *"and was subject unto them"* (Luke 2:51). From the cross He gave His mother to John (John 19:26-27). The Son of God was still taking care of His mother while He died.
 
 Honor changes shape as a child grows. A little boy obeys. A grown man doesn't owe his parents obedience in everything, and he has to love Christ more than them (Matthew 10:37). He still owes them honor. Jesus rebuked the Pharisees for a rule that let a man tell his parents his money was promised to God, so that he could keep it from them (Mark 7:10-12). Paul told grown children *"to requite their parents"* (1 Timothy 5:4). Honor is a debt of love, and the commandment doesn't make it depend on whether the parents earned it. It never asks a child to call evil good, and it never asks him to put himself back under someone who abuses him. It asks him not to despise the people God used to give him life.
 
-Paul has a word for the parents too. *"And, ye fathers, provoke not your children to wrath: but bring them up in the nurture and admonition of the Lord"* (Ephesians 6:4). Colossians gives the reason: *"lest they be discouraged"* (Colossians 3:21). I took up the rod in the section before this one, and the same tenderness governs everything else a father does.
+Paul has a word for the parents too.
 
-Christian parents hold onto one proverb above the rest. *"Train up a child in the way he should go: and when he is old, he will not depart from it"* (Proverbs 22:6). It's a proverb, and a proverb tells us how things usually go. The framework won't let a parent turn it into a contract. God authors each child, and *"The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son"* (Ezekiel 18:20). A father who did his best and watched a child walk away didn't break a formula, because there never was one. A father who did poorly hasn't sealed his child's end either. Both of them can leave the child with the Author who wrote him.
+*"And, ye fathers, provoke not your children to wrath: but bring them up in the nurture and admonition of the Lord."* (Ephesians 6:4)
+
+Colossians gives the reason: *"lest they be discouraged"* (Colossians 3:21). I took up the rod in the section before this one, and the same tenderness governs everything else a father does.
+
+Christian parents hold onto one proverb above the rest.
+
+*"Train up a child in the way he should go: and when he is old, he will not depart from it."* (Proverbs 22:6)
+
+It's a proverb, and a proverb tells us how things usually go. The framework won't let a parent turn it into a contract. God authors each child, and *"The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son"* (Ezekiel 18:20). A father who did his best and watched a child walk away didn't break a formula, because there never was one. A father who did poorly hasn't sealed his child's end either. Both of them can leave the child with the Author who wrote him.
 
 **For further study:** Gen. 9:20-27; Ex. 20:12; Ex. 21:17; Lev. 19:3; Deut. 5:16; Deut. 6:6-7; Ruth 1:16-17; Prov. 1:8-9; Prov. 6:20; Prov. 22:6; Prov. 23:22-25; Ezek. 18:20; Mal. 4:6; Matt. 10:37; Matt. 15:3-6; Mark 7:10-13; Luke 2:51; John 19:26-27; Eph. 6:1-4; Col. 3:20-21; 1 Tim. 5:4; 1 Tim. 5:8; 2 Tim. 1:5.
 
@@ -927,7 +939,11 @@ The body is good. The food is good. The mastery is the issue. Eat with thanksgiv
 
 Medicine is a gift. Paul called Luke *"the beloved physician"* (Colossians 4:14). When God had already promised to heal Hezekiah, Isaiah still said, *"Take a lump of figs"* (2 Kings 20:7). God heals, and most of the time He uses something to do it.
 
-Medicine can also fail. Mark tells us about a woman who *"had suffered many things of many physicians, and had spent all that she had, and was nothing bettered, but rather grew worse"* (Mark 5:26). The doctor is a man. He can be wrong, and the company that made the pill wants to sell it. *"The simple believeth every word: but the prudent man looketh well to his going"* (Proverbs 14:15). Ask what it does, what it can do to you, and what happens if you don't take it.
+Medicine can also fail. Mark tells us about a woman who *"had suffered many things of many physicians, and had spent all that she had, and was nothing bettered, but rather grew worse"* (Mark 5:26). The doctor is a man. He can be wrong, and the company that made the pill wants to sell it.
+
+*"The simple believeth every word: but the prudent man looketh well to his going."* (Proverbs 14:15)
+
+Ask what it does, what it can do to you, and what happens if you don't take it.
 
 The COVID vaccine is a fair example. It was oversold. People were told it would keep them from catching the disease and passing it on, and it didn't. It gave a small number of young men inflamed hearts. It also kept a great many old people alive, and it did very little for the young, who were in little danger to begin with.[^a7-covid] A grandmother and a healthy boy of twenty could look at the same shot and both be wise to answer differently. The weight loss drugs are the same kind of question (see *On Obesity* above). They help some people a great deal, they make others sick, and the weight often comes back when the drug stops.
 

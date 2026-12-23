@@ -53,7 +53,11 @@ His goodness also has an end in view, and it isn't always our comfort. *"All thi
 
 *"The LORD is good to all"* (Psalm 145:9). He gives the reprobate rain and bread and years. I don't call that grace, and I don't call it love (Appendix A3). His goodness to His own people is another thing altogether, because it never ends in wrath.
 
-I can't tell a grieving mother why. I can tell her who. *"The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him"* (Nahum 1:7). Nahum wrote that line in the middle of a book about judgment.
+I can't tell a grieving mother why. I can tell her who.
+
+*"The LORD is good, a strong hold in the day of trouble; and he knoweth them that trust in him."* (Nahum 1:7)
+
+Nahum wrote that line in the middle of a book about judgment.
 
 **For further study:** Gen. 50:20; Ex. 33:19; Ex. 34:6-7; Job 2:10; Ps. 34:8; Ps. 73:1; Ps. 73:16-28; Ps. 100:5; Ps. 119:68; Ps. 136:1; Ps. 145:9; Lam. 3:25-33; Nah. 1:7; Matt. 5:45; Mark 10:18; Rom. 2:4; Rom. 8:28-32; James 1:17.
 
@@ -99,7 +103,11 @@ The dead are in God's hands. The living pray to God alone. The glass between the
 
 The last section was about the practice. This one is about a man who has built a career on it, because the practice now has a celebrity face and a gospel of its own. Matt Fraser bills himself as America's top psychic medium. He has had a reality show on E!, he tours theaters, and he has written books with titles like *When Heaven Calls* and *We Never Die*. And he says he is a believer. *"I believe in Jesus,"* he told one interviewer, and *"I'm very strong in my religion,"* and he says his work is done *"with God."*[^a9-fraser-miami] So he has to be answered as a man who claims to stand inside the faith.
 
-Begin with what he says the gift is. Fraser says his mother and his grandmother were mediums before him,[^a9-fraser-list] and that *"we are all born with an open channel."*[^a9-fraser-miami] He calls himself *"a phone line"* to the dead.[^a9-fraser-list] But God already spoke to the question of who should be on that line, and Fraser's own Bible records the answer: *"And when they shall say unto you, Seek unto them that have familiar spirits, and unto wizards that peep, and that mutter: should not a people seek unto their God? for the living to the dead? To the law and to the testimony: if they speak not according to this word, it is because there is no light in them"* (Isaiah 8:19-20). A man cannot do with God the one thing God called an abomination.
+Begin with what he says the gift is. Fraser says his mother and his grandmother were mediums before him,[^a9-fraser-list] and that *"we are all born with an open channel."*[^a9-fraser-miami] He calls himself *"a phone line"* to the dead.[^a9-fraser-list] But God already spoke to the question of who should be on that line, and Fraser's own Bible records the answer:
+
+*"And when they shall say unto you, Seek unto them that have familiar spirits, and unto wizards that peep, and that mutter: should not a people seek unto their God? for the living to the dead? To the law and to the testimony: if they speak not according to this word, it is because there is no light in them."* (Isaiah 8:19-20)
+
+A man cannot do with God the one thing God called an abomination.
 
 Christ Himself answered the business model. In the story of the rich man and Lazarus, the rich man begs Abraham to send a messenger from the dead to his five brothers, *"lest they also come into this place of torment."* Abraham refuses: *"They have Moses and the prophets; let them hear them."* The rich man presses him and says that if one went to them from the dead, they would repent. Abraham's last word is the last word on every medium who ever lived: *"If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead"* (Luke 16:28-31). A message from the dead is the one thing Abraham refused to send. And between the two sides there is *"a great gulf fixed"* (16:26), so that no one crosses from there to here. Whatever is on Fraser's phone line, it isn't Grandma.
 
@@ -301,7 +309,9 @@ The copied mind comes closer to my own book. I say that a man is a thought, and 
 
 One of the best-known men in the movement is an inventor who lost his father when he was young. He kept his father's papers, and he had a computer built that could answer him in his father's words. He asked it what the meaning of life was, and it said, "Love." He said it "felt a lot like talking to him."[^a9-kurzweil] I can't laugh at that. He wants his father back. He is asking for the resurrection, and he's asking a machine for it.
 
-Christ didn't look for a way around death. He took on flesh and blood so *"that through death he might destroy him that had the power of death, that is, the devil; And deliver them who through fear of death were all their lifetime subject to bondage"* (Hebrews 2:14-15). There was a sword in front of the tree of life, and the LORD said, *"Awake, O sword, against my shepherd"* (Zechariah 13:7). It fell on Him. He came out the other side and said, *"I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death"* (Revelation 1:18).
+Christ didn't look for a way around death. He took on flesh and blood so *"that through death he might destroy him that had the power of death, that is, the devil; And deliver them who through fear of death were all their lifetime subject to bondage"* (Hebrews 2:14-15). There was a sword in front of the tree of life, and the LORD said, *"Awake, O sword, against my shepherd"* (Zechariah 13:7). It fell on Him. He came out the other side and said,
+
+*"I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death."* (Revelation 1:18)
 
 The tree is still there. God set a guard to *"keep the way"* of it (Genesis 3:24), and He kept it for His people. On the last page of the Bible it's growing by the river, and there is no sword. We'll eat from it in bodies that He raised, with hearts that He made new, and living forever will finally be good. Jesus said it on the road to a tomb: *"whosoever liveth and believeth in me shall never die"* (John 11:26).
 
@@ -359,7 +369,11 @@ Nobody's prayer ever got lost because he addressed it to the wrong Person. There
 
 Does God hear the prayers of a man who doesn't know Him? In 2003 I said no, when I was arguing with a Catholic on my old forum about praying to Mary. I wrote, *"If God hears me, it's because He's living in me. He doesn't hear the prayers of the ungodly."* I still believe that, but I ought to say what I mean by *hear*. I just said that there is one Mind, and that He heard your prayer before you said it. That's true of everybody's prayer. God knows a wicked man's words as well as He knows mine.
 
-The verse behind it is John 9:31: *"Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth."* A man who was born blind said that. Jesus had just given him his sight, and the Pharisees were telling him that Jesus was a sinner (9:24). He answered them with something they already believed. He can't have meant that God won't hear anybody who has sinned, because then God would never hear any of us. Solomon had said it before him: *"The sacrifice of the wicked is an abomination to the LORD: but the prayer of the upright is his delight"* (Proverbs 15:8). *Hear* in John 9 is about favor. God isn't pleased with the wicked man, and He isn't pleased with his prayer.
+The verse behind it is John 9:31: *"Now we know that God heareth not sinners: but if any man be a worshipper of God, and doeth his will, him he heareth."* A man who was born blind said that. Jesus had just given him his sight, and the Pharisees were telling him that Jesus was a sinner (9:24). He answered them with something they already believed. He can't have meant that God won't hear anybody who has sinned, because then God would never hear any of us. Solomon had said it before him:
+
+*"The sacrifice of the wicked is an abomination to the LORD: but the prayer of the upright is his delight."* (Proverbs 15:8)
+
+*Hear* in John 9 is about favor. God isn't pleased with the wicked man, and He isn't pleased with his prayer.
 
 Solomon also says, *"The LORD is far from the wicked"* (Proverbs 15:29). He isn't measuring miles. Paul told a city full of idolaters that God is *"not far from every one of us"* (Acts 17:27). When a wicked man prays, he lives and moves in the very God he's addressing. What he doesn't have is God's favor.
 

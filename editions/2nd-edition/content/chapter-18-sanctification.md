@@ -82,9 +82,13 @@ That's not progressive sanctification. That's a man who has grown so deeply in t
 
 <!-- ED2:START 1 Timothy 1:16 paragraph, added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next three paragraphs are new in the upcoming Second Edition.*
 
-And in the next verse Paul tells us why he obtained mercy: *"Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him to life everlasting"* (1 Timothy 1:16). The chief of sinners is a pattern of Christ's patience. He was still the chief on the day he wrote it, and Christ was still longsuffering toward him.
+And in the next verse Paul tells us why he obtained mercy:
+
+*"Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him to life everlasting."* (1 Timothy 1:16)
+
+The chief of sinners is a pattern of Christ's patience. He was still the chief on the day he wrote it, and Christ was still longsuffering toward him.
 
 <!-- ED2:END -->
 
@@ -152,7 +156,11 @@ Preaching like that made me miserable, because it kept me watching my own progre
 
 Something else has happened as I've gotten older. I see so much sin in my life now that I didn't see even ten years ago, as if I've become hyper-aware of it. I haven't gotten worse, and I haven't gotten better. Christ is made unto me *"wisdom, and righteousness, and sanctification, and redemption"* (1 Corinthians 1:30) in the same measure now as when I was young. What has grown is the light, and a brighter light shows more dust in a room that was always that dusty. Every new sight of the debt is a new sight of the mercy that paid it (Chapter 15), and a man can't keep looking at that mercy and stay hard toward the next sinner. That's the evidence I'd look for that sovereign grace has gotten into a man: less how well he defends it, and more how patiently he bears with those who can't see it yet.
 
-Most people find rest the same way, without noticing it. It doesn't arrive on a night they can name. The striving leaves, the way a limp leaves, and one day they notice they're walking. Hebrews has the verb right: *"For he that is entered into his rest, he also hath ceased from his own works, as God did from his"* (Hebrews 4:10). Ceased. Nothing was added to the man who entered rest. Something was taken away, and he's usually the last to find out. That's why I don't trust a test that asks for the date. If regeneration were something a man did, he could remember doing it, and I can't date my own (Chapter 22). The ones who are truly at rest are often the ones who can't point to a night, and a church that demands the timestamp sends them back to striving to recover a memory. The demand for the date is itself a work.
+Most people find rest the same way, without noticing it. It doesn't arrive on a night they can name. The striving leaves, the way a limp leaves, and one day they notice they're walking. Hebrews has the verb right:
+
+*"For he that is entered into his rest, he also hath ceased from his own works, as God did from his."* (Hebrews 4:10)
+
+Ceased. Nothing was added to the man who entered rest. Something was taken away, and he's usually the last to find out. That's why I don't trust a test that asks for the date. If regeneration were something a man did, he could remember doing it, and I can't date my own (Chapter 22). The ones who are truly at rest are often the ones who can't point to a night, and a church that demands the timestamp sends them back to striving to recover a memory. The demand for the date is itself a work.
 
 **For further study:** Ps. 32:1-5; Ps. 51:1-12; Prov. 24:16; Rom. 6:1-14; Rom. 7:7-25; Rom. 8:1-11; Rom. 8:23; 1 Cor. 2:14; Gal. 5:16-17; Phil. 3:12-14; 1 Tim. 1:15; 1 John 1:8-10.
 
@@ -170,7 +178,11 @@ Look at what it took. Wesley's perfect man still needs the blood, and the only t
 
 The apostles never claimed to have arrived. John wrote to believers, *"If we say that we have no sin, we deceive ourselves, and the truth is not in us"* (1 John 1:8). Paul wrote near the end of his life, *"Not as though I had already attained, either were already perfect"* (Philippians 3:12). James put himself in the count: *"For in many things we offend all"* (James 3:2). Solomon asked the question that settles it: *"Who can say, I have made my heart clean, I am pure from my sin?"* (Proverbs 20:9).
 
-Wesley's text was *"Be ye therefore perfect, even as your Father which is in heaven is perfect"* (Matthew 5:48). The measure is the Father Himself, and no one climbs to that. The believer has it already, in Christ: *"For by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14). The rest waits for the resurrection, *"when he shall appear, we shall be like him; for we shall see him as he is"* (1 John 3:2). Until then the old firmware still runs (Chapter 17), and the wretched man is still in the room. This chapter said that progressive sanctification ends in pride or despair. Perfectionism is the pride, and the people sitting under it who never got their second blessing carry the despair.
+Wesley's text was *"Be ye therefore perfect, even as your Father which is in heaven is perfect"* (Matthew 5:48). The measure is the Father Himself, and no one climbs to that. The believer has it already, in Christ:
+
+*"For by one offering he hath perfected for ever them that are sanctified."* (Hebrews 10:14)
+
+The rest waits for the resurrection, *"when he shall appear, we shall be like him; for we shall see him as he is"* (1 John 3:2). Until then the old firmware still runs (Chapter 17), and the wretched man is still in the room. This chapter said that progressive sanctification ends in pride or despair. Perfectionism is the pride, and the people sitting under it who never got their second blessing carry the despair.
 
 <!-- ED2:END -->
 
@@ -198,7 +210,11 @@ Read verse 13, the same verse we saw earlier in this chapter. *"For it is God wh
 
 **"Romans 8:13 says, 'if ye through the Spirit do mortify the deeds of the body, ye shall live.' So a man has to put his sin to death to be saved."**
 
-Four verses before this one, Paul tells these people where they already stand: *"ye are not in the flesh, but in the Spirit, if so be that the Spirit of God dwell in you"* (Romans 8:9). And the verse right after it tells us who does the mortifying: *"For as many as are led by the Spirit of God, they are the sons of God"* (Romans 8:14). The mortifying shows whose son a man is. It doesn't make him one.
+Four verses before this one, Paul tells these people where they already stand: *"ye are not in the flesh, but in the Spirit, if so be that the Spirit of God dwell in you"* (Romans 8:9). And the verse right after it tells us who does the mortifying:
+
+*"For as many as are led by the Spirit of God, they are the sons of God."* (Romans 8:14)
+
+The mortifying shows whose son a man is. It doesn't make him one.
 
 Look at who does the killing, too. Paul says *"through the Spirit."* The new firmware hates what the old firmware wants, and the believer really does fight. He says no, he confesses, and he gets up again. Paul's verb is in the present tense, because the deeds keep coming and the fight goes on until the resurrection. Bob Higby said that the elect "will obey the promptings of the Spirit toward crucifying the flesh," and he added, "however much we might fail in that process."[^c18-bob-mortify] A man can kill weeds every summer of his life and still have a garden that grows them.
 
@@ -206,7 +222,11 @@ What does Paul mean by *die* and *live*? John Gill thought that a believer could
 
 **"2 Corinthians 7:1 tells us to be 'perfecting holiness in the fear of God.' If holiness is being perfected, it isn't finished."**
 
-Start where Paul starts: *"Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God"* (2 Corinthians 7:1). The promises are a few lines up, and God has already called these people *"the temple of the living God"* and *"my sons and daughters"* (2 Corinthians 6:16-18). A temple is holy before anybody sweeps it. You sweep it because of whose house it is.
+Start where Paul starts:
+
+*"Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God."* (2 Corinthians 7:1)
+
+The promises are a few lines up, and God has already called these people *"the temple of the living God"* and *"my sons and daughters"* (2 Corinthians 6:16-18). A temple is holy before anybody sweeps it. You sweep it because of whose house it is.
 
 The word translated *perfecting* means to carry a thing through to its end. Paul uses the same word in Philippians 1:6, where God is the one doing it: *"he which hath begun a good work in you will perform it until the day of Jesus Christ."* So we do cleanse our hands, and we ought to. What we're carrying out is a holiness we were given in Christ, and God is the one who finishes it.
 

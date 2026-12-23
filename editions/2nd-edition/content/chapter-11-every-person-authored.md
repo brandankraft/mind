@@ -192,7 +192,11 @@ And original sin, rightly understood, is not a stain transmitted from Adam to ev
 
 **"Job says, 'Who can bring a clean thing out of an unclean? not one.' Sin comes down from the parents."**
 
-Read the verse in its place. *"Man that is born of a woman is of few days, and full of trouble"* (Job 14:1). Job is mourning what every man is, short-lived and unclean, and he asks who can make a clean man out of that. *"Who can bring a clean thing out of an unclean? not one"* (Job 14:4). No man can. Job doesn't say how the uncleanness got there. And if it came down from the mother, then Christ, *"made of a woman"* (Galatians 4:4), would have come out unclean too. Rome saw that, and it had to make Mary clean first, by a conception Scripture never mentions. The angel gave the real answer: *"that holy thing which shall be born of thee shall be called the Son of God"* (Luke 1:35). God authored that Man holy, and He authors every other man as He pleases. The clean thing came out of the unclean because God brought it, and no one else ever could.
+Read the verse in its place.
+
+*"Man that is born of a woman is of few days, and full of trouble."* (Job 14:1)
+
+Job is mourning what every man is, short-lived and unclean, and he asks who can make a clean man out of that. *"Who can bring a clean thing out of an unclean? not one"* (Job 14:4). No man can. Job doesn't say how the uncleanness got there. And if it came down from the mother, then Christ, *"made of a woman"* (Galatians 4:4), would have come out unclean too. Rome saw that, and it had to make Mary clean first, by a conception Scripture never mentions. The angel gave the real answer: *"that holy thing which shall be born of thee shall be called the Son of God"* (Luke 1:35). God authored that Man holy, and He authors every other man as He pleases. The clean thing came out of the unclean because God brought it, and no one else ever could.
 
 <!-- ED2:END -->
 

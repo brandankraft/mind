@@ -178,9 +178,13 @@ This is God's glory in absolute impenitence. The reprobate display what God's ju
 
 <!-- ED2:START "stone of stumbling" paragraphs in "The Purpose of Reprobation," added in the Second Edition, December 2026 -->
 
-*The next two paragraphs are new in the upcoming Second Edition.*
+*The next four paragraphs are new in the upcoming Second Edition.*
 
-Peter says it as plainly as Paul does. He quotes Isaiah about the stone that God laid in Zion, and then he tells us what that stone is to two kinds of people. *"Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner, And a stone of stumbling, and a rock of offence, even to them which stumble at the word, being disobedient: whereunto also they were appointed"* (1 Peter 2:7-8). *Whereunto also they were appointed.* Peter puts the stumbling inside the decree.
+Peter says it as plainly as Paul does. He quotes Isaiah about the stone that God laid in Zion, and then he tells us what that stone is to two kinds of people.
+
+*"Unto you therefore which believe he is precious: but unto them which be disobedient, the stone which the builders disallowed, the same is made the head of the corner, And a stone of stumbling, and a rock of offence, even to them which stumble at the word, being disobedient: whereunto also they were appointed."* (1 Peter 2:7-8)
+
+*Whereunto also they were appointed.* Peter puts the stumbling inside the decree.
 
 It's the same stone for both. Christ didn't change shape between the man who found Him precious and the man who tripped over Him. Simeon held the baby and said that He was *"set for the fall and rising again of many in Israel"* (Luke 2:34). Chapter 28 puts it this way: the same sun that melts wax hardens clay. And Paul tells the believers, *"God hath not appointed us to wrath, but to obtain salvation by our Lord Jesus Christ"* (1 Thessalonians 5:9). There are two appointments and one stone, and the man who finds Him precious did nothing to land on the right side of it.
 

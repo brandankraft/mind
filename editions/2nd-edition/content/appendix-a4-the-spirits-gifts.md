@@ -33,11 +33,19 @@ Paul uses a third word for the Spirit's coming, besides baptism and filling. *"I
 
 The ownership is older than the seal. *"Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his"* (2 Timothy 2:19). God knew His own before the world began. When He sends His Spirit to live in one of them, He has put His mark inside the man.
 
-So when are we sealed? Paul says *"after that ye believed,"* and some have taken that to mean that the seal is a second experience that comes some time after faith. Robert Reymond reads the same verse and still won't put time between them: *"one does not trust Christ one moment and the Holy Spirit seals him in Christ the next."*[^a4-reymond-time] I believe we are sealed at regeneration. The Spirit comes once. As baptism He places us in the body, as the seal He marks us as His own, and as the earnest He is the down payment on everything still to come. Regeneration, conversion, and faith happen so close together that it's hard to pinpoint where one ends and the next begins, and it doesn't matter. Jesus said as much: *"The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit"* (John 3:8). Some Primitive Baptists teach that a man can be quickened a long time before he comes to faith. I'm not sure I buy that.
+So when are we sealed? Paul says *"after that ye believed,"* and some have taken that to mean that the seal is a second experience that comes some time after faith. Robert Reymond reads the same verse and still won't put time between them: *"one does not trust Christ one moment and the Holy Spirit seals him in Christ the next."*[^a4-reymond-time] I believe we are sealed at regeneration. The Spirit comes once. As baptism He places us in the body, as the seal He marks us as His own, and as the earnest He is the down payment on everything still to come. Regeneration, conversion, and faith happen so close together that it's hard to pinpoint where one ends and the next begins, and it doesn't matter. Jesus said as much:
+
+*"The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit."* (John 3:8)
+
+Some Primitive Baptists teach that a man can be quickened a long time before he comes to faith. I'm not sure I buy that.
 
 What the seal gives the believer is assurance. I said it on my old forum in 2003: "I believe the sealing of the Spirit is understood primarily as assurance of salvation in Christ."[^a4-brandan-seal] The owner knows his mark, and the Spirit makes sure the man who carries it knows it too. *"The Spirit itself beareth witness with our spirit, that we are the children of God"* (Romans 8:16). *"He that believeth on the Son of God hath the witness in himself"* (1 John 5:10).
 
-The earnest is a down payment, money paid now as a pledge that the rest is coming. *"Who hath also sealed us, and given the earnest of the Spirit in our hearts"* (2 Corinthians 1:22). God doesn't put money down on a purchase He means to walk away from. The Spirit in a believer now is the first installment of the resurrection body, the new earth, and the face of God, and the seal holds *"unto the day of redemption"* (Ephesians 4:30).
+The earnest is a down payment, money paid now as a pledge that the rest is coming.
+
+*"Who hath also sealed us, and given the earnest of the Spirit in our hearts."* (2 Corinthians 1:22)
+
+God doesn't put money down on a purchase He means to walk away from. The Spirit in a believer now is the first installment of the resurrection body, the new earth, and the face of God, and the seal holds *"unto the day of redemption"* (Ephesians 4:30).
 
 That verse also says, *"grieve not the holy Spirit of God."* A believer can grieve Him. He can't break the seal. You are baptized once, sealed once, and filled again and again.
 
@@ -53,11 +61,19 @@ That verse also says, *"grieve not the holy Spirit of God."* A believer can grie
 
 If God writes every frame, how can anybody grieve His Spirit, or quench Him?
 
-Take grieving first. *"And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption"* (Ephesians 4:30). Look at what Paul puts on either side of it. Before it he's talking about the *"corrupt communication"* that comes out of our mouths, and after it he lists *"bitterness, and wrath, and anger, and clamour, and evil speaking"* (Ephesians 4:29-31). We grieve the Spirit by the way we talk to each other.
+Take grieving first.
+
+*"And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption."* (Ephesians 4:30)
+
+Look at what Paul puts on either side of it. Before it he's talking about the *"corrupt communication"* that comes out of our mouths, and after it he lists *"bitterness, and wrath, and anger, and clamour, and evil speaking"* (Ephesians 4:29-31). We grieve the Spirit by the way we talk to each other.
 
 The grief is real. I said in Appendix A1 that God feels, and that nothing ever surprises Him into it. He wrote the frame where I lose my temper with my brother, and He hates what I do in it. An author can write a cruel scene and be grieved by the cruelty. And Paul puts the comfort in the same sentence as the warning. The Spirit we grieve is the seal, and He holds *"unto the day of redemption."* He is grieved, and He stays.
 
-Now the other one. *"Quench not the Spirit. Despise not prophesyings. Prove all things; hold fast that which is good"* (1 Thessalonians 5:19-21). People usually read the first line alone, as a warning about their private walk with God. Paul wrote it to a church, and the next thing he brings up is what happens when they meet. Somebody has a word from the Scriptures, and the others are to hear him out, test it, and keep what's good.
+Now the other one.
+
+*"Quench not the Spirit. Despise not prophesyings. Prove all things; hold fast that which is good."* (1 Thessalonians 5:19-21)
+
+People usually read the first line alone, as a warning about their private walk with God. Paul wrote it to a church, and the next thing he brings up is what happens when they meet. Somebody has a word from the Scriptures, and the others are to hear him out, test it, and keep what's good.
 
 So a church can quench the Spirit by never letting anybody speak. John Gill said that the Spirit's gifts are quenched "when men are restrained from the use of them."[^a4-gill-quench] I know what that's like from the pew. I sat in church year after year, dying inside to be able to speak, and to hear somebody besides the one man in the pulpit. He intentionally kept others out, and he guarded that pulpit like it belonged to him. It just ate away at me. That's one more reason I believe what I do about the meeting (Chapter 23).
 
@@ -99,7 +115,11 @@ In 1647 a young Englishman named George Fox had given up on the priests and the 
 
 There is something true in it. The Spirit does work inside a man. He has root access (Chapter 16), and nothing reaches the firmware but Him. The question is what He says when He gets there, and Jesus told us: *"he shall not speak of himself; but whatsoever he shall hear, that shall he speak... He shall glorify me: for he shall receive of mine, and shall shew it unto you"* (John 16:13-14). The Spirit inside says what the Book outside says, because one Author wrote both. The voice Fox heard said *Christ Jesus*, and that's the gospel.
 
-Barclay turned the order around. If the voice inside is the fountain and the Book is only a report of it, then the voice judges the Book. Scripture puts them the other way. *"To the law and to the testimony: if they speak not according to this word, it is because there is no light in them"* (Isaiah 8:20). Peter heard the Father's own voice on the mount, and he still wrote, *"We have also a more sure word of prophecy"* (2 Peter 1:19). He had the voice from heaven in his own ears, and he called the written word surer.
+Barclay turned the order around. If the voice inside is the fountain and the Book is only a report of it, then the voice judges the Book. Scripture puts them the other way.
+
+*"To the law and to the testimony: if they speak not according to this word, it is because there is no light in them."* (Isaiah 8:20)
+
+Peter heard the Father's own voice on the mount, and he still wrote, *"We have also a more sure word of prophecy"* (2 Peter 1:19). He had the voice from heaven in his own ears, and he called the written word surer.
 
 A voice inside a man is rendered like everything else in him, and it doesn't come labeled. The old firmware is still running, and *"The heart is deceitful above all things, and desperately wicked: who can know it?"* (Jeremiah 17:9). Feelings are real, and Appendix E shows how they work, but a feeling is no revelation. When the voice and the Book agree, the voice has added nothing. When they disagree, the Book wins.
 

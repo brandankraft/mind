@@ -90,13 +90,21 @@ David asked the child's question under the open sky:
 
 *Mindful* of him. David looked up at the stars and asked why he was in God's mind at all. That is the little boy's first question, written three thousand years before I was born. And David asked it again in another place: *"LORD, what is man, that thou takest knowledge of him!"* (Psalm 144:3).
 
-Solomon tells us where the question comes from. *"He hath made every thing beautiful in his time: also he hath set the world in their heart, so that no man can find out the work that God maketh from the beginning to the end"* (Ecclesiastes 3:11). The Hebrew word behind *world* there is *olam*, a word the Old Testament uses again and again for the everlasting and the age-long. God set something eternal in the human heart. And the same verse says that no man can find out the work of God from the beginning to the end on his own. So the question is installed in us, and the answer is out of our reach by searching. That is exactly where an eight-year-old boy found himself. He had the question in his heart, and he had no way to reach the answer by himself.
+Solomon tells us where the question comes from.
+
+*"He hath made every thing beautiful in his time: also he hath set the world in their heart, so that no man can find out the work that God maketh from the beginning to the end."* (Ecclesiastes 3:11)
+
+The Hebrew word behind *world* there is *olam*, a word the Old Testament uses again and again for the everlasting and the age-long. God set something eternal in the human heart. And the same verse says that no man can find out the work of God from the beginning to the end on his own. So the question is installed in us, and the answer is out of our reach by searching. That is exactly where an eight-year-old boy found himself. He had the question in his heart, and he had no way to reach the answer by himself.
 
 And this is the first thing the sentence tells us, before we derive anything. The question is not an accident. If everything that exists is a thought in the mind of God, then the boy asking the question is a thought in the mind of God. The question was put there. Whatever answer exists, the One who put the question there knows it.
 
 ## Where the Pastor Stopped
 
-I don't want to be unfair to the answer I was given, because there is something true in it. Scripture does tell us that some things are not ours to know. *"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever"* (Deuteronomy 29:29). And Zophar asked Job a question that every honest thinker has to sit with: *"Canst thou by searching find out God? canst thou find out the Almighty unto perfection?"* (Job 11:7). And Paul, at the end of the hardest three chapters he ever wrote, threw up his hands in worship:
+I don't want to be unfair to the answer I was given, because there is something true in it. Scripture does tell us that some things are not ours to know. *"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever"* (Deuteronomy 29:29). And Zophar asked Job a question that every honest thinker has to sit with:
+
+*"Canst thou by searching find out God? canst thou find out the Almighty unto perfection?"* (Job 11:7)
+
+And Paul, at the end of the hardest three chapters he ever wrote, threw up his hands in worship:
 
 *"O the depth of the riches both of the wisdom and knowledge of God! how unsearchable are his judgments, and his ways past finding out! For who hath known the mind of the Lord? or who hath been his counsellor?"* (Romans 11:33-34)
 
@@ -190,7 +198,11 @@ Nobody taught God. Nobody informed Him. His knowledge did not come from anywhere
 
 *"For who hath known the mind of the Lord? or who hath been his counsellor? Or who hath first given to him, and it shall be recompensed unto him again? For of him, and through him, and to him, are all things: to whom be glory for ever. Amen."* (Romans 11:34-36)
 
-*Of him, and through him, and to him.* Everything comes from Him, runs through Him, and returns to Him. And nothing comes *to* Him from anywhere else. *"Neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things"* (Acts 17:25). He gives life to all. Nobody gives life to Him. *"For with thee is the fountain of life"* (Psalm 36:9). A fountain is not filled from somewhere else. It is the place the water comes from.
+*Of him, and through him, and to him.* Everything comes from Him, runs through Him, and returns to Him. And nothing comes *to* Him from anywhere else.
+
+*"Neither is worshipped with men's hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things."* (Acts 17:25)
+
+He gives life to all. Nobody gives life to Him. *"For with thee is the fountain of life"* (Psalm 36:9). A fountain is not filled from somewhere else. It is the place the water comes from.
 
 So when the boy asks, *"Who made God?"*, the answer is not a shrug, and it is not *"some things we can't know."* The answer is that God is the one thought that thinks itself. Nobody made Him, because nobody *could* have. Anyone who made Him would have to know Him, and anyone who knew Him that completely would have to be Him.
 
@@ -214,11 +226,19 @@ Then, nearly fifteen hundred years later, a carpenter from Nazareth stood in the
 
 Notice that He didn't say *before Abraham was, I was*. He said *I am*, present tense, the same name from the bush. They knew exactly what He was claiming. The One who answered the question at the bush was standing in front of them in a body. And that is where the rest of this chapter is going.
 
-And the last book of the Bible signs off with the same name, written into the Alpha and the Omega: *"I am Alpha and Omega, the beginning and the ending, saith the Lord, which is, and which was, and which is to come, the Almighty"* (Revelation 1:8). And Isaiah heard it centuries earlier: *"I am the first, and I am the last; and beside me there is no God"* (Isaiah 44:6).
+And the last book of the Bible signs off with the same name, written into the Alpha and the Omega:
+
+*"I am Alpha and Omega, the beginning and the ending, saith the Lord, which is, and which was, and which is to come, the Almighty."* (Revelation 1:8)
+
+And Isaiah heard it centuries earlier: *"I am the first, and I am the last; and beside me there is no God"* (Isaiah 44:6).
 
 This is the difference between a brute fact and God. A brute fact is something that exists with no reason at all. It just is, and that's that, and don't ask. The materialist's universe rests on that kind of thing. But God is not a brute fact. God is not something that exists *for no reason*. God is His own reason. He knows why He exists, and the reason is Himself, and He told us so in a name.
 
-Scripture shows us this in small places too. *"For when God made promise to Abraham, because he could swear by no greater, he sware by himself"* (Hebrews 6:13). When a man swears an oath, he swears by something greater than himself, something that guarantees his word. God had nothing greater, so He swore by Himself, because He is the guarantee at the bottom of every guarantee. *"If we believe not, yet he abideth faithful: he cannot deny himself"* (2 Timothy 2:13). He *will not* deny Himself. He will never un-know Himself. And He is *"God, that cannot lie"* (Titus 1:2), because the truth is His own thought of Himself, and He will never think against His own thought.
+Scripture shows us this in small places too.
+
+*"For when God made promise to Abraham, because he could swear by no greater, he sware by himself."* (Hebrews 6:13)
+
+When a man swears an oath, he swears by something greater than himself, something that guarantees his word. God had nothing greater, so He swore by Himself, because He is the guarantee at the bottom of every guarantee. *"If we believe not, yet he abideth faithful: he cannot deny himself"* (2 Timothy 2:13). He *will not* deny Himself. He will never un-know Himself. And He is *"God, that cannot lie"* (Titus 1:2), because the truth is His own thought of Himself, and He will never think against His own thought.
 
 ## Recursion, Not Regress
 
@@ -274,7 +294,11 @@ And this is where the sentence turns out to be even richer than it looked. We sa
 
 *"For the Spirit searcheth all things, yea, the deep things of God. For what man knoweth the things of a man, save the spirit of man which is in him? even so the things of God knoweth no man, but the Spirit of God."* (1 Corinthians 2:10-11)
 
-I said this at the start of the chapter, and it bears saying again here. God is one. *"Hear, O Israel: The LORD our God is one LORD"* (Deuteronomy 6:4). He is one Mind, one body of knowledge, one God. And within that one Mind there are three Persons, distinguished, as I put it above, *"not by what they know but by how they relate to what they know."* I also said above that I can't explain the Trinity all the way down, and I meant it. But I can see this much. God's self-knowledge is a fellowship. The Father knows the Son and loves Him. The Son knows the Father and loves Him. The Spirit searches the deep things of God. That is what God's existence *is*.
+I said this at the start of the chapter, and it bears saying again here. God is one.
+
+*"Hear, O Israel: The LORD our God is one LORD."* (Deuteronomy 6:4)
+
+He is one Mind, one body of knowledge, one God. And within that one Mind there are three Persons, distinguished, as I put it above, *"not by what they know but by how they relate to what they know."* I also said above that I can't explain the Trinity all the way down, and I meant it. But I can see this much. God's self-knowledge is a fellowship. The Father knows the Son and loves Him. The Son knows the Father and loves Him. The Spirit searches the deep things of God. That is what God's existence *is*.
 
 And if the recursion we talked about was a function calling itself, then this is something even more beautiful. Programmers call it *mutual recursion*, where two functions each call the other. Jesus said it out loud:
 
@@ -302,7 +326,11 @@ And then there is the second edge, and my pastor came closest to this one. Why d
 
 *Purposed in himself.* Even here, at the very edge, the answer turns back inward. God's reasons are His own. There is nothing further back to find.
 
-But notice the word Paul uses there. *Mystery.* And notice what Paul says about it. God has *made known* the mystery. In the Bible, a mystery is not a thing that can never be understood. It is a secret that God has now told. *"Even the mystery which hath been hid from ages and from generations, but now is made manifest to his saints"* (Colossians 1:26). That was the whole point of my 2005 article, and it is the whole point here.
+But notice the word Paul uses there. *Mystery.* And notice what Paul says about it. God has *made known* the mystery. In the Bible, a mystery is not a thing that can never be understood. It is a secret that God has now told.
+
+*"Even the mystery which hath been hid from ages and from generations, but now is made manifest to his saints."* (Colossians 1:26)
+
+That was the whole point of my 2005 article, and it is the whole point here.
 
 So yes, the road ends. But it doesn't end where I was told it ended when I was eight. It ends at the door of God's own good pleasure, and that door is made of love, and He has told us what is behind it.
 
@@ -326,7 +354,13 @@ And it lands warm, because of the kind of thought you are. God's knowledge of Hi
 
 And here is what that means for the person reading this. You do not have to justify your existence. You do not have to earn your place in the world, or prove you deserve to be here, or fill up some empty space inside you with enough achievement to finally make it all worth it. Your existence was never yours to justify. It is a thought God chose to think, for His own reasons, out of His own fullness. Appendix J puts it this way: *"You do not have to wonder if God sees you. You are His seeing. You cannot fall out of His mind because you ARE His mind's content."*
 
-I need to be honest here, the same way I have tried to be honest everywhere in this book. Every person who has ever lived exists for the same ultimate reason. *"Thou art worthy, O Lord, to receive glory and honour and power: for thou hast created all things, and for thy pleasure they are and were created"* (Revelation 4:11). *"The LORD hath made all things for himself: yea, even the wicked for the day of evil"* (Proverbs 16:4). Nobody exists by accident, and nobody exists outside His purpose. Every thought in the mind of God is there for God. Chapter 12 takes up the two seeds and why they differ.
+I need to be honest here, the same way I have tried to be honest everywhere in this book. Every person who has ever lived exists for the same ultimate reason.
+
+*"Thou art worthy, O Lord, to receive glory and honour and power: for thou hast created all things, and for thy pleasure they are and were created."* (Revelation 4:11)
+
+*"The LORD hath made all things for himself: yea, even the wicked for the day of evil."* (Proverbs 16:4)
+
+Nobody exists by accident, and nobody exists outside His purpose. Every thought in the mind of God is there for God. Chapter 12 takes up the two seeds and why they differ.
 
 But to His people, God has said something more than *for me*. He has said *with me*. He has made a covenant, and the covenant says He *"will be their God, and they shall be my people"* (Jeremiah 31:33). *"Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine"* (Isaiah 43:1). *"Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee. Behold, I have graven thee upon the palms of my hands"* (Isaiah 49:15-16). And that brings us to the most astonishing thing of all.
 
@@ -346,7 +380,11 @@ And then Jesus prayed this:
 
 *"And I have declared unto them thy name, and will declare it: that the love wherewith thou hast loved me may be in them, and I in them."* (John 17:26)
 
-And Jesus defined eternal life itself in the same terms: *"And this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent"* (John 17:3). Eternal life is more than a very long time. It's being brought inside God's own knowing of Himself. We don't become God there. The thought never becomes the Thinker.
+And Jesus defined eternal life itself in the same terms:
+
+*"And this is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent."* (John 17:3)
+
+Eternal life is more than a very long time. It's being brought inside God's own knowing of Himself. We don't become God there. The thought never becomes the Thinker.
 
 And notice who starts the knowing. Paul was writing to the Galatians, and he caught himself in the middle of a sentence:
 
@@ -354,7 +392,13 @@ And notice who starts the knowing. Paul was writing to the Galatians, and he cau
 
 *Or rather are known of God.* Paul started to say that they knew God, and then he stopped and put it in the right order. Our knowing of God is downstream of His knowing of us. *"But if any man love God, the same is known of him"* (1 Corinthians 8:3). *"I am the good shepherd, and know my sheep, and am known of mine"* (John 10:14). *"The Lord knoweth them that are his"* (2 Timothy 2:19). *"We love him, because he first loved us"* (1 John 4:19). This is what I mean by operational idealism. The invisible always comes first, and the visible follows. His knowing comes first, and our knowing follows. His love comes first, and our love follows. It is the same pattern I found in every chapter of this book, the covenant before the ceremony, the regeneration before the faith, and here it is at the very bottom of everything: God's knowing before anyone else's.
 
-And right now we see it only dimly. *"For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known"* (1 Corinthians 13:12). *Even as also I am known.* One day the glass comes down, and God's people will know the way they have always been known, fully, with nothing hidden. Chapter 28 shows what that looks like. *"Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is"* (1 John 3:2).
+And right now we see it only dimly.
+
+*"For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known."* (1 Corinthians 13:12)
+
+*Even as also I am known.* One day the glass comes down, and God's people will know the way they have always been known, fully, with nothing hidden. Chapter 28 shows what that looks like.
+
+*"Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is."* (1 John 3:2)
 
 This is why the answer is not cold. On Monday morning, it changes everything.
 

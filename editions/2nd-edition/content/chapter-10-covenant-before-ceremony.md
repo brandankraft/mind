@@ -97,9 +97,17 @@ I want to be fair to them. Neither church teaches that Christ dies again. Trent 
 
 The writer ties the offering to the suffering. If Christ were offered often, he says, He would have had to suffer often. He has no category for an offering of Christ that costs Christ nothing, and he has already told us why: *"without shedding of blood is no remission"* (Hebrews 9:22). An unbloody sacrifice, by the rule of the very book that explains sacrifice, takes away no sin. If the Mass is propitiatory, then it needs blood. Rome will answer that the blood was shed once on Calvary and that the altar applies it. But a rite that only applies a sacrifice isn't itself propitiatory, and Trent said the Mass is.
 
-And Hebrews retires the whole picture that the Mass brings back. *"And every priest standeth daily ministering and offering oftentimes the same sacrifices, which can never take away sins: But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God"* (Hebrews 10:11-12). The old priest stood at the altar every day. The new Priest sat down, because there was nothing left to offer: *"Now where remission of these is, there is no more offering for sin"* (Hebrews 10:18). The Mass sets a man back up at an altar, every day, offering.
+And Hebrews retires the whole picture that the Mass brings back.
 
-Hebrews does leave the church a sacrifice. *"By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name"* (Hebrews 13:15). Every believer is a priest who offers it (1 Peter 2:5). That is the one sacrifice the table carries, and it's in the old name for the meal: *eucharistia*, thanksgiving. Trent anathematized anyone who said the Mass was only a sacrifice of praise and thanksgiving. That is exactly the sacrifice the New Testament gives us, and the only one.
+*"And every priest standeth daily ministering and offering oftentimes the same sacrifices, which can never take away sins: But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God."* (Hebrews 10:11-12)
+
+The old priest stood at the altar every day. The new Priest sat down, because there was nothing left to offer: *"Now where remission of these is, there is no more offering for sin"* (Hebrews 10:18). The Mass sets a man back up at an altar, every day, offering.
+
+Hebrews does leave the church a sacrifice.
+
+*"By him therefore let us offer the sacrifice of praise to God continually, that is, the fruit of our lips giving thanks to his name."* (Hebrews 13:15)
+
+Every believer is a priest who offers it (1 Peter 2:5). That is the one sacrifice the table carries, and it's in the old name for the meal: *eucharistia*, thanksgiving. Trent anathematized anyone who said the Mass was only a sacrifice of praise and thanksgiving. That is exactly the sacrifice the New Testament gives us, and the only one.
 
 In the language of this chapter, the Mass is the ceremony taken for the substance again. Transubstantiation does that to the bread, and the sacrifice of the Mass does it to the offering. The table faces the people. *"Ye do shew the Lord's death till he come"* (1 Corinthians 11:26), and you show a thing to people. The altar faces God and offers Christ to Him. As for the offering for the dead, nobody in Christ needs one. The elect were justified from eternity (Chapter 15), and there is no unfinished purging waiting on the other side of death for a priest to help along.
 

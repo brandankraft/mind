@@ -80,7 +80,11 @@ God knows everything. Every sin I've ever committed was a thought in His mind be
 
 He tells us why, too: *"for mine own sake."* The reason is in Him, and He doesn't change. That's why the forgiveness still holds on the day after I sin again.
 
-The psalmist adds something you might not expect. *"If thou, LORD, shouldest mark iniquities, O Lord, who shall stand? But there is forgiveness with thee, that thou mayest be feared"* (Psalm 130:3-4). You'd think that forgiveness would make a man careless. The psalmist says that it makes him fear God. A man who knows how much he has been forgiven stands in awe of the One who did it.
+The psalmist adds something you might not expect.
+
+*"If thou, LORD, shouldest mark iniquities, O Lord, who shall stand? But there is forgiveness with thee, that thou mayest be feared."* (Psalm 130:3-4)
+
+You'd think that forgiveness would make a man careless. The psalmist says that it makes him fear God. A man who knows how much he has been forgiven stands in awe of the One who did it.
 
 <!-- ED2:END -->
 
@@ -229,7 +233,9 @@ Somebody will hear that and think I'm saying we become divine. A Lutheran named 
 
 This is one of the distinctives of this book, the fourteenth in Appendix C. As far as I've found, Calvin, Owen and Gill never say that the Son's faithfulness before the world began is counted to His people. Owen comes nearest, because he ties the whole work to the covenant between the Father and the Son.[^c15-owen-compact] Bob saw it before I did. It was in the first chart I ever made of Modified Covenant Theology, in December of 2004, and it belongs with justification from eternity. If the verdict is from eternity, the righteousness it rests on has to be from eternity too.
 
-If all I had was a perfect record of rules kept, I'd be thankful for it, and it would be a servant's record. What I have is the righteousness of the Son. The Father loved Him *"before the foundation of the world"* (John 17:24), and when He looks at me, that's who He sees. *"In the LORD shall all the seed of Israel be justified, and shall glory"* (Isaiah 45:25).
+If all I had was a perfect record of rules kept, I'd be thankful for it, and it would be a servant's record. What I have is the righteousness of the Son. The Father loved Him *"before the foundation of the world"* (John 17:24), and when He looks at me, that's who He sees.
+
+*"In the LORD shall all the seed of Israel be justified, and shall glory."* (Isaiah 45:25)
 
 <!-- ED2:END -->
 
@@ -239,7 +245,11 @@ If all I had was a perfect record of rules kept, I'd be thankful for it, and it 
 
 *This section is new in the upcoming Second Edition.*
 
-There is a difference between grace and the gifts of grace, and a great deal hangs on it. Grace is in God. It is His favor, His settled good will toward His people, and it was in His mind before it reached anything in time. The gifts of grace are what the Spirit works in us because of that favor: faith, repentance, love, joy, peace, and the rest of the fruit (Galatians 5:22-23). We are justified by the first and never by the second. *"Being justified freely by his grace through the redemption that is in Christ Jesus"* (Romans 3:24). Even faith, which is our experience of it, is a gift and not the ground: *"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God"* (Ephesians 2:8).
+There is a difference between grace and the gifts of grace, and a great deal hangs on it. Grace is in God. It is His favor, His settled good will toward His people, and it was in His mind before it reached anything in time. The gifts of grace are what the Spirit works in us because of that favor: faith, repentance, love, joy, peace, and the rest of the fruit (Galatians 5:22-23). We are justified by the first and never by the second.
+
+*"Being justified freely by his grace through the redemption that is in Christ Jesus."* (Romans 3:24)
+
+Even faith, which is our experience of it, is a gift and not the ground: *"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God"* (Ephesians 2:8).
 
 Rome erased the difference. She teaches that justifying grace is poured into the soul and lives there as a quality, so that a man is justified by the grace inside him and can lose it by mortal sin. Many Protestants make the same mistake from the other end, when they search the fruit to find out whether the grace is there. Both have put the gifts where the grace belongs. Paul shuts the door on it: *"And if by grace, then is it no more of works: otherwise grace is no more grace"* (Romans 11:6). The gifts grow and falter, and some days you can hardly find them. The grace they come from never changes, because it isn't in you. It is in Him.
 
@@ -273,7 +283,11 @@ Look at the first psalm I quoted in this chapter. *"Blessed is the man unto whom
 
 **"If the elect were justified from eternity, why does Christ still intercede for them?"**
 
-He does, and Scripture says so twice. *"He is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them"* (Hebrews 7:25). *"Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh intercession for us"* (Romans 8:34). Paul puts the intercession in the same breath as *"Who is he that condemneth?"* It answers the accuser, and the verdict stands.
+He does, and Scripture says so twice. *"He is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them"* (Hebrews 7:25).
+
+*"Who is he that condemneth? It is Christ that died, yea rather, that is risen again, who is even at the right hand of God, who also maketh intercession for us."* (Romans 8:34)
+
+Paul puts the intercession in the same breath as *"Who is he that condemneth?"* It answers the accuser, and the verdict stands.
 
 The intercession is how the eternal verdict reaches every hour of a believer's life. Jesus told Peter, *"I have prayed for thee, that thy faith fail not"* (Luke 22:32), and Peter's faith didn't fail, even on the worst night of his life. When I sin, *"we have an advocate with the Father, Jesus Christ the righteous"* (1 John 2:1). He pleads His own righteousness, and His Father never once turns Him down. In Chapter 2 I said that God renders His eternal thought in time. The cross rendered it once. The intercession renders it every day until I'm home.
 
@@ -291,7 +305,11 @@ But look at the order. The condemnation came *"by the offence of one,"* and Adam
 
 **"Romans 3:25 says God passed over the sins that are past through His forbearance. Passing over a sin is not forgiving it, so the Old Testament saints weren't righteous in God's sight until the cross."**
 
-The Greek word there can mean a passing over, and I'll grant that reading. Now ask why Paul brings it up. The next verse tells us: *"To declare, I say, at this time his righteousness: that he might be just, and the justifier of him which believeth in Jesus"* (Romans 3:26). Paul is answering a question about God's justice. For centuries before the cross God had called sinners like David blessed, and anyone watching could fairly ask how a just God could do that. The cross is His answer, given in public and in blood. It declared His righteousness. It didn't change His mind about anyone.
+The Greek word there can mean a passing over, and I'll grant that reading. Now ask why Paul brings it up. The next verse tells us:
+
+*"To declare, I say, at this time his righteousness: that he might be just, and the justifier of him which believeth in Jesus."* (Romans 3:26)
+
+Paul is answering a question about God's justice. For centuries before the cross God had called sinners like David blessed, and anyone watching could fairly ask how a just God could do that. The cross is His answer, given in public and in blood. It declared His righteousness. It didn't change His mind about anyone.
 
 And Paul doesn't leave the Old Testament saints in doubt for long. A few verses later he calls David as his witness: *"Blessed are they whose iniquities are forgiven, and whose sins are covered. Blessed is the man to whom the Lord will not impute sin"* (Romans 4:7-8). David says *forgiven*, a thousand years before Calvary, and Paul quotes him to prove that righteousness is counted without works. He would not call David's sins forgiven in chapter 4 if he had just told us in chapter 3 that they were still outstanding.
 
@@ -341,7 +359,11 @@ The Lord said it at a Pharisee's dinner table, about a woman everyone in the roo
 
 **"Justification from eternity is heresy, and the men who hold it are no brothers."**
 
-John Gill held it, and John Brine wrote a defense of it. The men who say this quote Gill on particular redemption and keep his name on their shelves, and they won't call Gill or Brine unbelievers. Only the men who hold it now. In 2004 I wrote, "I find it interesting that many 'reformed' individuals trash eternal justification today - and call it heresy. It is my opinion that if one does this, they are looking to their faith in some way as the cause of justification."[^c15-brandan-heresy] I still think so. The Lord had a word for honoring dead men while refusing living ones: *"Woe unto you, scribes and Pharisees, hypocrites! because ye build the tombs of the prophets, and garnish the sepulchres of the righteous, And say, If we had been in the days of our fathers, we would not have been partakers with them in the blood of the prophets"* (Matthew 23:29-30). A dead theologian can't sit in anybody's room or write a book that draws a reader away. If Gill were alive and writing today, he'd be on their list. As for the word itself, Chapter 30 says what heresy is. It denies the Lord, and this doctrine says He finished the work before the world began.
+John Gill held it, and John Brine wrote a defense of it. The men who say this quote Gill on particular redemption and keep his name on their shelves, and they won't call Gill or Brine unbelievers. Only the men who hold it now. In 2004 I wrote, "I find it interesting that many 'reformed' individuals trash eternal justification today - and call it heresy. It is my opinion that if one does this, they are looking to their faith in some way as the cause of justification."[^c15-brandan-heresy] I still think so. The Lord had a word for honoring dead men while refusing living ones:
+
+*"Woe unto you, scribes and Pharisees, hypocrites! because ye build the tombs of the prophets, and garnish the sepulchres of the righteous, And say, If we had been in the days of our fathers, we would not have been partakers with them in the blood of the prophets."* (Matthew 23:29-30)
+
+A dead theologian can't sit in anybody's room or write a book that draws a reader away. If Gill were alive and writing today, he'd be on their list. As for the word itself, Chapter 30 says what heresy is. It denies the Lord, and this doctrine says He finished the work before the world began.
 
 <!-- ED2:END -->
 

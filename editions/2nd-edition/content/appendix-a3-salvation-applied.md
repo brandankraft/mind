@@ -141,11 +141,13 @@ What about the passages that warn against falling away? Hebrews 6:4-6. Hebrews 1
 
 <!-- ED2:START "stony ground" and "pretending" paragraphs in "On Apostasy and Perseverance," added in the Second Edition, December 2026 -->
 
-*The next three paragraphs are new in the upcoming Second Edition.*
+*The next four paragraphs are new in the upcoming Second Edition.*
 
 Jesus described one kind of these people in the parable of the sower. *"But he that received the seed into stony places, the same is he that heareth the word, and anon with joy receiveth it; Yet hath he not root in himself, but dureth for a while: for when tribulation or persecution ariseth because of the word, by and by he is offended"* (Matthew 13:20-21). The joy was real. It came up from the operating system the way feelings do, as I described in Chapter 17, and there was no root underneath it. John tells us the same thing about a crowd in Jerusalem: *"many believed in his name, when they saw the miracles which he did. But Jesus did not commit himself unto them, because he knew all men"* (John 2:23-24).
 
-The other kind lives up in the application layer. In 2020 I wrote an article called "Are You Just Pretending?" I said there that in college I passed exams in physics, matrix algebra, and calculus that I didn't care to learn, and that I forgot the material as soon as the course was over. I've known men who treated the gospel the same way. They studied it, debated it, and defended it with a zeal that nobody could deny, and some of them are avowed atheists today. Two of them were close friends of mine, and they fooled me completely. They knew the gospel well enough to pass any test, and they never believed it. Paul describes the type: *"He is proud, knowing nothing, but doting about questions and strifes of words, whereof cometh envy, strife, railings, evil surmisings"* (1 Timothy 6:4).
+The other kind lives up in the application layer. In 2020 I wrote an article called "Are You Just Pretending?" I said there that in college I passed exams in physics, matrix algebra, and calculus that I didn't care to learn, and that I forgot the material as soon as the course was over. I've known men who treated the gospel the same way. They studied it, debated it, and defended it with a zeal that nobody could deny, and some of them are avowed atheists today. Two of them were close friends of mine, and they fooled me completely. They knew the gospel well enough to pass any test, and they never believed it. Paul describes the type:
+
+*"He is proud, knowing nothing, but doting about questions and strifes of words, whereof cometh envy, strife, railings, evil surmisings."* (1 Timothy 6:4)
 
 Joy in the operating system can fool a man, and so can a sharp argument at the application layer. The new birth happens at the firmware, and only the Spirit reaches it. When a man like that falls away, he shows what he was all along: *"They went out from us, but they were not of us"* (1 John 2:19). I wrote at the end of that article that I look at those men, and then at the men who act the way they did, and then at myself, and I tremble. I still do.
 
@@ -255,7 +257,11 @@ The line came late. Around the year 400 a man named Rufinus wrote a commentary o
 
 I believe that Christ went through hell, but I have to say what I mean by that. Hell isn't a cellar under the world. Heaven and hell are the same reality (Chapter 28), and the fire is the presence of God, met by somebody who has nothing to cover him. That came upon Christ at the cross. For three hours of darkness He stood in front of His Father with our sins reckoned to Him and no covering at all (Chapter 6), and He cried, *"My God, my God, why hast thou forsaken me?"* (Matthew 27:46).
 
-The forsaking was real. The Father turned His face (Appendix A1), and in the Bible God's face is His favor: *"The LORD make his face shine upon thee, and be gracious unto thee"* (Numbers 6:25). The favor was gone, but God wasn't. Jesus had said the night before, *"I am not alone, because the Father is with me"* (John 16:32). He had all of the presence and none of the smile, and that was the fire. Christ descended into hell without ever leaving the hill.
+The forsaking was real. The Father turned His face (Appendix A1), and in the Bible God's face is His favor:
+
+*"The LORD make his face shine upon thee, and be gracious unto thee."* (Numbers 6:25)
+
+The favor was gone, but God wasn't. Jesus had said the night before, *"I am not alone, because the Father is with me"* (John 16:32). He had all of the presence and none of the smile, and that was the fire. Christ descended into hell without ever leaving the hill.
 
 And He was finished with it before He died. Calvin read the creed this way too. He said that it first tells us what men could see, and then "adds the invisible and incomprehensible judgment which he endured before God."[^a3-calvin-creed] When it was over, He said, *"It is finished"* (John 19:30).
 
@@ -515,9 +521,17 @@ I want to be fair to them. The same statement says that Christ's sacrifice was "
 
 But think about the man in the pew. His pardon is written down, and it may not hold. White says that the ones whose "characters are found to be in harmony with the law of God" will have their sins blotted out. If any sin is still on the books "unrepented of and unforgiven," his name comes out of the book of life. She says that "none know how soon" the court will get to the living. So he has to get his character ready for a hearing whose date he'll never be told.
 
-Paul asks, *"Who shall lay any thing to the charge of God's elect? It is God that justifieth"* (Romans 8:33). The Judge has already ruled, and He ruled for them. Their names were in the book of life *"from the foundation of the world"* (Revelation 17:8), before any of them had a record. God doesn't need to investigate anybody. He wrote every one of my days before I lived the first one (Psalm 139:16). He justified His people in His own mind before there was a year called 1844 (Chapter 15).
+Paul asks,
 
-The Adventists get a lot of this from Hebrews, and Hebrews answers it. The old priests stood up to work every day because the work was never done. *"But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God"* (Hebrews 10:12). He sat down because He was finished. Under the law there was *"a remembrance again made of sins every year"* (10:3). On the Day of Atonement the whole account got read out again. Christ put an end to that, and God says, *"their sins and iniquities will I remember no more"* (10:17). He isn't going to open a book and read them back to me.
+*"Who shall lay any thing to the charge of God's elect? It is God that justifieth."* (Romans 8:33)
+
+The Judge has already ruled, and He ruled for them. Their names were in the book of life *"from the foundation of the world"* (Revelation 17:8), before any of them had a record. God doesn't need to investigate anybody. He wrote every one of my days before I lived the first one (Psalm 139:16). He justified His people in His own mind before there was a year called 1844 (Chapter 15).
+
+The Adventists get a lot of this from Hebrews, and Hebrews answers it. The old priests stood up to work every day because the work was never done.
+
+*"But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God."* (Hebrews 10:12)
+
+He sat down because He was finished. Under the law there was *"a remembrance again made of sins every year"* (10:3). On the Day of Atonement the whole account got read out again. Christ put an end to that, and God says, *"their sins and iniquities will I remember no more"* (10:17). He isn't going to open a book and read them back to me.
 
 As for Daniel 8, I don't know for certain how to count the 2,300 days, and I won't pretend that I do. John Gill took them as plain days. He thought that the king in that chapter was Antiochus, who stopped the daily sacrifice and defiled the temple, and that the sanctuary was cleansed when Judas Maccabeus took it back.[^a3-gill-daniel] That fits what the angel told Daniel, because he said that this king would come out of the Greek empire (Daniel 8:21-23). It also fits the feast of the dedication, which the Jews kept every winter to remember that cleansing. Jesus was in the temple for it one year (John 10:22-23). But Gill also allowed that the days might stand for years, and that's how Miller counted them. Suppose Miller was right about that. It still wouldn't give you a judgment in heaven, because the chapter never mentions one. It asks how long the sanctuary will be *"trodden under foot"* (Daniel 8:13), and nobody has ever trampled the one in heaven.
 
