@@ -55,6 +55,25 @@ Wrap every new block in markers on their own lines:
 It compares every new Scripture quote with the KJV, confirms the verses are indexed, checks the Ed. 2
 index phrases and see-alsos, and lists files whose edits must be made by hand in the live page.
 
+**Seam check, every time (Brandan's rule, 2026-12-20).** Every addition and every change gets a seam
+check before it's proposed as done: read the last sentences before it and the first sentences after it
+as one breath. This covers new sections, new paragraphs, new objections, and revised First Edition
+lines, in the chapters and in the appendices. Run
+`python3 tools/ed2_seams.py <the files you touched>` (add `--inline` for appendices, where only
+additions inside existing sections need it) and look for:
+
+- a pointer that now lands on the new material: "this," "it," "the last paragraph," "the previous
+  section," "above," a "So" or "And" that leans on the paragraph before;
+- a First Edition line the addition made false: "I want to end this chapter," a count ("twenty-three
+  costumes"), "I said in Chapter N" before the reader reaches Chapter N;
+- a new sentence that now says the opposite of what it means beside its neighbor (A5's Spurgeon
+  paragraph read "exactly that state" after a paragraph describing the opposite state);
+- a figure, table, or `**For further study:**` line separated from the section it belongs to.
+
+Show each fix as BEFORE/AFTER and wait for Brandan's go. Apply it with the Edit tool, then rerun
+`check_edition2.py`, because a reworded sentence can break an index phrase. The 2026-12-20 pass over
+all Edition 2 material found 17 seams (Mind `45271dd`).
+
 ### 2. Build
 
 ```bash
@@ -152,6 +171,10 @@ The sync puts the build's list into every chapter, so a chapter with nothing new
 **Songs (2026-12-16).** A song button hangs on a phrase of the text. If a rewording removes the phrase, the sync stops and
 says so: add the new wording to `MARKER_OVERRIDES` in itmog's `scripts/inject_song_chips.py` and run it again. (The same
 "marker not found" lines in the engine's own build log don't matter; the reader uses itmog's script.)
+
+**A renamed heading changes its link (2026-12-23).** The id comes from the heading's words. Add the old id and the new one
+to itmog's `book-content/renamed-sections.json`, under the chapter's slug, and commit it: shared links, `#` links,
+bookmarks and reading history made before the rename then land on the section (first use: Ch 24, the pulpit).
 
 **Images (2026-12-15).** Put `NAME.jpg` and `NAME-web.jpg` beside the chapter. `sync_edition2.py` copies any image a
 synced page shows into the site's `book-content/images/` and prints `image: ...`; that folder is tracked there, so
