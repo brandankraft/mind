@@ -172,6 +172,11 @@ The sync puts the build's list into every chapter, so a chapter with nothing new
 says so: add the new wording to `MARKER_OVERRIDES` in itmog's `scripts/inject_song_chips.py` and run it again. (The same
 "marker not found" lines in the engine's own build log don't matter; the reader uses itmog's script.)
 
+**A commit that only moves words (2026-12-23).** What's New dates a line by the commit that last touched it, so a
+layout-only commit (full verses given their own line, `18aa68f`) made 71 sections look added to again. Add such a commit's
+short hash to `LAYOUT_ONLY` in itmog's `scripts/build_second_edition.py` before syncing: its lines then keep the day their
+words were written. Keep layout and new writing in separate commits, or the new words get no date of their own.
+
 **A renamed heading changes its link (2026-12-23).** The id comes from the heading's words. Add the old id and the new one
 to itmog's `book-content/renamed-sections.json`, under the chapter's slug, and commit it: shared links, `#` links,
 bookmarks and reading history made before the rename then land on the section (first use: Ch 24, the pulpit).
