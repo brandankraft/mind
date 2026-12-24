@@ -761,6 +761,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Consubstantiation.** The Lutheran teaching, captured in the phrase *"in, with, and under,"* that the body and blood of Christ are bodily present together with the bread and wine of the Supper. The framework states it fairly and denies it: the sign is the Spirit, never the substance in the elements. To locate Christ's body in, with, and under the bread is to make the visible carry the invisible -- the very move the whole framework exists to refuse. It also requires Christ's human nature to be everywhere at once, which the framework denies. The Supper renders the reality; it does not contain it. See Transubstantiation, Ubiquity of Christ's human nature, Memorialism, Sacrament, and Chapter 22.
 
+<!-- ED2:START -->
+
+**Consummation.** The finish of everything God set out to do. Christ returns, the dead are raised, judgment is announced, creation is made new, and His people sit down with Him at the marriage supper. The book also uses the word for the union of a husband and wife, and it means to, because the one is a picture of the other. See Second coming of Christ, New heavens and new earth, Marriage supper of the Lamb, and Chapters 28 and 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Continuous sanctification.** Distinguished from progressive sanctification. The believer grows in knowledge and experience of the holiness they already have in Christ. The status does not change; the understanding deepens. See Chapter 18.
 
 <!-- ED2:START -->
@@ -830,6 +836,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Creationism (of the soul).** The teaching that God creates each human soul directly, rather than passing it down from the parents. The framework holds it, since each person is a specific thought authored by God (Zechariah 12:1; Hebrews 12:9). It is not the same thing as the creation of the world. See Traducianism and Chapter 11. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Creed.** A short statement of what Christians believe, such as the Apostles' Creed or the Nicene Creed. A confession is a longer one. They can be useful, and the framework learns from them. But men wrote them, and Scripture judges them. The trouble starts when a church uses one to decide what the Bible is allowed to mean. See *Sola Scriptura*, Nicaea, Council of / Nicene Creed, Reformation, and Appendix M. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1306,6 +1318,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Faith seeking understanding.** See *Fides quaerens intellectum*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Fall, the.** Adam and Eve's first sin, and what came of it (Genesis 3). Most Christians teach that Adam was righteous and ruined it. The framework teaches that God made him with a nature that would sin, and the garden showed what he was. It didn't surprise God, because the Lamb was *"slain from the foundation of the world"* (Revelation 13:8). Then thorns, pain, and death came into the world, and so did the first promise of Christ. See Adam created sinful (not righteous), Common fall, Rendering downgrade, Chapters 3 and 11, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2389,6 +2407,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Lordship salvation.** The teaching, best known from John MacArthur, that saving faith has to include surrender to Christ as Lord, shown by a changed life. The framework agrees that Christ is Lord and that faith bears fruit. It rejects making a man's surrender or his fruit the test of whether he belongs to God, because that sends him to look at himself and not at Christ. See MacArthur, John, Assurance, Easy believism, and Chapters 21 and 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Love.** See *Agape / Phileo*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2610,6 +2634,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Minucius Felix.** Roman lawyer and Christian writer of about the third century. His *Octavius* explains why Christians buried their dead. See Burial and cremation and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Miracle.** Something God does that the world as we know it doesn't do by itself. He walks on water, and the dead get up. Most people think of it as God breaking into nature from outside. The framework says that there is no outside, because He is thinking all of it already. In a miracle He lifts a limit for a moment, and we see a little of what the new creation will be like. Every miracle is a trailer for the resurrection. See Rendering constraints, Resurrection, Higher resolution rendering, and Chapter 29. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2882,6 +2912,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Order of salvation.** See *Ordo salutis*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Ordinance.** Something Christ told His church to do. Baptists count two, water baptism and the Lord's Supper. Neither one gives grace or saves anybody. Each is a ceremony that points to something Christ has already done, and because He finished it, they are celebrations. Baptism announces a new life, and the Supper is a foretaste of the wedding feast, so they should be kept with joy and not like a funeral. The word can also mean a rule, and Paul warns against the rules of men: *"Touch not; taste not; handle not"* (Colossians 2:21). See Ceremony, Sacrament, Lord's Supper, Regulative principle, and Chapters 10 and 22. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3195,7 +3231,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Primary cause.** The classical doctrine, running from Aristotle's First Cause through Aquinas into the Reformed confessions, that God is the primary cause of all things while creatures operate as genuine secondary causes beneath Him -- the Westminster Confession's "liberty or contingency of second causes" (WCF 3.1). The framework rejects the picture's geometry, not God's primacy. A first cause stands at the head of a chain and hands motion down it; the Author does not stand in the chain at all. He thinks the chain. Causation itself is a feature of the rendering -- real within the story, authored from outside it. God is not the first domino. He is the Mind in which all the dominoes, and their falling, exist. See Secondary causes, Occasionalism, Authorship, Decree, and Chapters 5 and 14.
 
+<!-- ED2:START -->
+
+**Primitive Baptists.** Baptists, mostly in the American South, who came out of the Old School movement of the 1830s. They hold to election and salvation by grace alone, and they turned away from mission boards and Sunday schools. Many of them teach that God's decree doesn't cover sin, or that a believer's obedience saves him from trouble in this life. The framework parts with them there, and on God's decrees it stands close to the ones who are called Absoluters. See Old School Baptists, Conditional time salvation, Beebe, Gilbert, and Appendices A3 and A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Privation theory of evil.** The doctrine, inherited from Plotinus through Augustine, that evil is not an authored thing but a *privation*, an absence or corruption of good, the way darkness is the absence of light. It is the mechanism by which the law of Plato keeps God from being the author of evil. The framework rejects it on the plain Hebrew of Isaiah 45:7, *"I make peace, and create evil"* -- evil is created (Hebrew *ra*), authored into the rendering for a named purpose, not a hole where good leaked out. See Law of Plato, Ra, and Appendix N.
+
+<!-- ED2:START -->
+
+**Procession.** The old teaching that the Holy Spirit eternally comes forth from the Father, or from the Father and the Son. East and West divided partly over which one it is. The framework confesses that the Spirit is fully God and doesn't use the word for where He comes from, because no person of the Trinity gets His being from another. The Father and the Son sent Him to us in time. See Filioque, Eternal generation, Trinity, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Proclamation.** The framework's understanding of gospel preaching. Not an offer contingent on response, but the declaration of accomplished fact. Christ has saved His people. See Chapter 19.
 
@@ -3280,6 +3328,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Ransom theory of atonement.** The patristic theory, dominant for a thousand years, that Christ's death was a ransom paid to the devil. Rejected as catastrophically wrong: it makes Satan a party to a transaction with God, as if the devil held rights God needed to satisfy. Satan is not an independent party; he is a tool in the hand of God. The framework also rejects the "second ransom" some two-seed teachers propose. Ransom as a real price is affirmed -- but paid to satisfy God's justice and lift the curse of the law, for the elect alone. See Christus Victor, Redemption, Particular redemption, Kinsman-Redeemer, and Chapters 12 and 13.
+
+<!-- ED2:START -->
+
+**Rapture.** From the Latin for *"caught up"* (1 Thessalonians 4:17). Paul says that believers who are alive when Christ comes will be caught up to meet Him, along with the dead in Christ who have been raised. Popular prophecy books make it a secret event, years before the end. The framework teaches that it happens at His one return, *"at the last trump"* (1 Corinthians 15:52), and nobody will miss it. See Pretribulation rapture, Second coming of Christ, Dispensationalism, and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Rationalism.** The claim that reason is the source of knowledge. The framework affirms reason's reliability and denies its autonomy: logic is trustworthy because it is how God thinks, not because the mind grounds itself. The author is "a Clarkian at heart" -- knowledge is propositional -- but extends Clark by naming pre-propositional firmware that bare propositionalism cannot reach. Clark located the thought in logic; the framework locates it in a Person. Clark built a fortress; the framework builds a bridge. See Empiricism, Presuppositionalism, Pre-propositional information, Logos, and Chapter 25 and Appendix I.
 
@@ -3406,6 +3460,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Robbins, John W.** Founder of the Trinity Foundation and editor of *The Trinity Review*, who kept Gordon Clark's books in print after Clark's death. With Clark he held that saving faith is assent to true propositions. The framework answers that the assent that saves is to the one proposition no devil can believe, that Christ died for *me*. See Clark, Gordon, Notitia, assensus, fiducia, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Roman Catholic Church.** The church led by the pope, and the largest in the world. It teaches that grace comes through seven sacraments, that a man is made righteous over time and can lose it, and that its tradition and its teachers stand with Scripture. The framework rejects all of that. It also says that God's elect are scattered through every church, Rome included, and that Protestants have kept more of Rome than they know. See Papacy, Magisterium, Mass, Seven sacraments, Purgatory, and Chapters 10 and 23. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3576,6 +3636,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Self-known.** The framework's account of what self-existence is. Every creature is a thought in the mind of God whose Thinker is Someone else. God alone is the thought whose Thinker is Himself. God exists because He knows Himself, and that self-knowledge is necessary, while His thought of the world is free. The knowing is personal: the Father knows the Son, the Son knows the Father, and the Spirit searches the deep things of God (Matthew 11:27; 1 Corinthians 2:10). See Aseity, Self-existence, Recursion, and Chapter 6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Self-righteousness.** Trusting in how good you are, or how right you are. Every other sin knows that it's a sin, but this one feels like holiness. The Pharisee in the temple thanked God that he wasn't like other men, and he went home unforgiven, while the tax collector who asked for mercy went home justified (Luke 18:9-14). See Pharisees, Gospelism, Two-class Christianity, and Chapter 14. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3826,6 +3892,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Superposition.** The quantum state in which a particle exists in multiple states until observed. In the framework, the thought before it is rendered. See Appendix H.
 
 **Supralapsarianism.** The doctrine that God's decrees proceed from the end to the beginning. God started with the final destination (the glory of Christ) and authored everything to serve that end, including the fall. MCT is, in the author's view, the only true supralapsarian system. See Chapter 5.
+
+<!-- ED2:START -->
+
+**Surety.** A person who takes on another's debt. Hebrews says that Jesus was *"made a surety of a better testament"* (Hebrews 7:22). His people owed two things: the penalty for their sins, and a righteous life that they never lived. He paid both. A surety doesn't offer to pay. He is bound to it, and Christ was bound to His people before the world began. See Substitution, Active obedience, Passive obedience, Covenant of redemption, and Chapter 15. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -4226,6 +4298,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Work and wages.** Wages are a debt and not a favor (Romans 4:4), so a worker should be paid what he's owed, on time, and generously. God hears the cry of the one who was cheated (James 5:4). In America that includes a good tip. Salvation is the opposite of wages, a gift to the one *"that worketh not, but believeth"* (Romans 4:5). See Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Works-based religion.** Any teaching that makes something you do the reason God accepts you, or the way you get any part of salvation. Some men work to be saved. Others say they're saved by grace, and then they work for assurance, for holiness, for God's favor today, or for a higher place in heaven. It's the same mistake moved further down the road. Christ earned all of it, and it comes with Him. Paul asked, *"having begun in the Spirit, are ye now made perfect by the flesh?"* (Galatians 3:3). See Legalism, Assurance, Conditional time salvation, Progressive sanctification, Degrees of reward, and Chapters 7, 18, and 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
