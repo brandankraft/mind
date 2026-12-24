@@ -75452,6 +75452,388 @@
   ]
  },
  {
+  "term": "Adam created sinful",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Adam was created sinful (Chapter 11)",
+    "section": "Chapter 3",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Adam",
+   "Fall, the"
+  ]
+ },
+ {
+  "term": "Antitype",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The antitype is the same substance rendered at higher resolution",
+    "section": "Chapter 9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Types and shadows"
+  ]
+ },
+ {
+  "term": "Blameless",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A bishop then must be blameless",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "as far as the law went (Philippians 3:6)",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Elders"
+  ]
+ },
+ {
+  "term": "Earnest of the Spirit",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Which is the earnest of our inheritance",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "given the earnest of the Spirit in our hearts",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Sealing of the Spirit"
+  ]
+ },
+ {
+  "term": "Esse est percipi",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Berkeley said things exist because they are perceived.",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Berkeley, George"
+  ]
+ },
+ {
+  "term": "Eucharist",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Eucharist is a sacrifice, it says",
+    "section": "Chapter 10",
+    "edition": 2
+   },
+   {
+    "phrase": "in the old name for the meal",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Lord's Supper",
+   "Mass, sacrifice of the"
+  ]
+ },
+ {
+  "term": "Fate",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Predestination is just Greek fate with a Bible verse on it.",
+    "section": "Chapter 5",
+    "edition": 2
+   },
+   {
+    "phrase": "Fate never counted anybody's hair.",
+    "section": "Chapter 5",
+    "edition": 2
+   },
+   {
+    "phrase": "the Fate in Plato's myth who presides",
+    "section": "Chapter 13",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Fatalism",
+   "Predestination"
+  ]
+ },
+ {
+  "term": "Immanent act",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He made justification an immanent act in the mind of God",
+    "section": "Chapter 15",
+    "edition": 2
+   },
+   {
+    "phrase": "Gill called justification an immanent act of God",
+    "section": "Appendix I",
+    "edition": 2
+   },
+   {
+    "phrase": "John Gill taught that justification is an immanent act of God",
+    "section": "Appendix T",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Justification from eternity",
+   "Gill, John"
+  ]
+ },
+ {
+  "term": "Local realism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "For decades Einstein had bet on local realism.",
+    "section": "Appendix H",
+    "edition": 2
+   },
+   {
+    "phrase": "the world is not locally real",
+    "section": "Appendix H",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Bell's Theorem",
+   "Nonlocality"
+  ]
+ },
+ {
+  "term": "Methodists",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Even if they belong to a Methodist church",
+    "section": "Chapter 30",
+    "edition": 2
+   },
+   {
+    "phrase": "She was a Methodist all her life.",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Wesley, John",
+   "Denominations"
+  ]
+ },
+ {
+  "term": "Mortal sin",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "can lose it by mortal sin",
+    "section": "Chapter 15",
+    "edition": 2
+   },
+   {
+    "phrase": "The Catholic tradition has called it mortal sin since the Middle Ages",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Purgatory"
+  ]
+ },
+ {
+  "term": "Phenomenology",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "where the body knows before the mind articulates",
+    "section": "Appendix E",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pre-propositional information"
+  ]
+ },
+ {
+  "term": "Plausible deniability",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "is sovereignty with plausible deniability",
+    "section": "Chapter 1",
+    "edition": 2
+   },
+   {
+    "phrase": "is just sovereignty with plausible deniability",
+    "section": "Chapter 5",
+    "edition": 2
+   },
+   {
+    "phrase": "God gets plausible deniability.",
+    "section": "Chapter 7",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Permission (divine)"
+  ]
+ },
+ {
+  "term": "Pou sto",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Scripture as pou sto",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Van Til, Cornelius",
+   "Presuppositionalism"
+  ]
+ },
+ {
+  "term": "Presbyterians",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "a committee of the Orthodox Presbyterian Church wrote",
+    "section": "Chapter 19",
+    "edition": 2
+   },
+   {
+    "phrase": "was examined for ordination in the Orthodox Presbyterian Church",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "Presbyterians put a court over every church instead",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Elders",
+   "Denominations"
+  ]
+ },
+ {
+  "term": "Son of man",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "even so must the Son of man be lifted up",
+    "section": "Chapter 9",
+    "edition": 2
+   },
+   {
+    "phrase": "till they see the Son of man coming in his kingdom",
+    "section": "Chapter 27",
+    "edition": 2
+   },
+   {
+    "phrase": "until the Son of man be risen again from the dead",
+    "section": "Chapter 29",
+    "edition": 2
+   },
+   {
+    "phrase": "For the Son of man is Lord even of the sabbath day.",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Christology",
+   "Deity of Christ"
+  ]
+ },
+ {
+  "term": "Syllogism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "no man gets to overrule the Scripture with a syllogism",
+    "section": "Chapter 25",
+    "edition": 2
+   },
+   {
+    "phrase": "no syllogism ever went to a cross",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Clark, Gordon"
+  ]
+ },
+ {
+  "term": "Till death do us part",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "My wife and I spoke forever aloud together in April 2026.",
+    "section": "Chapter 29",
+    "edition": 2
+   },
+   {
+    "phrase": "in Middle English meant",
+    "section": "Appendix N",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Marriage",
+   "Sarum Use"
+  ]
+ },
+ {
+  "term": "Unregenerate",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "An unregenerate person hears the same gospel and rejects it",
+    "section": "Chapter 16",
+    "edition": 2
+   },
+   {
+    "phrase": "In the unregenerate, the firmware runs one set of boot parameters",
+    "section": "Chapter 17",
+    "edition": 2
+   },
+   {
+    "phrase": "external code running on unregenerate hardware",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Regeneration",
+   "Total depravity"
+  ]
+ },
+ {
   "term": "Testament of Job",
   "edition": 2,
   "locations": [

@@ -80,6 +80,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **"Believe in Jesus and do as you please" (Augustine's "love God and do what you will," restated for Christ)** -- Ch. 21, App. C
 
+- **Blameless (what is said of an elder, and of Paul under the law; never sinlessness)** -- App. A5, App. A9
+
 - **Bronze serpent (Numbers 21, type of Christ lifted up, John 3:14-15)** -- Ch. 9
 
 - **Calling out false gospels (biblical pattern vs. tribal performance; 1 Cor. 13 as diagnostic, Gal. 1 and 2 Tim. 2:25 as apostolic model, Diotrephes as counterfeit)** -- Ch. 30, App. L
@@ -211,6 +213,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Dreams (OS running without application-layer supervision)** -- App. A2, App. A11, App. A12
 
+- **Earnest of the Spirit (the down payment on the inheritance, Ephesians 1:13-14)** -- App. A4
+
 - **Effectual calling (absorbed into regeneration in MCT)** -- Ch. 15, App. A1, App. A10, App. E
 
 - **Ekklesia (Greek for "called-out assembly," not "the Lord's house")** -- Ch. 23
@@ -227,11 +231,15 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Eschatology of shame (fire as shame, felt wrath of God as uncovered exposure of the conscience under the undiverted gaze of God; the covering arc from Genesis 3:21 to Revelation 3:18)** -- Ch. 6, Ch. 28, App. A6
 
+- ***Esse est percipi* (Berkeley: to be is to be perceived)** -- App. J
+
 - **Eternal generation of the Son (rejected as Plotinian template imported into the Godhead)** -- App. A1, App. N (Costume 21), Ch. 6
 
 - **Eternal justification** -- see *Justification from eternity*
 
 - **Eternity (nature of, as absence of time)** -- Ch. 2, App. A1
+
+- **Eucharist (the old name for the Supper, meaning thanksgiving; Rome's sacrifice rejected)** -- Ch. 10
 
 - **Eutyches / Monophysitism (strict-sense doctrine that Christ's human nature was swallowed up by the divine; an actual heresy and historically distinct from Cyril's miaphysite position, despite the conflation in older polemics)** -- App. A1
 
@@ -254,6 +262,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **False implication (attributing positions the accused does not hold)** -- App. N (Costume 20), App. A10
 
 - **False teachers as "angels" (*angelos* = messengers)** -- Ch. 13, App. A2
+
+- **Fate (Greek and Stoic; how predestination differs from it)** -- Ch. 5, Ch. 13
 
 - **Father, eternal -- relation, not generation** -- Ch. 6, App. A1, App. N
 
@@ -349,6 +359,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Image of God (elect only)** -- Ch. 12, Ch. 17, App. A1, App. A9, App. I
 
+- **Immanent act (Gill's term for justification in the mind of God)** -- Ch. 15, App. I, App. T
+
 - **Immutability of God** -- Ch. 2
 
 - **Imprecatory Psalms (appropriate in mouths of the righteous)** -- Ch. 28
@@ -433,6 +445,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Monergism** -- Ch. 15, Ch. 16, Ch. 19, Ch. 30, App. B, App. M
 
+- **Mortal sin (Rome's category, rejected)** -- Ch. 15, App. A7
+
 - **Multiverses (rejected -- one Mind, one thought, one reality)** -- App. A12, App. H
 
 - **Name-calling / label-slapping (as Platonic critique method, compromiser / hyper / Gnostic etc.)** -- Prologue, Ch. 19, Ch. 30, Acknowledgments, App. A10 ("Slapping labels" section), App. I, App. K (Phil Johnson exchange), App. L (Bob's story), App. N (Costume 20 -- master diagnosis), Preface
@@ -486,6 +500,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Personally sinless Son who felt what sin produces (impeccability preserved while consequences borne)** -- Ch. 6, Ch. 30, App. A1
 
+- **Phenomenology (the study of experience as it is lived; Merleau-Ponty)** -- App. E
+
 - **Phenomenology of sin borne by Christ (felt weight of guilt and shame on a sinless conscience under total imputation)** -- Ch. 6, App. A1
 
 - **Plato, law of** -- Ch. 1, Ch. 5, Ch. 7, Ch. 10, Ch. 11, Ch. 13, Ch. 18, Ch. 30, App. M, App. N
@@ -499,6 +515,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Posse peccare (ability to sin, critique of)** -- Ch. 11, Ch. 13
 
 - **Postmillennialism (critique of)** -- Ch. 27
+
+- ***Pou sto* (Scripture as the place to stand, in Van Til)** -- App. I
 
 - **Prayer, theology of (under absolute sovereignty; ordained means God uses; the "prayer is meaningless" objection answered; see also Christian Life section)** -- Ch. 2, Ch. 5, Ch. 21, App. A9, App. A11, App. E, App. J
 
@@ -600,6 +618,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Sin, nature of** -- Ch. 1, Ch. 11, Ch. 14
 
+- **Son of man (Christ's name for Himself)** -- Ch. 9, Ch. 27, Ch. 29, App. A1
+
 - **Soul sleep (rejected; the intermediate state is conscious -- "today shalt thou be with me in paradise")** -- App. A3, App. A6
 
 - **Sovereignty of God** -- Prologue, Ch. 1, Ch. 2, Ch. 5, Ch. 7, Ch. 14, Ch. 21, Ch. 30, App. D, App. M
@@ -613,6 +633,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Substitutionary atonement / substitutionary work of Christ / Christ as surety (substitution as the architecture all atonement aspects sit inside)** -- Ch. 6, Ch. 14, Ch. 15, App. A1, App. A6, App. B, App. N
 
 - **Supralapsarianism** -- Ch. 5, Ch. 6, App. C, App. D, App. I
+
+- **Syllogism (its use and its limits)** -- Ch. 25
 
 - **Syllogism without Scripture (as Platonic critique method)** -- App. N (Costume 20)
 
@@ -649,6 +671,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Type / typology (Old Testament rendering of Christ at lower resolution; antitype is the higher-resolution rendering)** -- Ch. 9
 
 - **Unforgivable sin** -- App. A3
+
+- **Unregenerate, the (old firmware still running)** -- Ch. 16, Ch. 17, Ch. 19, Ch. 21
 
 - **"Upright" does not mean sinless (Ecclesiastes 7:29, Job 1:8)** -- Ch. 11
 
@@ -1361,6 +1385,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Merleau-Ponty, Maurice (*Phenomenology of Perception*, pre-reflective consciousness)** -- App. E
 
+- **Methodists** -- Ch. 30, App. A5, App. A10, App. I
+
 - **Miklosik, Craig** -- Acknowledgments
 
 - **Milton at the end of the fourteen-century lineage (did not invent the angelic-fall narrative; gave it its dominant literary form)** -- Ch. 13
@@ -1416,6 +1442,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Potts, Ian** -- Acknowledgments
 
 - **Poythress, Vern (information theory and theology)** -- App. J
+
+- **Presbyterians** -- Ch. 19, Ch. 25, App. A3, App. A5
 
 - **Price, Scott** -- Acknowledgments
 
