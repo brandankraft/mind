@@ -437,6 +437,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Bibile, Nick.** A preacher who came to Christ out of Buddhism and became a missionary in the Philippines. The gatekeepers around him made him wonder whether he had been saved before he understood the doctrines of grace. He warned them that "the doctrinal sword, which seeks to slay others, can destroy the one who wields it." See Gatekeeping, Doctrinal regeneration, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Bible translations.** Renderings of the Hebrew and Greek originals into other languages. In the framework, every translation is a rendering event: the same eternal Word rendered through the constraints of a new language and a new translator's firmware. Multiple translations read side by side form the walking-around view of the statue. No translation is THE Bible; all faithful translations are glasses through which the reader looks at what is underneath. The framework prefers the King James as a primary instrument while rejecting KJV-Onlyism. See Appendix A1 and Appendix N Costume 23.
 
 **Biblical theology.** The discipline that traces God's revelation as it unfolds across the storyline of Scripture, book by book and era by era. In the framework that unfolding is progressive rendering: the same eternal substance disclosed at rising resolution from Genesis 3:15 to the New Covenant, not new content but higher fidelity. See Progressive rendering, Typology, Covenant of grace, Systematic theology, and Chapters 8 and 9.
@@ -492,6 +498,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Boot parameters.** The deepest presuppositions installed in a person's subconscious, beneath conscious awareness. They determine how all incoming information is processed. In the unregenerate, the boot parameters are corrupt. In regeneration, the Spirit flashes the firmware and overwrites the boot parameters. See Chapters 16 and 25.
+
+<!-- ED2:START -->
+
+**Bostrom, Nick.** Swedish philosopher (born 1973) who argued in 2003 that we may well be living in a computer simulation. The framework says that he found the shape of something true and left out the Person who is thinking it. See Simulation hypothesis and Appendix G. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -688,6 +700,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Churchianity.** Devotion to the church as an institution, with its buildings, programs and officers, in the place where Christ belongs. A favorite word on the author's old forum. See Ekklesia, Two-class Christianity, Chapter 23, and Appendix N, Costume 7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Cicero.** Roman statesman and writer (106-43 BC). Augustine's Greek was weak, so much of what he knew of Plato came to him through Cicero and other Latin writers. See Augustine, Plato, and Appendix I. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1009,6 +1027,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Dennett, Daniel.** American philosopher (1942-2024) who argued that consciousness, as we picture it, is something of a trick the brain plays. See Eliminativism, Hard problem of consciousness, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Denomination.** A body of churches that gives up part of each church's authority to a common structure, usually named for a teacher, a practice or a form of government. The framework finds no such structure in the New Testament, where churches greeted one another, read one another's letters and helped one another's poor, and no church ruled another. Bob Higby called denominationalism heretical "by the very definition of heresy as schism." Paul's question to the parties at Corinth still stands: *"Is Christ divided?"* (1 Corinthians 1:13). See Connectionalism and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1137,6 +1161,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Dyer, Mary.** A Quaker hanged on Boston Common on June 1, 1660, because she kept coming back after the Puritans banished her. The book says, "Her judges had a better doctrine of election than she did, and they killed her." See Quakers, Puritans, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Dynamic equivalence.** The translation philosophy that renders the meaning of the original text in natural target-language idiom rather than matching the original word-for-word. Prioritizes comprehension. Examples include the NIV and the NLT. The framework holds this philosophy as differently faithful, not less faithful, than formal equivalence, and commends reading both together. See Appendix A1.
 
 <!-- ED2:START -->
@@ -1259,6 +1289,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Epicurus.** Greek philosopher (341-270 BC) who taught that the world is atoms, that the gods don't care about us, and that the good life is a quiet and pleasant one. Paul met his followers in Athens (Acts 17:18). See Materialism, Stoicism, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Episkopos.** See *Presbyteros / Episkopos*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1352,6 +1388,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Eusebius.** Bishop of Caesarea (c. 260-339) and the first great historian of the church. He sorted the books of the New Testament into the acknowledged and the disputed. He also wrote that Christ gave His church "two ways of life," one for the holy few and a lower one for people with families and trades. The framework uses his list and rejects his ladder. See Antilegomena, Homologoumena, Higher calling, Two-class Christianity, Chapters 22 and 26, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Euthanasia.** Ending a sick person's life on purpose to stop the suffering. The framework calls it sin, because a life is a thought that God is still thinking, and He sets the last day as surely as the first. *"His days are determined"* (Job 14:5). Refusing a machine and letting death come is a different thing, and so is medicine for pain. See Vitalism, Providence, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1462,6 +1504,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Fatherhood of God.** The first Person of the Trinity is named Father. Not as a metaphor borrowed from human fathers; the other way around. Human fatherhood is the rendering of the eternal substance at lower resolution (Ephesians 3:14-15). The Father is eternally Father by relation to the Son and adoption to the elect. See Appendix A1.
+
+<!-- ED2:START -->
+
+**Faustus of Riez.** A bishop in Gaul (died about 490) who made a priest named Lucidus take back his teaching on predestination. He held that grace helps a man who has already begun to reach for it. See Lucidus, Semi-Pelagianism, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Federal headship.** The doctrine (rejected in this book) that Adam served as the legal representative of all humanity, so that his sin is imputed to all his descendants. The framework holds that God creates each person sinful directly, without intermediary. See Chapters 7 and 11.
 
@@ -1634,6 +1682,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Fudge, Edward.** American theologian and lawyer (1944-2017) whose *The Fire That Consumes* built the modern case that the wicked are finally destroyed. The framework says that his destruction texts carry more weight than the immortal soul ever did, and that they land on the curse and on death. They never reach the thought that God goes on thinking. See Annihilationism, Second death, Two-consequences position, and Chapter 28. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Fulgentius.** North African bishop (about 462-533) who defended Augustine's teaching on grace after Augustine was gone. Gottschalk read him so much that his friends called him by the name. See Augustine, Gottschalk of Orbais, and Chapter 5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1995,6 +2049,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Hincmar.** Archbishop of Reims (806-882) who kept Gottschalk locked in a monastery for about twenty years. When Gottschalk lay dying, Hincmar would give him communion only if he recanted, and he wouldn't. See Gottschalk of Orbais, Rabanus Maurus, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Hinduism.** The family of religions that grew up in India. Some Hindus teach that the soul is God and only has to wake up to it. Others, such as Ramanuja and Madhva, taught a personal Lord who loves souls that aren't Himself. Nearly all of them teach that the soul had no beginning and is born again and again according to its deeds. The framework agrees that mind comes before matter. It says that the soul had a beginning, and that Christ pays the debt that karma never can. See Advaita Vedanta, Karma, Maya, and Appendices A9 and J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2315,6 +2375,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**James, William.** American philosopher and psychologist (1842-1910). He noticed that we often know a thing at the edge of the mind before we can say it. The book names him among those who came close to pre-propositional information. See Pre-propositional information and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Jansen, Cornelius.** See *Jansenism*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2419,6 +2485,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Katharina von Bora.** The runaway nun (1499-1552) who married Martin Luther in 1525. She ran the farm, the brewery, and a house full of students, and she kept the Reformation fed. The book calls their marriage a living answer to the shame that the church had hung on marriage and on women. See Luther, Martin, One-flesh union, and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Kelly, William.** Irish-born writer of the Plymouth Brethren (1821-1906) who edited Darby's works. He denied that Darby got the rapture from Edward Irving's church. See Darby, John Nelson, Irving, Edward, and Appendix A6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2495,6 +2567,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**LaHaye, Tim.** American pastor and writer (1926-2016). With Jerry Jenkins he wrote the *Left Behind* novels, which taught the secret rapture to millions of people who never opened a book of theology. See Pretribulation rapture, Dispensationalism, Lindsey, Hal, and Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Lake of fire.** The final judgment in Revelation, which John calls *"the second death"* (Revelation 20:14). The framework doesn't read it as a place away from God. It is the presence of the Lamb, as it comes to people who were never reconciled to Him. The wrath is measured, and it ends when every sin has been paid for. The shame doesn't end. The devil and his angels are kept there forever. See Second death, Two-consequences position, Hell, and Chapter 28. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2516,6 +2594,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Laying on of hands.** A Jewish custom that the apostles kept. The priest laid his hands on the sacrifice, and John Gill saw in it a picture of sin imputed to Christ. In Acts it goes along with healing, with sending men out, and with the giving of the Holy Ghost at Samaria and Ephesus. In this book it confirms what God has done and passes nothing along, and believers are free to do it or not. See Imputation, Apostolic succession, and Appendix A5, On the Laying On of Hands. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Lee, Ann.** Leader of the Shakers (1736-1784), who brought them from England to America. Her followers believed that Christ had made His second appearing in her. See Shakers and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2630,6 +2714,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Low grace.** See *High grace*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Lucidus.** A priest in Gaul who taught, around the year 473, that God predestined some to life and others to death, and that Christ didn't die for the lost. His bishop made him take it back. He shows that the doctrine didn't begin with Calvin. See Faustus of Riez, Double predestination, and Chapter 5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2808,6 +2898,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Mercy seat.** See *Hilasterion*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Merleau-Ponty, Maurice.** French philosopher (1908-1961) who taught that the body knows its way around before the mind puts anything into words. See Phenomenology, Pre-propositional information, and Appendix E. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3443,6 +3539,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Polanyi, Michael.** Hungarian-born chemist and philosopher (1891-1976) who said that "we know more than we can tell." You can pick a friend's face out of a crowd and not be able to say how. The book calls him the closest philosopher to what it means by pre-propositional information. See Pre-propositional information, Propositionalism, and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Polycarp.** Bishop of Smyrna and martyr in the second century. Jerome claimed him for the perpetual virginity of Mary. See Jerome, Perpetual virginity of Mary, and the Foreword. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3663,6 +3765,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Quesnel, Pasquier.** French priest (1634-1719) whose notes on the New Testament taught that God surely saves everyone He means to save, and that ordinary people should read the Bible. In 1713 the pope condemned 101 sentences from the book, those two among them. See Jansenism, Papacy, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Quietism.** The seventeenth-century Catholic teaching of Miguel de Molinos, Madame Guyon and Archbishop Fénelon that the soul should become wholly passive in prayer, asking for nothing, even its own salvation, and wait for God to move it. Rome condemned Molinos in 1687 and Fénelon's *Maxims of the Saints* in 1699. See Appendix A4.
 
 <!-- ED2:END -->
@@ -3683,7 +3791,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Rabanus Maurus.** Abbot of Fulda and later archbishop of Mainz (about 780-856). He kept Gottschalk a monk against his will and presided when the synod at Mainz condemned him. See Gottschalk of Orbais, Hincmar, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Racism.** Looking at what God authored and deciding one was authored better. Rejected. God made all nations of one blood (Acts 17:26), and Christ redeemed His people out of every one of them (Revelation 5:9). The two seeds are spiritual and have nothing to do with race: Jacob and Esau were twins. See Seed of the serpent / Seed of the woman, Chapter 12, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Ramanuja and Madhva.** Two Hindu teachers of southern India, in the eleventh and thirteenth centuries, who said that the soul is not God. They taught a personal Lord who loves souls distinct from Himself. The framework says that Ramanuja came closer to its own teaching than anyone else in India, though he believed that the soul never had a beginning. See Hinduism, Advaita Vedanta, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4046,6 +4166,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Sempiternal.** Lasting forever in time, without beginning or end. Sempiternalism is the view that God goes through time as we do and has always been in it. The framework rejects it. Time is a creature, and God thinks all of it at once. The phrase "eternity past" usually carries the sempiternal picture without meaning to. See Eternality, Time as a creature, Boethius, and Chapter 2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Seneca.** Roman Stoic (about 4 BC-AD 65) who wrote that fate leads the willing and drags the unwilling. The framework answers that nobody was ever loved by fate. See Stoicism, Fate, and Chapter 5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4670,6 +4796,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Vivekananda, Swami.** Hindu monk (1863-1902) who brought Vedanta to America at the World's Parliament of Religions in Chicago in 1893. He said that the soul was never created and that it is a sin to call a man a sinner. The framework answers that God made us, and that Christ came to save sinners, so the word he called a libel is the one the Savior came looking for. See Advaita Vedanta, Karma, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Voltaire.** French writer (1694-1778) who mocked the idea that this is the best of all possible worlds. In his story *Candide*, a teacher keeps saying so while everything falls in on them. See Best of all possible worlds, Leibniz, Gottfried, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
