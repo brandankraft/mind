@@ -433,7 +433,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Body of Christ.** Paul's name for the church: *"For as the body is one, and hath many members... so also is Christ"* (1 Corinthians 12:12). The Spirit puts a person into it when He gives him life. No card, class, or vote does that. Every member has something to do, and a meeting where one man does everything leaves most of the body sitting still. See Participatory ecclesiology, *Ekklesia*, Union with Christ, and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Boethius.** Roman statesman and Christian philosopher (c. 480-524), steeped in Plato and Aristotle. He set sempiternity, time that never stops, beside eternity, God's unmoving present, and he called eternity "the possession of endless life whole and perfect at a single moment." See Sempiternal, Eternality, and Chapter 2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Book of life.** God's own list of His people. Their names were in it *"from the foundation of the world"* (Revelation 17:8), before any of them had done anything. No name is added when someone believes, and none is erased when a believer sins. Nobody on earth can read it, so we treat every person as somebody whose name may be there. See Election, Great white throne judgment, Investigative judgment, and Appendix A6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -609,6 +621,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Church discipline.** What the church does when a brother sins and won't turn from it. Christ gave the steps in Matthew 18: go to him alone, then with one or two others, and then tell the church. The whole body does this, and it doesn't take a pastor to begin it. The goal is to get him back: *"if he shall hear thee, thou hast gained thy brother"* (Matthew 18:15). See Gatekeeping, Keys of the kingdom, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Churchianity.** Devotion to the church as an institution, with its buildings, programs and officers, in the place where Christ belongs. A favorite word on the author's old forum. See Ekklesia, Two-class Christianity, Chapter 23, and Appendix N, Costume 7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -688,6 +706,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Communion of saints.** The fellowship shared by all who are in Christ, living and dead, across every age. The framework grounds it not in institutional membership but in the personal covenants of love that hold the whole creation together: the saints are one because they are held by one Mind in one covenant. The gatekeeper polices the door; the communion of saints is the household of faith that was always one body, the two seeds finally separated and the family gathered at the feast. See Personal covenants of love, Participatory ecclesiology, Marriage supper of the Lamb, Gatekeeping, and Chapters 23 and 30.
 
 **Community Rule (1QS).** The foundational legal and theological scroll of the Qumran community, dating to roughly the second century BC. Its predestinarian confessions (*"All that is now and ever shall be originates with the God of knowledge... a destiny impossible to change"*; *"Surely justification is of God"*) read like sovereign grace theology written two centuries before Christ. One of the principal Dead Sea Scrolls the framework cites as evidence that this is the original Hebrew theology. See Dead Sea Scrolls, Hodayot, Teacher of Righteousness, and Appendix F.
+
+<!-- ED2:START -->
+
+**Compartmentalization.** Bob Higby's name for filing one part of the truth where it can't touch the rest. A confession may state the gospel well in one chapter and take it back in another, and nobody notices because the two are never read together. He said it of progressive sanctification, which calls justification finished and holiness unfinished, when Christ is both. See Progressive sanctification, Paradox theology, Chapter 18, and Appendix M. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Compatibilism.** The attempt to reconcile determinism with a real human freedom. The framework neither claims the label nor needs it, having surrendered libertarian free will long ago and on purpose. It diagnoses the Pharisees' fate-and-free-will synergism, mirroring the Stoic determinism of their age, as the very corruption that diluted Hebrew sovereignty. Its own category is not compatibilism but authorship: the character genuinely thinks, deliberates, and chooses inside the Author's continuous thinking. The will is real; it is simply never independent of the Mind that thinks it. See Determinism, Sovereignty, Stoicism, Character (in the rendering), and Chapters 5 and 11 and Appendix J.
 
@@ -829,6 +853,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Day of Atonement.** The one day each year when Israel's high priest went into the Most Holy Place with blood for the people's sins (Leviticus 16). There were two goats. One was killed, and the other carried the people's sins away into the wilderness. Christ is both of them. He satisfied God's wrath, and He took our sins away. He did it once, and then He sat down. See Expiation, Propitiation, Mercy seat, and Chapter 9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Days of creation.** See *Yom*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -856,6 +886,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Definite atonement.** See *Particular redemption*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Degrees of reward.** The teaching that believers will get higher or lower places in heaven for what they did here. Rejected. The reward is Christ, and every one of His people gets all of Him: *"The LORD is the portion of mine inheritance"* (Psalm 16:5). They all stand in one righteousness, which is His, so there's nothing to rank them by. See Positional sanctification, Practiced righteousness, Work and wages, and Appendix A3. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2211,6 +2247,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Knowledge-Calvinist.** The book's name for a man who trusts his own understanding of grace. The Arminian says, "I chose God." The knowledge-Calvinist says, "I understood God correctly," and he doubts that anyone who explains it badly can be saved. Both of them add something of their own to what Christ did. The author started out as a freewiller, and later he flirted with this one, so he writes about both from close up. See Gospelism, Freewillism, Notitia, assensus, fiducia, Gatekeeping, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Knox, John.** Scottish Reformer (c. 1514-1572) who held the historicist reading of Revelation. See Historicism and Chapter 27. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2408,6 +2450,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Malebranche, Nicolas.** See *Occasionalism*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Man of sin.** Paul's name for one who sets himself up in the temple of God and comes *"with all power and signs and lying wonders"* (2 Thessalonians 2:9). Many Christians are waiting for one man at the end of the world. The framework reads him with John, who wrote, *"even now are there many antichrists"* (1 John 2:18). He has come many times, wherever a man or a system sits down in God's place and demands what belongs to God. Paul also says who sends the delusion that goes with him. God does, and His elect won't be fooled for good. See Antichrist, Great apostasy, Historicism, Chapter 27, and Appendix A6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2783,6 +2831,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Old man and new man.** Paul's names for what a believer was in himself and what the Spirit made him. In this book they are the old firmware and the new firmware. Until he dies, a believer has both, and they fight. The new man is who he really is now, and at the resurrection the old man is gone for good. See Firmware, Sarx, Wretched man, the, and Chapters 16 and 17. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Old School Baptists.** The American Baptists who refused the mission boards and societies of the early 1800s, later called Primitive Baptists. Their stand is set out in the Black Rock Address of 1832, and Gilbert Beebe's *Signs of the Times* was their paper. See Black Rock Address, Beebe, Gilbert, Trott, Samuel, Eternal vital union, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3021,7 +3075,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Platonism.** The philosophical system of Plato and his heirs. Mind is hierarchical, the invisible forms are more real than the visible instances, the body is lower than the soul, and the supreme good cannot author evil. The framework identifies Platonism as the inherited floor under Western theology since the Patristic era, and Appendix N as its diagnostic catalogue. See Law of Plato, Costume (Platonic), Platonic floor, and Appendix N.
 
+<!-- ED2:START -->
+
+**Plausible deniability.** Being able to say, "I didn't do it," when you did. The book uses it for the word *permission*. If God knew that the fall would happen, could have stopped it, and chose not to, then saying that He only permitted it gives Him an alibi He never asked for. He says, *"I make peace, and create evil"* (Isaiah 45:7). See Permission / Permissive will, Authorship, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Plotinus / Neoplatonism.** Third-century philosopher whose hierarchical emanation system (the One, the Nous, the World-Soul) became the structural template the early Christian theologians used to articulate the Trinity. The framework's diagnosis in Appendix N treats Plotinus as the proximate source of much Platonic infection in Christian theology, including eternal generation. See Appendix A1 and Appendix N.
+
+<!-- ED2:START -->
+
+**Plural eldership.** A church led by several elders and never by one man. Every church in the New Testament that names its elders has more than one. Elders are older believers who care for the flock from inside it, and no one of them has to carry it alone. The framework finds no single pastor over a church anywhere in the New Testament. See Elder, Participatory ecclesiology, Clergy and laity, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Pneuma.** Greek for spirit or breath. The "spiritual body" (1 Corinthians 15:44) is animated by the pneuma, the Spirit, the new firmware. Distinguished from psyche. See Chapter 29.
 
