@@ -2113,7 +2113,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 12:22-24 - Ch. 23 (Ed. 2)
 - Hebrews 12:28-29 - App. A10 (Ed. 2)
 - Hebrews 13:2 - App. A5 (Ed. 2)
-- Hebrews 13:4 - App. A6, App. N
+- Hebrews 13:4 - App. A6, App. A7 (Ed. 2), App. N
 - Hebrews 13:5 - App. A10 (Ed. 2)
 - Hebrews 13:8 - Ch. 2, Ch. 18
 - Hebrews 13:10 - App. A5
