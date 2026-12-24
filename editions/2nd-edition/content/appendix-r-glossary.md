@@ -157,7 +157,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Anathema.** Greek, a thing given over to God's curse. Paul said it of anyone who preached another gospel: *"let him be accursed"* (Galatians 1:9). He was talking about men who told Gentile believers that they had to add the law to Christ. Church councils took up the word, and Trent used it against the gospel of the Reformers. The framework doesn't aim it at a brother who believes the gospel and explains it badly. See Heresy, Judaizers, Gatekeeping, and Chapters 5 and 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Anatta.** Pali, "not-self." The Buddha's teaching that there is no lasting self in a person, only a stream of passing states. The framework rejects it. The self is a thought the Author thinks on purpose and keeps: *"I have called thee by thy name; thou art mine"* (Isaiah 43:1). See Nirvana, Karma, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Angel of the LORD.** The one who appears in the Old Testament, speaks as God, and is called God. He told Hagar, *"I will multiply thy seed exceedingly"* (Genesis 16:10), and He spoke to Moses from the burning bush. The framework teaches that He is no created angel. He is Christ, God stepping into His own story for a moment, before He was born into it to stay. See Theophany, Incarnation, Chapter 6, and Appendix A2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -717,6 +729,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Conversion.** The moment a sinner turns to Christ and knows it. Regeneration happens beneath awareness, and conversion is what it looks like when it comes to the surface. The man really turns, and he finds out afterward who turned him: *"turn thou me, and I shall be turned"* (Jeremiah 31:18). It isn't the moment God began to love him or stopped being angry with him, because His people were justified from eternity. See Regeneration, Justification from eternity, Repentance, and Chapters 2 and 16. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Coptic Orthodox Church.** The ancient church of Egypt, which traces itself to the evangelist Mark and is led by the Pope of Alexandria. It is one of the Oriental Orthodox churches, which parted from the rest after the Council of Chalcedon in 451. The framework honors its fathers Athanasius and Cyril, who defended the deity of Christ, and it holds that the Copts and the Chalcedonian churches confess the same Christ in different words. It parts with the Coptic church where it parts with Rome and Constantinople: on the sacraments, the intercession of the saints, icons, relics and Holy Tradition. See Oriental Orthodox, Cyril of Alexandria, Eastern Orthodox Church, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -844,6 +862,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Demonology.** The doctrine of evil spirits. The framework holds the demonic real but never independent: demons are not God's enemies but His instruments, malware quarantined and used, never a rival kingdom God must defeat in a fair fight. Satan is a tool in the hand of God, not a party with rights. See Angelology, Seed of the serpent / Seed of the woman, Quarantined, Ransom theory of atonement, and Appendix A2.
+
+<!-- ED2:START -->
+
+**Demons.** Evil spirits, the devil's angels. They are real, and Christ cast them out of real people. The framework teaches that they never were good angels who rebelled. God made them evil for His own purposes, and they do only what He ordained. A demon can trouble a believer from outside, but it can't possess him, because the Spirit already lives there. See Demonology, Satan, Quarantined, and Appendix A2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1121,6 +1145,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Essenes.** One of the three Jewish parties that Josephus described, along with the Pharisees and Sadducees. He wrote that they *"affirm, that fate governs all things, and that nothing befalls men but what is according to its determination."* Most scholars think that they were the community at Qumran, who copied and hid the Dead Sea Scrolls. The scrolls never use the name, and a few scholars disagree, but the belief is there in their own words: God made the righteous and the wicked, and His plan can't be changed. The framework hears in them the older Hebrew faith, from before Greek ideas of free will softened it. See Dead Sea Scrolls, Community Rule (1QS), Josephus, Pharisees, and Appendix F. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Eternal conscious torment (ECT).** The traditional doctrine that the wicked suffer conscious punishment forever without end. Also called eternal conscious punishment. The framework partially affirms and partially rejects this. The measured curse of the law ends when the payment is complete. But the eternal shame and exposure of Daniel 12:2 continues forever. The framework's position is neither traditional ECT nor annihilationism but a third option derived from the sentence. See Chapter 28.
 
 **Eternal generation.** The classical Nicene doctrine that the Son is eternally begotten of the Father within the divine essence. Rejected by the framework as a Plotinian hierarchical structure imported into the Godhead. The framework affirms the full deity of the Son and the eternal distinction of the persons but locates the distinction in eternal activities and relations, not in ontological derivation. See Appendix A1.
@@ -1363,6 +1393,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Foreknowledge.** God's knowing His people before the world was made. Many Christians take it to mean that He looked ahead and saw who would believe. Scripture doesn't say that He foreknew what they would do. It says, *"whom he did foreknow"* (Romans 8:29). He knew them, the way He knew Jeremiah before He formed him, and He knows what will happen because He wrote it. See Predestination, Election, Middle knowledge, and Chapters 5 and 11. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Fortner, Don.** Sovereign grace Baptist preacher (1950-2020), pastor of Grace Baptist Church in Danville, Kentucky, for forty years, and author of *Basic Bible Doctrine* and the *Discovering Christ* commentaries. He rejected common grace, the offer and progressive sanctification, and held justification from the Father's decree in eternity. What puts him on the other side of Chapter 30 from this book is what he said about the people who believe free will. "Others may overlook the blasphemous heresies of freewillism as 'a minor error in doctrine,' and embrace freewillers as brethren, if they like," he wrote. "All who preach it are false prophets. And all who believe it are lost in the darkness of that Satanic delusion." This book calls free will a false doctrine too, and still calls the man who rests on Christ while he is confused about it a brother. Appendix A5 answers him on women deacons and on one-man rule. See Common grace, Justification from eternity, Appendices I and A5, and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1462,6 +1498,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Generational curse.** The teaching that a Christian can be under a curse, or a spirit, handed down from his ancestors until somebody breaks it. The framework rejects it. God told Israel that the son doesn't bear the iniquity of the father (Ezekiel 18:20), and Christ was made a curse for His people (Galatians 3:13). Habits and weaknesses do run in families, in the operating system and the hardware, but firmware isn't inherited. See Inherited guilt, Firmware, Curse of the law, and Appendix A2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Gentiles.** Everybody who isn't a Jew. For a long time God gave His word to Israel, and the first Christians expected Gentiles to become Jews in order to follow Christ. Paul said no. In Christ there is one people, *"neither Jew nor Greek"* (Galatians 3:28), saved the same way and on the same terms. See All Israel, Judaizers, Dispensationalism, Chapter 9, and Appendix A6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1631,6 +1673,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Heaven.** Life in the open presence of God, with nothing left in His people to come between them. A believer who dies is with Christ that same day. After the resurrection he lives in a body, on this creation made new, at a feast. The framework teaches that heaven and hell are one reality, the presence of the Lamb, received by two kinds of people. What it will feel like, nobody knows. See New heavens and new earth, Intermediate state, Hell, and Chapters 28 and 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Hegel, G. W. F.** German philosopher (1770-1831) who taught that an Absolute Spirit becomes aware of itself through history. The framework rejects it. That Spirit is no Person, and it never loves anyone. His system became the backbone of liberal Protestant theology, and the Reformed world threw out idealism along with him. See Idealism, Operational idealism, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1708,6 +1756,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Hilasterion.** Greek, "propitiation" or "mercy seat." Paul uses it of Christ: *"Whom God hath set forth to be a propitiation through faith in his blood"* (Romans 3:25). Hebrews uses the same word for the golden lid of the ark: *"the cherubims of glory shadowing the mercyseat"* (Hebrews 9:5). The mercy seat is where the blood was sprinkled on the Day of Atonement, and Christ is that place. Related words are *hilaskomai* (Luke 18:13, *"God be merciful to me a sinner"*) and *hilasmos* (1 John 2:2). See Propitiation, Expiation, Kaphar / Kippur, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Hireling.** A man who tends the sheep for what he gets out of it. *"The hireling fleeth, because he is an hireling, and careth not for the sheep"* (John 10:13). He doesn't always run from the wolf. Sometimes he never notices that the sheep are gone. Not every paid pastor is a hireling, but a salary can make it hard for a man to tell the people who pay him the truth. See Elder, Preaching, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1967,6 +2021,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Intermediate state.** Where the dead are between death and the resurrection. They are awake. Paul says that to be *"absent from the body"* is to be *"present with the Lord"* (2 Corinthians 5:8), and Christ told the thief, *"To day shalt thou be with me in paradise"* (Luke 23:43). For the believer it is far better than this life, but it isn't the end, because he doesn't have his new body yet. The reprobate are already in torment. See Soul sleep, Purgatory, Resurrection, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Investigative judgment.** The Seventh-day Adventist teaching that in 1844 Christ began to examine the records of everybody who ever believed on Him, to show who is worthy of the kingdom. Rejected. God justified His people before the world began, and He never has to look into their case again. Ellen White also taught that the scapegoat of Leviticus 16 stands for Satan, but Christ is the one who carried His people's sins away. See Justification from eternity, Intercession, Final judgment, Expiation, Chapter 9, and Appendix A3. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2038,6 +2098,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Joy.** A fruit of the Spirit (Galatians 5:22) that rests on what Christ finished. In the framework it comes up from the new firmware, and it can be there at the same time as sorrow (2 Corinthians 6:10). It isn't the same thing as being cheerful. See Three channels to the conscious mind and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Judaizers.** Teachers in the first churches who said that Gentile believers had to be circumcised and keep the law of Moses. They preached Christ plus something. Paul wrote Galatians against them: *"if ye be circumcised, Christ shall profit you nothing"* (Galatians 5:2). The framework finds the same mistake wherever a believer is sent back to the law to be made acceptable or holy. See Legalism, Anathema, Third use of the law, and Chapters 20 and 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2160,6 +2226,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Ladder, the.** The picture of holiness as a climb toward God, traced from Plato's *Symposium* to the monks and on to progressive sanctification. The framework rejects the climb, because Christ came down and is Himself the sanctification of His people. See Progressive sanctification, Chapter 18, and Appendix N, Costume 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Lake of fire.** The final judgment in Revelation, which John calls *"the second death"* (Revelation 20:14). The framework doesn't read it as a place away from God. It is the presence of the Lamb, as it comes to people who were never reconciled to Him. The wrath is measured, and it ends when every sin has been paid for. The shame doesn't end. The devil and his angels are kept there forever. See Second death, Two-consequences position, Hell, and Chapter 28. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2454,6 +2526,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Midtribulation rapture.** The variant holding that the church is caught up midway through the seven-year tribulation. The framework rejects it with the other rapture schemes: there is no secret catching-away separated from the one visible return, and no seven-year tribulation to bisect. See Pretribulation rapture, Posttribulational rapture, Great tribulation, Second coming of Christ, and Appendix A6.
+
+<!-- ED2:START -->
+
+**Millennium.** Latin for a thousand years, the reign of Christ in Revelation 20. Some Christians expect it on earth after He returns, and others expect a golden age before He returns. The framework says it is now. The number is a symbol for the whole time between His first coming and His second, and He is already reigning from the right hand of the Father. See Amillennialism, Premillennialism, Postmillennialism, and Chapter 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2861,6 +2939,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Pharisees.** The strictest religious party among the Jews in Christ's day. They knew the Scriptures, tithed on their garden herbs, and missed the Messiah standing in front of them. They taught fate and free will together, which the framework traces to Greek philosophy. Christ was gentle with sinners and hard on these men, because they *"shut up the kingdom of heaven against men"* (Matthew 23:13). A man can do the same thing with sound doctrine. See Gatekeeping, Legalism, Sadducees, and Chapters 9 and 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Philo.** Jewish philosopher of Alexandria (c. 20 BC-c. AD 50) who used the word *Logos* during the lifetime of Jesus. The framework says that John got his Word from Genesis. See Logos and Chapter 1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2935,6 +3019,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Prayer.** Talking with God, who already knows what you'll say. Prayer doesn't change His mind. He ordained the prayer and the answer together, and He uses the one to bring the other. *"Your Father knoweth what things ye have need of, before ye ask him"* (Matthew 6:8). So why ask? The asking is the communion, and the communion is the point. See Providence, Intercession, Prayers of the lost, and Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Prayers of the lost.** God knows every word that a wicked man prays, and He isn't pleased with the man or his prayer. That is what *"God heareth not sinners"* means (John 9:31). When such a man gets what he asked for, it is common bounty and not favor. Cornelius prayed and was heard because God had already quickened him. Every man owes God thanks for his existence. See Common bounty, Duty faith, and Appendix A9. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2960,6 +3050,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Preceptive will / Will of precept.** God's expressed commands to creatures, distinguished from His decretive will (His eternal determination of all events). The preceptive will is often disobeyed, because creatures resist commands; the decretive will always comes to pass, because it IS the rendering. Both are God's will at different registers. This is not the Arminian or "two wills" attempt to soften unconditional election, which the framework rejects: God has one will, expressed at two levels. See Decretive will / Will of decree, Decree, Sovereignty, Chapter 5, and Appendix A3 (On the Two Wills of God).
+
+<!-- ED2:START -->
+
+**Predestination.** God's decision, before the world was made, of everything that would ever happen in it, including who would be saved. He didn't look ahead to see what people would choose. He wrote the story, and He *"worketh all things after the counsel of his own will"* (Ephesians 1:11). Fate has no face. This is a Father choosing His children, *"unto the adoption of children by Jesus Christ to himself"* (Ephesians 1:5). See Absolute predestination, Double predestination, Election, Fate, and Chapter 5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Premillennialism.** The position (rejected) that Christ will return before a literal thousand-year reign. Puts the visible before the invisible. See Chapter 27.
 
@@ -3143,6 +3239,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Reprobation / the reprobate.** The eternal decree of God to pass by certain individuals in His saving purpose and to author them for the display of His justice. In the framework, the reprobate bear the image of the serpent, operate on corrupt firmware without firmware flash, and are accountable for their sin though not responsible to believe a gospel never intended for them. Distinguished from damnation (the execution) and condemnation of the gospel (the eternal shame). See Equal ultimacy, Two seeds, Condemnation of the gospel, and Chapters 5 and 12.
 
+<!-- ED2:START -->
+
+**Resurrection.** The raising of the body from the dead, Christ's first and then everyone's at the last day. He rose in flesh and bones, ate fish, and still had the scars. The framework says that nothing was added to His body. The limits were taken off, and His people will be raised like Him. *"It is sown in weakness; it is raised in power"* (1 Corinthians 15:43). See Glorification, Higher resolution rendering, Second coming of Christ, and Chapter 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Revealed will.** A term used two ways, and the framework accepts only one. In its sound sense it names the preceptive will -- God's commands, revealed in Scripture, telling creatures their duty. In the "two wills" theory it names something else: God's supposed desire that all men be saved, set against the decretive will that saves only the elect. The framework rejects that second sense outright; it makes God a frustrated lover at war with Himself. God has one will, expressed at two levels (decree and precept), never two wills pulling in different directions. See Preceptive will / Will of precept, Decretive will / Will of decree, Permission / Permissive will, and Appendix A3 (On the Two Wills of God).
 
 <!-- ED2:START -->
@@ -3247,6 +3349,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Sadducees.** The priestly party among the Jews in Christ's day. They said that there is no resurrection (Matthew 22:23). Josephus says that they left everything to free will. They tried to trap Jesus with a riddle about a woman who had seven husbands, and He answered them out of Moses: *"God is not the God of the dead, but of the living"* (Matthew 22:32). The framework reads His answer about marriage in that setting, as an answer to their riddle. See Levirate marriage, Isangeloi, Pharisees, and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Sanctification.** See Positional sanctification and Continuous sanctification.
 
 <!-- ED2:START -->
@@ -3272,6 +3380,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Sarx.** Greek, "flesh." It can mean the body with no sin in view: *"the Word was made flesh"* (John 1:14). Paul also uses it for the old nature still at work in the believer: *"in me (that is, in my flesh,) dwelleth no good thing"* (Romans 7:18). In the framework that flesh is the old firmware, still running in the house while the new man hates it (Chapter 18). See Firmware, Wretched man, the, Positional sanctification, and Chapter 18. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Satan.** The devil, the tempter and accuser. He is a creature, and God made him what he is. The framework rejects the story that he was a good angel who fell through pride. He has never been God's rival. He is a tool in God's hand, and he does nothing to Job or anyone else that God didn't ordain. Christ bound him so that he can't keep the gospel from the nations, and he ends in the lake of fire. See Lucifer myth, Demonology, Seed of the serpent / Seed of the woman, Chapter 13, and Appendix A2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3705,6 +3819,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Tithing.** Giving a tenth. It belonged to the law God gave Israel at Sinai, and Christ is the end of that law, so no believer owes it. Abraham gave a tenth once, from the spoils of a war, and nobody commanded him to. A Christian gives *"as he purposeth in his heart... not grudgingly, or of necessity: for God loveth a cheerful giver"* (2 Corinthians 9:7). A church that demands a tithe has put its people back under the law. See Stewardship, Mosaic covenant, Liberty (Christian), and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Tolerant Calvinist.** The gatekeeper's label for a Calvinist who calls some Arminians brothers. In the gatekeeping scheme he is unregenerate too, and in time so is anyone who won't condemn him. The framework reads the label as the gate itself at work. See Carpenterism, Gatekeeping, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3978,6 +4098,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Worship.** In the framework, the whole life oriented toward the Author. Not a Sunday activity, not a musical genre, not a posture. Worship is every frame of the filmstrip lived as thought-inside-thought with the Thinker. The gathered ordinance participates in worship; it does not exhaust it. The sharpest doctrine produces the freest worship. See Chapter 10, Chapter 23, and Appendix A5.
+
+<!-- ED2:START -->
+
+**Wrath of God.** God's holy anger against sin, really poured out. It never rested on His elect. It was always on Christ in their place, and the cross showed it. The reprobate bear their own, each according to his sins and the light he had, and it ends when the account is paid. God isn't reluctant about it: He is *"willing to shew his wrath, and to make his power known"* (Romans 9:22). See Propitiation, Common wrath, Two-consequences position, and Chapters 15 and 28. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
