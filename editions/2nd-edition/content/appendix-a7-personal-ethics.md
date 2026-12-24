@@ -325,9 +325,9 @@ And that is exactly why this is so dangerous, because the framework's own logic 
 
 So here is the honest test, and it is severe. Did you actually make a covenant, or did you call a feeling a covenant because the feeling wanted access to the body?
 
-A real covenant is not a private thought. It is not a romantic declaration. It is not "I love you and I always will." A real covenant is public. It is witnessed. It is ratified in front of the community that will hold you to it. It is announced to the world so that the world knows you have bound yourself to another human being for life, and it strips you of the privacy to walk away without consequence. That is what Isaac's public act of taking Rebekah into his tent was in his culture. That is what the ketubah was in Jewish marriages. That is what the wedding in every Christian tradition since has tried to preserve. The covenant is intrinsically public, because covenant without witness is indistinguishable from sentiment.
+A real covenant is not a private thought. It is not a romantic declaration. It is not "I love you and I always will." A real covenant does not hide. It wants witnesses. It is ratified in front of the community that will hold you to it. It is announced to the world so that the world knows you have bound yourself to another human being for life, and it strips you of the privacy to walk away without consequence. That is what Isaac's public act of taking Rebekah into his tent was in his culture. That is what the ketubah was in Jewish marriages. That is what the wedding in every Christian tradition since has tried to preserve. God is the first witness of every marriage (Malachi 2:14), and He knows a covenant from a sentiment. The rest of us can't tell them apart until the covenant is spoken in public, and a real one is willing to be.
 
-A private claim of covenant between two young people, made in a car or a dorm room or a bedroom, is not a covenant. It is an intention. It is a promise. It may even be sincere. But it has not been ratified in front of God's people or the community that will enforce it. And the reason that matters is not institutional. It is protective. The public ceremony is the mechanism God ordained to keep the flesh from pretending it had made a covenant when it had only made a mood.
+A private claim of covenant between two young people, made in a car or a dorm room or a bedroom, is usually only an intention. It may even be sincere. But it has not been tested in front of God's people or the community that will enforce it. And the reason that matters is not institutional. It is protective. The public ceremony is the mechanism God ordained to keep the flesh from pretending it had made a covenant when it had only made a mood.
 
 This is why sex before the public ceremony is a bad idea, even when both parties believe they have made a covenant. And the reasons are not legalistic. They come out of the framework itself.
 
@@ -347,7 +347,7 @@ Theologically, no. The covenant is the marriage. The state has no authority over
 
 Practically and pastorally, yes, not because the state has authority over the covenant, but because the public ceremony is the God-ordained mechanism for making the covenant visible, accountable, and protective. The license is the paperwork inside the public ceremony, and getting the paperwork is wise for the reasons already named, protection of the spouse, protection of the children, witness of the community, preservation of the family through systems that do not read God's sight.
 
-What this means operationally. Do not have sex before the public ceremony, not because the state is the gatekeeper of your covenant, but because the public ceremony is the point at which you can know for certain that your covenant is real. Everything before that moment is intention. Everything after is covenant. And the acts the Song of Solomon celebrates belong inside the covenant, because the covenant is the only container that makes those acts worship instead of appetite.
+What this means operationally. Do not have sex before the public ceremony, not because the state is the gatekeeper of your covenant, but because the public ceremony is the point at which you can know for certain that your covenant is real. The ceremony doesn't create the covenant, but before that day it is very easy to mistake an intention for one. And the acts the Song of Solomon celebrates belong inside the covenant, because the covenant is the only container that makes those acts worship instead of appetite.
 
 If you are engaged, marry sooner rather than later. Paul's counsel is not optional. The flesh wants what it wants. The solution is not to redefine when the covenant was made. The solution is to make the covenant, publicly and formally, and get on with the life for which God designed you. *"It is better to marry than to burn."* He was not hedging. He was offering the prescription.
 
@@ -361,7 +361,7 @@ For the second couple, who are looking back forty years later at their own prema
 
 In both cases, the cross is sufficient. In both cases, the rest is real. Do not spend thirty years trying to undo what Christ has already undone, and do not carry forty years of shame for something the framework, honestly applied, sees differently now than the tradition told you then.
 
-The bed is undefiled once the covenant is in place. The covenant is ratified in public. And the grace is undefiled whether the covenant was kept or broken before it was made.
+The bed is undefiled once the covenant is in place. The covenant is made before God and announced in public. And the grace is undefiled whether the covenant was kept or broken before it was made.
 
 **For further study:** Gen. 2:24; Gen. 24:67; Rom. 7:14-25; 1 Cor. 6:18-20; 1 Cor. 7:1-9; 1 Cor. 7:36-38; 1 Thess. 4:3-8; Heb. 13:4; Ps. 32:1-2; 1 John 1:7-9; Luke 18:9-14; Prov. 5:15-19.
 

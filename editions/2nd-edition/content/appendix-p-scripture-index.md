@@ -723,7 +723,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Malachi 1:2-3 - App. N
 - Malachi 1:3 - App. N
 - Malachi 2:13 - App. A5 (Ed. 2)
-- Malachi 2:14 - Ch. 29, App. A6, App. I, App. N
+- Malachi 2:14 - Ch. 29, App. A6, App. A7 (Ed. 2), App. I, App. N
 - Malachi 3:5 - App. A8 (Ed. 2)
 - Malachi 3:6 - Ch. 2, Ch. 6 (Ed. 2), App. A11, App. U (Ed. 2)
 
