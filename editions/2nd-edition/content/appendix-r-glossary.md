@@ -1269,17 +1269,17 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Fee, Gordon.** Pentecostal New Testament scholar (1934-2022). He thought it "highly likely" that the Corinthians, and probably Paul, took tongues to be the language of angels. The framework disagrees. See Tongues of angels and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Feuerbach, Ludwig.** German philosopher (1804-1872) who said that God is only man's picture of himself. The framework says it the other way around. Man is the thought, and God is the Thinker. See Hegel, G. W. F., Atheism, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 <!-- ED2:START -->
-
-<!-- ED2:START -->
-
-**Fee, Gordon.** Pentecostal New Testament scholar (1934-2022). He thought it "highly likely" that the Corinthians, and probably Paul, took tongues to be the language of angels. The framework disagrees. See Tongues of angels and Appendix A4. *New in the upcoming Second Edition.*
-
-<!-- ED2:END -->
 
 **Fides quaerens intellectum.** Latin, "faith seeking understanding," Anselm's first title for his *Proslogion*. Faith comes first and understanding follows; Anselm wrote, "I believe in order that I may understand." The framework agrees with the order. Reasoning begins inside the faith God gives, and nobody reasons his way into it from neutral ground. See Anselm, Presuppositionalism, Faith, and Chapters 17 and 25. *New in the upcoming Second Edition.*
 
