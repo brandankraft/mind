@@ -19,7 +19,7 @@ Both to will and to do. The willing is the firmware. The doing is the applicatio
 |---|---|---|---|
 | **Hardware** | The brain itself | Neurons, synapses, physical organ | Same for every human. Computes, doesn't think. |
 | **Firmware** | Boot parameters / presuppositions | Amygdala, deep limbic conditioning | Two chips: old man (flesh) + new man (Spirit). Compete for control of the OS. |
-| **OS** | The subconscious processing engine | Limbic system (hippocampus, hypothalamus, insula) | Runs on whichever firmware is dominant. Generates feelings. |
+| **OS** | The subconscious processing engine | Limbic system (hippocampus, hypothalamus) | Runs on whichever firmware is dominant. Generates feelings. |
 | **Application** | The conscious mind | Prefrontal cortex | Propositional, linguistic, inspectable. Thinking about thinking. |
 
 *"For as he thinketh in his heart, so is he."* (Proverbs 23:7)

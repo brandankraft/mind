@@ -97,6 +97,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Amygdala.** A small part of the brain on each side that notices danger and strong feeling in an instant, before you've had time to think. It's why your heart jumps before you know what the noise was. It is hardware, like the rest of the brain, and the framework matches its work to the firmware, because it acts beneath awareness. See Firmware, Three channels to the conscious mind, and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Amyraldianism.** The teaching of Moïse Amyraut (1596-1664), a professor at the Academy of Saumur in France, and of his school: God decreed to save all men through Christ on the condition that they believe, and since none would believe, He chose some to be given faith. It is also called hypothetical universalism and four-point Calvinism. The framework rejects it. Christ died for the sheep (John 10:15), and His death saved them; it didn't wait on a condition. See Universal atonement, Particular redemption, Free offer, and Chapter 19. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -192,6 +198,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Anselm.** Archbishop of Canterbury (c. 1033-1109) and author of *Cur Deus Homo*. He taught that sin robs God of His honor and that the honor must be repaid or punishment must follow. The framework thanks him for denying that the cross was paid to the devil, and it parts with him where he reasons from what is fitting to what God may not do with His mercy. See Eternal law, Ontological argument, Ransom theory of atonement, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Anterior cingulate cortex.** A part of the brain that is active when a person is pulled two ways. The framework matches its work to the believer's war between the old man and the new. See Old man and new man, Wretched man, the, and Appendix E. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -458,6 +470,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Boethius.** Roman statesman and Christian philosopher (c. 480-524), steeped in Plato and Aristotle. He set sempiternity, time that never stops, beside eternity, God's unmoving present, and he called eternity "the possession of endless life whole and perfect at a single moment." See Sempiternal, Eternality, and Chapter 2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Bohmian mechanics.** Also called pilot wave theory. It says that particles always have a real place, and that a hidden wave guides them. The price is that things far apart have to affect each other instantly. The framework respects its honesty and doesn't need the hidden wave. See Hidden variables, Nonlocality, and Appendix H. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -765,6 +783,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Complementarianism.** The position that men and women have equal standing before God but distinct roles in the church. Teaching and authority belong to men, grounded in creation order. The restriction is narrow; the freedom is wide. See Chapter 24.
 
+<!-- ED2:START -->
+
+**Concursus.** Latin, "running together." The Reformed teaching that God and a creature both act in the same event, each in his own way. It's meant to keep God in control and the creature responsible. The framework says that it still pictures two workers side by side. Paul says more: *"in him we live, and move, and have our being"* (Acts 17:28). See Providence, Secondary causes, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Condemnation of the gospel.** One of two consequences in the framework, distinct from the curse of the law. The gospel that is the savour of life to the elect is the savour of death to the reprobate. This condemnation is eternal, not measured, and was not borne by Christ. See Chapter 12 and Chapter 28.
 
 **Conditional immortality.** See *Annihilationism*. The view that immortality is granted only to the saved, and the unsaved ultimately cease to exist. The framework rejects this as a complete answer but acknowledges the destruction language it relies on. See Chapter 28.
@@ -820,6 +844,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Conversion.** The moment a sinner turns to Christ and knows it. Regeneration happens beneath awareness, and conversion is what it looks like when it comes to the surface. The man really turns, and he finds out afterward who turned him: *"turn thou me, and I shall be turned"* (Jeremiah 31:18). It isn't the moment God began to love him or stopped being angry with him, because His people were justified from eternity. See Regeneration, Justification from eternity, Repentance, and Chapters 2 and 16. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Copenhagen interpretation.** The best-known way of reading quantum physics, from Niels Bohr and Werner Heisenberg. A particle has no definite state until it's measured. It gives the right answers and doesn't say why measuring matters. The framework offers a reason: the world is rendered for minds. See Wave function collapse, Observer effect, and Appendix H. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1189,6 +1219,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Election.** God's eternal, unconditional choice of specific individuals to be His covenant people, grounded in His sovereign love alone and not in any foreseen merit or response. In the framework, the elect are a specific set of thoughts in the mind of God, authored for the particular purpose of being His through Christ. Distinguished from *selection*, which implies choosing from among independently existing options. See Chapters 5 and 12, and Appendix D.
 
+<!-- ED2:START -->
+
+**Eliminativism.** The view that consciousness, as we think we have it, isn't real, and that brain science will replace words like *belief* and *feeling*. Daniel Dennett is often named with it. The framework answers that a man has to be conscious to tell you that he isn't. See Hard problem of consciousness, Materialism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Elohim.** Hebrew plural-form divine name, used in Genesis 1:1 and throughout the Old Testament. Plural in grammatical form, singular in reference to the true God. The framework reads the plural form as the Author's signature of internal plurality in the one Mind, prefiguring the Trinity. See Divine names and Appendix A1.
 
 **Emanation.** Plotinian doctrine that lower realities flow necessarily and eternally from higher ones, the way light flows from a luminous source. The structural template the Cappadocians sanitized into "eternal generation" when articulating the Son's relation to the Father. See Appendix A1.
@@ -1214,6 +1250,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Entanglement (quantum).** Two particles correlated so that measuring one instantly determines the other's state. In the framework, trivially explained: two pixels displaying the same data from one source. See Appendix H.
+
+<!-- ED2:START -->
+
+**Entropy.** The way things run down. Ice melts, houses fall apart, and nobody gets younger. The framework counts it among the limits that came with the curse, and it says that God will lift them. See Rendering constraints, Rendering downgrade, and Chapter 3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1605,6 +1647,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Functionalism.** The view that a mind is whatever does what a mind does, so a machine that acted enough like a person would be one. The framework says that behavior can't settle it. A machine would be a person only if God authored a person there, and a sleeping child is one while doing nothing at all. See Consciousness, Transhumanism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Fundamentalism.** A movement of American Protestants in the early 1900s who defended the Bible, the virgin birth, the cross, and the resurrection against teachers who denied them. The framework stands with them on all of those. It parts with the rules about drink, dress, and entertainment that many of them added, because Christ didn't give those rules. See Legalism, Liberty (Christian), Dispensationalism, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1915,6 +1963,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Hidden variables.** Facts about a particle that we can't see but that would explain why it does what it does. Einstein hoped for them. Bell's Theorem, backed by experiments, ruled out the ordinary kind. See Bell's Theorem, Local realism, and Appendix H. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Higby, Bob.** Robert R. Higby, the author's friend and teacher, and the greatest theological influence on his life. He found the author's church in an online house church directory and showed up that Sunday. The author told him that he was a supralapsarian, and Bob said, "Me too." He posted on the author's forum under the name "BillTwisse," wrote "A Shut Door," and wrote the Foreword to this book. The author learned from him the two seeds, the creation of Satan as evil, the problem with federal headship, the theology of the Dead Sea Scrolls, and the Greek philosophy at the bottom of everything in Christendom. The Epilogue says it in five words: "Bob gave me the bricks." See Two seeds, Dead Sea Scrolls, Law of Plato, MCT (Modified Covenant Theology), the Foreword, and the Epilogue. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1942,6 +1996,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Hinduism.** The family of religions that grew up in India. Some Hindus teach that the soul is God and only has to wake up to it. Others, such as Ramanuja and Madhva, taught a personal Lord who loves souls that aren't Himself. Nearly all of them teach that the soul had no beginning and is born again and again according to its deeds. The framework agrees that mind comes before matter. It says that the soul had a beginning, and that Christ pays the debt that karma never can. See Advaita Vedanta, Karma, Maya, and Appendices A9 and J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Hippocampus.** The part of the brain that stores memories of what happened and calls them back when something looks familiar. See Operating system and Appendix E. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2186,6 +2246,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Inspiration of Scripture.** See *Theopneustos*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Insula.** The part of the brain that reads the body, a tight chest or a sick stomach, and helps turn it into something you know you feel. It is hardware, like the rest of the brain. The framework matches its work to the step between the operating system and the application layer, where a feeling comes up into awareness. See Four-layer model, Operating system, and Appendix E. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2491,6 +2557,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Limbic system.** An older name for the parts deep in the brain that deal with feeling and memory, including the amygdala and hippocampus. See Operating system and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Limbo.** The Roman Catholic hypothesis of a borderland for souls excluded from heaven through no personal fault -- unbaptized infants, or the righteous who died before Christ. The framework dismisses it as a problem invented by a false premise. Once baptismal regeneration is gone, the unbaptized infant needs no waiting room: those who die in infancy are elect, saved by the blood of Christ, not stranded for lack of water. Limbo solves a crisis that exists only if the rite saves. See Baptismal regeneration, Age of accountability, Ex opere operato, and Chapter 22 and Appendix A3.
 
 **Limited atonement.** See *Particular redemption*. The third petal of TULIP: Christ died for the elect specifically and effectually, not for all men ineffectually. The framework prefers *particular redemption* because the point is not a limit on the atonement's power but the precision of its target. See Particular redemption, Universal atonement, and TULIP.
@@ -2619,6 +2691,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Many-worlds.** The idea that every possible outcome really happens, each in its own universe. Nobody can test it. The framework says that it makes countless worlds to avoid one Mind. See Multiverse, Wave function collapse, and Appendix H. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Manz, Felix.** See *Anabaptists*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2705,6 +2783,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Measurement independence.** The assumption that a scientist's choice of what to measure has nothing to do with the thing he measures. Most physicists feel that giving it up would mean giving up free will. The framework gave that up already, because God authors the scientist's choice and the particle alike. See Bell's Theorem, Free choices, and Appendix H. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Mediator.** The one Person who stands between God and man and joins them, because He is both. *"For there is one God, and one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5). The framework needs no go-between in the sense of a third party negotiating across a gap, because the Author did not send a delegate -- He stepped into the rendering Himself. The Mediator is the Author as character, the single point where the infinite Mind and the finite creature meet in one Person. See Christology, Incarnation, Hypostatic union, Solus Christus, and Chapter 6.
 
 <!-- ED2:START -->
@@ -2756,6 +2840,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Middle knowledge.** Luis de Molina's name for God's knowledge of what every free creature would freely do in any circumstance, standing between His knowledge of what could be and His knowledge of what will be, by which God chooses which world to make. William Lane Craig defends it today. The framework holds that no creature has a choice God found already made, and it reads the Lord's answer at Keilah (1 Samuel 23:11-12) and His word about Tyre and Sidon (Matthew 11:21) as an Author's knowledge of His own characters. See Appendix A1.
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Middle Platonism.** Plato's philosophy as it was taught from about 80 BC to AD 220, before Plotinus. It put a distant highest God over a lower maker of the world. Philo, Justin Martyr, Clement, and Origen all breathed it. The framework finds it at the place where Greek ideas first got into Christian teaching. See Plato, Plotinus / Neoplatonism, Origen, and Appendix N. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2826,6 +2916,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Moral argument.** The classical argument that objective morality requires God as its ground. The framework affirms the premise and refuses the packaging. Morality is real and does point to God -- the materialist borrowed it from the Christian framework and forgot where it came from -- but the framework will not run it as a neutral proof that reasons an autonomous man up to God across common ground. There is no neutral ground. The moral law is grounded in the Author's nature, not discovered by a will already in rebellion. See Presuppositionalism, Classical apologetics, Natural law, Ontological argument, and Chapter 25.
 
 **Moral law.** The traditional category, usually the Ten Commandments, held by the Reformed tradition to remain binding on the believer as a rule of life. The framework denies it that standing. The believer is dead to all the law by the body of Christ (Romans 7:4), the Decalogue included; Paul's own example of the law that produced sin is the tenth commandment (Romans 7:7). The content of God's righteousness does not change, but it is no longer an external code over the believer: the Spirit produces the same obedience the law demanded, without the law. The rules are the same; the delivery system is entirely different. Christ is the rule. See Tripartite division of the law, Third use of the law, Antinomianism, Liberty (Christian), and Chapter 20.
+
+<!-- ED2:START -->
+
+**Moralism.** Preaching good behavior in the place of Christ. It tells people to be better and leaves out the One who made them right with God. See Legalism, Works-based religion, Chapter 20, and Appendix A7. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2902,6 +2998,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Natural revelation.** See *General revelation*.
 
 **Natural selection.** The proposed mechanism by which differential survival shapes life. The framework rejects it as a generator of functional novelty and, following Hoffman against himself, as a trustworthy path to truth: if selection tuned our faculties for fitness and not for truth, the very mind theorizing about selection cannot be trusted. A mind can be trusted to reach truth only if a truthful Author aimed it at truth on purpose. See Evolution, Mutation, Hoffman, Donald, Interface Theory of Perception, and Chapter 3 and Appendix J.
+
+<!-- ED2:START -->
+
+**Naturalism.** The belief that nature is all there is, with no God, spirits, or miracles. Every strange thing must have an ordinary cause, even one nobody has found. The framework says that nature is a thought God is thinking, so it was never on its own. See Materialism, Miracle, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Necessity and contingency.** The distinction between what must be and what might not have been. The framework affirms it classically: God is the necessary, self-existent being, and creation is contingent on His will. He could have not thought the rendering; He thought it out of love, not necessity. This is the line that divides operational idealism from panentheism -- the rendering is freely given, not necessarily extruded, and a timeless Author cannot be coerced, exhausted, or completed by it. The world is contingent yet dignified, because the Author chose to think it and called it good. See Aseity, Panentheism, Author, the, and Chapter 2 and Appendix J.
 
@@ -3006,6 +3108,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Non-covenant marriage.** A legal marriage that was never an Author-joined covenant. The legal certificate alone does not produce ontological binding; the Author's actual joining produces it. Marriages of pure convenience, force, fraud, or social and financial arrangement, where neither party ever willed the one-flesh union the Author authored in Genesis 2:24, are not covenants. The legal binding is a human binding; the Author was not in it. These marriages do not persist into the new creation because no covenant was authored to persist. The framework refuses to give individual saints license to declare their own marriage non-covenantal as a way to escape it; only the Author declares which marriages He joined. See Appendix A6 *On the Covenant Companion in the New Creation* and *Objections and Answers.*
+
+<!-- ED2:START -->
+
+**Nonlocality.** The finding that two particles can act as one, however far apart they are. Einstein called it "spooky." The framework says that there's no gap for anything to cross. They are one thought shown in two places. See Entanglement (quantum), Bell's Theorem, and Appendix H. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -3263,6 +3371,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Phenomenology.** The study of experience as it's lived, from the inside, before anyone explains it. The book also uses the word for what a thing is like to go through. See Consciousness, Pre-propositional information, and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Philo.** Jewish philosopher of Alexandria (c. 20 BC-c. AD 50) who used the word *Logos* during the lifetime of Jesus. The framework says that John got his Word from Genesis. See Logos and Chapter 1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3308,6 +3422,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Plural eldership.** A church led by several elders and never by one man. Every church in the New Testament that names its elders has more than one. Elders are older believers who care for the flock from inside it, and no one of them has to carry it alone. The framework finds no single pastor over a church anywhere in the New Testament. See Elder, Participatory ecclesiology, Clergy and laity, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Pluralism.** The belief that many different answers can all be right. In the book it means the idea that any theory of the cross will do as well as another. The framework learns from several of them and says that one thing happened there: Christ's body bore His people's sins. See Penal substitutionary atonement, Christus Victor, Ransom theory of atonement, and Appendix N, Costume 17. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3399,6 +3519,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Prefrontal cortex.** The part of the brain behind the forehead, where you reason, plan, and put names on things. It works more slowly than the feelings do. The framework matches its work to the application layer, so the thinking part of you is usually the last to find out. See Application layer, Metacognition, and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Premillennialism.** The position (rejected) that Christ will return before a literal thousand-year reign. Puts the visible before the invisible. See Chapter 27.
 
 **Preparatory grace.** One of two sub-types of prevenient grace. The grace by which the Spirit prepares the soil of the elect soul before the seed of the gospel falls. Conviction of sin, discontent with self-righteousness, restlessness before rest. Specific to the elect; not extended to all hearers. Distinguished from providential grace. See Prevenient grace and Appendix A3.
@@ -3465,6 +3591,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Propositionalism.** The view that knowledge always comes in statements that are true or false. Gordon Clark taught it. The framework agrees that truth can be stated and that doctrine matters. It adds that a person knows a great deal before he has words for it, the way a baby knows his mother. See Clark, Gordon, Pre-propositional information, Chapter 17, and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Protestant.** A Christian whose church came out of the Reformation, or out of a church that did. The name goes back to 1529, when some German princes protested a ruling against Luther's teaching. The framework says that Protestants left Rome and brought some of her furniture along: free will, an Adam who was perfect, a God who can't be the author of evil, and holiness that grows by degrees. See Reformation, Roman Catholic Church, Progressive sanctification, and Appendix M. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3504,6 +3636,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Puritans.** English Protestants of the 1500s and 1600s who wanted to finish purifying the Church of England. They left some of the richest preaching in the language, and the book quotes several of them. They also bound consciences with rules about the Sabbath and Christmas, taught people to measure their holiness, and in Massachusetts they hanged Quakers. See Owen, John, Watson, Thomas, Quakers, Progressive sanctification, Chapters 18 and 21, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**QBism.** A reading of quantum physics that takes its numbers as an observer's expectations and not as a picture of the world. The framework calls it a cousin, because it starts with the one who knows. See Observer effect, It from bit, and Appendix H. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4013,6 +4151,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Ship of Theseus.** An old puzzle. If every plank of a ship is replaced, one at a time, is it still the same ship? People ask the same thing about a body whose cells are replaced, or a person with machine parts. The framework says that you are the same person because God is thinking the same thought. See Substrate, Transhumanism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Simpson, A. B.** Canadian-born preacher (1843-1919) who founded the Christian and Missionary Alliance. He taught that Christ carried off sickness the same way He carried sin, so that a man's suffering comes down to his unbelief. The framework agrees that Christ bought a body with nothing wrong with it. That body comes at the resurrection, and no funeral is anybody's fault for lack of faith. See Praying for the sick, Cessationism, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -4075,6 +4219,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Solus Christus.** Christ alone, one of the Reformation solas: salvation rests on Christ's person and work without human contribution. The framework presses it past the place the Reformation stopped, following Christ-alone through the third use of the law to its end: the believer's rule is not the law but Christ Himself. Finishing the revolution the solas began. See Sola Scriptura, Third use of the law, Moral law, Christ is the rule (Chapter 20), and Appendix M.
 
+<!-- ED2:START -->
+
+**Somatic marker.** Antonio Damasio's name for a body feeling that steers a decision before you've reasoned it out. The framework takes it as good evidence that feeling comes before thought. See Pre-propositional information and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Son of Man.** Christ's favored self-designation, drawn from *"one like the Son of man"* who is given everlasting dominion (Daniel 7:13-14). The framework reads it as the title that holds both natures at once: fully the man who entered the rendering and ate and wept and died, and the exalted figure who receives the kingdom that does not pass away. Not a confession of mere humanity but the Author naming Himself the true Man who reigns. See Christology, Incarnation, States of Christ (humiliation and exaltation), and Chapters 6 and 28.
 
 **Sons of God.** A phrase Scripture uses two ways. Of believers, it names the adopted children of the Father, *"the sons of God"* who cry *Abba* (Romans 8:14-15) -- sonship grounded in eternal adoption, not earned. Of the *bene elohim* in Genesis 6:2, the framework reads the line through the two seeds rather than the angelic-hybrid theory: the corruption is the seed of the serpent mingling with the seed of the woman, not fallen angels siring offspring, because Satan is a quarantined instrument, not a free agent spawning a rival race. See Adoption, Abba, Seed of the serpent / Seed of the woman, Quarantined, and Appendices A1 and A2.
@@ -4102,6 +4252,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Sovereignty.** God's absolute rule over all that is, read in the framework as authorship rather than permission. Every event in history was authored by God before it happened -- authored, not permitted, not foreseen, not responded to. "Permission" is sovereignty with plausible deniability, and God needs no deniability; He creates even evil (Isaiah 45:7), though ordained never means approved. Sovereignty produces the other attributes: the authorship produces the omnipotence, the sovereignty produces the omniscience. And it is never bare power -- it is held inside personal covenants of love, or it would be a cold and terrifying system, which is not the God of the Bible. See Absolute predestination, Decree, Authorship, Supralapsarianism, Equal ultimacy, Personal covenants of love, and Chapters 1 and 5.
+
+<!-- ED2:START -->
+
+**Spacetime.** Space and time taken together as one thing, as Einstein described them. The framework says that God made it and isn't in it, and it follows John Wheeler in thinking that information lies beneath it. See Time as a creature, It from bit, Chapters 2 and 3, and Appendix G. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Special revelation.** God's self-disclosure in His Word and supremely in Christ -- the source from which the framework's whole sentence is derived. Distinguished from general revelation not by greater clarity to a neutral mind (there is no neutral mind) but by being the ontological ground itself: not an axiom merely assumed and not nature read autonomously, but the Word the rendering is a rendering of. See General revelation, Sola Scriptura, Self-authentication, Presuppositionalism, and Chapters 25 and 26 and Appendix I.
 
@@ -4200,6 +4356,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Tattoos.** A matter of liberty. The author doesn't care for them and judges nobody for having one. Lawful, but not always expedient (1 Corinthians 6:12): the stigma, especially on the face, can cost a man work, and the mark is hard to remove, so the author counts it unwise. The law against printing marks on the body (Leviticus 19:28) ended with the rest of Israel's law, but its principle still teaches, because the Gentiles marked themselves to show which idol they served. A believer is already marked as God's own by the seal of the Holy Spirit (Ephesians 1:13). See Conscience, Liberty (Christian), and Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Tautology.** A statement that is true only because it repeats itself, like "it is what it is." Critics say that arguing from Scripture for Scripture is one. See Circular reasoning, Falsifiability, and Chapter 25. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4496,6 +4658,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Visible and invisible church.** The common distinction between the organized church on earth and the whole number of the elect. The framework rejects it as an invention. Scripture knows one church, the body of Christ, made up of every regenerate believer. See Ekklesia, Ecclesiology, and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Vitalism.** In the book, the belief that life has to be kept going by every possible means until the heart stops. The framework says that God sets a person's days, and that a dying believer may refuse a machine without sinning. See Providence and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
