@@ -109,6 +109,46 @@ Paul's instructions in 1 Corinthians 14 confirm this. *"If any man speak in an u
 
 **For further study:** Mark 16:17-18; Acts 10:44-46; Acts 19:6; Rom. 12:6-8; 1 Cor. 12:4-11; 1 Cor. 12:28-31; 1 Cor. 13:8-10; 1 Cor. 14:1-5; 1 Cor. 14:22-25; 1 Cor. 14:33-40; Eph. 4:7-13; 1 Pet. 4:10-11.
 
+<!-- ED2:START "On the Tongues at Corinth" section, added in the Second Edition, December 2026 -->
+
+## On the Tongues at Corinth
+
+*This section is new in the upcoming Second Edition.*
+
+I spoke in tongues when I was young. I thought it was real, and I was making it up. Wayne Grudem's *Systematic Theology* was the first theology book I ever read. It helped me out of a lot of bad doctrine, and I'll always be grateful for it. But it kept me confused about this for a while.
+
+Grudem says that speaking in tongues is "prayer or praise spoken in syllables not understood by the speaker."[^a4-grudem-tongues] He grants that the word means languages, and that at Pentecost they were human languages. Then he says that at Corinth it was usually something nobody understood, and that it may not have been a human language at all.
+
+I believe that they were ordinary languages, and that the man speaking usually knew the one he was using. Pentecost was the exception. Those men were Galileans, and nobody had taught them what came out of their mouths. That's why the crowd was amazed. Peter said that Cornelius's house received *"the like gift"* (Acts 11:17), so I put them with Pentecost. Luke doesn't tell us what the men at Ephesus spoke (Acts 19:6).
+
+So what were they speaking at Corinth? I think a lot of it was Hebrew. The church there started next door to the synagogue, and the chief ruler of that synagogue was one of the first to believe (Acts 18:7-8). In the synagogue the Scriptures were read in Hebrew, and an interpreter put them into the people's language. I can picture a learned man standing up in a room full of Greeks and praying in Hebrew, because that was how it was done, or because he wanted them to know that he could. He understood every word, and he didn't bother to interpret. Nobody else could even say *Amen*.
+
+I'm not the first to think so. John Lightfoot knew the old Jewish writings as well as anybody in England, and he said that the unknown language "which they used, or abused rather, in the church, was the Hebrew."[^a4-lightfoot-hebrew] John Gill agreed with him.[^a4-gill-hebrew] They believed that the Spirit had given these men their Hebrew, and I think that most of them had learned it. I can't prove it was Hebrew, because Paul doesn't name the language, and he does speak of *"divers kinds of tongues"* (1 Corinthians 12:10). But put that man in the room and read the chapter again, and it stops being strange.
+
+Grudem's best verse is this one:
+
+*"For if I pray in an unknown tongue, my spirit prayeth, but my understanding is unfruitful."* (1 Corinthians 14:14)
+
+He takes it to mean that the mind is bypassed. But *unfruitful* means that it bears no fruit, and Paul tells us whose fruit he's missing: *"thou verily givest thanks well, but the other is not edified"* (14:17). He would rather speak five words with his understanding, *"that by my voice I might teach others also"* (14:19). The man understands what he said. It just didn't do anybody else any good.
+
+And look at what Paul says about the speaker himself:
+
+*"He that speaketh in an unknown tongue edifieth himself; but he that prophesieth edifieth the church."* (1 Corinthians 14:4)
+
+All through this chapter, nobody is edified by words he doesn't understand. That's the whole reason Paul wants an interpreter. So if the speaker was edified, he understood what he was saying. Grudem needs Paul's rule to hold for everybody in the room except the man who's talking.
+
+Calvin saw this almost five hundred years ago. He wrote that "it is not credible (at least we nowhere read of it) that any spoke under the influence of the Spirit in a language that was to themselves unknown." God didn't give the gift, he said, so that men could make sounds the way "parrots, magpies, and crows" do.[^a4-calvin-parrots]
+
+The other verses fit, too. *"No man understandeth him"* (14:2) means nobody in that room. Paul told him to pray that he might interpret (14:13), and Gill saw why. A man could understand what he was saying "and yet not be capable of translating it at once into the common language of the people." If there wasn't an interpreter, he could keep it between himself and God (14:28). Paul spoke with tongues more than all of them (14:18), and he'd traveled more than all of them. As for *"the tongues of men and of angels"* (13:1), in the next two verses he talks about knowing all mysteries, moving mountains, and giving his body to be burned. He's piling up the biggest things he can think of to say that they're nothing without love. And when he says *"Brethren, be not children in understanding"* (14:20), he's talking to men who were showing off.
+
+Somebody will ask how a language you studied can be a gift of the Spirit. Paul puts tongues in the same list with teachers, *"helps,"* and *"governments"* (12:28). The Spirit gives a man his ordinary abilities, too.
+
+If you've been made to feel like half a Christian because you've never done it, Paul asked, *"do all speak with tongues?"* (12:30), and the answer is no. I've done what they call tongues, and I've prayed to my Father in plain English. I'd rather have the five words.
+
+**For further study:** Neh. 8:8; Isa. 28:11-13; Acts 2:4-11; Acts 10:44-46; Acts 11:15-17; Acts 18:4-8; Acts 19:6; 1 Cor. 12:7-11; 1 Cor. 12:28-31; 1 Cor. 13:1-3; 1 Cor. 14:1-40.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Inner Light" section, added in the Second Edition, December 2026 -->
 
 ## On the Inner Light
@@ -262,6 +302,14 @@ The Spirit's gifts are authored. The Spirit's baptism is authored. The person wh
 [^a4-gill-quench]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on 1 Thessalonians 5:19. *New in the upcoming Second Edition.*
 
 [^a4-brandan-resist]: Brandan Kraft, post on the Pristine Grace forum, October 24, 2001, thread "I = Irresistable Grace." *New in the upcoming Second Edition.*
+
+[^a4-grudem-tongues]: Wayne Grudem, *Systematic Theology* (Grand Rapids: Zondervan, 1994), chap. 53, under "Tongues and Interpretation." The argument answered in this section is from the same place. *New in the upcoming Second Edition.*
+
+[^a4-lightfoot-hebrew]: John Lightfoot (1602-1675), *Horae Hebraicae et Talmudicae: Hebrew and Talmudical Exercitations*, vol. 4 (Oxford, 1859), on 1 Corinthians 14:2. *New in the upcoming Second Edition.*
+
+[^a4-gill-hebrew]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on 1 Corinthians 14:2, where he cites Lightfoot. The later quotation is from his comment on 14:13. *New in the upcoming Second Edition.*
+
+[^a4-calvin-parrots]: John Calvin, *Commentary on 1 Corinthians*, on 14:14. *New in the upcoming Second Edition.*
 
 [^a4-fox]: George Fox, *Journal* (London, 1694), under the year 1647. *New in the upcoming Second Edition.*
 

@@ -1249,6 +1249,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 10:44 - App. A5 (Ed. 2)
 - Acts 10:47 - App. A5 (Ed. 2)
 - Acts 11:14 - App. A9 (Ed. 2)
+- Acts 11:17 - App. A4 (Ed. 2)
 - Acts 11:18 - Ch. 19 (Ed. 2)
 - Acts 12:15 - App. A2 (Ed. 2)
 - Acts 13:2 - App. A10 (Ed. 2)
@@ -1282,10 +1283,12 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:27 - App. A9 (Ed. 2)
 - Acts 17:28 - Ch. 1, Ch. 3, Ch. 25 (Ed. 2), App. A3 (Ed. 2), App. A5 (Ed. 2), App. A9 (Ed. 2), App. G (Ed. 2), App. I, App. J, App. M, App. N, App. J (Ed. 2)
 - Acts 17:30 - Ch. 19 (Ed. 2), App. I
+- Acts 18:7-8 - App. A4 (Ed. 2)
 - Acts 18:24-26 - App. A7 (Ed. 2)
 - Acts 18:24 - App. A5 (Ed. 2)
 - Acts 18:25-26 - App. A10 (Ed. 2)
 - Acts 18:26 - Ch. 24, App. A5 (Ed. 2)
+- Acts 19:6 - App. A4 (Ed. 2)
 - Acts 20:7 - App. A1 (Ed. 2), App. A5 (Ed. 2)
 - Acts 20:17 - App. A5 (Ed. 2)
 - Acts 20:28 - Ch. 6, Ch. 25, App. A1 (Ed. 2), App. A5 (Ed. 2)
@@ -1568,26 +1571,31 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 11:27 - App. A5 (Ed. 2)
 - 1 Corinthians 11:32 - App. A9 (Ed. 2)
 - 1 Corinthians 12:1-11 - App. I (Ed. 2)
-- 1 Corinthians 12:10 - App. I (Ed. 2)
+- 1 Corinthians 12:10 - App. A4 (Ed. 2), App. I (Ed. 2)
 - 1 Corinthians 12:11 - App. A1, App. A5, App. A5 (Ed. 2)
 - 1 Corinthians 12:12 - Ch. 23
 - 1 Corinthians 12:12-27 - App. A6
 - 1 Corinthians 12:13 - Ch. 22 (Ed. 2), Ch. 23, App. A3 (Ed. 2), App. A4
 - 1 Corinthians 12:21 - Ch. 23, App. A5 (Ed. 2)
 - 1 Corinthians 12:27 - App. N (Ed. 2)
-- 1 Corinthians 12:28 - App. I (Ed. 2)
+- 1 Corinthians 12:28 - App. A4 (Ed. 2), App. I (Ed. 2)
+- 1 Corinthians 12:30 - App. A4 (Ed. 2)
 - 1 Corinthians 13:1-2 - Ch. 30
 - 1 Corinthians 13:1-3 - App. N (Ed. 2)
+- 1 Corinthians 13:1 - App. A4 (Ed. 2)
 - 1 Corinthians 13:2 - Ch. 23 (Ed. 2)
 - 1 Corinthians 13:5 - App. A10 (Ed. 2)
 - 1 Corinthians 13:8 - App. I (Ed. 2)
 - 1 Corinthians 13:9-12 - App. A12
 - 1 Corinthians 13:12 - Ch. 6 (Ed. 2), Ch. 9, Ch. 17 (Ed. 2), Ch. 28, Ch. 30 (Ed. 2), App. A12, App. I
 - 1 Corinthians 14:1 - App. I (Ed. 2)
-- 1 Corinthians 14:14 - App. I (Ed. 2)
-- 1 Corinthians 14:2 - App. A4
+- 1 Corinthians 14:4 - App. A4 (Ed. 2)
+- 1 Corinthians 14:14 - App. A4 (Ed. 2), App. I (Ed. 2)
+- 1 Corinthians 14:2 - App. A4, App. A4 (Ed. 2)
 - 1 Corinthians 14:3 - App. A4
-- 1 Corinthians 14:19 - App. A1, App. A4
+- 1 Corinthians 14:17 - App. A4 (Ed. 2)
+- 1 Corinthians 14:19 - App. A1, App. A4, App. A4 (Ed. 2)
+- 1 Corinthians 14:20 - App. A4 (Ed. 2)
 - 1 Corinthians 14:26 - Ch. 23, Ch. 24, App. A5 (Ed. 2)
 - 1 Corinthians 14:27 - App. A4
 - 1 Corinthians 14:29 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)

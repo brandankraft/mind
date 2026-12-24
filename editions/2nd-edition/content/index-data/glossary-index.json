@@ -7486,6 +7486,11 @@
     "phrase": "French Reformer, pastor in Geneva",
     "section": "Appendix I",
     "edition": 2
+   },
+   {
+    "phrase": "Calvin saw this almost five hundred years ago",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ]
  },
@@ -7529,6 +7534,11 @@
    {
     "phrase": "Gill pastored one London congregation for more than fifty years",
     "section": "Appendix I",
+    "edition": 2
+   },
+   {
+    "phrase": "John Gill agreed with him.",
+    "section": "Appendix A4",
     "edition": 2
    }
   ]
@@ -7650,6 +7660,11 @@
    {
     "phrase": "His was the first theology book the author of this one ever read",
     "section": "Appendix I",
+    "edition": 2
+   },
+   {
+    "phrase": "Grudem says that speaking in tongues is",
+    "section": "Appendix A4",
     "edition": 2
    }
   ]
@@ -9165,6 +9180,28 @@
    {
     "phrase": "But a great deal of the preaching in the Bible is two people talking",
     "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Lightfoot, John",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Lightfoot knew the old Jewish writings",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Tongues, gift of",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "So what were they speaking at Corinth",
+    "section": "Appendix A4",
     "edition": 2
    }
   ]

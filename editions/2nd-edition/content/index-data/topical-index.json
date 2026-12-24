@@ -6582,6 +6582,11 @@
    {
     "phrase": "the \"gift of healing\" as practiced in most charismatic circles",
     "section": "Appendix A4"
+   },
+   {
+    "phrase": "I spoke in tongues when I was young",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -25662,6 +25667,11 @@
    {
     "phrase": "including men who hold a very high view of Scripture, read the days of Genesis 1 as",
     "section": "Chapter 4"
+   },
+   {
+    "phrase": "I think a lot of it was Hebrew",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "semantic range and the reading of Scripture",
@@ -69664,6 +69674,11 @@
     "phrase": "prayer or praise spoken in syllables not understood by the speaker",
     "section": "Appendix I",
     "edition": 2
+   },
+   {
+    "phrase": "So what were they speaking at Corinth",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -72583,6 +72598,11 @@
     "phrase": "though Calvin never wrote on Revelation",
     "section": "Chapter 27",
     "edition": 2
+   },
+   {
+    "phrase": "Calvin saw this almost five hundred years ago",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -72687,6 +72707,11 @@
    {
     "phrase": "To this Author's Pulpit I was permitted to succeed in 1854",
     "section": "Appendix I",
+    "edition": 2
+   },
+   {
+    "phrase": "John Gill agreed with him.",
+    "section": "Appendix A4",
     "edition": 2
    }
   ],
@@ -73250,6 +73275,11 @@
    {
     "phrase": "Grudem's best argument is that the Father sent the Son",
     "section": "Appendix A1",
+    "edition": 2
+   },
+   {
+    "phrase": "Grudem says that speaking in tongues is",
+    "section": "Appendix A4",
     "edition": 2
    }
   ],
@@ -74748,6 +74778,21 @@
   ],
   "see_also": [
    "Quakers"
+  ]
+ },
+ {
+  "term": "Lightfoot, John",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "John Lightfoot knew the old Jewish writings",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Tongues, gift of",
+   "Gill, John"
   ]
  }
 ]

@@ -232,7 +232,7 @@ Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveri
 
 Calvin, John. *Institutes of the Christian Religion.* Translated by Henry Beveridge. Grand Rapids: Christian Classics Ethereal Library. I.3.1, I.7.5, I.8.13, I.9.3, I.14.16, I.14.19, I.15.2, I.15.4, I.16.1, I.16.5, I.18.1, I.18.3, II.1.4, II.1.6, II.1.7, II.1.10, II.2.15, II.7.12, II.8.31, II.8.34, II.10.2, II.11.1, II.16.5, III.2.7, III.2.17, III.3.1, III.3.9, III.9.6, III.11.11, III.21.5, III.22.7, III.23.7, III.23.8, III.23.13, III.24.5, III.24.15, III.25.5, III.25.8, III.25.10, III.25.12, IV.1.12, IV.2.12, IV.3.4, IV.3.8, IV.3.9, IV.14.8, IV.15.19, IV.15.22, IV.16.17, IV.19.19. The Calvin column of the comparison charts in Appendix I; IV.2.12 also in Chapter 27. *New in the upcoming Second Edition.*
 
-Calvin, John. *Commentaries.* Edinburgh: Calvin Translation Society. On Genesis 3:6 and 3:15; Isaiah 14:12 and 53:12; Daniel 7:8; Mark 14:24, Matthew 22:30 and Luke 20:36 (*Harmony of the Evangelists*); Romans 5:18; 1 Corinthians 14:14; Hebrews 9:28; 1 John 2:2 and the Argument to James (*Commentaries on the Catholic Epistles*). Quoted in Appendix I; Daniel 7:8 also in Chapter 27. *New in the upcoming Second Edition.*
+Calvin, John. *Commentaries.* Edinburgh: Calvin Translation Society. On Genesis 3:6 and 3:15; Isaiah 14:12 and 53:12; Daniel 7:8; Mark 14:24, Matthew 22:30 and Luke 20:36 (*Harmony of the Evangelists*); Romans 5:18; 1 Corinthians 14:14; Hebrews 9:28; 1 John 2:2 and the Argument to James (*Commentaries on the Catholic Epistles*). Quoted in Appendix I; Daniel 7:8 also in Chapter 27, and 1 Corinthians 14:14 also in Appendix A4, On the Tongues at Corinth. *New in the upcoming Second Edition.*
 
 Calvin, John. *Clear Explanation of Sound Doctrine Concerning the True Partaking of the Flesh and Blood of Christ in the Holy Supper.* 1561. In *Tracts*, translated by Henry Beveridge, vol. 2. Edinburgh: Calvin Translation Society, 1849. Page 527, against Heshusius: "how the wicked can eat the flesh of Christ which was not crucified for them." Quoted in Appendix I, on the atonement. *New in the upcoming Second Edition.*
 
@@ -364,7 +364,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. His comments on 2 John 1:9-10, 1 Corinthians 3:12-15, Philippians 3:15, Romans 14:1 and Revelation 12:15 are quoted in Appendix I, in the Chapter 30 chart. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. His comment on Acts 16:31 is quoted in Chapter 30, Christ Saves Through the Cracks, and his comment on Romans 8:13 is quoted in Chapter 18. His comment on 1 John 5:16 is quoted in Appendix A3, On the Sin Unto Death, and his comment on 1 Thessalonians 5:19 in Appendix A4, On Grieving and Quenching the Spirit. His comment on James 4:7 is quoted in Appendix A2, On Resisting the Devil, and his comment on Hebrews 6:2 in Appendix A5, On the Laying On of Hands. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. His comments on 2 John 1:9-10, 1 Corinthians 3:12-15, Philippians 3:15, Romans 14:1 and Revelation 12:15 are quoted in Appendix I, in the Chapter 30 chart. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. His comment on Acts 16:31 is quoted in Chapter 30, Christ Saves Through the Cracks, and his comment on Romans 8:13 is quoted in Chapter 18. His comment on 1 John 5:16 is quoted in Appendix A3, On the Sin Unto Death, and his comment on 1 Thessalonians 5:19 in Appendix A4, On Grieving and Quenching the Spirit. His comment on James 4:7 is quoted in Appendix A2, On Resisting the Devil, and his comment on Hebrews 6:2 in Appendix A5, On the Laying On of Hands. His comments on 1 Corinthians 14, on Hebrew as the unknown tongue, are quoted in Appendix A4, On the Tongues at Corinth. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 
@@ -384,7 +384,7 @@ Gregory of Nyssa. *On "Not Three Gods": To Ablabius.* Fourth century. In *Nicene
 
 Grudem, Wayne. *Christian Ethics: An Introduction to Biblical Moral Reasoning.* Wheaton: Crossway, 2018. Grudem's termination-of-the-Mosaic-covenant framework and his Sabbath position; referenced in Appendix I.
 
-Grudem, Wayne. *Systematic Theology: An Introduction to Biblical Doctrine.* Grand Rapids: Zondervan; Leicester: Inter-Varsity Press, 1994. The most widely used contemporary evangelical systematic; charted against the framework in Appendix I and referenced in Chapter 28.
+Grudem, Wayne. *Systematic Theology: An Introduction to Biblical Doctrine.* Grand Rapids: Zondervan; Leicester: Inter-Varsity Press, 1994. The most widely used contemporary evangelical systematic; charted against the framework in Appendix I and referenced in Chapter 28. Chapter 53, on tongues, is answered in Appendix A4, On the Tongues at Corinth, a section new in the upcoming Second Edition.
 
 <!-- ED2:START -->
 
@@ -439,6 +439,12 @@ Kuyper, Abraham. *Common Grace (De gemeene gratie).* 3 vols. Amsterdam, 1902-05.
 <!-- ED2:START -->
 
 Lazar, Shawn C. "Gordon H. Clark and Assurance." *Journal of the Grace Evangelical Society* 29, no. 57 (2016). https://faithalone.org/journal-articles/gordon-h-clark-and-assurance/. The source of Clark's words on assurance from *What Do Presbyterians Believe?* and *First John,* quoted in Appendix I, in the Salvation Applied chart. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+Lightfoot, John. *Horae Hebraicae et Talmudicae: Hebrew and Talmudical Exercitations upon the Gospels, the Acts, Some Chapters of St. Paul's Epistle to the Romans, and the First Epistle to the Corinthians.* Vol. 4. Oxford, 1859. https://archive.org/details/horhebraicet04ligh. On 1 Corinthians 14:2, where he argues that the unknown tongue was Hebrew. Quoted in Appendix A4, On the Tongues at Corinth. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

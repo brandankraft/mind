@@ -2149,6 +2149,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Chapter 21.
 
+<!-- ED2:START -->
+
+**Lightfoot, John.** English scholar of Hebrew and the Talmud (1602-1675) who sat in the Westminster Assembly. He held that the unknown tongue at Corinth was Hebrew, and John Gill followed him. See Tongues, gift of, Gill, John, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Limbo.** The Roman Catholic hypothesis of a borderland for souls excluded from heaven through no personal fault -- unbaptized infants, or the righteous who died before Christ. The framework dismisses it as a problem invented by a false premise. Once baptismal regeneration is gone, the unbaptized infant needs no waiting room: those who die in infancy are elect, saved by the blood of Christ, not stranded for lack of water. Limbo solves a crisis that exists only if the rite saves. See Baptismal regeneration, Age of accountability, Ex opere operato, and Chapter 22 and Appendix A3.
 
 **Limited atonement.** See *Particular redemption*. The third petal of TULIP: Christ died for the elect specifically and effectually, not for all men ineffectually. The framework prefers *particular redemption* because the point is not a limit on the atonement's power but the precision of its target. See Particular redemption, Universal atonement, and TULIP.
@@ -3592,6 +3598,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Tolerant Calvinist.** The gatekeeper's label for a Calvinist who calls some Arminians brothers. In the gatekeeping scheme he is unregenerate too, and in time so is anyone who won't condemn him. The framework reads the label as the gate itself at work. See Carpenterism, Gatekeeping, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Tongues, gift of.** Speaking in another language. At Pentecost the Spirit gave men languages they had never learned (Acts 2:4-8), and Peter compared Cornelius's house to it. At Corinth the framework holds that the languages were ordinary ones, probably Hebrew for the most part, and that the speaker usually knew what he was saying. Paul's complaint was that nobody else did. It answers Wayne Grudem, who defines tongues as "syllables not understood by the speaker," and it stands with Calvin, Lightfoot and Gill, who held that the speaker understood. See Cessationism, Charismata, Grudem, Wayne, Lightfoot, John, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
