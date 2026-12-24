@@ -238,7 +238,7 @@ If I have hurt you with my theology, I am sorry. The theology was not wrong. I w
 
 *This section is new in the upcoming Second Edition.*
 
-When we were young, Angie asked me a question that I couldn't answer, so I went to get Wayne Grudem's *Systematic Theology*. She got so upset that she threw it across the room. She didn't throw it at me, and she regrets doing it, but I'm the one who needed the lesson. She had asked me, and I went and got Grudem. I could have said, "I don't know. What do you think?"
+When we were young, I drove Angie crazy for weeks on end. She'd ask me something, and I wouldn't even go to the Scriptures. I just kept handing her Wayne Grudem's *Systematic Theology*. Then one day she asked me a question that I couldn't answer, and I went to get Grudem again, and she threw him across the room. She didn't throw it at me, and she regrets doing it, but I'm the one who needed the lesson. I could have said, "I don't know. Let's look at what the Bible says."
 
 Years later I wrote an article about those three words. I said that theology students will tell you they're still learning, but in practice "they sure do seem to be answer machines," and that many of them "will even give you answers to questions you haven't even asked." I thought it was because men are too proud to admit that they don't know something.[^a10-brandan-idk] I ought to know. I'd been one of the machines.
 
