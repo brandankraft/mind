@@ -232,6 +232,34 @@ If I have hurt you with my theology, I am sorry. The theology was not wrong. I w
 
 **For further study:** Prov. 12:18; Prov. 15:1; Prov. 15:4; Prov. 16:24; Prov. 18:21; Prov. 25:11; Prov. 29:11; Matt. 5:9; Matt. 7:3-5; Rom. 12:18; Rom. 14:19; Rom. 15:1-2; 1 Cor. 8:1; 1 Cor. 13:1-3; Gal. 5:15; Gal. 6:1; Eph. 4:15; Eph. 4:29; Col. 4:6; 2 Tim. 2:24-25; James 1:19-20; James 3:5-10; 1 Pet. 3:15.
 
+<!-- ED2:START "On Saying 'I Don't Know'" section, added in the Second Edition, December 2026 -->
+
+## On Saying "I Don't Know"
+
+*This section is new in the upcoming Second Edition.*
+
+When we were young, Angie asked me a question that I couldn't answer, so I went to get Wayne Grudem's *Systematic Theology*. She got so upset that she threw it across the room. She didn't throw it at me, and she regrets doing it, but I'm the one who needed the lesson. She had asked me, and I went and got Grudem. I could have said, "I don't know. What do you think?"
+
+Years later I wrote an article about those three words. I said that theology students will tell you they're still learning, but in practice "they sure do seem to be answer machines," and that many of them "will even give you answers to questions you haven't even asked." I thought it was because men are too proud to admit that they don't know something.[^a10-brandan-idk] I ought to know. I'd been one of the machines.
+
+*"He that answereth a matter before he heareth it, it is folly and shame unto him."* (Proverbs 18:13)
+
+So talk to people. Don't quote things at them. You can do it with a theology book, and you can do it with the Bible, too. Job's friends said a lot of things that sounded true, and Job told them, *"miserable comforters are ye all"* (Job 16:2). When somebody asks you a question, there's often another one underneath it, and you won't hear it if you're already looking for the page. When Jesus was twelve, they found Him in the temple with the teachers, *"both hearing them, and asking them questions"* (Luke 2:46). If He could ask, so can I.
+
+A quotation goes to the application layer. It can be a good one, and it may help somebody think. But only the Spirit has root access (Chapter 16), so nobody's faith is depending on how fast you come up with an answer. That takes a lot of weight off a man. It ought to take some off of pastors, because people expect them to know everything.
+
+God never told us everything, either.
+
+*"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever, that we may do all the words of this law."* (Deuteronomy 29:29)
+
+There are things He did reveal, and I'm not shy about those. This is a long book. But some of it is my best thinking, and I've tried to tell you when I don't know. The man who was born blind had it right. The Pharisees wanted him to settle a question about Jesus, and he told them, *"I know not: one thing I know, that, whereas I was blind, now I see"* (John 9:25). He didn't have the answer they wanted, and he had what he needed.
+
+And that goes for this book, too. If your wife asks you a question, or your son, or a friend at work, don't go and get me. Sit down and talk to them.
+
+**For further study:** Deut. 29:29; Job 2:11-13; Job 13:1-5; Job 16:1-5; Ps. 131:1; Prov. 15:28; Prov. 18:2; Prov. 18:13; Luke 2:46-47; John 9:24-25; 1 Cor. 8:1-3; 1 Cor. 13:9-12; Eph. 4:15; Col. 4:6; James 1:19.
+
+<!-- ED2:END -->
+
 ## On Shibboleths
 
 The word comes from Judges 12. The Gileadites defeated the Ephraimites and held the fords of the Jordan. When a survivor tried to cross, they told him to say "Shibboleth." The Ephraimites could not pronounce the *sh* sound and said "Sibboleth" instead. And the Gileadites killed them. Forty-two thousand men died over the pronunciation of one word. Not over their allegiance. Not over their conduct. Not over what they believed. Over how they *said* it.
@@ -629,6 +657,8 @@ The Christian inside this framework does not have to wait for heaven to be amaze
 The Christian life inside the framework is a walk under the watchful eye of a Father who authored every step. The doubts are authored, the grief, the comfort. The cautions against weaponizing theology are authored too, and they cut the closest, because they cut the writer.
 
 [^a10-bob-fasting]: Bob Higby, post on the Pristine Grace forum, August 13, 2006, thread "Fasting": "Christ's prophecy that his disciples would fast in his absence refers to the days between his death and resurrection--and no other." *New in the upcoming Second Edition.*
+
+[^a10-brandan-idk]: Brandan Kraft, "I Don't Know," pristinegrace.org, April 23, 2020, https://www.pristinegrace.org/articles/19671. *New in the upcoming Second Edition.*
 
 [^a10-irenaeus-know]: Irenaeus, *Against Heresies*, Book I, chap. 21, sect. 4, trans. Alexander Roberts and William Rambaut. *New in the upcoming Second Edition.*
 

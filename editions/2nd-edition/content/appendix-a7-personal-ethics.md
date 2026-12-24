@@ -157,7 +157,7 @@ God told Abraham, *"in all that Sarah hath said unto thee, hearken unto her voic
 
 My wife has taught me so much. I've learned patience from her, and gentleness, and I've learned doctrine from her too. I used to believe that the Bible told parents to spank their children. Angie is the one who brought me the other reading. She reasoned it to me from the Scriptures, and I saw it and agreed. What I say about the rod later in this appendix started with her.
 
-We respect each other as equals, and we learn from each other. Peter calls a husband and wife *"heirs together of the grace of life,"* and he says that a man who won't honor his wife can have his prayers *"hindered"* (1 Peter 3:7). I don't know how you honor somebody you won't listen to.
+We respect each other as equals, and we learn from each other. Peter calls a husband and wife *"heirs together of the grace of life,"* and he says that a man who won't honor his wife can have his prayers *"hindered"* (1 Peter 3:7). I don't know how you honor somebody you won't listen to. I had to learn how to do it, and I tell that story in Appendix A10.
 
 <!-- ED2:END -->
 

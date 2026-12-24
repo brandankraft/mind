@@ -3676,6 +3676,11 @@
    {
     "phrase": "the application layer becoming aware that the firmware has been flashed",
     "section": "Appendix M"
+   },
+   {
+    "phrase": "A quotation goes to the application layer",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ],
   "sub": "cannot override the firmware",
@@ -4135,6 +4140,11 @@
    {
     "phrase": "This is not a prayer meeting where you receive a \"second blessing.\"",
     "section": "Appendix A4"
+   },
+   {
+    "phrase": "I used to believe that the baptism of the Spirit was something that came after",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "not a second blessing",
@@ -6595,6 +6605,11 @@
    },
    {
     "phrase": "They call it being slain in the Spirit",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "I had seen what that distinction does",
     "section": "Appendix A4",
     "edition": 2
    }
@@ -9976,6 +9991,11 @@
    {
     "phrase": "Then there's Cornelius. He was a Roman soldier",
     "section": "Appendix A9",
+    "edition": 2
+   },
+   {
+    "phrase": "At Cornelius's house He came while Peter",
+    "section": "Appendix A4",
     "edition": 2
    }
   ],
@@ -29073,6 +29093,11 @@
     "phrase": "and the speaker is Eliphaz, accusing Job",
     "section": "Appendix N",
     "edition": 2
+   },
+   {
+    "phrase": "Job's friends said a lot of things that sounded true",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ],
   "sub": "silent presence as model",
@@ -29475,6 +29500,11 @@
    {
     "phrase": "John the Baptist, in utero, responded to the presence of Christ.",
     "section": "Appendix E"
+   },
+   {
+    "phrase": "the last of John's disciples",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -42822,6 +42852,11 @@
    {
     "phrase": "Created righteous. Fell by pride.",
     "section": "Appendix D"
+   },
+   {
+    "phrase": "men are too proud to admit that they don't know something",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ],
   "sub": "as alleged cause of Satan's fall",
@@ -53132,6 +53167,11 @@
    {
     "phrase": "This is Spirit baptism. The believer's union with Christ in His death, burial, and resurrection.",
     "section": "Chapter 22"
+   },
+   {
+    "phrase": "The baptism of the Spirit is the firmware flash (Chapter 16)",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "as the real baptism",
@@ -59412,6 +59452,11 @@
    {
     "phrase": "There was a season in my life when I used the truth as a weapon.",
     "section": "Appendix A10"
+   },
+   {
+    "phrase": "You can do it with a theology book",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ],
   "sub": "author's confession",
@@ -70145,6 +70190,11 @@
     "phrase": "the holiness preachers called the moment of arrival the second blessing",
     "section": "Chapter 18",
     "edition": 2
+   },
+   {
+    "phrase": "I used to believe that the baptism of the Spirit was something that came after",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -73341,6 +73391,11 @@
     "phrase": "Grudem says that speaking in tongues is",
     "section": "Appendix A4",
     "edition": 2
+   },
+   {
+    "phrase": "so I went to get Wayne Grudem's *Systematic Theology*",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -74931,6 +74986,21 @@
   ],
   "see_also": [
    "One-man rule"
+  ]
+ },
+ {
+  "term": "I don't know, saying",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Years later I wrote an article about those three words",
+    "section": "Appendix A10",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Humility",
+   "Using theology as a weapon"
   ]
  }
 ]

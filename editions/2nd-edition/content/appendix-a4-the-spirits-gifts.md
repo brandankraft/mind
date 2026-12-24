@@ -23,6 +23,34 @@ The "filling of the Spirit" is different from the baptism. The filling is the on
 
 **For further study:** Matt. 3:11; Luke 3:16; John 1:33; Acts 1:5; Acts 2:1-4; Acts 2:38; Acts 4:31; Acts 8:14-17; Acts 11:15-16; Gal. 3:27; Titus 3:5-6.
 
+<!-- ED2:START "On the Second-Class Christian" section, added in the Second Edition, December 2026 -->
+
+## On the Second-Class Christian
+
+*This section is new in the upcoming Second Edition.*
+
+I used to believe that the baptism of the Spirit was something that came after you were saved, and I thought I'd had mine. I said so on my forum in November of 2001. By the next May I had changed my mind, and I wrote that you can't look at a Christian and say that he hasn't been baptized in the Spirit, because it "creates a false distinction among brothers."[^a4-brandan-distinction]
+
+I had seen what that distinction does. Somebody loves the Lord and prays and trusts Him, and the people at church keep telling her that she still needs to be baptized in the Spirit. They ask if they can pray for her. She goes home and asks God for it, and nothing happens. So she decides that something must be wrong with her.
+
+Paul doesn't leave room for a Christian like that.
+
+*"Now if any man have not the Spirit of Christ, he is none of his."* (Romans 8:9)
+
+There are people who have the Spirit, and there are people who don't belong to Christ. He doesn't name a third kind. The baptism of the Spirit is the firmware flash (Chapter 16), and there's no such thing as half a flash. Either the Spirit has overwritten your boot parameters or He hasn't. He told the Corinthians that they had *all* been baptized by one Spirit into one body (1 Corinthians 12:13), and some of those people were a mess. They had new firmware, and the old firmware was still sending signals.
+
+The verses they use are in Acts. At Samaria the Holy Ghost came after the people had believed, and I take that up in Appendix A5. At Cornelius's house He came while Peter was still preaching, and nobody had asked for Him (Acts 10:44). So Acts doesn't give us one order that everybody has to follow.
+
+That leaves Ephesus. Paul met about twelve men there and asked them, *"Have ye received the Holy Ghost since ye believed?"* It sounds like he's asking Christians about a second experience. But look at what they told him: *"We have not so much as heard whether there be any Holy Ghost"* (Acts 19:2). They had been baptized by John, and Paul had to tell them that the One John pointed to was Jesus. They were still waiting for a Messiah who had already come.
+
+Samaritans, Gentiles, and the last of John's disciples were each brought in where everybody could see it. When Peter told the church at Jerusalem about Cornelius, they didn't say that some Gentiles had moved up to a higher level. They said, *"Then hath God also to the Gentiles granted repentance unto life"* (Acts 11:18).
+
+I'm not against experience. I've felt the Spirit come upon me in powerful ways, and I expect that you have, too. Those feelings come up from the new firmware, and once in a while the Spirit goes straight to the conscious mind (Chapter 17). But they come after the flash, and they come and go. You can't measure a Christian by them. If you love Christ and trust Him, that's the new firmware running, and nobody but the Spirit has the root access to put it there. God has already *"blessed us with all spiritual blessings in heavenly places in Christ"* (Ephesians 1:3). You aren't missing anything.
+
+**For further study:** Acts 2:38-39; Acts 8:14-17; Acts 10:44-48; Acts 11:15-18; Acts 19:1-7; Rom. 8:9-16; 1 Cor. 1:4-7; 1 Cor. 12:12-31; Gal. 3:2-5; Eph. 1:3; Eph. 1:13-14; Eph. 4:4-6; Col. 2:9-10.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Sealing of the Spirit" section, added in the Second Edition, December 2026 -->
 
 ## On the Sealing of the Spirit
@@ -364,6 +392,8 @@ The Spirit's gifts are authored. The Spirit's baptism is authored. The person wh
 [^a4-ambrosiaster]: Ambrosiaster, *Commentary on 1 Corinthians*, on 14:19, in *Patrologia Latina*, vol. 17, cols. 269-270: "Hi ex Hebraeis erant, qui aliquando Syra lingua, plerumque Hebraea, in tractatibus aut oblationibus utebantur ad commendationem." English translation by Charles A. Sullivan, https://charlesasullivan.com/3272/a-translation-of-i-corinthians-14-from-the-ambrosiaster-text/. *New in the upcoming Second Edition.*
 
 [^a4-calvin-parrots]: John Calvin, *Commentary on 1 Corinthians*, on 14:14. *New in the upcoming Second Edition.*
+
+[^a4-brandan-distinction]: Brandan Kraft, post on the Pristine Grace forum, May 13, 2002, thread "My thoughts on Baptism in the Spirit." *New in the upcoming Second Edition.*
 
 [^a4-brandan-slain]: Brandan Kraft, post on the Pristine Grace forum, November 26, 2003, thread "Divine healing." *New in the upcoming Second Edition.*
 

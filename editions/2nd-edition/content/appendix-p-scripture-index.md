@@ -210,7 +210,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Deuteronomy 25:5 - App. A7 (Ed. 2)
 - Deuteronomy 25:5-6 - App. A6 (Ed. 2)
 - Deuteronomy 28:63 - Ch. 19 (Ed. 2)
-- Deuteronomy 29:29 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A12, App. U (Ed. 2)
+- Deuteronomy 29:29 - Ch. 6 (Ed. 2), Ch. 25 (Ed. 2), App. A10 (Ed. 2), App. A12, App. U (Ed. 2)
 - Deuteronomy 30:6 - Ch. 22
 - Deuteronomy 30:11 - App. A1 (Ed. 2)
 - Deuteronomy 31:19 - Ch. 17 (Ed. 2)
@@ -369,6 +369,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Job 14:5 - App. A7, App. A9 (Ed. 2)
 - Job 15:14-16 - Ch. 14
 - Job 15:16 - App. A7
+- Job 16:2 - App. A10 (Ed. 2)
 - Job 19:25-27 - App. A6 (Ed. 2)
 - Job 19:26-27 - App. J (Ed. 2)
 - Job 22:5 - App. N (Ed. 2)
@@ -949,7 +950,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 2:34 - Ch. 12 (Ed. 2)
 - Luke 2:35 - App. A3 (Ed. 2)
 - Luke 2:38 - App. A7 (Ed. 2)
-- Luke 2:46 - App. A5 (Ed. 2)
+- Luke 2:46 - App. A5 (Ed. 2), App. A10 (Ed. 2)
 - Luke 2:50-51 - App. A3 (Ed. 2)
 - Luke 2:51 - App. A7 (Ed. 2)
 - Luke 2:52 - App. A1 (Ed. 2)
@@ -1093,6 +1094,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 9:2-3 - App. A4 (Ed. 2)
 - John 9:6-7 - App. A1
 - John 9:16 - App. A1
+- John 9:25 - App. A10 (Ed. 2)
 - John 9:31 - App. A9 (Ed. 2)
 - John 10:3 - App. A5 (Ed. 2)
 - John 10:9 - App. N (Ed. 2)
@@ -1255,11 +1257,11 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 10:35 - App. A9 (Ed. 2)
 - Acts 10:37 - App. A9 (Ed. 2)
 - Acts 10:41 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
-- Acts 10:44 - App. A5 (Ed. 2)
+- Acts 10:44 - App. A4 (Ed. 2), App. A5 (Ed. 2)
 - Acts 10:47 - App. A5 (Ed. 2)
 - Acts 11:14 - App. A9 (Ed. 2)
 - Acts 11:17 - App. A4 (Ed. 2)
-- Acts 11:18 - Ch. 19 (Ed. 2)
+- Acts 11:18 - Ch. 19 (Ed. 2), App. A4 (Ed. 2)
 - Acts 12:15 - App. A2 (Ed. 2)
 - Acts 13:2 - App. A10 (Ed. 2)
 - Acts 13:2-3 - App. A5 (Ed. 2), App. A10 (Ed. 2)
@@ -1297,6 +1299,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 18:24 - App. A5 (Ed. 2)
 - Acts 18:25-26 - App. A10 (Ed. 2)
 - Acts 18:26 - Ch. 24, App. A5 (Ed. 2)
+- Acts 19:2 - App. A4 (Ed. 2)
 - Acts 19:6 - App. A4 (Ed. 2)
 - Acts 20:7 - App. A1 (Ed. 2), App. A5 (Ed. 2)
 - Acts 20:17 - App. A5 (Ed. 2)
@@ -1382,7 +1385,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:7 - Ch. 19 (Ed. 2)
 - Romans 8:7-8 - Ch. 25
 - Romans 8:8 - App. A9 (Ed. 2)
-- Romans 8:9 - Ch. 18 (Ed. 2), App. A3 (Ed. 2), App. J (Ed. 2)
+- Romans 8:9 - Ch. 18 (Ed. 2), App. A3 (Ed. 2), App. A4 (Ed. 2), App. J (Ed. 2)
 - Romans 8:11 - Ch. 18 (Ed. 2)
 - Romans 8:13 - Ch. 18 (Ed. 2)
 - Romans 8:14 - Ch. 18 (Ed. 2)
@@ -1584,7 +1587,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 12:11 - App. A1, App. A5, App. A5 (Ed. 2)
 - 1 Corinthians 12:12 - Ch. 23
 - 1 Corinthians 12:12-27 - App. A6
-- 1 Corinthians 12:13 - Ch. 22 (Ed. 2), Ch. 23, App. A3 (Ed. 2), App. A4
+- 1 Corinthians 12:13 - Ch. 22 (Ed. 2), Ch. 23, App. A3 (Ed. 2), App. A4, App. A4 (Ed. 2)
 - 1 Corinthians 12:21 - Ch. 23, App. A5 (Ed. 2)
 - 1 Corinthians 12:27 - App. N (Ed. 2)
 - 1 Corinthians 12:28 - App. A4 (Ed. 2), App. I (Ed. 2)
@@ -1743,6 +1746,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Ephesians**
 
+- Ephesians 1:3 - App. A4 (Ed. 2)
 - Ephesians 1:4 - Ch. 2, Ch. 12, Ch. 15 (Ed. 2), Ch. 18, Ch. 30 (Ed. 2), App. A3
 - Ephesians 1:4-5 - Ch. 7
 - Ephesians 1:4-6 - Ch. 25

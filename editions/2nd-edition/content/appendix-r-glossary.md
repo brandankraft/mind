@@ -3229,6 +3229,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Second blessing.** The teaching that a Christian receives a further work of the Spirit after conversion, whether entire sanctification or a baptism of the Spirit with tongues. The framework rejects it. The baptism of the Spirit is the firmware flash, and every believer has had it (1 Corinthians 12:13). There are no second-class Christians. See Spirit baptism, Firmware flash, Sinless perfection, Chapter 18, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Second coming of Christ.** The visible, bodily, final return of Christ to raise the dead, judge all, and bring the creation to full resolution. *"This same Jesus... shall so come in like manner as ye have seen him go into heaven"* (Acts 1:11). The framework holds it as one event, not a staged sequence: there is no secret coming for the church followed years later by a public coming. One return, one last trumpet, one rendering upgrade. The timing is unknown and unknowable; the fact is certain. See Amillennialism, Pretribulation rapture, Re-rendering, Imminent, and Appendix A6.
 
 **Second death.** The lake of fire of Revelation 20:14. In the two-consequences position it marks the end of the measured curse of the law -- *"till thou hast paid the uttermost farthing"* (Matthew 5:26) -- after which only the eternal shame remains (Daniel 12:2). The second death terminates the mechanism of the first death (death and hell cast in), not the reprobate themselves, who continue to exist because the Author keeps authoring them. The lake of fire is not a separate location but the presence of the Lamb received through unreconciled firmware. See Two-consequences position, Curse of the law, Condemnation of the gospel, Eternal conscious torment, Annihilationism, and Chapter 28.

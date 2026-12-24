@@ -656,6 +656,8 @@ Kraft, Brandan. "Modified Covenant Theology." pristinegrace.org.
 
 <!-- ED2:START -->
 
+Kraft, Brandan. "I Don't Know." pristinegrace.org, April 23, 2020. https://www.pristinegrace.org/articles/19671. Quoted in Appendix A10, On Saying "I Don't Know." *New in the upcoming Second Edition.*
+
 Kraft, Brandan. "Eat the Meat and Spit out the Bones!" pristinegrace.org, March 4, 2021. Cited in Appendix A5, On Eating the Meat and Spitting Out the Bones. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
