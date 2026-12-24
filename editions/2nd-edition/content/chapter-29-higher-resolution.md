@@ -205,6 +205,28 @@ Love her now. Love her forever. The Author is generous enough to give both. The 
 
 See Appendix A6 *On the Covenant Companion in the New Creation* for the fuller exegetical work, including the *Harder Passages* treatment of Luke 20, Romans 7, and 1 Corinthians 7, and the *Two Readings Compared* chart. See Appendix N Costume 22 for the diagnosis of the vow language the tradition inherited.
 
+<!-- ED2:START "Homesick" section, added in the Second Edition, December 2026 -->
+
+## Homesick
+
+*This section is new in the upcoming Second Edition.*
+
+I've been homesick my whole life for a place I've never been. I have a wife I love, work I was made to do, and music I get to make, and there has always been an ache running underneath all of it. For a long time I was ashamed of that. I thought it meant that I was ungrateful, or that something in me was broken. I tried to fill it, and then I tried to argue it away. I wrote about it in 2026, and I said that I'd been "treating a compass like a wound."[^c29-brandan-homesick]
+
+Hebrews 11 is what changed my mind. The writer has been talking about Abraham and Sarah, and he stops to tell us what was going on inside them.
+
+*"These all died in faith, not having received the promises, but having seen them afar off, and were persuaded of them, and embraced them, and confessed that they were strangers and pilgrims on the earth."* (Hebrews 11:13)
+
+They had the same ache. They never found a country down here that felt like home, and nobody tells them to get over it. The writer says that people who talk that way *"declare plainly that they seek a country"* (11:14). The ache was pointing at something.
+
+*"But now they desire a better country, that is, an heavenly: wherefore God is not ashamed to be called their God: for he hath prepared for them a city."* (Hebrews 11:16)
+
+People read *heavenly* and picture clouds. But Abraham was looking for a city with foundations (11:10), and you don't pour a foundation under a cloud. It's this world at full resolution, with the curse pulled out of it.
+
+So if you have that ache, you don't have to be ashamed of it. A good marriage won't cure it, and it isn't your wife's fault that she can't. God wrote it into you, and He wrote the country it points to. And look at what He says about the people who carry it. They were strangers with no place of their own, and He *"is not ashamed to be called their God."*
+
+<!-- ED2:END -->
+
 ## The Author's Thought at Full Resolution
 
 Let me bring it together.
@@ -280,6 +302,8 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c29-luther-eat]: Luther, *Commentary on Genesis*, vol. 1, *Luther on the Creation*, trans. John Nicholas Lenker (1904), on 2:17. He says it again on 1:26. *New in the upcoming Second Edition.*
 
 [^c29-bob-three]: Robert R. Higby, posts on the Pristine Grace forum: February 28, 2006, thread "reproduction in new heaven and earth"; April 28, 2004, thread "Van Impe and Pets In Heaven!" Of the pets he said that God "has not revealed anything whatsoever about the issue" (April 29, 2004). *New in the upcoming Second Edition.*
+
+[^c29-brandan-homesick]: Brandan Kraft, "Homesick for a Country I Have Never Seen," pristinegrace.org, June 1, 2026, https://www.pristinegrace.org/articles/66470. *New in the upcoming Second Edition.*
 
 [^c29-reymond-cloud]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 15, "The Supernatural Christ of History," in the section on the Transfiguration, "The Voice from the Cloud." *New in the upcoming Second Edition.*
 

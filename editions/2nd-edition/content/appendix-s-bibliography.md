@@ -114,6 +114,12 @@ Aristotle. *Nicomachean Ethics.* Book V, chapter 5. Translated by W. D. Ross. ht
 
 Augustine. *Confessions.* Book VII, chapter 9. Translated by J. G. Pilkington. https://www.newadvent.org/fathers/110107.htm. Tells what he found in the books of the Platonists, and what he didn't. Cited in Chapter 1. *New in the upcoming Second Edition.*
 
+Augustine. *Confessions.* Book XI, chapters 10-13. Translated by J. G. Pilkington. https://www.newadvent.org/fathers/110111.htm. On what God was doing before He made heaven and earth. Quoted in Chapter 2, Eternity Past. *New in the upcoming Second Edition.*
+
+Boethius. *On the Trinity* (De Trinitate), chapter 4, in *The Theological Tractates.* Translated by H. F. Stewart and E. K. Rand. https://www.gutenberg.org/ebooks/13316. On sempiternity and eternity. Quoted in Chapter 2, Eternity Past. *New in the upcoming Second Edition.*
+
+Boethius. *The Consolation of Philosophy.* Book V, prose 6. Translated by H. R. James. https://www.gutenberg.org/ebooks/14328. His definition of eternity is quoted in Appendix R, Boethius. *New in the upcoming Second Edition.*
+
 Augustine. *On the Trinity* (De Trinitate). Book XII, chapter 7. Says that the woman, considered by herself as a helper, is not the image of God. Cited and rejected in Appendix N, Costume 28. *New in the upcoming Second Edition.*
 
 Eusebius of Caesarea. *Demonstratio Evangelica* (The Proof of the Gospel). Book I, chapter 8. Translated by W. J. Ferrar, 1920. https://www.tertullian.org/fathers/eusebius_de_03_book1.htm. The source of the "two ways of life." Cited in Appendix N, Costume 27. *New in the upcoming Second Edition.*
@@ -550,6 +556,8 @@ Sproul, R. C., general editor, and Keith Mathison, associate editor. *The Reform
 
 Sproul, R. C., John Gerstner, and Arthur Lindsley. *Classical Apologetics: A Rational Defense of the Christian Faith and a Critique of Presuppositional Apologetics.* Grand Rapids: Zondervan, 1984. Cited in Appendix I through John Frame's review. *New in the upcoming Second Edition.*
 
+Spurgeon, Charles H. *The Metropolitan Tabernacle: Its History and Work.* London: Passmore and Alabaster, 1876. Chapter 5, on John Rippon and the members who left. Quoted in Chapter 23, More Than One Church. *New in the upcoming Second Edition.*
+
 Spurgeon, Charles H. "Public Meeting of Our London Baptist Brethren." April 2, 1861. *Metropolitan Tabernacle Pulpit*, vol. 7, no. 376. https://www.spurgeon.org/sermons/public-meeting-of-our-london-baptist-brethren. His claim that Baptists have an unbroken line to the apostles is quoted and rejected in Appendix A5, On Apostolic Succession. *New in the upcoming Second Edition.*
 
 Spurgeon, Charles H. "The Warrant of Faith." September 20, 1863. *Metropolitan Tabernacle Pulpit,* no. 531. https://www.spurgeongems.org/sermon/chs531.pdf. Makes the command of God the sinner's warrant to believe. Quoted in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
@@ -671,6 +679,8 @@ Kraft, Brandan. "Do Not Be Grieved, For the Joy of the Lord Is Your Strength." p
 Kraft, Brandan. "Christ's School of Grace." pristinegrace.org, December 8, 2021. https://www.pristinegrace.org/articles/54317. Quoted in Chapter 16, The School of Grace. *New in the upcoming Second Edition.*
 
 Kraft, Brandan. "You Need a Friend." pristinegrace.org, September 8, 2024. https://www.pristinegrace.org/articles/57337. Cited in Appendix A10, On Needing a Friend. *New in the upcoming Second Edition.*
+
+Kraft, Brandan. "Homesick for a Country I Have Never Seen." pristinegrace.org, June 1, 2026. https://www.pristinegrace.org/articles/66470. Quoted in Chapter 29, Homesick. *New in the upcoming Second Edition.*
 
 Kraft, Brandan. "I Don't Know." pristinegrace.org, April 23, 2020. https://www.pristinegrace.org/articles/19671. Quoted in Appendix A10, On Saying "I Don't Know." *New in the upcoming Second Edition.*
 

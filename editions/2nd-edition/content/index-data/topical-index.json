@@ -5328,6 +5328,11 @@
    {
     "phrase": "there's room for every member to function according to their gift",
     "section": "Chapter 24"
+   },
+   {
+    "phrase": "I've gone to more than one church at a time",
+    "section": "Chapter 23",
+    "edition": 2
    }
   ],
   "sub": "many members, each functioning",
@@ -7841,6 +7846,11 @@
    {
     "phrase": "I don't expect a membership committee to do any better",
     "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "I've gone to more than one church at a time",
+    "section": "Chapter 23",
     "edition": 2
    }
   ],
@@ -15682,6 +15692,11 @@
    {
     "phrase": "the outcome was settled from eternity",
     "section": "Appendix A5"
+   },
+   {
+    "phrase": "There's an old word for that picture",
+    "section": "Chapter 2",
+    "edition": 2
    }
   ],
   "sub": "sees every frame simultaneously",
@@ -31910,6 +31925,11 @@
    {
     "phrase": "Lydia and the moment of awareness. The thief on the cross.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "When Paul sat down by the river at Philippi",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "conversion of",
@@ -36217,6 +36237,11 @@
    {
     "phrase": "There is no neutral activity in the new creation",
     "section": "Appendix A6"
+   },
+   {
+    "phrase": "I've been homesick my whole life",
+    "section": "Chapter 29",
+    "edition": 2
    }
   ],
   "sub": "physicality of the resurrection feast",
@@ -39750,6 +39775,11 @@
    {
     "phrase": "*The sharpest doctrine produces the widest arms*",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "There's another kind of ecumenism, and nobody calls it that",
+    "section": "Chapter 30",
+    "edition": 2
    }
   ],
   "sub": "doctrinally rigorous yet rotten-hearted",
@@ -61922,6 +61952,11 @@
     "phrase": "The ecumenist thinks the unity of the church is his to build",
     "section": "Chapter 30",
     "edition": 2
+   },
+   {
+    "phrase": "There's another kind of ecumenism, and nobody calls it that",
+    "section": "Chapter 30",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -65942,6 +65977,11 @@
     "phrase": "Augustine said that if a father's ring is precious to his children",
     "section": "Appendix A6",
     "edition": 2
+   },
+   {
+    "phrase": "people were asking Augustine",
+    "section": "Chapter 2",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -67756,6 +67796,11 @@
   "locations": [
    {
     "phrase": "Then he said the half most people miss",
+    "section": "Chapter 2",
+    "edition": 2
+   },
+   {
+    "phrase": "There's an old word for that picture",
     "section": "Chapter 2",
     "edition": 2
    }
@@ -72487,6 +72532,11 @@
     "phrase": "Everybody is shown it",
     "section": "Appendix A5",
     "edition": 2
+   },
+   {
+    "phrase": "Scott Richardson used to tell a story about feeding chickens",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -72888,6 +72938,11 @@
     "phrase": "I do not admire the term 'progressive sanctification,'",
     "section": "Appendix I",
     "edition": 2
+   },
+   {
+    "phrase": "Spurgeon told that story",
+    "section": "Chapter 23",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -72907,6 +72962,11 @@
    {
     "phrase": "John Gill agreed with him.",
     "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "After John Gill died",
+    "section": "Chapter 23",
     "edition": 2
    }
   ],
@@ -75211,6 +75271,92 @@
   ],
   "see_also": [
    "Providence"
+  ]
+ },
+ {
+  "term": "Sempiternalism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "There's an old word for that picture",
+    "section": "Chapter 2",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Eternality of God",
+   "Time"
+  ]
+ },
+ {
+  "term": "Boethius",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Boethius put the two words side by side",
+    "section": "Chapter 2",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Eternality of God"
+  ]
+ },
+ {
+  "term": "Homesickness",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I've been homesick my whole life",
+    "section": "Chapter 29",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "New creation"
+  ]
+ },
+ {
+  "term": "Rippon, John",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "a very young man named John Rippon",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Gill, John"
+  ]
+ },
+ {
+  "term": "Richardson, Scott",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Scott Richardson used to tell a story about feeding chickens",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Evangelism"
+  ]
+ },
+ {
+  "term": "Herodians",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "There's another kind of ecumenism, and nobody calls it that",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Pharisees",
+   "Ecumenism"
   ]
  }
 ]

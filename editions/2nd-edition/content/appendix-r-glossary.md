@@ -419,6 +419,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Blessedness.** The condition of the one to whom God has chosen to be gracious. *"Blessed is the man unto whom the LORD imputeth not iniquity"* (Psalm 32:2). In the framework blessedness is not a reward for performance but the felt edge of imputation: the non-reckoning of sin to the elect, decreed in eternity and rendered into experience. The blessed man is blessed because of a transaction settled in the Mind of God before he drew breath. See Imputation, Justification from eternity, Double imputation, and Chapter 15.
 
+<!-- ED2:START -->
+
+**Boethius.** Roman statesman and Christian philosopher (c. 480-524), steeped in Plato and Aristotle. He set sempiternity, time that never stops, beside eternity, God's unmoving present, and he called eternity "the possession of endless life whole and perfect at a single moment." See Sempiternal, Eternality, and Chapter 2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Boot parameters.** The deepest presuppositions installed in a person's subconscious, beneath conscious awareness. They determine how all incoming information is processed. In the unregenerate, the boot parameters are corrupt. In regeneration, the Spirit flashes the firmware and overwrites the boot parameters. See Chapters 16 and 25.
 
 <!-- ED2:START -->
@@ -1722,6 +1728,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Holy Spirit.** See Pneumatology, *Pneuma*, *Parakletos*, Indwelling of the Spirit, and Spirit baptism. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Homesickness.** The ache in God's people for a country they have never seen (Hebrews 11:13-16). The framework reads it as a compass. God wrote it into them, and it points to the new creation, which is this world at full resolution. See Re-rendering, Higher resolution rendering, and Chapter 29. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3129,7 +3141,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Richardson, Scott.** Sovereign grace preacher whose story about feeding chickens is told in Appendix A5: throw the feed at them and they scatter, set it down gently and they come. See Evangelism. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Righteousness.** See *Dikaiosune / Dikaioo* and Practiced righteousness. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Rippon, John.** English Particular Baptist (1751-1836) who followed John Gill as pastor and stayed for sixty-three years. When about forty members left over his call, he had the church send them off with prayer and help them build. See Gill, John, Spurgeon, Charles Haddon, and Chapter 23. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3302,6 +3326,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Semper reformanda.** Latin, "always reforming," usually quoted as *ecclesia reformata, semper reformanda*, "the church reformed, always being reformed." The idea is usually traced to the Dutch Reformed churches of the seventeenth century, though the full phrase as now quoted is later. The framework holds the principle and charges the Reformed churches with keeping the phrase and dropping the practice. They built confessions that function as a magisterium, and Appendix M gives the five solas back without the fence. See Sola Scriptura, Appendix M, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Sempiternal.** Lasting forever in time, without beginning or end. Sempiternalism is the view that God goes through time as we do and has always been in it. The framework rejects it. Time is a creature, and God thinks all of it at once. The phrase "eternity past" usually carries the sempiternal picture without meaning to. See Eternality, Time as a creature, Boethius, and Chapter 2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

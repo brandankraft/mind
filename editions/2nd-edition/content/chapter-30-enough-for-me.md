@@ -74,7 +74,7 @@ What did that man know about the doctrines of grace? What did he know about unco
 
 That was enough. Christ was enough.
 
-And the Philippian jailer. *"Sirs, what must I do to be saved? And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house"* (Acts 16:30-31). Paul and Silas did not say, "First, affirm that God from eternity past has unconditionally chosen certain ones unto salvation, that Christ died for the elect only, that faith is God's sovereign gift imparted by the Holy Spirit when He regenerates the individual, and that the atonement is particular and effectual." They did not say that. They said, "Believe on the Lord Jesus Christ." And the man was saved.
+And the Philippian jailer. *"Sirs, what must I do to be saved? And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house"* (Acts 16:30-31). Paul and Silas did not say, "First, affirm that God from eternity has unconditionally chosen certain ones unto salvation, that Christ died for the elect only, that faith is God's sovereign gift imparted by the Holy Spirit when He regenerates the individual, and that the atonement is particular and effectual." They did not say that. They said, "Believe on the Lord Jesus Christ." And the man was saved.
 
 Was all of that Calvinistic doctrine *true*? Every word. I believe it all. But Paul did not make it a condition of saving faith. And neither does Scripture anywhere else. There is a difference between the doctrines that *describe* how God saves and what a person must believe to *be* saved. The doctrines of sovereign grace describe the mechanics of salvation with beautiful precision. They are true. They are precious. They magnify the glory of God. But they are not the *object* of saving faith. Christ is.
 
@@ -468,6 +468,8 @@ I have followed it to its conclusion. The Gospel is that Christ saves His people
 The ecumenist gets unity by subtraction. He finds a statement every man at the table can sign, and he agrees to stop saying the things that divide them. I haven't stopped saying any of them. Compromise is a change in what a man confesses. Unity has to do with whom he owns as family.
 
 Paul tells the Ephesians to be *"endeavouring to keep the unity of the Spirit in the bond of peace"* (Ephesians 4:3). He tells them to keep it because it already exists. The Lord prayed *"that they all may be one"* (John 17:21), and He also said to His Father, *"I knew that thou hearest me always"* (John 11:42). That prayer was answered. The ecumenist thinks the unity of the church is his to build, so he takes doctrine away. The gatekeeper thinks it's his to guard, so he adds requirements. Both of them believe they're in charge of the body, and neither of them is.
+
+There's another kind of ecumenism, and nobody calls it that. The sovereign grace world is split into more pieces than I can count. Some of these men won't share a pulpit, and some of them won't call each other saved. But let somebody say that a man who rests in Christ alone is his brother, whatever pew he's in, and they'll all agree that he's dangerous. I've watched it happen, and I laughed before it made me sad. It's in the Gospels. The Pharisees wanted nothing to do with Herod, and the Herodians made their living off of him. Then Jesus healed a man's withered hand on the Sabbath, and the Pharisees *"straightway took counsel with the Herodians against him, how they might destroy him"* (Mark 3:6). They finally had something in common.
 
 <!-- ED2:END -->
 

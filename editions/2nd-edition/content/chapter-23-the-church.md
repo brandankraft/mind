@@ -110,6 +110,24 @@ Now, I'm not saying that formal church structures are evil. They serve practical
 
 The institutions of man are flawed. Those six words contain my entire worldview, and they apply to the church as much as they apply to government, business, or any other human organization. The church is the body of Christ. The *institution* of the church is a human structure built around the body. And the structure should serve the body, not replace it.
 
+<!-- ED2:START "More Than One Church" section, added in the Second Edition, December 2026 -->
+
+## More Than One Church
+
+*This section is new in the upcoming Second Edition.*
+
+I've gone to more than one church at a time, and it bothers some people. They want to know which one is mine. If the Spirit baptized me into one body, then wherever that body is meeting, I'm at home.
+
+When Paul first heard about Timothy, he was *"well reported of by the brethren that were at Lystra and Iconium"* (Acts 16:2). Those were two different towns, and the saints in both of them knew him well enough to speak for him. Nobody asked whose member he was.
+
+It works the same way when people leave. After John Gill died, his church in London called a very young man named John Rippon, and about forty people couldn't go along with it. They left to start their own church. Rippon proposed that they be "lovingly dismissed with prayer and God-speed," and the church voted them £300 toward a building. When they ordained their first pastor, Rippon went and took part in it. Spurgeon told that story about a hundred years later, and he said, "This was well done."[^c23-rippon]
+
+Most of us have seen it go the other way. People leave, and the ones who stay quit saying their names. But those people didn't leave the body of Christ. They went to a different room in the same house. You can still have them over for supper.
+
+I'm not telling anybody to wander around and never belong to anyone. Find some people you can love, and stay long enough for them to know you. Just don't let a church tell you that its walls are the edge of the family.
+
+<!-- ED2:END -->
+
 ## Titles and Hierarchy
 
 *"But be not ye called Rabbi: for one is your Master, even Christ; and all ye are brethren."* (Matthew 23:8)
@@ -305,5 +323,7 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c23-reymond-marks]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 21, "The Attributes and Marks of the Church." *New in the upcoming Second Edition.*
 
 [^c23-brandan-gospel]: Brandan Kraft, post on the Pristine Grace forum, April 12, 2004, thread "Anyone here in a house church?" *New in the upcoming Second Edition.*
+
+[^c23-rippon]: Charles H. Spurgeon, *The Metropolitan Tabernacle: Its History and Work* (London: Passmore and Alabaster, 1876), chap. 5, on John Rippon. *New in the upcoming Second Edition.*
 
 [^c23-belgic-false]: Belgic Confession, Article 29. *New in the upcoming Second Edition.*

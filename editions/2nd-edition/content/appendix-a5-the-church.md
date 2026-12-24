@@ -943,11 +943,13 @@ God's people have had their names written in the Book of Life from the foundatio
 
 The charge against me has always been that I'm "anti-evangelical." The charge is a mischaracterization born from a misunderstanding of what evangelism is. I evangelize constantly. I just don't proselytize. And there is a world of difference between the two.
 
-<!-- ED2:START "Preaching as demonstration" paragraph, added in the Second Edition, December 2026 -->
+<!-- ED2:START "Preaching as demonstration" and "Feeding chickens" paragraphs, added in the Second Edition, December 2026 -->
 
-*The next paragraph is new in the upcoming Second Edition.*
+*The next two paragraphs are new in the upcoming Second Edition.*
 
 Nobody is argued into the gospel. Everybody is shown it, and the showing that works is almost always the showing nobody was performing. Paul said of his own preaching, *"my speech and my preaching was not with enticing words of man's wisdom, but in demonstration of the Spirit and of power"* (1 Corinthians 2:4). Peter told wives with unbelieving husbands, *"if any obey not the word, they also may without the word be won by the conversation of the wives"* (1 Peter 3:1), and *conversation* in the King James means the way a person lives. Without the word. The word still gets preached, and I preach it. But a man's credibility comes from somewhere other than the pulpit, and it arrives before the sermon does. The most persuasive thing a preacher has is the part of his life nobody is watching. A correct doctrine with no demonstration under it doesn't persuade anybody, and it shouldn't.
+
+When I was young I thought that if I made the case well enough and pushed hard enough, people would have to agree with me. I preached a sovereign God, and I argued as if it were all up to me. Scott Richardson used to tell a story about feeding chickens. I never met him, but it got passed along to me. If you walk into the yard and throw the feed at them, they'll scatter. If you set it down gently and wait, you'll have chickens eating off your boot. They're hungry, and they know what food is. When Paul sat down by the river at Philippi, Lydia was listening, *"whose heart the Lord opened"* (Acts 16:14). Paul talked, and the Lord did the opening. So put the feed down and stand still.
 
 <!-- ED2:END -->
 

@@ -450,6 +450,11 @@
    {
     "phrase": "Augustine's import of the Plotinus-corrupted Plato. Appendix J explained why the Reformed",
     "section": "Appendix N"
+   },
+   {
+    "phrase": "people were asking Augustine",
+    "section": "Chapter 2",
+    "edition": 2
    }
   ]
  },
@@ -1566,6 +1571,11 @@
     "phrase": "The ecumenist gets unity by subtraction",
     "section": "Chapter 30",
     "edition": 2
+   },
+   {
+    "phrase": "There's another kind of ecumenism, and nobody calls it that",
+    "section": "Chapter 30",
+    "edition": 2
    }
   ]
  },
@@ -1758,6 +1768,11 @@
    {
     "phrase": null,
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "There's an old word for that picture",
+    "section": "Chapter 2",
+    "edition": 2
    }
   ]
  },
@@ -1799,6 +1814,11 @@
    {
     "phrase": "evangelism to me like this: \"We offer salvation to the lost. We",
     "section": "Chapter 19"
+   },
+   {
+    "phrase": "Scott Richardson used to tell a story about feeding chickens",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ]
  },
@@ -5984,6 +6004,11 @@
     "phrase": "The present and the future are creatures",
     "section": "Chapter 2",
     "edition": 2
+   },
+   {
+    "phrase": "There's an old word for that picture",
+    "section": "Chapter 2",
+    "edition": 2
    }
   ]
  },
@@ -7600,6 +7625,11 @@
     "phrase": "John Gill agreed with him.",
     "section": "Appendix A4",
     "edition": 2
+   },
+   {
+    "phrase": "After John Gill died",
+    "section": "Chapter 23",
+    "edition": 2
    }
   ]
  },
@@ -7610,6 +7640,11 @@
    {
     "phrase": "To this Author's Pulpit I was permitted to succeed in 1854",
     "section": "Appendix I",
+    "edition": 2
+   },
+   {
+    "phrase": "Spurgeon told that story",
+    "section": "Chapter 23",
     "edition": 2
    }
   ]
@@ -9377,6 +9412,61 @@
    {
     "phrase": "article called \"Christ's School of Grace.\"",
     "section": "Chapter 16",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Sempiternal",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "There's an old word for that picture",
+    "section": "Chapter 2",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Boethius",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Boethius put the two words side by side",
+    "section": "Chapter 2",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Homesickness",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I've been homesick my whole life",
+    "section": "Chapter 29",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Rippon, John",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "a very young man named John Rippon",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Richardson, Scott",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Scott Richardson used to tell a story about feeding chickens",
+    "section": "Appendix A5",
     "edition": 2
    }
   ]

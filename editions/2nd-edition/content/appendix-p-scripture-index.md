@@ -605,7 +605,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 55:8-9 - App. A12
 - Isaiah 55:11 - Ch. 25
 - Isaiah 56:5 - App. A11 (Ed. 2)
-- Isaiah 57:15 - Ch. 6 (Ed. 2)
+- Isaiah 57:15 - Ch. 2 (Ed. 2), Ch. 6 (Ed. 2)
 - Isaiah 58:6-7 - App. A10 (Ed. 2)
 - Isaiah 59:17 - App. A2 (Ed. 2)
 - Isaiah 61:10 - App. A3 (Ed. 2)
@@ -911,6 +911,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Mark 2:17 - App. J (Ed. 2)
 - Mark 2:27 - App. N (Ed. 2)
 - Mark 3:5 - Ch. 30 (Ed. 2), App. A1 (Ed. 2)
+- Mark 3:6 - Ch. 30 (Ed. 2)
 - Mark 4:11-12 - Ch. 12 (Ed. 2)
 - Mark 4:34 - App. A5 (Ed. 2)
 - Mark 5:9 - App. A8
@@ -1298,9 +1299,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 15:25 - App. A5 (Ed. 2)
 - Acts 15:28 - App. A5 (Ed. 2)
 - Acts 15:38 - App. A10 (Ed. 2)
+- Acts 16:2 - Ch. 23 (Ed. 2)
 - Acts 16:4 - App. A5 (Ed. 2)
 - Acts 16:7 - App. A10 (Ed. 2)
-- Acts 16:14 - Ch. 25, App. A10, App. A7 (Ed. 2)
+- Acts 16:14 - Ch. 25, App. A5 (Ed. 2), App. A10, App. A7 (Ed. 2)
 - Acts 16:25 - Ch. 17 (Ed. 2)
 - Acts 16:30-31 - Ch. 30
 - Acts 16:31 - Ch. 30 (Ed. 2), App. O
@@ -2088,8 +2090,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 11:1 - Ch. 21
 - Hebrews 11:3 - Ch. 1, Ch. 3, Ch. 28, App. A1, App. A12, App. G, App. I, App. J, App. M, App. N, Preface
 - Hebrews 11:6 - Ch. 25 (Ed. 2)
-- Hebrews 11:13 - App. A6 (Ed. 2)
-- Hebrews 11:16 - App. A6 (Ed. 2)
+- Hebrews 11:10 - Ch. 29 (Ed. 2)
+- Hebrews 11:13 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
+- Hebrews 11:14 - Ch. 29 (Ed. 2)
+- Hebrews 11:16 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
 - Hebrews 11:17 - Ch. 13 (Ed. 2), App. A1 (Ed. 2)
 - Hebrews 11:22 - App. A6 (Ed. 2)
 - Hebrews 11:32 - App. A3

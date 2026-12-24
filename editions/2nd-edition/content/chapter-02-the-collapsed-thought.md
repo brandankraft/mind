@@ -43,6 +43,28 @@ But I need to qualify the analogy before it misleads. When I say the Filmmaker s
 
 And here is the part that no philosophy could predict: in Chapter 6, we will see that the Author did something no human filmmaker has ever done. He stepped into His own film. The Thinker became one of His own thoughts. The Word became flesh. The eternal thought collapsed into a frame, and the Author experienced His own story from inside the filmstrip, one frame at a time, without ceasing to be the Author who thinks the whole strip at once. That is the Incarnation, and it is the most staggering collapse of all. But we are not ready for it yet. First, we need to understand the collapse itself.
 
+<!-- ED2:START "Eternity Past" section, added in the Second Edition, December 2026 -->
+
+## Eternity Past
+
+*This section is new in the upcoming Second Edition.*
+
+Listen for the phrase *eternity past.* People say that God chose us "in eternity past," and they usually mean something true by it. But the words give the picture away. They make eternity a place that God used to be, a long time ago, before He got to now.
+
+There's an old word for that picture. It's *sempiternal,* and it means going on forever. A sempiternal God has always been around and always will be, and He goes through time the same way we do, one day after another. He's only been at it longer. A lot of Christians believe that about Him and have never heard the word.
+
+The question is very old, too. Around the year 400, people were asking Augustine, "What was God doing before He made heaven and earth?" He said that somebody had once answered it with a joke: God was "preparing hell" for people who ask that sort of thing. Augustine wouldn't use the joke. He said that there wasn't any *before,* because God made time when He made the world, and that in eternity "nothing passes away, but that the whole is present."[^c2-augustine-time]
+
+About a hundred years after him, Boethius put the two words side by side. Our present, he said, "connotes changing time and sempiternity." God's present is "abiding, unmoved, and immoveable," and that's eternity.[^c2-boethius] If you took all of our time and stretched it out forever in both directions, you'd have something sempiternal. You still wouldn't have eternity.
+
+The other side never went away, and there are serious Christians who hold it today. They say that a God who acts and speaks and answers prayer has to be in time with us. I understand why they'd want that. But He doesn't have to be stuck in the story to be present in it. He's in every frame because He's thinking every frame.
+
+*"For thus saith the high and lofty One that inhabiteth eternity, whose name is Holy; I dwell in the high and holy place, with him also that is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones."* (Isaiah 57:15)
+
+Look at how much hangs on it. If God is sempiternal, then your election is only a very old decision, and you can lie awake wondering whether anything has changed since He made it. If He's eternal, it was never long ago to Him. He's choosing you now.
+
+<!-- ED2:END -->
+
 ## The Collapse
 
 So if God's thought is eternal and complete, and we experience it sequentially, what is the relationship between the two? How does an eternal thought become temporal experience?
@@ -262,5 +284,9 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c2-phaedo]: Plato, *Phaedo* 76e, trans. Benjamin Jowett. *New in the upcoming Second Edition.*
 
 [^c2-origen]: Origen, *De Principiis* II.9.7 (Ante-Nicene Fathers, vol. 4). *New in the upcoming Second Edition.*
+
+[^c2-augustine-time]: Augustine, *Confessions* XI.10.12-13.16, trans. J. G. Pilkington (Nicene and Post-Nicene Fathers, series 1, vol. 1). *New in the upcoming Second Edition.*
+
+[^c2-boethius]: Boethius, *On the Trinity* (De Trinitate), chap. 4, in *The Theological Tractates*, trans. H. F. Stewart and E. K. Rand. See also *The Consolation of Philosophy*, Book V, prose 6. *New in the upcoming Second Edition.*
 
 [^c2-clark-time]: Gordon H. Clark, "Time and Eternity," *The Trinity Review* (September/October 1981), https://www.trinityfoundation.org/journal.php?id=21, citing Augustine, *Confessions* XI.27.36. *New in the upcoming Second Edition.*
