@@ -163,6 +163,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Angelology.** The branch of theology concerned with angels, and by extension the demonic. The framework's treatment holds that the spirit world is real and wholly under the Author's hand: demons are not God's enemies but His instruments, and Satan is a tool, not a rival. See Demonology, Seed of the serpent / Seed of the woman, Quarantined, and Appendix A2.
 
+<!-- ED2:START -->
+
+**Animals.** Creatures God thinks and renders, and they belong to Him (Psalm 50:10). In the framework they have hardware, instinct for firmware, and an operating system that feels pain and fear, but no application layer. God gave man dominion over them and permission to eat them (Genesis 1:28; 9:3), and needless cruelty to them is a sin against the One who owns them. See Four-layer model, Toplady, Augustus, Chapter 17, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Annihilationism.** The doctrine that the wicked are ultimately destroyed rather than tormented forever. Also called conditional immortality. Its strongest modern statement is Edward Fudge's *The Fire That Consumes,* which argues not from the immortality of the soul but from the destruction texts themselves -- *apollumi* ("destroy both soul and body," Matthew 10:28), *olethros* (2 Thessalonians 1:9), the consuming fire and carcases of Isaiah 66:24, and the Edom-smoke of Isaiah 34:10 behind Revelation 14:11. Rejected as a complete answer in this book, but the framework grants that the "destruction" language is real and shows it lands on the measured curse of the law and on the second death (the death-mechanism consumed) rather than on the authored thought, which only the Author can end and has said He will not. The framework resolves the debate by distinguishing two consequences: a measured curse that ends and an eternal shame that continues. See Conditional immortality, Two-consequences position, Second death, and Chapter 28.
 
 <!-- ED2:START -->
@@ -3633,7 +3639,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Toplady, Augustus.** English preacher (1740-1778), John Wesley's sharpest Calvinist opponent, and the author of "Rock of Ages." The author calls him one of the best teachers of grace he has ever read. When Toplady came to the rock, he came with nothing: "Nothing in my hand I bring; simply to thy cross I cling; naked, come to thee for dress." See Wesley, John, the Preface, and Chapters 28 and 30. *New in the upcoming Second Edition.*
+**Toplady, Augustus.** English preacher (1740-1778), John Wesley's sharpest Calvinist opponent, and the author of "Rock of Ages." The author calls him one of the best teachers of grace he has ever read. When Toplady came to the rock, he came with nothing: "Nothing in my hand I bring; simply to thy cross I cling; naked, come to thee for dress." He also spoke in London against cruelty to animals. See Wesley, John, Animals, the Preface, Chapters 28 and 30, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

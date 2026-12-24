@@ -578,6 +578,12 @@ Synod of Jerusalem (1672). *The Acts and Decrees of the Synod of Jerusalem.* Tra
 
 Toplady, Augustus. *The Historic Proof of the Doctrinal Calvinism of the Church of England.* London, 1774.
 
+<!-- ED2:START -->
+
+Toplady, Augustus. "Whether Unnecessary Cruelty to the Brute Creation Is Not Criminal?" A speech delivered at the Queen's Arms, Newgate Street, London. https://www.pristinegrace.org/articles/19558. Quoted in Appendix A1, On Cruelty to Animals. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Van Til, Cornelius. *The Defense of the Faith.* Philadelphia: Presbyterian and Reformed Publishing, 1955. Van Til's insistence that "there are no brute facts" leans idealist, but he explicitly rejected idealism by name due to its association with Hegel.
 
 <!-- ED2:START -->

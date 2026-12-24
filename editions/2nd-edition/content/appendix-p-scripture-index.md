@@ -16,7 +16,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 1:21 - App. A1 (Ed. 2)
 - Genesis 1:26 - Ch. 12, Ch. 17, App. I (Ed. 2)
 - Genesis 1:27 - App. A12, App. A6, App. N (Ed. 2)
-- Genesis 1:28 - App. A7
+- Genesis 1:28 - App. A1 (Ed. 2), App. A7
 - Genesis 1:29-30 - App. A1
 - Genesis 1:30 - Ch. 3, App. A1
 - Genesis 1:31 - Ch. 11, App. J
@@ -67,7 +67,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 9:1 - App. A1
 - Genesis 9:2 - App. A1
 - Genesis 9:2-3 - App. A1
-- Genesis 9:3 - App. A1
+- Genesis 9:3 - App. A1, App. A1 (Ed. 2)
 - Genesis 9:6 - Ch. 12, App. A8
 - Genesis 9:9-10 - App. A1
 - Genesis 9:11 - App. A1
@@ -148,6 +148,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 21:16 - App. A8 (Ed. 2)
 - Exodus 22:2-3 - App. A8
 - Exodus 22:23 - Ch. 14
+- Exodus 23:5 - App. A1 (Ed. 2)
+- Exodus 23:12 - App. A1 (Ed. 2)
 - Exodus 31:3-5 - App. N (Ed. 2)
 - Exodus 32:2 - App. A5 (Ed. 2)
 - Exodus 32:25 - Ch. 28, App. A5 (Ed. 2)
@@ -187,6 +189,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Numbers 21:8 - Ch. 9
 - Numbers 21:8-9 - App. A1 (Ed. 2)
 - Numbers 22:28 - App. A9
+- Numbers 22:32 - App. A1 (Ed. 2)
 - Numbers 23:19 - Ch. 7, Ch. 25 (Ed. 2)
 - Numbers 23:21 - Ch. 15
 
@@ -207,6 +210,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Deuteronomy 24:15 - App. A8 (Ed. 2)
 - Deuteronomy 24:16 - Ch. 11
 - Deuteronomy 25:2 - App. N (Ed. 2)
+- Deuteronomy 25:4 - App. A1 (Ed. 2)
 - Deuteronomy 25:5 - App. A7 (Ed. 2)
 - Deuteronomy 25:5-6 - App. A6 (Ed. 2)
 - Deuteronomy 28:63 - Ch. 19 (Ed. 2)
@@ -427,6 +431,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 40:12 - App. A1
 - Psalm 42:2 - App. E
 - Psalm 42:5 - Ch. 17 (Ed. 2)
+- Psalm 50:10 - App. A1 (Ed. 2)
 - Psalm 51:5 - Ch. 11
 - Psalm 51:6 - App. E
 - Psalm 51:11 - App. J (Ed. 2)
@@ -478,7 +483,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 139:21-22 - App. A10 (Ed. 2)
 - Psalm 139:22 - Ch. 30 (Ed. 2)
 - Psalm 144:3 - Ch. 6 (Ed. 2)
-- Psalm 145:9 - App. A9 (Ed. 2)
+- Psalm 145:9 - App. A1 (Ed. 2), App. A9 (Ed. 2)
 - Psalm 147:4 - Ch. 4
 - Psalm 147:4-5 - Ch. 2 (Ed. 2)
 - Psalm 148:2 - App. A8
@@ -685,6 +690,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Jonah 2:9 - Ch. 11 (Ed. 2)
 - Jonah 3:10 - App. A1 (Ed. 2)
+- Jonah 4:11 - App. A1 (Ed. 2)
 
 **Micah**
 
@@ -1394,7 +1400,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:18 - App. A9, App. J (Ed. 2)
 - Romans 8:18-39 - App. A6
 - Romans 8:19-22 - App. A1
-- Romans 8:20 - App. A1
+- Romans 8:20 - App. A1, App. A1 (Ed. 2)
 - Romans 8:20-21 - Ch. 11, App. A1
 - Romans 8:21 - App. A1
 - Romans 8:22-23 - App. E
@@ -1560,6 +1566,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 8:11 - App. A3 (Ed. 2)
 - 1 Corinthians 8:12 - Ch. 17 (Ed. 2), App. A3 (Ed. 2)
 - 1 Corinthians 8:13 - App. A7 (Ed. 2)
+- 1 Corinthians 9:9 - App. A1 (Ed. 2)
 - 1 Corinthians 9:10 - Ch. 21 (Ed. 2)
 - 1 Corinthians 9:14 - App. A5
 - 1 Corinthians 9:15 - App. A5 (Ed. 2)

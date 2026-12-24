@@ -857,6 +857,44 @@ I change OJ's diaper twice a day, not because I am sentimental, but because I am
 
 **For further study:** Gen. 1:21-25; Gen. 1:30; Gen. 3:21; Gen. 6:19-20; Gen. 8:1; Gen. 9:2-4; Gen. 9:9-10; Ps. 36:6; Ps. 50:10-11; Ps. 104:24-30; Ps. 145:9; Ps. 147:9; Prov. 12:10; Jonah 4:11; Hos. 2:18; Matt. 10:29; Isa. 65:25; Rev. 4:11.
 
+<!-- ED2:START "On Cruelty to Animals" section, added in the Second Edition, December 2026 -->
+
+## On Cruelty to Animals
+
+*This section is new in the upcoming Second Edition.*
+
+Augustus Toplady, who wrote "Rock of Ages," once stood up at a public debate in London on whether needless cruelty to animals is a crime. He said that it was. He called "all unnecessary cruelty" to them "truly and properly criminal." Then he told them about his cat. She was asleep one evening, dreaming about a mouse for five or eight minutes, until she sprang at it and woke herself up, and she showed her disappointment "by disconsolate mewing."[^a1-toplady-brutes] Anybody who has lived with a cat believes every word of that.
+
+He believed that animals have souls, and that they reason, and that their souls must be immortal. I can't follow him all the way. He got there by arguing that a soul is a simple thing that can't come apart, so it can't die, and that argument is Plato's (Appendix N). Nothing lives forever because of what it's made of. It lives because God keeps thinking it. And I'd say that a cat has an operating system and doesn't have the application layer (Chapter 17). She can dream about the mouse. She can't lie there and wonder why she dreams.
+
+But he was right about what matters here. "Rub a cat's head and she will purr; pinch her tail, and she will spit." The pain is real. An animal feels fear and grief the way you do, up through the operating system, and it doesn't have any words to put to them. It can't tell itself that this will be over soon.
+
+God wrote that into His law for Israel.
+
+*"Thou shalt not muzzle the ox when he treadeth out the corn."* (Deuteronomy 25:4)
+
+The ox got the Sabbath off, too (Exodus 23:12). If your enemy's donkey fell down under its load, you had to stop and help it up (23:5). Somebody will tell me that Paul used the verse about the ox for preachers, and asked, *"Doth God take care for oxen?"* (1 Corinthians 9:9). He did, and his point was that God had more than oxen in mind. If a working animal ought to eat, then surely a working man should. That argument falls apart if nobody owes the ox anything.
+
+When Balaam beat his donkey, the angel of the LORD had a question for him before he got to anything else: *"Wherefore hast thou smitten thine ass these three times?"* (Numbers 22:32). And when Jonah was angry that God had spared Nineveh, God told him how many people lived there who didn't know their right hand from their left, *"and also much cattle"* (Jonah 4:11). Those are the last words in the book. God was thinking about the cows.
+
+I eat meat, and God gave it to us (Genesis 9:3). In 2002 a man on my forum told us that he'd been watching a friend's vegetable garden. He found a family of rabbits living under a shed next door, and he shot them all because he'd heard that rabbits can ruin a garden. I told him that I'm a carnivore, but that "killing animals just because they are a minor inconvenience turns my stomach."[^a1-brandan-rabbits] It still does. There's a difference between killing an animal because you need to and killing one because it's in your way.
+
+Toplady gave one more reason, and I think it's his best. He said that the misery animals live under came "primarily" from "the sin of man," and that we ought to treat them gently "upon that very account." Paul says that the creature was subjected *"not willingly"* (Romans 8:20). God turned the rendering down when Adam sinned, and the animals have been living in it ever since, and they didn't do anything. The least we can do is not make it worse.
+
+But the biggest reason is that they aren't ours.
+
+*"For every beast of the forest is mine, and the cattle upon a thousand hills."* (Psalm 50:10)
+
+God gave us dominion over the animals (Genesis 1:28), and He never signed over the title. We get to use them, eat them, and keep them for company, and they're still His. He's thinking every one of them right now. If a friend lets you borrow something that he made with his own hands, you take care of it, because you respect the man who made it. Being cruel to an animal is a way of telling God what you think of His work.
+
+We know what dominion looks like when He has it.
+
+*"The LORD is good to all: and his tender mercies are over all his works."* (Psalm 145:9)
+
+**For further study:** Gen. 1:28; Gen. 9:2-4; Gen. 24:19; Gen. 33:13-14; Ex. 23:4-5; Ex. 23:12; Num. 22:22-33; Deut. 22:6-7; Deut. 25:4; 2 Sam. 12:1-6; Ps. 24:1; Ps. 36:6; Ps. 50:10-11; Ps. 145:9-16; Prov. 12:10; Jonah 4:10-11; Matt. 12:11; Luke 12:6; Rom. 8:19-22; 1 Cor. 9:9-10.
+
+<!-- ED2:END -->
+
 ## On the Big Bang
 
 The Big Bang theory says the universe began approximately 13.8 billion years ago when all matter, energy, space, and time expanded from a singularity of infinite density. It is the dominant cosmological model in modern science. And it is materialism's creation story.
@@ -1110,6 +1148,10 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-grudem-submit]: Wayne Grudem, "Biblical Evidence for the Eternal Submission of the Son to the Father," in *The New Evangelical Subordinationism?*, ed. Dennis W. Jowers and H. Wayne House (Eugene, OR: Pickwick, 2012), as quoted in Martyn McGeown, "The Error of Eternal Functional Subordination: An Evangelical Debate," *The Standard Bearer* 93, no. 9 (February 1, 2017). *New in the upcoming Second Edition.*
 
 [^a1-bob-submit]: Brandan Kraft and Bob Higby, posts on the Pristine Grace forum, January 24, 2008, thread "Who was begotten of God?"; Bob Higby, post of February 4, 2004, thread "1644 Confession Its implications." *New in the upcoming Second Edition.*
+
+[^a1-toplady-brutes]: Augustus Toplady, "Whether Unnecessary Cruelty to the Brute Creation Is Not Criminal?", a speech delivered at the Queen's Arms, Newgate Street, London. Reprinted at pristinegrace.org, https://www.pristinegrace.org/articles/19558. The later quotations in this section are from the same speech. *New in the upcoming Second Edition.*
+
+[^a1-brandan-rabbits]: Brandan Kraft, post on the Pristine Grace forum, July 25, 2002, thread "Vegetarian and Animal rights?" *New in the upcoming Second Edition.*
 
 [^a1-gill-day]: John Gill, *A Body of Practical Divinity* (1770), Book III, chap. 8, "Of the Circumstances of Public Worship, as to Place and Time." *New in the upcoming Second Edition.*
 

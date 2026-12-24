@@ -479,7 +479,7 @@
     "section": "Appendix A7"
    },
    {
-    "phrase": "Sabbath, creation, animals, Big Bang, genealogies",
+    "phrase": "Sabbath, creation, animals and cruelty to them, Big Bang, genealogies",
     "section": "Appendix B"
    },
    {
@@ -1234,8 +1234,13 @@
     "section": "Appendix A1"
    },
    {
-    "phrase": "Sabbath, creation, animals, Big Bang, genealogies",
+    "phrase": "Sabbath, creation, animals and cruelty to them, Big Bang, genealogies",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "once stood up at a public debate in London",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "lack the application layer",
@@ -4195,6 +4200,11 @@
    {
     "phrase": "Judas. Pharaoh. Balaam's donkey.",
     "section": "Appendix B"
+   },
+   {
+    "phrase": "When Balaam beat his donkey",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "temporary rendering upgrade",
@@ -4717,7 +4727,7 @@
     "section": "Appendix A1"
    },
    {
-    "phrase": "creation, animals, Big Bang, genealogies",
+    "phrase": "creation, animals and cruelty to them, Big Bang, genealogies",
     "section": "Appendix B"
    },
    {
@@ -13915,6 +13925,11 @@
    {
     "phrase": "It is corporate. God's command to humanity is that humanity be fruitful",
     "section": "Appendix A7"
+   },
+   {
+    "phrase": "God gave us dominion over the animals",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "requires the application layer",
@@ -26692,6 +26707,11 @@
     "phrase": "A man doesn't have to put on what he already has",
     "section": "Appendix N",
     "edition": 2
+   },
+   {
+    "phrase": "He got there by arguing that a soul is a simple thing",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "Platonic premise rejected",
@@ -29793,6 +29813,11 @@
    {
     "phrase": "Jonah three days in the belly of the fish",
     "section": "Chapter 9"
+   },
+   {
+    "phrase": "when Jonah was angry that God had spared Nineveh",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "sub": "three days in the fish as type",
@@ -46540,6 +46565,11 @@
    {
     "phrase": "the rendering downgrade (Chapter 3) left the physical world in a state of pain",
     "section": "Appendix E"
+   },
+   {
+    "phrase": "God turned the rendering down when Adam sinned",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -53444,7 +53474,7 @@
     "section": "Appendix A5"
    },
    {
-    "phrase": "calling, Sabbath, creation, animals, Big Bang",
+    "phrase": "calling, Sabbath, creation, animals and cruelty to them, Big Bang",
     "section": "Appendix B"
    },
    {
@@ -56923,6 +56953,11 @@
    {
     "phrase": "Augustus Toplady wrote that hymn",
     "section": "Chapter 28",
+    "edition": 2
+   },
+   {
+    "phrase": "once stood up at a public debate in London",
+    "section": "Appendix A1",
     "edition": 2
    }
   ],
@@ -68568,6 +68603,11 @@
     "phrase": "A steward runs a house that belongs to somebody else.",
     "section": "Appendix A8",
     "edition": 2
+   },
+   {
+    "phrase": "But the biggest reason is that they aren't ours.",
+    "section": "Appendix A1",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -75001,6 +75041,21 @@
   "see_also": [
    "Humility",
    "Using theology as a weapon"
+  ]
+ },
+ {
+  "term": "Cruelty to animals",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "once stood up at a public debate in London",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Animals",
+   "Dominion"
   ]
  }
 ]
