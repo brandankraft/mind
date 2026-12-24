@@ -6149,6 +6149,963 @@
   ]
  },
  {
+  "term": "Abortion",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The answer to abortion is not the courthouse.",
+    "section": "Chapter 14",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Abuse (in marriage)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A husband who hits his wife is not acting as Christ.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Addiction",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The addiction is not your identity.",
+    "section": "Appendix A11",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Adultery",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That is adultery of the heart.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Alcohol",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Wine is good. Scripture celebrates it",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Animism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Islam, Hinduism, Buddhism, animism, secular humanism",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Anxiety",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The future is not unknown. It is unseen by you",
+    "section": "Appendix A11",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Apocrypha",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Apocryphal Jewish literature supplied the proto-narrative",
+    "section": "Chapter 13",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Artificial intelligence",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "AI has the machinery. It does not have the authoring.",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Asceticism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the framework refuses asceticism",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Babylon",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "destroyed the entire narrative",
+    "section": "Chapter 13",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Binding and loosing",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the same thing about binding and loosing to all of the disciples",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Birth control",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Two purposes, not one.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Blasphemy",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "but the blasphemy against the Holy Ghost shall not be forgiven unto men",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Brahman",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Only Brahman, the one infinite consciousness, is finally real.",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Buddhism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A Buddhist who recognizes the suffering of the current rendering",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Chastisement",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the Lord chastens the sons He loves",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Christmas",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I've watched sovereign grace believers fight about Christmas",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Communism / Socialism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Plenty of readers since have taken Acts for the first communism",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Continuationism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Cessationism vs. continuationism.",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Credobaptism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Ambiguous and debated, unsettled for two thousand years",
+    "section": "Chapter 22",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Crucifixion",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "God ordained the crucifixion.",
+    "section": "Chapter 14",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Deaconess",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "who were called deaconesses",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Déjà vu",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Deja vu is a brief glitch",
+    "section": "Appendix A12",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Depression",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "This may be the hardware.",
+    "section": "Appendix A11",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Divorce",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Divorce is sin because it tears what God joined.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Dreams",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Dreams are the operating system running without application-layer supervision.",
+    "section": "Appendix A12",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Enlightenment, the",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "from the Enlightenment to the present",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Evidentialism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the evidentialist",
+    "section": "Appendix I",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Excommunication",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A wrong description does not excommunicate the saint",
+    "section": "Appendix O",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Exorcism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Christ's exorcisms were previews",
+    "section": "Appendix A2",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Feminism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "That is a dignity most feminist critique cannot see.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Forgiveness",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "But there is forgiveness with thee, that thou mayest be feared.",
+    "section": "Chapter 15",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Futurism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "saturated in dispensational futurism",
+    "section": "Chapter 27",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Gender dysphoria",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The framework holds gender dysphoria with compassion and clarity",
+    "section": "Appendix A12",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "God of the gaps",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "This isn't God-of-the-gaps.",
+    "section": "Chapter 3",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Godhead",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "even his eternal power and Godhead",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Gog and Magog",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the four quarters of the earth, Gog and Magog",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Gossip",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I have seen men who couldn't stop gossiping thunder about sexual immorality.",
+    "section": "Chapter 14",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Grief",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "She is a thought God is still thinking.",
+    "section": "Appendix A11",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Homosexuality",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "We hold homosexuality as sin",
+    "section": "Chapter 14",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Idolatry",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "wholly given to idolatry",
+    "section": "Chapter 19",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Jubilee",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "In March of 2000, Angie and I visited Jubilee Church",
+    "section": "Appendix T",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Judaism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "sovereign grace theology existed in pre-Christian Judaism",
+    "section": "Chapter 8",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Libertarian free will",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Not in the libertarian sense.",
+    "section": "Chapter 2",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Libertinism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The framework also refuses libertinism as a rule.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Masturbation",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "masturbation is always mortal sin",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Modesty",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Modesty is real. The Scriptures teach it.",
+    "section": "Chapter 21",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Monotheism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The demons are the most orthodox monotheists in creation.",
+    "section": "Appendix A2",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Mysticism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "This is not mysticism. This is physics.",
+    "section": "Appendix G",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Nonconformists",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The non-conformist tradition exists because",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Number of the beast",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The number is 666.",
+    "section": "Appendix A6",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Oaths",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "An oath doesn't bring God into the room.",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Obesity",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Gluttony is sin. Obesity is sometimes its consequence and sometimes not.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Olivet Discourse",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "But the Olivet Discourse (Matthew 24, Mark 13, Luke 21)",
+    "section": "Chapter 27",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "One-man pulpit",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The one-man pulpit developed gradually over the centuries",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Paganism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "borrowed from a pagan whose god is the opposite of the God of Scripture",
+    "section": "Chapter 13",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Passover",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "For even Christ our passover is sacrificed",
+    "section": "Chapter 9",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Pastor",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The pastor became a professional rather than a gifted brother among equals.",
+    "section": "Chapter 23",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Pentecost",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The events at Pentecost were unique",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Pornography",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Pornography is simulated intimacy.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Predestinarian",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "the Two-Seed-in-the-Spirit Predestinarian Baptists",
+    "section": "Chapter 12",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Premarital sex",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "People use \"premarital sex\" for two different things",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Priest",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "And every priest standeth daily ministering",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Prophecy",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Consider the prophecy of Christ.",
+    "section": "Chapter 26",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Prosperity gospel",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The prosperity gospel is the Pharisee in Luke 18 with a bank account.",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Psychics and mediums",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Matt Fraser bills himself as America's top psychic medium.",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Reformed",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Reformed tradition invented \"secondary causes\"",
+    "section": "Chapter 14",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Sacrifice",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "but now once in the end of the world hath he appeared to put away sin",
+    "section": "Chapter 10",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Schism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Heresy is schism that divides the body of Christ.",
+    "section": "Chapter 30",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Secular humanism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Islam, Hinduism, Buddhism, animism, secular humanism",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Shame",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The shame is the primary experience.",
+    "section": "Chapter 28",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Sinai",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The framework locates the covenant of works at Sinai",
+    "section": "Chapter 11",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Singleness",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The church has treated singleness as a waiting room for a century.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Skepticism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Holy Spirit is not a Sceptic",
+    "section": "Chapter 25",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Suffering",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Suffering is authored. Not permitted. Authored.",
+    "section": "Appendix A9",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Suicide",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "But suicide is not proof of reprobation.",
+    "section": "Appendix A3",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Tabernacle",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Tabernacle in its entirety is a rendering of Christ",
+    "section": "Chapter 9",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Ten Commandments",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Ten Commandments included.",
+    "section": "Chapter 20",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Thomism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "I am not a Thomist.",
+    "section": "Appendix A1",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Tobacco",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Scripture does not address tobacco.",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Triumphalism",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Postmillennialism is triumphalist, and triumphalism is a kind of pride.",
+    "section": "Chapter 27",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "UFOs",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Scripture does not directly address extraterrestrial life.",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Upanishads",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "and the Upanishads put it in three words",
+    "section": "Appendix J",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "War",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "War is part of the rendering.",
+    "section": "Appendix A8",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Witchcraft",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "It is translated \"witchcraft\" or \"sorceries\" in the KJV",
+    "section": "Appendix A7",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Zion",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "He quotes Isaiah about the stone that God laid in Zion",
+    "section": "Chapter 12",
+    "edition": 2
+   }
+  ]
+ },
+ {
   "term": "Angelos",
   "edition": 2,
   "locations": [

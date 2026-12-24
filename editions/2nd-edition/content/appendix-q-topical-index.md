@@ -58,9 +58,13 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Antitype (higher-resolution rendering of an Old Testament type, fulfilled in Christ)** -- Ch. 9
 
+- **Apocrypha** -- Ch. 13
+
 - **Apostles' incomplete understanding (progressive rendering applied to the early church)** -- Ch. 9, Ch. 22
 
 - **Arminian in a TULIP sweatshirt (knowledge-Calvinist as crypto-Arminian; the Arminian move relocated from will to intellect; tribe that substitutes doctrinal literacy for faith)** -- Ch. 30, App. M
+
+- **Asceticism** -- App. A7
 
 - **Aseity / self-existence of God (the Author's being derives from nothing outside Himself; "I AM THAT I AM")** -- Ch. 1, App. A1, App. J
 
@@ -80,7 +84,11 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **"Believe in Jesus and do as you please" (Augustine's "love God and do what you will," restated for Christ)** -- Ch. 21, App. C
 
+- **Binding and loosing** -- App. A5
+
 - **Blameless (what is said of an elder, and of Paul under the law; never sinlessness)** -- App. A5, App. A9
+
+- **Blasphemy** -- App. A3
 
 - **Bronze serpent (Numbers 21, type of Christ lifted up, John 3:14-15)** -- Ch. 9
 
@@ -95,6 +103,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Chalcedon, Council of (451; "without confusion, without change, without division, without separation"; the diophysite touchstone of mainstream Western and Byzantine orthodoxy; honored by the framework as protecting the real distinction of the natures)** -- App. A1
 
 - **Chalcedonian Definition (two natures in one Person; honored on its own terms by the framework)** -- App. A1
+
+- **Chastisement** -- App. A10, App. A3
 
 - **Cheung, Vincent (the one prior writer to affirm divine authorship of sin outright)** -- App. I
 - **Children who die young (safe to say they have the blood -- David's confidence, Christ's words on children)** -- App. A3, App. A11, App. A12
@@ -168,6 +178,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Davidic covenant** -- Ch. 8
 
 - **Day of Atonement (Leviticus 16, type of Christ's propitiation and expiation)** -- Ch. 9, Ch. 27
+
+- **Deaconess** -- App. A5
 
 - **Decrees of God** -- Ch. 2, Ch. 5, Ch. 18, App. C, App. D, App. F
 
@@ -243,9 +255,13 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Eutyches / Monophysitism (strict-sense doctrine that Christ's human nature was swallowed up by the divine; an actual heresy and historically distinct from Cyril's miaphysite position, despite the conflation in older polemics)** -- App. A1
 
+- **Evidentialism** -- Ch. 25, App. I
+
 - **Evil as privation/absence of good (Augustine, rejected)** -- Ch. 13, App. J
 
 - **Evil spirit from the Lord (1 Samuel 16:14)** -- Ch. 13
+
+- **Excommunication** -- App. A5, App. O
 
 - **Exorcisms (previews of higher-resolution rendering)** -- App. A2, App. A7
 
@@ -292,6 +308,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Forsakenness of Christ on the cross (My God, my God, why hast thou forsaken me)** -- App. A1
 
 - **Fudge, Edward (modern conditionalist / annihilationist case from the destruction texts, engaged and answered)** -- Ch. 28
+
+- **Futurism** -- Ch. 27
 
 - **Galatian move, the (Gal 5:4 -- fallen from grace itself, not from doctrine; doctrines correct on paper, operation reversed in the heart; the conversion of grace into law by use)** -- Ch. 30
 
@@ -357,6 +375,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Idealism, traditional (devalues the material)** -- Ch. 1, App. I, App. J, App. N
 
+- **Idolatry** -- Ch. 19
+
 - **Image of God (elect only)** -- Ch. 12, Ch. 17, App. A1, App. A9, App. I
 
 - **Immanent act (Gill's term for justification in the mind of God)** -- Ch. 15, App. I, App. T
@@ -417,6 +437,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Lesser-error posture (better to wrongly embrace a brother than wrongly exclude one; measured by the embrace extended, not the exclusion policed)** -- Ch. 21, Ch. 30, App. O
 
+- **Libertinism** -- Ch. 21, App. A7
+
 - **Lucifer myth (rejected)** -- Ch. 13, App. A2, App. C, App. I
 
 - **Lydia and the moment of awareness** -- App. A10
@@ -467,6 +489,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Noahic covenant** -- Ch. 8, App. A1
 
+- **Nonconformists** -- Ch. 23
+
 - **Occasionalism (God the only true cause; the framework's nearest neighbor, by a different route)** -- App. I
 - **Old Testament types and pictures of redemption** -- Ch. 9
 
@@ -491,6 +515,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Particular love of God (bridegroom/bride, not universal)** -- Ch. 19, App. A1, App. M, App. N
 
 - **Passover (Exodus 12, type of Christ as the Lamb)** -- Ch. 9
+
+- **Pentecost** -- App. A4
 
 - **Permission, divine (rejected as concept)** -- Ch. 1, Ch. 5, Ch. 11, Ch. 13, Ch. 14, App. A1, App. A3, App. D, App. I, App. M
 
@@ -600,6 +626,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Scapegoat (Leviticus 16, type of Christ bearing iniquity away)** -- Ch. 9
 
+- **Schism** -- Ch. 30, App. A1
+
 - **Second coming of Christ** -- Ch. 27, App. A6
 
 - **Second death (Revelation 20:14, 20:6 -- terminus of the measured curse, not annihilation)** -- Ch. 28
@@ -640,6 +668,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Tabernacle (type of Christ as meeting place between God and His people)** -- Ch. 9
 
+- **Ten Commandments** -- Ch. 20
+
 - **Tetragrammaton (YHWH, the unspeakable Name)** -- App. A1
 
 - **Theodicy / problem of evil** -- Ch. 1, Ch. 5, Ch. 11, Ch. 13, Ch. 14, App. A9, App. N
@@ -659,6 +689,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Trinity** -- Ch. 6, Ch. 7, App. A1, App. N
 
 - **Tritheism (rejected)** -- Ch. 6
+
+- **Triumphalism** -- Ch. 27
 
 - **TULIP** -- Ch. 5, Ch. 12, Ch. 15, Ch. 16, Ch. 19, Ch. 25 (full mapping in "TULIP in the Framework"), App. A11, App. A12
 
@@ -685,6 +717,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Visible church vs. invisible church distinction (rejected)** -- Ch. 23
 
 - **War after this one (materialism dying, pantheism the next rival; the church unprepared; the yes-and asymmetry; the mystic / the fog)** -- Afterword, App. J
+
+- **Zion** -- Ch. 12, Ch. 27
 
 ## The Framework (Book's Unique Concepts)
 
@@ -960,6 +994,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Ancient astronauts / space brothers religion (rejected)** -- App. A8
 
+- **Animism** -- App. A9
+
 - **Antinomianism (redefined)** -- Ch. 20, Ch. 21
 
 - **Apostasy (elect cannot)** -- Ch. 21, App. A3
@@ -977,6 +1013,10 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Bible translations (rendering events, multi-glass reading, KJV preferred but not only)** -- App. A1, App. N
 
 - **Birth control (preventing conception vs. destroying life)** -- App. A7
+
+- **Brahman** -- App. J
+
+- **Buddhism** -- App. A9, App. J
 
 - **Cannabis (framework's mastery principle applied)** -- App. A7
 
@@ -997,6 +1037,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Communication with the dead** -- App. A9
 
 - **Communion / Lord's Supper (as celebration, agape feast)** -- Ch. 10, Ch. 27, App. N
+
+- **Communism / Socialism** -- App. A8
 
 - **Confusion vs. rebellion (Arminians using inherited language)** -- Ch. 21, Ch. 30, App. A10
 
@@ -1026,6 +1068,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Egalitarianism (rejected)** -- Ch. 24
 
+- **Enlightenment, the** -- App. J
+
 - **Euthanasia (active, PAS, withdrawal, palliative care distinguished)** -- App. A7
 
 - **Evangelism / preaching** -- Ch. 16, Ch. 19, Ch. 25, App. A5, App. A11
@@ -1040,6 +1084,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Fatalism (distinguished from sovereignty)** -- Ch. 21
 
+- **Feminism** -- App. A7
+
 - **Free will (rejected in libertarian sense)** -- Ch. 2, Ch. 11, Ch. 19, App. M, App. N
 
 - **Full preterism (rejected as heresy)** -- Ch. 27, App. A6
@@ -1049,6 +1095,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **GLP-1 medications (Ozempic and the appetite-mastery question)** -- App. A7
 
 - **Gluttony (Scripture's named sin, distinct from body size)** -- App. A7
+
+- **God of the gaps** -- Ch. 3
 
 - **Great apostasy (recurring pattern, not a single end-times event)** -- App. A6
 
@@ -1072,6 +1120,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Infants who die (all go to heaven)** -- App. A3, App. A11
 
+- **Judaism** -- Ch. 8
+
 - **King James Version (cadence, theological precision, good glass not THE glass)** -- App. A1, App. N (Costume 23)
 
 - **KJV-Onlyism (rejected as one-translation Form)** -- App. A1, App. N (Costume 23)
@@ -1090,7 +1140,11 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Modern food environment (industrially engineered hyper-palatable products)** -- App. A7
 
+- **Monotheism** -- App. A2
+
 - **Music in worship** -- App. A5
+
+- **Mysticism** -- App. G, App. J
 
 - **Nephilim** -- App. A2
 
@@ -1144,6 +1198,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Simulation theory incompatible with materialism and realism** -- Ch. 3, App. A11, App. A12, App. J
 
+- **Skepticism** -- Ch. 25, Ch. 26
+
 - **Spurgeon and tobacco (historical Christian record on cigars)** -- App. A7
 
 - **Suicide** -- App. A3
@@ -1164,6 +1220,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Transubstantiation (rejected)** -- Ch. 10, App. N
 
 - **UFOs and aliens (interdimensional/demonic hypothesis for hard cases)** -- App. A8
+
+- **Upanishads** -- App. J
 
 - **Vaping and e-cigarettes (engineered for teen addiction, framework treatment)** -- App. A7
 
@@ -1633,6 +1691,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Addiction** -- App. A11
 
+- **Adultery** -- App. A7
+
 - **Aging and losing capacity** -- App. A11
 
 - **Alcohol and drug use (pastoral, the mastery principle)** -- App. A7
@@ -1645,6 +1705,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Apologetics (limited role of)** -- Ch. 16, Ch. 25
 
+- **Artificial intelligence** -- App. A9
+
 - **Assurance (faith IS assurance, doubt as layer conflict)** -- Ch. 16, Ch. 21, App. A10, App. A11
 
 - **Assurance of salvation** -- Ch. 2, Ch. 15, Ch. 21, App. A3, App. A10, App. A11
@@ -1654,6 +1716,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 - **Birth control (pastoral, stewardship vs. sovereignty)** -- App. A7
 
 - **Child with disabilities** -- App. A11
+
+- **Christmas** -- Ch. 21
 
 - **Church discipline** -- App. A5
 
@@ -1710,6 +1774,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 - **God's delight in the saints' enjoyment** -- App. A6
 
 - **God's silence (when God feels silent)** -- App. A11
+
+- **Gossip** -- Ch. 14
 
 - **Government and politics** -- App. A8
 
@@ -1777,6 +1843,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Non-covenant marriages (marriages of force, fraud, pure convenience, or pure social and financial arrangement; legal binding ends at death and there was nothing more to render; framework refuses to give individual saints license to declare their own marriage non-covenantal)** -- App. A6
 
+- **Oaths** -- App. A8
+
 - **Parenting** -- Ch. 16 (trivium, Cole's classical education), App. A7, App. A11
 
 - **Participatory ecclesiology** -- Ch. 23, Ch. 24, App. A5, App. I
@@ -1806,6 +1874,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 - **Programming / software development (author's career)** -- Preface, Ch. 1, Ch. 3, Ch. 16, Ch. 17, Epilogue, App. G, App. I, App. J
 
 - **Pros and cons of the covenant companion position (twenty-one-row chart of pastoral, theological, exegetical, and personal-cost categories comparing the traditional and framework readings; honest naming of strain on both sides)** -- App. A6 (What Each Position Offers and What Each Position Costs)
+
+- **Psychics and mediums** -- App. A9
 
 - **Psychology (in the framework)** -- Ch. 17
 
@@ -1860,6 +1930,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 - **Wedding vow, reform of (the living covenant can be amended when the framework reveals a Platonic layer in the inherited liturgy; Brandan and Angie's April 2026 amendment)** -- App. N (Costume 22), App. A6, Ch. 29
 
 - **"Why was I born this way?" (authored nature)** -- Ch. 11, App. A7, App. A11
+
+- **Witchcraft** -- App. A7
 
 - **Work / vocation** -- Preface (Brandan's career as a programmer)
 
