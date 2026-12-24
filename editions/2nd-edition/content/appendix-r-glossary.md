@@ -1171,6 +1171,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Enoch, First.** A Jewish book written under Enoch's name long after he lived, its oldest parts in the third century before Christ. It tells of angels, the Watchers, who came down and took human wives. Jude quotes a line from it (Jude 14-15), but the church never received it as Scripture, apart from the Ethiopian church. The framework finds the seeds of the fallen-angel story in books like this one and not in the Bible. See Lucifer myth, Nephilim, Canon, and Chapter 13. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Entanglement (quantum).** Two particles correlated so that measuring one instantly determines the other's state. In the framework, trivially explained: two pixels displaying the same data from one source. See Appendix H.
 
 <!-- ED2:START -->
@@ -1273,7 +1279,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Evangelicalism.** The broad family of Protestants who stress the Bible, the cross, and conversion. In America it usually comes with an invitation to accept Christ. The framework shares its love for the Bible and the cross. It says that the invitation puts the sinner's choice where Christ's work belongs. See Altar call, Decisionism, Free offer, and Chapters 19 and 27. *New in the upcoming Second Edition.*
+**Evangelicalism.** The broad family of Protestants who stress the Bible, the cross, and conversion. In America it usually comes with an invitation to accept Christ. The framework shares its love for the Bible and the cross. It says that the invitation puts the sinner's choice where Christ's work belongs, and that evangelicals have almost forgotten how to read Revelation as a map of church history. See Altar call, Decisionism, Free offer, and Chapters 19 and 27. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2437,6 +2443,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**London Baptist Confessions.** Two statements of faith by English Baptists who held to particular redemption. Seven London churches published the first in 1644. The second came out in 1677 and was adopted in 1689, and it follows the Westminster Confession closely, including the law as a rule of life. The framework respects both and signs neither. See Particular Baptists, Westminster Confession, Creed, Chapter 11, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Lord's Supper.** See Eucharist, Memorialism, Real presence, and Transubstantiation. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2841,6 +2853,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Nephilim.** The children born when *"the sons of God"* married *"the daughters of men"* (Genesis 6:1-4). Many people take them for giants fathered by angels. The framework rejects that. The sons of God were the line of the elect, the daughters of men were the other line, and the trouble was that God's people had joined themselves to the serpent's. Then the flood came. See Two seeds, Seed of the serpent / Seed of the woman, Enoch, First, and Appendix A2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Nestorius / Nestorianism.** Fifth-century Constantinopolitan patriarch (Nestorius) and the position associated with him (Nestorianism), denying that Mary is rightly called *Theotokos* (God-bearer) and tending to so separate the divine and human in Christ that the unity of the Person was lost. The heresy Cyril of Alexandria rose to defend the deity of Christ against, leading to the condemnation of Nestorianism at the Council of Ephesus in 431. The framework, in honoring Cyril's *mia* at the Person level, also rejects the Nestorian separation. See Cyril of Alexandria and Appendix A1.
 
 <!-- ED2:START -->
@@ -2962,6 +2980,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Operational idealism.** The principle that the invisible is more real than the visible, applied as the operating system for daily life. The covenant precedes the ceremony. The regeneration precedes the faith. The substance precedes the formality. See Chapter 1 and Appendix J.
+
+<!-- ED2:START -->
+
+**Oral law.** The body of rules that the Pharisees passed down by word of mouth and set beside the law of Moses. They taught that Moses received it at Sinai too. It began as a hedge, extra rules to keep anyone from getting close to breaking the real ones, and over time the hedge became the religion. Kneading was forbidden on the Sabbath, so when Christ spat on the ground and made clay to heal a blind man, He broke their law and not His own. He told them that they were *"making the word of God of none effect through your tradition"* (Mark 7:13). The rabbis later wrote it down in the Mishnah and the Talmud. The framework sees the same thing wherever a church sets its tradition beside Scripture. See Talmud and Mishnah, Pharisees, Sacred Tradition, Legalism, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -3093,6 +3117,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Participatory ecclesiology.** The model of church in which every member contributes (1 Corinthians 14:26). Distinguished from the one-man pulpit. See Chapter 23.
 
+<!-- ED2:START -->
+
+**Particular Baptists.** English Baptists, from the 1630s on, who taught that Christ died for particular people, His elect, and not for everyone. John Gill was one, and the framework owes more to him than to any other systematic theologian. It parts with most of them in two places. They kept the law as a rule of life, and they taught that everyone fell in Adam. Many of them also say that Christ was made a sin offering, where the framework says with Gill what Paul said, that God made Him *"to be sin for us"* (2 Corinthians 5:21). See Gill, John, Made sin, Particular redemption, London Baptist Confessions, Gospel Standard Baptists, and Appendices A1 and I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Particular redemption.** The doctrine that Christ's atoning work was specifically for the elect, by name, before the foundation of the world. Effectual because particular. The substitute knew exactly whose sin He bore. The framework rejects unlimited atonement as logically requiring limited effectiveness. See Chapter 15 and Appendix A1.
 
 **Passive obedience.** Christ's submission to the Father's will in bearing the curse of the law unto death. This obedience satisfied the law's penalty for the elect's sin. Together with active obedience, it constitutes the fullness of Christ's substitutionary work. See Chapter 15 and Appendix A1.
@@ -3191,6 +3221,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Plymouth Brethren.** A movement that began in Ireland and England in the 1820s and 1830s. The Brethren met without clergy, broke bread every week, and let any gifted man speak. The framework admires all of that. John Nelson Darby was one of them, and he gave the world dispensationalism, which the framework rejects. See Darby, John Nelson, Kelly, William, Participatory ecclesiology, and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Pneuma.** Greek for spirit or breath. The "spiritual body" (1 Corinthians 15:44) is animated by the pneuma, the Spirit, the new firmware. Distinguished from psyche. See Chapter 29.
 
 **Pneumatology.** The doctrine of the Holy Spirit. The framework's distinctive is the Spirit's work as the firmware flash of regeneration -- changing the boot parameters beneath awareness so the will is rewritten, not overpowered -- and the Spirit, not the water, as the true sign of the covenant. See Regeneration, Firmware flash, Spirit baptism, Pneuma, Hardware interrupt, and Chapters 16 and 22 and Appendix A4.
@@ -3273,6 +3309,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Presbyterian.** From the Greek for elder. A Presbyterian church is led by elders, and over its elders stand courts that can overrule the local church. The Westminster Confession is its best-known statement. Gordon Clark and Robert Reymond were Presbyterians, and the book learned a great deal from both. The framework agrees about having several elders and finds no court over the churches in the New Testament. See Plural eldership, Connectionalism, Westminster Confession, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Presbyteros / Episkopos.** Greek, "elder" and "overseer," the second translated *bishop*. In the New Testament they are two names for the same man: Paul sent for *"the elders of the church"* (Acts 20:17) and told them the Holy Ghost had made them *"overseers"* (20:28). The English *presbyter* comes from the first word, and so does *priest*. The New Testament never calls a church officer a priest (*hiereus*), because every believer is one (1 Peter 2:9; Revelation 1:6). The framework holds a plural eldership in a church where every member takes part. See Diakonos, Participatory ecclesiology, Apostolic succession, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3325,6 +3367,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Propitiation.** The atoning aspect that addresses God's wrath. Christ appeased the Father's holy hatred of sin in the body of the Son at Calvary. The wrath was real. The appeasement was real. For the elect specifically. See Chapter 15 and Appendix A1.
 
+<!-- ED2:START -->
+
+**Protestant.** A Christian whose church came out of the Reformation, or out of a church that did. The name goes back to 1529, when some German princes protested a ruling against Luther's teaching. The framework says that Protestants left Rome and brought some of her furniture along: free will, an Adam who was perfect, a God who can't be the author of evil, and holiness that grows by degrees. See Reformation, Roman Catholic Church, Progressive sanctification, and Appendix M. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Protoevangelium of James.** A second-century apocryphal gospel, outside the canon, the historical source of the doctrine of Mary's perpetual virginity. Jerome later attributed the doctrine to second-century fathers, though no manuscript evidence supports the claim. Cited as the textbook case of tradition manufacturing dogma with no scriptural root. See Perpetual virginity of Mary, Sola Scriptura, and Foreword.
 
 **Providence.** God's active sustaining and directing of all events. Not watching the machine run, but thinking the machine into existence at every instant. See Chapter 5.
@@ -3359,6 +3407,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Puritans.** English Protestants of the 1500s and 1600s who wanted to finish purifying the Church of England. They left some of the richest preaching in the language, and the book quotes several of them. They also bound consciences with rules about the Sabbath and Christmas, taught people to measure their holiness, and in Massachusetts they hanged Quakers. See Owen, John, Watson, Thomas, Quakers, Progressive sanctification, Chapters 18 and 21, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Quakers.** The Religious Society of Friends, which began in England in the 1600s with George Fox. A judge gave them the name in 1650 because Fox told him to tremble at the word of the Lord, and they took the name Friends for themselves. The framework commends their silence, their stand for liberty of conscience, and the help that many of them gave to runaway slaves. It rejects their teaching on the inner light, on a saving light in every man, on justification by a birth within, and on perfection in this life, and it keeps the water and the bread that they gave up. See Inner light, Coffin, Levi, Garrett, Thomas, Tubman, Harriet, Chapter 22, and Appendices A4 and A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3376,6 +3430,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Quietism.** The seventeenth-century Catholic teaching of Miguel de Molinos, Madame Guyon and Archbishop Fénelon that the soul should become wholly passive in prayer, asking for nothing, even its own salvation, and wait for God to move it. Rome condemned Molinos in 1687 and Fénelon's *Maxims of the Saints* in 1699. See Appendix A4.
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Quiverfull.** A movement of Protestant families who believe that a couple shouldn't do anything to limit how many children they have. The name comes from Psalm 127:5. The framework calls children a gift and rejects the rule. *"Be fruitful, and multiply"* (Genesis 1:28) was spoken to mankind and not as a command for every couple to have all they can. See Liberty (Christian), Legalism, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3607,6 +3667,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Samaritans.** The people who lived between Judea and Galilee. The Jews despised them as half-breeds with a corrupt religion. Christ crossed that line on purpose. He gave living water to a Samaritan woman whose life was in pieces, and He made a Samaritan the good neighbor in His story (John 4; Luke 10). When the Spirit came to Samaria, the apostles were there to see that God had made them one people with the Jews. See Gentiles, Laying on of hands, Racism, Chapter 30, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Sanctification.** See Positional sanctification and Continuous sanctification.
 
 <!-- ED2:START -->
@@ -3627,6 +3693,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Sanhedrin.** The high court of the Jews in Christ's day, made up of chief priests, elders, and scribes. It condemned Christ, and it ordered Peter and John to stop preaching. The book uses it as a warning: the court had the right Bible and the right God, and it put His Son to death. See Pharisees, Sadducees, Gatekeeping, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Sarum Use.** The medieval English-Latin rite before the Reformation. Its marriage liturgy contained the phrase *"till death us depart,"* where the Middle English verb *depart* meant *separate.* Cranmer's 1549 Book of Common Prayer preserved the wording. When English drifted on the word *depart* by the seventeenth century, the 1662 revision reworded to *"till death us do part"* to preserve the original meaning (the familiar *"till death do us part"* is a later colloquial reordering). The underlying theology carries a medieval sacramental-dissolution view of marriage that the framework diagnoses as Platonic. See Appendix N Costume 22.
 
 <!-- ED2:START -->
@@ -3644,6 +3716,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Schaeffer, Francis.** American Presbyterian pastor (1912-1984) and founder of L'Abri. He said that men can have true knowledge without having exhaustive knowledge, and the framework agrees. See Univocal knowledge and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Scholasticism.** The theology of the medieval universities, which used Aristotle's logic and terms to explain the faith. Thomas Aquinas was its greatest mind. Much of what Christians take for granted about God and angels got its shape there. The framework respects the care and rejects the floor under it. See Aquinas, Thomas, Aristotle / Aristotelianism, *Actus purus*, and Chapter 13. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3762,6 +3840,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **The sentence.** The foundational proposition of the entire framework: *"Everything that exists is a thought in the mind of God, sustained by His will, authored by His purpose, and held together by personal covenants of love."* Every chapter is a derivation of this sentence. See Chapter 1.
+
+<!-- ED2:START -->
+
+**Septuagint.** The Greek translation of the Old Testament, begun in Egypt in the third century before Christ. The name means seventy, after the number of translators in an old story. The apostles often quoted from it. For the framework it shows that God speaks through translations, and that no single language owns His Word. See Bible translations, King James Only (KJV-Onlyism), Hades, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -3893,6 +3977,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Southern Baptists.** The largest group of Protestants in America, formed in 1845 when Baptists in the South split from those in the North over slavery. Its churches are known for missions and for the invitation at the end of the service. The author walked the aisle in one at Vacation Bible School when he was ten or eleven, and he says that he came away with a piece of the gospel and not much more. See Altar call, Decisionism, Slavery, and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Sovereign grace.** The teaching that salvation is God's work from beginning to end, given to the people He chose, with nothing in them making the difference. It is also the name for the churches and preachers who hold it, and this book came out of that world. See Doctrines of grace, Monergism, Election, and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3974,6 +4064,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Synergism.** The doctrine (rejected) that salvation involves cooperation between God and man. See Chapters 16 and 19.
 
 **Systematic theology.** The discipline that organizes the whole of biblical teaching into a coherent body of doctrine. The framework offers one, but reverses the usual order: Scripture first, theology derived, philosophy generated -- every doctrine a derivation of one sentence rather than a topic assembled from outside. The appendices are its systematic statement. See Biblical theology, Historical theology, Metaphysics, Framework, and Appendices A1 through A12.
+
+<!-- ED2:START -->
+
+**Talmud and Mishnah.** The books where the rabbis wrote down the oral law. The Mishnah was gathered around the year 200. The Talmud adds centuries of the rabbis' discussion of it, and it was finished several hundred years after Christ. They aren't Scripture, but they help a reader see what the Pharisees had built and why Christ's healing on the Sabbath made them so angry. See Oral law, Pharisees, Sabbath, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -4332,6 +4428,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Wesley, John.** English preacher (1703-1791) and founder of Methodism. He taught that a believer can be made perfect in love in this life, and he made room for it by declining to call involuntary transgressions sin. The framework rejects his perfectionism and his Arminianism. It also keeps Spurgeon's judgment that no two men were fitter to be added to the twelve apostles than George Whitefield and John Wesley. See Perfectionism, Arminianism, Prayers of the lost, Chapters 18 and 30, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Westminster Confession.** The statement of faith written by an assembly of English and Scottish ministers and finished in 1646. Most Presbyterians hold it, and the Baptists borrowed much of it. The framework calls it serious and careful work. It disagrees that Adam had the power not to sin, that the moral law binds believers, and that a man can have saving faith without assurance. See Creed, Presbyterian, Third use of the law, Assurance, and Chapters 11, 20, and 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
