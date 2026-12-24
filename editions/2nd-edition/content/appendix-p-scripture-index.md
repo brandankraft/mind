@@ -1607,6 +1607,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 11:27 - App. A5 (Ed. 2)
 - 1 Corinthians 11:32 - App. A9 (Ed. 2)
 - 1 Corinthians 12:1-11 - App. I (Ed. 2)
+- 1 Corinthians 12:7 - App. A10 (Ed. 2)
 - 1 Corinthians 12:10 - App. A4 (Ed. 2), App. I (Ed. 2)
 - 1 Corinthians 12:11 - App. A1, App. A5, App. A5 (Ed. 2)
 - 1 Corinthians 12:12 - Ch. 23
@@ -2057,7 +2058,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 4:16 - Ch. 17 (Ed. 2), Ch. 23 (Ed. 2)
 - Hebrews 5:7 - App. A10 (Ed. 2)
 - Hebrews 5:8 - App. A1 (Ed. 2), App. A11, App. A9
-- Hebrews 5:14 - App. A5 (Ed. 2)
+- Hebrews 5:14 - App. A5 (Ed. 2), App. A10 (Ed. 2)
 - Hebrews 6:1-2 - App. A5 (Ed. 2)
 - Hebrews 6:4-6 - App. A3
 - Hebrews 6:13 - Ch. 6 (Ed. 2), App. A8 (Ed. 2)

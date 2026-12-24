@@ -434,6 +434,36 @@ And lest anyone mistake tenderness for weakness, remember what Jesus did in the 
 
 **For further study:** Matt. 7:1-5; Matt. 21:12-14; Matt. 23:13; Luke 9:49-50; Luke 18:9-14; John 2:14-16; John 10:16; John 10:27-29; Acts 10:34-35; Acts 11:17; Acts 15:10; Rom. 2:1; Rom. 14:1-4; Rom. 14:10-13; Rom. 15:7; 1 Cor. 4:5; Gal. 2:6; James 2:1-4; James 4:11-12.
 
+<!-- ED2:START "On Why You Can't See the Gate" section, added in the Second Edition, December 2026 -->
+
+## On Why You Can't See the Gate
+
+*This section is new in the upcoming Second Edition.*
+
+If you've sat in a sovereign grace church for a long time, you may not know that you have a gatekeeper. He believes what you believe. He sings the same hymns and quotes the same preachers. He may be a kind man who buried your mother. So when somebody says that he keeps a gate, it sounds like slander to you, and I understand that.
+
+You can't find him by listening to his doctrine, because the doctrine may be right. Listen to what he does with somebody else. Suppose you told him about your grandmother. She was a Methodist all her life. She couldn't have told you what election was, and she died trusting Jesus Christ and nothing in herself. Most believers would thank God for her. The gatekeeper will want to know what she thought about free will.
+
+Somebody who loves the truth may ask about that, too, and there's nothing wrong with the question. Watch what the answer is for. One man wants to know her better, and the other one is deciding whether to let her in.
+
+There are some other things to look for. See if the list of people he's done with keeps getting longer, and if some of them used to be his friends. See if he preaches against a man he never called. Ask yourself whether you could disagree with him out loud on Sunday and still be loved on Monday. If you already know the answer, and it made your stomach hurt, that's the gate.
+
+So why didn't you see it? I don't think that you're foolish, and I don't think you're a coward. I think that nobody ever let you practice. Hebrews says that grown believers *"by reason of use have their senses exercised to discern both good and evil"* (Hebrews 5:14). Discernment is like a muscle. It gets strong when people open the Scriptures together, and ask questions, and disagree, and find out that they were wrong and nobody died. If one man has done all of that for you for thirty years, your arm has been in a sling. It isn't your fault that it's weak.
+
+And that's how the two things go together. A church where nobody uses his gift can't tell when the man up front goes wrong, and the man up front has nobody to tell him.
+
+*"The manifestation of the Spirit is given to every man to profit withal."* (1 Corinthians 12:7)
+
+Every one of you got something that the rest of the church needs. Some of you have been carrying it for forty years, and nobody ever asked you what it was.
+
+You don't have to start a fight. Start small. Have a few people over, open the Bible, and ask them what they see. Tell somebody what the Lord did for you this week. When you hear a hard word about a man, call him and ask him if it's true. The first time will scare you. It gets easier, and after a while you'll start to notice things.
+
+Be patient with your gatekeeper, too. He probably learned it from the man before him, and he may think that he's protecting you. I kept a gate myself for years, and I'd have told you that I was only being faithful. The Lord took me off of it, and He can do the same for him.
+
+**For further study:** Acts 17:10-12; Rom. 15:14; 1 Cor. 12:7; 1 Cor. 12:14-26; 1 Cor. 14:26-31; Eph. 4:11-16; Phil. 1:9-10; 1 Thess. 5:19-21; Heb. 5:12-14; Heb. 10:24-25; 1 Pet. 4:10-11; 1 John 4:1; 3 John 9-11.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Loving Your Enemies" section, added in the Second Edition, December 2026 -->
 
 ## On Loving Your Enemies

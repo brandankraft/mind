@@ -2128,6 +2128,11 @@
    {
     "phrase": "Gatekeeping Heresy hunting is offensive. You go out looking for error to",
     "section": "Appendix A10"
+   },
+   {
+    "phrase": "you may not know that you have a gatekeeper",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ]
  },
@@ -3830,6 +3835,11 @@
    {
     "phrase": "participatory ecclesiology in spite of what they were taught. Both groups deserve",
     "section": "Chapter 23"
+   },
+   {
+    "phrase": "A church where nobody uses his gift can't tell",
+    "section": "Appendix A10",
+    "edition": 2
    }
   ]
  },
@@ -9525,6 +9535,17 @@
    {
     "phrase": "There's an old book called the *Testament of Job*",
     "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Discernment",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Discernment is like a muscle.",
+    "section": "Appendix A10",
     "edition": 2
    }
   ]

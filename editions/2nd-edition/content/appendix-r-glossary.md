@@ -885,6 +885,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Diophysite Christology.** From Greek *dyo* (two) and *physis* (nature). The Chalcedonian position that Christ exists in two natures, divine and human, united in one Person without confusion, change, division, or separation. The mainstream Western and Byzantine touchstone of Christological orthodoxy. The framework honors the diophysite distinction at the operational level (divine sustaining and human constraints) while locating the unity at the Person level (the Author rendered as Christ). See Chalcedon, Council of, Miaphysite Christology, and Appendix A1.
 
+<!-- ED2:START -->
+
+**Discernment.** Telling good teaching from bad, and a shepherd from a gatekeeper. Hebrews says that it comes *"by reason of use"* (Hebrews 5:14), so it grows weak in a church where one man does all of the speaking and testing. The framework distinguishes it from judging where a person stands with God, which belongs to God. See Gatekeeping, Participatory ecclesiology, and Appendices A10 and A12. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Dispensational premillennialism.** The system, descending from Darby and popularized by Scofield, that divides redemptive history into distinct dispensations, keeps Israel and the church on separate tracks, and expects a literal future thousand-year reign of Christ on earth after a secret rapture. The framework rejects the whole structure as a nineteenth-century invention read back into the text. There is one people of God -- *"And if ye be Christ's, then are ye Abraham's seed, and heirs according to the promise"* (Galatians 3:29) -- one return, and one rendering upgrade. The thousand years is the present church age, not a postponed earthly kingdom. See Dispensationalism, Premillennialism, Amillennialism, Darby, John Nelson, Scofield, C.I., and Chapter 27 and Appendix A6.
 
 **Dispensationalism.** The theological system that divides God's dealings into distinct time periods and separates Israel from the church. Rejected by the framework. See Chapter 27 and Appendix A6.
