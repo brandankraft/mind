@@ -1877,6 +1877,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Impassible.** From the Latin for suffering: not able to suffer, or to be moved by anything outside oneself. The old theologians said it of God. The framework agrees that nothing outside of God can reach in and change Him, and it denies that He is cold. He loves, He grieves, He is angry, and He rejoices, and none of it ever took Him by surprise. Christ suffered in His human nature, and the Person who suffered is God. See Divine impassibility, Immutability, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Impeccability.** From the Latin for sin: not able to sin. It says more than that a person never did sin. The elect angels are impeccable because God made them that way, and Christ is impeccable because of who He is, one Person, fully God and fully man. His temptations were real, and there was nothing in Him for them to take hold of. See Posse peccare, Hypostatic union, Chapter 12, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
