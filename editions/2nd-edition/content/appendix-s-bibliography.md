@@ -40,6 +40,8 @@ Babylonian Talmud, *Bava Batra* 126b. The Jewish tradition that the saliva of a 
 
 <!-- ED2:START -->
 
+Ambrosiaster. *Commentary on 1 Corinthians.* Fourth century. In *Patrologia Latina,* vol. 17. Latin and English at https://charlesasullivan.com. On 1 Corinthians 14:19, where he says that the men speaking in tongues at Corinth were Hebrews. Cited in Appendix A4, On the Tongues at Corinth. *New in the upcoming Second Edition.*
+
 *Acts of the General Assembly of the Church of Scotland, 1638-1842.* Edinburgh, 1843. https://www.british-history.ac.uk/church-scotland-records/acts/1638-1842. The Act of May 20, 1720, condemning *The Marrow of Modern Divinity* (533-536), and the Act of May 21, 1722, answering the twelve ministers who protested it (548-556). Quoted in Chapter 19, Where the Offer Came From. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->

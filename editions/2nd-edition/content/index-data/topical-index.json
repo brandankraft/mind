@@ -74794,5 +74794,19 @@
    "Tongues, gift of",
    "Gill, John"
   ]
+ },
+ {
+  "term": "Ambrosiaster",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "A writer from the 300s that we call Ambrosiaster",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Tongues, gift of"
+  ]
  }
 ]

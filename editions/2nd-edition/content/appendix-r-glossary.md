@@ -81,6 +81,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Ambrosiaster.** The name given to an unknown writer of the 300s whose commentary on Paul's letters was long credited to Ambrose of Milan. He said that the men speaking in tongues at Corinth were Hebrews using their own language in the church to commend themselves. See Tongues, gift of, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Amillennialism.** The eschatological position that the "thousand years" of Revelation 20 is symbolic for the entire period between Christ's first and second comings. Christ is reigning now, spiritually, from the right hand of the Father. See Chapter 27.
 
 <!-- ED2:START -->

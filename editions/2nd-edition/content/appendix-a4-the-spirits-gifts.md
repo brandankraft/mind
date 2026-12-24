@@ -123,7 +123,7 @@ I believe that they were ordinary languages, and that the man speaking usually k
 
 So what were they speaking at Corinth? I think a lot of it was Hebrew. The church there started next door to the synagogue, and the chief ruler of that synagogue was one of the first to believe (Acts 18:7-8). In the synagogue the Scriptures were read in Hebrew, and an interpreter put them into the people's language. I can picture a learned man standing up in a room full of Greeks and praying in Hebrew, because that was how it was done, or because he wanted them to know that he could. He understood every word, and he didn't bother to interpret. Nobody else could even say *Amen*.
 
-I'm not the first to think so. John Lightfoot knew the old Jewish writings as well as anybody in England, and he said that the unknown language "which they used, or abused rather, in the church, was the Hebrew."[^a4-lightfoot-hebrew] John Gill agreed with him.[^a4-gill-hebrew] They believed that the Spirit had given these men their Hebrew, and I think that most of them had learned it. I can't prove it was Hebrew, because Paul doesn't name the language, and he does speak of *"divers kinds of tongues"* (1 Corinthians 12:10). But put that man in the room and read the chapter again, and it stops being strange.
+I'm not the first to think so. John Lightfoot knew the old Jewish writings as well as anybody in England, and he said that the unknown language "which they used, or abused rather, in the church, was the Hebrew."[^a4-lightfoot-hebrew] John Gill agreed with him.[^a4-gill-hebrew] And it's a lot older than either of them. A writer from the 300s that we call Ambrosiaster said that these were Hebrews who used their own language in the church to commend themselves, because they were proud of being Hebrews. Then he said that other men copied them.[^a4-ambrosiaster] Lightfoot and Gill believed that the Spirit had given these men their Hebrew, and I think that most of them had learned it. I can't prove it was Hebrew, because Paul doesn't name the language, and he does speak of *"divers kinds of tongues"* (1 Corinthians 12:10). But put that man in the room and read the chapter again, and it stops being strange.
 
 Grudem's best verse is this one:
 
@@ -308,6 +308,8 @@ The Spirit's gifts are authored. The Spirit's baptism is authored. The person wh
 [^a4-lightfoot-hebrew]: John Lightfoot (1602-1675), *Horae Hebraicae et Talmudicae: Hebrew and Talmudical Exercitations*, vol. 4 (Oxford, 1859), on 1 Corinthians 14:2. *New in the upcoming Second Edition.*
 
 [^a4-gill-hebrew]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on 1 Corinthians 14:2, where he cites Lightfoot. The later quotation is from his comment on 14:13. *New in the upcoming Second Edition.*
+
+[^a4-ambrosiaster]: Ambrosiaster, *Commentary on 1 Corinthians*, on 14:19, in *Patrologia Latina*, vol. 17, cols. 269-270: "Hi ex Hebraeis erant, qui aliquando Syra lingua, plerumque Hebraea, in tractatibus aut oblationibus utebantur ad commendationem." English translation by Charles A. Sullivan, https://charlesasullivan.com/3272/a-translation-of-i-corinthians-14-from-the-ambrosiaster-text/. *New in the upcoming Second Edition.*
 
 [^a4-calvin-parrots]: John Calvin, *Commentary on 1 Corinthians*, on 14:14. *New in the upcoming Second Edition.*
 
