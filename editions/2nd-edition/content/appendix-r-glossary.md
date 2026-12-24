@@ -585,6 +585,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Chashav.** Hebrew verb meaning "to reckon, to impute, to credit." The Hebrew side of the imputation pair with Greek *logizomai*. Used in Genesis 15:6 of Abraham's faith reckoned as righteousness. See Imputation, Logizomai, and Appendix A1.
 
+<!-- ED2:START -->
+
+**Charismatic movement.** The spread of Pentecostal experience, such as tongues, healing, and prophecy, into other churches from about 1960. The author was part of it in his early twenties and spoke in tongues until he realized that his mind was playing tricks on him. The framework rejects the modern gift and the idea of a second class of believers who have more of the Spirit. It doesn't doubt that many of the people are God's. See Pentecostalism, Tongues, gift of, Second blessing, Chapter 23, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Chaver.** Hebrew term in Malachi 2:14 naming the wife as *covenant companion*. The word denotes one bound together in the deepest covenantal sense, stronger than *soul mate*. See Covenant companion, Chapter 29, and Appendix A6.
 
 **Cheung, Vincent.** Contemporary Clarkian rationalist and occasionalist, the one prior published writer to affirm outright that God is the author of sin and to dismiss the author/cause distinction as wordplay (*The Author of Sin*, 2014). He reasons from occasionalism within Clark's scripturalism while retaining the traditional fall narratives for Satan and Adam. The framework honors the candor, arrives by ontology instead, and follows the proposition all the way down. See Occasionalism, Clark, Gordon, and Appendix I.
@@ -644,6 +650,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Clarity of Scripture.** Also called perspicuity: the doctrine that Scripture is clear enough in what it requires that the plain reader can grasp it. The framework affirms it without flattening the canon, because clarity operates in degrees. The homologoumena announce themselves and interpret the antilegomena; the clear passages set the floor for the disputed ones. *"The entrance of thy words giveth light"* (Psalm 119:130) -- but the light lands on the reader whose boot parameters the Spirit has flashed. The text is clear; the unregenerate eye is not. See Homologoumena, Antilegomena, Self-authentication, Boot parameters, Chapter 26, and Appendix A1.
 
 **Clark, Gordon.** Twentieth-century Presbyterian presuppositionalist and supralapsarian logician, the framework's most-honored modern influence. Clark's axiom is epistemological -- the Bible is the Word of God -- where the framework's is ontological: all reality is a thought. Clark located the thought in logic; the framework locates it in a Person. Clark built a fortress; the framework builds a bridge. The author calls himself a Clarkian who went further down the same tracks, departing on the image of God (elect only), the third use of the law (rejected), and pre-propositional information. See Presuppositionalism, Rationalism, Pre-propositional information, Idealism, and Chapter 25 and Appendix I.
+
+<!-- ED2:START -->
+
+**Clarkian.** A follower of Gordon Clark, who began with the Bible as his axiom and reasoned from it with strict logic. The author calls himself one, and Chapter 25 is Clarkian through and through. He parts with Clark in going beneath propositions, to what a person knows before he can put it into words. See Clark, Gordon, Presuppositionalism, Pre-propositional information, Chapter 25, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Classical apologetics.** The apologetic method that claims to follow evidence from neutral ground to God. The framework rejects neutral ground and holds that classical apologetics is dishonest about its own presuppositions. See Chapter 25.
 
@@ -1259,6 +1271,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Evangelical repentance.** Distinguished from legal repentance. Not sorrow for sin motivated by fear, but the turning of the whole person from false religion toward Christ. Evangelical repentance is not a separate act from faith. It IS faith seen from the other direction. See Appendix A1.
 
+<!-- ED2:START -->
+
+**Evangelicalism.** The broad family of Protestants who stress the Bible, the cross, and conversion. In America it usually comes with an invitation to accept Christ. The framework shares its love for the Bible and the cross. It says that the invitation puts the sinner's choice where Christ's work belongs. See Altar call, Decisionism, Free offer, and Chapters 19 and 27. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Evangelism.** The proclamation of accomplished redemption -- announcing good news, not brokering a deal. The popular model makes evangelism persuasion: win the decision, close the sale, secure the response. The framework denies the whole transaction. The gospel is declared, not offered, because it reports what Christ has already done for His people, not what He might do if the hearer cooperates. The herald proclaims; the Spirit alone has root access to the heart. See Proclamation, Free offer, Duty faith, Great Commission, and Chapter 19.
 
 <!-- ED2:START -->
@@ -1522,6 +1540,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Fuller, Andrew.** English Baptist whose *The Gospel Worthy of All Acceptation* (1785) argued that faith in Christ is the duty of all who hear the gospel. He denied that sinners can believe of their own accord, and he preached faith as a requirement of the law to convince them of their sin. The framework counts him a brother and rejects duty faith, because the law has never given anybody faith. See Duty faith, Free offer, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Fundamentalism.** A movement of American Protestants in the early 1900s who defended the Bible, the virgin birth, the cross, and the resurrection against teachers who denied them. The framework stands with them on all of those. It parts with the rules about drink, dress, and entertainment that many of them added, because Christ didn't give those rules. See Legalism, Liberty (Christian), Dispensationalism, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1833,6 +1857,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Hinduism.** The family of religions that grew up in India. Some Hindus teach that the soul is God and only has to wake up to it. Others, such as Ramanuja and Madhva, taught a personal Lord who loves souls that aren't Himself. Nearly all of them teach that the soul had no beginning and is born again and again according to its deeds. The framework agrees that mind comes before matter. It says that the soul had a beginning, and that Christ pays the debt that karma never can. See Advaita Vedanta, Karma, Maya, and Appendices A9 and J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Hireling.** A man who tends the sheep for what he gets out of it. *"The hireling fleeth, because he is an hireling, and careth not for the sheep"* (John 10:13). He doesn't always run from the wolf. Sometimes he never notices that the sheep are gone. Not every paid pastor is a hireling, but a salary can make it hard for a man to tell the people who pay him the truth. See Elder, Preaching, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2118,6 +2148,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Irresistible grace.** The fourth point of Calvinism, affirmed. In the framework it IS the firmware flash: the Spirit changes the boot parameters beneath awareness, and the application layer always follows. It is not the will overpowered but the will rewritten -- He changes what the will *wants*. The drawing always arrives at its destination, because the drawing and the destination are the same work. Distinguished from the hardware interrupt, a direct conscious nudge; irresistible grace is the deep flash the creature cannot resist because it cannot reach the layer where it happens. See Firmware flash, Regeneration, Root access, Hardware interrupt, Effectual calling, TULIP, and Chapters 16 and 25.
 
 **Isangeloi.** Greek *"equal unto the angels"* (Luke 20:36). The framework reads the equivalence at the specific predicates Luke names in the same verse: not dying any more, being children of God, being the children of the resurrection. The equivalence is at immortality and resurrection-sonship, not at total state-identity with angels. The saints remain embodied image-bearers, male and female, who were created very good and are perfected at the resurrection rather than unmade. See Appendix A6, *On Luke 20, Romans 7, and the Harder Passages.*
+
+<!-- ED2:START -->
+
+**Islam.** The religion of Muhammad and the Quran, from seventh-century Arabia. Muslims confess one God whose will rules everything, and the framework says that they are touching the edge of something true there. John of Damascus, who lived under Muslim rule a century later, called Islam a Christian heresy and said that Muhammad had talked with an Arian monk. Most historians doubt the story, but the two do meet in one place: both deny that the Son is equal with the Father. Islam goes further and denies that He died on the cross. Without His deity and His death there is no gospel. God has His people among Muslims too, and He calls them by the gospel. See Arius / Arianism, Deity of Christ, Fatalism, Gospel, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **It from bit.** Physicist John Archibald Wheeler's proposal that reality is fundamentally information. The framework inverts this: "bit from God." See Chapter 3.
 
@@ -2445,6 +2481,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Lutheran.** A church or a Christian that follows Martin Luther and the Augsburg Confession of 1530. Lutherans gave the church back justification by faith alone, and the framework honors them for it. It parts with them in two places. They teach that God gives new birth in water baptism, and that Christ's body is truly present in the bread of the Supper. See Luther, Martin, Consubstantiation, Baptismal regeneration, Real presence, and Chapter 22. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Lying.** A sin when it wrongs a neighbor: a lie told for gain, to look better than one is, or to put somebody else in danger. Rahab's lie saved two lives, and God commended her. Kant and Augustine taught that a lie is never allowed, and the framework rejects that. The one lie no Christian may tell, even to save his life, is to deny Christ. See Pacifism, Liberty (Christian), and Appendix A8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2605,6 +2647,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Metaphysics.** The study of the nature of reality. The framework builds an explicit ontology (operational idealism) but reverses the usual direction: not philosophy first and theology built on top, but Scripture first, theology derived, philosophy generated. Its floor is ontological, not propositional -- doctrine lives on the floor; doctrine is not the floor. It is wary of inherited categories (substance, essence, form) as Greek imports and holds that the vocabulary of computation is closer to the truth than the vocabulary of Aristotle. It also flags metaphysics disguised as science, such as the multiverse. See Ontology, Operational idealism, Aristotle / Aristotelianism, Platonic floor, and Appendices J and O.
 
+<!-- ED2:START -->
+
+**Methodist.** A church or a Christian that follows John Wesley, who preached all over England in the 1700s and taught that Christ died for everyone, that a believer can fall away, and that he can be made perfect in love before he dies. The framework rejects all three. The book also thinks of the Methodist grandmother who couldn't explain election and died trusting Christ and nothing in herself. Most believers would thank God for her, and so does the author. See Wesley, John, Arminianism, Sinless perfection, Chapter 30, and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Mia physis tou Theou Logou sesarkomene.** Greek phrase from Cyril of Alexandria: *"one incarnate nature of God the Word."* The Cyrillian formula at the heart of Oriental Orthodox Christology. The "one nature" is a composite unity in which divinity and humanity are fully joined without either being absorbed into the other. See Cyril of Alexandria, Miaphysite Christology, and Appendix A1.
 
 **Miaphysite Christology.** From Greek *mia* (one) and *physis* (nature). The Cyrillian formulation, held by the Oriental Orthodox communions (Coptic, Syriac, Armenian, Ethiopian, Eritrean, Indian Malankara), affirming that after the incarnation Christ has one composite nature in which divinity and humanity are fully united without absorption. Not to be confused with strict monophysitism (Eutyches). Modern ecumenical dialogue between Chalcedonian and Oriental Orthodox traditions has confirmed that the two positions hold the same Christ in different vocabularies. The framework honors the miaphysite intuition at the Person level: the Author rendered as Christ is one Person, no philosophical chopping possible. See Cyril of Alexandria, Oriental Orthodox, and Appendix A1.
@@ -2682,6 +2730,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Moral argument.** The classical argument that objective morality requires God as its ground. The framework affirms the premise and refuses the packaging. Morality is real and does point to God -- the materialist borrowed it from the Christian framework and forgot where it came from -- but the framework will not run it as a neutral proof that reasons an autonomous man up to God across common ground. There is no neutral ground. The moral law is grounded in the Author's nature, not discovered by a will already in rebellion. See Presuppositionalism, Classical apologetics, Natural law, Ontological argument, and Chapter 25.
 
 **Moral law.** The traditional category, usually the Ten Commandments, held by the Reformed tradition to remain binding on the believer as a rule of life. The framework denies it that standing. The believer is dead to all the law by the body of Christ (Romans 7:4), the Decalogue included; Paul's own example of the law that produced sin is the tenth commandment (Romans 7:7). The content of God's righteousness does not change, but it is no longer an external code over the believer: the Spirit produces the same obedience the law demanded, without the law. The rules are the same; the delivery system is entirely different. Christ is the rule. See Tripartite division of the law, Third use of the law, Antinomianism, Liberty (Christian), and Chapter 20.
+
+<!-- ED2:START -->
+
+**Mormonism.** The religion that Joseph Smith began in New York in 1830. It adds the Book of Mormon and other writings to the Bible, and it teaches that God the Father has a body and that men can become gods. It baptizes living people for the dead. The framework rejects all of that. God is one, He never became God, and nobody will. Because the framework teaches that marriage lasts, some readers may think of Mormon temple marriage. The book's doctrine rests on Scripture alone, and it needs no temple. See Covenant companion, Theosis (deification), Canon, Chapter 22, and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2788,6 +2842,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Nestorius / Nestorianism.** Fifth-century Constantinopolitan patriarch (Nestorius) and the position associated with him (Nestorianism), denying that Mary is rightly called *Theotokos* (God-bearer) and tending to so separate the divine and human in Christ that the unity of the Person was lost. The heresy Cyril of Alexandria rose to defend the deity of Christ against, leading to the condemnation of Nestorianism at the Council of Ephesus in 431. The framework, in honoring Cyril's *mia* at the Person level, also rejects the Nestorian separation. See Cyril of Alexandria and Appendix A1.
+
+<!-- ED2:START -->
+
+**New Age.** A loose mix of Eastern religion, the occult, and self-help that spread in the West from the 1970s. Its center is the belief that you are divine and need to wake up to it. The author was into it for a little while in high school. The framework says that everything is a thought in God's mind, and that is as far from "you are God" as a character is from his author. See Divine spark / Christ-consciousness, Pantheism, Yogananda, Paramahansa, Neo-Gnosticism, and Chapter 22. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -3048,6 +3108,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Penance.** The Roman Catholic sacrament of confession to a priest, absolution, and an assigned satisfaction. The Fourth Lateran Council (1215) required every believer to confess to a priest at least once a year, and the Orthodox and Oriental churches also keep confession as a mystery. The framework rejects it. Scripture tells believers to confess to God and to *"confess your faults one to another"* (James 5:16), it names no priest standing between, and no satisfaction remains to be paid. See Confession of sin, Mortal sin, Seven sacraments, Mediator, and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Pentecostalism.** The movement that began in America in the early 1900s and taught that every believer should be baptized in the Holy Spirit after conversion, with tongues as the sign. It is now one of the largest parts of Christianity. The framework says that there is one baptism of the Spirit, and that every believer has it. If a man raises his hands in a Pentecostal service and rests in Christ alone, the author calls him brother. See Spirit baptism, Second blessing, Tongues, gift of, Chapter 30, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
