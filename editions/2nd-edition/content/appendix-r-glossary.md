@@ -1437,6 +1437,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Generational curse.** The teaching that a Christian can be under a curse, or a spirit, handed down from his ancestors until somebody breaks it. The framework rejects it. God told Israel that the son doesn't bear the iniquity of the father (Ezekiel 18:20), and Christ was made a curse for His people (Galatians 3:13). Habits and weaknesses do run in families, in the operating system and the hardware, but firmware isn't inherited. See Inherited guilt, Firmware, Curse of the law, and Appendix A2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Gerstner, John.** American Presbyterian theologian (1914-1996) and R. C. Sproul's teacher. They wrote *Classical Apologetics* together with Arthur Lindsley. See Sproul, R. C., Classical apologetics, and Appendix I. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3387,6 +3393,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Slain in the Spirit.** The charismatic practice of falling down, usually backward, at a preacher's touch. The framework finds no such practice in Scripture. Daniel, Ezekiel and John fell before the glory of God, and they were told to stand up or not to fear. The men who went backward in John 18:6 had come to arrest Jesus. A crowd can stir up the feelings, but it can't reach the firmware. See Three channels to the conscious mind, Charismata, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Slavery.** One man owning another as property. A terrible evil. The law put the man who stole a man and sold him to death (Exodus 21:16), and it limited what it never called good. No Christian can appeal to Leviticus for permission, because Christ is the end of the law. God's authorship of all things excuses no man who does it. See Racism, Redemption, Chapter 20, and Appendix A8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3848,6 +3860,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Wittgenstein, Ludwig.** Austrian philosopher (1889-1951). In the *Tractatus* he argued that language can only picture facts in the world, so that God, right and wrong, and the meaning of life can't be put into words: "Whereof one cannot speak, thereof one must be silent." The framework agrees that the sense of the world lies outside the world, and it answers that the One outside has spoken. See Logos, Self-authentication, and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Word of Faith.** The movement that teaches that Christ bought health and wealth for every believer now, to be claimed by faith. The framework rejects it. Peter reads *"by whose stripes ye were healed"* of sin (1 Peter 2:24), and the healed body comes at the resurrection, when the rendering constraints are removed. See Rendering constraints, Rendering downgrade, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

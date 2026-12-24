@@ -195,6 +195,34 @@ And remember who the fight is with. *"We wrestle not against flesh and blood"* (
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Generational Curses" section, added in the Second Edition, December 2026 -->
+
+## On Generational Curses
+
+*This section is new in the upcoming Second Edition.*
+
+Some churches teach that a Christian can be under a curse because of something his grandfather did. If there's drinking in the family, or divorce, or sickness, they'll say that a spirit has been handed down, and that it has to be found and named and broken. They get it from the second commandment, where God speaks of *"visiting the iniquity of the fathers upon the children unto the third and fourth generation"* (Exodus 20:5).
+
+They leave off the end of the verse, *"of them that hate me."* The next verse says that He shows mercy to thousands *"of them that love me."* A believer is in the second group.
+
+Israel tried this same teaching. They had a proverb that said the fathers ate sour grapes and the children's teeth were set on edge, and God told them to quit saying it.
+
+*"The soul that sinneth, it shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son: the righteousness of the righteous shall be upon him, and the wickedness of the wicked shall be upon him."* (Ezekiel 18:20)
+
+I don't believe that we inherit guilt from Adam (Chapter 11), so I'm surely not going to believe that you inherited it from your grandpa. Firmware doesn't run down a family line. God authors every soul directly, and He authored yours.
+
+Things do run in families. A boy who grows up with a drunk learns some things that get down into his operating system, and some of it may be in the hardware he was born with. That's real, and it can be hard. It can still be there after the firmware flash, because the Spirit doesn't hand out a new brain until the resurrection. But it's a habit or a weakness or a wound, and he can get help for it. Nobody has to hunt for a demon. A demon can't have root access to a soul where the Spirit lives (see "On Spirits, Angels, Demons, and Satan's Fate" above).
+
+And if there ever was a curse on you, it's gone.
+
+*"Christ hath redeemed us from the curse of the law, being made a curse for us: for it is written, Cursed is every one that hangeth on a tree."* (Galatians 3:13)
+
+Peter even mentions the family. He says that you were redeemed from the empty way of life *"received by tradition from your fathers,"* and that it was done *"with the precious blood of Christ"* (1 Peter 1:18-19). You don't need a man to break what Christ already broke. The Author wrote you into His Son before there was a family tree, and there's no curse on that side of the family.
+
+**For further study:** Ex. 20:5-6; Num. 23:19-23; Deut. 24:16; 2 Kings 14:5-6; Jer. 31:29-30; Ezek. 18:1-20; John 9:1-3; Rom. 8:1; 2 Cor. 5:17; Gal. 3:10-14; Col. 1:12-14; 1 Pet. 1:18-19.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Guardian Angels" section, added in the Second Edition, December 2026 -->
 
 ## On Guardian Angels

@@ -1171,6 +1171,11 @@
    {
     "phrase": "curse of the law and the condemnation of the gospel. We introduced",
     "section": "Chapter 28"
+   },
+   {
+    "phrase": "if there ever was a curse on you",
+    "section": "Appendix A2",
+    "edition": 2
    }
   ]
  },
@@ -2595,6 +2600,11 @@
    {
     "phrase": "inherited guilt, federal headship, the whole system built on one man's failure",
     "section": "Chapter 11"
+   },
+   {
+    "phrase": "I don't believe that we inherit guilt from Adam",
+    "section": "Appendix A2",
+    "edition": 2
    }
   ]
  },
@@ -9212,6 +9222,39 @@
   "locations": [
    {
     "phrase": "A writer from the 300s that we call Ambrosiaster",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Generational curse",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Some churches teach that a Christian can be under a curse",
+    "section": "Appendix A2",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Slain in the Spirit",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "They call it being slain in the Spirit",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Word of Faith",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Word of Faith preachers say",
     "section": "Appendix A4",
     "edition": 2
    }

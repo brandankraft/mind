@@ -149,6 +149,32 @@ If you've been made to feel like half a Christian because you've never done it, 
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Being Slain in the Spirit" section, added in the Second Edition, December 2026 -->
+
+## On Being Slain in the Spirit
+
+*This section is new in the upcoming Second Edition.*
+
+The preacher touches a man on the forehead, and he falls over backward into the arms of somebody who was standing there to catch him. They call it being slain in the Spirit. I was a charismatic, and I never did it, because I thought it was fake. I thought my tongues were real, and they were fake too.[^a4-brandan-slain]
+
+People do fall down in the Bible. Daniel ended up with his face to the ground, and so did Ezekiel. Paul fell on the road to Damascus, and John fell at the feet of Jesus *"as dead"* (Revelation 1:17). But they had seen the glory of God, or heard His voice. No preacher was working the line, and nobody was there to catch them.
+
+And look at what happened next. God told Daniel to *"stand upright"* (Daniel 10:11). He told Ezekiel, *"stand upon thy feet"* (Ezekiel 2:1), and the Spirit set him there. In Ezekiel's case, the Spirit is the One who stood him up. Jesus laid His hand on John and said, *"Fear not."*
+
+There's one place where a whole crowd goes over backward. Judas had brought a band of men to arrest Jesus, and He told them who He was.
+
+*"As soon then as he had said unto them, I am he, they went backward, and fell to the ground."* (John 18:6)
+
+Then they got up and arrested Him. The power was real, and it didn't do one of them any good.
+
+So what's happening in those meetings? I can't see into anybody's heart. Some people are pretending, and some are being pushed. I think a lot of them fall because of what's coming up through the operating system. The music has been going for an hour, everybody else is on the floor, and they don't want to be the one left standing. The feeling is real. But a feeling is information, and you have to ask which channel it came from (Chapter 17). A crowd can work on your feelings all night long, and it can't touch your firmware. If that was you, I'm not laughing at you. I made up a whole language.
+
+Paul lists the fruit of the Spirit, and the last thing on it is *"temperance"* (Galatians 5:23). That means self-control. If you want to know whether the Spirit has been at work in a man, watch how he treats his wife on Tuesday.
+
+**For further study:** 1 Sam. 19:23-24; 2 Chron. 5:13-14; Ezek. 1:28-2:2; Dan. 8:17-18; Dan. 10:7-11; Matt. 17:6-7; John 18:3-6; Acts 9:3-6; 1 Cor. 14:32-33; 1 Cor. 14:40; Gal. 5:22-23; Rev. 1:17.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Inner Light" section, added in the Second Edition, December 2026 -->
 
 ## On the Inner Light
@@ -198,6 +224,32 @@ What about the oil? The Samaritan poured oil and wine on a beaten man's wounds (
 Then James adds, *"and if he have committed sins, they shall be forgiven him"* (James 5:15). He says *if*. The disciples saw a blind man and wanted to know whose sin had caused it, and Jesus told them that it wasn't his and it wasn't his parents' (John 9:2-3). Nobody ought to stand beside a sickbed and go looking for the sin that put a man there. If he belongs to Christ, God never held his sins against him (Chapter 15). But it's hard to remember that at three in the morning when you can't breathe. He may need somebody to come and say it to him.
 
 **For further study:** Num. 12:13; 2 Sam. 12:15-23; 2 Kings 20:1-7; Job 42:7-10; Ps. 103:2-5; Matt. 8:14-17; Mark 6:13; Luke 10:34; Luke 22:42; John 9:1-3; John 11:3-4; Acts 28:8-9; Rom. 8:22-27; 1 Cor. 12:9; 1 Cor. 12:28-30; 2 Cor. 12:7-10; Phil. 2:25-30; Phil. 3:20-21; 1 Tim. 5:23; 2 Tim. 4:20; James 4:13-15; James 5:13-18; 1 John 5:14-15.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On 'With His Stripes We Are Healed'" section, added in the Second Edition, December 2026 -->
+
+## On "With His Stripes We Are Healed"
+
+*This section is new in the upcoming Second Edition.*
+
+The Word of Faith preachers say that Jesus paid for your healing the same way He paid for your sins. If that's so, then a sick Christian is leaving something on the table, and he must not have enough faith to pick it up. Their verse is Isaiah 53:5, *"with his stripes we are healed."*
+
+Peter quotes that verse, and he tells us what the healing was.
+
+*"Who his own self bare our sins in his own body on the tree, that we, being dead to sins, should live unto righteousness: by whose stripes ye were healed."* (1 Peter 2:24)
+
+The sickness is sin. The next verse says, *"For ye were as sheep going astray; but are now returned."* Peter also says *were* healed. He's telling them that it's finished, and nobody has to work up the faith to claim it.
+
+Their better verse is in Matthew. Jesus had healed a houseful of people, and Matthew says that it fulfilled Isaiah: *"Himself took our infirmities, and bare our sicknesses"* (Matthew 8:17). That one really is about sick bodies. But Matthew says that it was fulfilled that evening at Capernaum, and the cross was still a long way off. Jesus was showing them who He was. Every miracle is a trailer (Chapter 29), and that evening they saw a few minutes of the new creation.
+
+I do believe that Christ bought me a healed body. I'll have it at the resurrection, when God renders this world again at full resolution and takes the constraints off. Sickness is one of those constraints. It came in with the rendering downgrade after Adam sinned (Chapter 3), and the Author hasn't lifted it yet. Until He does, Paul says that *"our outward man"* is perishing (2 Corinthians 4:16), and he was talking about himself. Word of Faith takes the trailer and tells you that you should be living in the movie by now.
+
+Watch what the other teaching does to people. A woman with cancer gets told that her healing is already paid for. When she doesn't get better, there's only one person left to blame, so she gets to die of cancer and feel guilty about it. The preacher who told her that is wearing glasses.
+
+In 2001 I called the men who teach this *"ravenous wolves,"* and I haven't softened on it.[^a4-brandan-wof] If you're sick and you've been told that it's your faith, somebody lied to you. Your faith never healed anybody. Christ does the healing, and He hasn't forgotten about your body.
+
+**For further study:** Isa. 53:4-6; Matt. 8:14-17; John 9:1-3; Rom. 8:18-25; 1 Cor. 15:42-54; 2 Cor. 4:16-18; 2 Cor. 5:1-5; 2 Cor. 12:7-10; Phil. 3:20-21; 1 Pet. 2:21-25; Rev. 21:4.
 
 <!-- ED2:END -->
 
@@ -312,6 +364,10 @@ The Spirit's gifts are authored. The Spirit's baptism is authored. The person wh
 [^a4-ambrosiaster]: Ambrosiaster, *Commentary on 1 Corinthians*, on 14:19, in *Patrologia Latina*, vol. 17, cols. 269-270: "Hi ex Hebraeis erant, qui aliquando Syra lingua, plerumque Hebraea, in tractatibus aut oblationibus utebantur ad commendationem." English translation by Charles A. Sullivan, https://charlesasullivan.com/3272/a-translation-of-i-corinthians-14-from-the-ambrosiaster-text/. *New in the upcoming Second Edition.*
 
 [^a4-calvin-parrots]: John Calvin, *Commentary on 1 Corinthians*, on 14:14. *New in the upcoming Second Edition.*
+
+[^a4-brandan-slain]: Brandan Kraft, post on the Pristine Grace forum, November 26, 2003, thread "Divine healing." *New in the upcoming Second Edition.*
+
+[^a4-brandan-wof]: Brandan Kraft, post on the Pristine Grace forum, November 13, 2001, thread "Can a wolf be a sheep?" *New in the upcoming Second Edition.*
 
 [^a4-fox]: George Fox, *Journal* (London, 1694), under the year 1647. *New in the upcoming Second Edition.*
 

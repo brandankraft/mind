@@ -127,6 +127,32 @@ One man can't minister a whole church's gifts for them. Spurgeon wanted every ch
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On 'Touch Not Mine Anointed'" section, added in the Second Edition, December 2026 -->
+
+## On "Touch Not Mine Anointed"
+
+*This section is new in the upcoming Second Edition.*
+
+When a preacher doesn't want to be questioned, this is the verse he reaches for:
+
+*"Touch not mine anointed, and do my prophets no harm."* (Psalm 105:15)
+
+Read the verses in front of it. The Psalm is about Abraham, Isaac and Jacob, wandering from one nation to another when they were *"but a few men in number,"* and God *"reproved kings for their sakes"* (105:12-14). He said it to kings, to keep them from hurting His people. The preacher has turned it around. He's the one with the power, and he's using it to keep God's people quiet.
+
+Then they'll bring up David, who wouldn't lay a hand on Saul because he was *"the LORD'S anointed"* (1 Samuel 24:6). David was refusing to kill him. A few verses later he stood outside the cave and told Saul to his face, in front of both armies, *"I have not sinned against thee; yet thou huntest my soul to take it"* (24:11). David was anointed too, and when he took another man's wife, God sent Nathan to tell him, *"Thou art the man"* (2 Samuel 12:7).
+
+Paul withstood Peter *"to the face, because he was to be blamed"* (Galatians 2:11). The Bereans checked Paul against the Scriptures, and Luke called them noble for it (Acts 17:11). If you could question an apostle, you can question the man in your pulpit.
+
+And who are the anointed now? John wrote to ordinary believers.
+
+*"But ye have an unction from the Holy One, and ye know all things."* (1 John 2:20)
+
+*Unction* means anointing. Every saint in the room has it, because the same Spirit flashed the firmware in every one of them. The preacher didn't get a better version. So if he bullies one of them for asking a question, he's the one who ought to be afraid of that verse.
+
+**For further study:** 1 Sam. 24:1-15; 1 Sam. 26:7-11; 2 Sam. 12:1-14; 1 Chron. 16:19-22; Ps. 105:8-15; Acts 17:10-12; 2 Cor. 1:21-22; Gal. 2:11-14; 1 Thess. 5:21; 1 Tim. 5:19-20; 1 John 2:20-27.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Raising Up Elders" section, added in the Second Edition, December 2026 -->
 
 ## On Raising Up Elders

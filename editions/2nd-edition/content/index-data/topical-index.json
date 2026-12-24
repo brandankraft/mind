@@ -3710,6 +3710,11 @@
    {
     "phrase": "ye need not that any man teach you",
     "section": "Chapter 20"
+   },
+   {
+    "phrase": "*Unction* means anointing",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -6585,6 +6590,11 @@
    },
    {
     "phrase": "I spoke in tongues when I was young",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "They call it being slain in the Spirit",
     "section": "Appendix A4",
     "edition": 2
    }
@@ -11468,6 +11478,11 @@
     "phrase": "The curse of the law answers for what he did",
     "section": "Chapter 28",
     "edition": 2
+   },
+   {
+    "phrase": "if there ever was a curse on you",
+    "section": "Appendix A2",
+    "edition": 2
    }
   ],
   "sub": "measured, proportional, with a terminus",
@@ -12996,6 +13011,11 @@
    {
     "phrase": "The believer who struggles with intrusive thoughts is told they need deliverance. They don't.",
     "section": "Appendix A2"
+   },
+   {
+    "phrase": "Some churches teach that a Christian can be under a curse",
+    "section": "Appendix A2",
+    "edition": 2
    }
   ],
   "sub": "misdiagnoses the flesh as demonic",
@@ -13389,6 +13409,11 @@
    {
     "phrase": "How long wilt thou forget me, O LORD? for ever?",
     "section": "Appendix A11"
+   },
+   {
+    "phrase": "who wouldn't lay a hand on Saul",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "sub": "lament then trust in sovereignty",
@@ -20580,6 +20605,11 @@
     "phrase": "Nobody is standing in line to see a man on a stage",
     "section": "Appendix A4",
     "edition": 2
+   },
+   {
+    "phrase": "The Word of Faith preachers say",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "distortion of the gift of healing",
@@ -25475,6 +25505,11 @@
    {
     "phrase": "Healing the sick -- corruption constraints removed.",
     "section": "Chapter 29"
+   },
+   {
+    "phrase": "The Word of Faith preachers say",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "authored through providence and prayer; faith-healers a distortion",
@@ -27873,6 +27908,11 @@
    {
     "phrase": "you inherited the penalty through no choice of your own",
     "section": "Chapter 11"
+   },
+   {
+    "phrase": "I don't believe that we inherit guilt from Adam",
+    "section": "Appendix A2",
+    "edition": 2
    }
   ],
   "sub": "distinguished from directly-authored sin",
@@ -44839,6 +44879,11 @@
     "phrase": "the prosperity preachers had built the same system under a new name",
     "section": "Appendix A3",
     "edition": 2
+   },
+   {
+    "phrase": "The Word of Faith preachers say",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "the Pharisee with a bank account",
@@ -57052,6 +57097,11 @@
    {
     "phrase": "The Spirit's hardware interrupt.** Direct intervention bypassing normal channels.",
     "section": "Appendix E"
+   },
+   {
+    "phrase": "you have to ask which channel it came from",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -68356,6 +68406,11 @@
     "phrase": "The harp could quiet the operating system, and it couldn't flash the firmware.",
     "section": "Chapter 17",
     "edition": 2
+   },
+   {
+    "phrase": "who wouldn't lay a hand on Saul",
+    "section": "Appendix A5",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -73108,6 +73163,11 @@
     "phrase": "Hunger is a rendering constraint, and it comes off",
     "section": "Chapter 29",
     "edition": 2
+   },
+   {
+    "phrase": "I do believe that Christ bought me a healed body",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -73617,6 +73677,11 @@
   "locations": [
    {
     "phrase": "there's only one ear that anybody has to reach",
+    "section": "Appendix A5",
+    "edition": 2
+   },
+   {
+    "phrase": "When a preacher doesn't want to be questioned",
     "section": "Appendix A5",
     "edition": 2
    }
@@ -74807,6 +74872,65 @@
   ],
   "see_also": [
    "Tongues, gift of"
+  ]
+ },
+ {
+  "term": "Generational curse",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Some churches teach that a Christian can be under a curse",
+    "section": "Appendix A2",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Inherited guilt",
+   "Deliverance ministry"
+  ]
+ },
+ {
+  "term": "Slain in the Spirit",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "They call it being slain in the Spirit",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Charismatic movement",
+   "Three channels (firmware model)"
+  ]
+ },
+ {
+  "term": "Word of Faith",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "The Word of Faith preachers say",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Prosperity gospel",
+   "Faith healers"
+  ]
+ },
+ {
+  "term": "Touch not mine anointed",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "When a preacher doesn't want to be questioned",
+    "section": "Appendix A5",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "One-man rule"
   ]
  }
 ]

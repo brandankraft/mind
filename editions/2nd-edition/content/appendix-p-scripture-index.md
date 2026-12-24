@@ -137,6 +137,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 18:18 - App. A5 (Ed. 2)
 - Exodus 20:4 - App. A5
 - Exodus 20:4-5 - App. N (Ed. 2)
+- Exodus 20:5 - App. A2 (Ed. 2)
 - Exodus 20:12 - App. A5 (Ed. 2), App. A7 (Ed. 2)
 - Exodus 20:13 - App. A8 (Ed. 2)
 - Exodus 20:15 - App. A8 (Ed. 2)
@@ -273,6 +274,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Samuel 23:11-12 - App. A1 (Ed. 2)
 - 1 Samuel 23:13 - App. A1 (Ed. 2)
 - 1 Samuel 24:5 - Ch. 17 (Ed. 2)
+- 1 Samuel 24:6 - App. A5 (Ed. 2)
+- 1 Samuel 24:11 - App. A5 (Ed. 2)
 - 1 Samuel 25:3 - App. A7 (Ed. 2)
 - 1 Samuel 31:12-13 - App. A6 (Ed. 2)
 
@@ -282,7 +285,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Samuel 6:16-21 - App. A5 (Ed. 2)
 - 2 Samuel 9:1 - App. A5 (Ed. 2)
 - 2 Samuel 11:15 - App. A8 (Ed. 2)
-- 2 Samuel 12:7 - Ch. 21 (Ed. 2)
+- 2 Samuel 12:7 - Ch. 21 (Ed. 2), App. A5 (Ed. 2)
 - 2 Samuel 12:8 - App. A7 (Ed. 2)
 - 2 Samuel 12:13 - App. A10 (Ed. 2)
 - 2 Samuel 12:23 - App. A3, App. A12, App. I (Ed. 2)
@@ -447,6 +450,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 104:15 - Ch. 10, App. A7
 - Psalm 104:24 - App. A1 (Ed. 2)
 - Psalm 104:26 - App. A1 (Ed. 2)
+- Psalm 105:12-14 - App. A5 (Ed. 2)
+- Psalm 105:15 - App. A5 (Ed. 2)
 - Psalm 106:15 - App. A9 (Ed. 2)
 - Psalm 110:3 - Ch. 16 (Ed. 2), Ch. 25
 - Psalm 110:4 - App. A9 (Ed. 2)
@@ -576,7 +581,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Isaiah 49:15 - Ch. 17 (Ed. 2)
 - Isaiah 49:15-16 - Ch. 6 (Ed. 2), App. A9
 - Isaiah 50:5-6 - Ch. 9 (Ed. 2)
-- Isaiah 53:5 - App. A11, App. A3 (Ed. 2), App. A9, App. U (Ed. 2)
+- Isaiah 53:5 - App. A4 (Ed. 2), App. A11, App. A3 (Ed. 2), App. A9, App. U (Ed. 2)
 - Isaiah 53:5-6 - App. N (Ed. 2)
 - Isaiah 53:6 - App. A1, App. A3 (Ed. 2)
 - Isaiah 53:10 - Ch. 9 (Ed. 2), App. A1 (Ed. 2)
@@ -627,9 +632,10 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Ezekiel**
 
+- Ezekiel 2:1 - App. A4 (Ed. 2)
 - Ezekiel 16:37 - App. A6
 - Ezekiel 18:1-4 - Ch. 11
-- Ezekiel 18:20 - Ch. 11, App. A7 (Ed. 2)
+- Ezekiel 18:20 - Ch. 11, App. A2 (Ed. 2), App. A7 (Ed. 2)
 - Ezekiel 18:23 - App. I (Ed. 2)
 - Ezekiel 23:20 - Ch. 21 (Ed. 2)
 - Ezekiel 28:12-13 - Ch. 13
@@ -658,6 +664,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Daniel 8:13 - App. A3 (Ed. 2)
 - Daniel 8:21-23 - App. A3 (Ed. 2)
 - Daniel 9:24 - Ch. 15 (Ed. 2)
+- Daniel 10:11 - App. A4 (Ed. 2)
 - Daniel 12:2 - Ch. 28, App. A1, App. A3 (Ed. 2), App. A6, App. A6 (Ed. 2), App. I, App. U (Ed. 2)
 
 **Hosea**
@@ -754,6 +761,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 7:24 - App. A5 (Ed. 2)
 - Matthew 8:1-13 - App. I (Ed. 2)
 - Matthew 8:15 - App. A5 (Ed. 2)
+- Matthew 8:17 - App. A4 (Ed. 2)
 - Matthew 8:24 - App. A1 (Ed. 2)
 - Matthew 8:29 - App. A2 (Ed. 2)
 - Matthew 8:32 - App. A9 (Ed. 2)
@@ -1157,6 +1165,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 17:23 - Ch. 6 (Ed. 2)
 - John 17:24 - Ch. 6 (Ed. 2), Ch. 15 (Ed. 2), App. J (Ed. 2)
 - John 17:26 - Ch. 6 (Ed. 2)
+- John 18:6 - App. A4 (Ed. 2)
 - John 18:20 - App. A10 (Ed. 2)
 - John 18:36 - Ch. 27, App. A8 (Ed. 2)
 - John 19:11 - Ch. 14, Ch. 14 (Ed. 2), App. N (Ed. 2)
@@ -1645,7 +1654,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Corinthians 4:3-4 - Ch. 25
 - 2 Corinthians 4:4 - App. A2
 - 2 Corinthians 4:6 - Ch. 25, Ch. 28 (Ed. 2)
-- 2 Corinthians 4:16 - App. A11
+- 2 Corinthians 4:16 - App. A4 (Ed. 2), App. A11
 - 2 Corinthians 5:8 - App. A11, App. A3, App. A6
 - 2 Corinthians 5:10 - App. A3 (Ed. 2)
 - 2 Corinthians 5:14 - Ch. 15 (Ed. 2), Ch. 20, App. A5 (Ed. 2), App. A6, App. A7 (Ed. 2), App. M
@@ -1692,7 +1701,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:6 - App. I (Ed. 2)
 - Galatians 3:8 - App. A8 (Ed. 2)
 - Galatians 3:10 - Ch. 8, Ch. 12
-- Galatians 3:13 - Ch. 8, Ch. 12, Ch. 20, App. A1, App. I (Ed. 2)
+- Galatians 3:13 - Ch. 8, Ch. 12, Ch. 20, App. A1, App. A2 (Ed. 2), App. I (Ed. 2)
 - Galatians 3:15 - Ch. 15 (Ed. 2)
 - Galatians 3:16 - App. A8 (Ed. 2)
 - Galatians 3:19 - Ch. 8, Ch. 20, App. I (Ed. 2)
@@ -1726,6 +1735,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 5:20-21 - Ch. 30 (Ed. 2)
 - Galatians 5:22 - Ch. 15, Ch. 16, Ch. 19, Ch. 25, App. A4, App. E, App. M
 - Galatians 5:22-23 - Ch. 15 (Ed. 2), App. A5 (Ed. 2)
+- Galatians 5:23 - App. A4 (Ed. 2)
 - Galatians 6:2 - Ch. 30, App. A5 (Ed. 2)
 - Galatians 6:6 - App. A5 (Ed. 2)
 - Galatians 6:7 - App. J (Ed. 2)
@@ -2104,7 +2114,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 1:2 - App. I (Ed. 2)
 - 1 Peter 1:3-5 - Ch. 25
 - 1 Peter 1:11 - App. A3 (Ed. 2)
-- 1 Peter 1:18-19 - App. A1
+- 1 Peter 1:18-19 - App. A1, App. A2 (Ed. 2)
 - 1 Peter 1:19 - App. A1 (Ed. 2)
 - 1 Peter 1:20 - Ch. 15, App. N (Ed. 2)
 - 1 Peter 1:23 - App. I (Ed. 2)
@@ -2113,7 +2123,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 2:7-8 - Ch. 12 (Ed. 2)
 - 1 Peter 2:9 - Ch. 23 (Ed. 2), App. A7 (Ed. 2), App. N
 - 1 Peter 2:23 - App. A10 (Ed. 2)
-- 1 Peter 2:24 - Ch. 15, App. A1, App. N (Ed. 2)
+- 1 Peter 2:24 - Ch. 15, App. A1, App. A4 (Ed. 2), App. N (Ed. 2)
+- 1 Peter 2:25 - App. A4 (Ed. 2)
 - 1 Peter 3:1 - App. A5 (Ed. 2)
 - 1 Peter 3:3-4 - Ch. 21
 - 1 Peter 3:7 - App. A7 (Ed. 2), App. N (Ed. 2)
@@ -2167,6 +2178,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 John 2:3 - Ch. 21 (Ed. 2)
 - 1 John 2:18 - App. A6
 - 1 John 2:19 - App. A3 (Ed. 2)
+- 1 John 2:20 - App. A5 (Ed. 2)
 - 1 John 2:27 - Ch. 20, App. A5 (Ed. 2)
 - 1 John 3:1 - App. A1
 - 1 John 3:2 - Ch. 6 (Ed. 2), Ch. 17 (Ed. 2), Ch. 18 (Ed. 2), Ch. 28 (Ed. 2)
@@ -2220,7 +2232,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Revelation 1:8 - Ch. 6 (Ed. 2)
 - Revelation 1:10 - App. A1 (Ed. 2)
 - Revelation 1:13-16 - App. N (Ed. 2)
-- Revelation 1:17 - App. A10 (Ed. 2)
+- Revelation 1:17 - App. A4 (Ed. 2), App. A10 (Ed. 2)
 - Revelation 1:18 - App. A3 (Ed. 2), App. A9 (Ed. 2)
 - Revelation 1:20 - Ch. 13, Ch. 23 (Ed. 2), App. A2
 - Revelation 2:1 - App. A5 (Ed. 2)
