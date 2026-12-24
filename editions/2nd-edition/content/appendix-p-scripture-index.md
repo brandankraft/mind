@@ -730,7 +730,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **Matthew**
 
 - Matthew 1:5 - App. A8 (Ed. 2)
-- Matthew 1:20 - App. A2
+- Matthew 1:20 - App. A1 (Ed. 2), App. A2
 - Matthew 1:21 - Ch. 25, App. A3 (Ed. 2)
 - Matthew 2:13-14 - App. A8 (Ed. 2)
 - Matthew 3:9 - App. A5 (Ed. 2)
@@ -1344,7 +1344,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 **Romans**
 
-- Romans 1:4 - Ch. 19
+- Romans 1:4 - Ch. 19, App. A1 (Ed. 2)
 - Romans 1:18 - Ch. 25 (Ed. 2), App. A1, App. A3
 - Romans 1:19-20 - Ch. 25 (Ed. 2)
 - Romans 1:20 - Ch. 4, Ch. 19, App. U (Ed. 2)
@@ -1746,7 +1746,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 3:28-29 - Ch. 27, App. A6
 - Galatians 3:29 - App. A8 (Ed. 2)
 - Galatians 4:1 - Ch. 15 (Ed. 2)
-- Galatians 4:4 - Ch. 2 (Ed. 2), Ch. 11 (Ed. 2)
+- Galatians 4:4 - Ch. 2 (Ed. 2), Ch. 11 (Ed. 2), App. A1 (Ed. 2)
 - Galatians 4:4-5 - Ch. 15 (Ed. 2)
 - Galatians 4:5 - App. A1
 - Galatians 4:6 - Ch. 15, Ch. 15 (Ed. 2), App. I (Ed. 2), App. J (Ed. 2)

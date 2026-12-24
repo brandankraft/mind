@@ -173,15 +173,17 @@ So I do not affirm eternal generation, not because I deny the Trinity. I confess
 
 The biblical begotten language fits this reading without strain. *"Thou art my Son; this day have I begotten thee"* (Psalm 2:7). Acts 13:33 applies that verse to the resurrection. *"For unto which of the angels said he at any time, Thou art my Son, this day have I begotten thee?"* (Hebrews 1:5) applies it to the incarnation and exaltation of Christ. *This day.* Not eternally. Not before all worlds. *This day.* The biblical begetting refers to the economy of Christ, the entry of the eternal Son into the story, not to a derivation in the eternal Godhead. And *monogenes,* the Greek word the King James translates *only begotten,* is better understood as *unique* or *one of a kind* than as *generated.* The Son is the unique Son. He is not the eternally produced Son.
 
-<!-- ED2:START "monogenes" paragraph, added in the Second Edition, December 2026 -->
+<!-- ED2:START "monogenes" and "when was He begotten" paragraphs, added in the Second Edition, December 2026 -->
 
-*The next three paragraphs are new in the upcoming Second Edition.*
+*The next four paragraphs are new in the upcoming Second Edition.*
 
 The word *monogenes* deserves more than a sentence, because the Nicene fathers leaned on it. It is built on *genos*, kind or class, and the verb for begetting, *gennao*, is not in it. Scripture settles the meaning itself.
 
 *"By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son."* (Hebrews 11:17)
 
 Abraham had begotten Ishmael fourteen years before Isaac was born, so Isaac was never his only begotten son. He was his unique son, the son of the promise, and there was no other like him. Robert Reymond reports "a general consensus among scholars today that *monogenes* does not mean 'only begotten,' alluding to some form of generation, but rather 'one and only' or 'only one of a kind' or 'unique.'" He quotes B. B. Warfield, who kept the old phrase and still read it this way: "The adjective 'only begotten' conveys the idea, not of derivation and subordination, but of uniqueness and consubstantiality: Jesus is all that God is."[^a1-reymond-monogenes] Uniqueness and consubstantiality are what John claims for the Son, and both are true without a begetting in eternity.
+
+So when was He begotten? In Mary's womb. The angel told Joseph, *"that which is conceived in her is of the Holy Ghost"* (Matthew 1:20), and the Greek word for *conceived* there is *gennao*, the verb for begetting. Jesus had no human father, because God was His Father. That didn't make Him the Son. The Father *"sent forth his Son, made of a woman"* (Galatians 4:4), so He was already the Son when He was sent. What was new is that the Son was now a man, and Gabriel told Mary that her child would *"be called the Son of God"* (Luke 1:35). Then the Father said so in public. Paul writes that He was *"declared to be the Son of God with power, according to the spirit of holiness, by the resurrection from the dead"* (Romans 1:4). The empty tomb announced what had been true all along. It's the same order we saw in Chapter 10, where the substance comes first and the ceremony tells everybody.
 
 <!-- ED2:END -->
 
