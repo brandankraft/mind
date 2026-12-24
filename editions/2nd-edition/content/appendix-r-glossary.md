@@ -1275,6 +1275,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+<!-- ED2:START -->
+
+**Fee, Gordon.** Pentecostal New Testament scholar (1934-2022). He thought it "highly likely" that the Corinthians, and probably Paul, took tongues to be the language of angels. The framework disagrees. See Tongues of angels and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Fides quaerens intellectum.** Latin, "faith seeking understanding," Anselm's first title for his *Proslogion*. Faith comes first and understanding follows; Anselm wrote, "I believe in order that I may understand." The framework agrees with the order. Reasoning begins inside the faith God gives, and nobody reasons his way into it from neutral ground. See Anselm, Presuppositionalism, Faith, and Chapters 17 and 25. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3605,6 +3611,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Tertullian.** Late second- and early third-century North African theologian, the first major Latin Christian writer. Applied both Ezekiel 28 (*Against Marcion* II.10) and Isaiah 14 (V.11, 17) to the devil in passing, a decade and more before Origen built the texts into the systematic angelic-fall story the church inherited. Coined much of the Latin theological vocabulary the West still uses, including *trinitas*. See Origen, Lucifer myth, and Chapter 13.
 
+<!-- ED2:START -->
+
+**Testament of Job.** An old Jewish retelling of Job, not Scripture, in which Job's three daughters sing in the language of angels. It shows that some people believed in angel languages. It doesn't show that Paul taught them. See Tongues of angels and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Tetelestai.** Greek for "It is finished" (John 19:30). The work of salvation is accomplished, complete, with nothing remaining. See Chapter 15.
 
 **Tetragrammaton.** The four Hebrew consonants YHWH that render the divine covenant name Jehovah. Revealed to Moses in Exodus 3:14-15, "I AM THAT I AM." The name God reveals as His memorial unto all generations. See Appendix A1.
@@ -3688,6 +3700,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Tongues, gift of.** Speaking in another language. At Pentecost the Spirit gave men languages they had never learned (Acts 2:4-8), and Peter compared Cornelius's house to it. At Corinth the framework holds that the languages were ordinary ones, probably Hebrew for the most part, and that the speaker usually knew what he was saying. Paul's complaint was that nobody else did. It answers Wayne Grudem, who defines tongues as "syllables not understood by the speaker," and it stands with Calvin, Lightfoot and Gill, who held that the speaker understood. See Cessationism, Charismata, Grudem, Wayne, Lightfoot, John, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Tongues of angels.** Paul's phrase in 1 Corinthians 13:1, often used to defend a private prayer language. The framework reads it with Calvin as "a hyperbolical expression," the first in a list of the biggest things Paul could think of, all of them nothing without love. Angels don't need mouths or air to pass a thought along, and when God sends one to speak to a person, He renders it in words that the person knows. See Tongues, gift of, Angelology, Fee, Gordon, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

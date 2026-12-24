@@ -185,6 +185,11 @@
    {
     "phrase": null,
     "section": "Appendix A2"
+   },
+   {
+    "phrase": "So do angels have a language? They don't have mouths.",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ]
  },
@@ -7576,6 +7581,11 @@
     "phrase": "Calvin saw this almost five hundred years ago",
     "section": "Appendix A4",
     "edition": 2
+   },
+   {
+    "phrase": "You'd still be a cymbal.",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ]
  },
@@ -7629,6 +7639,11 @@
    {
     "phrase": "After John Gill died",
     "section": "Chapter 23",
+    "edition": 2
+   },
+   {
+    "phrase": "Gill quotes a saying of theirs",
+    "section": "Appendix A4",
     "edition": 2
    }
   ]
@@ -7759,6 +7774,11 @@
    },
    {
     "phrase": "Grudem says that speaking in tongues is",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "Grudem doesn't go that far",
     "section": "Appendix A4",
     "edition": 2
    }
@@ -9303,6 +9323,11 @@
     "phrase": "So what were they speaking at Corinth",
     "section": "Appendix A4",
     "edition": 2
+   },
+   {
+    "phrase": "People tell me that what they speak must be the tongue of angels",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ]
  },
@@ -9467,6 +9492,39 @@
    {
     "phrase": "Scott Richardson used to tell a story about feeding chickens",
     "section": "Appendix A5",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Tongues of angels",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "People tell me that what they speak must be the tongue of angels",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Fee, Gordon",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Gordon Fee thought so.",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ]
+ },
+ {
+  "term": "Testament of Job",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "There's an old book called the *Testament of Job*",
+    "section": "Appendix A4",
     "edition": 2
    }
   ]

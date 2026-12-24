@@ -318,6 +318,14 @@ Edwards, Jonathan. *Religious Affections.* 1746. Edwards' account of the affecti
 
 Edwards, Jonathan. *The End for Which God Created the World.* 1765. Edwards' idealist ontology, largely ignored by his theological heirs, is the closest historical predecessor to operational idealism. See Appendix J.
 
+<!-- ED2:START -->
+
+Fee, Gordon D. *God's Empowering Presence: The Holy Spirit in the Letters of Paul.* Peabody, MA: Hendrickson, 1994. On the tongues of angels, pages 200-201. Quoted, from Charles A. Sullivan's article below, in Appendix A4, On the Tongues at Corinth. *New in the upcoming Second Edition.*
+
+Sullivan, Charles A. "The Testament of Job and Angelic Tongues." https://charlesasullivan.com/14354/the-testament-of-job-and-angelic-tongues/. The source of the quotation from Gordon Fee in Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Fortner, Don. *The Attributes of God.* Grace Baptist Church of Danville. Fortner's articulation of preventing-prevenient mercy. Quoted in Appendix A3's section on prevenient grace.
 
 Fortner, Don. *Basic Bible Doctrine.* Grace Baptist Church of Danville. Sovereign grace systematic with irresistible-effectual-call emphasis. Referenced in Appendix A3. Quoted in Appendix A1, On the Son Being Subject, in the upcoming Second Edition.

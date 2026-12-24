@@ -151,6 +151,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 23:5 - App. A1 (Ed. 2)
 - Exodus 23:12 - App. A1 (Ed. 2)
 - Exodus 31:3-5 - App. N (Ed. 2)
+- Exodus 31:3-4 - App. A4 (Ed. 2)
 - Exodus 32:2 - App. A5 (Ed. 2)
 - Exodus 32:25 - Ch. 28, App. A5 (Ed. 2)
 - Exodus 32:28 - Ch. 28
@@ -805,6 +806,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 12:49-50 - App. A6 (Ed. 2)
 - Matthew 13:3-9 - App. A3
 - Matthew 13:8 - App. A3
+- Matthew 13:11 - App. A4 (Ed. 2)
 - Matthew 13:20-21 - App. A3 (Ed. 2)
 - Matthew 13:29 - App. A10 (Ed. 2)
 - Matthew 13:29-30 - App. A8
@@ -1421,7 +1423,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:22-23 - App. E
 - Romans 8:23 - Ch. 17 (Ed. 2), Ch. 27, App. A4 (Ed. 2), App. A6
 - Romans 8:24-25 - Ch. 27
-- Romans 8:26 - Ch. 17 (Ed. 2), App. A9 (Ed. 2), App. E
+- Romans 8:26 - Ch. 17 (Ed. 2), App. A4 (Ed. 2), App. A9 (Ed. 2), App. E
 - Romans 8:26-27 - App. A1
 - Romans 8:27 - Ch. 17 (Ed. 2)
 - Romans 8:28 - Ch. 2, App. A9 (Ed. 2), App. A10, App. A10 (Ed. 2), App. J (Ed. 2)
@@ -1624,6 +1626,8 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 13:12 - Ch. 6 (Ed. 2), Ch. 9, Ch. 17 (Ed. 2), Ch. 28, Ch. 30 (Ed. 2), App. A12, App. I
 - 1 Corinthians 14:1 - App. I (Ed. 2)
 - 1 Corinthians 14:4 - App. A4 (Ed. 2)
+- 1 Corinthians 14:10 - App. A4 (Ed. 2)
+- 1 Corinthians 14:11 - App. A4 (Ed. 2)
 - 1 Corinthians 14:14 - App. A4 (Ed. 2), App. I (Ed. 2)
 - 1 Corinthians 14:2 - App. A4, App. A4 (Ed. 2)
 - 1 Corinthians 14:3 - App. A4
@@ -1632,12 +1636,14 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 14:20 - App. A4 (Ed. 2)
 - 1 Corinthians 14:26 - Ch. 23, Ch. 24, App. A5 (Ed. 2)
 - 1 Corinthians 14:27 - App. A4
+- 1 Corinthians 14:28 - App. A4 (Ed. 2)
 - 1 Corinthians 14:29 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
 - 1 Corinthians 14:30 - App. A5 (Ed. 2)
 - 1 Corinthians 14:34 - App. A5 (Ed. 2), App. A7 (Ed. 2)
 - 1 Corinthians 14:34-35 - App. A5 (Ed. 2)
 - 1 Corinthians 14:35 - App. A7 (Ed. 2)
 - 1 Corinthians 14:37 - Ch. 23 (Ed. 2)
+- 1 Corinthians 14:39 - App. A4 (Ed. 2)
 - 1 Corinthians 14:40 - Ch. 23
 - 1 Corinthians 15:1 - Ch. 19
 - 1 Corinthians 15:1-4 - Ch. 19

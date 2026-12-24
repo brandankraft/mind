@@ -167,9 +167,49 @@ All through this chapter, nobody is edified by words he doesn't understand. That
 
 Calvin saw this almost five hundred years ago. He wrote that "it is not credible (at least we nowhere read of it) that any spoke under the influence of the Spirit in a language that was to themselves unknown." God didn't give the gift, he said, so that men could make sounds the way "parrots, magpies, and crows" do.[^a4-calvin-parrots]
 
-The other verses fit, too. *"No man understandeth him"* (14:2) means nobody in that room. Paul told him to pray that he might interpret (14:13), and Gill saw why. A man could understand what he was saying "and yet not be capable of translating it at once into the common language of the people." If there wasn't an interpreter, he could keep it between himself and God (14:28). Paul spoke with tongues more than all of them (14:18), and he'd traveled more than all of them. As for *"the tongues of men and of angels"* (13:1), in the next two verses he talks about knowing all mysteries, moving mountains, and giving his body to be burned. He's piling up the biggest things he can think of to say that they're nothing without love. And when he says *"Brethren, be not children in understanding"* (14:20), he's talking to men who were showing off.
+The other verses fit, too. *"No man understandeth him"* (14:2) means nobody in that room. Paul told him to pray that he might interpret (14:13), and Gill saw why. A man could understand what he was saying "and yet not be capable of translating it at once into the common language of the people." If there wasn't an interpreter, he could keep it between himself and God (14:28). Paul spoke with tongues more than all of them (14:18), and he'd traveled more than all of them. And when he says *"Brethren, be not children in understanding"* (14:20), he's talking to men who were showing off.
 
-Somebody will ask how a language you studied can be a gift of the Spirit. Paul puts tongues in the same list with teachers, *"helps,"* and *"governments"* (12:28). The Spirit gives a man his ordinary abilities, too.
+Then there's the verse that everybody goes to for a prayer language.
+
+*"Though I speak with the tongues of men and of angels, and have not charity, I am become as sounding brass, or a tinkling cymbal."* (1 Corinthians 13:1)
+
+People tell me that what they speak must be the tongue of angels, since nobody on earth can understand it. Grudem doesn't go that far, but he says that the verse suggests tongues "may include more than merely human speech."[^a4-grudem-angels] Look at what Paul does in the next two verses. He talks about understanding all mysteries and all knowledge, having enough faith to move mountains, giving away everything he owns, and giving his body to be burned. He's piling up the biggest things he can think of, to say that they're nothing without love. Paul didn't know all mysteries, and he isn't telling us that he spoke Angel.
+
+Calvin read it that way. He called it "a hyperbolical expression," and he put it in Paul's mouth like this: "Make yourself master of all the languages, not of men merely, but even of Angels." You'd still be a cymbal.[^a4-calvin-angels]
+
+So do angels have a language? They don't have mouths. Gill said that they aren't creatures with tongues "in a proper sense," and that they have "an intellectual speech," a way of praising God and talking with each other without any sound.[^a4-gill-angels] That fits what I said in Appendix A2. They aren't rendered in bodies like ours, so they don't need air and a throat to pass a thought along. But when God sends one of them to talk to somebody, He renders it in words that the person knows. Gabriel talked to Mary, and she answered him. The angel told the shepherds, *"Fear not,"* and they went to Bethlehem. Nobody in the Bible ever needed an interpreter for what an angel said.
+
+And some of the old Jews thought that they knew what the angels spoke. Gill quotes a saying of theirs that men are like the ministering angels in three ways, and one of them is that "they speak in the holy tongue." They meant Hebrew. I can't prove that anybody at Corinth believed that. But if that learned man thought he was praying in the language of heaven, it would explain why he didn't care that nobody else could follow him. And Paul told him that he could speak it perfectly, and without love he'd only be making noise.
+
+### Objections and Answers
+
+**"The Jews believed that angels had their own languages, and the Corinthians thought that they were speaking them."**
+
+Gordon Fee thought so.[^a4-fee] There's an old book called the *Testament of Job* that isn't in the Bible, and in it Job's daughters sing in the language of angels. So the idea was around. Maybe some of the Corinthians did believe it about themselves. That doesn't make it so. When Paul explains tongues to them in the next chapter, he never brings up angels again. He talks about *"so many kinds of voices in the world,"* and he says that none of them is *"without signification"* (14:10). He says that a man who can't follow the speaker will be like a foreigner to him (14:11). He's talking about people from different countries.
+
+**"Paul says that he speaks to God, and that 'in the spirit he speaketh mysteries' (14:2)."**
+
+He does speak to God. He's praying, and God knows Hebrew. In the Bible a mystery is something God has hidden and then made known, and Jesus told His disciples, *"it is given unto you to know the mysteries of the kingdom of heaven"* (Matthew 13:11). The man at Corinth may have been saying wonderful things about Christ. They stayed a mystery to everybody else in the room, because he said them in Hebrew.
+
+**"If he knew what he was saying, he could interpret it himself. Why would he need an interpreter, or have to pray for it?"**
+
+This is the best argument they've got, and I had to think about it. But knowing a language and translating it out loud for a room are two different things, and anybody who has tried it will tell you so. Some of these people may not have had much Greek. And some of them could have done it and didn't want to. Paul tells the man to ask God for help and do the work, and if nobody can, to *"keep silence in the church"* (14:28). Notice that Paul expects him to know ahead of time whether there's an interpreter. You can only know that if you know what language you're about to speak.
+
+**"Romans 8:26 says that the Spirit prays through us with groanings."**
+
+It says that they *"cannot be uttered."* Whatever they are, nobody has ever heard them, so they aren't what's going on at the front of the church. I take up that verse in Chapter 17. Grudem believes in tongues, and he doesn't think that verse is about them either.
+
+**"Paul said, 'forbid not to speak with tongues' (14:39)."**
+
+I don't forbid it. If a brother comes in who only speaks Spanish, let him pray, and let somebody tell the rest of us what he said, so that we can say *Amen*. That's the whole chapter. What I won't do is call something a tongue when it isn't a language.
+
+**"But I've done it, and it helped me."**
+
+I believe you. I did it, too, and it felt like something. A feeling is real, and it can come from more than one place (Chapter 17). Maybe you were lonely for God, and you were pouring your heart out to Him, and the sounds were only what came out. He heard what was under them. A father doesn't need his little girl to get the words right. But you don't have to make the sounds to get to Him, and you never have to wonder whether you love Him less than somebody who does. Talk to Him in the language that your mother taught you.
+
+**"How can a language you studied be a gift of the Spirit?"**
+
+When God wanted the tabernacle built, He filled Bezaleel with His Spirit *"in all manner of workmanship, to devise cunning works, to work in gold, and in silver, and in brass"* (Exodus 31:3-4). I doubt that it was the first time the man had picked up a hammer. Paul puts tongues in the same list with teachers, *"helps,"* and *"governments"* (12:28). The Spirit gives a man his ordinary abilities, too.
 
 If you've been made to feel like half a Christian because you've never done it, Paul asked, *"do all speak with tongues?"* (12:30), and the answer is no. I've done what they call tongues, and I've prayed to my Father in plain English. I'd rather have the five words.
 
@@ -388,6 +428,14 @@ The Spirit's gifts are authored. The Spirit's baptism is authored. The person wh
 [^a4-lightfoot-hebrew]: John Lightfoot (1602-1675), *Horae Hebraicae et Talmudicae: Hebrew and Talmudical Exercitations*, vol. 4 (Oxford, 1859), on 1 Corinthians 14:2. *New in the upcoming Second Edition.*
 
 [^a4-gill-hebrew]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on 1 Corinthians 14:2, where he cites Lightfoot. The later quotation is from his comment on 14:13. *New in the upcoming Second Edition.*
+
+[^a4-grudem-angels]: Grudem, *Systematic Theology*, chap. 53, under "Tongues and Interpretation," in a note on 1 Corinthians 13:1. *New in the upcoming Second Edition.*
+
+[^a4-calvin-angels]: John Calvin, *Commentary on 1 Corinthians*, on 13:1. Calvin's words run, "'Make yourself master,' says he, 'of all the languages, not of men merely, but even of Angels.'" *New in the upcoming Second Edition.*
+
+[^a4-gill-angels]: John Gill, *An Exposition of the New Testament* (London, 1746-48), on 1 Corinthians 13:1. He also gives Lightfoot's opinion that Paul spoke "according to the sense and conceptions of the Jews." The saying about the holy tongue comes from rabbis whose words were written down after Paul's time. *New in the upcoming Second Edition.*
+
+[^a4-fee]: Gordon D. Fee, *God's Empowering Presence: The Holy Spirit in the Letters of Paul* (Peabody, MA: Hendrickson, 1994), 200-201: "That the Corinthians at least, and probably Paul, thought of tongues as the language(s) of the angels seems highly likely." Quoted in Charles A. Sullivan, "The Testament of Job and Angelic Tongues," https://charlesasullivan.com/14354/the-testament-of-job-and-angelic-tongues/. *New in the upcoming Second Edition.*
 
 [^a4-ambrosiaster]: Ambrosiaster, *Commentary on 1 Corinthians*, on 14:19, in *Patrologia Latina*, vol. 17, cols. 269-270: "Hi ex Hebraeis erant, qui aliquando Syra lingua, plerumque Hebraea, in tractatibus aut oblationibus utebantur ad commendationem." English translation by Charles A. Sullivan, https://charlesasullivan.com/3272/a-translation-of-i-corinthians-14-from-the-ambrosiaster-text/. *New in the upcoming Second Edition.*
 

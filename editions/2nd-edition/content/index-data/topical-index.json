@@ -1117,6 +1117,11 @@
    {
     "phrase": "The hierarchical angelology Milton later inherits is their joint bequest.",
     "section": "Chapter 13"
+   },
+   {
+    "phrase": "So do angels have a language? They don't have mouths.",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "hierarchical choirs as later systematization",
@@ -1179,6 +1184,11 @@
    {
     "phrase": "Animals are a fourth category** alongside the three groups in Chapter 12",
     "section": "Appendix A1"
+   },
+   {
+    "phrase": "So do angels have a language? They don't have mouths.",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "elect, created impeccable",
@@ -18290,6 +18300,11 @@
    {
     "phrase": "the desire for holiness, the ache to know God better",
     "section": "Chapter 17"
+   },
+   {
+    "phrase": "A feeling is real, and it can come from more than one place",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "sub": "three channels of origin",
@@ -25770,6 +25785,11 @@
    },
    {
     "phrase": "I think a lot of it was Hebrew",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "They meant Hebrew.",
     "section": "Appendix A4",
     "edition": 2
    }
@@ -68315,6 +68335,11 @@
     "phrase": "Here the traffic runs the other way, from beneath words up to the Father",
     "section": "Chapter 17",
     "edition": 2
+   },
+   {
+    "phrase": "Whatever they are, nobody has ever heard them",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -69907,6 +69932,11 @@
    },
    {
     "phrase": "So what were they speaking at Corinth",
+    "section": "Appendix A4",
+    "edition": 2
+   },
+   {
+    "phrase": "People tell me that what they speak must be the tongue of angels",
     "section": "Appendix A4",
     "edition": 2
    }
@@ -72848,6 +72878,11 @@
     "phrase": "Calvin saw this almost five hundred years ago",
     "section": "Appendix A4",
     "edition": 2
+   },
+   {
+    "phrase": "You'd still be a cymbal.",
+    "section": "Appendix A4",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -72967,6 +73002,11 @@
    {
     "phrase": "After John Gill died",
     "section": "Chapter 23",
+    "edition": 2
+   },
+   {
+    "phrase": "Gill quotes a saying of theirs",
+    "section": "Appendix A4",
     "edition": 2
    }
   ],
@@ -73545,6 +73585,11 @@
    {
     "phrase": "I just kept handing her Wayne Grudem's *Systematic Theology*",
     "section": "Appendix A10",
+    "edition": 2
+   },
+   {
+    "phrase": "Grudem doesn't go that far",
+    "section": "Appendix A4",
     "edition": 2
    }
   ],
@@ -75357,6 +75402,49 @@
   "see_also": [
    "Pharisees",
    "Ecumenism"
+  ]
+ },
+ {
+  "term": "Tongues of angels",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "People tell me that what they speak must be the tongue of angels",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Tongues, gift of",
+   "Angels"
+  ]
+ },
+ {
+  "term": "Fee, Gordon",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Gordon Fee thought so.",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Tongues, gift of"
+  ]
+ },
+ {
+  "term": "Testament of Job",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "There's an old book called the *Testament of Job*",
+    "section": "Appendix A4",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Tongues, gift of"
   ]
  }
 ]
