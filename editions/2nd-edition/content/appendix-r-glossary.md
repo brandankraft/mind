@@ -189,6 +189,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Angelos.** Greek, "messenger." It can mean an angel or a man with a message. The framework says that *"the angels that sinned"* (2 Peter 2:4) were false teachers. See Angelology, Lucifer myth, Chapter 13, and Appendix A2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Animals.** Creatures God thinks and renders, and they belong to Him (Psalm 50:10). In the framework they have hardware, instinct for firmware, and an operating system that feels pain and fear, but no application layer. God gave man dominion over them and permission to eat them (Genesis 1:28; 9:3), and needless cruelty to them is a sin against the One who owns them. See Four-layer model, Toplady, Augustus, Chapter 17, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -390,6 +396,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Belgic Confession.** A Reformed statement of faith from 1561, written mostly by Guido de Brès, who was hanged for his faith six years later. It says that a true church has three marks: the pure preaching of the gospel, the right use of the sacraments, and discipline. The framework names two, the gospel and love. See Creed, Church discipline, *Ekklesia*, and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Bell, John Stewart.** Physicist from Northern Ireland (1928-1990) who proved in 1964 that the world can't be made only of separate things that affect each other at ordinary speeds and are already what they are before anyone looks. See Bell's Theorem, Local realism, and Appendix H. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -949,13 +961,31 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Cur Deus Homo.** Latin, "Why God Became Man." Anselm's book of about 1098, which taught that the cross satisfied God and paid nothing to the devil. See Anselm, Ransom theory of atonement, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Curator.** The part of the application layer that manages what is revealed and what is hidden. Every person curates, selecting what to show the world and what to suppress. The curator produces the managed version of the self that others see. It was born in Genesis 3:7 when Adam and Eve covered themselves and hid from God. The glass is the curator's wall. In the higher resolution rendering, the curator is dismissed and the glass comes down permanently for everyone. See Chapter 28.
 
 **Curse of the law.** The measured, proportional penalty for transgression under God's law. For the elect, Christ bore this curse fully (Galatians 3:13). For the reprobate, it falls on them directly and runs its course. Distinguished from the condemnation of the gospel. See Chapter 12 and Chapter 28.
 
 **Cyril of Alexandria.** Fifth-century patriarch of Alexandria, the great defender of the deity of Christ against Nestorius. His formula *mia physis tou Theou Logou sesarkomene* (*"one incarnate nature of God the Word"*) became the touchstone of Oriental Orthodox Christology and the proximate cause of the rupture with the Chalcedonian tradition in 451. The framework honors Cyril's *mia* at the Person level: the Author rendered as Christ is one Person, fully united, no philosophical chopping possible. The miaphysite intuition is right. The Lamb is one. See Appendix A1.
 
+<!-- ED2:START -->
+
+**Damasio, Antonio.** Portuguese-born neuroscientist (born 1944) who studied people who had lost their feelings through brain injury and found that they couldn't make good decisions either. See Somatic marker and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Darby, John Nelson.** Nineteenth-century Plymouth Brethren founder who invented modern dispensationalism and spread the pretribulational rapture. Rejected, and named as the source of the error: the charts, the rebuilt temple, and the secret rapture came to the churches through Darby, not from Scripture -- a system imposed on the text, which displaced the eschatology that had stood for a millennium and a half. See Dispensationalism, Premillennialism, Scofield, C.I., Amillennialism, and Chapter 27 and Appendix A6.
+
+<!-- ED2:START -->
+
+**Darwin, Charles.** English naturalist (1809-1882) who explained the kinds of animals by natural selection. In Appendix U a skeptic uses him to say that science has left God nothing to do. The framework answers that God was never filling in gaps. He is thinking the whole thing. See Evolution, Natural selection, and Appendix U. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Davidic covenant.** The covenant of grace rendered in kingship: an eternal throne promised to David's line (Isaiah 9:7), fulfilled in Christ. A rendering of grace. The visible king pointed to the invisible reign. See Covenant of grace, Kingdom of God / Kingdom of heaven, Ceremony, and Chapter 8.
 
@@ -1050,6 +1080,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Deus absconditus / Deus revelatus.** Latin, "the hidden God" and "the revealed God." Luther drew the distinction in *The Bondage of the Will* (1525), from Isaiah 45:15: *"Verily thou art a God that hidest thyself."* The hidden God is God in His counsel that He has not disclosed, and the revealed God is God as He has made Himself known in Christ and the Word. *"The secret things belong unto the LORD our God"* (Deuteronomy 29:29). The framework keeps the distinction and refuses any reading that turns it into two wills at war. God hides part of His counsel, and He has one will. See Secret will, Revealed will, Decree, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Diabolos.** Greek, "slanderer," the word translated *devil*. See Satan and Appendix A2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1225,6 +1261,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Egalitarianism.** The position that men and women have identical roles in the church. Rejected on the basis of 1 Timothy 2:12-13. See Chapter 24.
 
+<!-- ED2:START -->
+
+**Einstein, Albert.** German-born physicist (1879-1955) who showed that space and time belong together and that matter and energy are one. He believed that the world is what it is whether anybody looks or not, and the experiments went against him. See Spacetime, Local realism, Entanglement (quantum), and Appendix H. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Eisegesis.** Reading a meaning into the text that is not there, the opposite of exegesis. The framework charges much of tradition with eisegesis where it imports a Platonic floor or a threefold division Paul never makes, reading the costume onto the text rather than out of it. See Exegesis, Hermeneutics, Costume (Platonic), Tripartite division of the law, and Appendix N.
 
 **Ekklesia.** Greek word translated "church." It means a called-out, participatory assembly, not a building. The English word "church" comes from kuriakon (the Lord's house), a mistranslation that shifted the concept from participation to location. See Chapter 23.
@@ -1232,6 +1274,18 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Eklektos.** Greek, "chosen" or "elect." The verb behind it means to pick out. Paul's noun is *ekloge*, "election": *"a remnant according to the election of grace"* (Romans 11:5). The framework adds that God did not pick from people who already existed apart from Him. The elect exist because He authored them for Himself, which is why the book prefers *election* to *selection* (Appendix D). See Election, Unconditional election, Chapter 5, and Appendix D. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**El Elyon.** Hebrew, "God Most High" (Genesis 14:22). See Divine names and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**El Roi.** Hebrew, "the God who sees," Hagar's name for Him in the wilderness (Genesis 16:13). See Divine names and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1434,6 +1488,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Ex opere operato.** The Roman Catholic principle that a sacrament conveys grace by the very performance of the rite, apart from the faith of the recipient. The framework states it plainly and rejects it at the root: it is materialism applied to salvation, the visible producing the invisible, the ceremony manufacturing the substance. Grace is not delivered by plumbing. The thief on the cross received no rite and was told *"To day shalt thou be with me in paradise"* (Luke 23:43). The rite that works simply by being performed is the exact error this book exists to refute. See Baptismal regeneration, Sacrament, Ceremony, Donatism, and Chapter 22.
 
 **Exegesis.** Drawing the meaning out of the text on its own terms. The framework prizes it as the discipline that lets Scripture set the floor, reading doctrine out of the Word rather than into it, and reading the King James and the originals side by side as a walking-around view of the same substance. See Eisegesis, Hermeneutics, Bible translations, and Chapter 26.
+
+<!-- ED2:START -->
+
+**Exodos.** Greek, "departure." On the mountain Moses and Elijah talked with Jesus about His *decease* (Luke 9:31), and this is the word. Moses had led one exodus, and Christ was about to lead the other. See Transfiguration and Chapter 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Expiation.** The bearing-away and removal of sin, distinguished from propitiation (the Godward satisfaction of wrath). The two are rendered by the two goats of the Day of Atonement: the slain goat the propitiation that turned away the Father's wrath, the scapegoat the expiation that carried sin away so it is no longer found (Leviticus 16). Christ does both at once. The framework keeps the distinction and refuses the modern collapse of propitiation into expiation, which quietly deletes the wrath. See Propitiation, Penal substitutionary atonement, Substitution, and Chapter 9.
 
@@ -1719,6 +1779,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Galileo.** Italian astronomer (1564-1642) whom Rome put on trial for teaching that the earth goes around the sun. The book uses him to warn the church against panicking when somebody learns something true. See Flat earth, General revelation, and Appendix A9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Garrett, Thomas.** Quaker of Wilmington, Delaware (1789-1871), who helped Harriet Tubman bring slaves out of Maryland and was fined heavily for helping runaways. See Quakers, Tubman, Harriet, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1741,6 +1807,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Gendlin, Eugene.** American philosopher (1926-2017) who wrote about the "felt sense," a meaning you have in your body before you can say what it is. See Pre-propositional information and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Gene editing.** Changing the DNA of a person, including a child not yet born. The framework welcomes it as medicine when it treats a sick child for his own good, counsels against editing embryos, and rejects choosing a child's traits. Sin is not passed through the genes, so it cannot be edited out. See DNA, Traducianism, Chapter 11, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1756,6 +1828,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Geneva Bible.** An English Bible made by exiles in Geneva and published in 1560. It was the first complete English Bible with numbered verses, it was full of Calvinist notes, and the Pilgrims brought it to America. The framework takes it as one good translation in a long line. See Bible translations, *Textus Receptus*, Calvin, John, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Gennao.** Greek, "to beget" or "to conceive." The angel uses it of Mary's child (Matthew 1:20). It isn't part of the word *monogenes*. See Only begotten, Monogenes, Virgin birth, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1786,6 +1864,18 @@ This glossary defines the key terms used throughout this book, including both tr
 **Glass, the.** A metaphor for the barrier between the conscious mind and unmediated reality, including God's presence. In this life, even the elect see "through a glass, darkly" (1 Corinthians 13:12). In the higher resolution rendering, the glass comes down for everyone permanently. For the elect, this is glory, they have Christ's covering and new firmware to handle the exposure. For the reprobate, this is horror, they have neither covering nor upgrade. The glass comes down and they wish it hadn't. See Chapter 28.
 
 **Glorification.** The final step in the ordo salutis. The removal of the old firmware, the higher resolution body, and the full rendering upgrade. As certain as justification. See Chapter 15.
+
+<!-- ED2:START -->
+
+**Glossa.** Greek, "tongue" or "language." The tongues of Acts 2 were languages that people from many countries understood. See Tongues, gift of, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Gnosis.** Greek, "knowledge." Paul warned Timothy about a kind that is *"falsely so called"* (1 Timothy 6:20), and he said that what matters is being known by God. See Gnosticism, Knowledge-Calvinist, and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Gnosticism.** The heresy that matter is evil and salvation is escape from the body. The framework is anti-Gnostic: the body is upgraded, not discarded. Its other half was the belief that a man is saved by what he knows, from the Greek *gnosis*, knowledge. The framework rejects that too: *"if any man love God, the same is known of him"* (1 Corinthians 8:3). See Neo-Gnosticism, Duty knowledge, Chapters 1 and 29, and Appendix A10. *Revised in the upcoming Second Edition.*
 
@@ -1961,6 +2051,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Heisenberg, Werner.** German physicist (1901-1976) who showed that you can't know exactly where a particle is and how it's moving at the same time. See Uncertainty principle, Copenhagen interpretation, and Appendix H. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Helel.** Hebrew word in Isaiah 14:12, meaning "shining one." A title for the king of Babylon, not a proper name for a pre-temporal angel. The Lucifer myth is built on decontextualized reading. See Chapter 13.
 
 <!-- ED2:START -->
@@ -2106,6 +2202,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Homesickness.** The ache in God's people for a country they have never seen (Hebrews 11:13-16). The framework reads it as a compass. God wrote it into them, and it points to the new creation, which is this world at full resolution. See Re-rendering, Higher resolution rendering, and Chapter 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Homoiosis.** Greek, "likeness." James says that all men are made *"after the similitude of God"* (James 3:9). The framework keeps this apart from the *image* of God, which it says belongs to the elect. See Image of God and Chapter 12. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2401,6 +2503,48 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Jehovah-Jireh.** Hebrew, "the Lord will provide" (Genesis 22:14). See Divine names and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Jehovah-Nissi.** Hebrew, "the Lord my banner" (Exodus 17:15). See Divine names and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Jehovah-Ra-ah.** Hebrew, "the Lord my shepherd" (Psalm 23:1). See Divine names and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Jehovah-Rapha.** Hebrew, "the Lord who heals" (Exodus 15:26). See Divine names and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Jehovah-Shalom.** Hebrew, "the Lord is peace" (Judges 6:24). See Divine names and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Jehovah-Shammah.** Hebrew, "the Lord is there" (Ezekiel 48:35). See Divine names and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Jehovah-Tsidkenu.** Hebrew, "the Lord our righteousness" (Jeremiah 23:6). See Divine names and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Jerome.** Priest and scholar (c. 345-420) who translated the Bible into Latin. He claimed that second-century fathers had taught the perpetual virginity of Mary, and Bob Higby answers in the Foreword that no manuscript shows it. See Perpetual virginity of Mary, Protoevangelium of James, and the Foreword. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2442,6 +2586,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Kabod.** Hebrew, "glory." The root means *heavy*, and glory is weight: a man's glory is what gives him weight. Moses asked, *"shew me thy glory"* (Exodus 33:18). Paul, who read Hebrew, joins the two ideas in *"a far more exceeding and eternal weight of glory"* (2 Corinthians 4:17). The Greek counterpart is *doxa*, from which *doxology* comes. See Doxology, Soli Deo Gloria, and Chapters 28 and 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Kahneman, Daniel.** Israeli-American psychologist (1934-2024) who described two kinds of thinking, one fast and automatic, and one slow and careful. The framework hears its own operating system and application layer in that. See Four-layer model and Appendix E. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2505,7 +2655,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Kepler, Johannes.** German astronomer (1571-1630) who found that the planets travel in ellipses, a shape the Greeks had worked out long before for its own sake. The book asks why the mind should fit the world so well, and answers that one Mind made both. See Logos, General revelation, and Appendix U. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Kerygma.** Greek, "proclamation," what a herald cries out. *"It pleased God by the foolishness of preaching to save them that believe"* (1 Corinthians 1:21). There the word is *kerygma*, the thing preached, and not the act of preaching. A herald announces what the king has done and does not bargain over it. This is the framework's view of the gospel: a proclamation of accomplished fact, without an offer. See Proclamation, Euangelion, Free offer, Duty faith, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Ketubah.** The Jewish marriage contract. The framework counts it among the customs that grew up around marriage and doesn't find it at Isaac's wedding. See Covenant companion, Ceremony, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2561,6 +2723,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Kyrios.** Greek, "Lord." The Septuagint uses it for God's own name, and the New Testament gives it to Jesus. See Adonai, Jehovah / YHWH, Deity of Christ, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Ladder, the.** The picture of holiness as a climb toward God, traced from Plato's *Symposium* to the monks and on to progressive sanctification. The framework rejects the climb, because Christ came down and is Himself the sanctification of His people. See Progressive sanctification, Chapter 18, and Appendix N, Costume 25. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2594,6 +2762,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Laying on of hands.** A Jewish custom that the apostles kept. The priest laid his hands on the sacrifice, and John Gill saw in it a picture of sin imputed to Christ. In Acts it goes along with healing, with sending men out, and with the giving of the Holy Ghost at Samaria and Ephesus. In this book it confirms what God has done and passes nothing along, and believers are free to do it or not. See Imputation, Apostolic succession, and Appendix A5, On the Laying On of Hands. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**LeDoux, Joseph.** American neuroscientist (born 1949) who traced two roads to fear in the brain. The fast one makes you jump, and the slow one tells you it was only a stick. See Amygdala and Appendix E. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2869,6 +3043,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**McGilchrist, Iain.** British psychiatrist (born 1953) who argued that the right side of the brain takes in the whole and the left side takes it apart into words. The framework sees that as more evidence that knowing comes before saying. See Pre-propositional information and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Means of grace.** The usual name for preaching, prayer, and the ordinances as the channels through which God gives grace. God does use them, and He is the cause every time. See Providential grace, Sacrament, and Immediate regeneration. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2914,6 +3094,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Metacognition.** Thinking about thinking. The capacity of the application layer to examine its own processes. Universal to all humans. Not the image of God. See Chapter 17.
+
+<!-- ED2:START -->
+
+**Metamorphoo.** Greek, "to transform," the source of *metamorphosis*. It is used of Christ on the mountain (Matthew 17:2) and of believers being changed (Romans 12:2; 2 Corinthians 3:18). See Transfiguration and Chapter 29. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -3229,6 +3415,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Occasionalism.** The doctrine, classically associated with Nicolas Malebranche in the seventeenth century and with the Ash'arite *kalam* theologians of medieval Islam before him, that created things are not true causes. When fire burns cotton, the fire causes nothing; God alone acts, and the fire is merely the *occasion* of His acting. All causation is collapsed into God directly, moment by moment. The framework stands closer to occasionalism than to any standard Reformed account of secondary causes -- it agrees that nothing happens apart from God's continuous act -- but it differs at the root: occasionalism keeps an independent material substance for God to push around, where the framework removes the substance entirely. There is no cotton apart from the thought of cotton; God does not act *on* the world at every moment, He *thinks* the world at every moment. And where occasionalism tends to dissolve creaturely agency, the framework grounds it: characters in an authored rendering genuinely act within the authorship that sustains them. Vincent Cheung, the one prior writer to affirm divine authorship of sin outright, reasons from occasionalism; this framework arrives by ontology instead. See Operational idealism, Secondary causes, Primary cause, Cheung, Vincent, Authorship, and Appendix J.
 
+<!-- ED2:START -->
+
+**Olam.** Hebrew for an age, the world, or forever. God *"hath set the world in their heart"* (Ecclesiastes 3:11), and this is the word: He put something eternal in us. See Aion / Aionios, Eternality, and Chapter 6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Old covenant.** The covenant administered at Sinai. The framework refuses the Reformed reading that makes Sinai a gracious administration of the one covenant of grace. Sinai was a works-overlay laid on top of the grace already running -- *"added because of transgressions"* (Galatians 3:19), a curse designed to drive the elect to Christ, not a kinder way of saving them. It ended when Christ fulfilled every jot and tittle. The grace beneath it never depended on it. See Covenant of works, Covenant of grace, Mosaic covenant, New covenant, and Chapters 8 and 20.
 
 <!-- ED2:START -->
@@ -3485,6 +3677,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Physis.** Greek, "nature." The churches split in 451 over whether Christ has two of them or one. The framework says that both sides were guarding something true. See Hypostatic union, Miaphysite Christology, Chalcedonian Definition, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Pink, Arthur W.** English Bible teacher (1886-1952), author of *The Sovereignty of God* (1918) and editor of *Studies in the Scriptures*. Marc Carpenter anathematized him because he had written that some Arminians are saved while they are still Arminians. The author thanks him in the Acknowledgments, and he owns Pink's personal set of John Flavel's writings. See Flavel, John, Carpenterism, Tolerant Calvinist, and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3536,6 +3734,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Pneuma.** Greek for spirit or breath. The "spiritual body" (1 Corinthians 15:44) is animated by the pneuma, the Spirit, the new firmware. Distinguished from psyche. See Chapter 29.
 
 **Pneumatology.** The doctrine of the Holy Spirit. The framework's distinctive is the Spirit's work as the firmware flash of regeneration -- changing the boot parameters beneath awareness so the will is rewritten, not overpowered -- and the Spirit, not the water, as the true sign of the covenant. See Regeneration, Firmware flash, Spirit baptism, Pneuma, Hardware interrupt, and Chapters 16 and 22 and Appendix A4.
+
+<!-- ED2:START -->
+
+**Poena damni.** Latin, "the pain of loss." In Catholic teaching, the worst pain of hell is losing the sight of God. The framework says that it comes near the truth. What the lost will feel is shame, and they'll feel it because they do see Him. See Beatific vision, Two-consequences position, and Appendix A6. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -3845,7 +4049,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Reformation.** The movement in the 1500s, led by Luther, Zwingli, and Calvin, that broke with Rome over how a sinner is made right with God. It gave the church back Scripture alone, faith alone, grace alone, Christ alone, and glory to God alone. The framework is grateful for it and says that it stopped too soon. Most of the Reformers kept the law as a rule of life, and the churches after them made their confessions into a new tradition. This book calls for the Reformation to continue: keep what the Reformers recovered, test everything by Scripture, this book included, and go on until the church is back to what the apostles taught. See Five solas, Luther, Calvin, Third use of the law, *Semper reformanda*, and Appendix M. *New in the upcoming Second Edition.*
+**Reformation.** The movement in the 1500s, led by Luther, Zwingli, and Calvin, that broke with Rome over how a sinner is made right with God. It gave the church back Scripture alone, faith alone, grace alone, Christ alone, and glory to God alone. The framework is grateful for it and says that it stopped too soon. Most of the Reformers kept the law as a rule of life, and the churches after them made their confessions into a new tradition. This book calls for the Reformation to continue: keep what the Reformers recovered, test everything by Scripture, this book included, and go on until the church is back to what the apostles taught. See Five solas, Luther, Martin, Calvin, John, Third use of the law, *Semper reformanda*, and Appendix M. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4463,6 +4667,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Synagoge.** Greek, "gathering," the word for a Jewish meeting place. The apostles had this word, along with *oikos* (household) and *naos* (temple), and they chose *ekklesia* for the church, a gathering where people take part. See *Ekklesia* and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Synergism.** The doctrine (rejected) that salvation involves cooperation between God and man. See Chapters 16 and 19.
 
 **Systematic theology.** The discipline that organizes the whole of biblical teaching into a coherent body of doctrine. The framework offers one, but reverses the usual order: Scripture first, theology derived, philosophy generated -- every doctrine a derivation of one sentence rather than a topic assembled from outside. The appendices are its systematic statement. See Biblical theology, Historical theology, Metaphysics, Framework, and Appendices A1 through A12.
@@ -4492,6 +4702,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Teacher of Righteousness.** The anonymous figure behind the predestinarian theology of the Dead Sea Scrolls, dated by mainstream Qumran scholarship to the mid-second century BC -- the generation of the Maccabean high-priesthood conflict. See Prologue and Chapter 9.
+
+<!-- ED2:START -->
+
+**Tegmark, Max.** Swedish-American physicist (born 1967) who thinks that the universe is made of mathematics. The framework says that he's close, and that mathematics needs somebody thinking it. See Simulation hypothesis, It from bit, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Teleological argument.** The argument from design: the order and fine-tuning of the universe point to a designer. The framework affirms the evidence and reframes the inference. The intelligibility and fine-tuning are real -- they are the fingerprint of authorship -- but they are not a neutral proof that carries an autonomous reasoner to God. And the framework presses past design itself: God is not a designer who builds a machine that then runs on its own, He is an Author who thinks the thing into being moment by moment. Intelligent design still reasons inside the mechanistic box; the framework leaves the box. See Authorship, Anthropic principle, Presuppositionalism, Evolution, and Chapters 3 and 25.
 
@@ -4776,6 +4992,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Venial sin.** In Roman Catholic theology, a lesser sin that wounds but does not destroy the life of grace, distinguished from mortal sin. The framework denies the distinction at the root. Some sins are greater than others (John 19:11), but every one of them makes a man a lawbreaker: *"For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all"* (James 2:10). No sin is small enough to leave a man in grace by his own standing, and none is so great that the blood of Christ doesn't cover it for His people. See Hamartiology, Mass of sin, Curse of the law, and Chapter 14.
+
+<!-- ED2:START -->
+
+**Vermes, Geza.** Jewish scholar (1924-2013) whose English translation of the Dead Sea Scrolls is one of those the book quotes. The others are Michael Wise, Martin Abegg, and Edward Cook, who made a translation together. See Dead Sea Scrolls, Qumran, and Appendix F. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Vessels of wrath and vessels of mercy.** The language of Romans 9:22-23 for the two ontological categories of humanity: *"the vessels of wrath fitted to destruction"* and *"the vessels of mercy, which he had afore prepared unto glory."* Not moral grades earned within a life but the nature each was authored to be. The framework reads them as the two seeds under another figure. See Seed of the serpent / Seed of the woman, Two seeds, Reprobation, Election, and Chapter 12.
 
