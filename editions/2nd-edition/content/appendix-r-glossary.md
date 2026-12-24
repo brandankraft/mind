@@ -1791,6 +1791,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Ichabod.** The name given to the grandson of Eli when the Philistines took the ark, *"saying, The glory is departed from Israel"* (1 Samuel 4:21). The book uses it for the way a congregation slowly loses its hunger for the gospel. No one congregation was promised that it would last, and Christ's church will. See Apostolic succession and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Icon.** A painted image of Christ, Mary or a saint, venerated in Eastern Orthodox worship and by the Copts, Ethiopians and the other Oriental churches. The Second Council of Nicaea (787) defended icons, and the Orthodox still celebrate their restoration in 843 as the Triumph of Orthodoxy. The framework rejects the veneration. The commandment forbids more than making the image: *"Thou shalt not bow down thyself to them, nor serve them"* (Exodus 20:5). An icon treated as a window to heaven is a rendering standing in for the substance, and Christ will be worshipped in spirit and in truth. See Veneration, Relics, Eastern Orthodox Church, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1848,6 +1854,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Impeccability.** From the Latin for sin: not able to sin. It says more than that a person never did sin. The elect angels are impeccable because God made them that way, and Christ is impeccable because of who He is, one Person, fully God and fully man. His temptations were real, and there was nothing in Him for them to take hold of. See Posse peccare, Hypostatic union, Chapter 12, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Implication.** A conclusion somebody draws from what another man believes. It usually takes a second premise, and the critic is often the one who supplied it. The framework holds that a man answers for what he confesses, and that he may be pressed only with premises he already holds. See Shibboleth and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1990,6 +2002,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Josephus.** Jewish historian (c. 37-100) who went over to Rome during the Jewish War and wrote its history. He recorded the siege of Jerusalem in AD 70. He also recorded that the Essenes believed God's determination governs everything, while the Pharisees left some room for free will and the Sadducees left it all. See Great tribulation, Partial preterism, Dead Sea Scrolls, and Appendices A6 and F. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Joy.** A fruit of the Spirit (Galatians 5:22) that rests on what Christ finished. In the framework it comes up from the new firmware, and it can be there at the same time as sorrow (2 Corinthians 6:10). It isn't the same thing as being cheerful. See Three channels to the conscious mind and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3218,6 +3236,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Schaeffer, Francis.** American Presbyterian pastor (1912-1984) and founder of L'Abri. He said that men can have true knowledge without having exhaustive knowledge, and the framework agrees. See Univocal knowledge and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**School of grace.** The author's name for Christ's own teaching of His people, from John 6:45, *"they shall be all taught of God."* A preacher can bring the words to the application layer, and only Christ can open the understanding. See Root access, Firmware flash, and Chapter 16. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

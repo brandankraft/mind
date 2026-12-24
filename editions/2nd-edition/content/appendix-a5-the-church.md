@@ -625,6 +625,26 @@ The night before He died, Jesus prayed for His apostles, and then He prayed *"fo
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Ichabod" section, added in the Second Edition, December 2026 -->
+
+## On Ichabod
+
+*This section is new in the upcoming Second Edition.*
+
+When the Philistines captured the ark of God, the wife of Phinehas died giving birth, and she named the boy Ichabod, *"saying, The glory is departed from Israel"* (1 Samuel 4:21).
+
+In 2020 I wrote that Ichabod is etched over the door of every church, including the ones I love, and I challenged anybody to show me a congregation that had been faithful to the gospel for more than a hundred years.[^a5-brandan-ichabod] I don't know every church there is, and somebody may have one to show me. But I've watched enough of them to know how it usually goes. God brings a few people together around Christ, and they can't get enough of Him. Then they get used to Him. They start talking about their preacher, or their distinctives, or the people down the road. Nobody decides to leave the gospel. They just quit being hungry for it.
+
+Jesus warned a church about that while the apostles' own converts were still in it. Ephesus had good doctrine and had left its first love, and He told them that He would remove their candlestick if they didn't repent (Revelation 2:4-5).
+
+So a church shouldn't trust in its name, its history, or its confession of faith. God never promised that any one congregation would last. When one of them dies, He hasn't failed. He promised to build *His* church, and *"the gates of hell shall not prevail against it"* (Matthew 16:18).
+
+And don't stop reading at the end of that chapter in Samuel. The Philistines put the ark in the temple of their god Dagon, and the next morning Dagon was on his face in front of it. They stood him back up. The morning after that he was down again, with his head and his hands broken off (1 Samuel 5:2-4). Ichabod's mother thought that the glory had been captured. God had gone to Ashdod to knock over an idol.
+
+**For further study:** 1 Sam. 4:1-22; 1 Sam. 5:1-12; 1 Sam. 6:1-16; 1 Kings 19:14-18; Jer. 7:1-15; Matt. 16:18; Matt. 23:37-38; Rom. 11:2-5; Rev. 2:1-7; Rev. 3:1-6.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On the Laying On of Hands" section, added in the Second Edition, December 2026 -->
 
 ## On the Laying On of Hands
@@ -948,6 +968,8 @@ But it turned into a show. The camp meetings made it a regular practice, Charles
 No apostle ever did that. At Pentecost the hearers *"were pricked in their heart,"* and they were the ones who asked, *"what shall we do?"* (Acts 2:37). The verse most often quoted at the altar, *"Behold, I stand at the door, and knock"* (Revelation 3:20), was written to a church.
 
 Some Baptists objected while it was still new. In 1832 the men at Black Rock complained of preachers who judged a man's repentance by his "rising off their seats, coming to anxious seats, or going to a certain place." The New Testament has a different standard, they said, "that of bringing forth fruits meet for repentance."[^a5-black-rock-altar]
+
+Tears don't settle it either. In Malachi's day men were *"covering the altar of the LORD with tears, with weeping, and with crying out"* (Malachi 2:13), and God wouldn't accept their offering, because they had been treacherous to their wives. The crying was real, and so was what they'd done at home. I'm not making fun of anybody who has wept at the front of a church. Some of those tears came from the Spirit. But a preacher can't tell which ones by looking, and nobody was ever forgiven for crying hard enough. Christ's blood is what God looks at.
 
 I have nothing against a sinner praying, either. The publican said, *"God be merciful to me a sinner"* (Luke 18:13), and nobody had to give him the words.
 
@@ -1298,5 +1320,7 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-clark-complaint]: The complaint was filed in 1944 in the Presbytery of Philadelphia of the Orthodox Presbyterian Church. See Douglas J. Douma, *The Presbyterian Philosopher: The Authorized Biography of Gordon H. Clark*. Bob Higby recalled it on the Pristine Grace forum, December 10, 2003. *New in the upcoming Second Edition.*
 
 [^a5-bob-denominations]: Bob Higby, posts on the Pristine Grace forum, October 21, 2003, thread "Baptism: For Believer or Unbeliever?", and August 8, 2003, thread "Determination of the Canon and Sola Scriptura." *New in the upcoming Second Edition.*
+
+[^a5-brandan-ichabod]: Brandan Kraft, "Ichabod Etched into Every Door," pristinegrace.org, June 18, 2020, https://www.pristinegrace.org/articles/20232. *New in the upcoming Second Edition.*
 
 [^a5-brandan-poor]: Brandan Kraft, post on the Pristine Grace forum, October 1, 2002, thread "Pragmatic Churches vs. Biblical Churches." *New in the upcoming Second Edition.*

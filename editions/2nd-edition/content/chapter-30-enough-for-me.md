@@ -245,6 +245,30 @@ Paul warned the Ephesians *"night and day with tears"* (Acts 20:31). Warmth is w
 
 So here is where I stand, and it cuts both ways. I have zero tolerance for Arminianism. I hate it. But I love Arminians. With my own sovereign grace brethren it runs the other way: I love their doctrine, and I have zero tolerance for the way many of them treat people. I probably should loosen up some. Some days it feels like I'm dealing with the Sanhedrin. The Sanhedrin had the right Bible, the right God and the right orthodoxy, and they handed over the Christ. The Lord's own posture toward them had four parts, and I haven't learned all four yet. He told them the truth to their faces in Matthew 23. He wept over their city: *"O Jerusalem, Jerusalem... how often would I have gathered thy children together"* (Matthew 23:37). Before the high priest, *"Jesus held his peace"* (Matthew 26:63). And from the cross He prayed, *"Father, forgive them; for they know not what they do"* (Luke 23:34).
 
+<!-- ED2:START "Outside the Gate" section, added in the Second Edition, December 2026 -->
+
+## Outside the Gate
+
+*This section is new in the upcoming Second Edition.*
+
+A man who won't stand inside anybody's fence gets lonely, and people will tell him that it's his own fault. They'll say that he's proud and that he won't submit. I've been outside for most of my life, and I used to carry it like a wound. Then I noticed who else was out there.
+
+*"Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate."* (Hebrews 13:12)
+
+In Israel the bodies of the sin offerings were carried out of the camp and burned (Hebrews 13:11), and Jesus was taken out of the city to be killed. The religious people put Him out. Then the writer tells us what to do about it.
+
+*"Let us go forth therefore unto him without the camp, bearing his reproach."* (Hebrews 13:13)
+
+He wrote that to Hebrews who were tempted to go back to the temple, where it was safe and everybody knew them. I know that a fence around a Calvinist church isn't the old covenant. But it's the same kind of comfort, and it costs the same thing to leave.
+
+When the Pharisees threw out the man who had been born blind, *"Jesus heard that they had cast him out"* (John 9:35), and He went and found him. If they've cast you out for Christ's sake, He knows where you are.
+
+There's a danger out here, too. A man can get proud of having no fence, and then he's built one. The verse doesn't say to go outside. It says to go *unto him*. And there are plenty of people inside those fences who love Christ, and I'll be with them forever. None of us is staying here anyway.
+
+*"For here have we no continuing city, but we seek one to come."* (Hebrews 13:14)
+
+<!-- ED2:END -->
+
 ## Brothers Either Way
 
 *This section is new in the upcoming Second Edition.*

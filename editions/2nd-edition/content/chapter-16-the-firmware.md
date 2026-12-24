@@ -94,6 +94,26 @@ The natural man *cannot* receive them. Not "will not" as a choice. *Cannot.* The
 
 This is the most freeing truth in all of evangelism. You are not responsible for changing anyone's mind. You can't. It's not your job and it's not in your power. Your job is to present the truth. The Spirit's job is to flash the firmware. And He always does it for His elect, at the appointed time, through the means He has ordained.
 
+<!-- ED2:START "The School of Grace" section, added in the Second Edition, December 2026 -->
+
+## The School of Grace
+
+*This section is new in the upcoming Second Edition.*
+
+*"It is written in the prophets, And they shall be all taught of God. Every man therefore that hath heard, and hath learned of the Father, cometh unto me."* (John 6:45)
+
+In 2021 I wrote a short article called "Christ's School of Grace." I said that anybody can open a Bible, and "only our Lord can teach us how to believe and then enable us to believe."[^c16-brandan-school] A preacher can get the words as far as the application layer. After that, he's done. Christ has to open the understanding, and He does it underneath, in the firmware, where no teacher can reach.
+
+That's why some of the smartest people I've ever met can't see it. They can read Greek, and Christ is still a stranger to them. And somebody who never finished the eighth grade can hear one sentence about Him and know that it's true. The difference was never in how well they studied. We were all blind, and the Lord opened some eyes.
+
+Nobody applies to this school. The Father enrolls you, and Jesus says that every one who learns from Him comes. He doesn't flunk anybody out. The lessons go on for the rest of your life, and some of them are hard, and I've had to unlearn plenty that I was sure of. But look at who's teaching.
+
+*"Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls."* (Matthew 11:29)
+
+Most schools give you homework. This one gives you rest.
+
+<!-- ED2:END -->
+
 ## What Faith IS
 
 I need to say this carefully, because this is the point where most of the theological world gets off the bus.
@@ -190,5 +210,7 @@ The following passages speak to the themes of this chapter and are commended to 
 
 
 [^c16-firmware]: The *firmware* metaphor is my name for regeneration: the Spirit's monergistic, instantaneous rewrite of the layer beneath thought and will -- not the reform of the old nature but the flashing of a new one. The metaphor is mine; the doctrine is the old word *regeneration* (John 3; Titus 3:5).
+
+[^c16-brandan-school]: Brandan Kraft, "Christ's School of Grace," pristinegrace.org, December 8, 2021, https://www.pristinegrace.org/articles/54317. *New in the upcoming Second Edition.*
 
 [^c16-bob-belief]: Bob Higby, posts on the Pristine Grace forum, January 22 and April 18, 2004, thread "What is Faith?", and January 27, 2007, thread "What is Assurance?" *New in the upcoming Second Edition.*

@@ -662,6 +662,16 @@ Kraft, Brandan. "Modified Covenant Theology." pristinegrace.org.
 
 <!-- ED2:START -->
 
+Kraft, Brandan. "The Day You Were Converted." pristinegrace.org, July 15, 2019. https://www.pristinegrace.org/articles/1497. Quoted in Chapter 30 and in Appendix A1, On Effectual Calling and Repentance. *New in the upcoming Second Edition.*
+
+Kraft, Brandan. "Ichabod Etched into Every Door." pristinegrace.org, June 18, 2020. https://www.pristinegrace.org/articles/20232. Cited in Appendix A5, On Ichabod. *New in the upcoming Second Edition.*
+
+Kraft, Brandan. "Do Not Be Grieved, For the Joy of the Lord Is Your Strength." pristinegrace.org, September 7, 2021. https://www.pristinegrace.org/articles/51814. Cited in Appendix A10, On Joy. *New in the upcoming Second Edition.*
+
+Kraft, Brandan. "Christ's School of Grace." pristinegrace.org, December 8, 2021. https://www.pristinegrace.org/articles/54317. Quoted in Chapter 16, The School of Grace. *New in the upcoming Second Edition.*
+
+Kraft, Brandan. "You Need a Friend." pristinegrace.org, September 8, 2024. https://www.pristinegrace.org/articles/57337. Cited in Appendix A10, On Needing a Friend. *New in the upcoming Second Edition.*
+
 Kraft, Brandan. "I Don't Know." pristinegrace.org, April 23, 2020. https://www.pristinegrace.org/articles/19671. Quoted in Appendix A10, On Saying "I Don't Know." *New in the upcoming Second Edition.*
 
 Kraft, Brandan. "Eat the Meat and Spit out the Bones!" pristinegrace.org, March 4, 2021. Cited in Appendix A5, On Eating the Meat and Spitting Out the Bones. *New in the upcoming Second Edition.*

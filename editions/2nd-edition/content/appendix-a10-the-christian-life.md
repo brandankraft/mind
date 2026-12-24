@@ -266,6 +266,14 @@ The word comes from Judges 12. The Gileadites defeated the Ephraimites and held 
 
 The sovereign grace world has been standing at the fords ever since. A shibboleth is a phrase or custom that identifies the group to which you belong. In the sovereign grace world, shibboleths are everywhere. "Sufficient for all, efficient for the elect." "Accept Christ as your personal Savior." "God helps those who help themselves." "The longest journey is the eighteen inches from your head to your heart." Every one of these phrases, when examined logically, contradicts the gospel of sovereign grace. And every one of them has been uttered by people who love Christ and cannot articulate what is wrong with the words they are using.
 
+<!-- ED2:START "Good luck" paragraph in "On Shibboleths," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+I've even heard people get in trouble for saying "good luck." If you take the words apart, luck would mean that something got loose from God, and nothing has. But the fellow who says it to you before a job interview isn't denying providence. He hopes it goes well. The King James Bible says that when Ruth went out to glean, *"her hap was to light on a part of the field belonging unto Boaz"* (Ruth 2:3). That's about as close to "luck" as English gets, and the writer knew exactly who had picked the field.
+
+<!-- ED2:END -->
+
 The framework explains why. Shibboleths are application-layer outputs. They are phrases the conscious mind produces from whatever theological vocabulary was loaded during the grammar stage (Chapter 16). A person raised in Arminian churches has Arminian vocabulary. A person raised in Pentecostal churches has Pentecostal vocabulary. The vocabulary was loaded before the firmware was flashed. And when the Spirit regenerates a soul, He changes the boot parameters, not the dictionary. The new firmware is installed underneath, but the application layer keeps running the old vocabulary until the Spirit teaches new words. And sometimes that takes years. And sometimes it takes a lifetime.
 
 This is the distinction between the confusion and the rebellion (Chapter 30). A person who says "I accepted Christ" may be describing their experience of regeneration in the only language they have ever been taught. The phrase is wrong. The experience may be real. And the sovereign grace believer who hears the wrong phrase and immediately writes the person off has confused the vocabulary with the firmware. He has judged the application layer and ignored the boot parameters. And only the Spirit knows what is running underneath.
@@ -325,6 +333,26 @@ The framework's answer to heresy hunting is simple. Present the truth softly and
 *"And the servant of the Lord must not strive; but be gentle unto all men, apt to teach, patient, in meekness instructing those that oppose themselves; if God peradventure will give them repentance to the acknowledging of the truth"* (2 Timothy 2:24-25). If God *peradventure*. Not "if the heresy hunter's video goes viral." If God. He gives the repentance. Not you. Your job is meekness. His job is root access.
 
 **For further study:** Prov. 6:16-19; Prov. 10:12; Prov. 11:13; Prov. 16:28; Prov. 17:9; Prov. 18:8; Prov. 26:20-22; Matt. 7:1-5; Matt. 18:15-17; Rom. 14:4; Rom. 14:10; 1 Cor. 4:5; 1 Cor. 13:4-7; Gal. 5:15; Gal. 6:1; Eph. 4:29; Eph. 4:31-32; Phil. 4:8; Col. 3:12-13; 1 Thess. 4:11; 2 Tim. 2:23-26; Tit. 3:2; Tit. 3:9-11; James 3:14-16; James 4:11-12; 1 Pet. 4:8.
+
+<!-- ED2:START "On Charging a Man with What He Denies" section, added in the Second Edition, December 2026 -->
+
+## On Charging a Man with What He Denies
+
+*This section is new in the upcoming Second Edition.*
+
+A man tells you what he believes. You run it forward to where you think it leads, and you end up somewhere ugly. Then you hang the ugly place on him, as if he had said it himself. Nearly all of us have done that, and so have I.
+
+I teach that God creates evil, because Isaiah says so (Isaiah 45:7). Somebody runs that forward and says that I teach that God is evil. He can't get there on my words alone. He has to add something of his own: *whoever authors a thing must be that thing.* I deny that. A man who writes a murder mystery isn't a murderer. The critic brought his own plank, walked across it, and sent me the bill.
+
+They did it to Paul. He preached grace, and people said that he taught, *"Let us do evil, that good may come."* He called it being *"slanderously reported"* (Romans 3:8). They did it to Jesus, too. He said, *"Destroy this temple, and in three days I will raise it up"* (John 2:19), and He was talking about His body. At His trial they swore that He had said, *"I will destroy this temple"* (Mark 14:58).
+
+There's a fair way to press a man. Use only the planks that he brought. If what he already believes leads off a cliff, show him. Then ask him whether he goes there. If he says yes, you can hold him to it. If he says no, and tells you which plank isn't his, believe him. He may be inconsistent, and most of us are. That's a reason to keep talking to him. A man answers for what he confesses, and he doesn't answer for what you can build out of it.
+
+That goes for the Arminian, too. I can run his doctrine forward until man is saving himself, and I'll say that about the doctrine. But if he tells me that Christ is all his hope, I'm going to believe him (Chapter 30).
+
+**For further study:** Ex. 20:16; Prov. 18:13; Prov. 18:17; Isa. 45:7; Matt. 26:59-61; Mark 14:55-59; John 2:18-22; John 7:24; John 7:51; Rom. 3:5-8; Rom. 6:1-2; 1 Cor. 13:4-7.
+
+<!-- ED2:END -->
 
 <!-- ED2:START "On Keeping a File on Your Brother" section, added in the Second Edition, December 2026 -->
 
@@ -439,6 +467,30 @@ A day is coming when the saints will say *Alleluia* over the judgment of God, an
 There's one more enemy to think about, and I know his name. *"When we were enemies, we were reconciled to God by the death of his Son"* (Romans 5:10). I was one. God loved me while I was still His enemy, and He had loved me from before the foundation of the world. Nobody looking at me then could have told.
 
 **For further study:** 1 Sam. 24:16-19; Job 31:29-30; Ps. 35:11-14; Ps. 139:19-24; Prov. 24:17-18; Prov. 25:21-22; Matt. 5:43-48; Matt. 13:24-30; Luke 6:27-36; Luke 9:51-56; Luke 23:34; Acts 7:57-60; Acts 8:1; Rom. 5:6-10; Rom. 12:14-21; Eph. 2:1-5; 2 Tim. 2:19; 2 Tim. 2:24-26; Titus 3:1-5.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Needing a Friend" section, added in the Second Edition, December 2026 -->
+
+## On Needing a Friend
+
+*This section is new in the upcoming Second Edition.*
+
+Near the end of his life, Paul was in prison in Rome, and he wrote to Timothy.
+
+*"Do thy diligence to come shortly unto me."* (2 Timothy 4:9)
+
+Demas had left him. Others were off in other places, and he says, *"Only Luke is with me"* (4:11). He wanted his cloak and his books. At his first hearing nobody stood with him, and he asked God not to hold it against them (4:16). This is the man who wrote Romans 8, and he needed a friend.
+
+So don't let anybody tell you that Christ ought to be enough company. Paul could say, *"the Lord stood with me, and strengthened me"* (4:17), and he still asked Timothy to hurry. Adam walked with God before there was any sin in the garden, and God said that it wasn't good for him to be alone (Genesis 2:18). God made us to need each other, and He often shows up as somebody at the door. When Paul was in chains, Onesiphorus *"sought me out very diligently, and found me"* (2 Timothy 1:17).
+
+I've lost friends, and I've been let down by men I looked up to. I'm sure that I've let some people down, too. But a few have stuck with me through all of it. One of them I'd never even met face to face when I wrote about it in 2024.[^a10-brandan-friend] And I've had Angie beside me the whole way.
+
+*"A friend loveth at all times, and a brother is born for adversity."* (Proverbs 17:17)
+
+If you have a friend like that, call him. If you don't, look around for somebody who's sitting by himself, and be Onesiphorus. And Jesus told His disciples, *"I have called you friends"* (John 15:15). He's the one Friend who never left for Thessalonica.
+
+**For further study:** Gen. 2:18; Ruth 1:16-17; 1 Sam. 18:1-4; 1 Sam. 23:16; Job 2:11-13; Prov. 17:17; Prov. 18:24; Prov. 27:6; Prov. 27:17; Eccl. 4:9-12; John 15:13-15; 2 Cor. 7:6; 2 Tim. 1:15-18; 2 Tim. 4:9-18.
 
 <!-- ED2:END -->
 
@@ -576,6 +628,26 @@ Job said it after he had lost everything: *"the LORD gave, and the LORD hath tak
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Joy" section, added in the Second Edition, December 2026 -->
+
+## On Joy
+
+*This section is new in the upcoming Second Edition.*
+
+Ezra stood up and read the law to the people who had come home from Babylon, and they cried when they heard it. The law will do that to anybody who's listening. And Nehemiah told them to stop. He sent them home to eat the fat and drink the sweet, and to share it with anybody who didn't have any, *"for the joy of the LORD is your strength"* (Nehemiah 8:10).
+
+I wrote an article about that verse in 2021, on discouragement. Mine comes mostly from committing the same sins over and over, and I said that it never seems to end.[^a10-brandan-joy] If my strength came from how well I was doing, I wouldn't have any. The joy that holds a man up is the LORD's, and it rests on what Christ finished. My week can't touch it.
+
+Joy isn't the same as being cheerful. Paul said that he was *"sorrowful, yet alway rejoicing"* (2 Corinthians 6:10), both at once. The sorrow comes up from what's happening to you, and the joy comes up from the new firmware (Chapter 17). It's in the list of what the Spirit grows (Galatians 5:22), so nobody has to work it up. And if you can't feel it today, you haven't lost it. Sometimes it's only what keeps you from quitting.
+
+Jesus had it on the worst day there ever was. He *"for the joy that was set before him endured the cross"* (Hebrews 12:2). He wants us to have the same kind.
+
+*"These things have I spoken unto you, that my joy might remain in you, and that your joy might be full."* (John 15:11)
+
+**For further study:** Neh. 8:8-12; Ps. 16:11; Ps. 30:5; Ps. 51:12; Isa. 61:3; Hab. 3:17-18; Luke 10:20; John 15:11; John 16:20-22; Rom. 14:17; Rom. 15:13; 2 Cor. 6:10; Gal. 5:22; Phil. 4:4; Heb. 12:2; 1 Pet. 1:8.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Giving Thanks in Everything" section, added in the Second Edition, December 2026 -->
 
 ## On Giving Thanks in Everything
@@ -624,6 +696,28 @@ To be spiritually minded is to have the mind the Spirit gives, the firmware of C
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Making a Decision" section, added in the Second Edition, December 2026 -->
+
+## On Making a Decision
+
+*This section is new in the upcoming Second Edition.*
+
+If God has already written every frame, how do I choose? People ask me that about jobs and houses, and what they're afraid of is picking the wrong one and stepping off the script. You can't step off the script. The Author is holding the whole filmstrip, and He has already seen the last frame.
+
+*"A man's heart deviseth his way: but the LORD directeth his steps."* (Proverbs 16:9)
+
+Both halves of that are true at once. You make the plan, and God is the One who authored it and you. So look at what's in front of you, and use the light that you have. God told you a good deal in the Scriptures. If the thing is sin, you already have your answer. If it isn't, you're free. Paul told a widow that she could marry *"whom she will; only in the Lord"* (1 Corinthians 7:39), and he left the name up to her.
+
+Ask God for wisdom, because James says that He gives it *"to all men liberally, and upbraideth not"* (James 1:5). Talk to somebody who loves you. Then look at your own reasons. A lot of the time the conscious mind is only building a case for what the firmware already wanted. Your feelings are information, and they ought to be read like a gauge on a dashboard (Chapter 17). Don't let the gauge drive.
+
+Then decide. You don't have to wait for a voice. Paul tried to go into Bithynia, and *"the Spirit suffered them not"* (Acts 16:7). He had made a plan, he was already walking, and God turned him. He didn't sit down and wonder whether he had missed God's will. He went to Troas.
+
+And if it turns out badly, you didn't ruin the story. You may have been foolish, and you may have something to make right. But God wrote that frame too, and He knew what He was going to do with it. You're only asked to be faithful in the one you're in.
+
+**For further study:** Ps. 37:23; Ps. 119:105; Prov. 3:5-6; Prov. 11:14; Prov. 16:1-9; Prov. 16:33; Acts 15:28; Acts 16:6-10; Rom. 14:5; 1 Cor. 7:39; 1 Cor. 16:5-9; James 1:5; James 4:13-15.
+
+<!-- ED2:END -->
+
 ## The Render Walked In
 
 I walked out onto the deck and the trees looked different.
@@ -657,6 +751,10 @@ The Christian inside this framework does not have to wait for heaven to be amaze
 The Christian life inside the framework is a walk under the watchful eye of a Father who authored every step. The doubts are authored, the grief, the comfort. The cautions against weaponizing theology are authored too, and they cut the closest, because they cut the writer.
 
 [^a10-bob-fasting]: Bob Higby, post on the Pristine Grace forum, August 13, 2006, thread "Fasting": "Christ's prophecy that his disciples would fast in his absence refers to the days between his death and resurrection--and no other." *New in the upcoming Second Edition.*
+
+[^a10-brandan-joy]: Brandan Kraft, "Do Not Be Grieved, For the Joy of the Lord Is Your Strength," pristinegrace.org, September 7, 2021, https://www.pristinegrace.org/articles/51814. *New in the upcoming Second Edition.*
+
+[^a10-brandan-friend]: Brandan Kraft, "You Need a Friend," pristinegrace.org, September 8, 2024, https://www.pristinegrace.org/articles/57337. *New in the upcoming Second Edition.*
 
 [^a10-brandan-idk]: Brandan Kraft, "I Don't Know," pristinegrace.org, April 23, 2020, https://www.pristinegrace.org/articles/19671. *New in the upcoming Second Edition.*
 

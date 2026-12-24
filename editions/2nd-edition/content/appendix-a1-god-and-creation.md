@@ -727,6 +727,22 @@ In the framework, evangelical repentance is the application layer's response to 
 
 *"Him hath God exalted with his right hand to be a Prince and a Saviour, for to give repentance to Israel, and forgiveness of sins"* (Acts 5:31). To GIVE repentance. It is a gift. Like faith. Like every other fruit of the Spirit. The man who "repents" out of fear has not repented evangelically. The man who turns to Christ has repented, whether he uses the word or not.
 
+<!-- ED2:START "Repentance as a test" paragraphs in "On Effectual Calling and Repentance," added in the Second Edition, December 2026 -->
+
+*The next five paragraphs are new in the upcoming Second Edition.*
+
+Some men take this and make a test out of it. A believer tells them that he's trusting Christ, and they want to know when he repented of his old religion, and whether he'll admit that he was lost the whole time he sat in that church. If he can't give the right answers, they won't call him a brother. I answered them in 2019, in "The Day You Were Converted": "If they believe the Gospel, then they have repented."[^a1-brandan-coin]
+
+Think of a coin with *faith* on one side and *repentance* on the other. Flip it however you like, and when it lands you've got both. If a man is resting in Christ, he has already turned from whatever he was resting in before. He may not know how to explain it. He may still have some of the old vocabulary, because the Spirit flashes the firmware and leaves the dictionary alone (Appendix A10). The turning happened when he believed.
+
+When Peter told the church in Jerusalem what had happened at Cornelius's house, nobody asked for a list of what those Gentiles had renounced, or a date.
+
+*"They held their peace, and glorified God, saying, Then hath God also to the Gentiles granted repentance unto life."* (Acts 11:18)
+
+They heard that these people had believed, and they knew that God had given them repentance, too.
+
+<!-- ED2:END -->
+
 **For further study:** Jer. 31:18-19; Ezek. 36:31; Matt. 11:25-27; John 6:37; John 6:44; John 6:65; John 10:27; Acts 2:39; Acts 11:18; Acts 13:48; Acts 16:14; Rom. 1:6-7; Rom. 8:28-30; Rom. 9:24; 1 Cor. 1:9; 1 Cor. 1:24; 2 Cor. 7:10; Gal. 1:15; Eph. 1:18; Eph. 4:1; 2 Thess. 2:13-14; 2 Tim. 1:9; 2 Tim. 2:25; Heb. 3:1; 1 Pet. 2:9; 2 Pet. 3:9.
 
 ## On God's Rest and the Sabbath
@@ -1148,6 +1164,8 @@ The sentence holds for creation. God is personal. Scripture is His voice. The fa
 [^a1-grudem-submit]: Wayne Grudem, "Biblical Evidence for the Eternal Submission of the Son to the Father," in *The New Evangelical Subordinationism?*, ed. Dennis W. Jowers and H. Wayne House (Eugene, OR: Pickwick, 2012), as quoted in Martyn McGeown, "The Error of Eternal Functional Subordination: An Evangelical Debate," *The Standard Bearer* 93, no. 9 (February 1, 2017). *New in the upcoming Second Edition.*
 
 [^a1-bob-submit]: Brandan Kraft and Bob Higby, posts on the Pristine Grace forum, January 24, 2008, thread "Who was begotten of God?"; Bob Higby, post of February 4, 2004, thread "1644 Confession Its implications." *New in the upcoming Second Edition.*
+
+[^a1-brandan-coin]: Brandan Kraft, "The Day You Were Converted," pristinegrace.org, July 15, 2019, https://www.pristinegrace.org/articles/1497. *New in the upcoming Second Edition.*
 
 [^a1-toplady-brutes]: Augustus Toplady, "Whether Unnecessary Cruelty to the Brute Creation Is Not Criminal?", a speech delivered at the Queen's Arms, Newgate Street, London. Reprinted at pristinegrace.org, https://www.pristinegrace.org/articles/19558. The later quotations in this section are from the same speech. *New in the upcoming Second Edition.*
 
