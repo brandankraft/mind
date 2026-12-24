@@ -615,6 +615,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Circular reasoning.** In the framework, not a logical fallacy but the inevitable shape of a system in which God is the substrate. Every chain of reasoning eventually leads back to God because He is the ground of all being. See Chapter 2.
 
+<!-- ED2:START -->
+
+**Circumcision.** The cutting of the foreskin, which God gave Abraham as the sign of His covenant (Genesis 17). It always pointed to something done to the heart: *"the LORD thy God will circumcise thine heart"* (Deuteronomy 30:6). Paul calls that *"the circumcision made without hands"* (Colossians 2:11). Many churches say that water baptism took its place as the sign. The framework says that the sign of the new covenant is the Spirit. See Abrahamic covenant, Infant baptism, Spirit baptism, and Chapter 22. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Civil law.** The judicial code given to national Israel. Like the ceremonial law, the framework denies it the status of a standing category the believer is partly under. It ended in Christ with the whole law. Questions of justice and government are handled under God's sovereignty over the nations (Genesis 9:6, Romans 13), not by reviving a Mosaic civil code. See Tripartite division of the law, Moral law, Ceremonial law, and Chapter 20 and Appendix A8.
 
 **Clarity of Scripture.** Also called perspicuity: the doctrine that Scripture is clear enough in what it requires that the plain reader can grasp it. The framework affirms it without flattening the canon, because clarity operates in degrees. The homologoumena announce themselves and interpret the antilegomena; the clear passages set the floor for the disputed ones. *"The entrance of thy words giveth light"* (Psalm 119:130) -- but the light lands on the reader whose boot parameters the Spirit has flashed. The text is clear; the unregenerate eye is not. See Homologoumena, Antilegomena, Self-authentication, Boot parameters, Chapter 26, and Appendix A1.
@@ -622,6 +628,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Clark, Gordon.** Twentieth-century Presbyterian presuppositionalist and supralapsarian logician, the framework's most-honored modern influence. Clark's axiom is epistemological -- the Bible is the Word of God -- where the framework's is ontological: all reality is a thought. Clark located the thought in logic; the framework locates it in a Person. Clark built a fortress; the framework builds a bridge. The author calls himself a Clarkian who went further down the same tracks, departing on the image of God (elect only), the third use of the law (rejected), and pre-propositional information. See Presuppositionalism, Rationalism, Pre-propositional information, Idealism, and Chapter 25 and Appendix I.
 
 **Classical apologetics.** The apologetic method that claims to follow evidence from neutral ground to God. The framework rejects neutral ground and holds that classical apologetics is dishonest about its own presuppositions. See Chapter 25.
+
+<!-- ED2:START -->
+
+**Clergy and laity.** The division of the church into ministers and ordinary members. The New Testament doesn't have it. Christ told His disciples, *"one is your Master, even Christ; and all ye are brethren"* (Matthew 23:8). Elders teach and care for the church, but they belong to the same family as everyone else, and nobody should be called Reverend. See Priesthood of believers, Elder, Two-class Christianity, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1560,6 +1572,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Gospel Standard Baptists.** The English Strict Baptists gathered around William Gadsby, J. C. Philpot and the magazine *The Gospel Standard*, begun in 1835. Their Articles of Faith deny duty faith and offers of grace and make the gospel, not the law, the believer's rule, and the framework agrees with them on all three. They also hold the whole race guilty of Adam's sin, and they reserve the gospel's invitations for sinners first made to feel their lost state, which puts a qualification back at the door. See Duty faith, Free offer, Hyper-Calvinism, Sensible sinner, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Gospelism.** The book's name for defending the gospel against the people who believe it. The Pharisee took the law and made it a fence, and the gospelist does the same thing with the gospel. He tests a brother by whether he can explain how salvation works, and there's always somebody who fails. The framework asks one thing: is he resting in Christ alone? See Gatekeeping, Heresy hunting, Shibboleth, Chapter 30, and Appendix N, Costume 3. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2647,6 +2665,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Natural law.** The tradition that a binding moral order is knowable by reason from nature, apart from special revelation. The framework treats natural law the way it treats all natural theology: the data is real, the autonomous use of it is not. Men know God and His decree, *"so that they are without excuse"* (Romans 1:20), but the natural man suppresses what he knows, so natural law indicts the conscience -- it does not supply a neutral platform for building ethics or proving God apart from the Word. The floor under morality is the Author, not autonomous reason. See General revelation, Natural revelation, Presuppositionalism, Noetic effects of sin, and Chapter 25.
 
+<!-- ED2:START -->
+
+**Natural man.** Paul's name for a person without the Spirit: he *"receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them"* (1 Corinthians 2:14). He may be kind, bright, and religious. A better argument won't change him, because the trouble is deeper than his thinking. Only the Spirit can reach it. See Total inability, Regeneration, Firmware, and Chapters 16 and 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Natural revelation.** See *General revelation*.
 
 **Natural selection.** The proposed mechanism by which differential survival shapes life. The framework rejects it as a generator of functional novelty and, following Hoffman against himself, as a trustworthy path to truth: if selection tuned our faculties for fitness and not for truth, the very mind theorizing about selection cannot be trusted. A mind can be trusted to reach truth only if a truthful Author aimed it at truth on purpose. See Evolution, Mutation, Hoffman, Donald, Interface Theory of Perception, and Chapter 3 and Appendix J.
@@ -2686,6 +2710,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Nestorius / Nestorianism.** Fifth-century Constantinopolitan patriarch (Nestorius) and the position associated with him (Nestorianism), denying that Mary is rightly called *Theotokos* (God-bearer) and tending to so separate the divine and human in Christ that the unity of the Person was lost. The heresy Cyril of Alexandria rose to defend the deity of Christ against, leading to the condemnation of Nestorianism at the Council of Ephesus in 431. The framework, in honoring Cyril's *mia* at the Person level, also rejects the Nestorian separation. See Cyril of Alexandria and Appendix A1.
+
+<!-- ED2:START -->
+
+**New birth.** Being born again, or born of the Spirit. Jesus told Nicodemus, *"Except a man be born again, he cannot see the kingdom of God"* (John 3:3). Nobody arranges his own birth, and nobody arranges this one. The Spirit does it when He pleases, and faith comes with it. The church calls it regeneration, and this book calls it the firmware flash. See Regeneration, Firmware flash, Conversion, and Chapter 16. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **New covenant.** The covenant of grace at its highest temporal resolution: the veil lifted, the Sinai works-overlay removed, the law written on the heart and the Spirit poured out. The framework denies it is new in substance -- the covenant of grace has saved the elect in every age since Adam -- and affirms it is new in clarity. *"A new heart also will I give you, and a new spirit will I put within you"* (Ezekiel 36:26). Not a different deal; the same grace, rendered without the shadow. See Covenant of grace, Old covenant, Progressive rendering, Spirit baptism, and Chapters 8 and 9.
 
@@ -2781,6 +2811,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Open theism.** The position (rejected) that God does not know the future exhaustively. Called "deism with anxiety." See Chapter 2.
 
+<!-- ED2:START -->
+
+**Operating system.** In a computer, the software that runs everything else out of sight. In this book it is the subconscious, the third of four layers in a person. It holds habits, feelings, and gut reactions, and it does most of the work without being noticed. The firmware beneath it is deeper, and that's where the old man and the new man are. A strong feeling can come from the operating system, so a feeling by itself doesn't prove that a man is born again. See Four-layer model, Firmware, Application layer, and Chapter 17. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Operational idealism.** The principle that the invisible is more real than the visible, applied as the operating system for daily life. The covenant precedes the ceremony. The regeneration precedes the faith. The substance precedes the formality. See Chapter 1 and Appendix J.
 
 <!-- ED2:START -->
@@ -2792,6 +2828,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Order of salvation.** See *Ordo salutis*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Ordination.** Appointing someone to serve a church, usually as an elder or a deacon. To ordain simply means to appoint. A local church can do it, and it gives a man work to do, not a higher rank or a special grace. The book also says that God *ordained* something, and there it means that He decreed it. See Laying on of hands, Elder, Deacon, Decree, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3079,6 +3121,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Prevenient grace.** The grace that precedes and prepares the way for saving grace. Rooted in the KJV's older sense of "prevent" as "to go before" (Psalm 59:10). Distinguished from the Arminian version: the framework affirms prevenient grace as particular to the elect, operating within the sovereign decree, preparing the vessel for effectual call without being saving in itself. Two sub-types: providential grace (ordering the affairs of the elect's life) and preparatory grace (preparing the soil before the seed falls). Don Fortner's formulation adopted. See Appendix A3.
 
+<!-- ED2:START -->
+
+**Priesthood of believers.** The teaching that every Christian is a priest and comes to God through Christ alone. Peter calls the whole church *"a royal priesthood"* (1 Peter 2:9). No believer needs another man to reach God for him. The Reformers recovered this, and the framework says that most Protestant churches still don't practice it, because one man does the speaking while everyone else listens. See Mediator, Sacerdotalism, Clergy and laity, and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Primary cause.** The classical doctrine, running from Aristotle's First Cause through Aquinas into the Reformed confessions, that God is the primary cause of all things while creatures operate as genuine secondary causes beneath Him -- the Westminster Confession's "liberty or contingency of second causes" (WCF 3.1). The framework rejects the picture's geometry, not God's primacy. A first cause stands at the head of a chain and hands motion down it; the Author does not stand in the chain at all. He thinks the chain. Causation itself is a feature of the rendering -- real within the story, authored from outside it. God is not the first domino. He is the Mind in which all the dominoes, and their falling, exist. See Secondary causes, Occasionalism, Authorship, Decree, and Chapters 5 and 14.
 
 **Privation theory of evil.** The doctrine, inherited from Plotinus through Augustine, that evil is not an authored thing but a *privation*, an absence or corruption of good, the way darkness is the absence of light. It is the mechanism by which the law of Plato keeps God from being the author of evil. The framework rejects it on the plain Hebrew of Isaiah 45:7, *"I make peace, and create evil"* -- evil is created (Hebrew *ra*), authored into the rendering for a named purpose, not a hole where good leaked out. See Law of Plato, Ra, and Appendix N.
@@ -3151,6 +3199,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Qumran.** The ruins near the Dead Sea where a strict Jewish community lived from about the second century before Christ until the Romans came. The Dead Sea Scrolls were found in caves close by, beginning in 1947. The community sang that God made the righteous and the wicked, each from the womb, and that justification belongs to Him. The framework takes them as witnesses that sovereign grace is older than Augustine or Calvin. See Dead Sea Scrolls, Essenes, Teacher of Righteousness, Chapter 9, and Appendix F. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Ra.** Hebrew word in Isaiah 45:7 translated "evil" in the KJV. God creates it. Newer translations soften it to "calamity" or "disaster," driven by Platonic assumptions, not the Hebrew. See Chapters 1 and 13.
 
 <!-- ED2:START -->
@@ -3188,6 +3242,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Redemption.** The atoning aspect that addresses bondage. Christ paid the ransom price to deliver the elect from the bondage of sin and the curse of the law. The kinsman-redeemer (*Goel*) of Chapter 9 is the substance Calvary rendered. See Chapter 15 and Appendix A1.
+
+<!-- ED2:START -->
+
+**Reformation.** The movement in the 1500s, led by Luther, Zwingli, and Calvin, that broke with Rome over how a sinner is made right with God. It gave the church back Scripture alone, faith alone, grace alone, Christ alone, and glory to God alone. The framework is grateful for it and says that it stopped too soon. Most of the Reformers kept the law as a rule of life, and the churches after them made their confessions into a new tradition. This book calls for the Reformation to continue: keep what the Reformers recovered, test everything by Scripture, this book included, and go on until the church is back to what the apostles taught. See Five solas, Luther, Calvin, Third use of the law, *Semper reformanda*, and Appendix M. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Regeneration.** The Spirit's act of overwriting the corrupt firmware. The firmware flash. It comes before faith, but so close to it that nobody can pinpoint where one ends and the other begins. The person can't say when it happened or how, but he knows who did it. See Chapters 15 and 16 and Appendix A4.
 
@@ -3953,6 +4013,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Unforgivable sin.** Blasphemy against the Holy Ghost, which Christ said *"shall not be forgiven unto men"* (Matthew 12:31). The framework takes it as the reprobate's final rejection of what the Spirit says about Christ. No child of God can commit it. If you're afraid that you have, the fear is a good sign, because a man who has done it doesn't care. See Sin unto death, Assurance, Reprobation, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Unio mystica.** Latin, "mystical union." See *Mystical union*. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3972,6 +4038,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Univocal knowledge.** Knowledge of a revealed truth that is the same as God's knowledge of it at that point, though He knows infinitely more. Cornelius Van Til taught that our knowledge is only analogical, coinciding with God's at no single point, and so must be paradoxical. Gordon Clark and Robert Reymond held the univocal view, and the framework stands with them: truth is the same for God and man. See Paradox theology, Van Til, Cornelius, Clark, Gordon, Reymond, Robert L., and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Unregenerate.** Not born again. See Natural man. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
