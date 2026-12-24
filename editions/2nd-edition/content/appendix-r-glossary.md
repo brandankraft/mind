@@ -23,6 +23,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Accountability (distinguished from responsibility).** The doctrine that sinners are answerable to God for their sin and rebellion, but are not duty-bound to savingly believe a gospel that was never intended for them. See Chapter 19.
 
+<!-- ED2:START -->
+
+**Act and potency.** Aristotle's way of explaining change. An acorn is an oak in potency, and the grown tree is an oak in act. Thomas Aquinas built much of his theology on it. The framework says that it describes how things look from inside time. God doesn't see an acorn that might become an oak. He sees the whole story, and nothing in His mind is only a possibility. See *Actus purus*, Aquinas, Thomas, Aristotle / Aristotelianism, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Active obedience.** Christ's perfect obedience to the Father's will across His entire life under the law, not merely His death. This obedience is imputed to the elect as the positive righteousness required by the law's "do this and live." It is far more than law-keeping. It takes in His faithfulness to the covenant of redemption and His obedience to the Father in everything, and it is counted to the elect as the righteousness of God Himself. See Chapter 15 and Appendix A1. *Revised in the upcoming Second Edition.*
 
 <!-- ED2:START -->
@@ -231,6 +237,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Apostles' Creed.** A short confession that many churches say together on Sundays. The apostles didn't write it. It grew out of the questions the church at Rome asked people at their baptism, and it reached its present form some centuries later. The framework can say nearly all of it gladly, and it explains the line *"he descended into hell"* by the cross. See Creed, Descent into hell, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Apostolic succession.** The teaching that the apostles' authority has come down through an unbroken line of bishops, each ordained by the one before, and that a church outside the line has no true ministry. Rejected. What Paul handed on was what he had taught (2 Timothy 2:2), and the church still has it in the apostles' word. Christ made Paul an apostle without any man in between. God keeps a remnant Himself, and every believer is as near to Him as Peter was. The Baptist form of the same idea, a line of true churches back to the beginning, is rejected too. See Apostle, Keys of the kingdom, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -363,6 +375,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Belgic Confession.** A Reformed statement of faith from 1561, written mostly by Guido de Brès, who was hanged for his faith six years later. It says that a true church has three marks: the pure preaching of the gospel, the right use of the sacraments, and discipline. The framework names two, the gospel and love. See Creed, Church discipline, *Ekklesia*, and Chapter 23. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Bell's Theorem.** The 1964 proof by physicist John Stewart Bell that no theory can be simultaneously local (no faster-than-light influence), realist (particles carry definite properties independent of measurement), and measurement-independent (the experimenter's choice uncorrelated with the system). Bell-test experiments (Clauser, Aspect, and the loophole-free tests honored with the 2022 Nobel Prize) violate the inequality, ruling out local realism. The framework reads this as the death of materialism's home assumption, not its own: realism it never held, locality it dissolves through the no-gap (entangled particles are one thought rendered in two places), and measurement independence it denies because every "choice" is authored. The result is consonance with operational idealism, not proof of it. See Local realism, Entanglement, Observer effect, and Appendix H.
 
 <!-- ED2:START -->
@@ -440,6 +458,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Boethius.** Roman statesman and Christian philosopher (c. 480-524), steeped in Plato and Aristotle. He set sempiternity, time that never stops, beside eternity, God's unmoving present, and he called eternity "the possession of endless life whole and perfect at a single moment." See Sempiternal, Eternality, and Chapter 2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Book of Common Prayer.** The worship book of the Church of England, written mostly by Thomas Cranmer and first published in 1549. English weddings still use its words. *"Till death us depart"* came through it from an older Latin and English service, and the framework says that the phrase comes from Plato's side of the family and not from Scripture. See Cranmer, Thomas, Sarum Use, Till death do us part, and Appendix N, Costume 22. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -555,6 +579,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Category error.** Treating one kind of thing as if it were another, like asking what color Tuesday is. The book uses it for old arguments that have a mistake buried in the question. East and West fought over whether the Spirit comes from the Father or from both the Father and the Son. The framework says that He doesn't get His being from anybody, so there was nothing to fight about. See Filioque, Logic, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Ceremonial law.** The sacrifices, priesthood, dietary rules, and festal regulations of Sinai. The framework grants that they are fulfilled in Christ but refuses to treat "ceremonial" as a separate tier the believer is selectively freed from. It was part of the one Sinai works-overlay and ended with all the rest when Christ fulfilled every jot and tittle. See Tripartite division of the law, Moral law, Civil law, Covenant of works, and Chapters 8 and 20.
 
 **Ceremony.** The visible, temporal expression of an invisible, eternal reality. The wedding is the ceremony of the marriage. The cross is the ceremony of justification. Water baptism is the ceremony of Spirit baptism. The substance always precedes the ceremony. See Chapter 10.
@@ -594,6 +624,12 @@ This glossary defines the key terms used throughout this book, including both tr
 **Chaver.** Hebrew term in Malachi 2:14 naming the wife as *covenant companion*. The word denotes one bound together in the deepest covenantal sense, stronger than *soul mate*. See Covenant companion, Chapter 29, and Appendix A6.
 
 **Cheung, Vincent.** Contemporary Clarkian rationalist and occasionalist, the one prior published writer to affirm outright that God is the author of sin and to dismiss the author/cause distinction as wordplay (*The Author of Sin*, 2014). He reasons from occasionalism within Clark's scripturalism while retaining the traditional fall narratives for Satan and Adam. The framework honors the candor, arrives by ontology instead, and follows the proposition all the way down. See Occasionalism, Clark, Gordon, and Appendix I.
+
+<!-- ED2:START -->
+
+**Chicago Statement.** A statement by evangelical leaders in 1978 that the Bible, as first written, has no errors. R. C. Sproul helped lead the work. The framework affirms inerrancy too, and it rests the case on who wrote the Bible more than on careful definitions. See Inerrancy, Self-authentication, Sproul, R. C., and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -1219,6 +1255,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Esse est percipi.** Latin, "to be is to be perceived." Bishop Berkeley's saying that things exist because a mind sees them, and that God sees everything. The framework agrees that nothing exists apart from God's mind. It says more than Berkeley did: a thing exists because God *means* it, and He means it in love. See Berkeley, George, Operational idealism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Essence and energies.** The distinction Gregory Palamas drew in the fourteenth century, now standard in Eastern Orthodox teaching. God's essence can never be known or shared, but His uncreated energies, His grace and His light, are truly shared with the saints, and the distinction keeps theosis from teaching that a man becomes God. The framework rejects the scheme as a Platonic ladder of participation between a remote God and His creatures. Every creature is already a thought in God's mind, *"For in him we live, and move, and have our being"* (Acts 17:28), and the saint is joined to Christ without ever becoming God. See Theosis (deification), Hesychasm, Platonic floor, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1348,6 +1390,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Fall, the.** Adam and Eve's first sin, and what came of it (Genesis 3). Most Christians teach that Adam was righteous and ruined it. The framework teaches that God made him with a nature that would sin, and the garden showed what he was. It didn't surprise God, because the Lamb was *"slain from the foundation of the world"* (Revelation 13:8). Then thorns, pain, and death came into the world, and so did the first promise of Christ. See Adam created sinful (not righteous), Common fall, Rendering downgrade, Chapters 3 and 11, and Appendix A1. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Falsifiability.** Whether a claim could be proved wrong by some possible evidence. Critics say that presuppositional apologetics fails this test, because it explains every objection by the objector's starting point. The framework answers that everybody has a starting point he can't prove, and that Scripture tells us ahead of time that the natural man won't receive this one. See Presuppositionalism, Circular reasoning, Natural man, and Chapter 25. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1493,6 +1541,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Form of the Good.** In Plato, the highest reality, from which everything else gets its truth and worth. It is perfect, and it doesn't know you or love you. The framework says that Christian teachers borrowed it to describe God, and that it's why many people think God has to love everyone in the same way. The God of Scripture is a Person, and He loves His own. See Plato, Theory of Forms, Law of Plato, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Formal equivalence.** The translation philosophy that renders the original text word-for-word into the target language as far as the target language allows, preserving wording and syntax. Examples include the KJV and the NASB. The framework holds this philosophy as differently faithful, not more faithful, than dynamic equivalence, and commends reading both together. See Appendix A1.
 
 **Four-layer model.** The framework's model of the human mind: (1) hardware (brain), (2) firmware (boot parameters/presuppositions beneath awareness), (3) operating system (the subconscious mind, which generates feelings and pre-propositional information), (4) application layer (conscious mind/thinking about thinking). See Chapter 17.
@@ -1594,6 +1648,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Generational curse.** The teaching that a Christian can be under a curse, or a spirit, handed down from his ancestors until somebody breaks it. The framework rejects it. God told Israel that the son doesn't bear the iniquity of the father (Ezekiel 18:20), and Christ was made a curse for His people (Galatians 3:13). Habits and weaknesses do run in families, in the operating system and the hardware, but firmware isn't inherited. See Inherited guilt, Firmware, Curse of the law, and Appendix A2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Geneva Bible.** An English Bible made by exiles in Geneva and published in 1560. It was the first complete English Bible with numbered verses, it was full of Calvinist notes, and the Pilgrims brought it to America. The framework takes it as one good translation in a long line. See Bible translations, *Textus Receptus*, Calvin, John, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1753,6 +1813,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Hamartiology.** The doctrine of sin. The framework holds that man is authored sinful rather than fallen from a neutral start, that every sin stands the same distance from grace, though God weighs some heavier than others, and that sin is a real authored thing, not a mere privation. See Total inability, Adam created sinful (not righteous), Privation theory of evil, Mass of sin, and Chapters 11 and 14.
 
+<!-- ED2:START -->
+
+**Hard problem of consciousness.** The question of why there is anything it's like to be you. Science can map what a brain does and still can't say why anyone is home. The name comes from the philosopher David Chalmers. The framework says that the question is hard only if matter comes first. If mind comes first, then the thing to explain is matter, and it is something God thinks. See Consciousness, Materialism, Operational idealism, and Appendix J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Hardware interrupt.** A moment when the Holy Spirit bypasses the normal firmware/OS pathway and communicates directly to the conscious mind. The "tug on the leash." One of three channels to the conscious mind. See Chapter 17.
 
 <!-- ED2:START -->
@@ -1787,11 +1853,23 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Hegeomai.** Greek word translated "rule" in Hebrews 13:17. It means to lead or guide, not to command or exercise institutional authority. See Chapter 23.
 
+<!-- ED2:START -->
+
+**Heidelberg Catechism.** A Reformed book of questions and answers from 1563. The first one asks what your only comfort is in life and in death, and the answer is that you belong to Jesus Christ. The framework loves that answer, and it parts with the catechism where it puts the Ten Commandments back over the believer. See Creed, Third use of the law, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Helel.** Hebrew word in Isaiah 14:12, meaning "shining one." A title for the king of Babylon, not a proper name for a pre-temporal angel. The Lucifer myth is built on decontextualized reading. See Chapter 13.
 
 <!-- ED2:START -->
 
 **Hell.** See *Gehenna*, *Hades*, *Sheol*, *Tartarus*, and Eternal conscious torment (ECT). *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Helvetic Consensus.** A Swiss Reformed statement of 1675 against the teaching of Moïse Amyraut, who said that God first planned a salvation for everybody on condition of faith. The framework agrees with it that Christ died for the elect alone. See Amyraldianism, Particular redemption, and Chapter 19. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2569,6 +2647,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Marrow of Modern Divinity.** An English book of 1645 about law and grace. When it was reprinted in Scotland, the church's General Assembly condemned it in 1720, partly for telling preachers to say to every man, "Christ is dead for him." The framework agrees with the Assembly about that sentence. See Marrow Men, Free offer, Particular redemption, and Chapter 19. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Marx, Karl.** German philosopher (1818-1883) and the father of communism. His famous sentence sounds like Acts 2, and the framework says that he "wanted Jerusalem without Pentecost." See Stewardship and Appendix A8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2896,6 +2980,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Nietzsche, Friedrich.** German philosopher (1844-1900), a pastor's son who gave up the faith. He saw that a man who gives up God gives up Christian morality with Him, and he called Christianity "Platonism for the 'people.'" The framework agrees with him about the Platonism, and it answers that he threw out Christ along with the costume. The author feels sorrow for him. See Atheism, Platonic floor, Chapter 25, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Nihilism.** The belief that nothing means anything. If matter is all there is, then love is chemistry, and the universe won't remember any of us. The framework says that nothing is without meaning, because everything that exists is a thought that God is thinking on purpose. See Materialism, Nietzsche, Friedrich, The sentence, and Chapter 1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3253,6 +3343,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Pou sto.** Greek, "a place to stand." Archimedes said that if he had one, he could move the earth with a lever. Van Til used it for the starting point that every system of thought needs, and he said that Scripture is the only one that holds. See Van Til, Cornelius, Presuppositionalism, A priori / A posteriori, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Poythress, Vern.** American New Testament scholar (born 1946) who has written that the laws of nature are God's speech. He leaned toward this book's floor and never said that the physical world is a rendering of God's thought. See Information theory, Operational idealism, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3515,6 +3611,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Relativism.** The belief that there's no truth, only your truth and mine. People sometimes hear it in this book because the author calls men brothers who disagree with him. He means the opposite. There is one truth, God's own thought, and a doctrine is right or wrong as it matches it. A man can describe it badly and still belong to Christ. See Doctrinal regeneration, Discernment, Chapter 30, and Appendix O. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Relics.** The bodies, bones and belongings of saints, kept and venerated by Rome, the Eastern Orthodox, and the Copts and the other Oriental churches. The framework rejects the veneration of relics as the visible standing in for the invisible. When Israel burned incense to the brass serpent that Moses made, Hezekiah broke it in pieces and called it *"Nehushtan"* (2 Kings 18:4), a thing of brass, although God Himself had commanded it to be made. See Icon, Veneration, Canonization, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3716,6 +3818,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Schaeffer, Francis.** American Presbyterian pastor (1912-1984) and founder of L'Abri. He said that men can have true knowledge without having exhaustive knowledge, and the framework agrees. See Univocal knowledge and Chapter 25. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Schleitheim Confession.** Seven articles that the Swiss Anabaptists agreed on in 1527. They taught baptism for believers only, and they refused to take up the sword or to swear an oath. Michael Sattler, who led the meeting, was burned to death that same year. The framework honors their courage and doesn't agree that a Christian may never take an oath. See Anabaptists, Pacifism, Infant baptism, and Appendix A8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3943,6 +4051,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Smalcald Articles.** A statement of faith that Martin Luther wrote in 1537 to show what Lutherans could never give up. He said that everything stands on one article, that Christ alone makes sinners righteous. It also calls Mary ever virgin, which the foreword to this book points out. See Luther, Martin, Lutheran, Perpetual virginity of Mary, and Appendix I. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Socinianism.** The sixteenth-century anti-Trinitarian movement that denied the deity of Christ, the Trinity, and penal substitution. Rejected on every count. The framework affirms the triune God, the eternal deity of the Son, and the cross as real penal substitution -- the blood satisfaction that turned away the Father's wrath for the elect. See Trinity, Penal substitutionary atonement, Propitiation, Arius / Arianism, and Chapters 6 and 15 and Appendix A1.
 
 <!-- ED2:START -->
@@ -4058,6 +4172,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Swindoll, Charles.** American pastor and radio preacher (born 1934), heard on *Insight for Living* since 1979. The author grew up listening to him in the car with his mother. The framework rejects his dispensationalism and thanks God for his tenderness, which set the author's boot parameters and beats underneath Chapter 30. See Boot parameters, Dispensationalism, the Preface, and Chapter 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Syllogism.** An argument in three steps: all men die, Socrates is a man, so Socrates will die. If the first two are true, the third has to be. The framework uses them freely, because God doesn't contradict Himself. It also knows their limits. As Chapter 25 says, "no syllogism ever went to a cross." See Logic, Clark, Gordon, Implication, and Chapter 25. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
