@@ -803,13 +803,13 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Christmas.** The day many Christians keep for the birth of Christ. Some believers call it pagan and others treasure it. The framework leaves it to conscience: *"Let every man be fully persuaded in his own mind"* (Romans 14:5). The sin is in judging a brother over it. See Liberty (Christian), Conscience, Shadow of things to come, Christmas tree, and Chapter 21. *New in the upcoming Second Edition.*
+**Christmas.** The day many Christians keep for the birth of Christ. Some believers call it pagan and others treasure it. The framework leaves it to conscience: *"Let every man be fully persuaded in his own mind"* (Romans 14:5). The sin is in judging a brother over it. See Liberty (Christian), Conscience, Shadow of things to come, Christmas tree, Nativity scene, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 <!-- ED2:START -->
 
-**Christmas tree.** An evergreen, real or fake, decorated for Christmas. Some believers say that Jeremiah 10 forbids it. The framework says that Jeremiah was describing a wooden idol, carved, covered with gold, and prayed to, and that a decorated tree isn't one. Having a tree or not having one is a matter of conscience. See Christmas, Idolatry, Conscience, Liberty (Christian), Puritans, and Chapter 21. *New in the upcoming Second Edition.*
+**Christmas tree.** An evergreen, real or fake, decorated for Christmas. Some believers say that Jeremiah 10 forbids it. The framework says that Jeremiah was describing a wooden idol, carved, covered with gold, and prayed to, and that a decorated tree isn't one. Having a tree or not having one is a matter of conscience. See Christmas, Idolatry, Conscience, Liberty (Christian), Puritans, Nativity scene, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -975,7 +975,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Conscience.** The decisive arbiter in the space Scripture leaves open. In matters of liberty -- holy days, dress, food, the marriage bed -- *"let every man be fully persuaded in his own mind"* (Romans 14:5), and *"he that doubteth is damned if he eat"* (Romans 14:23). Conscience binds the individual but does not manufacture universal law: the framework refuses to bind what Scripture did not bind and refuses to bless what Scripture condemns. Against the state, conscience overrides submission where the government commands what God forbids (Acts 5:29). The law is not the believer's rule; the indwelling Spirit is the inward rule the external law could never be. See Liberty (Christian), Antinomianism, Sola Scriptura, Sign of the cross, and Chapters 20 and 21 and Appendix A7.
+**Conscience.** The decisive arbiter in the space Scripture leaves open. In matters of liberty -- holy days, dress, food, the marriage bed -- *"let every man be fully persuaded in his own mind"* (Romans 14:5), and *"he that doubteth is damned if he eat"* (Romans 14:23). Conscience binds the individual but does not manufacture universal law: the framework refuses to bind what Scripture did not bind and refuses to bless what Scripture condemns. Against the state, conscience overrides submission where the government commands what God forbids (Acts 5:29). The law is not the believer's rule; the indwelling Spirit is the inward rule the external law could never be. See Liberty (Christian), Antinomianism, Sola Scriptura, Sign of the cross, Nativity scene, and Chapters 20 and 21 and Appendix A7.
 
 **Conscious Realism.** Donald Hoffman's positive theory that consciousness, not matter, is the ground floor of reality, and that the physical world is derived from a network of interacting "conscious agents." The framework agrees that consciousness is fundamental and matter derived, and parts ways at the exit: Hoffman's ground is impersonal and finite minds are fragments of it, where the framework's ground is the personal Author and we are thoughts distinct from Him. See Hoffman, Donald, Interface Theory of Perception, Pantheism, and Appendix J.
 
@@ -1098,6 +1098,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Critical text.** The reconstructed Greek New Testament based on older manuscripts discovered since the nineteenth century (represented by the Nestle-Aland and United Bible Societies editions). The framework holds that the Author preserved His Word across both the critical-text manuscript family and the Textus Receptus family, and that elevating either tradition to the status of THE Text runs the Platonic one-Form move diagnosed in Appendix N Costume 23. See Appendix A1 and Appendix N Costume 23.
+
+<!-- ED2:START -->
+
+**Cross (as a symbol).** A cross worn on a necklace, hung on a wall, or set on a steeple. The framework says that it isn't sin and isn't holy. It is a picture that points to what Christ finished. Kneeling to it or kissing it to get closer to God is a different thing. The author leans toward doing without one and won't judge the person who has one. See Sign of the cross, Conscience, Liberty (Christian), Idolatry, Nativity scene, Chapter 21, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -2035,7 +2041,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Gatekeeping.** The practice of standing at the door of fellowship and deciding who belongs to Christ based on doctrinal vocabulary rather than fruit. Distinguished from heresy hunting (which is offensive -- going out to find error) in that gatekeeping is defensive -- controlling who gets in. The framework rejects both. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. The Spirit has root access. The gatekeeper does not. See Heresy hunting, Shibboleth, *Doctrinal regeneration*, Tolerant Calvinist, Chapter 30, and Appendix A10.
+**Gatekeeping.** The practice of standing at the door of fellowship and deciding who belongs to Christ based on doctrinal vocabulary rather than fruit. Distinguished from heresy hunting (which is offensive -- going out to find error) in that gatekeeping is defensive -- controlling who gets in. The framework rejects both. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. The Spirit has root access. The gatekeeper does not. See Heresy hunting, Shibboleth, *Doctrinal regeneration*, Tolerant Calvinist, Nativity scene, Chapter 30, and Appendix A10.
 
 <!-- ED2:START -->
 
@@ -2595,7 +2601,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Icon.** A painted image of Christ, Mary or a saint, venerated in Eastern Orthodox worship and by the Copts, Ethiopians and the other Oriental churches. The Second Council of Nicaea (787) defended icons, and the Orthodox still celebrate their restoration in 843 as the Triumph of Orthodoxy. The framework rejects the veneration. The commandment forbids more than making the image: *"Thou shalt not bow down thyself to them, nor serve them"* (Exodus 20:5). An icon treated as a window to heaven is a rendering standing in for the substance, and Christ will be worshipped in spirit and in truth. See Veneration, Relics, Eastern Orthodox Church, Genuflection, and Appendix A5. *New in the upcoming Second Edition.*
+**Icon.** A painted image of Christ, Mary or a saint, venerated in Eastern Orthodox worship and by the Copts, Ethiopians and the other Oriental churches. The Second Council of Nicaea (787) defended icons, and the Orthodox still celebrate their restoration in 843 as the Triumph of Orthodoxy. The framework rejects the veneration. The commandment forbids more than making the image: *"Thou shalt not bow down thyself to them, nor serve them"* (Exodus 20:5). An icon treated as a window to heaven is a rendering standing in for the substance, and Christ will be worshipped in spirit and in truth. See Veneration, Relics, Eastern Orthodox Church, Genuflection, Cross (as a symbol), and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2603,7 +2609,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Idolatry.** Worshipping anything in the place of God. It may be a statue, and it may be money, a preacher, or a system of doctrine. John ended his letter with it: *"Little children, keep yourselves from idols"* (1 John 5:21). See Worship, Icon, Veneration, Christmas tree, and Chapter 19. *New in the upcoming Second Edition.*
+**Idolatry.** Worshipping anything in the place of God. It may be a statue, and it may be money, a preacher, or a system of doctrine. John ended his letter with it: *"Little children, keep yourselves from idols"* (1 John 5:21). See Worship, Icon, Veneration, Christmas tree, Nativity scene, Cross (as a symbol), and Chapter 19. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3167,7 +3173,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, Sign of the cross, Christmas tree, and Chapter 21.
+**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, Sign of the cross, Christmas tree, Cross (as a symbol), and Chapter 21.
 
 <!-- ED2:START -->
 
@@ -3650,6 +3656,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Nash, Ronald H.** American evangelical philosopher (1936-2006) who edited *The Philosophy of Gordon H. Clark*. He told his students that Clark was an idealist in Berkeley's line and that he kept it out of print. His testimony is secondhand, and it is the best evidence that Clark had privately taken the step this book takes in the open. See Clark, Gordon, Berkeley, George, Operational idealism, and Appendices I and J. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Nativity scene.** Figures of Mary, Joseph, the shepherds, and the baby Jesus, set out at Christmas. Some believers call it idolatry. The framework says that the commandment forbids bowing down to an image (Exodus 20:5), and that a nativity scene only tells the story in Luke 2. Having one or not having one is a matter of conscience, and nobody can judge a man's heart by his yard. See Christmas, Christmas tree, Idolatry, Conscience, Cross (as a symbol), and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4589,7 +4601,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Relics.** The bodies, bones and belongings of saints, kept and venerated by Rome, the Eastern Orthodox, and the Copts and the other Oriental churches. The framework rejects the veneration of relics as the visible standing in for the invisible. When Israel burned incense to the brass serpent that Moses made, Hezekiah broke it in pieces and called it *"Nehushtan"* (2 Kings 18:4), a thing of brass, although God Himself had commanded it to be made. See Icon, Veneration, Canonization, Sacramentals, and Appendix A5. *New in the upcoming Second Edition.*
+**Relics.** The bodies, bones and belongings of saints, kept and venerated by Rome, the Eastern Orthodox, and the Copts and the other Oriental churches. The framework rejects the veneration of relics as the visible standing in for the invisible. When Israel burned incense to the brass serpent that Moses made, Hezekiah broke it in pieces and called it *"Nehushtan"* (2 Kings 18:4), a thing of brass, although God Himself had commanded it to be made. See Icon, Veneration, Canonization, Sacramentals, Cross (as a symbol), and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5027,7 +5039,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Sign of the cross.** Tracing a cross on the forehead, or from the forehead to the chest and shoulders. Tertullian described it around the year 200 and said that no Scripture commands it. Luther kept it, and the Puritans wanted it out of baptism. The framework leaves it to conscience and says that it has no power to bless or protect anyone. The cross it points to has already done everything. See Conscience, Liberty (Christian), Ceremony, Tertullian, Genuflection, Holy water, and Chapter 10. *New in the upcoming Second Edition.*
+**Sign of the cross.** Tracing a cross on the forehead, or from the forehead to the chest and shoulders. Tertullian described it around the year 200 and said that no Scripture commands it. Luther kept it, and the Puritans wanted it out of baptism. The framework leaves it to conscience and says that it has no power to bless or protect anyone. The cross it points to has already done everything. See Conscience, Liberty (Christian), Ceremony, Tertullian, Genuflection, Holy water, Cross (as a symbol), and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5623,7 +5635,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Veneration.** The honor that Rome, the Eastern Orthodox and the Oriental churches give to saints, relics and icons, which they distinguish from worship. In the language of the medieval schools, *latria* is the worship due to God alone, *dulia* is the honor given to saints, and *hyperdulia* is the higher honor given to Mary. The framework rejects the distinction. Scripture knows of no bowing before an image that is not worship (Exodus 20:5), and when Cornelius fell at Peter's feet, Peter lifted him up and said, *"Stand up; I myself also am a man"* (Acts 10:26). See Icon, Relics, Intercession of the saints, Genuflection, and Appendix A5. *New in the upcoming Second Edition.*
+**Veneration.** The honor that Rome, the Eastern Orthodox and the Oriental churches give to saints, relics and icons, which they distinguish from worship. In the language of the medieval schools, *latria* is the worship due to God alone, *dulia* is the honor given to saints, and *hyperdulia* is the higher honor given to Mary. The framework rejects the distinction. Scripture knows of no bowing before an image that is not worship (Exodus 20:5), and when Cornelius fell at Peter's feet, Peter lifted him up and said, *"Stand up; I myself also am a man"* (Acts 10:26). See Icon, Relics, Intercession of the saints, Genuflection, Cross (as a symbol), and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

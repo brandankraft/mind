@@ -188,6 +188,30 @@ If your conscience won't let you have one, don't. If you've got one, enjoy it. A
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Nativity Scenes and Crosses" section, added in the Second Edition, December 2026 -->
+
+## On Nativity Scenes and Crosses
+
+*This section is new in the upcoming Second Edition.*
+
+**"A believer wouldn't have that in his yard."**
+
+I once heard a preacher say from the pulpit that he'd thought his neighbor was a believer. Then he drove by the man's house and saw a nativity scene in the yard.
+
+Think about that neighbor. All he did was put Luke 2 in his front yard. There was a manger, some shepherds, and a mother with her baby, and a man driving by decided that he was lost. Nobody prays to the baby in the hay. He's there to tell the story.
+
+The verse that people use is Exodus 20:4, *"Thou shalt not make unto thee any graven image."* The next verse tells you what God is forbidding: *"Thou shalt not bow down thyself to them, nor serve them"* (20:5). Five chapters later He told Moses, *"And thou shalt make two cherubims of gold"* (25:18). If making the thing were the sin, God ordered one for His own mercy seat.
+
+The brass serpent shows both sides of it. God told Moses to make it (Numbers 21:8), and nobody sinned by looking at it. Hundreds of years later Hezekiah broke it in pieces, because by then the children of Israel *"did burn incense to it"* (2 Kings 18:4). It was the same piece of brass. What changed was what people did with it. If a man kneels to a crucifix or kisses it to get closer to God, I'd tell him what Hezekiah told Israel. But nobody burns incense to a plastic shepherd.
+
+I haven't always been this easy about it. In 2002 I told a man on the forum that I was *"against making graven images (like crosses)."*[^c21-brandan-crosses] I still lean toward no for myself, and I give my reasons in Appendix A5. But that's my lean, and I won't make it your rule.
+
+I had started asking a better question by 2024: *"When you see a woman with a cross on a necklace around her neck, do you automatically think she's an idolator?"*[^c21-brandan-necklace] You can't tell by looking. Israel nearly went to war once over an altar that turned out to be a memorial, and all they had to do was ask (Chapter 30). *"For man looketh on the outward appearance, but the LORD looketh on the heart"* (1 Samuel 16:7). You surely can't see it from the road.
+
+So wear the cross or don't. Put up the manger or leave it in the attic. *"Who art thou that judgest another man's servant? to his own master he standeth or falleth"* (Romans 14:4).
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Halloween and Santa Claus" section, added in the Second Edition, December 2026 -->
 
 ## On Halloween and Santa Claus
@@ -432,6 +456,10 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c21-strasbourg]: Cyril Martindale, "Christmas," *The Catholic Encyclopedia*, vol. 3 (New York: Robert Appleton, 1908), https://www.newadvent.org/cathen/03724b.htm. Martindale thinks that the custom grew out of older pagan greenery, but he gives no mention of a tree before this one. *New in the upcoming Second Edition.*
 
 [^c21-brandan-tree]: Brandan Kraft, posts on the Pristine Grace forum, December 5, 2005, thread "Christmas," and December 20, 2006, thread "Christmas celebrating." *New in the upcoming Second Edition.*
+
+[^c21-brandan-crosses]: Brandan Kraft, post on the Pristine Grace forum, March 27, 2002, thread "The Nature of the Divine." *New in the upcoming Second Edition.*
+
+[^c21-brandan-necklace]: Brandan Kraft, "Be a Careful Judge," pristinegrace.org, July 12, 2024. *New in the upcoming Second Edition.*
 
 [^c21-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the Pristine Grace forum on July 27, 2005. *New in the upcoming Second Edition.*
 

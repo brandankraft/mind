@@ -135,9 +135,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 17:15 - App. A1
 - Exodus 18:14-17 - App. A5 (Ed. 2)
 - Exodus 18:18 - App. A5 (Ed. 2)
-- Exodus 20:4 - App. A5
+- Exodus 20:4 - Ch. 21 (Ed. 2), App. A5
 - Exodus 20:4-5 - App. N (Ed. 2)
-- Exodus 20:5 - App. A2 (Ed. 2)
+- Exodus 20:5 - Ch. 21 (Ed. 2), App. A2 (Ed. 2)
 - Exodus 20:12 - App. A5 (Ed. 2), App. A7 (Ed. 2)
 - Exodus 20:13 - App. A8 (Ed. 2)
 - Exodus 20:15 - App. A8 (Ed. 2)
@@ -150,6 +150,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 22:23 - Ch. 14
 - Exodus 23:5 - App. A1 (Ed. 2)
 - Exodus 23:12 - App. A1 (Ed. 2)
+- Exodus 25:18 - Ch. 21 (Ed. 2)
 - Exodus 31:3-5 - App. N (Ed. 2)
 - Exodus 31:3-4 - App. A4 (Ed. 2)
 - Exodus 32:2 - App. A5 (Ed. 2)
@@ -187,7 +188,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Numbers 16:2 - App. A5 (Ed. 2)
 - Numbers 16:10 - App. A5 (Ed. 2)
 - Numbers 21:4-9 - Ch. 9
-- Numbers 21:8 - Ch. 9
+- Numbers 21:8 - Ch. 9, Ch. 21 (Ed. 2)
 - Numbers 21:8-9 - App. A1 (Ed. 2)
 - Numbers 22:28 - App. A9
 - Numbers 22:32 - App. A1 (Ed. 2)
@@ -272,7 +273,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Samuel 15:29 - App. A1 (Ed. 2)
 - 1 Samuel 15:35 - App. A1 (Ed. 2)
 - 1 Samuel 16:2 - App. A8 (Ed. 2)
-- 1 Samuel 16:7 - Ch. 30 (Ed. 2)
+- 1 Samuel 16:7 - Ch. 21 (Ed. 2), Ch. 30 (Ed. 2)
 - 1 Samuel 16:14 - Ch. 13, Ch. 17 (Ed. 2)
 - 1 Samuel 16:23 - Ch. 17 (Ed. 2)
 - 1 Samuel 18:11 - Ch. 17 (Ed. 2)
@@ -325,6 +326,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 2 Kings 6:17 - App. A2 (Ed. 2)
 - 2 Kings 6:18 - App. A8 (Ed. 2)
 - 2 Kings 14:6 - Ch. 11
+- 2 Kings 18:4 - Ch. 21 (Ed. 2)
 - 2 Kings 18:27 - Ch. 21 (Ed. 2)
 - 2 Kings 20:7 - App. A7 (Ed. 2)
 - 2 Kings 21:20-24 - Ch. 12 (Ed. 2)
@@ -1504,7 +1506,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 13:4 - App. A8
 - Romans 13:10 - Ch. 20 (Ed. 2), App. A8 (Ed. 2)
 - Romans 14:1 - App. I (Ed. 2)
-- Romans 14:4 - Ch. 30, App. A10, App. N (Ed. 2), App. A8 (Ed. 2)
+- Romans 14:4 - Ch. 21 (Ed. 2), Ch. 30, App. A10, App. N (Ed. 2), App. A8 (Ed. 2)
 - Romans 14:5 - Ch. 10 (Ed. 2), Ch. 22 (Ed. 2), App. A5 (Ed. 2), App. A7
 - Romans 14:5-6 - Ch. 21
 - Romans 14:9 - Ch. 19

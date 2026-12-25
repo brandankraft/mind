@@ -1058,6 +1058,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Creeds and confessions (unsigned)** -- App. A5, App. O
 
+- **Crosses, worn or displayed (liberty of conscience)** -- Ch. 21, App. A5
+
 - **Death with dignity movement (rejected)** -- App. A7
 
 - **Degrees of reward in heaven (rejected, Christ is the reward)** -- App. A3, App. A6
@@ -1155,6 +1157,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Music in worship** -- App. A5
 
 - **Mysticism** -- App. G, App. J
+
+- **Nativity scenes (telling the story, not idolatry)** -- Ch. 21
 
 - **Nephilim** -- App. A2
 
