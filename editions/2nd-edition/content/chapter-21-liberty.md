@@ -168,7 +168,7 @@ The Christian calendar is a rendering. Christ is the substance. Celebrate or don
 
 **"Jeremiah says that a Christmas tree is an idol."**
 
-Every December somebody brings up these verses:
+For years somebody always brought these verses up with me:
 
 *"For the customs of the people are vain: for one cutteth a tree out of the forest, the work of the hands of the workman, with the axe. They deck it with silver and with gold; they fasten it with nails and with hammers, that it move not."* (Jeremiah 10:3-4)
 
@@ -176,7 +176,7 @@ It does sound like my living room. But read the next verse:
 
 *"They are upright as the palm tree, but speak not: they must needs be borne, because they cannot go. Be not afraid of them; for they cannot do evil, neither also is it in them to do good."* (Jeremiah 10:5)
 
-Why would Jeremiah point out that it can't talk or walk? Because people were praying to it. He's describing a man who cuts down a tree, carves a god out of it, covers it with silver and gold, and nails it down so his god won't fall over. A few lines later it's wearing blue and purple clothes (10:9). Nobody I know has ever prayed to a Christmas tree. We hang ornaments on it and put the presents under it.
+Why would Jeremiah point out that it can't talk or walk? Because people were praying to it. He's describing a man who cuts down a tree, carves a god out of it, covers it with silver and gold, and nails it down so his god won't fall over. A few lines later it's wearing blue and purple clothes (10:9). Nobody I know has ever prayed to a Christmas tree. We hang ornaments on it, and the cats knock them off.
 
 The Puritans didn't care for any of it. In 1659 Massachusetts set a fine of five shillings for keeping Christmas.[^c21-massachusetts] They were afraid of the Pope, and I understand why. But they took a day that Paul left to a man's conscience and made it a crime.
 
