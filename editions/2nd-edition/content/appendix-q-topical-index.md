@@ -1895,6 +1895,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Rewards in heaven** -- see *Degrees of reward in heaven*
 
+- **Rosary (and the Hail Mary)** -- App. A3
+
 - **Saints reigning with Christ** -- Ch. 28, App. A3, App. A6, App. I
 
 - **Sarum Use / Book of Common Prayer 1549 and 1662 (origin of the till-death-do-us-part language; the verb *depart* originally meant *separate*)** -- App. N (Costume 22), Ch. 29

@@ -480,6 +480,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 130:3-4 - Ch. 15 (Ed. 2)
 - Psalm 130:4 - App. A10 (Ed. 2)
 - Psalm 134:2 - App. A5 (Ed. 2)
+- Psalm 136:1-26 - App. A3 (Ed. 2)
 - Psalm 139:7 - App. J (Ed. 2)
 - Psalm 139:7-8 - Ch. 28
 - Psalm 139:13-16 - App. A12
@@ -759,6 +760,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 5:48 - Ch. 18 (Ed. 2), Ch. 20
 - Matthew 6:5 - Ch. 21, App. A5 (Ed. 2)
 - Matthew 6:6 - Ch. 21, App. A5 (Ed. 2)
+- Matthew 6:7 - App. A3 (Ed. 2)
 - Matthew 6:8 - Ch. 21, App. A11
 - Matthew 6:9 - App. A1 (Ed. 2), App. A9
 - Matthew 6:13 - Ch. 13 (Ed. 2)
@@ -889,7 +891,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Matthew 26:38 - Ch. 17 (Ed. 2), App. A1 (Ed. 2)
 - Matthew 26:39 - Ch. 17 (Ed. 2), App. A1 (Ed. 2)
 - Matthew 26:41 - Ch. 17 (Ed. 2)
-- Matthew 26:44 - Ch. 17 (Ed. 2)
+- Matthew 26:44 - Ch. 17 (Ed. 2), App. A3 (Ed. 2)
 - Matthew 26:52 - App. A8
 - Matthew 26:59 - App. A10 (Ed. 2)
 - Matthew 26:63-64 - App. A8 (Ed. 2)
@@ -2058,7 +2060,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 4:10 - Ch. 18 (Ed. 2)
 - Hebrews 4:12 - Ch. 17 (Ed. 2), App. A4
 - Hebrews 4:15 - Ch. 17 (Ed. 2), App. A5 (Ed. 2)
-- Hebrews 4:16 - Ch. 17 (Ed. 2), Ch. 23 (Ed. 2)
+- Hebrews 4:16 - Ch. 17 (Ed. 2), Ch. 23 (Ed. 2), App. A3 (Ed. 2)
 - Hebrews 5:7 - App. A10 (Ed. 2)
 - Hebrews 5:8 - App. A1 (Ed. 2), App. A11, App. A9
 - Hebrews 5:14 - App. A5 (Ed. 2), App. A10 (Ed. 2)

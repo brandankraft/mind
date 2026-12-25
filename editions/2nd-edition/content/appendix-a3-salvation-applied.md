@@ -635,6 +635,28 @@ So I honor her, and I'm glad to be one of the generations that call her blessed.
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On the Rosary" section, added in the Second Edition, December 2026 -->
+
+## On the Rosary
+
+*This section is new in the upcoming Second Edition.*
+
+A lot of people learned the rosary from a grandmother, and they can still feel the beads in her hand. I don't want to make fun of that. She may have known more about sitting still with God than I do.
+
+But listen to what's being said on the beads. For every *Our Father* there are ten *Hail Marys*. The first half of the Hail Mary comes from Luke, and every word of it is true. She was highly favoured, and she is blessed among women. The second half asks her to pray for us, *"now and at the hour of our death."* That's where I have to stop. Gabriel spoke to Mary when she was standing in front of him. Nobody in Scripture ever speaks to her after she's gone.
+
+It isn't the repeating that bothers me. Jesus prayed the same words three times in the garden (Matthew 26:44), and Psalm 136 says *"his mercy endureth for ever"* twenty-six times. What He warned about was thinking that the count does something:
+
+*"But when ye pray, use not vain repetitions, as the heathen do: for they think that they shall be heard for their much speaking."* (Matthew 6:7)
+
+You don't need fifty of anything to be heard. You don't need His mother to talk Him into it, either. *"Let us therefore come boldly unto the throne of grace"* (Hebrews 4:16). He's already listening, and He's kinder than anybody you could send ahead of you.
+
+So if your grandmother's beads are in a drawer, keep them. Remember her. And when you want to pray, just talk to your Father.
+
+**For further study:** Ps. 136:1-26; Matt. 6:5-13; Matt. 26:39-44; Luke 1:28; Luke 1:42; Luke 11:1-13; Rom. 8:26-27; 1 Tim. 2:5; Heb. 4:14-16.
+
+<!-- ED2:END -->
+
 ## A Final Word
 
 Salvation applied is still salvation authored. Every border case resolves because the sentence says every person is a single authored thought. The infant is authored. The mentally disabled is authored. The one who never hears the gospel is authored. The Author knows which thoughts are His and which are not. Nothing in this appendix contradicts that. Everything in it derives from it.

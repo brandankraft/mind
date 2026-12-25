@@ -361,7 +361,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Assumption of Mary.** The Roman Catholic dogma that at the end of her earthly life Mary was taken up body and soul into heaven. Pius XII defined it in 1950, and the Orthodox, the Copts and the other Oriental Orthodox keep the same feast as the Dormition, the falling asleep of Mary. The framework rejects it. Scripture says nothing about how Mary's life ended, and her hope is the hope of every saint: *"the dead in Christ shall rise first"* (1 Thessalonians 4:16), at His coming and not before. See Sacred Tradition, Immaculate Conception, Perpetual virginity of Mary, and Appendix M. *New in the upcoming Second Edition.*
+**Assumption of Mary.** The Roman Catholic dogma that at the end of her earthly life Mary was taken up body and soul into heaven. Pius XII defined it in 1950, and the Orthodox, the Copts and the other Oriental Orthodox keep the same feast as the Dormition, the falling asleep of Mary. The framework rejects it. Scripture says nothing about how Mary's life ended, and her hope is the hope of every saint: *"the dead in Christ shall rise first"* (1 Thessalonians 4:16), at His coming and not before. See Sacred Tradition, Immaculate Conception, Perpetual virginity of Mary, Rosary, and Appendix M. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2269,7 +2269,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Hail Mary.** Latin *Ave Maria*, the prayer at the heart of the Rosary. Its first half joins the angel's greeting and Elizabeth's blessing: *"Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women"* (Luke 1:28), and *"blessed is the fruit of thy womb"* (Luke 1:42). Its second half, fixed in the sixteenth century, asks Mary to pray for us *"now and at the hour of our death."* The framework rejects the prayer. Its first half is Scripture spoken to Mary, and its second half turns that Scripture into a petition to a dead saint, which God never authorized. See Rosary, Intercession of the saints, Theotokos, and Appendix A9. *New in the upcoming Second Edition.*
+**Hail Mary.** Latin *Ave Maria*, the prayer at the heart of the Rosary. Its first half joins the angel's greeting and Elizabeth's blessing: *"Hail, thou that art highly favoured, the Lord is with thee: blessed art thou among women"* (Luke 1:28), and *"blessed is the fruit of thy womb"* (Luke 1:42). Its second half, fixed in the sixteenth century, asks Mary to pray for us *"now and at the hour of our death."* The framework rejects the prayer. Its first half is Scripture spoken to Mary, and its second half turns that Scripture into a petition to a dead saint, which God never authorized. See Rosary, Intercession of the saints, Theotokos, Appendix A3, and Appendix A9. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2733,7 +2733,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Intercession of the saints.** The practice, shared by Rome, the Eastern Orthodox, the Copts and the other Oriental churches, of asking Mary and the dead saints to pray for us. The framework rejects it. The dead are not available for conversation, and *"there is one God, and one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5). Living believers should pray for one another (James 5:16). See Mediator, Intercession, Hail Mary, Rosary, and Appendix A9. *New in the upcoming Second Edition.*
+**Intercession of the saints.** The practice, shared by Rome, the Eastern Orthodox, the Copts and the other Oriental churches, of asking Mary and the dead saints to pray for us. The framework rejects it. The dead are not available for conversation, and *"there is one God, and one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5). Living believers should pray for one another (James 5:16). See Mediator, Intercession, Hail Mary, Rosary, Appendix A3, and Appendix A9. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2857,7 +2857,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Jesus Prayer.** The Orthodox prayer *"Lord Jesus Christ, Son of God, have mercy on me, a sinner,"* repeated many times, often in time with the breath. Its words come from the publican's cry, *"God be merciful to me a sinner"* (Luke 18:13), and from blind Bartimaeus (Mark 10:47). The framework has no quarrel with the words, which any believer may pray. It rejects the method, which turns them into a technique for reaching an experience of God. See Hesychasm, Essence and energies, and Chapter 21. *New in the upcoming Second Edition.*
+**Jesus Prayer.** The Orthodox prayer *"Lord Jesus Christ, Son of God, have mercy on me, a sinner,"* repeated many times, often in time with the breath. Its words come from the publican's cry, *"God be merciful to me a sinner"* (Luke 18:13), and from blind Bartimaeus (Mark 10:47). The framework has no quarrel with the words, which any believer may pray. It rejects the method, which turns them into a technique for reaching an experience of God. See Hesychasm, Essence and energies, Rosary, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3015,7 +3015,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Kneeling.** A posture of prayer and reverence. Daniel and Paul both knelt to pray. The framework says that a body that bows because the heart already has is a good rendering, and that Scripture doesn't make any one posture a rule. See Genuflection, Prayer, Ceremony, Worship, and Chapter 10. *New in the upcoming Second Edition.*
+**Kneeling.** A posture of prayer and reverence. Daniel and Paul both knelt to pray. The framework says that a body that bows because the heart already has is a good rendering, and that Scripture doesn't make any one posture a rule. See Genuflection, Prayer, Ceremony, Worship, Rosary, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3419,7 +3419,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Mediator.** The one Person who stands between God and man and joins them, because He is both. *"For there is one God, and one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5). The framework needs no go-between in the sense of a third party negotiating across a gap, because the Author did not send a delegate -- He stepped into the rendering Himself. The Mediator is the Author as character, the single point where the infinite Mind and the finite creature meet in one Person. See Christology, Incarnation, Hypostatic union, Solus Christus, and Chapter 6.
+**Mediator.** The one Person who stands between God and man and joins them, because He is both. *"For there is one God, and one mediator between God and men, the man Christ Jesus"* (1 Timothy 2:5). The framework needs no go-between in the sense of a third party negotiating across a gap, because the Author did not send a delegate -- He stepped into the rendering Himself. The Mediator is the Author as character, the single point where the infinite Mind and the finite creature meet in one Person. See Christology, Incarnation, Hypostatic union, Solus Christus, Intercession of the saints, and Chapter 6.
 
 <!-- ED2:START -->
 
@@ -4083,7 +4083,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Permission / Permissive will.** The construct (rejected) that God "allowed" evil rather than authoring it. Sovereignty with plausible deniability. See Plausible deniability, Decree, Sovereignty, Privation theory of evil, and Chapters 1 and 5.
 
-**Perpetual virginity of Mary.** The tradition (rejected) that Mary remained a virgin her whole life. It originated not in Scripture but in a second-century apocryphal gospel, the Protoevangelium of James, on the Platonic assumption that marital relations would have rendered her *impure* and unfit to have borne Christ. The framework treats it as the clearest specimen of how *Scripture plus tradition* lets a teaching without a root in Scripture harden into near-universal dogma, held by Luther all his life, and not clearly renounced by Calvin, after they left Rome. The question decides nothing the gospel needs. See Protoevangelium of James, Sola Scriptura, Foreword, and Appendix A3.
+**Perpetual virginity of Mary.** The tradition (rejected) that Mary remained a virgin her whole life. It originated not in Scripture but in a second-century apocryphal gospel, the Protoevangelium of James, on the Platonic assumption that marital relations would have rendered her *impure* and unfit to have borne Christ. The framework treats it as the clearest specimen of how *Scripture plus tradition* lets a teaching without a root in Scripture harden into near-universal dogma, held by Luther all his life, and not clearly renounced by Calvin, after they left Rome. The question decides nothing the gospel needs. See Protoevangelium of James, Sola Scriptura, Theotokos, Foreword, and Appendix A3.
 
 **Perseverance of the saints.** The fifth point of Calvinism. The elect never finally fall away from saving grace, because the Author does not abandon the thoughts He has thought. Distinguished from Arminian "perseverance" conditioned on human faithfulness. In the framework, perseverance is the signature of the decree, not of the creature's stamina. See TULIP, Apostasy, Assurance, Sealing of the Spirit, Chapter 25, and Appendix A3.
 
@@ -4231,7 +4231,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Prayer.** Talking with God, who already knows what you'll say. Prayer doesn't change His mind. He ordained the prayer and the answer together, and He uses the one to bring the other. *"Your Father knoweth what things ye have need of, before ye ask him"* (Matthew 6:8). So why ask? The asking is the communion, and the communion is the point. See Providence, Intercession, Prayers of the lost, Kneeling, and Chapter 21. *New in the upcoming Second Edition.*
+**Prayer.** Talking with God, who already knows what you'll say. Prayer doesn't change His mind. He ordained the prayer and the answer together, and He uses the one to bring the other. *"Your Father knoweth what things ye have need of, before ye ask him"* (Matthew 6:8). So why ask? The asking is the communion, and the communion is the point. See Providence, Intercession, Prayers of the lost, Kneeling, Rosary, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4653,7 +4653,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Roman Catholic Church.** The church led by the pope, and the largest in the world. It teaches that grace comes through seven sacraments, that a man is made righteous over time and can lose it, and that its tradition and its teachers stand with Scripture. The framework rejects all of that. It also says that God's elect are scattered through every church, Rome included, and that Protestants have kept more of Rome than they know. See Papacy, Magisterium, Mass, Seven sacraments, Purgatory, Deuterocanonical books, Genuflection, Sign of the cross, and Chapters 10 and 23. *New in the upcoming Second Edition.*
+**Roman Catholic Church.** The church led by the pope, and the largest in the world. It teaches that grace comes through seven sacraments, that a man is made righteous over time and can lose it, and that its tradition and its teachers stand with Scripture. The framework rejects all of that. It also says that God's elect are scattered through every church, Rome included, and that Protestants have kept more of Rome than they know. See Papacy, Magisterium, Mass, Seven sacraments, Purgatory, Deuterocanonical books, Genuflection, Sign of the cross, Rosary, and Chapters 10 and 23. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4661,7 +4661,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Rosary.** A string of beads, and the cycle of prayers counted on it, chiefly the Hail Mary, said in decades of ten with an Our Father before each, while the one praying meditates on events in the lives of Christ and Mary. John Paul II added a fourth set of these "mysteries" in 2002. The framework rejects it. Most of the prayers it counts are addressed to Mary, and prayer belongs to God alone. See Hail Mary, Intercession of the saints, Theotokos, and Appendix A9. *New in the upcoming Second Edition.*
+**Rosary.** A string of beads, and the cycle of prayers counted on it, chiefly the Hail Mary, said in decades of ten with an Our Father before each, while the one praying meditates on events in the lives of Christ and Mary. John Paul II added a fourth set of these "mysteries" in 2002. The framework rejects it. Most of the prayers it counts are addressed to Mary, and prayer belongs to God alone. See Hail Mary, Intercession of the saints, Theotokos, Prayer, Appendix A3, and Appendix A9. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5357,7 +5357,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Theotokos.** Greek, "God-bearer." The Council of Ephesus (431) confirmed the title for Mary against Nestorius. It is first a statement about Christ: the One born of Mary is one Person, and that Person is God. Elizabeth called her *"the mother of my Lord"* (Luke 1:43). The framework holds the title gladly. Mary was a chosen saint whom God used mightily, *"highly favoured"* (Luke 1:28), and she said of herself, *"from henceforth all generations shall call me blessed"* (Luke 1:48). She holds a place in the history of redemption that no other woman holds. The framework honors her and stops short of devotion to her, keeping prayer and worship for God alone. See Nestorius / Nestorianism, Cyril of Alexandria, Hypostatic union, Perpetual virginity of Mary, Appendix A1, and Appendix A3. *New in the upcoming Second Edition.*
+**Theotokos.** Greek, "God-bearer." The Council of Ephesus (431) confirmed the title for Mary against Nestorius. It is first a statement about Christ: the One born of Mary is one Person, and that Person is God. Elizabeth called her *"the mother of my Lord"* (Luke 1:43). The framework holds the title gladly. Mary was a chosen saint whom God used mightily, *"highly favoured"* (Luke 1:28), and she said of herself, *"from henceforth all generations shall call me blessed"* (Luke 1:48). She holds a place in the history of redemption that no other woman holds. The framework honors her and stops short of devotion to her, keeping prayer and worship for God alone. See Nestorius / Nestorianism, Cyril of Alexandria, Hypostatic union, Perpetual virginity of Mary, Rosary, Appendix A1, and Appendix A3. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
