@@ -803,7 +803,13 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Christmas.** The day many Christians keep for the birth of Christ. Some believers call it pagan and others treasure it. The framework leaves it to conscience: *"Let every man be fully persuaded in his own mind"* (Romans 14:5). The sin is in judging a brother over it. See Liberty (Christian), Conscience, Shadow of things to come, and Chapter 21. *New in the upcoming Second Edition.*
+**Christmas.** The day many Christians keep for the birth of Christ. Some believers call it pagan and others treasure it. The framework leaves it to conscience: *"Let every man be fully persuaded in his own mind"* (Romans 14:5). The sin is in judging a brother over it. See Liberty (Christian), Conscience, Shadow of things to come, Christmas tree, and Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Christmas tree.** An evergreen, real or fake, decorated for Christmas. Some believers say that Jeremiah 10 forbids it. The framework says that Jeremiah was describing a wooden idol, carved, covered with gold, and prayed to, and that a decorated tree isn't one. Having a tree or not having one is a matter of conscience. See Christmas, Idolatry, Conscience, Liberty (Christian), Puritans, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2275,7 +2281,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Halloween.** A matter of liberty, like Christmas and Easter. Paul let the Corinthians eat meat that had been offered to idols, *"for the earth is the Lord's"* (1 Corinthians 10:26), and the devil doesn't own a night of the calendar. The same goes for Santa Claus, the tooth fairy, and the Easter bunny. A believer whose conscience objects is free to leave them alone, and nobody may make a law of it either way. See Conscience, Liberty (Christian), Lying, and Chapter 21. *New in the upcoming Second Edition.*
+**Halloween.** A matter of liberty, like Christmas and Easter. Paul let the Corinthians eat meat that had been offered to idols, *"for the earth is the Lord's"* (1 Corinthians 10:26), and the devil doesn't own a night of the calendar. The same goes for Santa Claus, the tooth fairy, and the Easter bunny. A believer whose conscience objects is free to leave them alone, and nobody may make a law of it either way. See Conscience, Liberty (Christian), Lying, Christmas tree, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2597,7 +2603,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Idolatry.** Worshipping anything in the place of God. It may be a statue, and it may be money, a preacher, or a system of doctrine. John ended his letter with it: *"Little children, keep yourselves from idols"* (1 John 5:21). See Worship, Icon, Veneration, and Chapter 19. *New in the upcoming Second Edition.*
+**Idolatry.** Worshipping anything in the place of God. It may be a statue, and it may be money, a preacher, or a system of doctrine. John ended his letter with it: *"Little children, keep yourselves from idols"* (1 John 5:21). See Worship, Icon, Veneration, Christmas tree, and Chapter 19. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3121,7 +3127,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Legal register (of marriage).** The register in which Scripture addresses the lawful conditions of marriage among the living. A wife is bound *"so long as he liveth"* (Rom 7:2); if the husband dies she is free to remarry *"only in the Lord"* (1 Cor 7:39). The legal obligation ends at death. Distinct from the ontological register. See Appendix A6 *On Remarriage After the Death of a Spouse.*
 
-**Legalism.** The imposition of law-based requirements on believers as the condition of acceptance, growth, or standing. In the framework, a recurring Platonic costume: the abstract form of righteousness policed over the embodied saint. The believer is dead to the law, married to Christ, and led by the Spirit. Any addition to the gospel is another floor of Plato. See Antinomianism, Liberty (Christian), Moralism, Neonomianism, Chapters 20 and 21, and Appendix N Costumes 2 and 3.
+**Legalism.** The imposition of law-based requirements on believers as the condition of acceptance, growth, or standing. In the framework, a recurring Platonic costume: the abstract form of righteousness policed over the embodied saint. The believer is dead to the law, married to Christ, and led by the Spirit. Any addition to the gospel is another floor of Plato. See Antinomianism, Liberty (Christian), Moralism, Neonomianism, Christmas tree, Chapters 20 and 21, and Appendix N Costumes 2 and 3.
 
 <!-- ED2:START -->
 
@@ -3161,7 +3167,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, Sign of the cross, and Chapter 21.
+**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, Sign of the cross, Christmas tree, and Chapter 21.
 
 <!-- ED2:START -->
 
@@ -3967,7 +3973,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Paganism.** A broad name for religions outside the Bible, such as those of Greece and Rome. The book is most concerned with the pagan philosophy that got into the church, Plato's above all. See Plato, Platonic floor, Law of Plato, and Chapter 13. *New in the upcoming Second Edition.*
+**Paganism.** A broad name for religions outside the Bible, such as those of Greece and Rome. The book is most concerned with the pagan philosophy that got into the church, Plato's above all. See Plato, Platonic floor, Law of Plato, Christmas tree, and Chapter 13. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4439,7 +4445,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Puritans.** English Protestants of the 1500s and 1600s who wanted to finish purifying the Church of England. They left some of the richest preaching in the language, and the book quotes several of them. They also bound consciences with rules about the Sabbath and Christmas, taught people to measure their holiness, and in Massachusetts they hanged Quakers. See Owen, John, Watson, Thomas, Quakers, Progressive sanctification, Sign of the cross, Chapters 18 and 21, and Appendix A5. *New in the upcoming Second Edition.*
+**Puritans.** English Protestants of the 1500s and 1600s who wanted to finish purifying the Church of England. They left some of the richest preaching in the language, and the book quotes several of them. They also bound consciences with rules about the Sabbath and Christmas, taught people to measure their holiness, and in Massachusetts they hanged Quakers. See Owen, John, Watson, Thomas, Quakers, Progressive sanctification, Sign of the cross, Christmas tree, Chapters 18 and 21, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

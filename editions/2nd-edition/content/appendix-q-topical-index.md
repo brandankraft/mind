@@ -1729,6 +1729,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Christmas** -- Ch. 21
 
+- **Christmas trees (Jeremiah 10 and the wooden idol)** -- Ch. 21
+
 - **Church discipline** -- App. A5
 
 - **Church membership (formality, not substance)** -- Ch. 23, Epilogue

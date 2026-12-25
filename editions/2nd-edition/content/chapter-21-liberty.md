@@ -160,6 +160,34 @@ What is NOT liberty is making holy days a test of fellowship. The Puritan who co
 
 The Christian calendar is a rendering. Christ is the substance. Celebrate or don't celebrate. But don't judge the brother who makes a different choice than you. That's the same liberty that says "believe in Jesus and do as you please," applied to the calendar.
 
+<!-- ED2:START "On Christmas Trees" section, added in the Second Edition, December 2026 -->
+
+## On Christmas Trees
+
+*This section is new in the upcoming Second Edition.*
+
+**"Jeremiah says that a Christmas tree is an idol."**
+
+Every December somebody brings up these verses:
+
+*"For the customs of the people are vain: for one cutteth a tree out of the forest, the work of the hands of the workman, with the axe. They deck it with silver and with gold; they fasten it with nails and with hammers, that it move not."* (Jeremiah 10:3-4)
+
+It does sound like my living room. But read the next verse:
+
+*"They are upright as the palm tree, but speak not: they must needs be borne, because they cannot go. Be not afraid of them; for they cannot do evil, neither also is it in them to do good."* (Jeremiah 10:5)
+
+Why would Jeremiah point out that it can't talk or walk? Because people were praying to it. He's describing a man who cuts down a tree, carves a god out of it, covers it with silver and gold, and nails it down so his god won't fall over. A few lines later it's wearing blue and purple clothes (10:9). Nobody I know has ever prayed to a Christmas tree. We hang ornaments on it and put the presents under it.
+
+The Puritans didn't care for any of it. In 1659 Massachusetts set a fine of five shillings for keeping Christmas.[^c21-massachusetts] They were afraid of the Pope, and I understand why. But they took a day that Paul left to a man's conscience and made it a crime.
+
+Some say that the tree came from the pagans. Nobody has proved it. The first definite mention of one comes from Strasbourg in 1605, and the people putting it up were Christians.[^c21-strasbourg] Even if it were true, I'd say what I said about the days of the week. God made the tree before any pagan ever looked at one.
+
+In 2005 I told the forum about ours. It was fake, with fiber optic lights, and I called it *"a pretty decoration."* My wife and I liked putting it up together. The next year I asked, *"what's not to like about that?"*[^c21-brandan-tree] I still can't think of anything.
+
+If your conscience won't let you have one, don't. If you've got one, enjoy it. And Jeremiah already told you what to do if somebody else's tree bothers you: *"Be not afraid of them."*
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Halloween and Santa Claus" section, added in the Second Edition, December 2026 -->
 
 ## On Halloween and Santa Claus
@@ -398,6 +426,12 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c21-augustine]: Augustine, *Homilies on the First Epistle of John* (*In Epistolam Ioannis ad Parthos tractatus*), Tractate 7.8: "Dilige, et quod vis fac" -- "Love, and do what you will."
 
 [^c21-vrell]: Bob Higby, "Dr. Edwin Lee Vrell," pristinegrace.org, December 27, 2018. *New in the upcoming Second Edition.*
+
+[^c21-massachusetts]: Records of the General Court of the Massachusetts Bay Colony, May 11, 1659, quoted at Mass Moments, https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html. *New in the upcoming Second Edition.*
+
+[^c21-strasbourg]: Cyril Martindale, "Christmas," *The Catholic Encyclopedia*, vol. 3 (New York: Robert Appleton, 1908), https://www.newadvent.org/cathen/03724b.htm. Martindale thinks that the custom grew out of older pagan greenery, but he gives no mention of a tree before this one. *New in the upcoming Second Edition.*
+
+[^c21-brandan-tree]: Brandan Kraft, posts on the Pristine Grace forum, December 5, 2005, thread "Christmas," and December 20, 2006, thread "Christmas celebrating." *New in the upcoming Second Edition.*
 
 [^c21-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the Pristine Grace forum on July 27, 2005. *New in the upcoming Second Edition.*
 

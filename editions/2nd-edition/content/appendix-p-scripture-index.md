@@ -621,6 +621,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Jeremiah 1:5 - Ch. 6 (Ed. 2), Ch. 11, Ch. 14, App. A3
 - Jeremiah 9:1 - Ch. 30 (Ed. 2)
+- Jeremiah 10:3-4 - Ch. 21 (Ed. 2)
+- Jeremiah 10:5 - Ch. 21 (Ed. 2)
+- Jeremiah 10:9 - Ch. 21 (Ed. 2)
 - Jeremiah 13:23 - Ch. 25
 - Jeremiah 13:26 - App. A6
 - Jeremiah 16:2 - App. A7

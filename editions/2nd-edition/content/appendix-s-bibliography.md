@@ -872,6 +872,10 @@ Forget, Jacques. "Jansenius and Jansenism." *The Catholic Encyclopedia,* vol. 8.
 
 Lataste, Joseph. "Port-Royal." *The Catholic Encyclopedia,* vol. 12. New York: Robert Appleton, 1911. https://www.newadvent.org/cathen/12295a.htm. On the suppression and destruction of the convent; referenced in Chapter 5. *New in the upcoming Second Edition.*
 
+Martindale, Cyril. "Christmas." *The Catholic Encyclopedia,* vol. 3. New York: Robert Appleton, 1908. https://www.newadvent.org/cathen/03724b.htm. On the first definite mention of a Christmas tree, at Strasbourg in 1605. Cited in Chapter 21. *New in the upcoming Second Edition.*
+
+Mass Moments. "Christmas Celebration Outlawed." https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html. Quotes the Massachusetts law of 1659. Cited in Chapter 21. *New in the upcoming Second Edition.*
+
 Pohle, Joseph. "Predestinarianism." *The Catholic Encyclopedia,* vol. 12. New York: Robert Appleton, 1911. On Lucidus and the Synod of Arles (c. 473) and the canons of Valence (855); referenced in Chapter 5. *New in the upcoming Second Edition.*
 
 Schaff, Philip. *History of the Christian Church.* Vol. 4, *Mediaeval Christianity, A.D. 590-1073.* §§120-121, on Gottschalk of Orbais, his condemnation at Mainz (848) and Quierzy (849), and his imprisonment at Hautvillers; referenced in Chapter 5. *New in the upcoming Second Edition.*
