@@ -123,7 +123,7 @@ The tradition that says justification happens at the moment of faith has reverse
 
 ## The Canon
 
-Even the Bible itself follows this pattern. The church councils at Hippo (393 AD) and Carthage (397 AD) didn't *create* the canon. They recognized what was already true. The books of Scripture were functioning as Scripture long before any council met to discuss them. The early church was reading Paul's letters and the Gospels as authoritative Scripture decades before any institutional body gave them an official stamp.
+Even the Bible itself follows this pattern. The church councils at Hippo (393 AD) and Carthage (397 AD) didn't *create* the canon. They recognized what was already true (see Chapter 26). The books of Scripture were functioning as Scripture long before any council met to discuss them. The early church was reading Paul's letters and the Gospels as authoritative Scripture decades before any institutional body gave them an official stamp.
 
 The councils were the ceremony. The canon was the covenant. The invisible reality, these books ARE the Word of God, preceded the visible acknowledgment. And any theology that says "without the church, we wouldn't have the Bible" has reversed the order. Without God, we wouldn't have the Bible. The church just acknowledged what God had already given.
 
