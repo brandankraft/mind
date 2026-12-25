@@ -317,6 +317,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Gender dysphoria (suffering real, body authored, scalpel not the answer)** -- App. A11, App. A12
 
+- **Genuflection (kneeling to the consecrated bread, rejected)** -- Ch. 10
+
 - **Gethsemane submission (not my will, but thine, be done -- proof of Christ's perfectly submitted will even at the approach of the cross)** -- App. A1
 
 - **Glass coming down at Calvary (Son stood under the eschatological glass in place of the elect, uncovered shame borne so they inherit covered glory)** -- Ch. 6, Ch. 28, App. A1, App. A6
@@ -422,6 +424,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Kingdom of God (spiritual, not physical)** -- Ch. 27
 
 - **Kinsman-Redeemer (Hebrew goel, type of Christ in Boaz)** -- Ch. 9
+
+- **Kneeling (good in itself; no posture is a rule)** -- Ch. 10
 
 - **Knowing each other in heaven (identity persists, knowing increases)** -- App. A6, App. A12
 
@@ -643,6 +647,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Shame felt by Christ at the cross (Hebrews 12:2, despising the shame, uncovered for the elect)** -- Ch. 6, App. A1, App. A6
 
 - **Sharpest doctrine produces the widest arms (Ch. 30 thesis)** -- Preface, Prologue, Ch. 6, Ch. 21, Ch. 30, Epilogue, App. A7, App. A10, App. B, App. I, App. L, App. N, App. O
+
+- **Sign of the cross (a matter of conscience, with no power in it)** -- Ch. 10
 
 - **Sign of the New Covenant (Spirit, not water)** -- Ch. 10, Ch. 22
 

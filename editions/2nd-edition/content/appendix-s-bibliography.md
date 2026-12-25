@@ -66,6 +66,12 @@ Council of Orange (529). *Canons and Conclusion.* Translated in the Internet Med
 
 Gottschalk of Orbais. *Shorter Confession.* Ninth century. Patrologia Latina 121, cols. 347-350. Translated by Victor Genke, 2003. Quoted in Chapter 5. *New in the upcoming Second Edition.*
 
+Tertullian. *The Chaplet* (*De Corona*). Early third century. Chapters 3-4. https://www.newadvent.org/fathers/0304.htm. On the sign of the cross as a custom without a command in Scripture. Quoted in Chapter 10. *New in the upcoming Second Edition.*
+
+*General Instruction of the Roman Missal.* 2003. https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html. Paragraph 274, on genuflection, is quoted in Chapter 10. *New in the upcoming Second Edition.*
+
+Gee, Henry, and William John Hardy, eds. *Documents Illustrative of English Church History.* London: Macmillan, 1896. https://archive.org/details/documentsillustr00geeh. The Millenary Petition of 1603 is cited in Chapter 10. *New in the upcoming Second Edition.*
+
 Tertullian. *On Baptism.* Circa 200. Chapter 18 counsels delaying the baptism of little children. In *Ante-Nicene Fathers,* vol. 3. Quoted in Chapter 22. *New in the upcoming Second Edition.*
 
 Eusebius of Caesarea. *Life of Constantine.* Book IV.61, Constantine's baptism on his deathbed (337). In *Nicene and Post-Nicene Fathers,* series 2, vol. 1. Quoted in Chapter 22. *New in the upcoming Second Edition.*

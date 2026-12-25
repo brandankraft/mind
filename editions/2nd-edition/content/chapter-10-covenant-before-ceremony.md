@@ -115,6 +115,28 @@ Trent laid its anathema on anyone who calls the Mass a *"bare commemoration,"* a
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Genuflecting and the Sign of the Cross" section, added in the Second Edition, December 2026 -->
+
+## Genuflecting and the Sign of the Cross
+
+*This section is new in the upcoming Second Edition.*
+
+**"Is it wrong to kneel, or to cross yourself?"**
+
+I've sat in a cathedral and watched people do both. Before they took a seat, they went down on one knee and touched the forehead, the chest, and each shoulder. Most of them did it without thinking, the way I'd take off my hat. Some of them meant it with everything they had. I can't read hearts, so I'll only talk about what the two things mean.
+
+There's nothing wrong with a knee. *"O come, let us worship and bow down: let us kneel before the LORD our maker"* (Psalm 95:6). Daniel knelt, and so did Paul. A body that bows because the heart already has is a good rendering of something real.
+
+But genuflecting isn't only kneeling. Rome says what it's for. It "signifies adoration, and therefore it is reserved for the Most Blessed Sacrament."[^c10-girm] The knee is bent toward a box with bread in it, because she teaches that the bread has become Christ. If it hasn't, then a man is adoring bread. He may love the Lord while he does it, but the Lord isn't in the box. *"God that made the world and all things therein... dwelleth not in temples made with hands"* (Acts 17:24).
+
+The sign of the cross is different, and it's very old. Around the year 200, Tertullian said that Christians traced it on their foreheads when they got dressed, sat down to eat, and lit the lamps. He was honest about where it came from, too. If you want a Scripture that commands it, he said, "you will find none."[^c10-tertullian] Luther kept it and told people to do it when they got out of bed.[^c10-luther] In 1603 the Puritans asked King James to take it out of baptism.[^c10-millenary]
+
+I don't do it, and I wouldn't tell another man that he's sinning if he does. If it helps him remember who died for him, that's between him and the Lord (Romans 14:5). What I'd tell him is that it has no power. It doesn't bless him, protect him, or make a prayer count. It's a picture drawn in the air. The cross it points to already did everything that needed doing.
+
+And if you're visiting a church where everybody goes down on one knee, you can walk to your seat and sit down. You don't have to make a show of not doing it, either.
+
+<!-- ED2:END -->
+
 ## Justification
 
 The covenant preceded the ceremony here too. God justified His people from eternity, as we established in Chapter 2. The cross was the rendering. The conversion was the experience. The final judgment will be the public declaration. In every case, the invisible reality came first.
@@ -214,4 +236,12 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c10-dositheus]: Synod of Jerusalem (1672), Decrees 17 and 15, in *The Acts and Decrees of the Synod of Jerusalem*, trans. J. N. W. B. Robertson (1899), as adapted by Dennis Bratcher. *New in the upcoming Second Edition.*
 
 [^c10-ccc-present]: *Catechism of the Catholic Church*, 1364. *New in the upcoming Second Edition.*
+
+[^c10-girm]: *General Instruction of the Roman Missal* (2003), 274, https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html. It also calls for genuflecting to the cross on Good Friday. *New in the upcoming Second Edition.*
+
+[^c10-tertullian]: Tertullian, *The Chaplet* (*De Corona*), chapters 3-4, https://www.newadvent.org/fathers/0304.htm. He says it of this custom and several others, and he defends them by tradition. *New in the upcoming Second Edition.*
+
+[^c10-luther]: Martin Luther, *The Small Catechism* (1529), Daily Prayers: "In the morning, when you rise, you shall bless yourself with the holy cross," https://bookofconcord.org/small-catechism/daily-prayers/. *New in the upcoming Second Edition.*
+
+[^c10-millenary]: The Millenary Petition (1603), in Henry Gee and William John Hardy, eds., *Documents Illustrative of English Church History* (London: Macmillan, 1896), https://archive.org/details/documentsillustr00geeh. It calls the cross in baptism "superfluous." *New in the upcoming Second Edition.*
 

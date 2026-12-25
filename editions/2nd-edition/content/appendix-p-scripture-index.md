@@ -453,6 +453,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 91:4 - App. A1 (Ed. 2)
 - Psalm 92:7 - Ch. 19, App. A3, App. I, App. M
 - Psalm 94:9 - App. U (Ed. 2)
+- Psalm 95:6 - Ch. 10 (Ed. 2)
 - Psalm 100:3 - App. J (Ed. 2)
 - Psalm 102:26 - Ch. 28 (Ed. 2)
 - Psalm 103:14 - App. A11
@@ -1312,7 +1313,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:2 - Ch. 15 (Ed. 2), App. A5 (Ed. 2)
 - Acts 17:11 - Ch. 23 (Ed. 2), App. A1 (Ed. 2), App. A5 (Ed. 2), App. A12, App. N (Ed. 2)
 - Acts 17:18 - Ch. 5 (Ed. 2), Ch. 25 (Ed. 2)
-- Acts 17:24 - App. A5 (Ed. 2)
+- Acts 17:24 - Ch. 10 (Ed. 2), App. A5 (Ed. 2)
 - Acts 17:25 - Ch. 6 (Ed. 2)
 - Acts 17:26 - Ch. 30 (Ed. 2), App. A8 (Ed. 2), App. A9 (Ed. 2)
 - Acts 17:27 - App. A9 (Ed. 2)
@@ -1498,7 +1499,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 13:10 - Ch. 20 (Ed. 2), App. A8 (Ed. 2)
 - Romans 14:1 - App. I (Ed. 2)
 - Romans 14:4 - Ch. 30, App. A10, App. N (Ed. 2), App. A8 (Ed. 2)
-- Romans 14:5 - Ch. 22 (Ed. 2), App. A5 (Ed. 2), App. A7
+- Romans 14:5 - Ch. 10 (Ed. 2), Ch. 22 (Ed. 2), App. A5 (Ed. 2), App. A7
 - Romans 14:5-6 - Ch. 21
 - Romans 14:9 - Ch. 19
 - Romans 14:12 - App. A8 (Ed. 2)

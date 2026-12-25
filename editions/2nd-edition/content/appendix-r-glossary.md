@@ -737,7 +737,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Ceremonial law.** The sacrifices, priesthood, dietary rules, and festal regulations of Sinai. The framework grants that they are fulfilled in Christ but refuses to treat "ceremonial" as a separate tier the believer is selectively freed from. It was part of the one Sinai works-overlay and ended with all the rest when Christ fulfilled every jot and tittle. See Tripartite division of the law, Moral law, Civil law, Covenant of works, and Chapters 8 and 20.
 
-**Ceremony.** The visible, temporal expression of an invisible, eternal reality. The wedding is the ceremony of the marriage. The cross is the ceremony of justification. Water baptism is the ceremony of Spirit baptism. The substance always precedes the ceremony. See Substance, Ordinance, Shadow of things to come, and Chapter 10.
+**Ceremony.** The visible, temporal expression of an invisible, eternal reality. The wedding is the ceremony of the marriage. The cross is the ceremony of justification. Water baptism is the ceremony of Spirit baptism. The substance always precedes the ceremony. See Substance, Ordinance, Shadow of things to come, Sign of the cross, Genuflection, and Chapter 10.
 
 <!-- ED2:START -->
 
@@ -969,7 +969,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Conscience.** The decisive arbiter in the space Scripture leaves open. In matters of liberty -- holy days, dress, food, the marriage bed -- *"let every man be fully persuaded in his own mind"* (Romans 14:5), and *"he that doubteth is damned if he eat"* (Romans 14:23). Conscience binds the individual but does not manufacture universal law: the framework refuses to bind what Scripture did not bind and refuses to bless what Scripture condemns. Against the state, conscience overrides submission where the government commands what God forbids (Acts 5:29). The law is not the believer's rule; the indwelling Spirit is the inward rule the external law could never be. See Liberty (Christian), Antinomianism, Sola Scriptura, and Chapters 20 and 21 and Appendix A7.
+**Conscience.** The decisive arbiter in the space Scripture leaves open. In matters of liberty -- holy days, dress, food, the marriage bed -- *"let every man be fully persuaded in his own mind"* (Romans 14:5), and *"he that doubteth is damned if he eat"* (Romans 14:23). Conscience binds the individual but does not manufacture universal law: the framework refuses to bind what Scripture did not bind and refuses to bless what Scripture condemns. Against the state, conscience overrides submission where the government commands what God forbids (Acts 5:29). The law is not the believer's rule; the indwelling Spirit is the inward rule the external law could never be. See Liberty (Christian), Antinomianism, Sola Scriptura, Sign of the cross, and Chapters 20 and 21 and Appendix A7.
 
 **Conscious Realism.** Donald Hoffman's positive theory that consciousness, not matter, is the ground floor of reality, and that the physical world is derived from a network of interacting "conscious agents." The framework agrees that consciousness is fundamental and matter derived, and parts ways at the exit: Hoffman's ground is impersonal and finite minds are fragments of it, where the framework's ground is the personal Author and we are thoughts distinct from Him. See Hoffman, Donald, Interface Theory of Perception, Pantheism, and Appendix J.
 
@@ -1639,7 +1639,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Eucharistic adoration.** The Roman Catholic worship of the consecrated host outside the Mass, often displayed in a monstrance, on the belief that it is Christ Himself. The Orthodox and Oriental churches generally do not practice it. The framework rejects it as idolatry, because the bread is still bread, and to worship it is to worship the rendering in place of the One it renders. See Host, Real presence, Transubstantiation, and Chapter 10. *New in the upcoming Second Edition.*
+**Eucharistic adoration.** The Roman Catholic worship of the consecrated host outside the Mass, often displayed in a monstrance, on the belief that it is Christ Himself. The Orthodox and Oriental churches generally do not practice it. The framework rejects it as idolatry, because the bread is still bread, and to worship it is to worship the rendering in place of the One it renders. See Host, Real presence, Transubstantiation, Genuflection, Tabernacle (Roman Catholic), and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2091,6 +2091,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Genuflection.** Going down on one knee as an act of adoration. Catholics do it before the tabernacle, where the consecrated bread is kept. The framework says that kneeling to God is good (Psalm 95:6), and that kneeling to the bread is adoring bread. It doesn't judge the heart of the person who does it. See Tabernacle (Roman Catholic), Eucharistic adoration, Real presence, Worship, and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Gerstner, John.** American Presbyterian theologian (1914-1996) and R. C. Sproul's teacher. They wrote *Classical Apologetics* together with Arthur Lindsley. See Sproul, R. C., Classical apologetics, and Appendix I. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2533,7 +2539,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Host.** From the Latin *hostia*, "sacrificial victim." It is the wafer consecrated at the Mass, which Rome teaches is no longer bread but the body of Christ. The framework rejects the doctrine that the name carries. The bread stays bread, and the only Victim was offered once, *"once in the end of the world"* (Hebrews 9:26). See Mass, Transubstantiation, Eucharistic adoration, and Chapter 10. *New in the upcoming Second Edition.*
+**Host.** From the Latin *hostia*, "sacrificial victim." It is the wafer consecrated at the Mass, which Rome teaches is no longer bread but the body of Christ. The framework rejects the doctrine that the name carries. The bread stays bread, and the only Victim was offered once, *"once in the end of the world"* (Hebrews 9:26). See Mass, Transubstantiation, Eucharistic adoration, Tabernacle (Roman Catholic), and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2577,7 +2583,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Icon.** A painted image of Christ, Mary or a saint, venerated in Eastern Orthodox worship and by the Copts, Ethiopians and the other Oriental churches. The Second Council of Nicaea (787) defended icons, and the Orthodox still celebrate their restoration in 843 as the Triumph of Orthodoxy. The framework rejects the veneration. The commandment forbids more than making the image: *"Thou shalt not bow down thyself to them, nor serve them"* (Exodus 20:5). An icon treated as a window to heaven is a rendering standing in for the substance, and Christ will be worshipped in spirit and in truth. See Veneration, Relics, Eastern Orthodox Church, and Appendix A5. *New in the upcoming Second Edition.*
+**Icon.** A painted image of Christ, Mary or a saint, venerated in Eastern Orthodox worship and by the Copts, Ethiopians and the other Oriental churches. The Second Council of Nicaea (787) defended icons, and the Orthodox still celebrate their restoration in 843 as the Triumph of Orthodoxy. The framework rejects the veneration. The commandment forbids more than making the image: *"Thou shalt not bow down thyself to them, nor serve them"* (Exodus 20:5). An icon treated as a window to heaven is a rendering standing in for the substance, and Christ will be worshipped in spirit and in truth. See Veneration, Relics, Eastern Orthodox Church, Genuflection, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3009,6 +3015,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Kneeling.** A posture of prayer and reverence. Daniel and Paul both knelt to pray. The framework says that a body that bows because the heart already has is a good rendering, and that Scripture doesn't make any one posture a rule. See Genuflection, Prayer, Ceremony, Worship, and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Knowledge-Calvinist.** The book's name for a man who trusts his own understanding of grace. The Arminian says, "I chose God." The knowledge-Calvinist says, "I understood God correctly," and he doubts that anyone who explains it badly can be saved. Both of them add something of their own to what Christ did. The author started out as a freewiller, and later he flirted with this one, so he writes about both from close up. See Gospelism, Freewillism, Notitia, assensus, fiducia, Gatekeeping, and Chapter 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -3121,7 +3133,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Lex orandi, lex credendi.** Latin, "the law of praying is the law of believing." The old principle that what a church does in worship shows what it actually believes, more honestly than its written confession. The framework uses it as a diagnostic. When a church's practice and its paper disagree, the practice is the real belief. See Worship, Divine Liturgy, Real presence, Chapter 23 ("They Do the Roman Thing"), and Chapter 10. *New in the upcoming Second Edition.*
+**Lex orandi, lex credendi.** Latin, "the law of praying is the law of believing." The old principle that what a church does in worship shows what it actually believes, more honestly than its written confession. The framework uses it as a diagnostic. When a church's practice and its paper disagree, the practice is the real belief. See Worship, Divine Liturgy, Real presence, Genuflection, Chapter 23 ("They Do the Roman Thing"), and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3143,7 +3155,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, and Chapter 21.
+**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, Sign of the cross, and Chapter 21.
 
 <!-- ED2:START -->
 
@@ -3237,7 +3249,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Luther, Martin.** German Reformer (1483-1546), whose recovery of justification by faith alone began the Reformation. In *The Bondage of the Will* (1525) he denied free will and said that God works in everything, the wicked included. He called the whole law abrogated to the Christian, ranked the books of the canon, and said that the fire of hell is lit by the sight of God. He also taught that baptism regenerates and that Christ's body is in the Supper. The framework stands with him on the first list and against him on the second. See Simul justus et peccator, Deus absconditus / Deus revelatus, Theologia crucis / Theologia gloriae, Consubstantiation, Baptismal regeneration, Erasmus, Desiderius, and Appendix I. *New in the upcoming Second Edition.*
+**Luther, Martin.** German Reformer (1483-1546), whose recovery of justification by faith alone began the Reformation. In *The Bondage of the Will* (1525) he denied free will and said that God works in everything, the wicked included. He called the whole law abrogated to the Christian, ranked the books of the canon, and said that the fire of hell is lit by the sight of God. He also taught that baptism regenerates and that Christ's body is in the Supper. The framework stands with him on the first list and against him on the second. See Simul justus et peccator, Deus absconditus / Deus revelatus, Theologia crucis / Theologia gloriae, Consubstantiation, Baptismal regeneration, Erasmus, Desiderius, Sign of the cross, and Appendix I. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3355,7 +3367,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Mass.** The Roman Catholic name for the Lord's Supper as Rome celebrates it, from the Latin dismissal *Ite, missa est*. Rome teaches that it is a true sacrifice, *"truly propitiatory,"* the same victim as the cross offered in an unbloody manner, and that it is offered for the living and the dead (Council of Trent, 1562). The framework rejects it from Hebrews: *"there is no more offering for sin"* (Hebrews 10:18). The Mass takes the ceremony for the substance twice, once in the bread and once in the offering. See Divine Liturgy, Host, Transubstantiation, Eucharist, and Chapter 10. *New in the upcoming Second Edition.*
+**Mass.** The Roman Catholic name for the Lord's Supper as Rome celebrates it, from the Latin dismissal *Ite, missa est*. Rome teaches that it is a true sacrifice, *"truly propitiatory,"* the same victim as the cross offered in an unbloody manner, and that it is offered for the living and the dead (Council of Trent, 1562). The framework rejects it from Hebrews: *"there is no more offering for sin"* (Hebrews 10:18). The Mass takes the ceremony for the substance twice, once in the bread and once in the offering. See Divine Liturgy, Host, Transubstantiation, Eucharist, Genuflection, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4219,7 +4231,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Prayer.** Talking with God, who already knows what you'll say. Prayer doesn't change His mind. He ordained the prayer and the answer together, and He uses the one to bring the other. *"Your Father knoweth what things ye have need of, before ye ask him"* (Matthew 6:8). So why ask? The asking is the communion, and the communion is the point. See Providence, Intercession, Prayers of the lost, and Chapter 21. *New in the upcoming Second Edition.*
+**Prayer.** Talking with God, who already knows what you'll say. Prayer doesn't change His mind. He ordained the prayer and the answer together, and He uses the one to bring the other. *"Your Father knoweth what things ye have need of, before ye ask him"* (Matthew 6:8). So why ask? The asking is the communion, and the communion is the point. See Providence, Intercession, Prayers of the lost, Kneeling, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4421,7 +4433,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Puritans.** English Protestants of the 1500s and 1600s who wanted to finish purifying the Church of England. They left some of the richest preaching in the language, and the book quotes several of them. They also bound consciences with rules about the Sabbath and Christmas, taught people to measure their holiness, and in Massachusetts they hanged Quakers. See Owen, John, Watson, Thomas, Quakers, Progressive sanctification, Chapters 18 and 21, and Appendix A5. *New in the upcoming Second Edition.*
+**Puritans.** English Protestants of the 1500s and 1600s who wanted to finish purifying the Church of England. They left some of the richest preaching in the language, and the book quotes several of them. They also bound consciences with rules about the Sabbath and Christmas, taught people to measure their holiness, and in Massachusetts they hanged Quakers. See Owen, John, Watson, Thomas, Quakers, Progressive sanctification, Sign of the cross, Chapters 18 and 21, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4505,7 +4517,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Real presence.** The teaching that Christ's body and blood are truly present in the Supper, in or under the bread and wine. Rome explains it by transubstantiation. The Eastern Orthodox and the Oriental churches call it a change and leave the manner a mystery, and Lutherans say Christ is present "in, with, and under" the bread. The framework rejects real presence in every one of these forms. The bread renders Christ without becoming Him or carrying Him. See Transubstantiation, Consubstantiation, Memorialism, Sacrament, and Chapter 10. *New in the upcoming Second Edition.*
+**Real presence.** The teaching that Christ's body and blood are truly present in the Supper, in or under the bread and wine. Rome explains it by transubstantiation. The Eastern Orthodox and the Oriental churches call it a change and leave the manner a mystery, and Lutherans say Christ is present "in, with, and under" the bread. The framework rejects real presence in every one of these forms. The bread renders Christ without becoming Him or carrying Him. See Transubstantiation, Consubstantiation, Memorialism, Sacrament, Genuflection, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4641,7 +4653,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Roman Catholic Church.** The church led by the pope, and the largest in the world. It teaches that grace comes through seven sacraments, that a man is made righteous over time and can lose it, and that its tradition and its teachers stand with Scripture. The framework rejects all of that. It also says that God's elect are scattered through every church, Rome included, and that Protestants have kept more of Rome than they know. See Papacy, Magisterium, Mass, Seven sacraments, Purgatory, Deuterocanonical books, and Chapters 10 and 23. *New in the upcoming Second Edition.*
+**Roman Catholic Church.** The church led by the pope, and the largest in the world. It teaches that grace comes through seven sacraments, that a man is made righteous over time and can lose it, and that its tradition and its teachers stand with Scripture. The framework rejects all of that. It also says that God's elect are scattered through every church, Rome included, and that Protestants have kept more of Rome than they know. See Papacy, Magisterium, Mass, Seven sacraments, Purgatory, Deuterocanonical books, Genuflection, Sign of the cross, and Chapters 10 and 23. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4997,6 +5009,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Sign of the cross.** Tracing a cross on the forehead, or from the forehead to the chest and shoulders. Tertullian described it around the year 200 and said that no Scripture commands it. Luther kept it, and the Puritans wanted it out of baptism. The framework leaves it to conscience and says that it has no power to bless or protect anyone. The cross it points to has already done everything. See Conscience, Liberty (Christian), Ceremony, Tertullian, Genuflection, and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Simpson, A. B.** Canadian-born preacher (1843-1919) who founded the Christian and Missionary Alliance. He taught that Christ carried off sickness the same way He carried sin, so that a man's suffering comes down to his unbelief. The framework agrees that Christ bought a body with nothing wrong with it. That body comes at the resurrection, and no funeral is anybody's fault for lack of faith. See Praying for the sick, Cessationism, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -5225,7 +5243,13 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Tabernacle.** The tent where God met with Israel in the wilderness. The framework says that the whole of it, down to the furniture, was a picture of Christ, in whom God meets His people. See Type, Hilasterion, Shadow of things to come, and Chapter 9. *New in the upcoming Second Edition.*
+**Tabernacle.** The tent where God met with Israel in the wilderness. The framework says that the whole of it, down to the furniture, was a picture of Christ, in whom God meets His people. See Type, Hilasterion, Shadow of things to come, Tabernacle (Roman Catholic), and Chapter 9. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Tabernacle (Roman Catholic).** The locked box in a Catholic church where the consecrated bread is kept. It takes its name from the tent where God met with Israel. The framework says that Christ isn't in it, because God *"dwelleth not in temples made with hands"* (Acts 17:24). See Tabernacle, Host, Eucharistic adoration, Genuflection, Transubstantiation, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5277,7 +5301,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Tertullian.** Late second- and early third-century North African theologian, the first major Latin Christian writer. Applied both Ezekiel 28 (*Against Marcion* II.10) and Isaiah 14 (V.11, 17) to the devil in passing, a decade and more before Origen built the texts into the systematic angelic-fall story the church inherited. Coined much of the Latin theological vocabulary the West still uses, including *trinitas*. See Origen, Lucifer myth, and Chapter 13.
+**Tertullian.** Late second- and early third-century North African theologian, the first major Latin Christian writer. Applied both Ezekiel 28 (*Against Marcion* II.10) and Isaiah 14 (V.11, 17) to the devil in passing, a decade and more before Origen built the texts into the systematic angelic-fall story the church inherited. Coined much of the Latin theological vocabulary the West still uses, including *trinitas*. See Origen, Lucifer myth, Sign of the cross, and Chapter 13.
 
 <!-- ED2:START -->
 
@@ -5437,7 +5461,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Transubstantiation.** The doctrine (rejected) that communion bread literally becomes Christ's body. Making the ceremony the substance. See Mass, Real presence, Consubstantiation, Memorialism, and Chapter 10.
+**Transubstantiation.** The doctrine (rejected) that communion bread literally becomes Christ's body. Making the ceremony the substance. See Mass, Real presence, Consubstantiation, Memorialism, Genuflection, and Chapter 10.
 
 <!-- ED2:START -->
 
@@ -5581,7 +5605,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Veneration.** The honor that Rome, the Eastern Orthodox and the Oriental churches give to saints, relics and icons, which they distinguish from worship. In the language of the medieval schools, *latria* is the worship due to God alone, *dulia* is the honor given to saints, and *hyperdulia* is the higher honor given to Mary. The framework rejects the distinction. Scripture knows of no bowing before an image that is not worship (Exodus 20:5), and when Cornelius fell at Peter's feet, Peter lifted him up and said, *"Stand up; I myself also am a man"* (Acts 10:26). See Icon, Relics, Intercession of the saints, and Appendix A5. *New in the upcoming Second Edition.*
+**Veneration.** The honor that Rome, the Eastern Orthodox and the Oriental churches give to saints, relics and icons, which they distinguish from worship. In the language of the medieval schools, *latria* is the worship due to God alone, *dulia* is the honor given to saints, and *hyperdulia* is the higher honor given to Mary. The framework rejects the distinction. Scripture knows of no bowing before an image that is not worship (Exodus 20:5), and when Cornelius fell at Peter's feet, Peter lifted him up and said, *"Stand up; I myself also am a man"* (Acts 10:26). See Icon, Relics, Intercession of the saints, Genuflection, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5735,7 +5759,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Worship.** In the framework, the whole life oriented toward the Author. Not a Sunday activity, not a musical genre, not a posture. Worship is every frame of the filmstrip lived as thought-inside-thought with the Thinker. The gathered ordinance participates in worship; it does not exhaust it. The sharpest doctrine produces the freest worship. See Regulative principle, Participatory ecclesiology, Lex orandi, lex credendi, Chapter 10, Chapter 23, and Appendix A5.
+**Worship.** In the framework, the whole life oriented toward the Author. Not a Sunday activity, not a musical genre, not a posture. Worship is every frame of the filmstrip lived as thought-inside-thought with the Thinker. The gathered ordinance participates in worship; it does not exhaust it. The sharpest doctrine produces the freest worship. See Regulative principle, Participatory ecclesiology, Lex orandi, lex credendi, Kneeling, Chapter 10, Chapter 23, and Appendix A5.
 
 <!-- ED2:START -->
 
