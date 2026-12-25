@@ -1126,6 +1126,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 10:15 - Ch. 6 (Ed. 2), Ch. 15, Ch. 19, App. A1
 - John 10:16 - App. A10, App. A6 (Ed. 2), App. A7 (Ed. 2)
 - John 10:18 - Ch. 9 (Ed. 2), App. A1 (Ed. 2)
+- John 10:22 - Ch. 26 (Ed. 2)
 - John 10:22-23 - App. A3 (Ed. 2)
 - John 10:26-28 - Ch. 25
 - John 10:26-29 - Ch. 25
@@ -1357,6 +1358,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 2:14-15 - Ch. 25 (Ed. 2)
 - Romans 2:15 - Ch. 17 (Ed. 2), App. A4
 - Romans 2:28-29 - Ch. 22
+- Romans 3:2 - Ch. 26 (Ed. 2)
 - Romans 3:8 - App. A10 (Ed. 2), App. A8 (Ed. 2)
 - Romans 3:10 - Ch. 7, Ch. 26 (Ed. 2)
 - Romans 3:10-12 - Ch. 25
@@ -2104,6 +2106,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 11:17 - Ch. 13 (Ed. 2), App. A1 (Ed. 2)
 - Hebrews 11:22 - App. A6 (Ed. 2)
 - Hebrews 11:32 - App. A3
+- Hebrews 11:35 - Ch. 26 (Ed. 2)
 - Hebrews 12:2 - Ch. 6, Ch. 9, App. A1, App. A3 (Ed. 2), App. A6, App. A10 (Ed. 2)
 - Hebrews 12:5-11 - App. A1
 - Hebrews 12:6 - App. A10 (Ed. 2), App. A3 (Ed. 2), App. A7
@@ -2215,7 +2218,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **1 John**
 
 - 1 John 1:5 - Ch. 13 (Ed. 2)
-- 1 John 1:7 - Ch. 14
+- 1 John 1:7 - Ch. 14, Ch. 26 (Ed. 2)
 - 1 John 1:8 - Ch. 18 (Ed. 2), Ch. 21 (Ed. 2)
 - 1 John 1:9 - Ch. 15 (Ed. 2), App. A10 (Ed. 2)
 - 1 John 2:1 - Ch. 15 (Ed. 2), Ch. 21 (Ed. 2), App. A10 (Ed. 2)
@@ -2268,6 +2271,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Jude 1:1 - Ch. 15, Ch. 18
 - Jude 1:3 - Ch. 26 (Ed. 2), App. A10
+- Jude 1:14-15 - Ch. 26 (Ed. 2)
 - Jude 1:24-25 - Ch. 25
 
 **Revelation**

@@ -75481,6 +75481,16 @@
     "phrase": "Apocryphal Jewish literature supplied the proto-narrative",
     "section": "Chapter 13",
     "edition": 2
+   },
+   {
+    "phrase": "They're called the Apocrypha.",
+    "section": "Chapter 26",
+    "edition": 2
+   },
+   {
+    "phrase": "Just don't build a doctrine on them.",
+    "section": "Chapter 26",
+    "edition": 2
    }
   ]
  },
@@ -75636,6 +75646,97 @@
     "section": "Appendix A7",
     "edition": 2
    }
+  ]
+ },
+ {
+  "term": "Maccabees, First and Second",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "is a sober history",
+    "section": "Chapter 26",
+    "edition": 2
+   },
+   {
+    "phrase": "the seven brothers in 2 Maccabees 7",
+    "section": "Chapter 26",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apocrypha",
+   "2 Maccabees 12 (offering for the dead)"
+  ]
+ },
+ {
+  "term": "Sirach",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Sirach can sound like Paul",
+    "section": "Chapter 26",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apocrypha"
+  ]
+ },
+ {
+  "term": "Wisdom of Solomon",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "was written in Greek, long after Solomon",
+    "section": "Chapter 26",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apocrypha"
+  ]
+ },
+ {
+  "term": "Hanukkah",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "and that's the feast in John 10:22",
+    "section": "Chapter 26",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Maccabees, First and Second"
+  ]
+ },
+ {
+  "term": "Hippo and Carthage, Councils of",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Hippo and Carthage recognized the books that God gave",
+    "section": "Chapter 26",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Canon of Scripture",
+   "Apocrypha"
+  ]
+ },
+ {
+  "term": "Jerome",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Jerome, who translated the Bible into Latin, disagreed.",
+    "section": "Chapter 26",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Apocrypha"
   ]
  },
  {

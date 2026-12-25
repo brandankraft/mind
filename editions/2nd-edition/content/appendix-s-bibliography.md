@@ -34,6 +34,20 @@ Josephus, Flavius. *The Jewish War.* Book VI.420 reports roughly 1.1 million dea
 
 Josephus, Flavius. *The Life of Flavius Josephus (Vita).* Section 12, where Josephus likens the Pharisees to the Stoics -- a comparison reflecting his apologetic framing for a Roman audience; referenced in Chapter 9.
 
+<!-- ED2:START -->
+
+Josephus, Flavius. *Against Apion.* Book I, Section 8. Translated by William Whiston. https://www.gutenberg.org/ebooks/2849. On the twenty-two books of Scripture and the end of the succession of prophets. Quoted in Chapter 26. *New in the upcoming Second Edition.*
+
+Jerome. *Preface to the Books of Solomon.* https://tertullian.org/fathers/jerome_preface_solomon.htm. Says that the church reads Judith, Tobit, and the Maccabees but does not receive them as canonical. Quoted in Chapter 26. *New in the upcoming Second Edition.*
+
+Augustine. *On Christian Doctrine.* Book II, chapter 8. https://www.newadvent.org/fathers/12022.htm. Lists most of the Apocrypha among the canonical books. Cited in Chapter 26. *New in the upcoming Second Edition.*
+
+*The Apocrypha.* King James Version, 1611. https://www.gutenberg.org/ebooks/124. Quoted in Chapter 26. *New in the upcoming Second Edition.*
+
+Canton, William. *A History of the British and Foreign Bible Society.* Vol. 1. London: John Murray, 1904. https://archive.org/details/historyofbritish01cantiala. On the Society's decision of 1826 against circulating the Apocrypha. Cited in Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 Eusebius of Caesarea. *Ecclesiastical History (Historia Ecclesiastica).* Book 3.25 lists the disputed New Testament books (*antilegomena*); referenced in Chapter 26.
 
 Babylonian Talmud, *Bava Batra* 126b. The Jewish tradition that the saliva of a firstborn son carried healing properties. Referenced in Appendix A3.
@@ -251,6 +265,8 @@ Chrysostom, John. *Homilies on First Timothy.* Late fourth century. Homily 11, o
 Chrysostom, John. *Homilies on Ephesians*, Homily 20; *Homilies on Colossians*, Homily 10; *Homilies on First Corinthians*, Homily 26. Late fourth century. In *Nicene and Post-Nicene Fathers*, 1st series, vols. 12-13. https://www.newadvent.org/fathers/. On the husband's love and the wife's subjection "as free, as equal in honor." Appendix A7, On Marriage and Submission, offered with the disclaimer that history settles no doctrine. *New in the upcoming Second Edition.*
 
 Council of Nicaea (325). Canon 19, which mentions deaconesses. In *Nicene and Post-Nicene Fathers*, 2nd series, vol. 14. https://www.newadvent.org/fathers/3801.htm. Appendix A5, On Deacons and Deaconesses. *New in the upcoming Second Edition.*
+
+Council of Trent. *Decree concerning the Canonical Scriptures.* Session 4, April 8, 1546. Translated by J. Waterworth (London: Dolman, 1848). https://history.hanover.edu/texts/trent/ct04.html. Cited in Chapter 26. *New in the upcoming Second Edition.*
 
 Council of Trent. *Decree on Justification.* Session 6, January 13, 1547. https://www.papalencyclicals.net/councils/trent/sixth-session.htm. Canon 24 is cited and rejected in Appendix N, Costume 31. Canon 30, on the debt of temporal punishment, is quoted in Appendix A3, On Purgatory and Indulgences. *New in the upcoming Second Edition.*
 

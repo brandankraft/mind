@@ -58,7 +58,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Antitype (higher-resolution rendering of an Old Testament type, fulfilled in Christ)** -- Ch. 9
 
-- **Apocrypha** -- Ch. 13
+- **Apocrypha (what the books are, why they're worth reading, and why they aren't Scripture)** -- Ch. 13, Ch. 26, App. A3
 
 - **Apostles' incomplete understanding (progressive rendering applied to the early church)** -- Ch. 9, Ch. 22
 
@@ -466,6 +466,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 - **Modesty (heart posture, not dress code)** -- Ch. 21
 
 - **Monergism** -- Ch. 15, Ch. 16, Ch. 19, Ch. 30, App. B, App. M
+
+- **Maccabees, First and Second** -- Ch. 26, App. A3
 
 - **Mortal sin (Rome's category, rejected)** -- Ch. 15, App. A7
 

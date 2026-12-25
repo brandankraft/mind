@@ -218,6 +218,57 @@ If his word agrees with the Bible, we already had it. If it doesn't agree, we do
 
 <!-- ED2:END -->
 
+<!-- ED2:START "The Books Between the Testaments" section, added in the Second Edition, December 2026 -->
+
+## The Books Between the Testaments
+
+*This section is new in the upcoming Second Edition.*
+
+**"What about the books the Catholics have?"**
+
+Most Protestants have never read them, and many don't know that they were once in Protestant Bibles too. The King James Bible of 1611 printed them in a section of their own between the Testaments. In 1826 the British and Foreign Bible Society stopped paying for any Bible that had them in it,[^c26-bfbs] and after a while most of us forgot that they were ever there.
+
+They're called the Apocrypha. Jews wrote most of them in the last two or three centuries before Christ:
+
+- **First Maccabees** is a sober history. A Greek king put a pagan altar on top of God's altar, and an old priest and his sons went to war over it. They won the temple back and dedicated it again, and that's the feast in John 10:22.
+- **Second Maccabees** covers some of the same years, with more preaching in it.
+- **Sirach**, also called Ecclesiasticus, is a book of wise sayings, much like Proverbs.
+- **The Wisdom of Solomon** was written in Greek, long after Solomon.
+- **Tobit** and **Judith** are stories. One has an angel in disguise, and the other has a widow who cuts off a general's head.
+- The rest are Baruch, the two books of Esdras, the Prayer of Manasseh, and additions to Esther and Daniel. Rome receives all of these but Esdras and Manasseh.
+
+First Enoch and Jubilees aren't in this group, though Jude quotes a line that's also in Enoch (Jude 1:14-15).
+
+**They're worth reading.** Malachi ends and Matthew begins, and about four hundred years went by in between. Open Matthew and there are Pharisees, Sadducees, synagogues, and people who can't stand the Greeks and Romans. These books help explain where that world came from. When Hebrews says that *"others were tortured, not accepting deliverance; that they might obtain a better resurrection"* (Hebrews 11:35), the writer is probably thinking of the seven brothers in 2 Maccabees 7.
+
+They also let you watch the old Hebrew faith and Greek philosophy side by side. Sirach can sound like Paul:
+
+*"As the clay is in the potter's hand, to fashion it at his pleasure: so man is in the hand of him that made him, to render to them as liketh him best."* (Sirach 33:13)
+
+And the same book can sound like Erasmus: *"He himself made man from the beginning, and left him in the hand of his counsel"* (15:14). The Wisdom of Solomon goes further toward the Greeks. Its writer says, *"being good, I came into a body undefiled"* (8:20), and *"the corruptible body presseth down the soul"* (9:15). That's Plato in a Jewish coat, before there was a church for him to get into (Appendix N).
+
+**They aren't Scripture.** I have four reasons.
+
+First, God gave the Old Testament to the Jews. *"Unto them were committed the oracles of God"* (Romans 3:2), and these books weren't in their canon. Josephus, writing in the first century, counted twenty-two books, which appear to be the same ones we number as thirty-nine. He said that what was written later wasn't trusted in the same way, "because there hath not been an exact succession of prophets since that time."[^c26-josephus]
+
+Second, First Maccabees says the same thing about its own day. It speaks of trouble such as hadn't been seen *"since the time that a prophet was not seen among them"* (9:27). And Second Maccabees ends with an apology:
+
+*"And if I have done well, and as is fitting the story, it is that which I desired: but if slenderly and meanly, it is that which I could attain unto."* (2 Maccabees 15:38)
+
+I like the man for saying it. But Isaiah never told anybody that he'd done his best.
+
+Third, Jesus and the apostles quote the Old Testament constantly, and they never once quote these books as Scripture.
+
+Fourth, some of what they teach is against the gospel. Tobit says that *"alms doth deliver from death, and shall purge away all sin"* (12:9). John says that *"the blood of Jesus Christ his Son cleanseth us from all sin"* (1 John 1:7). They can't both be right.
+
+**"But the councils at Hippo and Carthage had them on the list."**
+
+They did, and Augustine wanted them there.[^c26-augustine] Jerome, who translated the Bible into Latin, disagreed. He said that the church reads Judith, Tobit, and the Maccabees "but does not receive them among the canonical Scriptures."[^c26-jerome] So the best-known scholars of the age didn't agree, and Rome didn't settle it with an anathema until Trent in 1546.[^c26-trent] This is why I don't rest the canon on a council. Hippo and Carthage recognized the books that God gave, and they put some others beside them. A council can make a mistake. The books God breathed out were His before any council met.
+
+So read them the way you'd read Josephus or John Bunyan. You'll learn something, and you don't have to be afraid of them. Just don't build a doctrine on them. Rome tried that with purgatory (Appendix A3).
+
+<!-- ED2:END -->
+
 ## Objections and Answers
 
 **"Without the church councils, we wouldn't have the Bible."**
@@ -276,5 +327,19 @@ The following passages speak to the themes of this chapter and are commended to 
 
 
 [^c26-councils]: The Synod of Hippo (393) and the Council of Carthage (397) listed the canonical books already received in the churches. See F. F. Bruce, *The Canon of Scripture* (Downers Grove: InterVarsity, 1988).
+
+<!-- ED2:START footnotes for "The Books Between the Testaments," added in the Second Edition, December 2026 -->
+
+[^c26-bfbs]: The Society resolved in 1826 to exclude the Apocrypha from circulation and to give "no pecuniary aid" to any society that circulated it. William Canton, *A History of the British and Foreign Bible Society*, vol. 1 (London: John Murray, 1904), "The Apocrypha Controversy," https://archive.org/details/historyofbritish01cantiala.
+
+[^c26-josephus]: Josephus, *Against Apion* 1.8, trans. William Whiston, https://www.gutenberg.org/ebooks/2849. The quotations from the Apocrypha in this section are from the King James Version, https://www.gutenberg.org/ebooks/124.
+
+[^c26-augustine]: Augustine, *On Christian Doctrine* 2.8.13, lists Tobit, Esther, Judith, the two books of Maccabees, Wisdom, and Ecclesiasticus among the canonical books, https://www.newadvent.org/fathers/12022.htm.
+
+[^c26-jerome]: Jerome, *Preface to the Books of Solomon*, https://tertullian.org/fathers/jerome_preface_solomon.htm. He adds that Wisdom and Ecclesiasticus may be read "for the strengthening of the people, (but) not for confirming the authority of ecclesiastical dogmas."
+
+[^c26-trent]: Council of Trent, Session 4, April 8, 1546, *Decree concerning the Canonical Scriptures*, trans. J. Waterworth, https://history.hanover.edu/texts/trent/ct04.html.
+
+<!-- ED2:END -->
 
 [^c26-straw]: Martin Luther, *Preface to the New Testament* (1522); *Luther's Works*, vol. 35, 362. The distinction between the "homologoumena" (acknowledged) and "antilegomena" (disputed) books goes back to Eusebius, *Ecclesiastical History* 3.25, who lists James, Jude, 2 Peter, 2-3 John, and Revelation among the disputed.

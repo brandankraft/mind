@@ -257,9 +257,15 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Antichrist.** Popularly, a single end-times tyrant who will rule the world before Christ returns. The framework reads the term as John wrote it: *"even now are there many antichrists"* (1 John 2:18). It names a recurring pattern -- every system and figure that sets a man between God and His people and demands what belongs to God -- not one future individual. Read through historicism and partial preterism, the beast is the imperial cult and its heirs, identified by a number that fingers a pattern (Nero) rather than a single man waiting in the future. See Gematria, Historicism, Partial preterism, Dispensationalism, and Chapter 27 and Appendix A6.
 
-**Antilegomena.** The "disputed" books of the Bible, those that self-authenticate less clearly than others. In this book: James, Esther, and Ecclesiastes. Held as Scripture but interpreted in light of the homologoumena. See Homologoumena, Canon, and Chapter 26.
+**Antilegomena.** The "disputed" books of the Bible, those that self-authenticate less clearly than others. In this book: James, Esther, and Ecclesiastes. Held as Scripture but interpreted in light of the homologoumena. See Homologoumena, Canon, Apocrypha, and Chapter 26.
 
 **Antinomianism.** The charge, lobbed by critics, that rejecting the law as a rule for the believer produces lawlessness. Rejected as caricature. The believer under the Spirit, constrained by the love of Christ (*sunecho*, 2 Cor 5:14), is more obligated to obedience than any law-bound Pharisee ever was under Sinai. The law is ended. Christ is the rule. See Legalism, Third use of the law, Sunecho, Libertinism, and Chapters 20 and 21.
+
+<!-- ED2:START -->
+
+**Antiochus Epiphanes.** The Greek king of Syria who took over the temple in Jerusalem in 167 BC, put a pagan altar on God's altar, and tried to stamp out the law of Moses. First Maccabees tells the story. John Gill thought that he was the king in Daniel 8. See Maccabees, First and Second, Hanukkah, and Chapter 26 and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Antitype.** The higher-resolution rendering of an Old Testament type, fulfilled in Christ. The type is not a metaphor invented by later readers; the type is the same eternal substance the antitype is, rendered at lower resolution in advance. See Type, Typology, Progressive rendering, and Chapter 9.
 
@@ -279,7 +285,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Apocrypha.** Jewish books from the centuries around Christ that aren't in the Hebrew canon. Rome counts several of them as Scripture and Protestants don't. The book says that writings of this kind supplied the early form of the story of Satan's fall. See Canon, Enoch, First, Lucifer myth, and Chapter 13. *New in the upcoming Second Edition.*
+**Apocrypha.** Jewish books from the centuries around Christ that aren't in the Hebrew canon, among them Maccabees, Sirach, the Wisdom of Solomon, Tobit, and Judith. The King James Bible of 1611 printed them between the Testaments. Rome counts most of them as Scripture. The framework says that they're worth reading and that no doctrine should be built on them, because the Jews never had them in their canon, the apostles never quote them as Scripture, and some of what they teach is against the gospel. See Canon, Deuterocanonical books, Maccabees, First and Second, Sirach, Wisdom of Solomon, Tobit, Judith, Pseudepigrapha, Hippo and Carthage, Councils of, and Chapter 26. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -377,11 +383,11 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Augustine.** Fourth- and fifth-century North African bishop whose Neoplatonic training shaped the ontological floor of Western Christian theology. The framework honors Augustine's soteriological instincts against Pelagius while diagnosing his Plotinian inheritance as the door through which the Platonic floor entered the Western tradition. The bishop the Reformers followed carried assumptions the Reformers never examined. See Pelagius, Platonic floor, Massa damnata, Privation theory of evil, Appendix J, and Appendix N.
+**Augustine.** Fourth- and fifth-century North African bishop whose Neoplatonic training shaped the ontological floor of Western Christian theology. The framework honors Augustine's soteriological instincts against Pelagius while diagnosing his Plotinian inheritance as the door through which the Platonic floor entered the Western tradition. The bishop the Reformers followed carried assumptions the Reformers never examined. See Pelagius, Platonic floor, Massa damnata, Privation theory of evil, Hippo and Carthage, Councils of, Appendix J, and Appendix N.
 
 **Author, the.** Capital A. The framework's technical name for God as the one continuously thinking the rendering. Distinguished from *designer* (who builds a machine that runs on its own), *sustainer* (who upholds a substance previously made), and *actor* (who enters the scene from outside). The Author is the One whose continuous thought IS the rendering, and whose entry at the Incarnation is still authorship, not absorption. See Authorship, and Chapters 1 and 6.
 
-**Authority of Scripture.** The right of Scripture to bind conscience and settle dispute, owing not to the church that collected it but to the Author who breathed it. *"All scripture is given by inspiration of God"* (2 Timothy 3:16). The framework grounds the authority in ontology, not institution: the councils recognized what was already Scripture, they did not confer the standing -- the covenant before the ceremony, again. Scripture is the Author's own description of His rendering, and a description from the Author outranks every description offered from inside the story. See Self-authentication, Sola Scriptura, Bibliology, Canon, and Chapter 26.
+**Authority of Scripture.** The right of Scripture to bind conscience and settle dispute, owing not to the church that collected it but to the Author who breathed it. *"All scripture is given by inspiration of God"* (2 Timothy 3:16). The framework grounds the authority in ontology, not institution: the councils recognized what was already Scripture, they did not confer the standing -- the covenant before the ceremony, again. Scripture is the Author's own description of His rendering, and a description from the Author outranks every description offered from inside the story. See Self-authentication, Sola Scriptura, Bibliology, Canon, Apocrypha, and Chapter 26.
 
 **Authorship.** Distinguished from "design" in the framework. A designer builds a machine that can exist independently. An Author thinks a thought that cannot exist apart from the Mind that thinks it. God is not a designer. He is an Author. See Author, the, Character (in the rendering), Rendering, Chapters 1 and 3, and Appendix J.
 
@@ -430,6 +436,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Barth, Karl.** Twentieth-century Swiss theologian who put Jesus Christ at the center of election and wrote that the only truly rejected man is God's own Son. He stopped short of teaching that everyone is saved. The framework agrees that grace has no conditions and parts with him where he takes election off of individual people. See Universalism, Election, Seed of the serpent / Seed of the woman, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Baruch.** A book of the Apocrypha written in the name of Jeremiah's scribe. It confesses Israel's sin and praises wisdom. Rome receives it as Scripture. The framework doesn't. See Apocrypha, Canon, and Chapter 26. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -521,7 +533,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Bible translations.** Renderings of the Hebrew and Greek originals into other languages. In the framework, every translation is a rendering event: the same eternal Word rendered through the constraints of a new language and a new translator's firmware. Multiple translations read side by side form the walking-around view of the statue. No translation is THE Bible; all faithful translations are glasses through which the reader looks at what is underneath. The framework prefers the King James as a primary instrument while rejecting KJV-Onlyism. See Appendix A1 and Appendix N Costume 23.
+**Bible translations.** Renderings of the Hebrew and Greek originals into other languages. In the framework, every translation is a rendering event: the same eternal Word rendered through the constraints of a new language and a new translator's firmware. Multiple translations read side by side form the walking-around view of the statue. No translation is THE Bible; all faithful translations are glasses through which the reader looks at what is underneath. The framework prefers the King James as a primary instrument while rejecting KJV-Onlyism. See Apocrypha, Appendix A1, and Appendix N Costume 23.
 
 **Biblical theology.** The discipline that traces God's revelation as it unfolds across the storyline of Scripture, book by book and era by era. In the framework that unfolding is progressive rendering: the same eternal substance disclosed at rising resolution from Genesis 3:15 to the New Covenant, not new content but higher fidelity. See Progressive rendering, Typology, Covenant of grace, Systematic theology, and Chapters 8 and 9.
 
@@ -689,7 +701,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Campless.** The author's term for his theological identity. Belonging to no camp, signing no confession, following no tradition uncritically. Truth-based, never group-based. See Calvinism, Denomination, Gatekeeping, and the Preface.
 
-**Canon.** The collection of books recognized as Scripture. In the framework, the canon was always Scripture before any church council acknowledged it. The councils were the ceremony; the canon was the substance. See Canonization, Self-authentication, Homologoumena, and Chapters 10 and 26.
+**Canon.** The collection of books recognized as Scripture. In the framework, the canon was always Scripture before any church council acknowledged it. The councils were the ceremony; the canon was the substance. See Canonization, Self-authentication, Homologoumena, Apocrypha, Hippo and Carthage, Councils of, and Chapters 10 and 26.
 
 <!-- ED2:START -->
 
@@ -1235,6 +1247,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Deuterocanonical books.** "Second canon," the Roman Catholic name for the books that Rome counts as Scripture and Protestants call the Apocrypha. Trent fixed the list in 1546 under an anathema. See Apocrypha, Trent, Council of, Canon, and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Diabolos.** Greek, "slanderer," the word translated *devil*. See Satan and Appendix A2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1393,6 +1411,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Ebionitism.** The early Jewish-Christian sect that denied the deity and virgin birth of Christ, treating Him as a righteous man only. Rejected. The framework holds the eternal deity of the Son and the virgin birth as the Author entering the story by bypassing the normal mechanism, declaring this character a different origin. See Adoptionism, Incarnation, Virgin birth, Arius / Arianism, and Chapter 6 and Appendix A1.
 
+<!-- ED2:START -->
+
+**Ecclesiasticus.** Another name for Sirach. It isn't Ecclesiastes, which is Scripture. See Sirach, Apocrypha, and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Ecclesiology.** The doctrine of the church. The framework holds a participatory ecclesiology: the church is the gathered body exercising its gifts, not a one-man pulpit, and its ordinances are ceremonies that render an invisible substance. The visible church is mixed, the two seeds growing together until the harvest. See Participatory ecclesiology, Ekklesia, Sacrament, Seed of the serpent / Seed of the woman, and Chapter 23 and Appendix A5.
 
 <!-- ED2:START -->
@@ -1497,7 +1521,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Enoch, First.** A Jewish book written under Enoch's name long after he lived, its oldest parts in the third century before Christ. It tells of angels, the Watchers, who came down and took human wives. Jude quotes a line from it (Jude 14-15), but the church never received it as Scripture, apart from the Ethiopian church. The framework finds the seeds of the fallen-angel story in books like this one and not in the Bible. See Lucifer myth, Nephilim, Canon, and Chapter 13. *New in the upcoming Second Edition.*
+**Enoch, First.** A Jewish book written under Enoch's name long after he lived, its oldest parts in the third century before Christ. It tells of angels, the Watchers, who came down and took human wives. Jude quotes a line from it (Jude 14-15), but the church never received it as Scripture, apart from the Ethiopian church. The framework finds the seeds of the fallen-angel story in books like this one and not in the Bible. See Lucifer myth, Nephilim, Canon, Pseudepigrapha, Jubilees, and Chapter 13. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1555,6 +1579,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Esdras, First and Second.** Two books of the Apocrypha under the Greek name for Ezra. The first retells much of Ezra. The second is a set of visions, most of it written after Jerusalem fell in AD 70. Trent left both of them out. See Apocrypha, Canon, and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Esse est percipi.** Latin, "to be is to be perceived." Bishop Berkeley's saying that things exist because a mind sees them, and that God sees everything. The framework agrees that nothing exists apart from God's mind. It says more than Berkeley did: a thing exists because God *means* it, and He means it in love. See Berkeley, George, Operational idealism, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1568,6 +1598,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Essenes.** One of the three Jewish parties that Josephus described, along with the Pharisees and Sadducees. He wrote that they *"affirm, that fate governs all things, and that nothing befalls men but what is according to its determination."* Most scholars think that they were the community at Qumran, who copied and hid the Dead Sea Scrolls. The scrolls never use the name, and a few scholars disagree, but the belief is there in their own words: God made the righteous and the wicked, and His plan can't be changed. The framework hears in them the older Hebrew faith, from before Greek ideas of free will softened it. See Dead Sea Scrolls, Community Rule (1QS), Josephus, Pharisees, and Appendix F. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Esther and Daniel, additions to.** Passages found in the Greek versions of these two books and not in the Hebrew. Those in Daniel include the story of Susanna, and Bel and the Dragon. Protestant Bibles that print them put them in the Apocrypha. See Apocrypha, Septuagint, and Chapter 26. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1927,7 +1963,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Free will.** The teaching that a creature's will can choose apart from God's decree, so that what it chooses is not authored by Him. The framework rejects it for every creature. The Reformed confessions deny free will to fallen man and grant it to Adam before the fall (Westminster Confession IX.2-3), and Calvin traces the devil's evil to his own revolt. The framework holds that neither Adam nor Satan ever had it. Choices are real, and God authors every one of them. See Absolute predestination, Permission / Permissive will, Compatibilism, Libertarian free will, and Chapters 11 and 13. *New in the upcoming Second Edition.*
+**Free will.** The teaching that a creature's will can choose apart from God's decree, so that what it chooses is not authored by Him. The framework rejects it for every creature. The Reformed confessions deny free will to fallen man and grant it to Adam before the fall (Westminster Confession IX.2-3), and Calvin traces the devil's evil to his own revolt. The framework holds that neither Adam nor Satan ever had it. Choices are real, and God authors every one of them. See Absolute predestination, Permission / Permissive will, Compatibilism, Libertarian free will, Sirach, and Chapters 11 and 13. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2247,6 +2283,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Hanukkah.** The Jewish feast that remembers when the Maccabees won back the temple and dedicated it again in 164 BC. John calls it *"the feast of the dedication"* (John 10:22), and Jesus was at the temple for it. First Maccabees 4 tells how it began. See Maccabees, First and Second, Antiochus Epiphanes, and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Hard problem of consciousness.** The question of why there is anything it's like to be you. Science can map what a brain does and still can't say why anyone is home. The name comes from the philosopher David Chalmers. The framework says that the question is hard only if matter comes first. If mind comes first, then the thing to explain is matter, and it is something God thinks. See Consciousness, Materialism, Operational idealism, and Appendix J. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2397,6 +2439,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Hippo and Carthage, Councils of.** Two church councils in North Africa, in 393 and 397, that listed the books of the Bible. The framework says that they recognized the books God had already given and didn't create the Bible. They also listed most of the Apocrypha, which shows that a council can make a mistake. See Canon, Apocrypha, Augustine, Self-authentication, and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Hippocampus.** The part of the brain that stores memories of what happened and calls them back when something looks familiar. See Operating system and Appendix E. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -2451,7 +2499,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Homologoumena.** The "undisputed" books of the Bible, those that self-authenticate clearly. Romans, Genesis, John, Isaiah, Psalms. The homologoumena interpret the antilegomena, not the other way around. See Antilegomena, Canon, and Chapter 26.
+**Homologoumena.** The "undisputed" books of the Bible, those that self-authenticate clearly. Romans, Genesis, John, Isaiah, Psalms. The homologoumena interpret the antilegomena, not the other way around. See Antilegomena, Canon, Apocrypha, and Chapter 26.
 
 <!-- ED2:START -->
 
@@ -2583,7 +2631,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Immortality of the soul.** Plato's teaching that the soul cannot die because of what it is. The framework rejects it, since God *"only hath immortality"* (1 Timothy 6:16). Whatever lasts, lasts because the Author keeps thinking it. See Annihilationism, Chapter 28, and Appendix N, Costume 26. *New in the upcoming Second Edition.*
+**Immortality of the soul.** Plato's teaching that the soul cannot die because of what it is. The framework rejects it, since God *"only hath immortality"* (1 Timothy 6:16). Whatever lasts, lasts because the Author keeps thinking it. See Annihilationism, Wisdom of Solomon, Chapter 28, and Appendix N, Costume 26. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2797,7 +2845,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Jerome.** Priest and scholar (c. 345-420) who translated the Bible into Latin. He claimed that second-century fathers had taught the perpetual virginity of Mary, and Bob Higby answers in the Foreword that no manuscript shows it. See Perpetual virginity of Mary, Protoevangelium of James, and the Foreword. *New in the upcoming Second Edition.*
+**Jerome.** Priest and scholar (c. 345-420) who translated the Bible into Latin. He claimed that second-century fathers had taught the perpetual virginity of Mary, and Bob Higby answers in the Foreword that no manuscript shows it. He also said that the church reads the Apocrypha without receiving it as Scripture. See Perpetual virginity of Mary, Protoevangelium of James, Apocrypha, Chapter 26, and the Foreword. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2811,7 +2859,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Josephus.** Jewish historian (c. 37-100) who went over to Rome during the Jewish War and wrote its history. He recorded the siege of Jerusalem in AD 70. He also recorded that the Essenes believed God's determination governs everything, while the Pharisees left some room for free will and the Sadducees left it all. See Great tribulation, Partial preterism, Dead Sea Scrolls, and Appendices A6 and F. *New in the upcoming Second Edition.*
+**Josephus.** Jewish historian (c. 37-100) who went over to Rome during the Jewish War and wrote its history. He recorded the siege of Jerusalem in AD 70. He also recorded that the Essenes believed God's determination governs everything, while the Pharisees left some room for free will and the Sadducees left it all. He counted twenty-two books of Scripture and said that later writings weren't trusted in the same way. See Great tribulation, Partial preterism, Dead Sea Scrolls, Canon, Apocrypha, Chapter 26, and Appendices A6 and F. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2829,13 +2877,25 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Judaism.** The religion of the Jewish people. The framework says that the older Hebrew faith taught sovereign grace, as the Dead Sea Scrolls show, and that the Pharisees mixed it with Greek ideas about free will. See Pharisees, Dead Sea Scrolls, Oral law, Talmud and Mishnah, and Chapter 8. *New in the upcoming Second Edition.*
+**Jubilees.** A Jewish book from the second century before Christ that retells Genesis and the first part of Exodus. Copies were found at Qumran. It isn't Scripture, and it isn't in the Apocrypha either. See Pseudepigrapha, Enoch, First, Qumran, and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Judaism.** The religion of the Jewish people. The framework says that the older Hebrew faith taught sovereign grace, as the Dead Sea Scrolls show, and that the Pharisees mixed it with Greek ideas about free will. See Pharisees, Dead Sea Scrolls, Oral law, Talmud and Mishnah, Hanukkah, Apocrypha, and Chapter 8. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 <!-- ED2:START -->
 
 **Judaizers.** Teachers in the first churches who said that Gentile believers had to be circumcised and keep the law of Moses. They preached Christ plus something. Paul wrote Galatians against them: *"if ye be circumcised, Christ shall profit you nothing"* (Galatians 5:2). The framework finds the same mistake wherever a believer is sent back to the law to be made acceptable or holy. See Legalism, Anathema, Third use of the law, and Chapters 20 and 30. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Judith.** A book of the Apocrypha. It is a story about a brave widow who saves her town by cutting off the head of an enemy general. Jerome said that the church reads it but doesn't receive it as Scripture. See Apocrypha, Jerome, and Chapter 26. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2941,7 +3001,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**King James Only (KJV-Onlyism).** The position (rejected by this framework) that the 1611 Authorized Version is the only true Bible and that all other translations are inferior or corrupt. The framework diagnoses this as a Platonic costume: a particular historical rendering elevated to the status of a Form. The author prefers the KJV as a primary reading instrument without holding it as THE Bible. See Appendix A1 and Appendix N Costume 23.
+**King James Only (KJV-Onlyism).** The position (rejected by this framework) that the 1611 Authorized Version is the only true Bible and that all other translations are inferior or corrupt. The framework diagnoses this as a Platonic costume: a particular historical rendering elevated to the status of a Form. The author prefers the KJV as a primary reading instrument without holding it as THE Bible. See Apocrypha, Appendix A1, and Appendix N Costume 23.
 
 **Kingdom of God / Kingdom of heaven.** God's present, spiritual reign from the right hand of the Father, not a future earthly regime. The framework is amillennial: the thousand years of Revelation 20 is the current church age, and the binding of Satan a rendering constraint on his power to deceive the nations, not his inactivity. In the believer's experience the kingdom is *"righteousness, and peace, and joy in the Holy Ghost"* (Romans 14:17) -- a party, not a treadmill. The kingdom is not a democracy; the kingdom is a reign, and the Ruler has already been chosen. See Amillennialism, Historicism, Liberty (Christian), and Chapter 27 and Appendix A6.
 
@@ -3173,7 +3233,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Lucifer myth.** The narrative (rejected) that Satan was a beautiful angel who fell through pride. Built on decontextualized readings of Isaiah 14 and Ezekiel 28. See Helel, Satan, Milton, John / Paradise Lost, and Chapter 13.
+**Lucifer myth.** The narrative (rejected) that Satan was a beautiful angel who fell through pride. Built on decontextualized readings of Isaiah 14 and Ezekiel 28. See Helel, Satan, Milton, John / Paradise Lost, Pseudepigrapha, and Chapter 13.
 
 <!-- ED2:START -->
 
@@ -3194,6 +3254,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **MacArthur, John.** Prominent American pastor of Grace Community Church and Grace to You. He appears in the book only as the ministry leader Phil Johnson served under; he never personally engaged or criticized the author, and the framework makes no claim that he did. See Johnson, Phil, and the Prologue and Appendix K.
+
+<!-- ED2:START -->
+
+**Maccabees, First and Second.** Two books of the Apocrypha about the Jewish revolt against Antiochus Epiphanes. The first is a careful history. The second has more preaching in it, along with the seven brothers who die hoping for the resurrection. The first says that there were no prophets in its day (9:27), and the second ends with the writer's apology (15:38). Rome uses 2 Maccabees 12 to support purgatory. See Apocrypha, Hanukkah, Purgatory, Resurrection, Chapter 26, and Appendix A3. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -3409,7 +3475,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Middle Platonism.** Plato's philosophy as it was taught from about 80 BC to AD 220, before Plotinus. It put a distant highest God over a lower maker of the world. Philo, Justin Martyr, Clement, and Origen all breathed it. The framework finds it at the place where Greek ideas first got into Christian teaching. See Plato, Plotinus / Neoplatonism, Origen, and Appendix N. *New in the upcoming Second Edition.*
+**Middle Platonism.** Plato's philosophy as it was taught from about 80 BC to AD 220, before Plotinus. It put a distant highest God over a lower maker of the world. Philo, Justin Martyr, Clement, and Origen all breathed it. The framework finds it at the place where Greek ideas first got into Christian teaching. See Plato, Plotinus / Neoplatonism, Origen, Wisdom of Solomon, and Appendix N. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4013,7 +4079,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Pharisees.** The strictest religious party among the Jews in Christ's day. They knew the Scriptures, tithed on their garden herbs, and missed the Messiah standing in front of them. They taught fate and free will together, which the framework traces to Greek philosophy. Christ was gentle with sinners and hard on these men, because they *"shut up the kingdom of heaven against men"* (Matthew 23:13). A man can do the same thing with sound doctrine. See Gatekeeping, Legalism, Sadducees, Judaism, and Chapters 9 and 30. *New in the upcoming Second Edition.*
+**Pharisees.** The strictest religious party among the Jews in Christ's day. They knew the Scriptures, tithed on their garden herbs, and missed the Messiah standing in front of them. They taught fate and free will together, which the framework traces to Greek philosophy. Christ was gentle with sinners and hard on these men, because they *"shut up the kingdom of heaven against men"* (Matthew 23:13). A man can do the same thing with sound doctrine. See Gatekeeping, Legalism, Sadducees, Judaism, Maccabees, First and Second, and Chapters 9 and 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4025,7 +4091,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Philo.** Jewish philosopher of Alexandria (c. 20 BC-c. AD 50) who used the word *Logos* during the lifetime of Jesus. The framework says that John got his Word from Genesis. See Logos and Chapter 1. *New in the upcoming Second Edition.*
+**Philo.** Jewish philosopher of Alexandria (c. 20 BC-c. AD 50) who used the word *Logos* during the lifetime of Jesus. The framework says that John got his Word from Genesis. See Logos, Wisdom of Solomon, and Chapter 1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4063,7 +4129,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Platonic floor.** The inherited ontology under Western Christian theology since Augustine: a realist-hierarchical framework in which mind is higher than body, forms are more real than instances, and evil cannot be authored by the supreme good. What the framework replaces with operational idealism via the floor swap. See Floor swap, Platonism, and Appendix N.
 
-**Platonism.** The philosophical system of Plato and his heirs. Mind is hierarchical, the invisible forms are more real than the visible instances, the body is lower than the soul, and the supreme good cannot author evil. The framework identifies Platonism as the inherited floor under Western theology since the Patristic era, and Appendix N as its diagnostic catalogue. See Law of Plato, Costume (Platonic), Platonic floor, and Appendix N.
+**Platonism.** The philosophical system of Plato and his heirs. Mind is hierarchical, the invisible forms are more real than the visible instances, the body is lower than the soul, and the supreme good cannot author evil. The framework identifies Platonism as the inherited floor under Western theology since the Patristic era, and Appendix N as its diagnostic catalogue. See Law of Plato, Costume (Platonic), Platonic floor, Wisdom of Solomon, and Appendix N.
 
 <!-- ED2:START -->
 
@@ -4159,6 +4225,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Prayer of Manasseh.** A short prayer of repentance in the Apocrypha, written in the name of Judah's wicked king, who prayed in 2 Chronicles 33. Trent left it out of the canon. See Apocrypha, Metanoia, and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Prayers of the lost.** God knows every word that a wicked man prays, and He isn't pleased with the man or his prayer. That is what *"God heareth not sinners"* means (John 9:31). When such a man gets what he asked for, it is common bounty and not favor. Cornelius prayed and was heard because God had already quickened him. Every man owes God thanks for his existence. See Common bounty, Duty faith, and Appendix A9. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -4171,7 +4243,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Pre-existence of souls.** The belief, found in Plato and Origen, that a soul lives before its body is born. The framework rejects it. God's thought of a person has no beginning, but the person does. God *"calleth those things which be not as though they were"* (Romans 4:17), and He *"formeth the spirit of man within him"* (Zechariah 12:1). Only Christ existed before He was born. See Origen, Eternality, and Chapter 2. *New in the upcoming Second Edition.*
+**Pre-existence of souls.** The belief, found in Plato and Origen, that a soul lives before its body is born. The framework rejects it. God's thought of a person has no beginning, but the person does. God *"calleth those things which be not as though they were"* (Romans 4:17), and He *"formeth the spirit of man within him"* (Zechariah 12:1). Only Christ existed before He was born. See Origen, Eternality, Wisdom of Solomon, and Chapter 2. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4279,7 +4351,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Prophecy.** God's word spoken through a man, sometimes about things to come. The framework says that fulfilled prophecy is no guess that came true. The Author told part of the story before He rendered it. Prophecy as new revelation ended with the apostles' work. See Special revelation, Cessationism, Self-authentication, Chapter 26, and Appendix A4. *New in the upcoming Second Edition.*
+**Prophecy.** God's word spoken through a man, sometimes about things to come. The framework says that fulfilled prophecy is no guess that came true. The Author told part of the story before He rendered it. Prophecy as new revelation ended with the apostles' work. See Special revelation, Cessationism, Self-authentication, Maccabees, First and Second, Chapter 26, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4303,11 +4375,17 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Protoevangelium of James.** A second-century apocryphal gospel, outside the canon, the historical source of the doctrine of Mary's perpetual virginity. Jerome later attributed the doctrine to second-century fathers, though no manuscript evidence supports the claim. Cited as the textbook case of tradition manufacturing dogma with no scriptural root. See Perpetual virginity of Mary, Sola Scriptura, and Foreword.
+**Protoevangelium of James.** A second-century apocryphal gospel, outside the canon, the historical source of the doctrine of Mary's perpetual virginity. Jerome later attributed the doctrine to second-century fathers, though no manuscript evidence supports the claim. Cited as the textbook case of tradition manufacturing dogma with no scriptural root. See Perpetual virginity of Mary, Sola Scriptura, Apocrypha, and Foreword.
 
 **Providence.** God's active sustaining and directing of all events. Not watching the machine run, but thinking the machine into existence at every instant. See Decree, Concursus, Secondary causes, Providential grace, and Chapter 5.
 
 **Providential grace.** One of two sub-types of prevenient grace. The grace by which the Spirit orders the circumstances of the elect's life to bring them under the means of grace at the appointed time. Car breakdowns, conversations overheard, books recommended, doors closed and opened. Not saving grace in itself, but saving grace's delivery mechanism. Distinguished from preparatory grace. See Prevenient grace and Appendix A3.
+
+<!-- ED2:START -->
+
+**Pseudepigrapha.** "False writings," a name for Jewish books from about the time of Christ, many of them put out under the name of somebody famous who didn't write them. First Enoch, Jubilees, and the Testament of Job are among them. Almost no church has counted them as Scripture. See Enoch, First, Jubilees, Testament of Job, Apocrypha, and Chapters 13 and 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -4337,7 +4415,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Purgatory.** The Roman Catholic doctrine that those who die in grace but are not yet fully purified must be cleansed after death before they enter heaven, and that the living help them by prayers and Masses. The Council of Florence (1439) and the Council of Trent defined it. The Eastern Orthodox and the Oriental churches reject it as Rome defines it, though they pray for the dead. The framework rejects it. Christ *"by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14), the elect were justified from eternity, and the thief went to paradise the same day. See Indulgence, Justification from eternity, Mass, Appendix A3, and Appendix A10. *New in the upcoming Second Edition.*
+**Purgatory.** The Roman Catholic doctrine that those who die in grace but are not yet fully purified must be cleansed after death before they enter heaven, and that the living help them by prayers and Masses. The Council of Florence (1439) and the Council of Trent defined it. The Eastern Orthodox and the Oriental churches reject it as Rome defines it, though they pray for the dead. The framework rejects it. Christ *"by one offering he hath perfected for ever them that are sanctified"* (Hebrews 10:14), the elect were justified from eternity, and the thief went to paradise the same day. See Indulgence, Justification from eternity, Mass, Maccabees, First and Second, Appendix A3, and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4389,7 +4467,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Qumran.** The ruins near the Dead Sea where a strict Jewish community lived from about the second century before Christ until the Romans came. The Dead Sea Scrolls were found in caves close by, beginning in 1947. The community sang that God made the righteous and the wicked, each from the womb, and that justification belongs to Him. The framework takes them as witnesses that sovereign grace is older than Augustine or Calvin. See Dead Sea Scrolls, Essenes, Teacher of Righteousness, Chapter 9, and Appendix F. *New in the upcoming Second Edition.*
+**Qumran.** The ruins near the Dead Sea where a strict Jewish community lived from about the second century before Christ until the Romans came. The Dead Sea Scrolls were found in caves close by, beginning in 1947. The community sang that God made the righteous and the wicked, each from the womb, and that justification belongs to Him. The framework takes them as witnesses that sovereign grace is older than Augustine or Calvin. See Dead Sea Scrolls, Essenes, Teacher of Righteousness, Jubilees, Chapter 9, and Appendix F. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4519,7 +4597,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Resurrection.** The raising of the body from the dead, Christ's first and then everyone's at the last day. He rose in flesh and bones, ate fish, and still had the scars. The framework says that nothing was added to His body. The limits were taken off, and His people will be raised like Him. *"It is sown in weakness; it is raised in power"* (1 Corinthians 15:43). See Glorification, Higher resolution rendering, Second coming of Christ, and Chapter 29. *New in the upcoming Second Edition.*
+**Resurrection.** The raising of the body from the dead, Christ's first and then everyone's at the last day. He rose in flesh and bones, ate fish, and still had the scars. The framework says that nothing was added to His body. The limits were taken off, and His people will be raised like Him. *"It is sown in weakness; it is raised in power"* (1 Corinthians 15:43). See Glorification, Higher resolution rendering, Second coming of Christ, Maccabees, First and Second, and Chapter 29. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4563,7 +4641,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Roman Catholic Church.** The church led by the pope, and the largest in the world. It teaches that grace comes through seven sacraments, that a man is made righteous over time and can lose it, and that its tradition and its teachers stand with Scripture. The framework rejects all of that. It also says that God's elect are scattered through every church, Rome included, and that Protestants have kept more of Rome than they know. See Papacy, Magisterium, Mass, Seven sacraments, Purgatory, and Chapters 10 and 23. *New in the upcoming Second Edition.*
+**Roman Catholic Church.** The church led by the pope, and the largest in the world. It teaches that grace comes through seven sacraments, that a man is made righteous over time and can lose it, and that its tradition and its teachers stand with Scripture. The framework rejects all of that. It also says that God's elect are scattered through every church, Rome included, and that Protestants have kept more of Rome than they know. See Papacy, Magisterium, Mass, Seven sacraments, Purgatory, Deuterocanonical books, and Chapters 10 and 23. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4629,7 +4707,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Sacred Tradition.** In Roman Catholic teaching, the word of God handed down in the church apart from Scripture, which Rome receives with the same reverence as Scripture itself (Council of Trent, 1546). The Eastern Orthodox, the Copts and the other Oriental churches hold their own Holy Tradition in much the same place. The framework rejects it, because it is the Pharisees' oral law over again. The Pharisees built a hedge of unwritten tradition around the law of Moses, later written down in the Mishnah and the Talmud, and they taught that it came from Moses too. Christ answered them: *"Making the word of God of none effect through your tradition, which ye have delivered"* (Mark 7:13). Scripture alone is the axiom, and tradition over Scripture is the master costume of the Platonic floor. See Sola Scriptura, Magisterium, Appendix A1, Appendix M, and Appendix N. *New in the upcoming Second Edition.*
+**Sacred Tradition.** In Roman Catholic teaching, the word of God handed down in the church apart from Scripture, which Rome receives with the same reverence as Scripture itself (Council of Trent, 1546). The Eastern Orthodox, the Copts and the other Oriental churches hold their own Holy Tradition in much the same place. The framework rejects it, because it is the Pharisees' oral law over again. The Pharisees built a hedge of unwritten tradition around the law of Moses, later written down in the Mishnah and the Talmud, and they taught that it came from Moses too. Christ answered them: *"Making the word of God of none effect through your tradition, which ye have delivered"* (Mark 7:13). Scripture alone is the axiom, and tradition over Scripture is the master costume of the Platonic floor. See Sola Scriptura, Magisterium, Deuterocanonical books, Appendix A1, Appendix M, and Appendix N. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4763,7 +4841,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Self-authentication.** The property by which Scripture proves itself. The Bible's authority is intrinsic, not bestowed by councils. See Canon, Authority of Scripture, *Theopneustos*, and Chapter 26.
+**Self-authentication.** The property by which Scripture proves itself. The Bible's authority is intrinsic, not bestowed by councils. See Canon, Authority of Scripture, *Theopneustos*, Apocrypha, and Chapter 26.
 
 <!-- ED2:START -->
 
@@ -4845,7 +4923,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Septuagint.** The Greek translation of the Old Testament, begun in Egypt in the third century before Christ. The name means seventy, after the number of translators in an old story. The apostles often quoted from it. For the framework it shows that God speaks through translations, and that no single language owns His Word. See Bible translations, King James Only (KJV-Onlyism), Hades, and Appendix A1. *New in the upcoming Second Edition.*
+**Septuagint.** The Greek translation of the Old Testament, begun in Egypt in the third century before Christ. The name means seventy, after the number of translators in an old story. The apostles often quoted from it. For the framework it shows that God speaks through translations, and that no single language owns His Word. See Bible translations, King James Only (KJV-Onlyism), Hades, Apocrypha, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4956,6 +5034,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Sinless perfection.** The teaching, in various Wesleyan and Holiness forms, that the believer can attain complete freedom from sin in this life. The framework denies it on architectural grounds. Regeneration flashes the firmware, but the old boot parameters keep sending their signals until the body itself is re-rendered: *"For the flesh lusteth against the Spirit, and the Spirit against the flesh"* (Galatians 5:17). The believer's holiness is perfect positionally, in Christ, and never perfected experientially before glory. To claim sinlessness now is to mistake the status for the experience. See Continuous sanctification, Positional sanctification, Firmware, and Chapters 17 and 18.
+
+<!-- ED2:START -->
+
+**Sirach.** A book of wise sayings in the Apocrypha, written in Hebrew about 180 BC by a teacher in Jerusalem named Jesus, the son of Sirach. It says that man is clay in the potter's hand (33:13), and it also says that God left man *"in the hand of his counsel"* (15:14). See Ecclesiasticus, Apocrypha, Free will, Vessels of wrath and vessels of mercy, and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -5091,7 +5175,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Sufficiency of Scripture.** The doctrine that Scripture contains all that is needed for salvation and for the life of faith, requiring no supplement from tradition, fresh revelation, or private mystical insight. The framework affirms it as a direct entailment of what Scripture is: the Author's own description of His rendering. A description from the Author does not need to be completed by descriptions offered from inside the story. This is also the framework's answer to the mystic, who claims a word beyond the Word. See Sola Scriptura, Authority of Scripture, Special revelation, Divine spark / Christ-consciousness, and Chapter 26.
+**Sufficiency of Scripture.** The doctrine that Scripture contains all that is needed for salvation and for the life of faith, requiring no supplement from tradition, fresh revelation, or private mystical insight. The framework affirms it as a direct entailment of what Scripture is: the Author's own description of His rendering. A description from the Author does not need to be completed by descriptions offered from inside the story. This is also the framework's answer to the mystic, who claims a word beyond the Word. See Sola Scriptura, Authority of Scripture, Special revelation, Divine spark / Christ-consciousness, Apocrypha, and Chapter 26.
 
 <!-- ED2:START -->
 
@@ -5197,7 +5281,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Testament of Job.** An old Jewish retelling of Job, not Scripture, in which Job's three daughters sing in the language of angels. It shows that some people believed in angel languages. It doesn't show that Paul taught them. See Tongues of angels and Appendix A4. *New in the upcoming Second Edition.*
+**Testament of Job.** An old Jewish retelling of Job, not Scripture, in which Job's three daughters sing in the language of angels. It shows that some people believed in angel languages. It doesn't show that Paul taught them. See Tongues of angels, Pseudepigrapha, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5295,6 +5379,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Tobit.** A book of the Apocrypha. It is a story about a blind man, his son, and an angel who travels with the son in disguise. It teaches that giving alms *"shall purge away all sin"* (12:9). The framework answers that the blood of Christ does that. See Apocrypha, Works-based religion, and Chapter 26. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Tolerant Calvinist.** The gatekeeper's label for a Calvinist who calls some Arminians brothers. In the gatekeeping scheme he is unregenerate too, and in time so is anyone who won't condemn him. The framework reads the label as the gate itself at work. See Carpenterism, Gatekeeping, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -5357,7 +5447,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Trent, Council of.** Rome's council of 1545-1563, called to answer the Reformation. It defined the canon with the traditions received alongside it (1546), justification (1547), the seven sacraments, the sacrifice of the Mass (1562), and purgatory (1563), and it laid its anathemas on the Reformers' gospel. Those anathemas still stand. The framework holds that Trent condemned the gospel of grace and called it heresy, and it answers Trent where Trent speaks: on the Mass in Chapter 10, and on justification in Appendix N. See Mass, Purgatory, Sacred Tradition, Seven sacraments, Chapter 10, and Appendix N. *New in the upcoming Second Edition.*
+**Trent, Council of.** Rome's council of 1545-1563, called to answer the Reformation. It defined the canon with the traditions received alongside it (1546), justification (1547), the seven sacraments, the sacrifice of the Mass (1562), and purgatory (1563), and it laid its anathemas on the Reformers' gospel. Those anathemas still stand. The framework holds that Trent condemned the gospel of grace and called it heresy, and it answers Trent where Trent speaks: on the Mass in Chapter 10, and on justification in Appendix N. See Mass, Purgatory, Sacred Tradition, Seven sacraments, Apocrypha, Chapter 10, and Appendix N. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5503,7 +5593,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Vessels of wrath and vessels of mercy.** The language of Romans 9:22-23 for the two ontological categories of humanity: *"the vessels of wrath fitted to destruction"* and *"the vessels of mercy, which he had afore prepared unto glory."* Not moral grades earned within a life but the nature each was authored to be. The framework reads them as the two seeds under another figure. See Seed of the serpent / Seed of the woman, Reprobation, Election, and Chapter 12.
+**Vessels of wrath and vessels of mercy.** The language of Romans 9:22-23 for the two ontological categories of humanity: *"the vessels of wrath fitted to destruction"* and *"the vessels of mercy, which he had afore prepared unto glory."* Not moral grades earned within a life but the nature each was authored to be. The framework reads them as the two seeds under another figure. See Seed of the serpent / Seed of the woman, Reprobation, Election, Sirach, and Chapter 12.
 
 **Virgin birth.** The Author entering the story by bypassing normal biological mechanisms. The Author's signature declaring this character has a different origin. See Incarnation, Immanuel, Gennao, *Theotokos*, and Chapter 6.
 
@@ -5605,6 +5695,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Wisdom of Solomon.** A book of the Apocrypha written in Greek, not long before or after the birth of Christ, by a Jew who had learned from the Greeks. He says that he came *"into a body undefiled"* (8:20) and that the body weighs down the soul (9:15). The framework hears Plato in both. See Platonism, Pre-existence of souls, Philo, Apocrypha, Chapter 26, and Appendix N. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Witchcraft.** Seeking power or knowledge from spirits instead of from God. In Galatians 5:20 the Greek word is *pharmakeia*, which has to do with drugs used in pagan worship. The framework rejects it. Medicine taken for an illness is something else. See Demons, Necromancy, Psychics and mediums, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -5629,7 +5725,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Works-based religion.** Any teaching that makes something you do the reason God accepts you, or the way you get any part of salvation. Some men work to be saved. Others say they're saved by grace, and then they work for assurance, for holiness, for God's favor today, or for a higher place in heaven. It's the same mistake moved further down the road. Christ earned all of it, and it comes with Him. Paul asked, *"having begun in the Spirit, are ye now made perfect by the flesh?"* (Galatians 3:3). See Legalism, Assurance, Conditional time salvation, Progressive sanctification, Degrees of reward, and Chapters 7, 18, and 30. *New in the upcoming Second Edition.*
+**Works-based religion.** Any teaching that makes something you do the reason God accepts you, or the way you get any part of salvation. Some men work to be saved. Others say they're saved by grace, and then they work for assurance, for holiness, for God's favor today, or for a higher place in heaven. It's the same mistake moved further down the road. Christ earned all of it, and it comes with Him. Paul asked, *"having begun in the Spirit, are ye now made perfect by the flesh?"* (Galatians 3:3). See Legalism, Assurance, Conditional time salvation, Progressive sanctification, Degrees of reward, Tobit, and Chapters 7, 18, and 30. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
