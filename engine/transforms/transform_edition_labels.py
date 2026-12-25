@@ -143,6 +143,10 @@ def process_page(path, ed2_ids):
         out.append(html[cursor:s1])
         if fname == GLOSSARY_FILE:
             out.append(re.sub(r'<p\b[^>]*>', lambda m: add_class(m.group(0), 'ed2'), inner))
+        elif not re.sub(r'<!--.*?-->|<(?!img|svg|hr)[^>]*>|\s', '', inner, flags=re.S):
+            # only footnotes in it, and they moved to the foot of the page: no label over nothing (2026-12-25, Ch 26).
+            # The empty box stays, because What's New counts the regions in order.
+            out.append('\n<div class="ed2" data-edition="2" style="display:none"></div>\n')
         else:
             out.append(f'\n<div class="ed2" data-edition="2">'
                        f'{label_chapter_region(inner)}</div>\n')

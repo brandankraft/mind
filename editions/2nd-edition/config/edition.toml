@@ -6,7 +6,7 @@ version = "2.0.0"
 # Date of last edits for this version. Bump this together with `version`.
 # major.minor.patch: major = new edition, minor = content change (pages may
 # move), patch = corrections/cleanup with no pagination change.
-version_date = "December 24, 2026"
+version_date = "December 25, 2026"
 # Reader-facing edition name on the copyright page (engine/stamp_version.py).
 edition_label = "Upcoming Second Edition (online)"
 # Second Edition is web-only until print (~2030). Every Edition 2 addition is
