@@ -425,7 +425,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Baptismal regeneration.** The doctrine (rejected in this book) that water baptism is the means by which a person is regenerated or saved. Materialism applied to salvation: the visible producing the invisible. See Baptizo, Spirit baptism, Regeneration, Campbellism, and Chapter 22.
 
-**Baptizo.** Greek word translated "baptize." Its meaning is debated across traditions. In the framework, the mode of water baptism is a matter of conscience because the water is not the covenantal sign. The Spirit is. See Spirit baptism, Submersionism, Ceremony, Credobaptism, and Chapter 22.
+**Baptizo.** Greek word translated "baptize." Its meaning is debated across traditions. In the framework, the mode of water baptism is a matter of conscience because the water is not the covenantal sign. The Spirit is. See Spirit baptism, Submersionism, Ceremony, Credobaptism, Holy water, and Chapter 22.
 
 <!-- ED2:START -->
 
@@ -735,9 +735,9 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Ceremonial law.** The sacrifices, priesthood, dietary rules, and festal regulations of Sinai. The framework grants that they are fulfilled in Christ but refuses to treat "ceremonial" as a separate tier the believer is selectively freed from. It was part of the one Sinai works-overlay and ended with all the rest when Christ fulfilled every jot and tittle. See Tripartite division of the law, Moral law, Civil law, Covenant of works, and Chapters 8 and 20.
+**Ceremonial law.** The sacrifices, priesthood, dietary rules, and festal regulations of Sinai. The framework grants that they are fulfilled in Christ but refuses to treat "ceremonial" as a separate tier the believer is selectively freed from. It was part of the one Sinai works-overlay and ended with all the rest when Christ fulfilled every jot and tittle. See Tripartite division of the law, Moral law, Civil law, Covenant of works, Holy water, and Chapters 8 and 20.
 
-**Ceremony.** The visible, temporal expression of an invisible, eternal reality. The wedding is the ceremony of the marriage. The cross is the ceremony of justification. Water baptism is the ceremony of Spirit baptism. The substance always precedes the ceremony. See Substance, Ordinance, Shadow of things to come, Sign of the cross, Genuflection, and Chapter 10.
+**Ceremony.** The visible, temporal expression of an invisible, eternal reality. The wedding is the ceremony of the marriage. The cross is the ceremony of justification. Water baptism is the ceremony of Spirit baptism. The substance always precedes the ceremony. See Substance, Ordinance, Shadow of things to come, Sign of the cross, Genuflection, Holy water, and Chapter 10.
 
 <!-- ED2:START -->
 
@@ -1695,7 +1695,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Ex opere operato.** The Roman Catholic principle that a sacrament conveys grace by the very performance of the rite, apart from the faith of the recipient. The framework states it plainly and rejects it at the root: it is materialism applied to salvation, the visible producing the invisible, the ceremony manufacturing the substance. Grace is not delivered by plumbing. The thief on the cross received no rite and was told *"To day shalt thou be with me in paradise"* (Luke 23:43). The rite that works simply by being performed is the exact error this book exists to refute. See Baptismal regeneration, Sacrament, Ceremony, Donatism, and Chapter 22.
+**Ex opere operato.** The Roman Catholic principle that a sacrament conveys grace by the very performance of the rite, apart from the faith of the recipient. The framework states it plainly and rejects it at the root: it is materialism applied to salvation, the visible producing the invisible, the ceremony manufacturing the substance. Grace is not delivered by plumbing. The thief on the cross received no rite and was told *"To day shalt thou be with me in paradise"* (Luke 23:43). The rite that works simply by being performed is the exact error this book exists to refute. See Baptismal regeneration, Sacrament, Ceremony, Donatism, Sacramentals, and Chapter 22.
 
 <!-- ED2:START -->
 
@@ -2490,6 +2490,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Holy Spirit.** See Pneumatology, *Pneuma*, *Parakletos*, Indwelling of the Spirit, Spirit baptism, Sealing of the Spirit, Chapter 22, and Appendix A4. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Holy water.** Water that a priest has blessed. Catholics dip their fingers in it and cross themselves as they enter a church, and it is sprinkled on people and things. Rome says that it recalls baptism and helps to prepare a person for grace. The framework says that it is only water. Israel's water of purifying (Numbers 19) was a shadow of Christ, and His people have already been washed (1 Corinthians 6:11). See Sacramentals, Sign of the cross, Ceremony, Shadow of things to come, Preparatory grace, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4295,7 +4301,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Premillennialism.** The position (rejected) that Christ will return before a literal thousand-year reign. Puts the visible before the invisible. See Historic premillennialism, Dispensational premillennialism, Amillennialism, Millennium, and Chapter 27.
 
-**Preparatory grace.** One of two sub-types of prevenient grace. The grace by which the Spirit prepares the soil of the elect soul before the seed of the gospel falls. Conviction of sin, discontent with self-righteousness, restlessness before rest. Specific to the elect; not extended to all hearers. Distinguished from providential grace. See Prevenient grace and Appendix A3.
+**Preparatory grace.** One of two sub-types of prevenient grace. The grace by which the Spirit prepares the soil of the elect soul before the seed of the gospel falls. Conviction of sin, discontent with self-righteousness, restlessness before rest. Specific to the elect; not extended to all hearers. Distinguished from providential grace. See Prevenient grace, Sacramentals, and Appendix A3.
 
 <!-- ED2:START -->
 
@@ -4577,7 +4583,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Relics.** The bodies, bones and belongings of saints, kept and venerated by Rome, the Eastern Orthodox, and the Copts and the other Oriental churches. The framework rejects the veneration of relics as the visible standing in for the invisible. When Israel burned incense to the brass serpent that Moses made, Hezekiah broke it in pieces and called it *"Nehushtan"* (2 Kings 18:4), a thing of brass, although God Himself had commanded it to be made. See Icon, Veneration, Canonization, and Appendix A5. *New in the upcoming Second Edition.*
+**Relics.** The bodies, bones and belongings of saints, kept and venerated by Rome, the Eastern Orthodox, and the Copts and the other Oriental churches. The framework rejects the veneration of relics as the visible standing in for the invisible. When Israel burned incense to the brass serpent that Moses made, Hezekiah broke it in pieces and called it *"Nehushtan"* (2 Kings 18:4), a thing of brass, although God Himself had commanded it to be made. See Icon, Veneration, Canonization, Sacramentals, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4653,7 +4659,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Roman Catholic Church.** The church led by the pope, and the largest in the world. It teaches that grace comes through seven sacraments, that a man is made righteous over time and can lose it, and that its tradition and its teachers stand with Scripture. The framework rejects all of that. It also says that God's elect are scattered through every church, Rome included, and that Protestants have kept more of Rome than they know. See Papacy, Magisterium, Mass, Seven sacraments, Purgatory, Deuterocanonical books, Genuflection, Sign of the cross, Rosary, and Chapters 10 and 23. *New in the upcoming Second Edition.*
+**Roman Catholic Church.** The church led by the pope, and the largest in the world. It teaches that grace comes through seven sacraments, that a man is made righteous over time and can lose it, and that its tradition and its teachers stand with Scripture. The framework rejects all of that. It also says that God's elect are scattered through every church, Rome included, and that Protestants have kept more of Rome than they know. See Papacy, Magisterium, Mass, Seven sacraments, Purgatory, Deuterocanonical books, Genuflection, Sign of the cross, Rosary, Holy water, and Chapters 10 and 23. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4715,7 +4721,13 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Sacrament.** In the framework, a visible rendering at this resolution of an invisible substance that exists at the eternal resolution. The marriage bed renders the union of Christ and the church (Eph 5:31-32). The Lord's Supper renders the eschatological feast. Pleasure rendered in covenant renders the joy of the marriage supper of the Lamb. The sacrament does not BECOME the substance. The sacrament does not CAUSE the substance. The sacrament POINTS to it. Distinguished from the Roman Catholic doctrine of efficient sacramental causation and from bare memorialism. See Ordinance, Ceremony, Seven sacraments, Ex opere operato, Chapter 10, and Appendix N Closing Note.
+**Sacrament.** In the framework, a visible rendering at this resolution of an invisible substance that exists at the eternal resolution. The marriage bed renders the union of Christ and the church (Eph 5:31-32). The Lord's Supper renders the eschatological feast. Pleasure rendered in covenant renders the joy of the marriage supper of the Lamb. The sacrament does not BECOME the substance. The sacrament does not CAUSE the substance. The sacrament POINTS to it. Distinguished from the Roman Catholic doctrine of efficient sacramental causation and from bare memorialism. See Ordinance, Ceremony, Seven sacraments, Ex opere operato, Sacramentals, Chapter 10, and Appendix N Closing Note.
+
+<!-- ED2:START -->
+
+**Sacramentals.** Rome's name for blessings and blessed things that are less than sacraments, such as holy water. She says that they don't give grace the way that sacraments do, and that they prepare people to receive it. The framework says that the Spirit prepares His own people Himself, and that no object carries His power. See Holy water, Sacrament, Seven sacraments, Preparatory grace, Relics, and Chapter 10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 <!-- ED2:START -->
 
@@ -4921,7 +4933,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Seven sacraments.** Rome's count of the rites it holds were instituted by Christ to give grace: baptism, confirmation, the Eucharist, penance, the anointing of the sick, holy orders, and matrimony. The Council of Florence (1439) listed them, and Trent (1547) condemned anyone who counted more or fewer. The Eastern Orthodox and the Copts and other Oriental churches count the same seven as the holy mysteries. The framework rejects the system. No rite gives grace by being performed, and the framework uses the word *sacrament* only for what renders an invisible reality. See Sacrament, Ex opere operato, Chrismation, Penance, Last rites, and Chapter 10. *New in the upcoming Second Edition.*
+**Seven sacraments.** Rome's count of the rites it holds were instituted by Christ to give grace: baptism, confirmation, the Eucharist, penance, the anointing of the sick, holy orders, and matrimony. The Council of Florence (1439) listed them, and Trent (1547) condemned anyone who counted more or fewer. The Eastern Orthodox and the Copts and other Oriental churches count the same seven as the holy mysteries. The framework rejects the system. No rite gives grace by being performed, and the framework uses the word *sacrament* only for what renders an invisible reality. See Sacrament, Ex opere operato, Chrismation, Penance, Last rites, Sacramentals, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4953,7 +4965,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Shadow of things to come.** Paul's phrase in Colossians 2:17 for the holy days and sabbaths that pointed to Christ and ended in Him. Hebrews says the same of the priesthood, the tabernacle and the sacrifices. Marriage is also a picture of Christ and the church, but Scripture never calls it a shadow, and the framework holds that it is kept in the new creation and made new. See Type, Antitype, One-flesh union, Chapter 9, and Appendix A6. *New in the upcoming Second Edition.*
+**Shadow of things to come.** Paul's phrase in Colossians 2:17 for the holy days and sabbaths that pointed to Christ and ended in Him. Hebrews says the same of the priesthood, the tabernacle and the sacrifices. Marriage is also a picture of Christ and the church, but Scripture never calls it a shadow, and the framework holds that it is kept in the new creation and made new. See Type, Antitype, One-flesh union, Holy water, Chapter 9, and Appendix A6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5009,7 +5021,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Sign of the cross.** Tracing a cross on the forehead, or from the forehead to the chest and shoulders. Tertullian described it around the year 200 and said that no Scripture commands it. Luther kept it, and the Puritans wanted it out of baptism. The framework leaves it to conscience and says that it has no power to bless or protect anyone. The cross it points to has already done everything. See Conscience, Liberty (Christian), Ceremony, Tertullian, Genuflection, and Chapter 10. *New in the upcoming Second Edition.*
+**Sign of the cross.** Tracing a cross on the forehead, or from the forehead to the chest and shoulders. Tertullian described it around the year 200 and said that no Scripture commands it. Luther kept it, and the Puritans wanted it out of baptism. The framework leaves it to conscience and says that it has no power to bless or protect anyone. The cross it points to has already done everything. See Conscience, Liberty (Christian), Ceremony, Tertullian, Genuflection, Holy water, and Chapter 10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

@@ -367,6 +367,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Holy Spirit's work as epistemological (not mystical)** -- Ch. 16, Ch. 25, App. E
 
+- **Holy water (and Rome's sacramentals)** -- Ch. 10
+
 - **Homologoumena (undisputed books of the canon)** -- Ch. 26, App. A5, App. I
 
 - **Honor-shame (biblical register equal to guilt-innocence, touched by recent biblical theology primarily in missiology and soteriology rather than eschatology)** -- App. A6

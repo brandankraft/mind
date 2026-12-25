@@ -1071,6 +1071,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 1:18 - Ch. 6, Ch. 25 (Ed. 2), Ch. 28 (Ed. 2), App. A1 (Ed. 2)
 - John 1:51 - App. N (Ed. 2)
 - John 2:5 - App. A3 (Ed. 2)
+- John 2:6 - Ch. 10 (Ed. 2)
 - John 2:10 - App. A7
 - John 2:15 - App. A5 (Ed. 2)
 - John 2:19 - App. A10 (Ed. 2)
@@ -1556,6 +1557,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 6:2-3 - Ch. 28, App. I
 - 1 Corinthians 6:2-5 - App. I (Ed. 2)
 - 1 Corinthians 6:9 - Ch. 14, App. A7
+- 1 Corinthians 6:11 - Ch. 10 (Ed. 2)
 - 1 Corinthians 6:12 - Ch. 21 (Ed. 2)
 - 1 Corinthians 6:13 - App. A6 (Ed. 2)
 - 1 Corinthians 6:15-19 - Ch. 21 (Ed. 2)
@@ -2078,6 +2080,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 8:10 - Ch. 20
 - Hebrews 9:10 - App. A10 (Ed. 2)
 - Hebrews 9:12 - Ch. 2, Ch. 6, Ch. 15, Ch. 25
+- Hebrews 9:13-14 - Ch. 10 (Ed. 2)
 - Hebrews 9:14 - Ch. 17 (Ed. 2)
 - Hebrews 9:15-17 - Ch. 15 (Ed. 2)
 - Hebrews 9:22 - Ch. 10 (Ed. 2)

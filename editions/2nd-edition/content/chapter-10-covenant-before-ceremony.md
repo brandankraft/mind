@@ -137,6 +137,26 @@ And if you're visiting a church where everybody goes down on one knee, you can w
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Holy Water" section, added in the Second Edition, December 2026 -->
+
+## Holy Water
+
+*This section is new in the upcoming Second Edition.*
+
+By the door there's a little bowl of water. People dip their fingers in it on the way in and cross themselves. The priest has blessed the water, and Rome says that it "recalls Baptism." To be fair to her, she doesn't say that it saves anybody. She calls it a *sacramental*, and says that such things "do not confer the grace of the Holy Spirit in the way that the sacraments do," but that they "prepare us to receive grace."[^c10-sacramentals]
+
+I don't believe that anything we do prepares us to receive grace. The Spirit prepares His own people Himself (Appendix A3), and He doesn't need a bowl to do it. And water is water. God made all of it, and a prayer said over a bowl doesn't make that water any holier than what comes out of the tap.
+
+Israel really did have a holy water. In Numbers 19 the ashes of a red heifer were mixed with running water and sprinkled on the unclean, and God commanded it. Hebrews tells us what it was for:
+
+*"For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifieth to the purifying of the flesh: How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?"* (Hebrews 9:13-14)
+
+It was a shadow. Christ came, and we don't need the bowl anymore. At Cana there were six stone waterpots standing by for the washings of the Jews (John 2:6). Jesus had them filled to the brim, and He turned the water into wine. Nobody at that wedding asked for the washing water back.
+
+If you're His, you've been washed already. *"But ye are washed, but ye are sanctified, but ye are justified"* (1 Corinthians 6:11). You can walk right past the bowl. You're clean.
+
+<!-- ED2:END -->
+
 ## Justification
 
 The covenant preceded the ceremony here too. God justified His people from eternity, as we established in Chapter 2. The cross was the rendering. The conversion was the experience. The final judgment will be the public declaration. In every case, the invisible reality came first.
@@ -244,4 +264,6 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c10-luther]: Martin Luther, *The Small Catechism* (1529), Daily Prayers: "In the morning, when you rise, you shall bless yourself with the holy cross," https://bookofconcord.org/small-catechism/daily-prayers/. *New in the upcoming Second Edition.*
 
 [^c10-millenary]: The Millenary Petition (1603), in Henry Gee and William John Hardy, eds., *Documents Illustrative of English Church History* (London: Macmillan, 1896), https://archive.org/details/documentsillustr00geeh. It calls the cross in baptism "superfluous." *New in the upcoming Second Edition.*
+
+[^c10-sacramentals]: *Catechism of the Catholic Church*, 1668 and 1670. *New in the upcoming Second Edition.*
 
