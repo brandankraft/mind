@@ -68,7 +68,7 @@ And God doesn't need an alibi. He never asked for one. He told us plainly:
 
 *The next paragraph is new in the upcoming Second Edition.*
 
-And God doesn't only stand back and let evil happen. Scripture shows Him sending it. When the time came for Ahab to die, the LORD asked His host, *"Who shall persuade Ahab, that he may go up and fall at Ramothgilead?"* A spirit offered to be *"a lying spirit in the mouth of all his prophets,"* and the LORD said, *"Thou shalt persuade him, and prevail also: go forth, and do so"* (1 Kings 22:20-22). Paul says the same of the men who follow the man of sin: *"God shall send them strong delusion, that they should believe a lie: That they all might be damned who believed not the truth"* (2 Thessalonians 2:11-12). John saw ten kings give their kingdom to the beast, *"For God hath put in their hearts to fulfil his will"* (Revelation 17:17). And through Isaiah God called a pagan king from the east *"the man that executeth my counsel,"* and said, *"I have purposed it, I will also do it"* (Isaiah 46:11). Nobody permits a man to carry out his counsel. He sends him.
+And God doesn't stand back and let evil happen. Scripture shows Him sending it. When the time came for Ahab to die, the LORD asked His host, *"Who shall persuade Ahab, that he may go up and fall at Ramothgilead?"* A spirit offered to be *"a lying spirit in the mouth of all his prophets,"* and the LORD said, *"Thou shalt persuade him, and prevail also: go forth, and do so"* (1 Kings 22:20-22). Paul says the same of the men who follow the man of sin: *"God shall send them strong delusion, that they should believe a lie: That they all might be damned who believed not the truth"* (2 Thessalonians 2:11-12). John saw ten kings give their kingdom to the beast, *"For God hath put in their hearts to fulfil his will"* (Revelation 17:17). And through Isaiah God called a pagan king from the east *"the man that executeth my counsel,"* and said, *"I have purposed it, I will also do it"* (Isaiah 46:11). Nobody permits a man to carry out his counsel. He sends him.
 
 <!-- ED2:END -->
 
@@ -186,7 +186,9 @@ Puppets don't have experiences. Characters in a novel do. The character's joy is
 
 *The next objection is new in the upcoming Second Edition.*
 
-Somebody will say that God *"cannot lie"* (Titus 1:2), so He couldn't have sent a lying spirit. But Micaiah stood in front of Ahab and said, *"the LORD hath put a lying spirit in the mouth of all these thy prophets"* (1 Kings 22:23). God authored that lie, and He never told one. The spirit lied, and four hundred prophets repeated it. Then God sent His own prophet to tell Ahab to his face exactly what had been done. The truth Ahab heard that day came from the God who had sent the lie. Authoring a sin isn't committing it, because sin is rebellion against God, and God will never rebel against Himself (Chapter 13).
+**"God 'cannot lie' (Titus 1:2), so He couldn't have sent a lying spirit."**
+
+Micaiah stood in front of Ahab and said, *"the LORD hath put a lying spirit in the mouth of all these thy prophets"* (1 Kings 22:23). God authored that lie, and He never told one. The spirit lied, and four hundred prophets repeated it. Then God sent His own prophet to tell Ahab to his face exactly what had been done. The truth Ahab heard that day came from the God who had sent the lie. Authoring a sin isn't committing it, because sin is rebellion against God, and God will never rebel against Himself (Chapter 13).
 
 <!-- ED2:END -->
 

@@ -325,7 +325,7 @@ This is the hardest objection to sit with, and I don't fault anyone for raising 
 
 **"James 1:13 says God doesn't tempt anybody with evil."**
 
-It does, and I believe it. God authors the temptation, and somebody else does the tempting. See the section above called "Neither Tempteth He Any Man."
+It does, and I believe it. God authors the temptation, and somebody else does the tempting.
 
 *"Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man."* (James 1:13)
 
