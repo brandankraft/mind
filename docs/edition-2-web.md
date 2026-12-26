@@ -181,6 +181,16 @@ words were written. Keep layout and new writing in separate commits, or the new 
 to itmog's `book-content/renamed-sections.json`, under the chapter's slug, and commit it: shared links, `#` links,
 bookmarks and reading history made before the rename then land on the section (first use: Ch 24, the pulpit).
 
+**A section moved to another page (2026-12-26, the flow review).** Three things:
+- Move it in a commit of its own and add that commit to `LAYOUT_ONLY`. The builder looks for each line's old day in every
+  file the commit touched, and footnote labels don't matter. Rewordings go in the next commit.
+- In `renamed-sections.json` write the new place as `"slug#id"` (`"21": {"modesty": "appendix-a7#on-modesty"}`). `?s=`
+  links are redirected by `mind/index.php`; `#` links, bookmarks and history by `mind/reader.js`. A heading that's gone maps
+  to `objections-and-answers`, or wherever its text went. Take old ids from the live page.
+- First Edition text that moved is found by itself: What's New says "Moved to Appendix A7: Modesty" on the old page and
+  "Moved here from Chapter 21" on the new one, not cut and added (Brandan, 2026-12-26). Second Edition sections that move
+  get no such line, since they were never in print.
+
 **Images (2026-12-15).** Put `NAME.jpg` and `NAME-web.jpg` beside the chapter. `sync_edition2.py` copies any image a
 synced page shows into the site's `book-content/images/` and prints `image: ...`; that folder is tracked there, so
 commit the file with the pages.
