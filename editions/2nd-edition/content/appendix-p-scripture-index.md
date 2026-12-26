@@ -421,6 +421,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 22:9-10 - Ch. 17 (Ed. 2)
 - Psalm 22:24 - App. A1 (Ed. 2)
 - Psalm 23:4 - App. A7
+- Psalm 25:7 - App. A11 (Ed. 2)
 - Psalm 29:10 - Ch. 28 (Ed. 2)
 - Psalm 30:5 - App. A7
 - Psalm 30:11 - Ch. 21 (Ed. 2)
@@ -1674,6 +1675,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 15:3-4 - App. J (Ed. 2), App. U (Ed. 2)
 - 1 Corinthians 15:4 - App. A9 (Ed. 2)
 - 1 Corinthians 15:6 - App. H (Ed. 2), App. U (Ed. 2)
+- 1 Corinthians 15:9 - App. A11 (Ed. 2)
 - 1 Corinthians 15:17 - Ch. 19, App. U (Ed. 2)
 - 1 Corinthians 15:18 - App. N (Ed. 2)
 - 1 Corinthians 15:19 - App. A6
@@ -1961,6 +1963,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 **1 Timothy**
 
 - 1 Timothy 1:9-10 - App. A8 (Ed. 2)
+- 1 Timothy 1:13 - App. A11 (Ed. 2)
 - 1 Timothy 1:15 - Ch. 18, Ch. 30 (Ed. 2), App. J (Ed. 2)
 - 1 Timothy 1:16 - Ch. 18 (Ed. 2)
 - 1 Timothy 2:1-2 - App. A8

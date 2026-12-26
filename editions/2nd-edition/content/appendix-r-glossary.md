@@ -371,7 +371,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Assurance.** In the framework, assurance is not a separate experience from faith. Faith IS assurance (Hebrews 11:1). Doubt is a different thing at a different layer, produced by the old firmware sending competing signals. See Faith, Hypostasis, Firmware, Darkness, and Chapter 21.
+**Assurance.** In the framework, assurance is not a separate experience from faith. Faith IS assurance (Hebrews 11:1). Doubt is a different thing at a different layer, produced by the old firmware sending competing signals. See Faith, Hypostasis, Firmware, Darkness, Guilt, and Chapter 21.
 
 **Athanasius.** Fourth-century champion of the Son's full deity against Arius. The framework's posture toward his era is consistent: it upholds the defense of the Son's deity without reservation while declining the eternal-generation language the Nicene settlement used to mount it, treating that structure as a Plotinian template rather than a Scriptural necessity. Honored for the fight; released from the borrowed scaffolding. See Arius / Arianism, Nicaea, Council of / Nicene Creed, Eternal generation, Cappadocian fathers, and Appendix A1.
 
@@ -971,7 +971,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Conditional time salvation.** The teaching of some Primitive Baptists that eternal salvation is all of grace, and that there is a second salvation in this life, with its peace and assurance, that depends on a believer's obedience and can be lost. Rejected. There is one salvation, settled in eternity and lived out in time, and God ordained the good works in it (Ephesians 2:10). Sin brings a Father's chastening, and it does not put peace with God up for wages. See Assurance, Justification from eternity, and Appendix A3. *New in the upcoming Second Edition.*
 
-**Confession of sin.** Saying the same thing about my sin that God has already said. It does not change God's verdict or bring His people back into His favor, because He never reckoned their sins to them (Psalm 32:2). The sinner confesses, and he hears in time what was settled in eternity. No priest is needed. A believer confesses to God first, and to a brother if the Spirit compels him (James 5:16). Nobody is required to confess all his sins to other people. See Justification from eternity, Keys of the kingdom, Chapter 15, and Appendix A10. *New in the upcoming Second Edition.*
+**Confession of sin.** Saying the same thing about my sin that God has already said. It does not change God's verdict or bring His people back into His favor, because He never reckoned their sins to them (Psalm 32:2). The sinner confesses, and he hears in time what was settled in eternity. No priest is needed. A believer confesses to God first, and to a brother if the Spirit compels him (James 5:16). Nobody is required to confess all his sins to other people. See Justification from eternity, Keys of the kingdom, Guilt, Chapter 15, and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1951,7 +1951,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Forgiveness.** Letting go of what is owed. God forgives His people for His own sake (Isaiah 43:25), and the debt was paid by Christ. A believer who forgives isn't saying that the wrong was all right. He is giving up a debt that God has already dealt with, as Joseph did: *"ye thought evil against me; but God meant it unto good"* (Genesis 50:20). See Justification from eternity, Confession of sin, Love of enemies, Anger, Chapter 15, and Appendix A11. *New in the upcoming Second Edition.*
+**Forgiveness.** Letting go of what is owed. God forgives His people for His own sake (Isaiah 43:25), and the debt was paid by Christ. A believer who forgives isn't saying that the wrong was all right. He is giving up a debt that God has already dealt with, as Joseph did: *"ye thought evil against me; but God meant it unto good"* (Genesis 50:20). See Justification from eternity, Confession of sin, Love of enemies, Anger, Guilt, Chapter 15, and Appendix A11. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2288,6 +2288,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Guardian angels.** The belief that each person, or each believer, has an angel of his own. It rests on Matthew 18:10 and Acts 12:15, and neither verse settles it. God does send His angels to serve *"them who shall be heirs of salvation"* (Hebrews 1:14). They aren't to be prayed to or worshipped. See Angelology, and Appendix A2, On Guardian Angels. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Guilt.** What a person owes for his sin, and also what he feels about it. Christ took all that His people owe. The feeling may come back for years, even over something done in youth. The framework says that God won't bring it up again, and that a believer can answer the memory the way Paul did: *"but I obtained mercy"* (1 Timothy 1:13). See Forgiveness, Shame, Imputation, Inherited guilt, Confession of sin, Chapter 15, and Appendix A11. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2743,7 +2749,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Inherited guilt.** The doctrine that Adam's guilt is legally imputed to all his descendants through federal headship, so that all are born already condemned in him. The framework rejects it. *"The son shall not bear the iniquity of the father"* (Ezekiel 18:20). Guilt is not transmitted down a legal line from a representative; each person is authored sinful directly by God and answers for his own sin, not Adam's. What the tradition explains by inheritance the framework reads as direct authorship. See Federal headship, Original sin, Inherited sin (original pollution), Adam created sinful (not righteous), and Chapter 11.
+**Inherited guilt.** The doctrine that Adam's guilt is legally imputed to all his descendants through federal headship, so that all are born already condemned in him. The framework rejects it. *"The son shall not bear the iniquity of the father"* (Ezekiel 18:20). Guilt is not transmitted down a legal line from a representative; each person is authored sinful directly by God and answers for his own sin, not Adam's. What the tradition explains by inheritance the framework reads as direct authorship. See Federal headship, Original sin, Inherited sin (original pollution), Adam created sinful (not righteous), Guilt, and Chapter 11.
 
 **Inherited sin (original pollution).** The doctrine that the corrupt nature itself is passed down from Adam to every descendant. The framework denies the transmission and keeps the corruption. The fall did not create Adam's sinful nature; it revealed the nature the Author had already installed -- *"shapen in iniquity"* (Psalm 51:5) -- and every person is authored sinful directly, not handed a stain down the bloodline. But the nature is not identical in all: it is temporary firmware in the elect, revealed and recognized and removed at glorification, and permanent firmware in the reprobate, never recognized and never removed. The pollution is authored, not inherited, and its outcome runs along the two seeds. See Original sin, Inherited guilt, Seed of the serpent / Seed of the woman, Firmware, Adam created sinful (not righteous), and Chapters 11 and 12.
 
@@ -3505,7 +3511,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Metanoia.** Greek, "repentance," literally "a change of mind." The New Testament also uses a different word, *metamelomai*, for regret: Judas *"repented himself"* (Matthew 27:3) with that word, and it never saved him. *Metanoia* is given by God: *"Then hath God also to the Gentiles granted repentance unto life"* (Acts 11:18). In the framework evangelical repentance is faith seen from the other direction, the whole person turned from false religion to Christ. See Evangelical repentance, Faith, Repentance of God, and Appendix A1. *New in the upcoming Second Edition.*
+**Metanoia.** Greek, "repentance," literally "a change of mind." The New Testament also uses a different word, *metamelomai*, for regret: Judas *"repented himself"* (Matthew 27:3) with that word, and it never saved him. *Metanoia* is given by God: *"Then hath God also to the Gentiles granted repentance unto life"* (Acts 11:18). In the framework evangelical repentance is faith seen from the other direction, the whole person turned from false religion to Christ. See Evangelical repentance, Faith, Repentance of God, Guilt, and Appendix A1. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5031,7 +5037,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Shame.** Being seen as you are with nothing to cover you. Adam and Eve hid because of it. The framework says that it is what the fire of hell is, sinners uncovered in front of God forever (Daniel 12:2). Christ bore that shame on the cross for His people, and they are clothed in His righteousness. See Two-consequences position, Poena damni, Imputation, Glass, the, Chapter 28, and Appendix A6. *New in the upcoming Second Edition.*
+**Shame.** Being seen as you are with nothing to cover you. Adam and Eve hid because of it. The framework says that it is what the fire of hell is, sinners uncovered in front of God forever (Daniel 12:2). Christ bore that shame on the cross for His people, and they are clothed in His righteousness. See Two-consequences position, Poena damni, Imputation, Glass, the, Guilt, Chapter 28, and Appendix A6. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5081,7 +5087,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Simul justus et peccator.** Latin, "at the same time righteous and a sinner," Luther's phrase for the believer. He is wholly righteous in Christ and still finds sin in his flesh. The framework holds it in its own terms. His holiness is positional, fixed and complete in Christ. The old firmware still runs, and the wretched man of Romans 7 is regenerate (Chapter 18). See Positional sanctification, Wretched man, the, Sarx, and Chapter 18. *New in the upcoming Second Edition.*
+**Simul justus et peccator.** Latin, "at the same time righteous and a sinner," Luther's phrase for the believer. He is wholly righteous in Christ and still finds sin in his flesh. The framework holds it in its own terms. His holiness is positional, fixed and complete in Christ. The old firmware still runs, and the wretched man of Romans 7 is regenerate (Chapter 18). See Positional sanctification, Wretched man, the, Sarx, Guilt, and Chapter 18. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

@@ -141,6 +141,28 @@ The silence is not God withdrawing. It is the signal-to-noise ratio shifting in 
 
 God can. He authored the frame. He knew about it before the first frame of the filmstrip played. He saw it and called you righteous anyway, not because the sin is small, but because the blood is big enough. The God who justified you from eternity (Chapter 15) did not justify a sanitized version of you. He justified the real you, the one who just did the thing you cannot believe you did. And His thought about you did not change when you did it, because His thoughts do not change. *"For I am the LORD, I change not; therefore ye sons of Jacob are not consumed"* (Malachi 3:6).
 
+<!-- ED2:START "On the Sins of Your Youth" section, added in the Second Edition, December 2026 -->
+
+## On the Sins of Your Youth
+
+*This section is new in the upcoming Second Edition.*
+
+**"I still think about what I did."**
+
+*"Remember not the sins of my youth, nor my transgressions: according to thy mercy remember thou me for thy goodness' sake, O LORD."* (Psalm 25:7)
+
+So David still thought about it, too. You don't ask God to forget something that you've forgotten.
+
+God won't bring it up again. He said so, and He gave His own sake as the reason (Chapter 15). You're the one who brings it up, at a red light, or at three in the morning, twenty or thirty years later. It comes back with the same face on it, and you feel it all over again.
+
+Look at what David asks for. He asks God not to remember the sins, and to remember *him*. He knew that those were two different things. You've had them stuck together for so long that you can't think of that kid without thinking of what you did. God can. He wrote that kid, and He loved you the whole time, and He put what you did on Christ.
+
+It may never quit coming to mind. Some twenty years after the Damascus road, Paul still said that he *"persecuted the church of God"* (1 Corinthians 15:9). But he'd learned how to finish the sentence: *"but I obtained mercy"* (1 Timothy 1:13).
+
+If there's somebody you still owe an apology, go and make it. Then, the next time it comes back, finish the sentence.
+
+<!-- ED2:END -->
+
 ## On Sexual Shame
 
 **"I feel guilty about what I enjoy with my spouse."**

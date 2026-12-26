@@ -1811,6 +1811,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Guilt after sin** -- Ch. 21, App. A11
 
+- **Guilt over the sins of youth** -- Ch. 15, App. A11
+
 - **Heaven and hell (same reality, different firmware)** -- Ch. 28, App. A6, App. A11, App. I, App. J
 
 - **Heaven enlarged (feast, reigning, intimacy, work, throne integrated)** -- App. A6, App. I, App. L, App. N
