@@ -535,7 +535,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Bibile, Nick.** A preacher who came to Christ out of Buddhism and became a missionary in the Philippines. The gatekeepers around him made him wonder whether he had been saved before he understood the doctrines of grace. He warned them that "the doctrinal sword, which seeks to slay others, can destroy the one who wields it." See Gatekeeping, Doctrinal regeneration, and Chapter 30. *New in the upcoming Second Edition.*
+**Bibile, Nick.** A preacher who came to Christ out of Buddhism and became a missionary in the Philippines. The gatekeepers around him made him wonder whether he had been saved before he understood the doctrines of grace. He warned them that "the doctrinal sword, which seeks to slay others, can destroy the one who wields it." See Gatekeeping, Doctrinal regeneration, and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -731,7 +731,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Carpenterism.** The teaching associated with Marc Carpenter's *Outside the Camp*: every Arminian is lost, and so is every man who believes an Arminian can be saved, including a man who says he was saved while he still held the error. The name is the author's. He gave it as the title when he posted John Robbins's comment against the teaching on Pristine Grace. The framework answers that it makes a man's salvation depend on judging other men correctly, which is adding to the gospel, and that the gate it builds always finds one more man to shut out. See Gatekeeping, Tolerant Calvinist, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
+**Carpenterism.** The teaching associated with Marc Carpenter's *Outside the Camp*: every Arminian is lost, and so is every man who believes an Arminian can be saved, including a man who says he was saved while he still held the error. The name is the author's. He gave it as the title when he posted John Robbins's comment against the teaching on Pristine Grace. The framework answers that it makes a man's salvation depend on judging other men correctly, which is adding to the gospel, and that the gate it builds always finds one more man to shut out. See Gatekeeping, Tolerant Calvinist, and Appendix A10, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1385,7 +1385,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Downgrade Controversy.** The fight in the Baptist Union in 1887 and 1888, named for a series called "The Down Grade" in Charles Spurgeon's magazine, *The Sword and the Trowel.* Spurgeon warned that ministers in the Union were leaving the gospel, refused to publish their names, and withdrew. The Union's Council censured him because he would not give them the names and the evidence, though he had asked only that the Union stand on a scriptural basis, not on his own Calvinism. See Spurgeon, Charles Haddon, Calvinism, and Chapter 30. *New in the upcoming Second Edition.*
+**Downgrade Controversy.** The fight in the Baptist Union in 1887 and 1888, named for a series called "The Down Grade" in Charles Spurgeon's magazine, *The Sword and the Trowel.* Spurgeon warned that ministers in the Union were leaving the gospel, refused to publish their names, and withdrew. The Union's Council censured him because he would not give them the names and the evidence, though he had asked only that the Union stand on a scriptural basis, not on his own Calvinism. See Spurgeon, Charles Haddon, Calvinism, and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3323,7 +3323,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Machen, J. Gresham.** American Presbyterian scholar (1881-1937) who fought unbelief in his own denomination. His presbytery suspended him from the ministry in 1935, and he helped found Westminster Theological Seminary and the Orthodox Presbyterian Church. The framework takes his trial as a lesson in what church courts do when they go wrong. See Connectionalism, Clark, Gordon, Chapter 30, and Appendix A5. *New in the upcoming Second Edition.*
+**Machen, J. Gresham.** American Presbyterian scholar (1881-1937) who fought unbelief in his own denomination. His presbytery suspended him from the ministry in 1935, and he helped found Westminster Theological Seminary and the Orthodox Presbyterian Church. The framework takes his trial as a lesson in what church courts do when they go wrong. See Connectionalism, Clark, Gordon, Appendix A5, and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4181,7 +4181,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Pink, Arthur W.** English Bible teacher (1886-1952), author of *The Sovereignty of God* (1918) and editor of *Studies in the Scriptures*. Marc Carpenter anathematized him because he had written that some Arminians are saved while they are still Arminians. The author thanks him in the Acknowledgments, and he owns Pink's personal set of John Flavel's writings. See Flavel, John, Carpenterism, Tolerant Calvinist, and Chapter 30. *New in the upcoming Second Edition.*
+**Pink, Arthur W.** English Bible teacher (1886-1952), author of *The Sovereignty of God* (1918) and editor of *Studies in the Scriptures*. Marc Carpenter anathematized him because he had written that some Arminians are saved while they are still Arminians. The author thanks him in the Acknowledgments, and he owns Pink's personal set of John Flavel's writings. See Flavel, John, Carpenterism, Tolerant Calvinist, and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4829,7 +4829,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Sanhedrin.** The high court of the Jews in Christ's day, made up of chief priests, elders, and scribes. It condemned Christ, and it ordered Peter and John to stop preaching. The book uses it as a warning: the court had the right Bible and the right God, and it put His Son to death. See Pharisees, Sadducees, Gatekeeping, and Chapter 30. *New in the upcoming Second Edition.*
+**Sanhedrin.** The high court of the Jews in Christ's day, made up of chief priests, elders, and scribes. It condemned Christ, and it ordered Peter and John to stop preaching. The book uses it as a warning: the court had the right Bible and the right God, and it put His Son to death. See Pharisees, Sadducees, Gatekeeping, and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5475,7 +5475,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Tolerant Calvinist.** The gatekeeper's label for a Calvinist who calls some Arminians brothers. In the gatekeeping scheme he is unregenerate too, and in time so is anyone who won't condemn him. The framework reads the label as the gate itself at work. See Carpenterism, Gatekeeping, and Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
+**Tolerant Calvinist.** The gatekeeper's label for a Calvinist who calls some Arminians brothers. In the gatekeeping scheme he is unregenerate too, and in time so is anyone who won't condemn him. The framework reads the label as the gate itself at work. See Carpenterism, Gatekeeping, and Appendix A10, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5739,7 +5739,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Watson, Thomas.** English Puritan preacher (c. 1620-1686). He wrote that God judges the cause, while men often judge the person and not the cause, "which is not justice, but malice." See Gatekeeping and Chapter 30. *New in the upcoming Second Edition.*
+**Watson, Thomas.** English Puritan preacher (c. 1620-1686). He wrote that God judges the cause, while men often judge the person and not the cause, "which is not justice, but malice." See Gatekeeping and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

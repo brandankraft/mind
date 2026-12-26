@@ -103,22 +103,6 @@ The man you are judging does not belong to you. He belongs to God. And God is ab
 
 And John wrote, *"We know that we have passed from death unto life, because we love the brethren. He that loveth not his brother abideth in death"* (1 John 3:14). Notice what John says the evidence of passing from death unto life is. It is not doctrinal precision. It is not your ability to articulate the five points. It is love. Love for the brethren. And if love is the evidence of life, then a lack of love is the evidence of death. I would encourage every man who has ever written off a fellow confessor of Christ as an unbeliever over a doctrinal disagreement to sit with that verse for a long while and let it do its work.
 
-<!-- ED2:START "Spurgeon and the Downgrade" section, added in the Second Edition, December 2026 -->
-
-## Spurgeon and the Downgrade
-
-*This section is new in the upcoming Second Edition.*
-
-Here is a man who drew the line where I draw it. In 1887 Charles Spurgeon saw men in the Baptist Union giving up the gospel. His magazine, *The Sword and the Trowel*, ran a series called "The Down Grade," and he followed it with warnings of his own. History calls it the Downgrade Controversy. He said what was at stake: "The Atonement is scouted, the inspiration of Scripture is derided, the Holy Spirit is degraded into an influence, the punishment of sin is turned into fiction, and the resurrection into a myth, and yet these enemies of our faith expect us to call them brethren, and maintain a confederacy with them!"[^c30-downgrade]
-
-He wasn't fighting for Calvinism. All he asked, he said, was that the Union "be formed on a Scriptural basis," and he never sought "to intrude upon it any Calvinistic or other personal creed." Spurgeon held to duty faith, common grace and the free offer, and I think he went places he shouldn't have (Chapter 19). But he knew the difference between a brother who is wrong about the offer and a man who has given up the cross. "To pursue union at the expense of truth is treason to the Lord Jesus."
-
-He didn't publish a single name. Years later he wrote, "nor would it have served any useful purpose to have published names." He had already gone to the men in charge: "I have followed out our Lord's mind as to private remonstrance by seeing Presidents and Secretary on former occasions." When that failed, he withdrew from the Union. Its Council sent four men to him, by their own resolution, "to deliberate how the unity of the denomination can be maintained in truth, and love, and good works." Then, on January 13, 1888, the Council censured him. He wouldn't give them the names and the evidence, so in their judgment his charges ought not to have been made.[^c30-censure] They censured him for the very thing I honor him for. They were peacekeepers. They guarded the Union's peace, and they left its gospel unguarded. His brother James stayed in the Union and led the men who fought for a creed. Five minutes before the vote that spring, James agreed to second a compromise, and it passed with only seven men voting against it. Charles was devastated.[^c30-james]
-
-That is where the arms stop. Spurgeon wouldn't make anybody sign his Calvinism, and he wouldn't call a man brother who scouted the atonement. The line is Christ.
-
-<!-- ED2:END -->
-
 ## What I See Now
 
 Henry Mahan once asked a question that I have never been able to shake: "Where can I go this Lord's Day and hear the mercy of God and not the mechanics of grace?"[^c30-mahan] That question cuts to the bone, because the sovereign grace world has become experts at the mechanics. We can outline the order of salvation. We can diagram the covenant of grace. We can debate the finer points of doctrine and give you five points this and three steps that. But somewhere along the way, we forgot to talk about mercy. We forgot to talk about a Savior who loves sinners, who died for the ungodly, who welcomes the weary and the heavy laden. We straightened out people's heads and neglected their hearts. We made them theologically precise and left them spiritually dry. We gave them the mechanics of grace, but they never tasted the mercy of God.
@@ -173,7 +157,105 @@ And lest anyone read this and think the lapel pin is the issue, hear me. The sam
 
 If you glory in your doctrine the way the Arminian glories in his choice, you have not yet understood the sovereignty you claim to preach. Both glory where God did all the giving. The two errors meet at the mirror.
 
-<!-- ED2:START "Hate the Doctrine, Love the Man in It" section, added in the Second Edition, December 2026 -->
+## When Grace Becomes Law
+
+The TULIP sweatshirt has a deeper diagnosis, and it is older than Calvinism. It is older than Arminianism. It is as old as Galatians.
+
+Paul wrote to a church that held the right doctrines and used them as a fence. The Galatians were not denying grace as a proposition. They were converting it into a boundary marker. They had received the gospel, and then they had begun to require the appended badges, the circumcision, the calendar, the dietary rules, as the evidence that the gospel had taken. The doctrines they affirmed were still true on paper. The operation of those doctrines had reversed. And Paul did not say they had bad theology. He said they had *fallen*.
+
+*"Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace."* (Galatians 5:4)
+
+Fallen from grace. Not fallen from doctrine. Not fallen into heresy. Fallen from *grace itself*. Grace held as a fence is no longer grace. It is law dressed in grace's vocabulary. The Galatians had taken the very gospel Paul preached to them and converted it, by use, into the thing against which Paul had preached. And once the conversion had happened, the right propositions on paper could not undo what the operation in their hearts had done.
+
+This is the same move our tribe makes. The Pharisee took the law and made it a fence. The Gospelist takes the gospel and makes it a fence. Same heart. Different fence material. The fence-building instinct does not care what material it has. Give the Pharisee Sinai, he will build a fence. Give the Gospelist Romans 9, he will build a fence. The fence is the *heart's posture*, not the *doctrine's content*. And when the doctrine of free grace becomes the post that holds the fence, the doctrine has been converted into law. The vocabulary is grace. The function is law. The two move in opposite directions and the holder does not notice because the words are the same.
+
+And here is the diagnostic that exposes the conversion. It is the cleanest test the framework offers, and it is the one I have learned to ask of myself first before I ask it of anyone else.
+
+*If your doctrine of grace makes you harder on people who do not get it yet, you have made grace into law.*
+
+Grace, by definition, softens. The doctrine of grace makes the holder gentler with those still in the freewill camp, more patient with those who have not seen it, more tender toward those whose theology is still under construction. The doctrine of law makes the holder harder. The doctrine of law produces contempt, impatience, line-drawing, fence-policing. So when the sovereign-grace man is the harshest in the room about the freewiller, when he cannot sit at lunch with his Arminian cousin without picking a fight, when he treats his five-point position as a credential rather than a gift, when his *discernment* produces more contempt than compassion, the doctrine in his mouth is grace and the function in his heart is law. Same engine the Galatians had. Same fall.
+
+This is not a call to suppress righteous anger. Christ turned over the tables. Paul anathematized the Judaizers in Galatians 1. The Lord pronounced seven woes on the Pharisees in Matthew 23. Anger has its place in the gospel. The question the test asks is not *should I be angry,* but *at whom am I angry.* Christ's anger landed on the fence-builders themselves, the gatekeepers who *"shut up the kingdom of heaven against men"* (Matthew 23:13). Paul's anathema landed on those preaching another gospel that loaded the burden Christ had removed back onto saints He had freed. Their anger did not fall on the confused inside the fence. It fell on the men building the fence. The harder-softer test does not abolish that anger. It aims it. Be harder on the gatekeeper. Be softer on the brother the gatekeeper is keeping out. That is the pattern of Christ. Anyone whose anger runs the opposite direction, hard on the confused brother and soft on the gatekeeper, has reversed the gospel's flow.
+
+The cure is the cure Paul gave. Not better doctrine. The Galatians already had the doctrine. The cure is the *spirit* of the doctrine producing its actual fruit. Wider arms. Softer voice. Deeper patience. Fewer fences. *"Bear ye one another's burdens, and so fulfil the law of Christ"* (Galatians 6:2). The wide-arms ethic is the test of whether the sharp doctrine has been received or weaponized.
+
+And this is why I have to ask myself the test before I ask it of anyone else. *Am I harder or softer with the man who has not seen what I have seen?* If I am harder, I have made grace into law in my own heart. The fact that I can recite Ephesians 2 better than he can does not save me from the move. The Galatians could recite Paul's gospel back to him. They still fell.
+
+The man with the right doctrine and the wrong operation has nothing the man with the wrong doctrine and the right operation lacks. The first knows the words and has lost the heart. The second has the heart and is still finding the words. Christ is on the second man's side, because the second man's heart was given to him as a gift, and gifts are how the Spirit moves.
+
+<!-- ED2:START "The hymnal" and "They worship their doctrine" paragraphs in "When Grace Becomes Law," added in the Second Edition, December 2026 -->
+
+*The next six paragraphs are new in the upcoming Second Edition.*
+
+I once sat in a church where somebody had gone through the hymnals with a pen. Page after page, the word *faith* was struck out and *grace* was written in above it, to keep the singing safe from anything that sounded like man's part. They were correcting Newton and Watts and Toplady. They'd have had to correct Paul too, because he put both words in one verse:
+
+*"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God."* (Ephesians 2:8)
+
+The man with the pen thought he was guarding grace, and he was crossing out its gift.
+
+I love doctrine, and I want to get it right. But it isn't the substance. The substance has always been Christ. A man who forgets that ends up worshipping his doctrine. It becomes the thing he trusts, the thing he guards, the thing he makes the test of fellowship, and the Person it describes is moved off to the side. Jesus found that disease in the men with the best Bibles in Israel:
+
+*"Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me. And ye will not come to me, that ye might have life."* (John 5:39-40)
+
+You don't anathematize men over a Person you love. You anathematize them over an idol you're guarding, and the harder the purge, the bigger the idol. So watch what a man defends hardest. If he defends his doctrine harder than he loves the Christ it describes, his doctrine has become his god, however right his five points are. When Christ holds a man's life, he's free to study doctrine, enjoy it and be corrected by it. That's where I am. I love doctrine, and it matters, but it isn't a life-and-death exercise for me.
+
+<!-- ED2:END -->
+
+## The Confusion, Not the Rebellion
+
+Now, I want to be very precise about what I mean, because there is a distinction here that matters.
+
+A person who *truly and consistently* believes they are saved by their own willing and running cannot have been regenerated yet. A hardened, consistent freewiller who insists that God cannot save without human permission, who genuinely believes that man's will is the deciding factor in salvation, who has thought through the implications of that position and embraces them, that person has dethroned God and enthroned man. That is a different gospel. I have not moved on that.
+
+But most people who call themselves Arminians don't actually *believe* what consistent Arminianism teaches. They use freewiller language because that is the language they were raised with, not because they have thought through the implications. Many people inconsistently confess both grace and works. They ascribe their salvation wholly to God's grace, and yet speak of having chosen Christ, of having free will. Usually this is the fault of the teaching they have received, not the state of their hearts. They say "I chose Christ" and then in the very next breath thank God for saving them as though the whole thing was His doing. And in their *hearts*, it was. They just don't have the vocabulary yet.
+
+I have watched this happen more times than I can count. Someone will use every wrong phrase in the book. They will say "I accepted Christ" and "God gave me a free will" and "I made a decision." And my trained sovereign grace ears will bristle at every syllable. But then you sit down with them. You actually *talk* to them. You ask them what they actually believe. And they will tell you, "It's all Him. I didn't deserve any of it. He saved me. I can't explain it. He just did." And they mean it. They are describing their experience of regeneration in the only language they have ever been taught. They are confused, not rebellious.
+
+And it is our job to be patient with them. Not to write them off.
+
+<!-- ED2:START "Lost" paragraph in "The Confusion, Not the Rebellion," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+And listen to how we use the word *lost*. Among sovereign grace people it's a verdict. A man is saved or he's lost, and once you've called him lost you're done with him. Jesus said that He was sent to *"the lost sheep of the house of Israel"* (Matthew 15:24), and that He came *"to seek and to save that which was lost"* (Luke 19:10). The shepherd with a hundred sheep goes after the one that is lost *"until he find it"* (Luke 15:4), and it was his sheep the whole time it was gone. Paul does use the word for men who perish (2 Corinthians 4:3). But I can't tell from here which kind of lost I'm looking at, and neither can you.
+
+<!-- ED2:END -->
+
+In Joshua 22, the tribes of Israel nearly went to war with the children of Reuben, Gad, and the half tribe of Manasseh over an altar they built in Gilead. The rest of Israel saw it and assumed it was idolatry. They were furious. They were ready to fight their own brethren over it. And in their minds, they were righteous. They had seen the consequences of idolatry. They knew what was at stake. But when they finally stopped and *asked* their brethren what the altar was for, they found out it wasn't idolatrous at all. It was a memorial, a witness between them and their children that they too belonged to the Lord. They had misjudged the heart of their brethren. And they nearly went to battle over something that could have been cleared up by talking.
+
+How many times have we done this in the sovereign grace world? How many times have we heard someone use the wrong phrase, seen them hold the wrong position on some secondary matter, and immediately marched into battle without ever sitting down to ask them what they actually believe?
+
+I know I have. And it grieves me.
+
+## Christ Saves Through the Cracks
+
+Here is the truth that the entire system of this book demands, if you follow it honestly.
+
+Christ saves through the cracks in bad theology just as easily as He saves through the front door of good theology. He is sovereign over all of it.
+
+If I have argued anything in this book, I have argued that God is sovereign over *everything*. That nothing happens outside His will. That nothing catches Him off guard. That He authors every frame of the story, including the frames where His children hold confused and incomplete theology. And if that is true, then Christ's blood does not become less effectual because the person it was shed for cannot explain the five points of Calvinism. The blood works. The righteousness is imputed. The Spirit regenerates. And He does all of it without consulting our doctrinal statements.
+
+Doctrine is about propositions. Saving faith is about *personal trust*. A person can have genuine, personal, saving trust in Christ while still being confused about the propositions that describe how that trust came to be. Doctrine knows that all men are sinful. Saving faith believes that *I* am the sinner, the chief of sinners. Doctrine knows that Christ died for sinners. Saving faith believes that the only way the sin of a sinner like me could be forgiven is if Christ died for *me*. The trust is what matters. The trust is the evidence of the Spirit's work. Not the theological vocabulary.
+
+<!-- ED2:START "I can't tell you the day" paragraphs, added in the Second Edition, December 2026 -->
+
+*The next two paragraphs are new in the upcoming Second Edition.*
+
+I know this from my own life. In 2004, when I still believed every Arminian was lost, I said that I was converted in a church made up of Arminians and Amyraldians, and I was careful to say I hadn't been one of them: "Was I converted believing their teaching? Absolutely not. I was not an Arminian although I may have been in an Arminian church."[^c30-brandan-converted] I don't need that defense anymore. I can't tell you the day the Spirit flashed my firmware (Chapter 22). He was working in me long before I believed the sovereign grace of God, and I didn't recognize it at the time (Chapter 16).
+
+In 2019 I wrote an article called "The Day You Were Converted" for believers who worry because they can't name the day. I told them, "The simple matter of fact is it doesn't matter when you came to believe the truth. If you believe the Gospel now, you are one of God's people."[^c30-brandan-day] I was saved before I was born, because He *"hath chosen us in him before the foundation of the world"* (Ephesians 1:4). We put too much weight on the moment of conversion. The question was never when a man was saved. It's who he's looking to for rest now. The thief on the cross had no doctrine of imputed righteousness. He had Christ, and Christ was enough.
+
+<!-- ED2:END -->
+
+Don Fortner said it plainly, quoting his friend Henry Mahan: "You don't get to Christ by doctrine. You get to doctrine by Christ." Then Fortner added, "Saving knowledge is not what you know, but *who*."[^c30-fortner]
+
+And Spurgeon saw it too. His argument was that the Arminian is usually woefully *inconsistent*. He may call himself a freewiller, but when he gets on his knees to pray, he prays like a Calvinist. He doesn't thank God for his own free will. He thanks God for saving him. Spurgeon called Arminian theology heresy, and I agree with him on that. But he did not write off every Arminian as unregenerate. He was hard on the *doctrine* and patient with the *people*. And for that, he still gathers criticism from the heresy hunters to this day.
+
+*"For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?"* (1 Corinthians 4:7)
+
+That verse should humble every sovereign grace believer into silence when it comes to pronouncing judgment on another man's soul. What do you have that was not given? What truth do you hold that you arrived at by your own strength? None of it. All of it is a gift. And if it is all a gift, then the man who has not received the *same* gift as you is not your enemy. He is someone the Lord has not yet taught. Or someone the Lord is teaching differently. Or someone the Lord is teaching slowly. And who are you to rush the work of God?
+
+<!-- ED2:START "Hate the Doctrine, Love the Man in It" and "Brothers Either Way" sections, added in the Second Edition, December 2026 -->
 
 ## Hate the Doctrine, Love the Man in It
 
@@ -199,72 +281,6 @@ Spurgeon held both, and he put it in print. Asked whether he held the doctrinal 
 
 There is a danger here, and I keep watch over it. A man who has been wounded by one camp can start to read the other camp's doctrine more kindly than it deserves. So I've set an alarm for myself. If I ever find myself ready to give up a point of doctrine because the people who hold the wrong one were kind to me, the alarm has gone off. Until it does, being closer to them in heart is the fruit of the doctrine I believe.
 
-<!-- ED2:END -->
-
-<!-- ED2:START "Where the Gate Ends" section, added in the Second Edition, December 2026 -->
-
-## Where the Gate Ends
-
-*This section is new in the upcoming Second Edition.*
-
-In January 2004 I invited Marc Carpenter of *Outside the Camp* onto my forum. He had anathematized John Robbins, Gordon Clark, the Protestant Reformed Church, John Calvin, Charles Spurgeon and Arthur Pink, and I listed them when I opened the thread. Every one of them had written somewhere that some Arminians are saved while they are still Arminians. He hadn't anathematized me, because by then I believed every Arminian was lost. My sin, as he saw it, was that I still called those men my brothers.[^c30-forum-carpenter] He came, and he put his test in three lines: "(1) Every regenerate person believes the gospel. (2) All who believe that Jesus Christ died for everyone without exception (universal atonement) are unregenerate. (3) All who believe that universal atonement advocates are saved are unregenerate (including those who say they believed universal atonement for a time after they were regenerated)."[^c30-carpenter-test]
-
-A man on the forum who went by WildBoar, one of the men Carpenter had anathematized, saw where it led before the rest of us did: "So if someone is tolerant of tolerant Calvinists but occasionally becomes a tolerant Calvinist themselves does that mean they were never regenerated or that they are in the process of regeneration or that they lost their regeneration?... This is all very silly."[^c30-wildboar] He was mocking it, but that is exactly how it works. The gatekeeper always finds something else to shut a man out over. First the Arminian is lost, then the Calvinist who calls him a brother, then the man who won't condemn that Calvinist. In time Carpenter put me outside the camp too.
-
-Years later the label came back to me. Scott Price and John Pedersen wrote that I was a tolerant Calvinist myself, which in their reckoning made me an unbeliever, and I answered them in an article. To say that every tolerant Calvinist is unregenerate, I wrote, is to presuppose that every one of them uses the same vocabulary as true gospel believers, can recognize and avoid logical fallacies, holds no paradoxical positions, follows all of his positions to their logical conclusions, affirms those conclusions as what he actually believes, and can say precisely what he believes. "To insist that all 'tolerant Calvinists' are unregenerate, therefore, is indeed to assert: that salvation necessitates an understanding of all theological vocabulary." Nobody is saved by passing that exam. When someone comes to me confessing Christ, I wrote, "I will embrace them instead of cynically nitpicking at their confession like some in the sovereign grace camp love to do."[^c30-kraft-tolerant]
-
-Marc Jacobsson saw it from the inside. "I embraced that defining principle myself," he wrote. Once he had left it, he could see where it moves a man's assurance: "Salvation no longer rests simply and entirely in Christ Himself, but in one's conscious recognition of having believed the right doctrine at the right time." He answered it in one sentence: "Scripture never places life in the moment a believer attains clarity, but in Christ alone, who finished the work before we ever understood it." What was meant as a safeguard, he said, "becomes a gate, and the gospel, once proclaimed as good news, comes to function as a test."[^c30-jacobsson]
-
-I know where that road ends. I know of three men who held that teaching and took their own lives. I can't see into any man's last hour, and I leave each of them with the Lord. But I believe I know what the teaching did to them. It taught them to have no mercy for anyone who disagreed with them, and when they came to the end of themselves they found no mercy for themselves either. Judas went back to the priests with his sin, and all they would say was *"see thou to that"* (Matthew 27:4). That is the gatekeeper's whole answer to a broken man. If you are reading this at the end of yourself, the mercy those men were never offered is yours: *"him that cometh to me I will in no wise cast out"* (John 6:37).[^c30-988]
-
-<!-- ED2:END -->
-
-<!-- ED2:START "Fellowship on the Fence" and "Brothers Either Way" sections, added in the Second Edition, December 2026 -->
-
-## Fellowship on the Fence
-
-*This section is new in the upcoming Second Edition.*
-
-A friend told me he once heard one sovereign grace pastor pay another the highest compliment he knew: "He sure does hate false religion." It struck my friend as off years before he could say why. I can say why. Their fellowship is held together by what they're against, not by what they're for. They have a religion of hating false religion. Ask a man in that tribe who he's resting in, and if he answers with a list of the men he opposes, he has told you where his rest is. Nobody is ever known as one of His by what he hates.
-
-My own tribe isn't the only one that does this. I told the same friend, "Many fellowship on the fence, not around the Lamb. Freewillers and tolerant Calvinists as well. They all love to build fences and formulas." The freewiller tribe gathers around its rejection of Calvinism, the confessional tribe around its confession, and the charismatic tribe around its experiences. Every tribe mistakes its fence for its Lamb. Take the fence away and the fellowship falls apart, because the fence was doing the work the Lamb should have been doing.
-
-Don't expect the gate to be kept only by cruel men. Gatekeeping is a position, not a personality, and the kind men inside a closed system are its best guards. A cruel gatekeeper gives you the anger you need to push past him. Nobody storms a gate kept by a man he likes. The nice gatekeeper doesn't think of himself as one. He thinks of himself as humble, as a man who knows his place, and he'd be hurt to hear it called a gate. But a gate doesn't care whether its guard is proud or humble. It only cares that he stands there.
-
-Two kinds of preaching make me angry, and they make me angry in different ways. The Arminian message makes me angry because it takes glory from God and gives it to the will of man. But the people sitting under it are mostly sheep nobody ever fed, and the Lord pitied that kind: *"he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd"* (Matthew 9:36). The other anger comes when I hear a man with the truth use it as a weapon. He doesn't preach the gospel. He uses it to go after his enemies, and the room laughs while he does it. That is Matthew 23: *"For they bind heavy burdens and grievous to be borne, and lay them on men's shoulders"* (23:4). I count both kinds of preacher as wolves. One scatters the flock with error. The other chews it up with the truth and teaches the sheep to bite, and Paul warned where that ends:
-
-*"But if ye bite and devour one another, take heed that ye be not consumed one of another."* (Galatians 5:15)
-
-Even so, the Lord's anger at the Pharisees came with grief. *"He had looked round about on them with anger, being grieved for the hardness of their hearts"* (Mark 3:5), and then He healed the man in front of them anyway.
-
-Listen for warmth, too. The Spirit is the Comforter, and the father in the parable ran (Luke 15:20). The prophets preached fire with tears:
-
-*"Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people!"* (Jeremiah 9:1)
-
-Paul warned the Ephesians *"night and day with tears"* (Acts 20:31). Warmth is what the gospel does to the man who preaches it. A sermon can have every proposition right and still be cold all the way through, and when it is, something between the man and Christ has come loose. There's no warmth in the preaching of the men who have the most to say about me, and that bothers me more than anything they say.
-
-So here is where I stand, and it cuts both ways. I have zero tolerance for Arminianism. I hate it. But I love Arminians. With my own sovereign grace brethren it runs the other way: I love their doctrine, and I have zero tolerance for the way many of them treat people. I probably should loosen up some. Some days it feels like I'm dealing with the Sanhedrin. The Sanhedrin had the right Bible, the right God and the right orthodoxy, and they handed over the Christ. The Lord's own posture toward them had four parts, and I haven't learned all four yet. He told them the truth to their faces in Matthew 23. He wept over their city: *"O Jerusalem, Jerusalem... how often would I have gathered thy children together"* (Matthew 23:37). Before the high priest, *"Jesus held his peace"* (Matthew 26:63). And from the cross He prayed, *"Father, forgive them; for they know not what they do"* (Luke 23:34).
-
-## Outside the Gate
-
-*This section is new in the upcoming Second Edition.*
-
-A man who won't stand inside anybody's fence gets lonely, and people will tell him that it's his own fault. They'll say that he's proud and that he won't submit. I've been outside for most of my life, and I used to carry it like a wound. Then I noticed who else was out there.
-
-*"Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate."* (Hebrews 13:12)
-
-In Israel the bodies of the sin offerings were carried out of the camp and burned (Hebrews 13:11), and Jesus was taken out of the city to be killed. The religious people put Him out. Then the writer tells us what to do about it.
-
-*"Let us go forth therefore unto him without the camp, bearing his reproach."* (Hebrews 13:13)
-
-He wrote that to Hebrews who were tempted to go back to the temple, where it was safe and everybody knew them. I know that a fence around a Calvinist church isn't the old covenant. But it's the same kind of comfort, and it costs the same thing to leave.
-
-When the Pharisees threw out the man who had been born blind, *"Jesus heard that they had cast him out"* (John 9:35), and He went and found him. If they've cast you out for Christ's sake, He knows where you are.
-
-There's a danger out here, too. A man can get proud of having no fence, and then he's built one. The verse doesn't say to go outside. It says to go *unto him*. And there are plenty of people inside those fences who love Christ, and I'll be with them forever. None of us is staying here anyway.
-
-*"For here have we no continuing city, but we seek one to come."* (Hebrews 13:14)
-
 ## Brothers Either Way
 
 *This section is new in the upcoming Second Edition.*
@@ -280,120 +296,6 @@ I can love anyone because I know what I am, and I just can't help it. Paul's pre
 If you've come out of the gate and you can see now that you misjudged people, here is what I told a friend who was coming out: "Run to them and embrace them. Reconciliation is a beautiful thing. You don't have to agree on doctrine down the line." Then make it physical. "Be kind and loving to everyone. Cut your neighbor's lawn! Give of yourself, pray for them, weep with them, care for them. Speak the truth and rest in Christ, trusting Him to sort the wheat from the tares." You can't keep a man in the lost column in your head while you're mowing his yard.
 
 <!-- ED2:END -->
-
-## When Grace Becomes Law
-
-The TULIP sweatshirt has a deeper diagnosis, and it is older than Calvinism. It is older than Arminianism. It is as old as Galatians.
-
-Paul wrote to a church that held the right doctrines and used them as a fence. The Galatians were not denying grace as a proposition. They were converting it into a boundary marker. They had received the gospel, and then they had begun to require the appended badges, the circumcision, the calendar, the dietary rules, as the evidence that the gospel had taken. The doctrines they affirmed were still true on paper. The operation of those doctrines had reversed. And Paul did not say they had bad theology. He said they had *fallen*.
-
-*"Christ is become of no effect unto you, whosoever of you are justified by the law; ye are fallen from grace."* (Galatians 5:4)
-
-Fallen from grace. Not fallen from doctrine. Not fallen into heresy. Fallen from *grace itself*. Grace held as a fence is no longer grace. It is law dressed in grace's vocabulary. The Galatians had taken the very gospel Paul preached to them and converted it, by use, into the thing against which Paul had preached. And once the conversion had happened, the right propositions on paper could not undo what the operation in their hearts had done.
-
-This is the same move our tribe makes. The Pharisee took the law and made it a fence. The Gospelist takes the gospel and makes it a fence. Same heart. Different fence material. The fence-building instinct does not care what material it has. Give the Pharisee Sinai, he will build a fence. Give the Gospelist Romans 9, he will build a fence. The fence is the *heart's posture*, not the *doctrine's content*. And when the doctrine of free grace becomes the post that holds the fence, the doctrine has been converted into law. The vocabulary is grace. The function is law. The two move in opposite directions and the holder does not notice because the words are the same.
-
-<!-- ED2:START "The hymnal" paragraph in "When Grace Becomes Law," added in the Second Edition, December 2026 -->
-
-*The next three paragraphs are new in the upcoming Second Edition.*
-
-I once sat in a church where somebody had gone through the hymnals with a pen. Page after page, the word *faith* was struck out and *grace* was written in above it, to keep the singing safe from anything that sounded like man's part. They were correcting Newton and Watts and Toplady. They'd have had to correct Paul too, because he put both words in one verse:
-
-*"For by grace are ye saved through faith; and that not of yourselves: it is the gift of God."* (Ephesians 2:8)
-
-The man with the pen thought he was guarding grace, and he was crossing out its gift.
-
-<!-- ED2:END -->
-
-And here is the diagnostic that exposes the conversion. It is the cleanest test the framework offers, and it is the one I have learned to ask of myself first before I ask it of anyone else.
-
-*If your doctrine of grace makes you harder on people who do not get it yet, you have made grace into law.*
-
-Grace, by definition, softens. The doctrine of grace makes the holder gentler with those still in the freewill camp, more patient with those who have not seen it, more tender toward those whose theology is still under construction. The doctrine of law makes the holder harder. The doctrine of law produces contempt, impatience, line-drawing, fence-policing. So when the sovereign-grace man is the harshest in the room about the freewiller, when he cannot sit at lunch with his Arminian cousin without picking a fight, when he treats his five-point position as a credential rather than a gift, when his *discernment* produces more contempt than compassion, the doctrine in his mouth is grace and the function in his heart is law. Same engine the Galatians had. Same fall.
-
-This is not a call to suppress righteous anger. Christ turned over the tables. Paul anathematized the Judaizers in Galatians 1. The Lord pronounced seven woes on the Pharisees in Matthew 23. Anger has its place in the gospel. The question the test asks is not *should I be angry,* but *at whom am I angry.* Christ's anger landed on the fence-builders themselves, the gatekeepers who *"shut up the kingdom of heaven against men"* (Matthew 23:13). Paul's anathema landed on those preaching another gospel that loaded the burden Christ had removed back onto saints He had freed. Their anger did not fall on the confused inside the fence. It fell on the men building the fence. The harder-softer test does not abolish that anger. It aims it. Be harder on the gatekeeper. Be softer on the brother the gatekeeper is keeping out. That is the pattern of Christ. Anyone whose anger runs the opposite direction, hard on the confused brother and soft on the gatekeeper, has reversed the gospel's flow.
-
-The cure is the cure Paul gave. Not better doctrine. The Galatians already had the doctrine. The cure is the *spirit* of the doctrine producing its actual fruit. Wider arms. Softer voice. Deeper patience. Fewer fences. *"Bear ye one another's burdens, and so fulfil the law of Christ"* (Galatians 6:2). The wide-arms ethic is the test of whether the sharp doctrine has been received or weaponized.
-
-And this is why I have to ask myself the test before I ask it of anyone else. *Am I harder or softer with the man who has not seen what I have seen?* If I am harder, I have made grace into law in my own heart. The fact that I can recite Ephesians 2 better than he can does not save me from the move. The Galatians could recite Paul's gospel back to him. They still fell.
-
-The man with the right doctrine and the wrong operation has nothing the man with the wrong doctrine and the right operation lacks. The first knows the words and has lost the heart. The second has the heart and is still finding the words. Christ is on the second man's side, because the second man's heart was given to him as a gift, and gifts are how the Spirit moves.
-
-<!-- ED2:START "They worship their doctrine" paragraph, added in the Second Edition, December 2026 -->
-
-*The next three paragraphs are new in the upcoming Second Edition.*
-
-I love doctrine, and I want to get it right. But it isn't the substance. The substance has always been Christ. A man who forgets that ends up worshipping his doctrine. It becomes the thing he trusts, the thing he guards, the thing he makes the test of fellowship, and the Person it describes is moved off to the side. Jesus found that disease in the men with the best Bibles in Israel:
-
-*"Search the scriptures; for in them ye think ye have eternal life: and they are they which testify of me. And ye will not come to me, that ye might have life."* (John 5:39-40)
-
-You don't anathematize men over a Person you love. You anathematize them over an idol you're guarding, and the harder the purge, the bigger the idol. So watch what a man defends hardest. If he defends his doctrine harder than he loves the Christ it describes, his doctrine has become his god, however right his five points are. When Christ holds a man's life, he's free to study doctrine, enjoy it and be corrected by it. That's where I am. I love doctrine, and it matters, but it isn't a life-and-death exercise for me.
-
-<!-- ED2:END -->
-
-## The Confusion, Not the Rebellion
-
-Now, I want to be very precise about what I mean, because there is a distinction here that matters.
-
-A person who *truly and consistently* believes they are saved by their own willing and running cannot have been regenerated yet. A hardened, consistent freewiller who insists that God cannot save without human permission, who genuinely believes that man's will is the deciding factor in salvation, who has thought through the implications of that position and embraces them, that person has dethroned God and enthroned man. That is a different gospel. I have not moved on that.
-
-But most people who call themselves Arminians don't actually *believe* what consistent Arminianism teaches. They use freewiller language because that is the language they were raised with, not because they have thought through the implications. Many people inconsistently confess both grace and works. They ascribe their salvation wholly to God's grace, and yet speak of having chosen Christ, of having free will. Usually this is the fault of the teaching they have received, not the state of their hearts. They say "I chose Christ" and then in the very next breath thank God for saving them as though the whole thing was His doing. And in their *hearts*, it was. They just don't have the vocabulary yet.
-
-I have watched this happen more times than I can count. Someone will use every wrong phrase in the book. They will say "I accepted Christ" and "God gave me a free will" and "I made a decision." And my trained sovereign grace ears will bristle at every syllable. But then you sit down with them. You actually *talk* to them. You ask them what they actually believe. And they will tell you, "It's all Him. I didn't deserve any of it. He saved me. I can't explain it. He just did." And they mean it. They are describing their experience of regeneration in the only language they have ever been taught. They are confused, not rebellious.
-
-And it is our job to be patient with them. Not to write them off.
-
-In Joshua 22, the tribes of Israel nearly went to war with the children of Reuben, Gad, and the half tribe of Manasseh over an altar they built in Gilead. The rest of Israel saw it and assumed it was idolatry. They were furious. They were ready to fight their own brethren over it. And in their minds, they were righteous. They had seen the consequences of idolatry. They knew what was at stake. But when they finally stopped and *asked* their brethren what the altar was for, they found out it wasn't idolatrous at all. It was a memorial, a witness between them and their children that they too belonged to the Lord. They had misjudged the heart of their brethren. And they nearly went to battle over something that could have been cleared up by talking.
-
-How many times have we done this in the sovereign grace world? How many times have we heard someone use the wrong phrase, seen them hold the wrong position on some secondary matter, and immediately marched into battle without ever sitting down to ask them what they actually believe?
-
-I know I have. And it grieves me.
-
-<!-- ED2:START "Lost" paragraph in "The Confusion, Not the Rebellion," added in the Second Edition, December 2026 -->
-
-*The next paragraph is new in the upcoming Second Edition.*
-
-And listen to how we use the word *lost*. Among sovereign grace people it's a verdict. A man is saved or he's lost, and once you've called him lost you're done with him. Jesus said that He was sent to *"the lost sheep of the house of Israel"* (Matthew 15:24), and that He came *"to seek and to save that which was lost"* (Luke 19:10). The shepherd with a hundred sheep goes after the one that is lost *"until he find it"* (Luke 15:4), and it was his sheep the whole time it was gone. Paul does use the word for men who perish (2 Corinthians 4:3). But I can't tell from here which kind of lost I'm looking at, and neither can you.
-
-<!-- ED2:END -->
-
-## Christ Saves Through the Cracks
-
-Here is the truth that the entire system of this book demands, if you follow it honestly.
-
-Christ saves through the cracks in bad theology just as easily as He saves through the front door of good theology. He is sovereign over all of it.
-
-If I have argued anything in this book, I have argued that God is sovereign over *everything*. That nothing happens outside His will. That nothing catches Him off guard. That He authors every frame of the story, including the frames where His children hold confused and incomplete theology. And if that is true, then Christ's blood does not become less effectual because the person it was shed for cannot explain the five points of Calvinism. The blood works. The righteousness is imputed. The Spirit regenerates. And He does all of it without consulting our doctrinal statements.
-
-Doctrine is about propositions. Saving faith is about *personal trust*. A person can have genuine, personal, saving trust in Christ while still being confused about the propositions that describe how that trust came to be. Doctrine knows that all men are sinful. Saving faith believes that *I* am the sinner, the chief of sinners. Doctrine knows that Christ died for sinners. Saving faith believes that the only way the sin of a sinner like me could be forgiven is if Christ died for *me*. The trust is what matters. The trust is the evidence of the Spirit's work. Not the theological vocabulary.
-
-<!-- ED2:START "I can't tell you the day" paragraphs, added in the Second Edition, December 2026 -->
-
-*The next two paragraphs are new in the upcoming Second Edition.*
-
-I know this from my own life. In 2004, when I still believed every Arminian was lost, I said that I was converted in a church made up of Arminians and Amyraldians, and I was careful to say I hadn't been one of them: "Was I converted believing their teaching? Absolutely not. I was not an Arminian although I may have been in an Arminian church."[^c30-brandan-converted] I don't need that defense anymore. I can't tell you the day the Spirit flashed my firmware (Chapter 22). He was working in me long before I believed the sovereign grace of God, and I didn't recognize it at the time (Chapter 16).
-
-In 2019 I wrote an article called "The Day You Were Converted" for believers who worry because they can't name the day. I told them, "The simple matter of fact is it doesn't matter when you came to believe the truth. If you believe the Gospel now, you are one of God's people."[^c30-brandan-day] I was saved before I was born, because He *"hath chosen us in him before the foundation of the world"* (Ephesians 1:4). We put too much weight on the moment of conversion. The question was never when a man was saved. It's who he's looking to for rest now. The thief on the cross had no doctrine of imputed righteousness. He had Christ, and Christ was enough.
-
-<!-- ED2:END -->
-
-<!-- ED2:START Nick Bibile, Gill, Spurgeon, Machen and Watson, two paragraphs added in the Second Edition, December 2026 -->
-
-*The next two paragraphs are new in the upcoming Second Edition.*
-
-Nick Bibile came to Christ out of Buddhism and went on to preach as a missionary in the Philippines, and the gatekeepers' formula made him ask about himself: "Was I saved before I embraced the doctrines of grace or after? ... Was I saved finally believing all the five points or the four points that I believed for a while? ... Was I not saved when I came from darkness of Buddhism to the light of Christianity?" He went back to the Philippian jailer. Paul didn't hand the man five points. He said, *"Believe on the Lord Jesus Christ, and thou shalt be saved"* (Acts 16:31). John Gill wrote on that verse that Paul didn't mean "a bare historical faith," because "there may be such a faith and no salvation," but faith that would "look unto him alone for life and salvation, to rely upon him, and trust in him." Spurgeon could have answered Bibile from his own conversion: "When I was coming to Christ, I thought I was doing it all myself, and though I sought the Lord earnestly, I had no idea the Lord was seeking me. I do not think the young convert is at first aware of this." J. Gresham Machen said it of every believer: "At the beginning it is true, there may be much that we cannot understand; there are things about the way of salvation that we may at first have to take in the fullest sense 'on faith.'"[^c30-bibile]
-
-Bibile named what had gone wrong in his own circle. "We were quick to judge our own Calvinist brothers," he wrote, and he quoted the Puritan Thomas Watson: "God is an impartial Judge. He judgeth the Cause. Men often judge the person, but not the cause; which is not justice, but malice." He left the gatekeepers a warning worth keeping: "the doctrinal sword, which seeks to slay others, can destroy the one who wields it much like Goliath had his head taken by his own sword."[^c30-bibile-watson]
-
-<!-- ED2:END -->
-
-Don Fortner said it plainly, quoting his friend Henry Mahan: "You don't get to Christ by doctrine. You get to doctrine by Christ." Then Fortner added, "Saving knowledge is not what you know, but *who*."[^c30-fortner]
-
-And Spurgeon saw it too. His argument was that the Arminian is usually woefully *inconsistent*. He may call himself a freewiller, but when he gets on his knees to pray, he prays like a Calvinist. He doesn't thank God for his own free will. He thanks God for saving him. Spurgeon called Arminian theology heresy, and I agree with him on that. But he did not write off every Arminian as unregenerate. He was hard on the *doctrine* and patient with the *people*. And for that, he still gathers criticism from the heresy hunters to this day.
-
-*"For who maketh thee to differ from another? and what hast thou that thou didst not receive? now if thou didst receive it, why dost thou glory, as if thou hadst not received it?"* (1 Corinthians 4:7)
-
-That verse should humble every sovereign grace believer into silence when it comes to pronouncing judgment on another man's soul. What do you have that was not given? What truth do you hold that you arrived at by your own strength? None of it. All of it is a gift. And if it is all a gift, then the man who has not received the *same* gift as you is not your enemy. He is someone the Lord has not yet taught. Or someone the Lord is teaching differently. Or someone the Lord is teaching slowly. And who are you to rush the work of God?
 
 ## Why This Is the Point of the Whole Book
 
@@ -701,35 +603,13 @@ The following passages speak to the themes of this chapter and are commended to 
 
 [^c30-monergism]: *Monergism*: salvation as the work of one worker, God alone (*monos* + *ergon*). Its opposite is synergism, salvation as cooperation between God and man. This book is monergist without remainder.
 
-[^c30-downgrade]: C. H. Spurgeon, "Another Word Concerning the Down-Grade," *The Sword and the Trowel,* August 1887; "A Fragment upon the Down Grade Controversy," November 1887; "The Baptist Union Censure," February 1888; letter to James Culross, November 26, 1887; Notes, May 1891. Collected in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
-
-[^c30-censure]: Mark Hopkins, "The Down-Grade Controversy," *Christian History* 29 (1991), https://christianhistoryinstitute.org/magazine/article/down-grade-controversy, on the Council's "vote of censure" of January 13, 1888; Spurgeon's reply, "The Baptist Union Censure," *The Sword and the Trowel,* February 1888, in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
-
-[^c30-james]: Mark Hopkins, "The Down-Grade Controversy," *Christian History* 29 (1991), https://christianhistoryinstitute.org/magazine/article/down-grade-controversy; Susannah Spurgeon on "the noble seven who voted against it," in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
-
 [^c30-robbins]: John W. Robbins, "What Is Faith?" *The Trinity Review* (January/February 1983), https://www.trinityfoundation.org/journal.php?id=53. *New in the upcoming Second Edition.*
 
 [^c30-robbins-carpenterism]: John W. Robbins, a comment on the Scripturalist email list on Yahoo in the early 2000s, which I saved and posted at pristinegrace.org on May 23, 2020, under my own title, "Carpenterism," https://www.pristinegrace.org/article.php?id=20004. *New in the upcoming Second Edition.*
 
 [^c30-spurgeon-defence]: C. H. Spurgeon, *Autobiography*, vol. 1, chap. 16, "A Defence of Calvinism." *New in the upcoming Second Edition.*
 
-[^c30-bibile]: Nick Bibile, "Are All Arminians Lost," sounddoctrine.net. John Gill, *An Exposition of the New Testament*, on Acts 16:31. C. H. Spurgeon, *Autobiography*, vol. 1, chap. 16, "A Defence of Calvinism." The Gill and Spurgeon passages came to me through Bibile's article and are quoted here from the originals. Machen is quoted in Bibile. *New in the upcoming Second Edition.*
-
-[^c30-bibile-watson]: Bibile, "Are All Arminians Lost." Thomas Watson is quoted in Bibile. *New in the upcoming Second Edition.*
-
 [^c30-cunningham]: William Cunningham, *The Reformers and the Theology of the Reformation* (Edinburgh: T. and T. Clark, 1866), Essay III, "The Reformers and the Doctrine of Assurance," and Essay I, "The Leaders of the Reformation." I owe the passages to Nick Bibile's "Are All Arminians Lost." *New in the upcoming Second Edition.*
-
-[^c30-forum-carpenter]: Brandan Kraft, post on the Pristine Grace forum, January 14, 2004, thread "Are tolerant calvinists (tc) unregenerate?" *New in the upcoming Second Edition.*
-
-[^c30-carpenter-test]: Marc D. Carpenter, post on the Pristine Grace forum, January 25, 2004, same thread. *New in the upcoming Second Edition.*
-
-[^c30-wildboar]: WildBoar, post on the Pristine Grace forum, January 14, 2004, same thread. *New in the upcoming Second Edition.*
-
-[^c30-kraft-tolerant]: Brandan Kraft, "Tolerant Calvinists," pristinegrace.org, https://www.pristinegrace.org/articles/20224/tolerant-calvinists. *New in the upcoming Second Edition.*
-
-[^c30-jacobsson]: Marc P. Jacobsson, "Carpenterism," Sovereign Redeemer Books, https://sovereignredeemerbooks.com/carpenterism/. *New in the upcoming Second Edition.*
-
-[^c30-988]: If you are in that place now, don't stay there alone. In the United States you can call or text 988, the Suicide and Crisis Lifeline, at any hour. Or call someone who loves you, tonight. *New in the upcoming Second Edition.*
 
 [^c30-brandan-converted]: Brandan Kraft, post on the Pristine Grace forum, March 5, 2004, thread "Should We Give Arminians Assurance?" He wrote the same words on July 30, 2004, thread "Are All Arminians Unsaved?" *New in the upcoming Second Edition.*
 

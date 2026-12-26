@@ -456,6 +456,28 @@ And lest anyone mistake tenderness for weakness, remember what Jesus did in the 
 
 **For further study:** Matt. 7:1-5; Matt. 21:12-14; Matt. 23:13; Luke 9:49-50; Luke 18:9-14; John 2:14-16; John 10:16; John 10:27-29; Acts 10:34-35; Acts 11:17; Acts 15:10; Rom. 2:1; Rom. 14:1-4; Rom. 14:10-13; Rom. 15:7; 1 Cor. 4:5; Gal. 2:6; James 2:1-4; James 4:11-12.
 
+<!-- ED2:START "Where the Gate Ends" section, added in the Second Edition, December 2026 -->
+
+## Where the Gate Ends
+
+*This section is new in the upcoming Second Edition.*
+
+In January 2004 I invited Marc Carpenter of *Outside the Camp* onto my forum. He had anathematized John Robbins, Gordon Clark, the Protestant Reformed Church, John Calvin, Charles Spurgeon and Arthur Pink, and I listed them when I opened the thread. Every one of them had written somewhere that some Arminians are saved while they are still Arminians. He hadn't anathematized me, because by then I believed every Arminian was lost. My sin, as he saw it, was that I still called those men my brothers.[^a10-forum-carpenter] He came, and he put his test in three lines: "(1) Every regenerate person believes the gospel. (2) All who believe that Jesus Christ died for everyone without exception (universal atonement) are unregenerate. (3) All who believe that universal atonement advocates are saved are unregenerate (including those who say they believed universal atonement for a time after they were regenerated)."[^a10-carpenter-test]
+
+A man on the forum who went by WildBoar, one of the men Carpenter had anathematized, saw where it led before the rest of us did: "So if someone is tolerant of tolerant Calvinists but occasionally becomes a tolerant Calvinist themselves does that mean they were never regenerated or that they are in the process of regeneration or that they lost their regeneration?... This is all very silly."[^a10-wildboar] He was mocking it, but that is exactly how it works. The gatekeeper always finds something else to shut a man out over. First the Arminian is lost, then the Calvinist who calls him a brother, then the man who won't condemn that Calvinist. In time Carpenter put me outside the camp too.
+
+Years later the label came back to me. Scott Price and John Pedersen wrote that I was a tolerant Calvinist myself, which in their reckoning made me an unbeliever, and I answered them in an article. To say that every tolerant Calvinist is unregenerate, I wrote, is to presuppose that every one of them uses the same vocabulary as true gospel believers, can recognize and avoid logical fallacies, holds no paradoxical positions, follows all of his positions to their logical conclusions, affirms those conclusions as what he actually believes, and can say precisely what he believes. "To insist that all 'tolerant Calvinists' are unregenerate, therefore, is indeed to assert: that salvation necessitates an understanding of all theological vocabulary." Nobody is saved by passing that exam. When someone comes to me confessing Christ, I wrote, "I will embrace them instead of cynically nitpicking at their confession like some in the sovereign grace camp love to do."[^a10-kraft-tolerant]
+
+Marc Jacobsson saw it from the inside. "I embraced that defining principle myself," he wrote. Once he had left it, he could see where it moves a man's assurance: "Salvation no longer rests simply and entirely in Christ Himself, but in one's conscious recognition of having believed the right doctrine at the right time." He answered it in one sentence: "Scripture never places life in the moment a believer attains clarity, but in Christ alone, who finished the work before we ever understood it." What was meant as a safeguard, he said, "becomes a gate, and the gospel, once proclaimed as good news, comes to function as a test."[^a10-jacobsson]
+
+Nick Bibile came to Christ out of Buddhism and went on to preach as a missionary in the Philippines, and the gatekeepers' formula made him ask about himself: "Was I saved before I embraced the doctrines of grace or after? ... Was I saved finally believing all the five points or the four points that I believed for a while? ... Was I not saved when I came from darkness of Buddhism to the light of Christianity?" He went back to the Philippian jailer. Paul didn't hand the man five points. He said, *"Believe on the Lord Jesus Christ, and thou shalt be saved"* (Acts 16:31). John Gill wrote on that verse that Paul didn't mean "a bare historical faith," because "there may be such a faith and no salvation," but faith that would "look unto him alone for life and salvation, to rely upon him, and trust in him." Spurgeon could have answered Bibile from his own conversion: "When I was coming to Christ, I thought I was doing it all myself, and though I sought the Lord earnestly, I had no idea the Lord was seeking me. I do not think the young convert is at first aware of this." J. Gresham Machen said it of every believer: "At the beginning it is true, there may be much that we cannot understand; there are things about the way of salvation that we may at first have to take in the fullest sense 'on faith.'"[^a10-bibile]
+
+Bibile named what had gone wrong in his own circle. "We were quick to judge our own Calvinist brothers," he wrote, and he quoted the Puritan Thomas Watson: "God is an impartial Judge. He judgeth the Cause. Men often judge the person, but not the cause; which is not justice, but malice." He left the gatekeepers a warning worth keeping: "the doctrinal sword, which seeks to slay others, can destroy the one who wields it much like Goliath had his head taken by his own sword."[^a10-bibile-watson]
+
+I know where that road ends. I know of three men who held that teaching and took their own lives. I can't see into any man's last hour, and I leave each of them with the Lord. But I believe I know what the teaching did to them. It taught them to have no mercy for anyone who disagreed with them, and when they came to the end of themselves they found no mercy for themselves either. Judas went back to the priests with his sin, and all they would say was *"see thou to that"* (Matthew 27:4). That is the gatekeeper's whole answer to a broken man. If you are reading this at the end of yourself, the mercy those men were never offered is yours: *"him that cometh to me I will in no wise cast out"* (John 6:37).[^a10-988]
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Why You Can't See the Gate" section, added in the Second Edition, December 2026 -->
 
 ## On Why You Can't See the Gate
@@ -483,6 +505,70 @@ You don't have to start a fight. Start small. Have a few people over, open the B
 Be patient with your gatekeeper, too. He probably learned it from the man before him, and he may think that he's protecting you. I kept a gate myself for years, and I'd have told you that I was only being faithful. The Lord took me off of it, and He can do the same for him.
 
 **For further study:** Acts 17:10-12; Rom. 15:14; 1 Cor. 12:7; 1 Cor. 12:14-26; 1 Cor. 14:26-31; Eph. 4:11-16; Phil. 1:9-10; 1 Thess. 5:19-21; Heb. 5:12-14; Heb. 10:24-25; 1 Pet. 4:10-11; 1 John 4:1; 3 John 9-11.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "Fellowship on the Fence" and "Outside the Gate" sections, added in the Second Edition, December 2026 -->
+
+## Fellowship on the Fence
+
+*This section is new in the upcoming Second Edition.*
+
+A friend told me he once heard one sovereign grace pastor pay another the highest compliment he knew: "He sure does hate false religion." It struck my friend as off years before he could say why. I can say why. Their fellowship is held together by what they're against, not by what they're for. They have a religion of hating false religion. Ask a man in that tribe who he's resting in, and if he answers with a list of the men he opposes, he has told you where his rest is. Nobody is ever known as one of His by what he hates.
+
+My own tribe isn't the only one that does this. I told the same friend, "Many fellowship on the fence, not around the Lamb. Freewillers and tolerant Calvinists as well. They all love to build fences and formulas." The freewiller tribe gathers around its rejection of Calvinism, the confessional tribe around its confession, and the charismatic tribe around its experiences. Every tribe mistakes its fence for its Lamb. Take the fence away and the fellowship falls apart, because the fence was doing the work the Lamb should have been doing.
+
+Don't expect the gate to be kept only by cruel men. Gatekeeping is a position, not a personality, and the kind men inside a closed system are its best guards. A cruel gatekeeper gives you the anger you need to push past him. Nobody storms a gate kept by a man he likes. The nice gatekeeper doesn't think of himself as one. He thinks of himself as humble, as a man who knows his place, and he'd be hurt to hear it called a gate. But a gate doesn't care whether its guard is proud or humble. It only cares that he stands there.
+
+Two kinds of preaching make me angry, and they make me angry in different ways. The Arminian message makes me angry because it takes glory from God and gives it to the will of man. But the people sitting under it are mostly sheep nobody ever fed, and the Lord pitied that kind: *"he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd"* (Matthew 9:36). The other anger comes when I hear a man with the truth use it as a weapon. He doesn't preach the gospel. He uses it to go after his enemies, and the room laughs while he does it. That is Matthew 23: *"For they bind heavy burdens and grievous to be borne, and lay them on men's shoulders"* (23:4). I count both kinds of preacher as wolves. One scatters the flock with error. The other chews it up with the truth and teaches the sheep to bite, and Paul warned where that ends:
+
+*"But if ye bite and devour one another, take heed that ye be not consumed one of another."* (Galatians 5:15)
+
+Even so, the Lord's anger at the Pharisees came with grief. *"He had looked round about on them with anger, being grieved for the hardness of their hearts"* (Mark 3:5), and then He healed the man in front of them anyway.
+
+Listen for warmth, too. The Spirit is the Comforter, and the father in the parable ran (Luke 15:20). The prophets preached fire with tears:
+
+*"Oh that my head were waters, and mine eyes a fountain of tears, that I might weep day and night for the slain of the daughter of my people!"* (Jeremiah 9:1)
+
+Paul warned the Ephesians *"night and day with tears"* (Acts 20:31). Warmth is what the gospel does to the man who preaches it. A sermon can have every proposition right and still be cold all the way through, and when it is, something between the man and Christ has come loose. There's no warmth in the preaching of the men who have the most to say about me, and that bothers me more than anything they say.
+
+So here is where I stand, and it cuts both ways. I have zero tolerance for Arminianism. I hate it. But I love Arminians. With my own sovereign grace brethren it runs the other way: I love their doctrine, and I have zero tolerance for the way many of them treat people. I probably should loosen up some. Some days it feels like I'm dealing with the Sanhedrin. The Sanhedrin had the right Bible, the right God and the right orthodoxy, and they handed over the Christ. The Lord's own posture toward them had four parts, and I haven't learned all four yet. He told them the truth to their faces in Matthew 23. He wept over their city: *"O Jerusalem, Jerusalem... how often would I have gathered thy children together"* (Matthew 23:37). Before the high priest, *"Jesus held his peace"* (Matthew 26:63). And from the cross He prayed, *"Father, forgive them; for they know not what they do"* (Luke 23:34).
+
+## Outside the Gate
+
+*This section is new in the upcoming Second Edition.*
+
+A man who won't stand inside anybody's fence gets lonely, and people will tell him that it's his own fault. They'll say that he's proud and that he won't submit. I've been outside for most of my life, and I used to carry it like a wound. Then I noticed who else was out there.
+
+*"Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate."* (Hebrews 13:12)
+
+In Israel the bodies of the sin offerings were carried out of the camp and burned (Hebrews 13:11), and Jesus was taken out of the city to be killed. The religious people put Him out. Then the writer tells us what to do about it.
+
+*"Let us go forth therefore unto him without the camp, bearing his reproach."* (Hebrews 13:13)
+
+He wrote that to Hebrews who were tempted to go back to the temple, where it was safe and everybody knew them. I know that a fence around a Calvinist church isn't the old covenant. But it's the same kind of comfort, and it costs the same thing to leave.
+
+When the Pharisees threw out the man who had been born blind, *"Jesus heard that they had cast him out"* (John 9:35), and He went and found him. If they've cast you out for Christ's sake, He knows where you are.
+
+There's a danger out here, too. A man can get proud of having no fence, and then he's built one. The verse doesn't say to go outside. It says to go *unto him*. And there are plenty of people inside those fences who love Christ, and I'll be with them forever. None of us is staying here anyway.
+
+*"For here have we no continuing city, but we seek one to come."* (Hebrews 13:14)
+
+<!-- ED2:END -->
+
+<!-- ED2:START "Spurgeon and the Downgrade" section, added in the Second Edition, December 2026 -->
+
+## Spurgeon and the Downgrade
+
+*This section is new in the upcoming Second Edition.*
+
+Here is a man who drew the line where I draw it. In 1887 Charles Spurgeon saw men in the Baptist Union giving up the gospel. His magazine, *The Sword and the Trowel*, ran a series called "The Down Grade," and he followed it with warnings of his own. History calls it the Downgrade Controversy. He said what was at stake: "The Atonement is scouted, the inspiration of Scripture is derided, the Holy Spirit is degraded into an influence, the punishment of sin is turned into fiction, and the resurrection into a myth, and yet these enemies of our faith expect us to call them brethren, and maintain a confederacy with them!"[^a10-downgrade]
+
+He wasn't fighting for Calvinism. All he asked, he said, was that the Union "be formed on a Scriptural basis," and he never sought "to intrude upon it any Calvinistic or other personal creed." Spurgeon held to duty faith, common grace and the free offer, and I think he went places he shouldn't have (Chapter 19). But he knew the difference between a brother who is wrong about the offer and a man who has given up the cross. "To pursue union at the expense of truth is treason to the Lord Jesus."
+
+He didn't publish a single name. Years later he wrote, "nor would it have served any useful purpose to have published names." He had already gone to the men in charge: "I have followed out our Lord's mind as to private remonstrance by seeing Presidents and Secretary on former occasions." When that failed, he withdrew from the Union. Its Council sent four men to him, by their own resolution, "to deliberate how the unity of the denomination can be maintained in truth, and love, and good works." Then, on January 13, 1888, the Council censured him. He wouldn't give them the names and the evidence, so in their judgment his charges ought not to have been made.[^a10-censure] They censured him for the very thing I honor him for. They were peacekeepers. They guarded the Union's peace, and they left its gospel unguarded. His brother James stayed in the Union and led the men who fought for a creed. Five minutes before the vote that spring, James agreed to second a compromise, and it passed with only seven men voting against it. Charles was devastated.[^a10-james]
+
+That is where the arms stop. Spurgeon wouldn't make anybody sign his Calvinism, and he wouldn't call a man brother who scouted the atonement. The line is Christ.
 
 <!-- ED2:END -->
 
@@ -801,6 +887,28 @@ The Christian inside this framework does not have to wait for heaven to be amaze
 ## A Final Word
 
 The Christian life inside the framework is a walk under the watchful eye of a Father who authored every step. The doubts are authored, the grief, the comfort. The cautions against weaponizing theology are authored too, and they cut the closest, because they cut the writer.
+
+[^a10-forum-carpenter]: Brandan Kraft, post on the Pristine Grace forum, January 14, 2004, thread "Are tolerant calvinists (tc) unregenerate?" *New in the upcoming Second Edition.*
+
+[^a10-carpenter-test]: Marc D. Carpenter, post on the Pristine Grace forum, January 25, 2004, same thread. *New in the upcoming Second Edition.*
+
+[^a10-wildboar]: WildBoar, post on the Pristine Grace forum, January 14, 2004, same thread. *New in the upcoming Second Edition.*
+
+[^a10-kraft-tolerant]: Brandan Kraft, "Tolerant Calvinists," pristinegrace.org, https://www.pristinegrace.org/articles/20224/tolerant-calvinists. *New in the upcoming Second Edition.*
+
+[^a10-jacobsson]: Marc P. Jacobsson, "Carpenterism," Sovereign Redeemer Books, https://sovereignredeemerbooks.com/carpenterism/. *New in the upcoming Second Edition.*
+
+[^a10-bibile]: Nick Bibile, "Are All Arminians Lost," sounddoctrine.net. John Gill, *An Exposition of the New Testament*, on Acts 16:31. C. H. Spurgeon, *Autobiography*, vol. 1, chap. 16, "A Defence of Calvinism." The Gill and Spurgeon passages came to me through Bibile's article and are quoted here from the originals. Machen is quoted in Bibile. *New in the upcoming Second Edition.*
+
+[^a10-bibile-watson]: Bibile, "Are All Arminians Lost." Thomas Watson is quoted in Bibile. *New in the upcoming Second Edition.*
+
+[^a10-988]: If you are in that place now, don't stay there alone. In the United States you can call or text 988, the Suicide and Crisis Lifeline, at any hour. Or call someone who loves you, tonight. *New in the upcoming Second Edition.*
+
+[^a10-downgrade]: C. H. Spurgeon, "Another Word Concerning the Down-Grade," *The Sword and the Trowel,* August 1887; "A Fragment upon the Down Grade Controversy," November 1887; "The Baptist Union Censure," February 1888; letter to James Culross, November 26, 1887; Notes, May 1891. Collected in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
+
+[^a10-censure]: Mark Hopkins, "The Down-Grade Controversy," *Christian History* 29 (1991), https://christianhistoryinstitute.org/magazine/article/down-grade-controversy, on the Council's "vote of censure" of January 13, 1888; Spurgeon's reply, "The Baptist Union Censure," *The Sword and the Trowel,* February 1888, in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
+
+[^a10-james]: Mark Hopkins, "The Down-Grade Controversy," *Christian History* 29 (1991), https://christianhistoryinstitute.org/magazine/article/down-grade-controversy; Susannah Spurgeon on "the noble seven who voted against it," in *The Down Grade Controversy* (AGES Digital Library, 1998). *New in the upcoming Second Edition.*
 
 [^a10-bob-fasting]: Bob Higby, post on the Pristine Grace forum, August 13, 2006, thread "Fasting": "Christ's prophecy that his disciples would fast in his absence refers to the days between his death and resurrection--and no other." *New in the upcoming Second Edition.*
 

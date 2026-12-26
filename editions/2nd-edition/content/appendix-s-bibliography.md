@@ -406,7 +406,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. His comments on 2 John 1:9-10, 1 Corinthians 3:12-15, Philippians 3:15, Romans 14:1 and Revelation 12:15 are quoted in Appendix I, in the Chapter 30 chart. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. His comment on Acts 16:31 is quoted in Chapter 30, Christ Saves Through the Cracks, and his comment on Romans 8:13 is quoted in Chapter 18. His comment on 1 John 5:16 is quoted in Appendix A3, On the Sin Unto Death, and his comment on 1 Thessalonians 5:19 in Appendix A4, On Grieving and Quenching the Spirit. His comment on James 4:7 is quoted in Appendix A2, On Resisting the Devil, and his comment on Hebrews 6:2 in Appendix A5, On the Laying On of Hands. His comments on 1 Corinthians 14, on Hebrew as the unknown tongue, are quoted in Appendix A4, On the Tongues at Corinth. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. His comments on 2 John 1:9-10, 1 Corinthians 3:12-15, Philippians 3:15, Romans 14:1 and Revelation 12:15 are quoted in Appendix I, in the Chapter 30 chart. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. His comment on Acts 16:31 is quoted in Appendix A10, Where the Gate Ends, and his comment on Romans 8:13 is quoted in Chapter 18. His comment on 1 John 5:16 is quoted in Appendix A3, On the Sin Unto Death, and his comment on 1 Thessalonians 5:19 in Appendix A4, On Grieving and Quenching the Spirit. His comment on James 4:7 is quoted in Appendix A2, On Resisting the Devil, and his comment on Hebrews 6:2 in Appendix A5, On the Laying On of Hands. His comments on 1 Corinthians 14, on Hebrew as the unknown tongue, are quoted in Appendix A4, On the Tongues at Corinth. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 
@@ -598,7 +598,7 @@ Spurgeon, Charles H. "The Warrant of Faith." September 20, 1863. *Metropolitan T
 
 Spurgeon, Charles H. *An All-Round Ministry: Addresses to Ministers and Students.* London: Passmore and Alabaster, 1900. Addresses "Stewards," "The Minister in These Times," and "The Preacher's Power, and the Conditions of Obtaining It." Appendix A5, On One-Man Rule. *New in the upcoming Second Edition.*
 
-Spurgeon, Charles H. *Autobiography.* Compiled by Susannah Spurgeon and Joseph Harrald. Vol. 1, chap. 16, "A Defence of Calvinism": on the saved "who do not hold our views," on John Wesley, and on his own conversion, quoted in Chapter 30. Vol. 3, chap. 61, "Deacons and Elders; Pastors and Teachers": plural elders elected by the church at New Park Street, 1859. Appendix A5. *New in the upcoming Second Edition.*
+Spurgeon, Charles H. *Autobiography.* Compiled by Susannah Spurgeon and Joseph Harrald. Vol. 1, chap. 16, "A Defence of Calvinism": on the saved "who do not hold our views," and on John Wesley, quoted in Chapter 30; on his own conversion, quoted in Appendix A10. Vol. 3, chap. 61, "Deacons and Elders; Pastors and Teachers": plural elders elected by the church at New Park Street, 1859. Appendix A5. *New in the upcoming Second Edition.*
 
 Spurgeon, Charles H. "Helps." *Metropolitan Tabernacle Pulpit,* no. 777, on 1 Corinthians 12:28. On the deaconess as "an office that most certainly was recognized in the Apostolic Churches." Appendix A5, On Deacons and Deaconesses. *New in the upcoming Second Edition.*
 
@@ -606,7 +606,7 @@ Spurgeon, Charles H. "Romans, But Not Romanists." *Metropolitan Tabernacle Pulpi
 
 Spurgeon, Charles H. Expositions of Ephesians 5, Colossians 3 and 1 Peter 3, printed with *Metropolitan Tabernacle Pulpit* nos. 2401, 3446 and 2731. On mutual submission, bitter husbands, and honor given to the wife. Appendix A7, On Marriage and Submission. *New in the upcoming Second Edition.*
 
-Spurgeon, Charles H. *The Down Grade Controversy.* AGES Digital Library, 1998. https://www.spurgeongems.org/CHS_DowngradeControversy.pdf. Collects his *Sword and the Trowel* articles of 1887-1891, his letters, and Susannah Spurgeon's account from his *Autobiography.* Quoted in Chapter 30, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
+Spurgeon, Charles H. *The Down Grade Controversy.* AGES Digital Library, 1998. https://www.spurgeongems.org/CHS_DowngradeControversy.pdf. Collects his *Sword and the Trowel* articles of 1887-1891, his letters, and Susannah Spurgeon's account from his *Autobiography.* Quoted in Appendix A10, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
 
 Spurgeon, Charles H. Sermons in the *New Park Street Pulpit* and the *Metropolitan Tabernacle Pulpit*, text from spurgeongems.org, quoted in the Spurgeon column of the comparison charts in Appendix I: "The Bible," no. 15 (1855); "Heaven and Hell," nos. 39-40 (1855); "The Great Teacher," no. 50 (1855); "The Resurrection of the Dead," nos. 66-67 (1856); "The Uses of the Law," no. 128 (1857); "The Form and Spirit of Religion," no. 186 (1858); "The Way of Salvation," no. 209 (1858); "Jacob and Esau," no. 239 (1859); "Adoption," no. 360 (1861); "Abram and the Ravenous Birds," no. 420 (1861); "Baptismal Regeneration," no. 573 (1864); "The True Position of Assurance," no. 592 (1864); "Inward Conflicts," no. 593 (1864); "Human Depravity and Divine Mercy," no. 615 (1865); "Who Are the Elect?," no. 638 (1865); "Seeing and Not Seeing -- or, Men as Trees Walking," no. 701 (1866); "Marah, or the Bitter Waters Sweetened," no. 987 (1871); "The Alarum," no. 996; "Glorious Predestination," no. 1043 (1872); "The Christian's Motto," no. 1165 (1874); "An Objection and an Answer," no. 1280; "How to Read the Bible," no. 1503; "Salvation by Knowing the Truth," no. 1516; "Hearken and Look -- or, Encouragement for Believers," no. 1596 (1881); "The Proof of Our Ministry," no. 1788 (1884); "The Blessing of Full Assurance," no. 2023 (1888); "The Spirit and the Wind," no. 2067; "A Glorious Name for the New Year," no. 2182 (1891); "The Whole Machinery of Salvation," no. 2327; "Revelation and Conversion," no. 2870; "God's Providence," no. 3114; "God's Thoughts and Ours," no. 3246; "Christ a Sanctuary," no. 3522. *New in the upcoming Second Edition.*
 
@@ -726,7 +726,7 @@ Kraft, Brandan. "Eat the Meat and Spit out the Bones!" pristinegrace.org, March 
 
 <!-- ED2:START -->
 
-Kraft, Brandan. "Tolerant Calvinists." pristinegrace.org. https://www.pristinegrace.org/articles/20224/tolerant-calvinists. His answer to the charge that every "tolerant Calvinist" is unregenerate, quoted in Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
+Kraft, Brandan. "Tolerant Calvinists." pristinegrace.org. https://www.pristinegrace.org/articles/20224/tolerant-calvinists. His answer to the charge that every "tolerant Calvinist" is unregenerate, quoted in Appendix A10, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -742,9 +742,9 @@ Kraft, Brandan. Various articles on sovereign grace theology, 2005-2026. pristin
 
 Pristine Grace forum. Online discussion forum founded by Brandan Kraft and run on and off from 2001 to 2021 under three names: the Predestinarian Network (predestinarian.net), 5solas (5solas.org), and Pristine Grace (pristinegrace.org). Posts by Brandan Kraft, Bob Higby and others are cited in the notes by author, date and thread. *New in the upcoming Second Edition.*
 
-Bibile, Nick. "Are All Arminians Lost." sounddoctrine.net. A sermon on whether a man can be saved before he holds the doctrines of grace. Quoted in Chapter 30, Christ Saves Through the Cracks, with the passages it quotes from J. Gresham Machen and Thomas Watson. *New in the upcoming Second Edition.*
+Bibile, Nick. "Are All Arminians Lost." sounddoctrine.net. A sermon on whether a man can be saved before he holds the doctrines of grace. Quoted in Appendix A10, Where the Gate Ends, with the passages it quotes from J. Gresham Machen and Thomas Watson. *New in the upcoming Second Edition.*
 
-Jacobsson, Marc P. "Carpenterism." Sovereign Redeemer Books. https://sovereignredeemerbooks.com/carpenterism/. Quoted in Chapter 30, Where the Gate Ends. *New in the upcoming Second Edition.*
+Jacobsson, Marc P. "Carpenterism." Sovereign Redeemer Books. https://sovereignredeemerbooks.com/carpenterism/. Quoted in Appendix A10, Where the Gate Ends. *New in the upcoming Second Edition.*
 
 PCA Historical Center. "March 29: Machen Found Guilty (1935)." *This Day in Presbyterian History.* https://thisday.pcahistory.org/2016/03/march-29-3/. Cited in Appendix A5, On Presbyteries and Denominations. *New in the upcoming Second Edition.*
 
@@ -848,7 +848,7 @@ Hengel, Martin. *Judaism and Hellenism: Studies in Their Encounter in Palestine 
 
 <!-- ED2:START -->
 
-Hopkins, Mark. "The Down-Grade Controversy." *Christian History* 29 (1991). https://christianhistoryinstitute.org/magazine/article/down-grade-controversy. On the Council's vote of censure of January 13, 1888, and James Spurgeon's part in the compromise of April 23, 1888. Cited in Chapter 30, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
+Hopkins, Mark. "The Down-Grade Controversy." *Christian History* 29 (1991). https://christianhistoryinstitute.org/magazine/article/down-grade-controversy. On the Council's vote of censure of January 13, 1888, and James Spurgeon's part in the compromise of April 23, 1888. Cited in Appendix A10, Spurgeon and the Downgrade. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
