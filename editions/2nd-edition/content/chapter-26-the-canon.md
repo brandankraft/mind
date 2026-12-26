@@ -305,6 +305,14 @@ And here is something that needs to be said plainly, because nobody wants to say
 
 I make mine on self-authentication. I read James. I hear the Spirit in it, even when I wish the conditionalists hadn't gotten their hands on it. It self-authenticates to me, even if it does so less clearly than Romans. And that's enough. I hold it. I rank it. I don't remove it. That's what "the clear interprets the unclear" means. It means *rank*, not *remove*.
 
+<!-- ED2:START pointer to "On James" in Appendix A5, added in the Second Edition, December 2026 -->
+
+*The next line is new in the upcoming Second Edition.*
+
+Appendix A5 walks through James 2 itself, under "On James."
+
+<!-- ED2:END -->
+
 **"The hermeneutical principle 'the clear interprets the unclear' is subjective. Whoever decides what counts as clear controls the outcome."**
 
 The Spirit, through the text. The self-authentication is not a vote. It's an experience of the text itself. Romans does not require an institutional committee to declare it authoritative; it *is* authoritative, and every regenerate reader recognizes it. The clarity of the homologoumena is not assigned by men. It is intrinsic to the text and recognized by those whose firmware can process it. This is circular, and I acknowledged in the last chapter that all epistemology is. The question is whether the circle accounts for reality. And a canon in which the clearest books govern the less clear produces better theology than a canon in which every verse is treated as equally dispositive.

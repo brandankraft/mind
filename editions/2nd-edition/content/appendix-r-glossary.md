@@ -263,7 +263,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Antichrist.** Popularly, a single end-times tyrant who will rule the world before Christ returns. The framework reads the term as John wrote it: *"even now are there many antichrists"* (1 John 2:18). It names a recurring pattern -- every system and figure that sets a man between God and His people and demands what belongs to God -- not one future individual. Read through historicism and partial preterism, the beast is the imperial cult and its heirs, identified by a number that fingers a pattern (Nero) rather than a single man waiting in the future. See Gematria, Historicism, Partial preterism, Dispensationalism, and Chapter 27 and Appendix A6.
 
-**Antilegomena.** The "disputed" books of the Bible, those that self-authenticate less clearly than others. In this book: James, Esther, and Ecclesiastes. Held as Scripture but interpreted in light of the homologoumena. See Homologoumena, Canon, Apocrypha, and Chapter 26.
+**Antilegomena.** The "disputed" books of the Bible, those that self-authenticate less clearly than others. In this book: James, Esther, and Ecclesiastes. Held as Scripture but interpreted in light of the homologoumena. See Homologoumena, Canon, Apocrypha, James, Epistle of, and Chapter 26.
 
 **Antinomianism.** The charge, lobbed by critics, that rejecting the law as a rule for the believer produces lawlessness. Rejected as caricature. The believer under the Spirit, constrained by the love of Christ (*sunecho*, 2 Cor 5:14), is more obligated to obedience than any law-bound Pharisee ever was under Sinai. The law is ended. Christ is the rule. See Legalism, Third use of the law, Sunecho, Libertinism, and Chapters 20 and 21.
 
@@ -2826,6 +2826,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **It is finished.** See *Tetelestai*. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**James, Epistle of.** One of the disputed books, and the one works-based systems quote the most. The author left it out of his own canon for some years and came back to it. The framework holds James, ranks him below Romans, and reads him by Paul. James speaks of a faith that a man only says he has, and Abraham's offering of Isaac rendered a verdict that God had settled before the world began. See Antilegomena, Homologoumena, Canon, Assurance, Luther, Martin, Chapter 26, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

@@ -2439,9 +2439,13 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Hebrews 13:17 (obey leaders, hegeomai)** -- Ch. 23
 
-- **James (antilegomenon)** -- Ch. 12, Ch. 21, Ch. 26, App. I
+- **James (antilegomenon)** -- Ch. 12, Ch. 21, Ch. 26, App. A5, App. I
+
+- **James 1:18 (of his own will begat he us)** -- App. A5, App. E
 
 - **James 2:17 (faith without works)** -- Ch. 21, Ch. 26
+
+- **James 2:24 (by works a man is justified, and not by faith only)** -- App. A5
 
 - **James 3:9 (made after similitude of God)** -- Ch. 12, Ch. 26
 

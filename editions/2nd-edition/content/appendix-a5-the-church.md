@@ -719,6 +719,52 @@ The framework restores what the confessions set down. The clear interprets the u
 
 **For further study:** 2 Pet. 3:15-16; Acts 17:11; Isa. 8:20; Luke 24:27; Luke 24:44; Rom. 4:5; James 2:17; Heb. 5:12-14; 2 Tim. 3:16-17; Rev. 22:18-19.
 
+<!-- ED2:START "On James" section, added in the Second Edition, December 2026 -->
+
+## On James
+
+*This section is new in the upcoming Second Edition.*
+
+In 2005 I wrote on my old forum, "I believe James should not be included in the Canon. It does not refer to Christ and teaches justification by works."[^a5-brandan-james] Two years later a friend there wrote a long article against the book, and I thanked him and put it on my website. He loves the gospel, and he was guarding it. I've come back to James since then (Chapter 26), so I owe my friend an answer, and I owe myself one too.
+
+He's right about what matters most. Nothing a man does adds to his justification, and nobody can measure another man by his works. My friend asked, "What is the numerical quantity of good works that would prove an individual to be Justified?" I don't know anybody who can give him a number.
+
+But he also said that you'd be "hard pressed to find even a morsel" of the gospel in James, and I had said that the book doesn't refer to Christ. We were both wrong. James calls Him *"our Lord Jesus Christ, the Lord of glory"* (James 2:1). He says that God has *"chosen the poor of this world rich in faith"* (2:5), and that's election. And he says this:
+
+*"Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures."* (James 1:18)
+
+That's the firmware flash. God did the begetting, and He did it because He wanted to. James also says that a man who keeps the whole law and offends *"in one point, he is guilty of all"* (2:10). Nobody who believes that has any works to stand on.
+
+My friend thought that James himself was a false brother, and that the men who wanted the Gentiles circumcised were his. The church at Jerusalem wrote a letter about men like that, and it said, *"to whom we gave no such commandment"* (Acts 15:24). And Paul tells us what happened when he laid his gospel in front of James:
+
+*"And when James, Cephas, and John, who seemed to be pillars, perceived the grace that was given unto me, they gave to me and Barnabas the right hands of fellowship; that we should go unto the heathen, and they unto the circumcision."* (Galatians 2:9)
+
+Paul had just cursed anybody who preached another gospel (Galatians 1:8), and he took this man's hand.
+
+James was slow to let go of Moses. When Paul came back to Jerusalem, James wanted him to show everybody that he kept the law (Acts 21:20-24). I won't defend that. He was running old software on new firmware, the way the rest of them did for a while (Chapter 9).
+
+That leaves the hard verse.
+
+*"Ye see then how that by works a man is justified, and not by faith only."* (James 2:24)
+
+Look first at the faith he's talking about. He starts with a man who *says* he has faith (2:14), and who sends a hungry brother away with nothing but kind words. Then he brings in the devils, who *"believe, and tremble"* (2:19). My friend said that the faith the Spirit gives is never dead, and he's right. James means the other kind (Chapter 16).
+
+Then look at Abraham. My friend's best argument is that God counted Abraham righteous in Genesis 15, years before there was an Isaac to lay on the altar. That's true, and James knew it, because he quotes the verse:
+
+*"And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for righteousness: and he was called the Friend of God."* (James 2:23)
+
+He says that Genesis 15 was *fulfilled* on the mountain in Genesis 22. A lot of people explain that by saying that Abraham was justified before men, but he had left the men at the bottom of the hill (Genesis 22:5). I think the framework says it better. Genesis 15 didn't make Abraham righteous, and neither did Genesis 22. God justified him before the world began (Chapter 15). In Genesis 15 Abraham believed it, and on Moriah it was rendered, with wood and fire and a knife, where everybody who has ever read the story can see it. John Gill wrote on this passage that "neither faith nor works are ever said in Scripture to justify any man."[^a5-gill-james] He meant that God does it. *"It is God that justifieth"* (Romans 8:33).
+
+I still don't put James beside Romans. When the two of them seem to disagree, I let Paul tell me what James means. And if somebody uses James to send you looking through your works for assurance, don't go. It isn't there (Chapter 21).
+
+There's a verse I lean on in Chapter 2: *"Known unto God are all his works from the beginning of the world"* (Acts 15:18). James is the man who said it.
+
+My friend ended his article this way: "The agreement or disagreement with the letter of James, would not to me at least, be a cause for dis-unity." I feel the same way about him. He's my brother, with James or without him.
+
+**For further study:** Gen. 15:1-6; Gen. 22:1-18; Acts 15:13-29; Acts 21:17-26; Rom. 4:1-8; Rom. 8:33; 1 Cor. 15:7; Gal. 1:18-19; Gal. 2:1-16; James 1:17-18; James 2:1-26; James 3:2; James 4:6.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Who Wrote Hebrews" section, added in the Second Edition, December 2026 -->
 
 ## On Who Wrote Hebrews
@@ -1278,6 +1324,10 @@ The institutional church has drifted in many directions. The framework corrects 
 [^a5-bob-exposed]: Bob Higby, post on the Pristine Grace forum, November 23, 2005, thread "Why is everyone going to church on SUNDAY?" *New in the upcoming Second Edition.*
 
 [^a5-brandan-raise]: Brandan Kraft, post on the Pristine Grace forum, May 14, 2002, thread "Please Stop Calling Prophets...Jezebel! (Despising Prophets and Prophesyings)." *New in the upcoming Second Edition.*
+
+[^a5-brandan-james]: Brandan Kraft, post on the Pristine Grace forum, December 6, 2005, thread "The Multi-Level Canon." *New in the upcoming Second Edition.*
+
+[^a5-gill-james]: John Gill, *An Exposition of the New Testament*, on James, chapter 2, verse 22. *New in the upcoming Second Edition.*
 
 [^a5-bob-hebrews]: Robert R. Higby, post on the Pristine Grace forum, November 2, 2005, thread "The Multi-Level Canon." He still held it in a post there on October 31, 2020. *New in the upcoming Second Edition.*
 

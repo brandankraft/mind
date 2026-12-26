@@ -96,6 +96,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Genesis 20:12 - App. A9 (Ed. 2)
 - Genesis 21:12 - App. A7 (Ed. 2)
 - Genesis 22:1 - Ch. 13 (Ed. 2)
+- Genesis 22:5 - App. A5 (Ed. 2)
 - Genesis 22:14 - App. A1
 - Genesis 24:58 - App. A7 (Ed. 2)
 - Genesis 24:67 - Ch. 10, App. A7
@@ -1316,7 +1317,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 15:1 - App. A5 (Ed. 2)
 - Acts 15:5 - Ch. 30 (Ed. 2)
 - Acts 15:6 - App. A5 (Ed. 2)
-- Acts 15:18 - Ch. 2
+- Acts 15:18 - Ch. 2, App. A5 (Ed. 2)
 - Acts 15:22 - App. A5 (Ed. 2)
 - Acts 15:24 - App. A5 (Ed. 2)
 - Acts 15:25 - App. A5 (Ed. 2)
@@ -1354,6 +1355,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 20:34-35 - App. A5 (Ed. 2)
 - Acts 21:9 - Ch. 24
 - Acts 21:20 - App. A10 (Ed. 2)
+- Acts 21:20-24 - App. A5 (Ed. 2)
 - Acts 22:9 - App. A9 (Ed. 2)
 - Acts 22:12 - Ch. 22 (Ed. 2)
 - Acts 22:16 - Ch. 22 (Ed. 2)
@@ -1454,7 +1456,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 8:29 - Ch. 12, Ch. 17, App. A11, App. A9
 - Romans 8:30 - Ch. 15, Ch. 25, App. A1
 - Romans 8:32 - App. A1, App. A9 (Ed. 2)
-- Romans 8:33 - Ch. 2, Ch. 15 (Ed. 2), App. A3 (Ed. 2)
+- Romans 8:33 - Ch. 2, Ch. 15 (Ed. 2), App. A3 (Ed. 2), App. A5 (Ed. 2)
 - Romans 8:34 - Ch. 15 (Ed. 2)
 - Romans 8:38-39 - Ch. 2 (Ed. 2), Ch. 15 (Ed. 2), Ch. 17 (Ed. 2), Ch. 20, App. A3
 - Romans 8:39 - Ch. 15 (Ed. 2)
@@ -1742,13 +1744,14 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Galatians 1:1 - App. A5 (Ed. 2)
 - Galatians 1:6 - Ch. 21
 - Galatians 1:6-7 - Ch. 9
-- Galatians 1:8 - Ch. 21, App. A2, App. A2 (Ed. 2), App. L
+- Galatians 1:8 - Ch. 21, App. A2, App. A2 (Ed. 2), App. A5 (Ed. 2), App. L
 - Galatians 1:8-9 - Ch. 30, App. A5 (Ed. 2)
 - Galatians 1:11-12 - Ch. 9, App. I (Ed. 2)
 - Galatians 1:12 - App. A5 (Ed. 2)
 - Galatians 1:15 - App. A3, App. A9 (Ed. 2)
 - Galatians 1:20 - App. A8 (Ed. 2)
 - Galatians 1:23 - App. A9 (Ed. 2)
+- Galatians 2:9 - App. A5 (Ed. 2)
 - Galatians 2:10 - App. A5 (Ed. 2)
 - Galatians 2:11 - App. A5 (Ed. 2)
 - Galatians 2:11-14 - App. A6, App. A8 (Ed. 2)
@@ -2160,14 +2163,20 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - James 1:14 - Ch. 13 (Ed. 2), App. A1 (Ed. 2)
 - James 1:14-15 - Ch. 17 (Ed. 2)
 - James 1:17 - Ch. 6 (Ed. 2)
-- James 1:18 - App. E
+- James 1:18 - App. A5 (Ed. 2), App. E
 - James 1:22-24 - App. A5 (Ed. 2)
 - James 1:25 - App. A5 (Ed. 2)
 - James 1:27 - App. A6 (Ed. 2)
+- James 2:1 - App. A5 (Ed. 2)
 - James 2:1-4 - App. A6 (Ed. 2)
 - James 2:2-3 - App. A5 (Ed. 2)
+- James 2:5 - App. A5 (Ed. 2)
+- James 2:10 - App. A5 (Ed. 2)
+- James 2:14 - App. A5 (Ed. 2)
 - James 2:17 - Ch. 21, Ch. 26
-- James 2:19 - Ch. 16, Ch. 30 (Ed. 2), App. A2 (Ed. 2)
+- James 2:19 - Ch. 16, Ch. 30 (Ed. 2), App. A2 (Ed. 2), App. A5 (Ed. 2)
+- James 2:23 - App. A5 (Ed. 2)
+- James 2:24 - App. A5 (Ed. 2)
 - James 2:25 - App. A8 (Ed. 2)
 - James 3:1 - Ch. 14 (Ed. 2), App. A5 (Ed. 2)
 - James 3:2 - Ch. 18 (Ed. 2)
