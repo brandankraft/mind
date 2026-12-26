@@ -5,7 +5,7 @@ status: draft
 
 # Appendix A7: Personal Ethics
 
-Personal ethics is where theology meets the body: what is done with sexuality, with the family, with food and drink and substances, with the end of life. This appendix applies the sentence to the ethics of the body. It does not moralize. It derives.
+Personal ethics is where theology meets the body: what is done with sexuality, with the family, with food and drink and substances, with the things God leaves to a man's conscience, with the end of life. This appendix applies the sentence to the ethics of the body. It does not moralize. It derives.
 
 > *"Everything that exists is a thought in the mind of God, sustained by His will, authored by His purpose, and held together by personal covenants of love."*
 
@@ -737,7 +737,7 @@ It's a proverb, and a proverb tells us how things usually go. The framework won'
 
 <!-- ED2:END -->
 
-## Modesty
+## On Modesty
 
 I've been in churches where the dress code was stricter than the theology. Where hemlines were policed more carefully than doctrine. Where a woman's spiritual maturity was measured by the length of her skirt rather than the depth of her faith. And I've watched it do exactly what the law always does: produce external conformity while crushing the heart underneath.
 
@@ -755,7 +755,7 @@ The ornament of a meek and quiet spirit. That's what God sees. Not the hemline. 
 
 The church that turns modesty into a dress code has made the same error this book attacks in every other domain: putting the ceremony before the covenant. Making the visible the cause of the invisible. A dress code produces conformity. The Spirit produces modesty. And the two are not the same thing.
 
-Conscience decides. The same principle that governs head coverings (Chapter 24), holy days, and every other matter of liberty governs what you wear. If your conscience says "this draws attention to me instead of to Christ," then change. If your conscience is clear, then dress as the Spirit leads and let no man judge you.
+Conscience decides. The same principle that governs head coverings (Chapter 24), holy days (Chapter 21), and every other matter of liberty governs what you wear. If your conscience says "this draws attention to me instead of to Christ," then change. If your conscience is clear, then dress as the Spirit leads and let no man judge you.
 
 **For further study:** 1 Tim. 2:9-10; 1 Pet. 3:3-4; 1 Sam. 16:7; Prov. 31:30; Isa. 3:16-24; Matt. 23:25-28.
 
@@ -929,9 +929,9 @@ So I wrote one myself. *Pre-Paid* is a novel about a girl named Josie who is sol
 
 I didn't clean up the hotel rooms, and some Christians won't like that. The Bible got there first. Hosea had to buy his own wife for fifteen pieces of silver (Hosea 3:2), and Ezekiel 23 is darker about that life than my novel ever gets. I said in the study guide that the prophets refuse to let it be romantic, and they refuse to let it be vague, "because a vague horror asks for no rescue." If I hide what she was saved from, nobody will understand what it cost to save her.
 
-I don't have all of this worked out. The hardest one for me was *The Passion of the Christ*, so I'll take it by itself.
+Is there a line? It's the same answer as Halloween, except that I'll tell you one thing that's over it. Pornography is. It simulates the intimacy that God made for a husband and a wife (see "On Pornography," above). As for the rest, Paul gives us a list of what to think about, and the first thing on it is *"whatsoever things are true"* (Philippians 4:8). Some true things are hard to see. Believe in Jesus, and read what you please.
 
-Is there a line? It's the same answer as Halloween, except that I'll tell you one thing that's over it. Pornography is. It simulates the intimacy that God made for a husband and a wife (Appendix A7). As for the rest, Paul gives us a list of what to think about, and the first thing on it is *"whatsoever things are true"* (Philippians 4:8). Some true things are hard to see. Believe in Jesus, and read what you please.
+I don't have all of this worked out. The hardest one for me was *The Passion of the Christ*, so I'll take it by itself.
 
 **For further study:** Judg. 9:7-15; 2 Sam. 12:1-7; Ezek. 16:1-14; Ezek. 23:1-49; Hos. 3:1-3; Matt. 13:34-35; Luke 15:11-32; Acts 17:28; Phil. 4:8.
 

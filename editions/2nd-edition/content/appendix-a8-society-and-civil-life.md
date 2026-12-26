@@ -353,7 +353,7 @@ A steward runs a house that belongs to somebody else. He handles the money, feed
 
 That starts with money. Provide for your own house, because Paul says that the man who doesn't *"hath denied the faith, and is worse than an infidel"* (1 Timothy 5:8). Be careful with debt, because *"the borrower is servant to the lender"* (Proverbs 22:7). Put something back for the lean years, the way the ant *"gathereth her food in the harvest"* (Proverbs 6:8). And give as the Spirit leads you, which I take up below under tithing.
 
-It covers your body and your name, and you only get one of each. I said in Chapter 21 that a tattoo is lawful and unwise, because a face is hard to change and a job is hard to replace. Appendix A7 takes up tobacco, alcohol, and the rest of what we do to the body God gave us. Solomon said, *"A good name is rather to be chosen than great riches"* (Proverbs 22:1).
+It covers your body and your name, and you only get one of each. I said in Appendix A7 that a tattoo is lawful and unwise, because a face is hard to change and a job is hard to replace. The same appendix takes up tobacco, alcohol, and the rest of what we do to the body God gave us. Solomon said, *"A good name is rather to be chosen than great riches"* (Proverbs 22:1).
 
 It covers your time: *"Redeeming the time, because the days are evil"* (Ephesians 5:16). And it covers whatever gift God gave you. Peter says,
 

@@ -168,6 +168,14 @@ What is NOT liberty is making holy days a test of fellowship. The Puritan who co
 
 The Christian calendar is a rendering. Christ is the substance. Celebrate or don't celebrate. But don't judge the brother who makes a different choice than you. That's the same liberty that says "believe in Jesus and do as you please," applied to the calendar.
 
+<!-- ED2:START pointer to the specific cases in Appendix A7, added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+The same liberty covers a good many things besides the calendar. I take up specific cases in Appendix A7, including modesty, tattoos, dancing, dirty words, Halloween, Christmas trees, and movies. They're examples, and I don't want anybody turning them into a new rule book.
+
+<!-- ED2:END -->
+
 ## Study to Be Quiet
 
 There's a verse in 1 Thessalonians that doesn't get preached very often. And I think the reason it doesn't get preached is that it undermines everything on which the modern church is built.
