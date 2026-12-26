@@ -94,7 +94,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Calling out false gospels (biblical pattern vs. tribal performance; 1 Cor. 13 as diagnostic, Gal. 1 and 2 Tim. 2:25 as apostolic model, Diotrephes as counterfeit)** -- Ch. 30, App. L
 
-- **Campless theology (belonging to no camp)** -- Preface, Ch. 26, Ch. 30, App. A5, App. I
+- **Campless theology (belonging to no camp)** -- Preface, Ch. 26, Ch. 30, App. A5, App. A10, App. I
 
 - **Canon of Scripture (self-authenticating)** -- Ch. 10, Ch. 26, App. B, App. I
 
@@ -317,7 +317,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Gender dysphoria (suffering real, body authored, scalpel not the answer)** -- App. A11, App. A12
 
-- **Genuflection (kneeling to the consecrated bread, rejected)** -- Ch. 10
+- **Genuflection (kneeling to the consecrated bread, rejected)** -- App. A5
 
 - **Gethsemane submission (not my will, but thine, be done -- proof of Christ's perfectly submitted will even at the approach of the cross)** -- App. A1
 
@@ -367,7 +367,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Holy Spirit's work as epistemological (not mystical)** -- Ch. 16, Ch. 25, App. E
 
-- **Holy water (and Rome's sacramentals)** -- Ch. 10
+- **Holy water (and Rome's sacramentals)** -- App. A5
 
 - **Homologoumena (undisputed books of the canon)** -- Ch. 26, App. A5, App. I
 
@@ -427,7 +427,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Kinsman-Redeemer (Hebrew goel, type of Christ in Boaz)** -- Ch. 9
 
-- **Kneeling (good in itself; no posture is a rule)** -- Ch. 10
+- **Kneeling (good in itself; no posture is a rule)** -- App. A5
 
 - **Knowing each other in heaven (identity persists, knowing increases)** -- App. A6, App. A12
 
@@ -469,7 +469,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Mode of baptism (immersion/sprinkling, matter of conscience, no clear NT prescription)** -- Ch. 22, App. I
 
-- **Modesty (heart posture, not dress code)** -- Ch. 21
+- **Modesty (heart posture, not dress code)** -- App. A7
 
 - **Monergism** -- Ch. 15, Ch. 16, Ch. 19, Ch. 30, App. B, App. M
 
@@ -650,7 +650,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Sharpest doctrine produces the widest arms (Ch. 30 thesis)** -- Preface, Prologue, Ch. 6, Ch. 21, Ch. 30, Epilogue, App. A7, App. A10, App. B, App. I, App. L, App. N, App. O
 
-- **Sign of the cross (a matter of conscience, with no power in it)** -- Ch. 10
+- **Sign of the cross (a matter of conscience, with no power in it)** -- App. A5
 
 - **Sign of the New Covenant (Spirit, not water)** -- Ch. 10, Ch. 22
 
@@ -1060,7 +1060,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Creeds and confessions (unsigned)** -- App. A5, App. O
 
-- **Crosses, worn or displayed (liberty of conscience)** -- Ch. 21, App. A5
+- **Crosses, worn or displayed (liberty of conscience)** -- App. A5, App. A7
 
 - **Death with dignity movement (rejected)** -- App. A7
 
@@ -1160,7 +1160,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Mysticism** -- App. G, App. J
 
-- **Nativity scenes (telling the story, not idolatry)** -- Ch. 21
+- **Nativity scenes (telling the story, not idolatry)** -- App. A7
 
 - **Nephilim** -- App. A2
 
@@ -1188,7 +1188,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Paid preachers** -- App. A5
 
-- **Passion of the Christ, The (film; the charge of idolatry answered)** -- Ch. 21
+- **Passion of the Christ, The (film; the charge of idolatry answered)** -- App. A7
 
 - **Pharmakeia (drug use for spiritual experience, condemned)** -- App. A7
 
@@ -1687,7 +1687,7 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Phebe (Phoebe)** -- Ch. 24
 
-- **Philippian jailer** -- Ch. 30, App. O
+- **Philippian jailer** -- Ch. 30, App. A10, App. O
 
 - **Priscilla** -- Ch. 24
 
@@ -1715,7 +1715,7 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Alcohol and drug use (pastoral, the mastery principle)** -- App. A7
 
-- **Anger** -- Ch. 17 (old firmware channel), Ch. 30, App. A11
+- **Anger** -- Ch. 17 (old firmware channel), Ch. 30, App. A10, App. A11
 
 - **Animals in the framework (ontology, rendering states, eating meat, reverence)** -- App. A1
 
@@ -1737,7 +1737,7 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Christmas** -- Ch. 21
 
-- **Christmas trees (Jeremiah 10 and the wooden idol)** -- Ch. 21
+- **Christmas trees (Jeremiah 10 and the wooden idol)** -- App. A7
 
 - **Church discipline** -- App. A5
 
@@ -1755,7 +1755,7 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Covenant companion (the wife of thy covenant, Malachi 2:14, as the biblical term for the eternal spousal bond)** -- Ch. 29, App. A6 (Eschatology section), App. N (Costume 22)
 
-- **Dancing (for joy at grace)** -- Ch. 21
+- **Dancing (for joy at grace)** -- App. A7
 
 - **Darkness (where God was)** -- App. A10
 
@@ -1859,7 +1859,7 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Method dependency (eschatology depends on marriage-under-operational-idealism; surface doctrinal disputes are ontology-depth disputes)** -- App. A6, App. B, App. J
 
-- **Modesty** -- Ch. 21
+- **Modesty** -- App. A7
 
 - **Mormon eternal marriage, distinguished from (the framework's eternal covenant doctrine is non-sacerdotal -- no temple ceremony required; the Author authors the eternity, not a priesthood holder; the difference between the two doctrines is the entire mechanism)** -- App. A6 (Objections and Answers)
 

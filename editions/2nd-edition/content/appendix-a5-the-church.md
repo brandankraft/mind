@@ -829,7 +829,7 @@ The question is not "is it sin to own an icon?" The question is "does the icon l
 
 <!-- ED2:START "Genuflecting and the Sign of the Cross" section, added in the Second Edition, December 2026 -->
 
-## Genuflecting and the Sign of the Cross
+## On Genuflecting and the Sign of the Cross
 
 *This section is new in the upcoming Second Edition.*
 
@@ -839,7 +839,7 @@ I've sat in a cathedral and watched people do both. Before they took a seat, the
 
 There's nothing wrong with a knee. *"O come, let us worship and bow down: let us kneel before the LORD our maker"* (Psalm 95:6). Daniel knelt, and so did Paul. A body that bows because the heart already has is a good rendering of something real.
 
-But genuflecting isn't only kneeling. Rome says what it's for. It "signifies adoration, and therefore it is reserved for the Most Blessed Sacrament."[^a5-girm] The knee is bent toward a box with bread in it, because she teaches that the bread has become Christ. If it hasn't, then a man is adoring bread. He may love the Lord while he does it, but the Lord isn't in the box. *"God that made the world and all things therein... dwelleth not in temples made with hands"* (Acts 17:24).
+But genuflecting isn't only kneeling. Rome says what it's for. It "signifies adoration, and therefore it is reserved for the Most Blessed Sacrament."[^a5-girm] The knee is bent toward a box with bread in it, because she teaches that the bread has become Christ (Chapter 10). If it hasn't, then a man is adoring bread. He may love the Lord while he does it, but the Lord isn't in the box. *"God that made the world and all things therein... dwelleth not in temples made with hands"* (Acts 17:24).
 
 The sign of the cross is different, and it's very old. Around the year 200, Tertullian said that Christians traced it on their foreheads when they got dressed, sat down to eat, and lit the lamps. He was honest about where it came from, too. If you want a Scripture that commands it, he said, "you will find none."[^a5-tertullian] Luther kept it and told people to do it when they got out of bed.[^a5-luther-cross] In 1603 the Puritans asked King James to take it out of baptism.[^a5-millenary]
 
@@ -847,11 +847,13 @@ I don't do it, and I wouldn't tell another man that he's sinning if he does. If 
 
 And if you're visiting a church where everybody goes down on one knee, you can walk to your seat and sit down. You don't have to make a show of not doing it, either.
 
+**For further study:** 1 Kings 8:54; Ps. 95:6; Dan. 6:10; Matt. 6:5-6; Acts 17:24-25; Acts 20:36; Rom. 14:5; Gal. 6:14; Eph. 3:14; Phil. 2:10-11.
+
 <!-- ED2:END -->
 
 <!-- ED2:START "Holy Water" section, added in the Second Edition, December 2026 -->
 
-## Holy Water
+## On Holy Water
 
 *This section is new in the upcoming Second Edition.*
 
@@ -866,6 +868,8 @@ Israel really did have a holy water. In Numbers 19 the ashes of a red heifer wer
 It was a shadow. Christ came, and we don't need the bowl anymore. At Cana there were six stone waterpots standing by for the washings of the Jews (John 2:6). Jesus had them filled to the brim, and He turned the water into wine. Nobody at that wedding asked for the washing water back.
 
 If you're His, you've been washed already. *"But ye are washed, but ye are sanctified, but ye are justified"* (1 Corinthians 6:11). You can walk right past the bowl. You're clean.
+
+**For further study:** Num. 19:1-22; Ezek. 36:25-27; Mark 7:1-8; John 2:1-11; John 13:10; 1 Cor. 6:11; Titus 3:5; Heb. 9:9-14; Heb. 10:22; 1 John 1:7.
 
 <!-- ED2:END -->
 
