@@ -106,7 +106,7 @@ I'm not telling anybody to wander around and never belong to anyone. Find some p
 
 *This section is new in the upcoming Second Edition.*
 
-First a word about the word. Everything above says that *ekklesia* means the people gathered, and that *church* came into English from a word for a building. In this section I use *church* anyway, the way nearly everyone does today, and every time I use it I mean the *ekklesia*, the people Christ has called out and gathered.
+First a word about the word. Early in this chapter I said that *ekklesia* means the people gathered, and that *church* came into English from a word for a building. In this section I use *church* anyway, the way nearly everyone does today, and every time I use it I mean the *ekklesia*, the people Christ has called out and gathered.
 
 If the *ekklesia* is the people gathered, the next question is which gatherings are churches, because every group that meets wants the name. The Nicene Creed confessed one, holy, catholic, and apostolic church. Those four words are true of the church Christ said He would build (Matthew 16:18), the whole body in heaven and on earth, and Rome has read all four as a description of herself. The Reformers answered with marks you could check. The Belgic Confession of 1561 says, *"The true church can be recognized if it has the following marks: The church engages in the pure preaching of the gospel; it makes use of the pure administration of the sacraments as Christ instituted them; it practices church discipline for correcting faults."*[^c23-belgic] Robert Reymond walks through both answers in his systematic theology.[^c23-reymond-marks]
 
