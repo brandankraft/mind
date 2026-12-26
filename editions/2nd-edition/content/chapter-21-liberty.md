@@ -290,6 +290,28 @@ I know, because I did it. Then I watched the movie. It made me faint, and I near
 
 <!-- ED2:END -->
 
+<!-- ED2:START "On Dancing" section, added in the Second Edition, December 2026 -->
+
+## On Dancing
+
+*This section is new in the upcoming Second Edition.*
+
+**"Christians don't dance."**
+
+Think about what happened to you. You were dead, and He made you alive. You owed everything, and He paid it. If that ever really lands on a man, what is his body supposed to do, sit there?
+
+A lame man in Acts didn't. Peter took him by the hand, and he went into the temple *"walking, and leaping, and praising God"* (Acts 3:8). He'd never walked in his life, and nobody had to teach him that part. David said, *"Thou hast turned for me my mourning into dancing"* (Psalm 30:11). Jesus told His own disciples to *"leap for joy"* (Luke 6:23).
+
+Dancing for joy isn't a strange thing to do about grace. Most of us hold it in, and it isn't because of the Bible. It's custom. We learned to sit still and keep our faces straight, and after a while we thought that it was holiness. God made the body, and He isn't embarrassed when it's glad.
+
+I'm not talking about the services where people fall down and lose control of themselves. Paul says that *"the spirits of the prophets are subject to the prophets"* (1 Corinthians 14:32). Joy doesn't take your mind away.
+
+And I lean against it when the church is gathered. I don't see the New Testament churches doing it, and it's hard to watch somebody dance and keep your eyes on Christ. That's my lean. I won't make a law out of it (Appendix A5).
+
+But you've got a kitchen. In 2003 I wrote that when I think about Christ leading me, "a cold hard sinner," out of captivity, it "makes me want to dance and clap and shout for joy (which I have by the way!)"[^c21-brandan-dance] If you can't do it in front of people, shut the door and do it in front of Him.
+
+<!-- ED2:END -->
+
 ## Modesty
 
 I've been in churches where the dress code was stricter than the theology. Where hemlines were policed more carefully than doctrine. Where a woman's spiritual maturity was measured by the length of her skirt rather than the depth of her faith. And I've watched it do exactly what the law always does: produce external conformity while crushing the heart underneath.
@@ -492,6 +514,8 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c21-brandan-passion]: Brandan Kraft, post on the Pristine Grace forum, March 1, 2004, thread "Five Reasons Not to Go See The Passion of Christ." *New in the upcoming Second Edition.*
 
 [^c21-emmerich]: Anne Catherine Emmerich, *The Dolorous Passion of Our Lord Jesus Christ* (1833), https://www.gutenberg.org/ebooks/10866. *New in the upcoming Second Edition.*
+
+[^c21-brandan-dance]: Brandan Kraft, post on the Pristine Grace forum, November 24, 2003, thread "Clapping." *New in the upcoming Second Edition.*
 
 [^c21-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the Pristine Grace forum on July 27, 2005. *New in the upcoming Second Edition.*
 

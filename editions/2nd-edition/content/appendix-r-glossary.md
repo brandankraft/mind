@@ -359,7 +359,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Asceticism.** The belief that denying the body makes a person holier. The framework traces it to Plato and rejects it. God made food, wine, and the marriage bed, and He called them good. Fasting is something else, a believer's free choice. See Platonism, Fasting, Liberty (Christian), and Appendix A7. *New in the upcoming Second Edition.*
+**Asceticism.** The belief that denying the body makes a person holier. The framework traces it to Plato and rejects it. God made food, wine, and the marriage bed, and He called them good. Fasting is something else, a believer's free choice. See Platonism, Fasting, Liberty (Christian), Dancing, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1144,6 +1144,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Damasio, Antonio.** Portuguese-born neuroscientist (born 1944) who studied people who had lost their feelings through brain injury and found that they couldn't make good decisions either. See Somatic marker and Appendix E. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Dancing.** Miriam and David both danced before the Lord, and Psalm 149:3 says, *"Let them praise his name in the dance."* The framework says that it is a reasonable answer to God's grace, and that most believers hold it in out of custom and not because of Scripture. The author leans against it when the church is gathered, won't make a law of it, and rejects services in which people lose control of themselves. See Joy, Liberty (Christian), Worship, Slain in the Spirit, Regulative principle, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2907,7 +2913,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Joy.** A fruit of the Spirit (Galatians 5:22) that rests on what Christ finished. In the framework it comes up from the new firmware, and it can be there at the same time as sorrow (2 Corinthians 6:10). It isn't the same thing as being cheerful. See Three channels to the conscious mind and Appendix A10. *New in the upcoming Second Edition.*
+**Joy.** A fruit of the Spirit (Galatians 5:22) that rests on what Christ finished. In the framework it comes up from the new firmware, and it can be there at the same time as sorrow (2 Corinthians 6:10). It isn't the same thing as being cheerful. See Three channels to the conscious mind, Dancing, and Appendix A10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3191,7 +3197,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, Sign of the cross, Christmas tree, Cross (as a symbol), Passion of the Christ, The, and Chapter 21.
+**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, Sign of the cross, Christmas tree, Cross (as a symbol), Passion of the Christ, The, Dancing, and Chapter 21.
 
 <!-- ED2:START -->
 
@@ -4607,7 +4613,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Regula fidei.** Latin, "the rule of faith," the short summary of apostolic teaching that Irenaeus and Tertullian set against the heretics of their day: one God the Maker, Christ His Son born, crucified and risen, the Spirit, the coming judgment. The framework honors such summaries as faithful witnesses and keeps them under Scripture. When a rule of faith becomes the authority that tells the reader what the Bible may mean, it has become a tradition over the Word (Appendix M). See Sola Scriptura, Canon, Chapter 26, and Appendix M. *New in the upcoming Second Edition.*
 
-**Regulative principle.** The rule, set out in the Westminster Confession (XXI.1), that God may be worshipped only in the ways Scripture prescribes, so that whatever is not commanded in worship is forbidden. Rejected. The prescribed pattern belonged to the tabernacle, a shadow that ended in Christ (Hebrews 8:5), and a rule that forbids what Christ never forbade is itself one of the commandments of men (Colossians 2:20-22). Believers who hold it are free to keep it and not free to bind it on anybody else. See Liberty (Christian), Chapter 20, and Appendix A5. *New in the upcoming Second Edition.*
+**Regulative principle.** The rule, set out in the Westminster Confession (XXI.1), that God may be worshipped only in the ways Scripture prescribes, so that whatever is not commanded in worship is forbidden. Rejected. The prescribed pattern belonged to the tabernacle, a shadow that ended in Christ (Hebrews 8:5), and a rule that forbids what Christ never forbade is itself one of the commandments of men (Colossians 2:20-22). Believers who hold it are free to keep it and not free to bind it on anybody else. See Liberty (Christian), Dancing, Chapter 20, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5121,7 +5127,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Slain in the Spirit.** The charismatic practice of falling down, usually backward, at a preacher's touch. The framework finds no such practice in Scripture. Daniel, Ezekiel and John fell before the glory of God, and they were told to stand up or not to fear. The men who went backward in John 18:6 had come to arrest Jesus. A crowd can stir up the feelings, but it can't reach the firmware. See Three channels to the conscious mind, Charismata, and Appendix A4. *New in the upcoming Second Edition.*
+**Slain in the Spirit.** The charismatic practice of falling down, usually backward, at a preacher's touch. The framework finds no such practice in Scripture. Daniel, Ezekiel and John fell before the glory of God, and they were told to stand up or not to fear. The men who went backward in John 18:6 had come to arrest Jesus. A crowd can stir up the feelings, but it can't reach the firmware. See Three channels to the conscious mind, Charismata, Dancing, and Appendix A4. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5813,7 +5819,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Worship.** In the framework, the whole life oriented toward the Author. Not a Sunday activity, not a musical genre, not a posture. Worship is every frame of the filmstrip lived as thought-inside-thought with the Thinker. The gathered ordinance participates in worship; it does not exhaust it. The sharpest doctrine produces the freest worship. See Regulative principle, Participatory ecclesiology, Lex orandi, lex credendi, Kneeling, Chapter 10, Chapter 23, and Appendix A5.
+**Worship.** In the framework, the whole life oriented toward the Author. Not a Sunday activity, not a musical genre, not a posture. Worship is every frame of the filmstrip lived as thought-inside-thought with the Thinker. The gathered ordinance participates in worship; it does not exhaust it. The sharpest doctrine produces the freest worship. See Regulative principle, Participatory ecclesiology, Lex orandi, lex credendi, Kneeling, Dancing, Chapter 10, Chapter 23, and Appendix A5.
 
 <!-- ED2:START -->
 

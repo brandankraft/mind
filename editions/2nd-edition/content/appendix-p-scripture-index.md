@@ -423,6 +423,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 23:4 - App. A7
 - Psalm 29:10 - Ch. 28 (Ed. 2)
 - Psalm 30:5 - App. A7
+- Psalm 30:11 - Ch. 21 (Ed. 2)
 - Psalm 31:15 - App. A7 (Ed. 2)
 - Psalm 32:2 - Ch. 8, Ch. 15, App. A1
 - Psalm 32:3 - App. E
@@ -985,6 +986,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 2:51 - App. A7 (Ed. 2)
 - Luke 2:52 - App. A1 (Ed. 2)
 - Luke 4:21 - App. A9 (Ed. 2)
+- Luke 6:23 - Ch. 21 (Ed. 2)
 - Luke 6:29 - App. A8 (Ed. 2)
 - Luke 7:47 - Ch. 15 (Ed. 2), Ch. 30 (Ed. 2)
 - Luke 8:3 - App. A5 (Ed. 2)
@@ -1252,6 +1254,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 2:44-45 - App. A8 (Ed. 2)
 - Acts 2:47 - Ch. 23 (Ed. 2)
 - Acts 3:1 - Ch. 9
+- Acts 3:8 - Ch. 21 (Ed. 2)
 - Acts 3:21 - Ch. 29 (Ed. 2)
 - Acts 4:12 - App. J (Ed. 2)
 - Acts 4:13 - App. A1 (Ed. 2), App. A5 (Ed. 2)
@@ -1659,6 +1662,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 14:28 - App. A4 (Ed. 2)
 - 1 Corinthians 14:29 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
 - 1 Corinthians 14:30 - App. A5 (Ed. 2)
+- 1 Corinthians 14:32 - Ch. 21 (Ed. 2)
 - 1 Corinthians 14:34 - App. A5 (Ed. 2), App. A7 (Ed. 2)
 - 1 Corinthians 14:34-35 - App. A5 (Ed. 2)
 - 1 Corinthians 14:35 - App. A7 (Ed. 2)
