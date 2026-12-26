@@ -166,38 +166,6 @@ The man who says the Song is just a sex book has the surface without the substan
 
 I hold the Song with a closed fist. It belongs in the canon. It belongs in the pulpit. And the church that can preach Isaiah 53 in detail but cannot preach Song of Solomon 4 with a straight face has revealed where its assumptions come from. Not from Scripture. From Plato.
 
-## Why the Bible Is Rejected
-
-If the Bible is self-authenticating, why do so many people reject it?
-
-Because the problem is not in the evidence. The problem is in the firmware.
-
-*"But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned."* (1 Corinthians 2:14)
-
-We covered this in the last chapter, and it applies here with full force. The natural man, the person operating from unregenerate boot parameters, looks at the self-authenticating Scripture and sees a book. An old book. A collection of ancient writings from a primitive culture that believed in miracles. The self-authentication is *there*, in the text, as real as fire. But the natural man can't feel the heat. His firmware doesn't have the drivers installed to process the signal.
-
-This is why the debate about the Bible never ends and never progresses. The evidence doesn't change. The prophecies are still there. The coherence is still there. The moral authority is still there. The historical reliability is still there. But the person evaluating the evidence is evaluating it with firmware that cannot process spiritual data. And no amount of additional evidence will solve a firmware problem. You don't fix a driver issue by adding more data. You fix it by installing the driver.
-
-And only the Spirit installs the driver. Only the Spirit has root access to the boot parameters. We present the truth. We point to the prophecies. We lay out the coherence. We clear the ground. And then we wait, because the ground-clearing is our job. The firmware flash is His.
-
-## A Trust That Sees
-
-I want to end this chapter with something personal.
-
-I have had seasons of doubt. Seasons where I looked at the Bible and thought, "What if this is just a book?" Seasons where the self-authentication felt dim and the evidence felt thin and the whole thing looked like it might be an elaborate human construction.
-
-And every time, every single time, the doubt came when I was looking at something *other* than the Scriptures: when I was reading the critics, when I was listening to the skeptics, when I was consumed with other things and the Bible was sitting on the shelf. The doubt never came while I was *in* the text. It came when I was *away* from it.
-
-And when I came back, when I opened it again, when I sat down with Romans or Isaiah or John or the Psalms, the fire was still there. The authority was still there. The self-authentication was still there, as strong as it ever was, waiting for me to come close enough to feel the heat again.
-
-That's not blind trust. That's a trust that *sees*. A trust built on reading the same book since I was a little boy and finding it more coherent, more profound, more sufficient, and more true every single time I return to it. A trust built on prophecies fulfilled, on promises kept, on a story that spans two thousand years and arrives at a single Person, a Person who *is* the Word made flesh, the sentence from Chapter 1 collapsed into a body and hung on a tree.
-
-The Bible proves itself. Not to everyone, because the firmware determines what the application layer can process. But to those whose boot parameters have been flashed by the Spirit, the self-authentication of Scripture is as real as the sun.
-
-*"The entrance of thy words giveth light; it giveth understanding unto the simple."* (Psalm 119:130)
-
-The entrance of His words. Not the council's declaration. Not the institution's stamp. The *words themselves*. They give light. They give understanding. They authenticate themselves by doing what only God's Word can do, changing the person who reads them from the inside out.
-
 <!-- ED2:START "The Canon Is Closed" section, added in the Second Edition, December 2026 -->
 
 ## The Canon Is Closed
@@ -261,19 +229,57 @@ Third, Jesus and the apostles quote the Old Testament constantly, and they never
 
 Fourth, some of what they teach is against the gospel. Tobit says that *"alms doth deliver from death, and shall purge away all sin"* (12:9). John says that *"the blood of Jesus Christ his Son cleanseth us from all sin"* (1 John 1:7). They can't both be right.
 
-**"But the councils at Hippo and Carthage had them on the list."**
-
-They did, and Augustine wanted them there.[^c26-augustine] Jerome, who translated the Bible into Latin, disagreed. He said that the church reads Judith, Tobit, and the Maccabees "but does not receive them among the canonical Scriptures."[^c26-jerome] So the best-known scholars of the age didn't agree, and Rome didn't settle it with an anathema until Trent in 1546.[^c26-trent] This is why I don't rest the canon on a council. Hippo and Carthage recognized the books that God gave, and they put some others beside them. A council can make a mistake. The books God breathed out were His before any council met.
-
 So read them the way you'd read Josephus or John Bunyan. You'll learn something, and you don't have to be afraid of them. Just don't build a doctrine on them. Rome tried that with purgatory (Appendix A3).
 
 <!-- ED2:END -->
+
+## Why the Bible Is Rejected
+
+If the Bible is self-authenticating, why do so many people reject it?
+
+Because the problem is not in the evidence. The problem is in the firmware.
+
+*"But the natural man receiveth not the things of the Spirit of God: for they are foolishness unto him: neither can he know them, because they are spiritually discerned."* (1 Corinthians 2:14)
+
+We covered this in the last chapter, and it applies here with full force. The natural man, the person operating from unregenerate boot parameters, looks at the self-authenticating Scripture and sees a book. An old book. A collection of ancient writings from a primitive culture that believed in miracles. The self-authentication is *there*, in the text, as real as fire. But the natural man can't feel the heat. His firmware doesn't have the drivers installed to process the signal.
+
+This is why the debate about the Bible never ends and never progresses. The evidence doesn't change. The prophecies are still there. The coherence is still there. The moral authority is still there. The historical reliability is still there. But the person evaluating the evidence is evaluating it with firmware that cannot process spiritual data. And no amount of additional evidence will solve a firmware problem. You don't fix a driver issue by adding more data. You fix it by installing the driver.
+
+And only the Spirit installs the driver. Only the Spirit has root access to the boot parameters. We present the truth. We point to the prophecies. We lay out the coherence. We clear the ground. And then we wait, because the ground-clearing is our job. The firmware flash is His.
+
+## A Trust That Sees
+
+I want to end this chapter with something personal.
+
+I have had seasons of doubt. Seasons where I looked at the Bible and thought, "What if this is just a book?" Seasons where the self-authentication felt dim and the evidence felt thin and the whole thing looked like it might be an elaborate human construction.
+
+And every time, every single time, the doubt came when I was looking at something *other* than the Scriptures: when I was reading the critics, when I was listening to the skeptics, when I was consumed with other things and the Bible was sitting on the shelf. The doubt never came while I was *in* the text. It came when I was *away* from it.
+
+And when I came back, when I opened it again, when I sat down with Romans or Isaiah or John or the Psalms, the fire was still there. The authority was still there. The self-authentication was still there, as strong as it ever was, waiting for me to come close enough to feel the heat again.
+
+That's not blind trust. That's a trust that *sees*. A trust built on reading the same book since I was a little boy and finding it more coherent, more profound, more sufficient, and more true every single time I return to it. A trust built on prophecies fulfilled, on promises kept, on a story that spans two thousand years and arrives at a single Person, a Person who *is* the Word made flesh, the sentence from Chapter 1 collapsed into a body and hung on a tree.
+
+The Bible proves itself. Not to everyone, because the firmware determines what the application layer can process. But to those whose boot parameters have been flashed by the Spirit, the self-authentication of Scripture is as real as the sun.
+
+*"The entrance of thy words giveth light; it giveth understanding unto the simple."* (Psalm 119:130)
+
+The entrance of His words. Not the council's declaration. Not the institution's stamp. The *words themselves*. They give light. They give understanding. They authenticate themselves by doing what only God's Word can do, changing the person who reads them from the inside out.
 
 ## Objections and Answers
 
 **"Without the church councils, we wouldn't have the Bible."**
 
 We wouldn't have the public *recognition* of the Bible. But as I argued in the body of this chapter, the canon was already functioning as Scripture before those councils met. The councils acknowledged authority that was already there. The wedding analogy still holds. I won't repeat it.
+
+<!-- ED2:START "The councils at Hippo and Carthage" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"But the councils at Hippo and Carthage had them on the list."**
+
+They did, and Augustine wanted them there.[^c26-augustine] Jerome, who translated the Bible into Latin, disagreed. He said that the church reads Judith, Tobit, and the Maccabees "but does not receive them among the canonical Scriptures."[^c26-jerome] So the best-known scholars of the age didn't agree, and Rome didn't settle it with an anathema until Trent in 1546.[^c26-trent] This is why I don't rest the canon on a council. Hippo and Carthage recognized the books that God gave, and they put some others beside them. A council can make a mistake. The books God breathed out were His before any council met.
+
+<!-- ED2:END -->
 
 **"Admitting antilegomena undermines biblical authority."**
 
