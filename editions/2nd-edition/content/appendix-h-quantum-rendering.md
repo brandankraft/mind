@@ -138,7 +138,7 @@ Then explain it. After a hundred years, there is no consensus materialist interp
 
 Correct. And the framework does not claim that it does. Bell proves a negative, the world is not both local and realist, and several interpretations survive that negative, including some that keep matter fundamental at the cost of explicit nonlocality (Bohmian mechanics) or that keep locality at the cost of endless parallel universes (many-worlds). What Bell does for this framework is remove the materialist's most cherished assumption and leave the framework's nonlocality looking natural instead of scandalous. That is consonance, not proof. The pattern of this appendix holds throughout: the physics does not demonstrate the Author, it dismantles the alternative that pretended it could do without Him. One more floor pulled out from under materialism. The framework was already standing somewhere else.
 
-**"If reality is a rendering, can God change the rendering parameters?"**
+**"If reality is a rendering, God can change the rendering parameters."**
 
 Yes. That is what miracles are. Chapter 29 describes the resurrection as a rendering upgrade. Jesus walking on water is a temporary adjustment of the gravity parameter. Healing the sick is a temporary adjustment of the corruption parameter. Every miracle is the Author briefly running the rendering engine at a different setting. The rendering parameters are not laws of nature in the sense of being independent constraints. They are God's current rendering choices. And He can change them whenever He wants, because He is the Renderer.
 

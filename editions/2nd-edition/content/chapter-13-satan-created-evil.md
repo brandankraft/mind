@@ -361,7 +361,7 @@ I addressed this above. The church has been wrong about many things for many cen
 
 Yes. God authored Satan's nature. God placed Satan in the garden. God decreed every act Satan would ever perform. And God said, "I create evil" (Isaiah 45:7). God's responsibility for evil is not the same as God's guilt for evil. The Author is responsible for the story. The Author is not guilty of the villain's crimes, because the Author stands outside the moral framework that applies to the characters. God creates the rules. He is not subject to them. He is the Potter. The clay has no standing to accuse Him.
 
-**"What about 2 Peter 2:4 and Jude 6? Those say angels sinned."**
+**"2 Peter 2:4 and Jude 6 say that angels sinned."**
 
 They do. But the Greek word *angelos* means messenger, and the context of both passages is false teachers, not celestial beings. Peter's entire second chapter is about false prophets. Jude's letter is the same. The "angels that sinned" are human messengers who left their proper calling and presumed to speak for God while being enemies of God. I develop this fully in Appendix A2, in the section "On Spirits, Angels, Demons, and Satan's Fate."
 

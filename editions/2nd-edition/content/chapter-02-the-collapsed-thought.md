@@ -233,7 +233,7 @@ That leaves me with a question that I can't answer. How does God think a time th
 
 *The next objection is new in the upcoming Second Edition.*
 
-**"If I've always been a thought in the mind of God, did I exist before I was born?"**
+**"If I've always been a thought in the mind of God, then I existed before I was born."**
 
 No. God's thought of you never had a beginning, but you did. There was never a time when He didn't know you, and there was a time when you weren't. Paul says that God *"calleth those things which be not as though they were"* (Romans 4:17). A novelist can know a woman's whole life before he writes the first page, and she isn't sitting in a back room waiting for him to start. When I say that the thought is you, I mean that you are nothing apart from it.
 

@@ -191,7 +191,7 @@ Gordon Fee thought so.[^a4-fee] There's an old book called the *Testament of Job
 
 He does speak to God. He's praying, and God knows Hebrew. In the Bible a mystery is something God has hidden and then made known, and Jesus told His disciples, *"it is given unto you to know the mysteries of the kingdom of heaven"* (Matthew 13:11). The man at Corinth may have been saying wonderful things about Christ. They stayed a mystery to everybody else in the room, because he said them in Hebrew.
 
-**"If he knew what he was saying, he could interpret it himself. Why would he need an interpreter, or have to pray for it?"**
+**"If he knew what he was saying, he could interpret it himself. He wouldn't need an interpreter, or have to pray for it."**
 
 This is the best argument they've got, and I had to think about it. But knowing a language and translating it out loud for a room are two different things, and anybody who has tried it will tell you so. Some of these people may not have had much Greek. And some of them could have done it and didn't want to. Paul tells the man to ask God for help and do the work, and if nobody can, to *"keep silence in the church"* (14:28). Notice that Paul expects him to know ahead of time whether there's an interpreter. You can only know that if you know what language you're about to speak.
 
@@ -207,7 +207,7 @@ I don't forbid it. If a brother comes in who only speaks Spanish, let him pray, 
 
 I believe you. I did it, too, and it felt like something. A feeling is real, and it can come from more than one place (Chapter 17). Maybe you were lonely for God, and you were pouring your heart out to Him, and the sounds were only what came out. He heard what was under them. A father doesn't need his little girl to get the words right. But you don't have to make the sounds to get to Him, and you never have to wonder whether you love Him less than somebody who does. Talk to Him in the language that your mother taught you.
 
-**"How can a language you studied be a gift of the Spirit?"**
+**"A language you studied isn't a gift of the Spirit."**
 
 When God wanted the tabernacle built, He filled Bezaleel with His Spirit *"in all manner of workmanship, to devise cunning works, to work in gold, and in silver, and in brass"* (Exodus 31:3-4). I doubt that it was the first time the man had picked up a hammer. Paul puts tongues in the same list with teachers, *"helps,"* and *"governments"* (12:28). The Spirit gives a man his ordinary abilities, too.
 

@@ -652,7 +652,7 @@ No. God thinks the world, and the world is not God. He thinks Himself, and He is
 
 The argument can take you to the door. It can show you that there must be an eternal, self-knowing Mind, and that nothing else will carry the weight. It cannot open the door. The Son opens it, *"to whomsoever the Son will reveal him"* (Matthew 11:27). The name of the Mind is something He tells, and He told it at the bush, and He told it again in a body in Nazareth.
 
-**"If God already knows everything, what's the point of my asking any of this?"**
+**"If God already knows everything, there's no point in my asking any of this."**
 
 The point is that the asking was His idea first. The question was set in your heart (Ecclesiastes 3:11). A boy asking his mother who made God is a thought in the mind of God, thinking about God. The question is already inside the answer.
 

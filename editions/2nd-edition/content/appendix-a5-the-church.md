@@ -833,7 +833,7 @@ The question is not "is it sin to own an icon?" The question is "does the icon l
 
 *This section is new in the upcoming Second Edition.*
 
-**"Is it wrong to kneel, or to cross yourself?"**
+**"Kneeling and crossing yourself are just reverence."**
 
 I've sat in a cathedral and watched people do both. Before they took a seat, they went down on one knee and touched the forehead, the chest, and each shoulder. Most of them did it without thinking, the way I'd take off my hat. Some of them meant it with everything they had. I can't read hearts, so I'll only talk about what the two things mean.
 

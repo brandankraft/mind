@@ -443,9 +443,9 @@ The test that ends the argument is the first-contact saving faiths in the New Te
 
 And note the irony. The tribe that charges me with being anti-doctrinal is the tribe most often guilty of the actual anti-doctrinal move, which is asking doctrine to do what doctrine cannot do. Doctrine cannot save. Doctrine describes the Savior. When doctrine is forced into the substrate's chair, it is inflated beyond its calling, and the saints who trust the articulation more than the Person pay the cost. This book gives doctrine more real estate than most systematics do, not less. What it denies is the inflation. Appendix O develops the full structural case and the Scriptural mirror that tests it.
 
-**"How can a man trust the true Christ if he has never been taught Him correctly? Does God leave His people in ignorance of His Gospel?"**
+**"A man can't trust the true Christ if he has never been taught Him correctly. God doesn't leave His people in ignorance of His Gospel."**
 
-These are the questions every honest sovereign grace believer eventually has to face. The framework owes them a clear answer.
+This is the objection every honest sovereign grace believer eventually has to face. The framework owes it a clear answer.
 
 The first question smuggles in a premise that has to be checked before the answer can land. *"The true Christ"* gets pressed as if it meant *"Christ articulated by the right tradition."* It does not. The true Christ is the Person Himself. Christ of the Scriptures. Christ crucified, raised, ascended, interceding, returning. The Person is the object of saving faith. Not the tradition that names Him. Not the mechanics of how He saves. The *Person*.
 
