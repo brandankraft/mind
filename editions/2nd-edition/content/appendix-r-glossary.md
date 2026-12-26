@@ -2127,7 +2127,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Genuflection.** Going down on one knee as an act of adoration. Catholics do it before the tabernacle, where the consecrated bread is kept. The framework says that kneeling to God is good (Psalm 95:6), and that kneeling to the bread is adoring bread. It doesn't judge the heart of the person who does it. See Tabernacle (Roman Catholic), Eucharistic adoration, Real presence, Worship, and Chapter 10. *New in the upcoming Second Edition.*
+**Genuflection.** Going down on one knee as an act of adoration. Catholics do it before the tabernacle, where the consecrated bread is kept. The framework says that kneeling to God is good (Psalm 95:6), and that kneeling to the bread is adoring bread. It doesn't judge the heart of the person who does it. See Tabernacle (Roman Catholic), Eucharistic adoration, Real presence, Worship, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2537,7 +2537,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Holy water.** Water that a priest has blessed. Catholics dip their fingers in it and cross themselves as they enter a church, and it is sprinkled on people and things. Rome says that it recalls baptism and helps to prepare a person for grace. The framework says that it is only water. Israel's water of purifying (Numbers 19) was a shadow of Christ, and His people have already been washed (1 Corinthians 6:11). See Sacramentals, Sign of the cross, Ceremony, Shadow of things to come, Preparatory grace, and Chapter 10. *New in the upcoming Second Edition.*
+**Holy water.** Water that a priest has blessed. Catholics dip their fingers in it and cross themselves as they enter a church, and it is sprinkled on people and things. Rome says that it recalls baptism and helps to prepare a person for grace. The framework says that it is only water. Israel's water of purifying (Numbers 19) was a shadow of Christ, and His people have already been washed (1 Corinthians 6:11). See Sacramentals, Sign of the cross, Ceremony, Shadow of things to come, Preparatory grace, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3063,7 +3063,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Kneeling.** A posture of prayer and reverence. Daniel and Paul both knelt to pray. The framework says that a body that bows because the heart already has is a good rendering, and that Scripture doesn't make any one posture a rule. See Genuflection, Prayer, Ceremony, Worship, Rosary, and Chapter 10. *New in the upcoming Second Edition.*
+**Kneeling.** A posture of prayer and reverence. Daniel and Paul both knelt to pray. The framework says that a body that bows because the heart already has is a good rendering, and that Scripture doesn't make any one posture a rule. See Genuflection, Prayer, Ceremony, Worship, Rosary, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4779,7 +4779,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Sacramentals.** Rome's name for blessings and blessed things that are less than sacraments, such as holy water. She says that they don't give grace the way that sacraments do, and that they prepare people to receive it. The framework says that the Spirit prepares His own people Himself, and that no object carries His power. See Holy water, Sacrament, Seven sacraments, Preparatory grace, Relics, and Chapter 10. *New in the upcoming Second Edition.*
+**Sacramentals.** Rome's name for blessings and blessed things that are less than sacraments, such as holy water. She says that they don't give grace the way that sacraments do, and that they prepare people to receive it. The framework says that the Spirit prepares His own people Himself, and that no object carries His power. See Holy water, Sacrament, Seven sacraments, Preparatory grace, Relics, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5075,7 +5075,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Sign of the cross.** Tracing a cross on the forehead, or from the forehead to the chest and shoulders. Tertullian described it around the year 200 and said that no Scripture commands it. Luther kept it, and the Puritans wanted it out of baptism. The framework leaves it to conscience and says that it has no power to bless or protect anyone. The cross it points to has already done everything. See Conscience, Liberty (Christian), Ceremony, Tertullian, Genuflection, Holy water, Cross (as a symbol), and Chapter 10. *New in the upcoming Second Edition.*
+**Sign of the cross.** Tracing a cross on the forehead, or from the forehead to the chest and shoulders. Tertullian described it around the year 200 and said that no Scripture commands it. Luther kept it, and the Puritans wanted it out of baptism. The framework leaves it to conscience and says that it has no power to bless or protect anyone. The cross it points to has already done everything. See Conscience, Liberty (Christian), Ceremony, Tertullian, Genuflection, Holy water, Cross (as a symbol), and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5315,7 +5315,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Tabernacle (Roman Catholic).** The locked box in a Catholic church where the consecrated bread is kept. It takes its name from the tent where God met with Israel. The framework says that Christ isn't in it, because God *"dwelleth not in temples made with hands"* (Acts 17:24). See Tabernacle, Host, Eucharistic adoration, Genuflection, Transubstantiation, and Chapter 10. *New in the upcoming Second Edition.*
+**Tabernacle (Roman Catholic).** The locked box in a Catholic church where the consecrated bread is kept. It takes its name from the tent where God met with Israel. The framework says that Christ isn't in it, because God *"dwelleth not in temples made with hands"* (Acts 17:24). See Tabernacle, Host, Eucharistic adoration, Genuflection, Transubstantiation, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

@@ -827,6 +827,48 @@ The question is not "is it sin to own an icon?" The question is "does the icon l
 
 **For further study:** Ex. 20:4-5; Ex. 32:1-6; Deut. 4:15-19; Deut. 27:15; 1 Kings 8:27; Ps. 50:8-15; Ps. 115:4-8; Isa. 1:11-17; Isa. 40:18; Isa. 44:9-20; Isa. 66:1-2; Jer. 7:4; Matt. 15:8-9; John 4:21-24; Acts 7:48-50; Acts 17:24-25; Acts 17:29; Col. 2:20-23; Heb. 8:1-5; Heb. 9:11-14; Heb. 10:1.
 
+<!-- ED2:START "Genuflecting and the Sign of the Cross" section, added in the Second Edition, December 2026 -->
+
+## Genuflecting and the Sign of the Cross
+
+*This section is new in the upcoming Second Edition.*
+
+**"Is it wrong to kneel, or to cross yourself?"**
+
+I've sat in a cathedral and watched people do both. Before they took a seat, they went down on one knee and touched the forehead, the chest, and each shoulder. Most of them did it without thinking, the way I'd take off my hat. Some of them meant it with everything they had. I can't read hearts, so I'll only talk about what the two things mean.
+
+There's nothing wrong with a knee. *"O come, let us worship and bow down: let us kneel before the LORD our maker"* (Psalm 95:6). Daniel knelt, and so did Paul. A body that bows because the heart already has is a good rendering of something real.
+
+But genuflecting isn't only kneeling. Rome says what it's for. It "signifies adoration, and therefore it is reserved for the Most Blessed Sacrament."[^a5-girm] The knee is bent toward a box with bread in it, because she teaches that the bread has become Christ. If it hasn't, then a man is adoring bread. He may love the Lord while he does it, but the Lord isn't in the box. *"God that made the world and all things therein... dwelleth not in temples made with hands"* (Acts 17:24).
+
+The sign of the cross is different, and it's very old. Around the year 200, Tertullian said that Christians traced it on their foreheads when they got dressed, sat down to eat, and lit the lamps. He was honest about where it came from, too. If you want a Scripture that commands it, he said, "you will find none."[^a5-tertullian] Luther kept it and told people to do it when they got out of bed.[^a5-luther-cross] In 1603 the Puritans asked King James to take it out of baptism.[^a5-millenary]
+
+I don't do it, and I wouldn't tell another man that he's sinning if he does. If it helps him remember who died for him, that's between him and the Lord (Romans 14:5). What I'd tell him is that it has no power. It doesn't bless him, protect him, or make a prayer count. It's a picture drawn in the air. The cross it points to already did everything that needed doing.
+
+And if you're visiting a church where everybody goes down on one knee, you can walk to your seat and sit down. You don't have to make a show of not doing it, either.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "Holy Water" section, added in the Second Edition, December 2026 -->
+
+## Holy Water
+
+*This section is new in the upcoming Second Edition.*
+
+By the door there's a little bowl of water. People dip their fingers in it on the way in and cross themselves. The priest has blessed the water, and Rome says that it "recalls Baptism." To be fair to her, she doesn't say that it saves anybody. She calls it a *sacramental*, and says that such things "do not confer the grace of the Holy Spirit in the way that the sacraments do," but that they "prepare us to receive grace."[^a5-sacramentals]
+
+I don't believe that anything we do prepares us to receive grace. The Spirit prepares His own people Himself (Appendix A3), and He doesn't need a bowl to do it. And water is water. God made all of it, and a prayer said over a bowl doesn't make that water any holier than what comes out of the tap.
+
+Israel really did have a holy water. In Numbers 19 the ashes of a red heifer were mixed with running water and sprinkled on the unclean, and God commanded it. Hebrews tells us what it was for:
+
+*"For if the blood of bulls and of goats, and the ashes of an heifer sprinkling the unclean, sanctifieth to the purifying of the flesh: How much more shall the blood of Christ, who through the eternal Spirit offered himself without spot to God, purge your conscience from dead works to serve the living God?"* (Hebrews 9:13-14)
+
+It was a shadow. Christ came, and we don't need the bowl anymore. At Cana there were six stone waterpots standing by for the washings of the Jews (John 2:6). Jesus had them filled to the brim, and He turned the water into wine. Nobody at that wedding asked for the washing water back.
+
+If you're His, you've been washed already. *"But ye are washed, but ye are sanctified, but ye are justified"* (1 Corinthians 6:11). You can walk right past the bowl. You're clean.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "On Church Buildings" section, added in the Second Edition, December 2026 -->
 
 ## On Church Buildings
@@ -1142,6 +1184,16 @@ Prove. Not defend. Test. Not protect. Follow. Not guard. That is the posture of 
 ## A Final Word
 
 The institutional church has drifted in many directions. The framework corrects by derivation. What Christ commands, the church must do. What He didn't command, nobody may require. The body is the body whether or not the institution catches up. The sentence says the Author holds His people. The institution is the scaffolding, not the building.
+
+[^a5-girm]: *General Instruction of the Roman Missal* (2003), 274, https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html. It also calls for genuflecting to the cross on Good Friday. *New in the upcoming Second Edition.*
+
+[^a5-tertullian]: Tertullian, *The Chaplet* (*De Corona*), chapters 3-4, https://www.newadvent.org/fathers/0304.htm. He says it of this custom and several others, and he defends them by tradition. *New in the upcoming Second Edition.*
+
+[^a5-luther-cross]: Martin Luther, *The Small Catechism* (1529), Daily Prayers: "In the morning, when you rise, you shall bless yourself with the holy cross," https://bookofconcord.org/small-catechism/daily-prayers/. *New in the upcoming Second Edition.*
+
+[^a5-millenary]: The Millenary Petition (1603), in Henry Gee and William John Hardy, eds., *Documents Illustrative of English Church History* (London: Macmillan, 1896), https://archive.org/details/documentsillustr00geeh. It calls the cross in baptism "superfluous." *New in the upcoming Second Edition.*
+
+[^a5-sacramentals]: *Catechism of the Catholic Church*, 1668 and 1670. *New in the upcoming Second Edition.*
 
 [^a5-regensburg]: The Colloquy of Regensburg (1541) reached agreement on the early articles -- the condition of man before the fall, free will, the cause of sin, and original sin -- before breaking down over justification (the "double justification" formula) and the sacraments. See Anthony N. S. Lane, "Calvin and Article 5 of the Regensburg Colloquy," and the colloquy's agreed articles in *Corpus Reformatorum*. The canon was not its subject.
 

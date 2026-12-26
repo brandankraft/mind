@@ -460,7 +460,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 91:4 - App. A1 (Ed. 2)
 - Psalm 92:7 - Ch. 19, App. A3, App. I, App. M
 - Psalm 94:9 - App. U (Ed. 2)
-- Psalm 95:6 - Ch. 10 (Ed. 2)
+- Psalm 95:6 - App. A5 (Ed. 2)
 - Psalm 100:3 - App. J (Ed. 2)
 - Psalm 102:26 - Ch. 28 (Ed. 2)
 - Psalm 103:14 - App. A11
@@ -1085,7 +1085,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - John 1:18 - Ch. 6, Ch. 25 (Ed. 2), Ch. 28 (Ed. 2), App. A1 (Ed. 2)
 - John 1:51 - App. N (Ed. 2)
 - John 2:5 - App. A3 (Ed. 2)
-- John 2:6 - Ch. 10 (Ed. 2)
+- John 2:6 - App. A5 (Ed. 2)
 - John 2:10 - App. A7
 - John 2:15 - App. A5 (Ed. 2)
 - John 2:19 - App. A10 (Ed. 2)
@@ -1332,7 +1332,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 17:2 - Ch. 15 (Ed. 2), App. A5 (Ed. 2)
 - Acts 17:11 - Ch. 23 (Ed. 2), App. A1 (Ed. 2), App. A5 (Ed. 2), App. A12, App. N (Ed. 2)
 - Acts 17:18 - Ch. 5 (Ed. 2), Ch. 25 (Ed. 2)
-- Acts 17:24 - Ch. 10 (Ed. 2), App. A5 (Ed. 2)
+- Acts 17:24 - App. A5 (Ed. 2)
 - Acts 17:25 - Ch. 6 (Ed. 2)
 - Acts 17:26 - Ch. 30 (Ed. 2), App. A8 (Ed. 2), App. A9 (Ed. 2)
 - Acts 17:27 - App. A9 (Ed. 2)
@@ -1518,7 +1518,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 13:10 - Ch. 20 (Ed. 2), App. A8 (Ed. 2)
 - Romans 14:1 - App. I (Ed. 2)
 - Romans 14:4 - Ch. 30, App. A10, App. A7 (Ed. 2), App. N (Ed. 2), App. A8 (Ed. 2)
-- Romans 14:5 - Ch. 10 (Ed. 2), Ch. 22 (Ed. 2), App. A5 (Ed. 2), App. A7
+- Romans 14:5 - Ch. 22 (Ed. 2), App. A5 (Ed. 2), App. A7
 - Romans 14:5-6 - Ch. 21
 - Romans 14:9 - Ch. 19
 - Romans 14:12 - App. A8 (Ed. 2)
@@ -1573,7 +1573,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Corinthians 6:2-3 - Ch. 28, App. I
 - 1 Corinthians 6:2-5 - App. I (Ed. 2)
 - 1 Corinthians 6:9 - Ch. 14, App. A7
-- 1 Corinthians 6:11 - Ch. 10 (Ed. 2)
+- 1 Corinthians 6:11 - App. A5 (Ed. 2)
 - 1 Corinthians 6:12 - App. A7 (Ed. 2)
 - 1 Corinthians 6:13 - App. A6 (Ed. 2)
 - 1 Corinthians 6:15-19 - App. A7 (Ed. 2)
@@ -2099,7 +2099,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 8:10 - Ch. 20
 - Hebrews 9:10 - App. A10 (Ed. 2)
 - Hebrews 9:12 - Ch. 2, Ch. 6, Ch. 15, Ch. 25
-- Hebrews 9:13-14 - Ch. 10 (Ed. 2)
+- Hebrews 9:13-14 - App. A5 (Ed. 2)
 - Hebrews 9:14 - Ch. 17 (Ed. 2)
 - Hebrews 9:15-17 - Ch. 15 (Ed. 2)
 - Hebrews 9:22 - Ch. 10 (Ed. 2)
