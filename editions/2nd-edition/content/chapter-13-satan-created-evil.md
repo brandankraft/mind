@@ -283,40 +283,6 @@ God's holiness is not threatened by His authorship of evil any more than Disney 
 
 *"The LORD hath made all things for himself: yea, even the wicked for the day of evil."* (Proverbs 16:4)
 
-<!-- ED2:START "Neither Tempteth He Any Man" section, added in the Second Edition, December 2026 -->
-
-## Neither Tempteth He Any Man
-
-*This section is new in the upcoming Second Edition.*
-
-A careful critic will leave Isaiah alone and go to James.
-
-*"Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man."* (James 1:13)
-
-I used to have a quick answer. In 2006 I told a woman on my forum that this verse was "another reason why I reject" the book of James. I don't do that anymore. I hold James, and I read him by the clearer books (Chapter 26). So I owe the verse a better answer.
-
-Start with David.
-
-*"The anger of the LORD was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah."* (2 Samuel 24:1)
-
-Chronicles tells the same story this way: *"Satan stood up against Israel, and provoked David to number Israel"* (1 Chronicles 21:1). *Moved* and *provoked* are the same word in Hebrew. It was one sin. The LORD moved David to it, Satan moved David to it, and David did it and said, *"I have sinned greatly"* (2 Samuel 24:10). Scripture says all three and never apologizes for any of them.
-
-Matthew puts it in one sentence. Jesus was *"led up of the Spirit into the wilderness to be tempted of the devil"* (Matthew 4:1). The Spirit took Him there for that purpose, and the devil did the tempting. When the time came for Ahab to fall, a lying spirit offered to deceive him, and the LORD said, *"Thou shalt persuade him, and prevail also: go forth, and do so"* (1 Kings 22:22).
-
-That's the line James is guarding. God authors the temptation, and He isn't the tempter. In the Greek, James says that *He Himself* tempts nobody. God doesn't whisper in a man's ear and coax him to sin. The devil does that, and the next verse says a man's own lust does it too (James 1:14).
-
-The critic has one good reply. He'll say that the word *of* in "tempted of God" points to where a thing comes from, so James must be denying that God is even the source. But look at the man James is correcting. He's been caught, and he wants somebody to blame. James shuts his mouth. David could have said, "The LORD moved me," and it would have been true, and he would still have been guilty. He said, *"I have sinned."* If James meant that God has no hand in our temptations at all, then 2 Samuel is wrong, and Jesus taught us to pray for nothing when He said, *"lead us not into temptation"* (Matthew 6:13).
-
-The word also has two meanings. God *"did tempt Abraham"* (Genesis 22:1), and Hebrews says that Abraham was *"tried"* (Hebrews 11:17). It's the same Greek word that James uses. God tries His people to show what He has put in them. The devil tempts them to ruin them. It can be the same hour, with two purposes in it.
-
-John says that *"God is light, and in him is no darkness at all"* (1 John 1:5). I believe every word of that. John is telling us what God is like. The darkness is something He thinks, and it isn't what He is. God also says, *"I form the light, and create darkness"* (Isaiah 45:7). A novelist can write a murder without having one in his heart, and God can create darkness and have none in Himself.
-
-So when you're tempted, don't say that God is tempting you. He isn't. Say that He wrote the hour, that He set the limit on it, and that He made the way out before it ever started.
-
-*"God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it."* (1 Corinthians 10:13)
-
-<!-- ED2:END -->
-
 ## The Church Was Wrong
 
 "But the church has always taught that Satan fell!"
@@ -360,6 +326,30 @@ This is the hardest objection to sit with, and I don't fault anyone for raising 
 **"James 1:13 says God doesn't tempt anybody with evil."**
 
 It does, and I believe it. God authors the temptation, and somebody else does the tempting. See the section above called "Neither Tempteth He Any Man."
+
+*"Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man."* (James 1:13)
+
+I used to have a quick answer. In 2006 I told a woman on my forum that this verse was "another reason why I reject" the book of James. I don't do that anymore. I hold James, and I read him by the clearer books (Chapter 26). So I owe the verse a better answer.
+
+Start with David.
+
+*"The anger of the LORD was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah."* (2 Samuel 24:1)
+
+Chronicles tells the same story this way: *"Satan stood up against Israel, and provoked David to number Israel"* (1 Chronicles 21:1). *Moved* and *provoked* are the same word in Hebrew. It was one sin. The LORD moved David to it, Satan moved David to it, and David did it and said, *"I have sinned greatly"* (2 Samuel 24:10). Scripture says all three and never apologizes for any of them.
+
+Matthew puts it in one sentence. Jesus was *"led up of the Spirit into the wilderness to be tempted of the devil"* (Matthew 4:1). The Spirit took Him there for that purpose, and the devil did the tempting. When the time came for Ahab to fall, a lying spirit offered to deceive him, and the LORD said, *"Thou shalt persuade him, and prevail also: go forth, and do so"* (1 Kings 22:22).
+
+That's the line James is guarding. God authors the temptation, and He isn't the tempter. In the Greek, James says that *He Himself* tempts nobody. God doesn't whisper in a man's ear and coax him to sin. The devil does that, and the next verse says a man's own lust does it too (James 1:14).
+
+The critic has one good reply. He'll say that the word *of* in "tempted of God" points to where a thing comes from, so James must be denying that God is even the source. But look at the man James is correcting. He's been caught, and he wants somebody to blame. James shuts his mouth. David could have said, "The LORD moved me," and it would have been true, and he would still have been guilty. He said, *"I have sinned."* If James meant that God has no hand in our temptations at all, then 2 Samuel is wrong, and Jesus taught us to pray for nothing when He said, *"lead us not into temptation"* (Matthew 6:13).
+
+The word also has two meanings. God *"did tempt Abraham"* (Genesis 22:1), and Hebrews says that Abraham was *"tried"* (Hebrews 11:17). It's the same Greek word that James uses. God tries His people to show what He has put in them. The devil tempts them to ruin them. It can be the same hour, with two purposes in it.
+
+John says that *"God is light, and in him is no darkness at all"* (1 John 1:5). I believe every word of that. John is telling us what God is like. The darkness is something He thinks, and it isn't what He is. God also says, *"I form the light, and create darkness"* (Isaiah 45:7). A novelist can write a murder without having one in his heart, and God can create darkness and have none in Himself.
+
+So when you're tempted, don't say that God is tempting you. He isn't. Say that He wrote the hour, that He set the limit on it, and that He made the way out before it ever started.
+
+*"God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it."* (1 Corinthians 10:13)
 
 <!-- ED2:END -->
 

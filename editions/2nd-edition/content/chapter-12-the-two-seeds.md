@@ -22,6 +22,15 @@ And notice the language: *thy seed* and *her seed*. Seed is lineage. Offspring. 
 
 Bob Higby used to put it this way, and it's the clearest statement I've ever heard on the subject: the difference between the elect and the reprobate is not a difference of degree. It is a difference of *kind*. "As a rock differs from an apple." Not two variations of the same thing. Two entirely different things wearing the same biological suit.
 
+| | Seed of the Woman (elect) | Seed of the Serpent (reprobate) |
+|---|---|---|
+| Spiritual father | God | The devil (John 8:44) |
+| Authored with | A sin nature, temporary, removed at glorification | A sin nature, permanent, never removed |
+| Bears the image of | God, being conformed to Christ (Rom 8:29) | The serpent (John 8:44) |
+| Regeneration | Yes -- in time, by the Spirit | Never |
+| Final destiny | Vessels of mercy afore prepared unto glory (Rom 9:23) | Vessels of wrath fitted to destruction (Rom 9:22) |
+| Key texts | Gen 3:15; Rom 8:29; Rom 9:23; Eph 1:4 | Gen 3:15; John 8:44; Rom 9:22; 2 Pet 2:12 |
+
 <!-- ED2:START "The Seed Does Not Follow the Bloodline" paragraphs and the 2005 chart, added in the Second Edition, December 2026 -->
 
 *The next two paragraphs and the chart are new in the upcoming Second Edition.*
@@ -36,15 +45,6 @@ And the seed does not follow the bloodline. In 2005 I drew this out by hand for 
 I made one mistake in it. The chart gives Abel descendants, and Scripture never mentions any. After Cain killed him, Eve said God had appointed her *"another seed instead of Abel, whom Cain slew"* (Genesis 4:25), and that seed was Seth. So the line I drew down from Abel belongs under Seth. I have left the chart the way I drew it, because it is part of the record of how this book came to be.
 
 <!-- ED2:END -->
-
-| | Seed of the Woman (elect) | Seed of the Serpent (reprobate) |
-|---|---|---|
-| Spiritual father | God | The devil (John 8:44) |
-| Authored with | A sin nature, temporary, removed at glorification | A sin nature, permanent, never removed |
-| Bears the image of | God, being conformed to Christ (Rom 8:29) | The serpent (John 8:44) |
-| Regeneration | Yes -- in time, by the Spirit | Never |
-| Final destiny | Vessels of mercy afore prepared unto glory (Rom 9:23) | Vessels of wrath fitted to destruction (Rom 9:22) |
-| Key texts | Gen 3:15; Rom 8:29; Rom 9:23; Eph 1:4 | Gen 3:15; John 8:44; Rom 9:22; 2 Pet 2:12 |
 
 ## The Ontological Difference
 

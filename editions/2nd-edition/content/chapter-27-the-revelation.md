@@ -62,26 +62,6 @@ Most of Revelation's early chapters (the seven churches, the seals, the trumpets
 
 <figure class="book-figure-wide"><img src="partial_preterism.png" alt="Partial preterism timeline" /><figcaption>Partial preterism: much was fulfilled in AD 70, but the return, resurrection, and final judgment remain genuinely future.</figcaption></figure>
 
-<!-- ED2:START "Schweitzer, Dodd, and Bultmann" section, added in the Second Edition, December 2026 -->
-
-## Schweitzer, Dodd, and Bultmann
-
-*This section is new in the upcoming Second Edition.*
-
-In the first half of the twentieth century three scholars reshaped the way the universities read the last things, and most of the church never heard their names. They are worth knowing, because each one of them threw away part of what the Lord said.
-
-Albert Schweitzer read the Lord's sayings about judgment coming soon and decided that Jesus had been wrong. In *The Quest of the Historical Jesus* he pictured a Jesus who expected the world to end in His own lifetime. He *"lays hold of the wheel of the world to set it moving on that last revolution which is to bring all ordinary history to a close. It refuses to turn, and He throws Himself upon it. Then it does turn; and crushes Him."*[^c27-schweitzer] In a phrase Robert Reymond quotes, Schweitzer's Jesus was a *"deluded fanatic."*[^c27-reymond-fanatic] Schweitzer was right about one thing: Jesus did say that judgment was near. *"This generation shall not pass, till all these things be fulfilled"* (Matthew 24:34), and they were fulfilled in AD 70, as the section above shows. He also said, *"There be some standing here, which shall not taste of death, till they see the Son of man coming in his kingdom"* (Matthew 16:28), and John Gill read that the same way: the apostle John lived to see the kingdom come in power and Jerusalem fall.[^c27-gill-1628] The prophecy he called a failure is one of the clearest prophecies ever fulfilled.
-
-C. H. Dodd swung the other way. In *The Parables of the Kingdom* (1935) he taught that the kingdom had already come in Jesus' ministry, and that the future coming was something the church added later when Jesus didn't come back. Dodd was half right, and this chapter has already said so: *"the kingdom of God is within you"* (Luke 17:21). The kingdom is spiritual and it is here. But the two men in white who stood by the disciples on the mountain didn't tell them that the coming had already happened. They said, *"this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven"* (Acts 1:11). The kingdom is here, and the King is still coming.
-
-Rudolf Bultmann went the furthest. He said that the New Testament was written in the language of myth, and that the myth had to be stripped off to reach the message. The end of the world, for Bultmann, is the moment a man decides to live authentically, here and now. What mattered was the idea of God in the message and the idea of human existence, *"not the belief that the end of the world is just ahead."*[^c27-reymond-bultmann] Look at what he did. He took the last things out of God's hands and put them in a man's decision. That is the Arminian move in a professor's robe.
-
-All three were standing on the same floor. Reymond quotes the Dutch theologian Hendrikus Berkhof, who put that floor into words: we live in a world *"ruled to its farthest corners by the same laws,"* and *"there is no room for either heaven or hell."*[^c27-reymond-berkhof] Peter had heard that before: *"Where is the promise of his coming? for since the fathers fell asleep, all things continue as they were from the beginning of the creation"* (2 Peter 3:4). The laws they meant are the Author's rendering constraints, and He takes them off whenever He wills (Chapter 29). Peter had already answered the charge of myth: *"we have not followed cunningly devised fables"* (2 Peter 1:16).
-
-Reymond tells what came next. Into *"this wasteland of views"* swept dispensationalism, with its charts and its rapture, and evangelicals welcomed it because at least it said that Christ was coming back.[^c27-reymond-wasteland] The church traded one error for another. The partial preterist, historicist reading this chapter holds keeps all of it: what Jesus said would come on that generation came, the kingdom is here now, and the same Jesus is coming back.
-
-<!-- ED2:END -->
-
 <figure class="book-figure-wide"><img src="historicism.png" alt="Historicist maps of Revelation" /><figcaption>A representative historicist reading of Revelation: the book as a prophetic map of church history, from the apostolic age to the consummation. Historicists differ on the exact dates and divisions.</figcaption></figure>
 
 ## Historicism -- The Original Reformed Framework
@@ -123,6 +103,26 @@ The world is not getting better. The gospel is not progressively winning. The ga
 Postmillennialism is triumphalist, and triumphalism is a kind of pride. It assumes we can *see* the direction of history by looking at the rendering. But we can't. Only the Author sees the filmstrip from above. The character in the story can't tell whether the plotline is rising or falling by looking at the current page. And the posture of a character who trusts the Author isn't triumphalism. It's faithfulness. Quiet, steady, soft-spoken faithfulness. Present the truth. Wait on the Lord. He knows the ending. We don't.
 
 Mary Van Weelden makes the same case from the biblical-theological side in her exegesis of Isaiah 24-27. The prophecy's vision is a struggling remnant and a city of chaos awaiting final judgment, not a gradually Christianized earth awaiting a victorious return. *"The Lord will work through Zion, rather than Zion doing the work."*[^c27-vanweelden] The remnant does not build the kingdom. The Lord does. Her reading sharpens the exegetical spine of the rejection the framework has already argued from posture and sovereignty. See the bibliography for the full citation.
+
+<!-- ED2:START "Schweitzer, Dodd, and Bultmann" section, added in the Second Edition, December 2026 -->
+
+## Schweitzer, Dodd, and Bultmann
+
+*This section is new in the upcoming Second Edition.*
+
+In the first half of the twentieth century three scholars reshaped the way the universities read the last things, and most of the church never heard their names. They are worth knowing, because each one of them threw away part of what the Lord said.
+
+Albert Schweitzer read the Lord's sayings about judgment coming soon and decided that Jesus had been wrong. In *The Quest of the Historical Jesus* he pictured a Jesus who expected the world to end in His own lifetime. He *"lays hold of the wheel of the world to set it moving on that last revolution which is to bring all ordinary history to a close. It refuses to turn, and He throws Himself upon it. Then it does turn; and crushes Him."*[^c27-schweitzer] In a phrase Robert Reymond quotes, Schweitzer's Jesus was a *"deluded fanatic."*[^c27-reymond-fanatic] Schweitzer was right about one thing: Jesus did say that judgment was near. *"This generation shall not pass, till all these things be fulfilled"* (Matthew 24:34), and they were fulfilled in AD 70, as the section above shows. He also said, *"There be some standing here, which shall not taste of death, till they see the Son of man coming in his kingdom"* (Matthew 16:28), and John Gill read that the same way: the apostle John lived to see the kingdom come in power and Jerusalem fall.[^c27-gill-1628] The prophecy he called a failure is one of the clearest prophecies ever fulfilled.
+
+C. H. Dodd swung the other way. In *The Parables of the Kingdom* (1935) he taught that the kingdom had already come in Jesus' ministry, and that the future coming was something the church added later when Jesus didn't come back. Dodd was half right, and this chapter has already said so: *"the kingdom of God is within you"* (Luke 17:21). The kingdom is spiritual and it is here. But the two men in white who stood by the disciples on the mountain didn't tell them that the coming had already happened. They said, *"this same Jesus, which is taken up from you into heaven, shall so come in like manner as ye have seen him go into heaven"* (Acts 1:11). The kingdom is here, and the King is still coming.
+
+Rudolf Bultmann went the furthest. He said that the New Testament was written in the language of myth, and that the myth had to be stripped off to reach the message. The end of the world, for Bultmann, is the moment a man decides to live authentically, here and now. What mattered was the idea of God in the message and the idea of human existence, *"not the belief that the end of the world is just ahead."*[^c27-reymond-bultmann] Look at what he did. He took the last things out of God's hands and put them in a man's decision. That is the Arminian move in a professor's robe.
+
+All three were standing on the same floor. Reymond quotes the Dutch theologian Hendrikus Berkhof, who put that floor into words: we live in a world *"ruled to its farthest corners by the same laws,"* and *"there is no room for either heaven or hell."*[^c27-reymond-berkhof] Peter had heard that before: *"Where is the promise of his coming? for since the fathers fell asleep, all things continue as they were from the beginning of the creation"* (2 Peter 3:4). The laws they meant are the Author's rendering constraints, and He takes them off whenever He wills (Chapter 29). Peter had already answered the charge of myth: *"we have not followed cunningly devised fables"* (2 Peter 1:16).
+
+Reymond tells what came next. Into *"this wasteland of views"* swept dispensationalism, with its charts and its rapture, and evangelicals welcomed it because at least it said that Christ was coming back.[^c27-reymond-wasteland] The church traded one error for another. The partial preterist, historicist reading this chapter holds keeps all of it: what Jesus said would come on that generation came, the kingdom is here now, and the same Jesus is coming back.
+
+<!-- ED2:END -->
 
 ## AI and the Final Chapter
 

@@ -64,6 +64,14 @@ And God doesn't need an alibi. He never asked for one. He told us plainly:
 
 *"The LORD hath made all things for himself: yea, even the wicked for the day of evil."* (Proverbs 16:4)
 
+<!-- ED2:START "God sends it" paragraph in "Permission Is Sovereignty with Plausible Deniability," added in the Second Edition, December 2026 -->
+
+*The next paragraph is new in the upcoming Second Edition.*
+
+And God doesn't only stand back and let evil happen. Scripture shows Him sending it. When the time came for Ahab to die, the LORD asked His host, *"Who shall persuade Ahab, that he may go up and fall at Ramothgilead?"* A spirit offered to be *"a lying spirit in the mouth of all his prophets,"* and the LORD said, *"Thou shalt persuade him, and prevail also: go forth, and do so"* (1 Kings 22:20-22). Paul says the same of the men who follow the man of sin: *"God shall send them strong delusion, that they should believe a lie: That they all might be damned who believed not the truth"* (2 Thessalonians 2:11-12). John saw ten kings give their kingdom to the beast, *"For God hath put in their hearts to fulfil his will"* (Revelation 17:17). And through Isaiah God called a pagan king from the east *"the man that executeth my counsel,"* and said, *"I have purposed it, I will also do it"* (Isaiah 46:11). Nobody permits a man to carry out his counsel. He sends him.
+
+<!-- ED2:END -->
+
 God creates evil. He causes it. He made the wicked for the day of evil. These are not proof-texts ripped from context. These are the consistent testimony of Scripture from Genesis to Revelation. And the theological tradition that adds the word "permission" to soften them is not being faithful to the text. It's being faithful to Plato.
 
 The law of Plato, again. The assumption that God cannot be the source of evil. An assumption that comes from Greek philosophy, not from the Hebrew Scriptures. And an assumption that has distorted Reformed theology from the Patristic era to the present day.
@@ -71,16 +79,6 @@ The law of Plato, again. The assumption that God cannot be the source of evil. A
 And here is where the absurdity of "permission" becomes impossible to ignore. If I own a dog, and I know the dog will run into the street, and I have the power to stop it, and I open the door and let it go, and the dog is killed by a car, no court in the world accepts "I just allowed it to happen" as a defense. I knew. I could have prevented it. I chose not to. The dog is dead. The word "permission" does not change the outcome. It does not reduce my responsibility. It is just the word "authorship" wearing a disguise.
 
 And yet the entire Reformed tradition offers God this defense. The God who is omniscient (He knew), omnipotent (He could have stopped it), and sovereign (nothing happens outside His will) is given the alibi of "permission" by men who would not accept that alibi from a dog owner. The standard the tradition holds for God is *lower* than the standard it holds for a man with a pet. And the men who hold that standard do not see the absurdity, because the law of Plato is running in their firmware, and the law says God cannot author evil, so "permission" is the only word their system allows.
-
-<!-- ED2:START "God sends it" and "the lying spirit" paragraphs in "Permission Is Sovereignty with Plausible Deniability," added in the Second Edition, December 2026 -->
-
-*The next two paragraphs are new in the upcoming Second Edition.*
-
-And God doesn't only stand back and let evil happen. Scripture shows Him sending it. When the time came for Ahab to die, the LORD asked His host, *"Who shall persuade Ahab, that he may go up and fall at Ramothgilead?"* A spirit offered to be *"a lying spirit in the mouth of all his prophets,"* and the LORD said, *"Thou shalt persuade him, and prevail also: go forth, and do so"* (1 Kings 22:20-22). Paul says the same of the men who follow the man of sin: *"God shall send them strong delusion, that they should believe a lie: That they all might be damned who believed not the truth"* (2 Thessalonians 2:11-12). John saw ten kings give their kingdom to the beast, *"For God hath put in their hearts to fulfil his will"* (Revelation 17:17). And through Isaiah God called a pagan king from the east *"the man that executeth my counsel,"* and said, *"I have purposed it, I will also do it"* (Isaiah 46:11). Nobody permits a man to carry out his counsel. He sends him.
-
-Somebody will say that God *"cannot lie"* (Titus 1:2), so He couldn't have sent a lying spirit. But Micaiah stood in front of Ahab and said, *"the LORD hath put a lying spirit in the mouth of all these thy prophets"* (1 Kings 22:23). God authored that lie, and He never told one. The spirit lied, and four hundred prophets repeated it. Then God sent His own prophet to tell Ahab to his face exactly what had been done. The truth Ahab heard that day came from the God who had sent the lie. Authoring a sin isn't committing it, because sin is rebellion against God, and God will never rebel against Himself (Chapter 13).
-
-<!-- ED2:END -->
 
 God does not need an alibi. He does not want one. He told us what He does. *"I create evil."* And the man who adds the word "permission" to that sentence is not protecting God. He is protecting himself from a God who is bigger than his theology can hold.
 
@@ -183,6 +181,14 @@ The charge assumes all humans are the same. They're not. The elect and reprobate
 **"If God authored everything, we're just puppets."**
 
 Puppets don't have experiences. Characters in a novel do. The character's joy is real. The character's grief is real. The character's faith is real. The fact that the Author wrote it doesn't make it less real. It makes it *more* real, because it means the experience was intentional. God didn't accidentally give you that moment of assurance. He wrote it. On purpose. For you. He loves you.
+
+<!-- ED2:START "the lying spirit" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+Somebody will say that God *"cannot lie"* (Titus 1:2), so He couldn't have sent a lying spirit. But Micaiah stood in front of Ahab and said, *"the LORD hath put a lying spirit in the mouth of all these thy prophets"* (1 Kings 22:23). God authored that lie, and He never told one. The spirit lied, and four hundred prophets repeated it. Then God sent His own prophet to tell Ahab to his face exactly what had been done. The truth Ahab heard that day came from the God who had sent the lie. Authoring a sin isn't committing it, because sin is rebellion against God, and God will never rebel against Himself (Chapter 13).
+
+<!-- ED2:END -->
 
 <!-- ED2:START "Predestination is just Greek fate" objection, added in the Second Edition, December 2026 -->
 
