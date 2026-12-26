@@ -986,6 +986,9 @@ with open(idx_file, 'w') as f:
         # reads the Ed. 2 regions and marks set above, so it comes after them.
         python3 "$SCRIPT_DIR/transforms/transform_scripture_links.py" "$POST_BUILD_DIR" >&2
 
+        # Bibliography: "Quoted in Appendix A5, On James" links to the note there.
+        python3 "$SCRIPT_DIR/transforms/transform_bibliography_links.py" "$POST_BUILD_DIR" >&2
+
         # Add more post-build transforms here as needed
 
         echo -e " ${GREEN}done${NC}"

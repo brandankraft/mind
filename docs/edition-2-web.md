@@ -299,5 +299,8 @@ topical-index (`.topical-index > ul > li`) filters, and neither is wrapped.
   links opened the wrong section. `engine/transforms/transform_scripture_links.py` now runs last in the web build and sends
   every link to the section that cites the verse. The build prints `scripture index links: N, M corrected, 0 not found`;
   a verse named there is in the index and not in the text.
+- Bibliography entries link by themselves (2026-12-26, `engine/transforms/transform_bibliography_links.py`): "Quoted in
+  Appendix A5, On James" opens the footnote that cites the source. Naming the section in the entry picks the right note.
+  Run it with `--report` to see the places it could only link to a page.
 - `docs/deploy.md` still describes the old PristineGrace deploy path. The web
   reader's home is inthemindofgod.com now (pristinegrace.org/mind 301s there).
