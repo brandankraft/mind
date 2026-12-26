@@ -161,6 +161,28 @@ The mourning is real. The comfort is real. And both were authored before the fir
 
 **For further study:** Ps. 6:6-7; Ps. 13:1-2; Ps. 22:1-2; Ps. 42:3; Ps. 42:9-11; Ps. 43:5; Ps. 55:4-5; Ps. 69:1-3; Ps. 77:1-9; Ps. 88:1-18; Ps. 102:1-11; Job 3:1-26; Job 6:2-4; Job 7:11; Job 10:1; Job 30:16-20; Lam. 3:1-20; Eccl. 3:4; Isa. 53:3; Matt. 26:38; John 11:35; 2 Cor. 1:3-4; 2 Cor. 7:6; 1 Thess. 4:13.
 
+<!-- ED2:START "On the Dark Where God Was" section, added in the Second Edition, December 2026 -->
+
+## On the Dark Where God Was
+
+*This section is new in the upcoming Second Edition.*
+
+*"And the people stood afar off, and Moses drew near unto the thick darkness where God was."* (Exodus 20:21)
+
+Read the end of that again. The dark was where God *was*.
+
+I always had it the other way around. I figured that God was in the light, and if I was in the dark, then I'd wandered off, and I'd better find my way back to Him. I spent years lying awake in it, afraid of a verdict (Chapter 15). I never thought to ask who else was in there.
+
+I'm not going to tell you that the dark is good. The people at that mountain were shaking. Heman wrote a psalm in it, and it ends with *"mine acquaintance into darkness"* (Psalm 88:18). There's no sunrise in the last verse. God read that one and put it in the Book.
+
+And I'm not saying that there's any darkness in God. John says that there's none at all (Chapter 13). But it doesn't stop Him from being there. *"The darkness and the light are both alike to thee"* (Psalm 139:12). You can't see your hand. He can see you fine.
+
+The darkest it ever got was three hours in the middle of an afternoon, with His Son on a cross. God was there, too (Appendix A3).
+
+So if it's dark where you are, you may not be far from Him. You may be closer than the people standing back where it's safe.
+
+<!-- ED2:END -->
+
 ## On Comforting the Grieving
 
 The last section told you what grief IS in the framework. This section tells you what to DO when you're standing next to someone who's in it.

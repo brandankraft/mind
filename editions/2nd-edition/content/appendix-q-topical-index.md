@@ -1755,6 +1755,8 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Covenant companion (the wife of thy covenant, Malachi 2:14, as the biblical term for the eternal spousal bond)** -- Ch. 29, App. A6 (Eschatology section), App. N (Costume 22)
 
+- **Darkness (where God was)** -- App. A10
+
 - **Dating / relationships** -- Ch. 10 (marriage as covenant)
 
 - **Death, fear of** -- App. A11

@@ -371,7 +371,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Assurance.** In the framework, assurance is not a separate experience from faith. Faith IS assurance (Hebrews 11:1). Doubt is a different thing at a different layer, produced by the old firmware sending competing signals. See Faith, Hypostasis, Firmware, and Chapter 21.
+**Assurance.** In the framework, assurance is not a separate experience from faith. Faith IS assurance (Hebrews 11:1). Doubt is a different thing at a different layer, produced by the old firmware sending competing signals. See Faith, Hypostasis, Firmware, Darkness, and Chapter 21.
 
 **Athanasius.** Fourth-century champion of the Son's full deity against Arius. The framework's posture toward his era is consistent: it upholds the defense of the Son's deity without reservation while declining the eternal-generation language the Nicene settlement used to mount it, treating that structure as a Plotinian template rather than a Scriptural necessity. Honored for the fight; released from the borrowed scaffolding. See Arius / Arianism, Nicaea, Council of / Nicene Creed, Eternal generation, Cappadocian fathers, and Appendix A1.
 
@@ -1151,6 +1151,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
+**Darkness.** In Scripture, sometimes a picture of sin and falsehood, and in God there is none of that (1 John 1:5). It can also be something God makes (Isaiah 45:7), and a place where He is. Moses *"drew near unto the thick darkness where God was"* (Exodus 20:21). The framework says that a believer who can't see anything may not be far from Him, because *"the darkness and the light are both alike to thee"* (Psalm 139:12). It doesn't tell a suffering man that his darkness is good. See Omnipresence, Suffering, Depression, Grief, Descent into hell, Chapter 13, and Appendix A10. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
 **Darwin, Charles.** English naturalist (1809-1882) who explained the kinds of animals by natural selection. In Appendix U a skeptic uses him to say that science has left God nothing to do. The framework answers that God was never filling in gaps. He is thinking the whole thing. See Evolution, Natural selection, and Appendix U. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
@@ -1249,13 +1255,13 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Depression.** A heaviness that may come from the body as much as from the mind. The framework says that it isn't a sin and isn't a lack of faith. The brain is hardware, and hardware can need a doctor. Prayer, medicine, sleep, and an honest friend all belong here. *"He remembereth that we are dust"* (Psalm 103:14). See Four-layer model, Suicide, and Appendices A11 and A12. *New in the upcoming Second Edition.*
+**Depression.** A heaviness that may come from the body as much as from the mind. The framework says that it isn't a sin and isn't a lack of faith. The brain is hardware, and hardware can need a doctor. Prayer, medicine, sleep, and an honest friend all belong here. *"He remembereth that we are dust"* (Psalm 103:14). See Four-layer model, Suicide, Darkness, and Appendices A11 and A12. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 <!-- ED2:START -->
 
-**Descent into hell.** The line in the Apostles' Creed, *"he descended into hell."* Hell is not a place below. It is the presence of God met without a covering, and Christ met it on the cross, in the three hours of darkness, before He died. He was in paradise that same day. The book leaves open what Peter means by *"the spirits in prison"* (1 Peter 3:19), and denies that anyone was offered a second chance. See Glass, the, Soul sleep, Chapters 6 and 28, and Appendix A3. *New in the upcoming Second Edition.*
+**Descent into hell.** The line in the Apostles' Creed, *"he descended into hell."* Hell is not a place below. It is the presence of God met without a covering, and Christ met it on the cross, in the three hours of darkness, before He died. He was in paradise that same day. The book leaves open what Peter means by *"the spirits in prison"* (1 Peter 3:19), and denies that anyone was offered a second chance. See Glass, the, Soul sleep, Darkness, Chapters 6 and 28, and Appendix A3. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2263,7 +2269,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Grief.** Sorrow over a loss. The framework says that believing God ordained it doesn't make it hurt less, and that tears aren't a lack of faith. Jesus wept. A believer who has died is with the Lord, and God hasn't stopped thinking of him. See Intermediate state, Resurrection, Suffering, Anger, and Appendices A10 and A11. *New in the upcoming Second Edition.*
+**Grief.** Sorrow over a loss. The framework says that believing God ordained it doesn't make it hurt less, and that tears aren't a lack of faith. Jesus wept. A believer who has died is with the Lord, and God hasn't stopped thinking of him. See Intermediate state, Resurrection, Suffering, Anger, Darkness, and Appendices A10 and A11. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3881,7 +3887,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Omnipotence.** God's unlimited power, read in the framework as the Author's authority over His own rendering. The clay has no power the potter did not author; nothing resists the Mind that thinks it. Power is not God straining against an independent reality but the rendering obeying the One who is continuously thinking it. See Divine attributes, Author, the, Providence, and Appendix A1.
 
-**Omnipresence.** God's presence everywhere, read in the framework not as an infinite substance spread through space but as the Author's immediate relation to every point of the rendering. There is no place He must travel to, because every frame is a thought He is thinking. The no-gap: He is nearer to each thing than it is to itself. See Divine attributes, Omniscience, Substrate, and Appendix A1.
+**Omnipresence.** God's presence everywhere, read in the framework not as an infinite substance spread through space but as the Author's immediate relation to every point of the rendering. There is no place He must travel to, because every frame is a thought He is thinking. The no-gap: He is nearer to each thing than it is to itself. See Divine attributes, Omniscience, Substrate, Darkness, and Appendix A1.
 
 **Omniscience.** God's exhaustive knowledge, read in the framework as the Author knowing the story because He is writing it. He does not foresee the future by looking ahead; He knows it because He is thinking it. Foreknowledge is authorship, not prediction. See Divine attributes, Decree, Determinate counsel, and Appendices A1 and B.
 
@@ -5237,7 +5243,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Suffering.** Pain of body or mind. The framework says that God authors it and doesn't merely allow it (Isaiah 45:7). That isn't a comfortable answer. It does mean that no pain is wasted, that God's grace is enough in it, and that it ends for His people. See Theodicy, Providence, Grief, and Appendices A9 and A11. *New in the upcoming Second Edition.*
+**Suffering.** Pain of body or mind. The framework says that God authors it and doesn't merely allow it (Isaiah 45:7). That isn't a comfortable answer. It does mean that no pain is wasted, that God's grace is enough in it, and that it ends for His people. See Theodicy, Providence, Grief, Darkness, and Appendices A9 and A11. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

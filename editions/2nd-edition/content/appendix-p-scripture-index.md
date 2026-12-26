@@ -142,6 +142,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Exodus 20:13 - App. A8 (Ed. 2)
 - Exodus 20:15 - App. A8 (Ed. 2)
 - Exodus 20:16 - App. A8 (Ed. 2)
+- Exodus 20:21 - App. A10 (Ed. 2)
 - Exodus 21:2 - Ch. 9 (Ed. 2)
 - Exodus 21:5-6 - Ch. 9 (Ed. 2)
 - Exodus 21:10 - App. A7 (Ed. 2)
@@ -451,6 +452,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 68:5-6 - App. A7
 - Psalm 73:24 - App. A6 (Ed. 2)
 - Psalm 76:10 - App. A11 (Ed. 2)
+- Psalm 88:18 - App. A10 (Ed. 2)
 - Psalm 89:34 - Ch. 2
 - Psalm 90:2 - Ch. 2, Ch. 6 (Ed. 2), Ch. 13 (Ed. 2), App. A1
 - Psalm 91:4 - App. A1 (Ed. 2)
@@ -486,6 +488,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 136:1-26 - App. A3 (Ed. 2)
 - Psalm 139:7 - App. J (Ed. 2)
 - Psalm 139:7-8 - Ch. 28
+- Psalm 139:12 - App. A10 (Ed. 2)
 - Psalm 139:13-16 - App. A12
 - Psalm 139:14 - App. A7 (Ed. 2)
 - Psalm 139:16 - Ch. 2, Ch. 11, Ch. 14, Ch. 28, App. A1, App. A11, App. A12, App. A3 (Ed. 2), App. A6, App. A7, App. A9 (Ed. 2)
