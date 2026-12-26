@@ -74,7 +74,7 @@ Gee, Henry, and William John Hardy, eds. *Documents Illustrative of English Chur
 
 Tertullian. *On Baptism.* Circa 200. Chapter 18 counsels delaying the baptism of little children. In *Ante-Nicene Fathers,* vol. 3. Quoted in Chapter 22. *New in the upcoming Second Edition.*
 
-Emmerich, Anne Catherine. *The Dolorous Passion of Our Lord Jesus Christ.* 1833. https://www.gutenberg.org/ebooks/10866. The visions behind parts of *The Passion of the Christ*. Cited in Chapter 21. *New in the upcoming Second Edition.*
+Emmerich, Anne Catherine. *The Dolorous Passion of Our Lord Jesus Christ.* 1833. https://www.gutenberg.org/ebooks/10866. The visions behind parts of *The Passion of the Christ*. Cited in Appendix A7. *New in the upcoming Second Edition.*
 
 Eusebius of Caesarea. *Life of Constantine.* Book IV.61, Constantine's baptism on his deathbed (337). In *Nicene and Post-Nicene Fathers,* series 2, vol. 1. Quoted in Chapter 22. *New in the upcoming Second Edition.*
 
@@ -374,7 +374,7 @@ Fortner, Don. *Discovering Christ in Luke.* Grace Baptist Church of Danville. On
 
 Fortner, Don. *Grace for Today.* Grace Baptist Church of Danville. The reading for January 26, that the miraculous apostolic gifts ceased with the apostolic age, is quoted in Appendix I, in The Spirit's Gifts chart. *New in the upcoming Second Edition.*
 
-Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the seven visions of Revelation as each covering the whole gospel age, from the first coming of Christ to the second. Quoted in Chapter 21, On Tattoos, on the name in the foreheads of God's servants, and in Chapter 28 on the fire of 2 Peter 3:10. *New in the upcoming Second Edition.*
+Fortner, Don. *Discovering Christ in Revelation.* Danville, KY, 2007. Reads the seven visions of Revelation as each covering the whole gospel age, from the first coming of Christ to the second. Quoted in Appendix A7, On Tattoos, on the name in the foreheads of God's servants, and in Chapter 28 on the fire of 2 Peter 3:10. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -406,7 +406,7 @@ Gill, John. *An Exposition of the New Testament.* London, 1746-48. Gill's forens
 
 <!-- ED2:START -->
 
-Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. His comments on 2 John 1:9-10, 1 Corinthians 3:12-15, Philippians 3:15, Romans 14:1 and Revelation 12:15 are quoted in Appendix I, in the Chapter 30 chart. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Chapter 21, On Tattoos. His comment on Acts 16:31 is quoted in Appendix A10, Where the Gate Ends, and his comment on Romans 8:13 is quoted in Chapter 18. His comment on 1 John 5:16 is quoted in Appendix A3, On the Sin Unto Death, and his comment on 1 Thessalonians 5:19 in Appendix A4, On Grieving and Quenching the Spirit. His comment on James 4:7 is quoted in Appendix A2, On Resisting the Devil, and his comment on Hebrews 6:2 in Appendix A5, On the Laying On of Hands. His comments on 1 Corinthians 14, on Hebrew as the unknown tongue, are quoted in Appendix A4, On the Tongues at Corinth. *New in the upcoming Second Edition.*
+Gill, John. *An Exposition of the New Testament.* London, 1746-48. On Galatians 2:16, where he reads "the faith of Jesus Christ" as the faith that has Christ for its object, author, and finisher. Quoted in Appendix A3, On "The Faith of Christ." His comments on Matthew 16:18-19, on the rock and the keys, are quoted in Appendix A5, On the Keys and the Rock. His reading of Romans 11:26 as the Jewish nation is quoted, and not followed, in Appendix A6, On "All Israel Shall Be Saved." His two readings of the oil in James 5:14 are given in Appendix A4, On Praying for the Sick, his comment on John 13:14 is quoted in Appendix A5, On Washing Feet, and his comment on Acts 5:1 is quoted in Appendix A9, On Ananias and Sapphira. His comments on 2 John 1:9-10, 1 Corinthians 3:12-15, Philippians 3:15, Romans 14:1 and Revelation 12:15 are quoted in Appendix I, in the Chapter 30 chart. From his companion *Exposition of the Old Testament,* his comment on Daniel 8:14 is used in Appendix A3, On the Investigative Judgment, and his comment on Leviticus 19:28 is quoted in Appendix A7, On Tattoos. His comment on Acts 16:31 is quoted in Appendix A10, Where the Gate Ends, and his comment on Romans 8:13 is quoted in Chapter 18. His comment on 1 John 5:16 is quoted in Appendix A3, On the Sin Unto Death, and his comment on 1 Thessalonians 5:19 in Appendix A4, On Grieving and Quenching the Spirit. His comment on James 4:7 is quoted in Appendix A2, On Resisting the Devil, and his comment on Hebrews 6:2 in Appendix A5, On the Laying On of Hands. His comments on 1 Corinthians 14, on Hebrew as the unknown tongue, are quoted in Appendix A4, On the Tongues at Corinth. *New in the upcoming Second Edition.*
 
 Gill, John. Letter to a friend, written near his death in 1771. On depending on the love of God for his whole salvation. Quoted in Appendix A3, On Conditional Time Salvation, as the author quoted it in 2004. *New in the upcoming Second Edition.*
 
@@ -718,7 +718,7 @@ Kraft, Brandan. "Homesick for a Country I Have Never Seen." pristinegrace.org, J
 
 Kraft, Brandan. "I Don't Know." pristinegrace.org, April 23, 2020. https://www.pristinegrace.org/articles/19671. Quoted in Appendix A10, On Saying "I Don't Know." *New in the upcoming Second Edition.*
 
-Kraft, Brandan. "Be a Careful Judge." pristinegrace.org, July 12, 2024. Quoted in Chapter 21. *New in the upcoming Second Edition.*
+Kraft, Brandan. "Be a Careful Judge." pristinegrace.org, July 12, 2024. Quoted in Appendix A7. *New in the upcoming Second Edition.*
 
 Kraft, Brandan. "Eat the Meat and Spit out the Bones!" pristinegrace.org, March 4, 2021. Cited in Appendix A5, On Eating the Meat and Spitting Out the Bones. *New in the upcoming Second Edition.*
 
@@ -732,7 +732,7 @@ Kraft, Brandan. "Tolerant Calvinists." pristinegrace.org. https://www.pristinegr
 
 <!-- ED2:START -->
 
-Kraft, Brandan. *Pre-Paid.* A novel, with a study guide, "Paid in Full." https://prepaidnovel.com. The theology of this book told as the story of a marriage. Described in Chapter 21, On Novels and Movies. *New in the upcoming Second Edition.*
+Kraft, Brandan. *Pre-Paid.* A novel, with a study guide, "Paid in Full." https://prepaidnovel.com. The theology of this book told as the story of a marriage. Described in Appendix A7, On Novels and Movies. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -878,9 +878,9 @@ Forget, Jacques. "Jansenius and Jansenism." *The Catholic Encyclopedia,* vol. 8.
 
 Lataste, Joseph. "Port-Royal." *The Catholic Encyclopedia,* vol. 12. New York: Robert Appleton, 1911. https://www.newadvent.org/cathen/12295a.htm. On the suppression and destruction of the convent; referenced in Chapter 5. *New in the upcoming Second Edition.*
 
-Martindale, Cyril. "Christmas." *The Catholic Encyclopedia,* vol. 3. New York: Robert Appleton, 1908. https://www.newadvent.org/cathen/03724b.htm. On the first definite mention of a Christmas tree, at Strasbourg in 1605. Cited in Chapter 21. *New in the upcoming Second Edition.*
+Martindale, Cyril. "Christmas." *The Catholic Encyclopedia,* vol. 3. New York: Robert Appleton, 1908. https://www.newadvent.org/cathen/03724b.htm. On the first definite mention of a Christmas tree, at Strasbourg in 1605. Cited in Appendix A7. *New in the upcoming Second Edition.*
 
-Mass Moments. "Christmas Celebration Outlawed." https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html. Quotes the Massachusetts law of 1659. Cited in Chapter 21. *New in the upcoming Second Edition.*
+Mass Moments. "Christmas Celebration Outlawed." https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html. Quotes the Massachusetts law of 1659. Cited in Appendix A7. *New in the upcoming Second Edition.*
 
 Pohle, Joseph. "Predestinarianism." *The Catholic Encyclopedia,* vol. 12. New York: Robert Appleton, 1911. On Lucidus and the Synod of Arles (c. 473) and the canons of Valence (855); referenced in Chapter 5. *New in the upcoming Second Edition.*
 
@@ -1028,7 +1028,7 @@ Scofield, C. I., ed. *The Scofield Reference Bible.* New York: Oxford University
 
 <!-- ED2:START -->
 
-San Martín, Inés. "Tattoos aren't just a fashion statement for Egypt's Copts." *Crux*, June 27, 2015. https://cruxnow.com/faith/2015/06/tattoos-arent-just-a-fashion-statement-for-egypts-copts. On the small cross that Coptic Christians wear on the wrist. Quoted in Chapter 21, On Tattoos. *New in the upcoming Second Edition.*
+San Martín, Inés. "Tattoos aren't just a fashion statement for Egypt's Copts." *Crux*, June 27, 2015. https://cruxnow.com/faith/2015/06/tattoos-arent-just-a-fashion-statement-for-egypts-copts. On the small cross that Coptic Christians wear on the wrist. Quoted in Appendix A7, On Tattoos. *New in the upcoming Second Edition.*
 
 *Second London Baptist Confession of Faith.* 1689. Chapter 9, "Of Free Will," paragraphs 2 and 3, which follow the Westminster Confession on man's will before and after the fall. Cited in Chapter 11, Free Will Before the Fall. *New in the upcoming Second Edition.*
 
@@ -1038,7 +1038,7 @@ Shinran. *Tannisho* (A Record in Lament of Divergences). In *The Collected Works
 
 Simpson, A. B. *The Gospel of Healing.* Late nineteenth century. https://online.ambrose.edu/alliancestudies/simpson/gosheal1.htm. Teaches that Christ bore His people's sicknesses as He bore their sins, so that healing may be claimed now. Answered in Appendix A4, On Praying for the Sick. *New in the upcoming Second Edition.*
 
-Smit, Richard J. "The Evil of Drama." Pamphlet. Covenant Protestant Reformed Church. https://cprc.co.uk/pamphlets/evildrama/. Argues that acting is wrong in itself, whatever the story. Answered in Chapter 21, On Novels and Movies. *New in the upcoming Second Edition.*
+Smit, Richard J. "The Evil of Drama." Pamphlet. Covenant Protestant Reformed Church. https://cprc.co.uk/pamphlets/evildrama/. Argues that acting is wrong in itself, whatever the story. Answered in Appendix A7, On Novels and Movies. *New in the upcoming Second Edition.*
 
 Steinhart, Eric. "Theological Implications of the Simulation Argument." *Ars Disputandi* 10, no. 1 (2010): 23-37. https://doi.org/10.1080/15665399.2010.10820012. Free copy at https://philarchive.org/rec/STETIO-9. Follows the simulation argument to a God who is pure mind, and finds the result closer to Neoplatonism than to Christianity. Engaged in Appendix G. *New in the upcoming Second Edition.*
 

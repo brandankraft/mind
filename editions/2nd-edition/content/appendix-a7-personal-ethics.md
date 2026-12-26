@@ -737,6 +737,234 @@ It's a proverb, and a proverb tells us how things usually go. The framework won'
 
 <!-- ED2:END -->
 
+## Modesty
+
+I've been in churches where the dress code was stricter than the theology. Where hemlines were policed more carefully than doctrine. Where a woman's spiritual maturity was measured by the length of her skirt rather than the depth of her faith. And I've watched it do exactly what the law always does: produce external conformity while crushing the heart underneath.
+
+Modesty is real. The Scriptures teach it. But the Scriptures teach it as a posture of the heart, not a dress code.
+
+*"In like manner also, that women adorn themselves in modest apparel, with shamefacedness and sobriety; not with broided hair, or gold, or pearls, or costly array; But (which becometh women professing godliness) with good works."* (1 Timothy 2:9-10)
+
+Look at what Paul actually says. The contrast is not between long sleeves and short sleeves. The contrast is between outward display and inward godliness. "Not with broided hair, or gold, or pearls, or costly array"; Paul is addressing ostentation, not skin. The woman who wears a $5,000 dress to church with every inch covered has violated the spirit of this passage more than the woman in a sundress who came to worship.
+
+And Peter says the same thing:
+
+*"Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel; But let it be the hidden man of the heart, in that which is not corruptible, even the ornament of a meek and quiet spirit, which is in the sight of God of great price."* (1 Peter 3:3-4)
+
+The ornament of a meek and quiet spirit. That's what God sees. Not the hemline. Not the neckline. The heart. The substance is humility. The rendering is what you wear. And the rendering varies by culture, century, and context. A woman in first-century Corinth and a woman in twenty-first-century Kentucky will dress differently. Both can be modest. Both can be immodest, because modesty is the heart's posture toward display, not a measurement in inches.
+
+The church that turns modesty into a dress code has made the same error this book attacks in every other domain: putting the ceremony before the covenant. Making the visible the cause of the invisible. A dress code produces conformity. The Spirit produces modesty. And the two are not the same thing.
+
+Conscience decides. The same principle that governs head coverings (Chapter 24), holy days, and every other matter of liberty governs what you wear. If your conscience says "this draws attention to me instead of to Christ," then change. If your conscience is clear, then dress as the Spirit leads and let no man judge you.
+
+**For further study:** 1 Tim. 2:9-10; 1 Pet. 3:3-4; 1 Sam. 16:7; Prov. 31:30; Isa. 3:16-24; Matt. 23:25-28.
+
+<!-- ED2:START "On Tattoos" section, added in the Second Edition, December 2026 -->
+
+## On Tattoos
+
+*This section is new in the upcoming Second Edition.*
+
+I think tattoos look awful, and I want nothing to do with them. That's only my opinion, and I don't judge anybody for having one.
+
+The verse people bring up is Leviticus 19:28: *"Ye shall not make any cuttings in your flesh for the dead, nor print any marks upon you: I am the LORD."* That was part of Israel's law, and the law ended with Christ, all of it (Chapter 20). The verse right before it tells a man not to mar the corners of his beard. If you're going to preach the one, you ought to grow the other.
+
+But a law can end and still have something to teach us. Paul said that we're dead to the law, and he still went back to the rule about not muzzling an ox and told the Corinthians, *"For our sakes, no doubt, this is written"* (1 Corinthians 9:10). So what does this one teach? John Gill quotes an old Jewish commentator who said that the Gentiles used to print "the mark of an idol" on themselves, "to show that they were his servants."[^a7-gill-marks] Israel already belonged to Somebody, and the verse ends by saying who it is. The principle is about whose you are, and that still matters.
+
+In 2002 somebody on my old forum asked me if Christians should have tattoos. This person already had several, and had just gotten the evil ones covered up. I gave my opinion, which was no. Then I said, *"What's done is done,"* and, *"If those tattoos are evil, let them be a reminder to you what you were like before God saved you. If not, wear them to God's glory!"*
+
+Three days later I got an answer. The big tattoo had been the f-word, and now it was a black cross. An evil skull had been turned into a tiger, and a friend said to call it the Lion of Judah. But somebody in a chat room had said to wrap both arms in elastic bandages, even over the new ones, because anyone who saw them would think this was an evil person, and you couldn't serve Jesus like that. That was the last post in the thread, so I'll answer it now. Take off the bandages. If you're resting in Christ, then I know whose arms those are.
+
+A few years later somebody else told us that the body is the temple of the Holy Ghost, so a tattoo is *"equal to spray painting graffiti on the church building."* I asked about makeup and earrings. Paul did say that about the body, but he was telling the Corinthians to stay away from harlots (1 Corinthians 6:15-19).
+
+I had my own bad argument. In 2005 I said that Gospel believers would probably shy away from tattoos, because they don't want to bring attention to themselves *"in displays of pride."* Some people do get one to be looked at, and some people buy a suit for the same reason. I can't read hearts, so I can't tell you which ones. In Egypt, most Coptic Christians have a small cross tattooed on the wrist, in a country where being known as a Christian can cost them. A reporter in Cairo called it "an indelible, and defiant, mark of their faith."[^a7-copts] I won't judge them for it.
+
+If you haven't sat down in the chair yet, there's more to think about. Liberty doesn't end the question. Paul said, *"All things are lawful unto me, but all things are not expedient"* (1 Corinthians 6:12). There's still a social stigma on tattoos, and it's heaviest on the face and the neck. A man with ink on his face will find that some doors don't open. Nobody will tell him why, but it can cost him the job, and later it can cost him the promotion. If he has a wife and children to feed, that matters.
+
+That's a question of stewardship. Jesus told about a steward whose master said to him, *"give an account of thy stewardship"* (Luke 16:2). Your body, your face and your paycheck are all on loan, and a tattoo is a decision you can't easily take back. Getting one off takes a laser, a lot of money and a lot of painful sessions, and it often leaves a shadow anyway. Jesus said that a man who means to build a tower sits down first *"and counteth the cost"* (Luke 14:28). So count it. You're free to get one, and I think it's unwise.
+
+I still don't want one, and I already have a mark. Revelation has two of them. The beast's mark is the allegiance a man gives to a human system (Appendix A6), and it doesn't take ink or a computer chip. The other mark belongs to the Lamb. God's servants are sealed *"in their foreheads"* while they're still on this earth (Revelation 7:3), and at the end of the book they see His face, *"and his name shall be in their foreheads"* (Revelation 22:4). Don Fortner says it means that we'll be "publicly owned, gloriously owned, delightfully owned, and eternally owned."[^a7-fortner] The seal is the Holy Spirit (Ephesians 1:13), so every believer has it now, and one day everybody will be able to tell. I didn't pick mine out, and nobody can cover it up.
+
+**For further study:** Ex. 21:5-6; Lev. 19:27-28; Deut. 14:1-2; 1 Sam. 16:7; Isa. 44:5; Isa. 49:15-16; Rom. 14:4; 1 Cor. 6:15-20; 1 Cor. 9:9-10; Gal. 6:17; Eph. 1:13-14; Rev. 7:2-3; Rev. 13:16-17; Rev. 14:1; Rev. 22:3-4.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Dancing" section, added in the Second Edition, December 2026 -->
+
+## On Dancing
+
+*This section is new in the upcoming Second Edition.*
+
+**"Christians don't dance."**
+
+Think about what happened to you. You were dead, and He made you alive. You owed everything, and He paid it. If that ever really lands on a man, what is his body supposed to do, sit there?
+
+A lame man in Acts didn't. Peter took him by the hand, and he went into the temple *"walking, and leaping, and praising God"* (Acts 3:8). He'd never walked in his life, and nobody had to teach him that part. David said, *"Thou hast turned for me my mourning into dancing"* (Psalm 30:11). Jesus told His own disciples to *"leap for joy"* (Luke 6:23).
+
+Dancing for joy isn't a strange thing to do about grace. Most of us hold it in, and it isn't because of the Bible. It's custom. We learned to sit still and keep our faces straight, and after a while we thought that it was holiness. God made the body, and He isn't embarrassed when it's glad.
+
+I'm not talking about the services where people fall down and lose control of themselves. Paul says that *"the spirits of the prophets are subject to the prophets"* (1 Corinthians 14:32). Joy doesn't take your mind away.
+
+And I lean against it when the church is gathered. I don't see the New Testament churches doing it, and it's hard to watch somebody dance and keep your eyes on Christ. That's my lean. I won't make a law out of it (Appendix A5).
+
+But you've got a kitchen. In 2003 I wrote that when I think about Christ leading me, "a cold hard sinner," out of captivity, it "makes me want to dance and clap and shout for joy (which I have by the way!)"[^a7-brandan-dance] If you can't do it in front of people, shut the door and do it in front of Him.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Dirty Words" section, added in the Second Edition, December 2026 -->
+
+## On Dirty Words
+
+*This section is new in the upcoming Second Edition.*
+
+No word is dirty in itself. Words become dirty because men decide they are. Plenty of plain words for the body and its functions were once ordinary English. They turned coarse only when people loaded shame onto the things they named, and the word soaked up the shame. In English the line often followed class. After the Normans came, the rulers' French and Latin words became the polite ones, and the conquered people's plain words became the vulgar ones, the way the farmer raised a *pig* and the lord ate *pork*.
+
+The King James Bible isn't squeamish. It speaks of *"him that pisseth against the wall"* (1 Kings 14:10), and Rabshakeh taunts the men on the wall that they will *"drink their own piss"* (2 Kings 18:27). Paul counts his own righteousness *"but dung"* (Philippians 3:8), and the word he chose was a rough one. Ezekiel describes Israel's idolatry in sexual language no preacher I know would read aloud (Ezekiel 16; 23:20).
+
+What Scripture forbids is a kind of speech.
+
+*"Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers."* (Ephesians 4:29)
+
+The word for *corrupt* is the word for rotten, the same word Jesus used for the *"corrupt tree"* (Matthew 7:17). Rotten speech tears a man down, curses him, lies about him, or makes a joke of what God made holy (Ephesians 5:4). A man can do all of that without one forbidden word, and a pulpit is no protection against it. Love decides the rest. If a word will wound the person in front of you or close his ears to the gospel, love leaves it unsaid. *"All things are lawful for me, but all things are not expedient"* (1 Corinthians 10:23).
+
+**For further study:** 1 Kings 14:10; 2 Kings 18:27; Ezek. 16; Ezek. 23:20; Matt. 7:17-18; Matt. 12:34-37; Rom. 14:14; 1 Cor. 10:23; Eph. 4:29; Eph. 5:4; Phil. 3:8; Col. 3:8; Col. 4:6; Titus 1:15; James 3:9-10.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Halloween and Santa Claus" section, added in the Second Edition, December 2026 -->
+
+## On Halloween and Santa Claus
+
+*This section is new in the upcoming Second Edition.*
+
+In 2002 I came down hard on Halloween. Somebody on my old forum, a parent, had said that it was harmless to let your kids dress up and collect some candy. I asked how that could glorify God. I said that it teaches children *"that it's good to go around TAKING candy from the lost."* Then I finished with this: *"I wonder what's next? Will we teach our children about Santa Clause also?"*
+
+I didn't have any children when I wrote that. Cole was born in 2004, and when he was big enough, he went trick-or-treating. We never did any of the gory stuff. He wore cute little costumes, like SpongeBob. And yes, we taught him about Santa Claus also.
+
+I'd asked a fair question, though, and Paul answers it.
+
+*"Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God."* (1 Corinthians 10:31)
+
+I've heard that verse used to take all sorts of things away from people. But Paul was talking about meat, and some of the meat in that market had been offered to idols. He told them to buy it and eat it, *"asking no question for conscience sake: For the earth is the Lord's, and the fulness thereof"* (10:25-26).
+
+Somebody will say that Halloween has pagan roots. Maybe some of it does. So did the meat, and Paul says that *"an idol is nothing in the world"* (1 Corinthians 8:4). So does the calendar. I said it on the forum in 2004: *"Christmas has a pagan history - but so does Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, and Saturday!"* The devil doesn't own the last night of October. He doesn't own anything. God made him, and God made that night (Chapter 13). A little boy dressed up as a sponge isn't worshipping anybody.
+
+Santa gave me more trouble than Halloween did. In 2005 I wrote, *"I don't like the idea of lying to children,"* and I still don't. But I had forgotten something. When I was a boy I knew that Santa was make-believe, and I still liked to play along. Nobody was fooling me. It was a game, and I was in on it. I've said that a lie is a sin when it does my neighbor wrong, and that you're allowed to keep a surprise party a surprise (Appendix A8). Santa is that kind of secret.
+
+So we played along at our house, with Santa and the tooth fairy and the Easter bunny. We told Cole that most of his gifts were from Santa. He got the presents, and Santa got the credit. When he was old enough to ask if Santa was pretend, we told him the truth, and he figured out the rest of them for himself. He never felt like we had lied to him. Back in 2002 I had said that Halloween turns into sin *"when that activity takes their eyes off of Christ."* That was a good test, and I was wrong about how it would come out. None of it ever took his eyes off Jesus. It was harmless fun.
+
+If any of this bothers you, then don't do it. Turn off the porch light, sign your own name on the presents, and have a clear conscience. Paul says that a man who eats while he doubts isn't eating in faith (Romans 14:23). Just don't tell the family across the street that they're sinning. I did that, more or less, and they knew more about it than I did. And ask your kids not to break the news about Santa to the rest of the second grade.
+
+Is there a line? Yes, and I won't draw it for you. If I did, somebody would have it made into a law by next October. Scripture has already spoken about trying to reach the dead (Appendix A9). As for the rest of it, believe in Jesus and do as you please. His Spirit lives in you, and He can show you where the line is without any help from me.
+
+**For further study:** Deut. 18:10-12; Rom. 14:5-6; Rom. 14:13-23; 1 Cor. 8:1-13; 1 Cor. 10:23-33; Gal. 5:1; Eph. 4:25; Col. 2:16-17; Titus 1:15.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Christmas Trees" section, added in the Second Edition, December 2026 -->
+
+## On Christmas Trees
+
+*This section is new in the upcoming Second Edition.*
+
+**"Jeremiah says that a Christmas tree is an idol."**
+
+For years somebody always brought these verses up with me:
+
+*"For the customs of the people are vain: for one cutteth a tree out of the forest, the work of the hands of the workman, with the axe. They deck it with silver and with gold; they fasten it with nails and with hammers, that it move not."* (Jeremiah 10:3-4)
+
+It does sound like my living room. But read the next verse:
+
+*"They are upright as the palm tree, but speak not: they must needs be borne, because they cannot go. Be not afraid of them; for they cannot do evil, neither also is it in them to do good."* (Jeremiah 10:5)
+
+Why would Jeremiah point out that it can't talk or walk? Because people were praying to it. He's describing a man who cuts down a tree, carves a god out of it, covers it with silver and gold, and nails it down so his god won't fall over. A few lines later it's wearing blue and purple clothes (10:9). Nobody I know has ever prayed to a Christmas tree. We hang ornaments on it, and the cats knock them off.
+
+The Puritans didn't care for any of it. In 1659 Massachusetts set a fine of five shillings for keeping Christmas.[^a7-massachusetts] They were afraid of the Pope, and I understand why. But they took a day that Paul left to a man's conscience and made it a crime.
+
+Some say that the tree came from the pagans. Nobody has proved it. The first definite mention of one comes from Strasbourg in 1605, and the people putting it up were Christians.[^a7-strasbourg] Even if it were true, I'd say what I said about the days of the week. God made the tree before any pagan ever looked at one.
+
+In 2005 I told the forum about ours. It was fake, with fiber optic lights, and I called it *"a pretty decoration."* My wife and I liked putting it up together. The next year I asked, *"what's not to like about that?"*[^a7-brandan-tree] I still can't think of anything.
+
+If your conscience won't let you have one, don't. If you've got one, enjoy it. And Jeremiah already told you what to do if somebody else's tree bothers you: *"Be not afraid of them."*
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Nativity Scenes and Crosses" section, added in the Second Edition, December 2026 -->
+
+## On Nativity Scenes and Crosses
+
+*This section is new in the upcoming Second Edition.*
+
+**"A believer wouldn't have that in his yard."**
+
+I once heard a preacher say from the pulpit that he'd thought his neighbor was a believer. Then he drove by the man's house and saw a nativity scene in the yard.
+
+Think about that neighbor. All he did was put Luke 2 in his front yard. There was a manger, some shepherds, and a mother with her baby, and a man driving by decided that he was lost. Nobody prays to the baby in the hay. He's there to tell the story.
+
+The verse that people use is Exodus 20:4, *"Thou shalt not make unto thee any graven image."* The next verse tells you what God is forbidding: *"Thou shalt not bow down thyself to them, nor serve them"* (20:5). Five chapters later He told Moses, *"And thou shalt make two cherubims of gold"* (25:18). If making the thing were the sin, God ordered one for His own mercy seat.
+
+The brass serpent shows both sides of it. God told Moses to make it (Numbers 21:8), and nobody sinned by looking at it. Hundreds of years later Hezekiah broke it in pieces, because by then the children of Israel *"did burn incense to it"* (2 Kings 18:4). It was the same piece of brass. What changed was what people did with it. If a man kneels to a crucifix or kisses it to get closer to God, I'd tell him what Hezekiah told Israel. But nobody burns incense to a plastic shepherd.
+
+I haven't always been this easy about it. In 2002 I told a man on the forum that I was *"against making graven images (like crosses)."*[^a7-brandan-crosses] I still lean toward no for myself, and I give my reasons in Appendix A5. But that's my lean, and I won't make it your rule.
+
+I had started asking a better question by 2024: *"When you see a woman with a cross on a necklace around her neck, do you automatically think she's an idolator?"*[^a7-brandan-necklace] You can't tell by looking. Israel nearly went to war once over an altar that turned out to be a memorial, and all they had to do was ask (Chapter 30). *"For man looketh on the outward appearance, but the LORD looketh on the heart"* (1 Samuel 16:7). You surely can't see it from the road.
+
+So wear the cross or don't. Put up the manger or leave it in the attic. *"Who art thou that judgest another man's servant? to his own master he standeth or falleth"* (Romans 14:4).
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On Novels and Movies" section, added in the Second Edition, December 2026 -->
+
+## On Novels and Movies
+
+*This section is new in the upcoming Second Edition.*
+
+I read Harry Potter out loud to my son, and we loved it. I didn't start out there. When it came up on my old forum in 2001, I said that I had never read it, and that from what godly people told me, I needed to stay away from it. By 2005 I had loosened up. I wrote, *"I leave this to the liberty of the believer,"* and *"I won't tell people what to see and what not to see."*
+
+For some people the trouble goes deeper than which story it is. In 2005 somebody also brought us an article by Richard Smit, a Protestant Reformed minister. He said that the root issue "is not the evil of the sinful content of drama, but the form of drama itself."[^a7-smit] An actor pretends to be somebody he isn't, so all of it has to go. I answered that I watched a lot of baseball and *Leave It to Beaver.*
+
+I have a better answer now, and it's that God tells stories. David took another man's wife and had the man killed, and God sent the prophet Nathan to him with a story about a rich man and a poor man's lamb. David was furious at a man who never existed. Then Nathan said, *"Thou art the man"* (2 Samuel 12:7). Jesus taught the crowds that way, and *"without a parable spake he not unto them"* (Matthew 13:34). And I've said all along that the whole world is a story God is telling (Chapter 2). I don't think He minds the form.
+
+So I wrote one myself. *Pre-Paid* is a novel about a girl named Josie who is sold night after night, and a man who won't buy what he means to be given. I wanted a practical way to teach what's in this book, and there's a study guide at the end that gives the Scripture behind the pictures. It's free to read at prepaidnovel.com.
+
+I didn't clean up the hotel rooms, and some Christians won't like that. The Bible got there first. Hosea had to buy his own wife for fifteen pieces of silver (Hosea 3:2), and Ezekiel 23 is darker about that life than my novel ever gets. I said in the study guide that the prophets refuse to let it be romantic, and they refuse to let it be vague, "because a vague horror asks for no rescue." If I hide what she was saved from, nobody will understand what it cost to save her.
+
+I don't have all of this worked out. The hardest one for me was *The Passion of the Christ*, so I'll take it by itself.
+
+Is there a line? It's the same answer as Halloween, except that I'll tell you one thing that's over it. Pornography is. It simulates the intimacy that God made for a husband and a wife (Appendix A7). As for the rest, Paul gives us a list of what to think about, and the first thing on it is *"whatsoever things are true"* (Philippians 4:8). Some true things are hard to see. Believe in Jesus, and read what you please.
+
+**For further study:** Judg. 9:7-15; 2 Sam. 12:1-7; Ezek. 16:1-14; Ezek. 23:1-49; Hos. 3:1-3; Matt. 13:34-35; Luke 15:11-32; Acts 17:28; Phil. 4:8.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On The Passion of the Christ" section, added in the Second Edition, December 2026 -->
+
+## On *The Passion of the Christ*
+
+*This section is new in the upcoming Second Edition.*
+
+**"That movie was idolatry, and no believer should have watched it."**
+
+When it came out in 2004, I posted five reasons not to go see it. All five were "Roman Catholicism."[^a7-brandan-passion] I said that it made Mary a co-redeemer. Several preachers wrote against it that year too, and I put their articles on my website.
+
+They were right about some things. The movie never tells you why Christ died, and if you don't know that, you've only watched a man be tortured. It leans on Rome, and on a nun's visions that aren't in the Bible.[^a7-emmerich] A good cry isn't faith. And God didn't tell the church to go make movies. *"It pleased God by the foolishness of preaching to save them that believe"* (1 Corinthians 1:21).
+
+But they said more than that, and I can't go with them.
+
+They said that an actor playing Jesus breaks the second commandment. The commandment says, *"Thou shalt not bow down thyself to them, nor serve them"* (Exodus 20:5). Nobody bowed to the screen. People watched a story, and it was mostly a true one.
+
+They said that His bodily sufferings weren't what satisfied justice. There was more to the cross than the whip and the nails, and I've said so (Chapter 6). But Peter says that He *"bare our sins in his own body on the tree"* (1 Peter 2:24). Push the body off to the side, and you've let Plato preach the crucifixion.
+
+They said that seeing it couldn't change anybody, because thousands saw the real thing and went home the same. Most of them did. But a thief was looking at Him, and so was a soldier. *"Now when the centurion saw what was done, he glorified God, saying, Certainly this was a righteous man"* (Luke 23:47). The Spirit opened their eyes, and they were looking at the cross when He did it.
+
+And some said that God had sent the movie as a delusion on people who didn't love the truth. They can't know that. They were talking about a theater full of strangers.
+
+If your conscience tells you not to watch it, don't. That's liberty. When you call it idolatry for everybody else, and judge the ones who wept, that's legalism. It adds a rule that God didn't give, and then it uses the rule to sort people.
+
+I know, because I did it. Then I watched the movie. It made me faint, and I nearly threw up. I've never settled all of that with my theology. I only know that it showed me the wickedness and the cruelty and the shame of the cross, and I thought of my Lord dying for my shame.
+
+<!-- ED2:END -->
+
 ## On Alcohol and Drug Use
 
 The church has gotten this question wrong in both directions. On alcohol, large swaths of the American evangelical world have held a prohibitionist position for a century. On drugs, the same churches have mostly been silent or have offered generic moralism. Both failures come from the same source: the law of Plato again, the assumption that the body is lesser, pleasure is suspicious, and any substance that affects the senses must be either cleaned up into permitted ritual or banned altogether. The framework does not work that way, because Scripture does not work that way.
@@ -1012,6 +1240,30 @@ The body is good. The frame is authored. The pain is real. The grace is bigger. 
 ## A Final Word
 
 The body is authored. Every ethical question about the body resolves when the framework says: the creature is authored, the creature's body is authored, and the Creator holds the authority to declare the body's purpose. The conscience is real. The constraints are real. And inside those constraints there is freedom in Christ, and outside them there is sin. The framework does not look away from either direction.
+
+[^a7-gill-marks]: John Gill, *An Exposition of the Old Testament*, on Leviticus, chapter 19, verse 28. He is quoting Ben Gersom. *New in the upcoming Second Edition.*
+
+[^a7-copts]: Inés San Martín, "Tattoos aren't just a fashion statement for Egypt's Copts," *Crux*, June 27, 2015. *New in the upcoming Second Edition.*
+
+[^a7-fortner]: Don Fortner, *Discovering Christ in Revelation* (Danville, KY, 2007), 358. *New in the upcoming Second Edition.*
+
+[^a7-brandan-dance]: Brandan Kraft, post on the Pristine Grace forum, November 24, 2003, thread "Clapping." *New in the upcoming Second Edition.*
+
+[^a7-massachusetts]: Records of the General Court of the Massachusetts Bay Colony, May 11, 1659, quoted at Mass Moments, https://www.massmoments.org/moment-details/christmas-celebration-outlawed.html. *New in the upcoming Second Edition.*
+
+[^a7-strasbourg]: Cyril Martindale, "Christmas," *The Catholic Encyclopedia*, vol. 3 (New York: Robert Appleton, 1908), https://www.newadvent.org/cathen/03724b.htm. Martindale thinks that the custom grew out of older pagan greenery, but he gives no mention of a tree before this one. *New in the upcoming Second Edition.*
+
+[^a7-brandan-tree]: Brandan Kraft, posts on the Pristine Grace forum, December 5, 2005, thread "Christmas," and December 20, 2006, thread "Christmas celebrating." *New in the upcoming Second Edition.*
+
+[^a7-brandan-crosses]: Brandan Kraft, post on the Pristine Grace forum, March 27, 2002, thread "The Nature of the Divine." *New in the upcoming Second Edition.*
+
+[^a7-brandan-necklace]: Brandan Kraft, "Be a Careful Judge," pristinegrace.org, July 12, 2024. *New in the upcoming Second Edition.*
+
+[^a7-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the Pristine Grace forum on July 27, 2005. *New in the upcoming Second Edition.*
+
+[^a7-brandan-passion]: Brandan Kraft, post on the Pristine Grace forum, March 1, 2004, thread "Five Reasons Not to Go See The Passion of Christ." *New in the upcoming Second Edition.*
+
+[^a7-emmerich]: Anne Catherine Emmerich, *The Dolorous Passion of Our Lord Jesus Christ* (1833), https://www.gutenberg.org/ebooks/10866. *New in the upcoming Second Edition.*
 
 [^a7-humanaevitae]: Pope Paul VI, *Humanae Vitae* (1968), sec. 11: "each and every marriage act must remain open to the transmission of life."
 

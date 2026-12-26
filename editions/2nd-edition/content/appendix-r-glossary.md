@@ -815,7 +815,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Christmas tree.** An evergreen, real or fake, decorated for Christmas. Some believers say that Jeremiah 10 forbids it. The framework says that Jeremiah was describing a wooden idol, carved, covered with gold, and prayed to, and that a decorated tree isn't one. Having a tree or not having one is a matter of conscience. See Christmas, Idolatry, Conscience, Liberty (Christian), Puritans, Nativity scene, and Chapter 21. *New in the upcoming Second Edition.*
+**Christmas tree.** An evergreen, real or fake, decorated for Christmas. Some believers say that Jeremiah 10 forbids it. The framework says that Jeremiah was describing a wooden idol, carved, covered with gold, and prayed to, and that a decorated tree isn't one. Having a tree or not having one is a matter of conscience. See Christmas, Idolatry, Conscience, Liberty (Christian), Puritans, Nativity scene, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1113,7 +1113,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Cross (as a symbol).** A cross worn on a necklace, hung on a wall, or set on a steeple. The framework says that it isn't sin and isn't holy. It is a picture that points to what Christ finished. Kneeling to it or kissing it to get closer to God is a different thing. The author leans toward doing without one and won't judge the person who has one. See Sign of the cross, Conscience, Liberty (Christian), Idolatry, Nativity scene, Chapter 21, and Appendix A5. *New in the upcoming Second Edition.*
+**Cross (as a symbol).** A cross worn on a necklace, hung on a wall, or set on a steeple. The framework says that it isn't sin and isn't holy. It is a picture that points to what Christ finished. Kneeling to it or kissing it to get closer to God is a different thing. The author leans toward doing without one and won't judge the person who has one. See Sign of the cross, Conscience, Liberty (Christian), Idolatry, Nativity scene, Appendix A5, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1149,7 +1149,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Dancing.** Miriam and David both danced before the Lord, and Psalm 149:3 says, *"Let them praise his name in the dance."* The framework says that it is a reasonable answer to God's grace, and that most believers hold it in out of custom and not because of Scripture. The author leans against it when the church is gathered, won't make a law of it, and rejects services in which people lose control of themselves. See Joy, Liberty (Christian), Worship, Slain in the Spirit, Regulative principle, and Chapter 21. *New in the upcoming Second Edition.*
+**Dancing.** Miriam and David both danced before the Lord, and Psalm 149:3 says, *"Let them praise his name in the dance."* The framework says that it is a reasonable answer to God's grace, and that most believers hold it in out of custom and not because of Scripture. The author leans against it when the church is gathered, won't make a law of it, and rejects services in which people lose control of themselves. See Joy, Liberty (Christian), Worship, Slain in the Spirit, Regulative principle, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2317,7 +2317,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Halloween.** A matter of liberty, like Christmas and Easter. Paul let the Corinthians eat meat that had been offered to idols, *"for the earth is the Lord's"* (1 Corinthians 10:26), and the devil doesn't own a night of the calendar. The same goes for Santa Claus, the tooth fairy, and the Easter bunny. A believer whose conscience objects is free to leave them alone, and nobody may make a law of it either way. See Conscience, Liberty (Christian), Lying, Christmas tree, and Chapter 21. *New in the upcoming Second Edition.*
+**Halloween.** A matter of liberty, like Christmas and Easter. Paul let the Corinthians eat meat that had been offered to idols, *"for the earth is the Lord's"* (1 Corinthians 10:26), and the devil doesn't own a night of the calendar. The same goes for Santa Claus, the tooth fairy, and the Easter bunny. A believer whose conscience objects is free to leave them alone, and nobody may make a law of it either way. See Conscience, Liberty (Christian), Lying, Christmas tree, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3573,7 +3573,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Modesty.** Humility in how a person dresses and behaves. The framework says that it lives in the heart and can't be measured in inches. A church that turns it into a dress code has put the ceremony before the substance. See Legalism, Conscience, Ceremony, and Chapter 21. *New in the upcoming Second Edition.*
+**Modesty.** Humility in how a person dresses and behaves. The framework says that it lives in the heart and can't be measured in inches. A church that turns it into a dress code has put the ceremony before the substance. See Legalism, Conscience, Ceremony, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3691,7 +3691,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Nativity scene.** Figures of Mary, Joseph, the shepherds, and the baby Jesus, set out at Christmas. Some believers call it idolatry. The framework says that the commandment forbids bowing down to an image (Exodus 20:5), and that a nativity scene only tells the story in Luke 2. Having one or not having one is a matter of conscience, and nobody can judge a man's heart by his yard. See Christmas, Christmas tree, Idolatry, Conscience, Cross (as a symbol), and Chapter 21. *New in the upcoming Second Edition.*
+**Nativity scene.** Figures of Mary, Joseph, the shepherds, and the baby Jesus, set out at Christmas. Some believers call it idolatry. The framework says that the commandment forbids bowing down to an image (Exodus 20:5), and that a nativity scene only tells the story in Luke 2. Having one or not having one is a matter of conscience, and nobody can judge a man's heart by his yard. See Christmas, Christmas tree, Idolatry, Conscience, Cross (as a symbol), and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3845,7 +3845,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Novels and movies.** A matter of liberty. God tells stories Himself: the prophet Nathan's lamb (2 Samuel 12:1-7), the parables of Jesus, and the history of the world. A story may show sin for what it is, as Hosea and Ezekiel do, because grace means nothing where nobody needs rescue. Pornography is over the line. See Conscience, Liberty (Christian), Passion of the Christ, The, and Chapter 21. *New in the upcoming Second Edition.*
+**Novels and movies.** A matter of liberty. God tells stories Himself: the prophet Nathan's lamb (2 Samuel 12:1-7), the parables of Jesus, and the history of the world. A story may show sin for what it is, as Hosea and Ezekiel do, because grace means nothing where nobody needs rescue. Pornography is over the line. See Conscience, Liberty (Christian), Passion of the Christ, The, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4087,7 +4087,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Passion of the Christ, The.** Mel Gibson's 2004 movie about the last hours of Christ. Many preachers called it idolatry. The framework grants that it never says why He died, that it leans on Rome, and that tears aren't faith. It says that nobody bows to a movie, that He bore our sins *"in his own body on the tree"* (1 Peter 2:24), and that making a rule against watching it is legalism. See Novels and movies, Legalism, Idolatry, Crucifixion, Conscience, and Chapter 21. *New in the upcoming Second Edition.*
+**Passion of the Christ, The.** Mel Gibson's 2004 movie about the last hours of Christ. Many preachers called it idolatry. The framework grants that it never says why He died, that it leans on Rome, and that tears aren't faith. It says that nobody bows to a movie, that He bore our sins *"in his own body on the tree"* (1 Peter 2:24), and that making a rule against watching it is legalism. See Novels and movies, Legalism, Idolatry, Crucifixion, Conscience, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5333,7 +5333,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Tattoos.** A matter of liberty. The author doesn't care for them and judges nobody for having one. Lawful, but not always expedient (1 Corinthians 6:12): the stigma, especially on the face, can cost a man work, and the mark is hard to remove, so the author counts it unwise. The law against printing marks on the body (Leviticus 19:28) ended with the rest of Israel's law, but its principle still teaches, because the Gentiles marked themselves to show which idol they served. A believer is already marked as God's own by the seal of the Holy Spirit (Ephesians 1:13). See Conscience, Liberty (Christian), and Chapter 21. *New in the upcoming Second Edition.*
+**Tattoos.** A matter of liberty. The author doesn't care for them and judges nobody for having one. Lawful, but not always expedient (1 Corinthians 6:12): the stigma, especially on the face, can cost a man work, and the mark is hard to remove, so the author counts it unwise. The law against printing marks on the body (Leviticus 19:28) ended with the rest of Israel's law, but its principle still teaches, because the Gentiles marked themselves to show which idol they served. A believer is already marked as God's own by the seal of the Holy Spirit (Ephesians 1:13). See Conscience, Liberty (Christian), and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
