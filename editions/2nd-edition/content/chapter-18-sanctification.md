@@ -156,14 +156,6 @@ Preaching like that made me miserable, because it kept me watching my own progre
 
 Something else has happened as I've gotten older. I see so much sin in my life now that I didn't see even ten years ago, as if I've become hyper-aware of it. I haven't gotten worse, and I haven't gotten better. Christ is made unto me *"wisdom, and righteousness, and sanctification, and redemption"* (1 Corinthians 1:30) in the same measure now as when I was young. What has grown is the light, and a brighter light shows more dust in a room that was always that dusty. Every new sight of the debt is a new sight of the mercy that paid it (Chapter 15), and a man can't keep looking at that mercy and stay hard toward the next sinner. That's the evidence I'd look for that sovereign grace has gotten into a man: less how well he defends it, and more how patiently he bears with those who can't see it yet.
 
-Most people find rest the same way, without noticing it. It doesn't arrive on a night they can name. The striving leaves, the way a limp leaves, and one day they notice they're walking. Hebrews has the verb right:
-
-*"For he that is entered into his rest, he also hath ceased from his own works, as God did from his."* (Hebrews 4:10)
-
-Ceased. Nothing was added to the man who entered rest. Something was taken away, and he's usually the last to find out. That's why I don't trust a test that asks for the date. If regeneration were something a man did, he could remember doing it, and I can't date my own (Chapter 22). The ones who are truly at rest are often the ones who can't point to a night, and a church that demands the timestamp sends them back to striving to recover a memory. The demand for the date is itself a work.
-
-**For further study:** Ps. 32:1-5; Ps. 51:1-12; Prov. 24:16; Rom. 6:1-14; Rom. 7:7-25; Rom. 8:1-11; Rom. 8:23; 1 Cor. 2:14; Gal. 5:16-17; Phil. 3:12-14; 1 Tim. 1:15; 1 John 1:8-10.
-
 <!-- ED2:END -->
 
 <!-- ED2:START "The Men Who Say They've Arrived" section, added in the Second Edition, December 2026 -->
@@ -252,7 +244,9 @@ The following passages speak to the themes of this chapter and are commended to 
 
 **The danger of trusting in your own holiness:** Isa. 64:6; Phil. 3:4-9; Luke 18:9-14; Gal. 2:21; Gal. 5:4; Rom. 10:3; Prov. 30:12; Jer. 2:35; Rev. 3:17.
 
-<!-- ED2:START study group, added in the Second Edition, December 2026 -->
+<!-- ED2:START study groups, added in the Second Edition, December 2026 -->
+
+**The wretched man of Romans 7 (new in the upcoming Second Edition):** Ps. 32:1-5; Ps. 51:1-12; Prov. 24:16; Rom. 6:1-14; Rom. 7:7-25; Rom. 8:1-11; Rom. 8:23; 1 Cor. 2:14; Gal. 5:16-17; Phil. 3:12-14; 1 Tim. 1:15; 1 John 1:8-10.
 
 **Mortifying the deeds of the body through the Spirit (new in the upcoming Second Edition):** Rom. 6:11-14; Rom. 8:5-14; 2 Cor. 6:16-18; 2 Cor. 7:1; Gal. 5:24-25; Phil. 1:6; Col. 3:3-10.
 

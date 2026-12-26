@@ -2078,7 +2078,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Hebrews 3:6 - App. A8 (Ed. 2)
 - Hebrews 4:3 - App. A1
 - Hebrews 4:9-10 - App. A1
-- Hebrews 4:10 - Ch. 18 (Ed. 2)
+- Hebrews 4:10 - Ch. 16 (Ed. 2)
 - Hebrews 4:12 - Ch. 17 (Ed. 2), App. A4
 - Hebrews 4:15 - Ch. 17 (Ed. 2), App. A5 (Ed. 2)
 - Hebrews 4:16 - Ch. 17 (Ed. 2), Ch. 23 (Ed. 2), App. A3 (Ed. 2)

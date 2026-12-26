@@ -6,6 +6,12 @@ part: IV -- The People
 
 # Chapter 14: Every Sin, Same Distance from Grace
 
+<!-- ED2:START "Every Sin, Same Distance from Grace" corrections note, added in the Second Edition, December 2026 -->
+
+*Several lines in this chapter have been corrected in the upcoming Second Edition. The First Edition said that every sin is infinite and weighs the same. Scripture doesn't say that.*
+
+<!-- ED2:END -->
+
 I have sat in church buildings where the preacher spent forty-five minutes on one sin and zero minutes on the sin sitting in the pew next to him. I have watched congregations work themselves into righteous fury over sins they would never commit while practicing, daily, sins they would never name. I have seen men who couldn't stop gossiping thunder about sexual immorality. I have seen men who couldn't control their pride deliver sermons about the evils of worldliness. And I have watched the church, over and over, construct a tier list of sins, the really bad ones at the top, the respectable ones at the bottom, and then arrange their self-righteousness accordingly.
 
 And every time I see it, I think of Luke 18.
@@ -27,12 +33,6 @@ And here is the leveling truth that every church needs to hear: if we all drink 
 *"For all have sinned, and come short of the glory of God."* (Romans 3:23)
 
 All. Not some more than others. Not the really bad sinners at 90% short and the decent churchgoers at 10% short. All have sinned and come short. There is no sin that is almost good enough. There is no sin that is close to the line. Every sin, without exception, falls short of God's glory, and no man can make up the difference, whether he got there by murder or by pride.
-
-<!-- ED2:START "Every Sin, Same Distance from Grace" corrections note, added in the Second Edition, December 2026 -->
-
-*Several lines in this chapter have been corrected in the upcoming Second Edition. The First Edition said that every sin is infinite and weighs the same. Scripture doesn't say that.*
-
-<!-- ED2:END -->
 
 ## The Cross as Equalizer
 

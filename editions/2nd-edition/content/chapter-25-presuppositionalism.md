@@ -164,6 +164,32 @@ So read Kant, and read Wittgenstein, and be kind to Nietzsche. And when you come
 
 <!-- ED2:END -->
 
+<!-- ED2:START "Paradox Theology and the Clark Controversy" section, added in the Second Edition, December 2026 -->
+
+## Paradox Theology and the Clark Controversy
+
+*This section is new in the upcoming Second Edition.*
+
+When two verses look like they contradict each other, a lot of sovereign grace preachers call it a paradox, and that is supposed to end the conversation. Some things do look like contradictions from where we stand. Our view is limited. But free agency and predestination resolve when you think them through (Chapter 5). It's not really a paradox. We just think it is. Paradox theology says something else. It says God revealed truths that will always contradict each other in our minds, and that we have to believe both anyway.
+
+Cornelius Van Til taught that, and he meant it. He wrote, "All the truths of the Christian religion have of necessity the appearance of being contradictory." And he gave the reason: "Our knowledge is analogical and therefore must be paradoxical."[^c25-vantil] He said *appearance* too. The difference is that he said it has to be that way, because no point of our knowledge is the same as God's. I say the appearance goes away when you think it through, because logic is how God thinks (see the objection on logic below), and He made us to think His thoughts after Him.
+
+The two questions came to a head together. In 1944 Gordon Clark was examined for ordination in the Orthodox Presbyterian Church, and a dozen men, Van Til among them, filed a complaint. They charged that for Clark, divine sovereignty and human responsibility present "no difficulty for his thinking" and are "easily reconcilable before the bar of human reason." They also charged that his "rationalism" kept him from the teaching that "God sincerely offers salvation in Christ to all who hear, reprobate as well as elect."[^c25-complaint] So the paradox and the offer came in the same complaint, and that's no accident. The offer needs the paradox. Four years later a committee of that church wrote that "we should not entertain, however, any prejudice against the notion that God desires or has pleasure in the accomplishment of what he does not decretively will." The General Assembly didn't adopt it. It sent the report down to the churches "for earnest study."[^c25-opc] Clark's answer was that "truth is the same for God and man."[^c25-clark-truth] I stand with Clark.
+
+Robert Reymond stood there too, and he carried the argument into a whole systematic theology. The old words for the two sides are *univocal* and *analogical*. Our knowledge is univocal when what we know, at the point where God has spoken, is the same thing God knows, though He knows infinitely more. Van Til's analogical knowledge matches God's at no point at all. Reymond asked how a knowledge that coincides with God's at no point could be called true, and he sided with Clark: "I wholeheartedly concur." With Francis Schaeffer, he said that human beings "may indeed have 'true though not exhaustive knowledge.'"[^c25-reymond-univocal] He took up Van Til's own proof texts too, and one of them is the verse everybody quotes.
+
+*"For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD."* (Isaiah 55:8)
+
+The verse before it reads, *"Let the wicked forsake his way, and the unrighteous man his thoughts: and let him return unto the LORD"* (Isaiah 55:7). God is calling a sinner to give up his own thoughts and learn God's, so the verse is an invitation into the very thoughts it calls higher. And Reymond answered the word *apparent*. If a contradiction looks real, and no amount of study will ever make it go away, how would anyone know it was only apparent?[^c25-reymond-paradox]
+
+The fight is older than Clark and Van Til. In 1524 Erasmus wrote a book against Luther on free will, and in it he said that if the authority of the Scriptures and the decrees of the church allowed it, he would go over to the Skeptics. Luther answered him in *The Bondage of the Will*: "Take away assertions, and you take away Christianity." And then, "The Holy Spirit is not a Sceptic, nor are what he has written on our hearts doubts or opinions, but assertions more certain, and more firm, than life itself and all human experience."[^c25-luther] Luther also saw what Erasmus wanted. He told him that he had come in "as an intermediate peace-maker," and that for him it mattered "not what is believed by any one, any where, if the peace of the world be but undisturbed." The Baptist Union Council wanted the same peace in Spurgeon's day (Appendix A10).
+
+Bob Higby saw the likeness years ago. He wrote that Luther's controversy with Erasmus "is very much like the Van Til/Clark controversy and many of the arguments on both sides are the same." Luther held, as Clark did, that God's truth can be known as far as God has chosen to reveal it. Erasmus held, as Van Til did, that we can't truly know God's mind for certain on anything.[^c25-bob-luther]
+
+I admire Van Til. He saw that there is no neutral ground, and he spent his life showing unbelievers that they were standing on God's ground to argue against Him (see "No Neutral Ground," above). He's my brother. But his paradox gave the church a way to preach two things at once and call it humility. When I can't resolve something, I say that I don't know yet. That's a different thing from saying it can't be resolved. *"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever"* (Deuteronomy 29:29). What God has revealed doesn't contradict itself.
+
+<!-- ED2:END -->
+
 ## The Firmware and the Application Layer
 
 And here is where everything connects back to the framework of this book.
@@ -247,32 +273,6 @@ The Reformers had a name for the drawing, too. Irresistible Grace. And the name 
 And because firmware, once rewritten by the Spirit, stays rewritten, the flash is permanent. The Reformers called that Perseverance of the Saints. The elect do not get regenerated and then lose it, because the work happens beneath awareness and beneath the reach of human undoing. You cannot argue yourself out of boot parameters any more than you can argue yourself into them. The hand that writes the firmware is the hand that keeps it written.
 
 We clear the ground. The Spirit plants the seed. And every argument we've ever won was just the ground being cleared for something we couldn't do ourselves.
-
-<!-- ED2:START "Paradox Theology and the Clark Controversy" section, added in the Second Edition, December 2026 -->
-
-## Paradox Theology and the Clark Controversy
-
-*This section is new in the upcoming Second Edition.*
-
-When two verses look like they contradict each other, a lot of sovereign grace preachers call it a paradox, and that is supposed to end the conversation. Some things do look like contradictions from where we stand. Our view is limited. But free agency and predestination resolve when you think them through (Chapter 5). It's not really a paradox. We just think it is. Paradox theology says something else. It says God revealed truths that will always contradict each other in our minds, and that we have to believe both anyway.
-
-Cornelius Van Til taught that, and he meant it. He wrote, "All the truths of the Christian religion have of necessity the appearance of being contradictory." And he gave the reason: "Our knowledge is analogical and therefore must be paradoxical."[^c25-vantil] He said *appearance* too. The difference is that he said it has to be that way, because no point of our knowledge is the same as God's. I say the appearance goes away when you think it through, because logic is how God thinks (see the objection on logic below), and He made us to think His thoughts after Him.
-
-The two questions came to a head together. In 1944 Gordon Clark was examined for ordination in the Orthodox Presbyterian Church, and a dozen men, Van Til among them, filed a complaint. They charged that for Clark, divine sovereignty and human responsibility present "no difficulty for his thinking" and are "easily reconcilable before the bar of human reason." They also charged that his "rationalism" kept him from the teaching that "God sincerely offers salvation in Christ to all who hear, reprobate as well as elect."[^c25-complaint] So the paradox and the offer came in the same complaint, and that's no accident. The offer needs the paradox. Four years later a committee of that church wrote that "we should not entertain, however, any prejudice against the notion that God desires or has pleasure in the accomplishment of what he does not decretively will." The General Assembly didn't adopt it. It sent the report down to the churches "for earnest study."[^c25-opc] Clark's answer was that "truth is the same for God and man."[^c25-clark-truth] I stand with Clark.
-
-Robert Reymond stood there too, and he carried the argument into a whole systematic theology. The old words for the two sides are *univocal* and *analogical*. Our knowledge is univocal when what we know, at the point where God has spoken, is the same thing God knows, though He knows infinitely more. Van Til's analogical knowledge matches God's at no point at all. Reymond asked how a knowledge that coincides with God's at no point could be called true, and he sided with Clark: "I wholeheartedly concur." With Francis Schaeffer, he said that human beings "may indeed have 'true though not exhaustive knowledge.'"[^c25-reymond-univocal] He took up Van Til's own proof texts too, and one of them is the verse everybody quotes.
-
-*"For my thoughts are not your thoughts, neither are your ways my ways, saith the LORD."* (Isaiah 55:8)
-
-The verse before it reads, *"Let the wicked forsake his way, and the unrighteous man his thoughts: and let him return unto the LORD"* (Isaiah 55:7). God is calling a sinner to give up his own thoughts and learn God's, so the verse is an invitation into the very thoughts it calls higher. And Reymond answered the word *apparent*. If a contradiction looks real, and no amount of study will ever make it go away, how would anyone know it was only apparent?[^c25-reymond-paradox]
-
-The fight is older than Clark and Van Til. In 1524 Erasmus wrote a book against Luther on free will, and in it he said that if the authority of the Scriptures and the decrees of the church allowed it, he would go over to the Skeptics. Luther answered him in *The Bondage of the Will*: "Take away assertions, and you take away Christianity." And then, "The Holy Spirit is not a Sceptic, nor are what he has written on our hearts doubts or opinions, but assertions more certain, and more firm, than life itself and all human experience."[^c25-luther] Luther also saw what Erasmus wanted. He told him that he had come in "as an intermediate peace-maker," and that for him it mattered "not what is believed by any one, any where, if the peace of the world be but undisturbed." The Baptist Union Council wanted the same peace in Spurgeon's day (Appendix A10).
-
-Bob Higby saw the likeness years ago. He wrote that Luther's controversy with Erasmus "is very much like the Van Til/Clark controversy and many of the arguments on both sides are the same." Luther held, as Clark did, that God's truth can be known as far as God has chosen to reveal it. Erasmus held, as Van Til did, that we can't truly know God's mind for certain on anything.[^c25-bob-luther]
-
-I admire Van Til. He saw that there is no neutral ground, and he spent his life showing unbelievers that they were standing on God's ground to argue against Him (see "No Neutral Ground," above). He's my brother. But his paradox gave the church a way to preach two things at once and call it humility. When I can't resolve something, I say that I don't know yet. That's a different thing from saying it can't be resolved. *"The secret things belong unto the LORD our God: but those things which are revealed belong unto us and to our children for ever"* (Deuteronomy 29:29). What God has revealed doesn't contradict itself.
-
-<!-- ED2:END -->
 
 ## Objections and Answers
 

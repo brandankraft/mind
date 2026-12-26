@@ -156,6 +156,12 @@ David said the same thing about the King's people: *"Thy people shall be willing
 
 In Chapter 2 I called conversion the frame where the eternal thought arrives in a man's own experience. Jeremiah shows us that frame from the inside. A man is turned, and he repents, and he's ashamed of what he was, and he knows who turned him. When a sinner turns to Christ, he really turns. He finds out afterward who turned him.
 
+Most people find rest the same way, without noticing it. It doesn't arrive on a night they can name. The striving leaves, the way a limp leaves, and one day they notice they're walking. Hebrews has the verb right:
+
+*"For he that is entered into his rest, he also hath ceased from his own works, as God did from his."* (Hebrews 4:10)
+
+Ceased. Nothing was added to the man who entered rest. Something was taken away, and he's usually the last to find out. That's why I don't trust a test that asks for the date. If regeneration were something a man did, he could remember doing it, and I can't date my own (Chapter 22). The ones who are truly at rest are often the ones who can't point to a night, and a church that demands the timestamp sends them back to striving to recover a memory. The demand for the date is itself a work.
+
 <!-- ED2:END -->
 
 ## The Trivium: Education as Rendering
