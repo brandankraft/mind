@@ -172,7 +172,7 @@ I hold the Song with a closed fist. It belongs in the canon. It belongs in the p
 
 *This section is new in the upcoming Second Edition.*
 
-In Appendix A4 I said that the canon is closed.
+The canon is closed.
 
 *"God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets, Hath in these last days spoken unto us by his Son."* (Hebrews 1:1-2)
 
@@ -192,9 +192,7 @@ If his word agrees with the Bible, we already had it. If it doesn't agree, we do
 
 *This section is new in the upcoming Second Edition.*
 
-**"What about the books the Catholics have?"**
-
-Most Protestants have never read them, and many don't know that they were once in Protestant Bibles too. The King James Bible of 1611 printed them in a section of their own between the Testaments. In 1826 the British and Foreign Bible Society stopped paying for any Bible that had them in it,[^c26-bfbs] and after a while most of us forgot that they were ever there.
+A Catholic Bible has books in it that yours probably doesn't. Most Protestants have never read them, and many don't know that they were once in Protestant Bibles too. The King James Bible of 1611 printed them in a section of their own between the Testaments. In 1826 the British and Foreign Bible Society stopped paying for any Bible that had them in it,[^c26-bfbs] and after a while most of us forgot that they were ever there.
 
 They're called the Apocrypha. Jews wrote most of them in the last two or three centuries before Christ:
 
@@ -275,7 +273,7 @@ We wouldn't have the public *recognition* of the Bible. But as I argued in the b
 
 *The next objection is new in the upcoming Second Edition.*
 
-**"But the councils at Hippo and Carthage had them on the list."**
+**"The councils at Hippo and Carthage had the Apocrypha on their list."**
 
 They did, and Augustine wanted them there.[^c26-augustine] Jerome, who translated the Bible into Latin, disagreed. He said that the church reads Judith, Tobit, and the Maccabees "but does not receive them among the canonical Scriptures."[^c26-jerome] So the best-known scholars of the age didn't agree, and Rome didn't settle it with an anathema until Trent in 1546.[^c26-trent] This is why I don't rest the canon on a council. Hippo and Carthage recognized the books that God gave, and they put some others beside them. A council can make a mistake. The books God breathed out were His before any council met.
 
