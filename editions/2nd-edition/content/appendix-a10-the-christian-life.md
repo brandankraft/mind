@@ -476,6 +476,8 @@ Bibile named what had gone wrong in his own circle. "We were quick to judge our 
 
 I know where that road ends. I know of three men who held that teaching and took their own lives. I can't see into any man's last hour, and I leave each of them with the Lord. But I believe I know what the teaching did to them. It taught them to have no mercy for anyone who disagreed with them, and when they came to the end of themselves they found no mercy for themselves either. Judas went back to the priests with his sin, and all they would say was *"see thou to that"* (Matthew 27:4). That is the gatekeeper's whole answer to a broken man. If you are reading this at the end of yourself, the mercy those men were never offered is yours: *"him that cometh to me I will in no wise cast out"* (John 6:37).[^a10-988]
 
+**For further study:** Ps. 34:18; Ps. 130:1-8; Matt. 11:28-30; Matt. 23:13; Matt. 27:3-5; Luke 18:9-14; John 6:37; Acts 16:30-31; Rom. 14:4; James 2:12-13.
+
 <!-- ED2:END -->
 
 <!-- ED2:START "On Why You Can't See the Gate" section, added in the Second Edition, December 2026 -->
@@ -534,6 +536,8 @@ Paul warned the Ephesians *"night and day with tears"* (Acts 20:31). Warmth is w
 
 So here is where I stand, and it cuts both ways. I have zero tolerance for Arminianism. I hate it. But I love Arminians. With my own sovereign grace brethren it runs the other way: I love their doctrine, and I have zero tolerance for the way many of them treat people. I probably should loosen up some. Some days it feels like I'm dealing with the Sanhedrin. The Sanhedrin had the right Bible, the right God and the right orthodoxy, and they handed over the Christ. The Lord's own posture toward them had four parts, and I haven't learned all four yet. He told them the truth to their faces in Matthew 23. He wept over their city: *"O Jerusalem, Jerusalem... how often would I have gathered thy children together"* (Matthew 23:37). Before the high priest, *"Jesus held his peace"* (Matthew 26:63). And from the cross He prayed, *"Father, forgive them; for they know not what they do"* (Luke 23:34).
 
+**For further study:** Jer. 9:1; Matt. 9:36; Matt. 23:1-37; Matt. 26:63; Mark 3:1-5; Luke 15:20; Luke 23:34; John 13:34-35; Acts 20:31; Gal. 5:15.
+
 ## Outside the Gate
 
 *This section is new in the upcoming Second Edition.*
@@ -554,6 +558,8 @@ There's a danger out here, too. A man can get proud of having no fence, and then
 
 *"For here have we no continuing city, but we seek one to come."* (Hebrews 13:14)
 
+**For further study:** Luke 6:22-23; John 9:22; John 9:34-38; John 15:18-20; John 16:2; Heb. 11:13-16; Heb. 13:10-14; 1 Pet. 4:14-16.
+
 <!-- ED2:END -->
 
 <!-- ED2:START "Spurgeon and the Downgrade" section, added in the Second Edition, December 2026 -->
@@ -568,7 +574,9 @@ He wasn't fighting for Calvinism. All he asked, he said, was that the Union "be 
 
 He didn't publish a single name. Years later he wrote, "nor would it have served any useful purpose to have published names." He had already gone to the men in charge: "I have followed out our Lord's mind as to private remonstrance by seeing Presidents and Secretary on former occasions." When that failed, he withdrew from the Union. Its Council sent four men to him, by their own resolution, "to deliberate how the unity of the denomination can be maintained in truth, and love, and good works." Then, on January 13, 1888, the Council censured him. He wouldn't give them the names and the evidence, so in their judgment his charges ought not to have been made.[^a10-censure] They censured him for the very thing I honor him for. They were peacekeepers. They guarded the Union's peace, and they left its gospel unguarded. His brother James stayed in the Union and led the men who fought for a creed. Five minutes before the vote that spring, James agreed to second a compromise, and it passed with only seven men voting against it. Charles was devastated.[^a10-james]
 
-That is where the arms stop. Spurgeon wouldn't make anybody sign his Calvinism, and he wouldn't call a man brother who scouted the atonement. The line is Christ.
+That is where the wide arms of Chapter 30 stop. Spurgeon wouldn't make anybody sign his Calvinism, and he wouldn't call a man brother who scouted the atonement. The line is Christ.
+
+**For further study:** Matt. 18:15-17; John 10:15; Acts 20:28-31; 1 Cor. 3:11; 1 Cor. 15:3-4; 1 Cor. 15:14-17; Gal. 1:6-9; 2 John 7-11; Jude 3-4.
 
 <!-- ED2:END -->
 
