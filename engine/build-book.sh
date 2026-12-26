@@ -970,6 +970,10 @@ with open(idx_file, 'w') as f:
             python3 "$SCRIPT_DIR/inject_web_glossary.py" "$POST_BUILD_DIR" "$BOOK_SOURCE_DIR/index-data/glossary-index.json"
         fi
 
+        # A link to a heading in another chapter gets that chapter's address: each
+        # chapter is its own page on the web.
+        python3 "$SCRIPT_DIR/transforms/transform_page_links.py" "$POST_BUILD_DIR" >&2
+
         # Second Edition labels (web only): badge + margin rule on every
         # <!-- ED2:START/END --> region, "(Ed. 2)" markers + retargeted links in the
         # Scripture index, legends on the index/glossary pages, and ed2 flags in
