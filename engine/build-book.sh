@@ -335,6 +335,8 @@ for line in lines:
             sections.append('~group~' + line[3:].strip())
     elif has_h3 and line.startswith('### '):
         sections.append('~sub~' + line[4:].strip())
+# a title in italics (On *The Passion of the Christ*) loses its asterisks here: the sidebar shows plain text
+sections = [x.replace('*', '') for x in sections]
 if not sections:
     print('[]')
 else:
