@@ -1372,7 +1372,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 1:21 - Ch. 25 (Ed. 2), App. A9 (Ed. 2)
 - Romans 1:26-27 - Ch. 14
 - Romans 2:1 - Ch. 14
-- Romans 2:4 - Ch. 30, Ch. 30 (Ed. 2)
+- Romans 2:4 - Ch. 30
 - Romans 2:5-9 - Ch. 28
 - Romans 2:13 - App. A3 (Ed. 2)
 - Romans 2:14-15 - Ch. 25 (Ed. 2)
