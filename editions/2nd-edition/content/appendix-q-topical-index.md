@@ -1186,6 +1186,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Paid preachers** -- App. A5
 
+- **Passion of the Christ, The (film; the charge of idolatry answered)** -- Ch. 21
+
 - **Pharmakeia (drug use for spiritual experience, condemned)** -- App. A7
 
 - **Physician-assisted suicide (rejected)** -- App. A3, App. A7

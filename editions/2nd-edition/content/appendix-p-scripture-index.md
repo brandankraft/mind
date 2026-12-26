@@ -1052,6 +1052,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Luke 23:42-43 - Ch. 30
 - Luke 23:43 - Ch. 22, Ch. 23, Ch. 30, App. A3, App. A5 (Ed. 2), App. A6, App. A8
 - Luke 23:46 - App. A1 (Ed. 2), App. A6
+- Luke 23:47 - Ch. 21 (Ed. 2)
 - Luke 24:4 - App. A2
 - Luke 24:15-16 - Ch. 29
 - Luke 24:17 - App. A5 (Ed. 2)
@@ -1528,7 +1529,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - 1 Corinthians 1:12-13 - App. A5 (Ed. 2)
 - 1 Corinthians 1:17 - Ch. 22 (Ed. 2)
-- 1 Corinthians 1:21 - Ch. 25 (Ed. 2)
+- 1 Corinthians 1:21 - Ch. 21 (Ed. 2), Ch. 25 (Ed. 2)
 - 1 Corinthians 1:23-24 - Ch. 25
 - 1 Corinthians 1:27-29 - App. A10
 - 1 Corinthians 1:30 - Ch. 18, Ch. 18 (Ed. 2), App. A5 (Ed. 2), App. M, App. N (Ed. 2)
@@ -2182,7 +2183,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - 1 Peter 2:7-8 - Ch. 12 (Ed. 2)
 - 1 Peter 2:9 - Ch. 23 (Ed. 2), App. A7 (Ed. 2), App. N
 - 1 Peter 2:23 - App. A10 (Ed. 2)
-- 1 Peter 2:24 - Ch. 15, App. A1, App. A4 (Ed. 2), App. N (Ed. 2)
+- 1 Peter 2:24 - Ch. 15, Ch. 21 (Ed. 2), App. A1, App. A4 (Ed. 2), App. N (Ed. 2)
 - 1 Peter 2:25 - App. A4 (Ed. 2)
 - 1 Peter 3:1 - App. A5 (Ed. 2)
 - 1 Peter 3:3-4 - Ch. 21

@@ -256,9 +256,37 @@ So I wrote one myself. *Pre-Paid* is a novel about a girl named Josie who is sol
 
 I didn't clean up the hotel rooms, and some Christians won't like that. The Bible got there first. Hosea had to buy his own wife for fifteen pieces of silver (Hosea 3:2), and Ezekiel 23 is darker about that life than my novel ever gets. I said in the study guide that the prophets refuse to let it be romantic, and they refuse to let it be vague, "because a vague horror asks for no rescue." If I hide what she was saved from, nobody will understand what it cost to save her.
 
-I don't have all of this worked out. In 2004 I was hard on *The Passion of the Christ,* because I said that it made Mary a co-redeemer. But I watched it, and it made me faint, and I nearly threw up. I've never settled that with my theology. I only know that it showed me the wickedness and the cruelty and the shame of the cross, and I thought of my Lord dying for my shame.
+I don't have all of this worked out. The hardest one for me was *The Passion of the Christ*, so I'll take it by itself.
 
 Is there a line? It's the same answer as Halloween, except that I'll tell you one thing that's over it. Pornography is. It simulates the intimacy that God made for a husband and a wife (Appendix A7). As for the rest, Paul gives us a list of what to think about, and the first thing on it is *"whatsoever things are true"* (Philippians 4:8). Some true things are hard to see. Believe in Jesus, and read what you please.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "On The Passion of the Christ" section, added in the Second Edition, December 2026 -->
+
+## On *The Passion of the Christ*
+
+*This section is new in the upcoming Second Edition.*
+
+**"That movie was idolatry, and no believer should have watched it."**
+
+When it came out in 2004, I posted five reasons not to go see it. All five were "Roman Catholicism."[^c21-brandan-passion] I said that it made Mary a co-redeemer. Several preachers wrote against it that year too, and I put their articles on my website.
+
+They were right about some things. The movie never tells you why Christ died, and if you don't know that, you've only watched a man be tortured. It leans on Rome, and on a nun's visions that aren't in the Bible.[^c21-emmerich] A good cry isn't faith. And God didn't tell the church to go make movies. *"It pleased God by the foolishness of preaching to save them that believe"* (1 Corinthians 1:21).
+
+But they said more than that, and I can't go with them.
+
+They said that an actor playing Jesus breaks the second commandment. The commandment says, *"Thou shalt not bow down thyself to them, nor serve them"* (Exodus 20:5). Nobody bowed to the screen. People watched a story, and it was mostly a true one.
+
+They said that His bodily sufferings weren't what satisfied justice. There was more to the cross than the whip and the nails, and I've said so (Chapter 6). But Peter says that He *"bare our sins in his own body on the tree"* (1 Peter 2:24). Push the body off to the side, and you've let Plato preach the crucifixion.
+
+They said that seeing it couldn't change anybody, because thousands saw the real thing and went home the same. Most of them did. But a thief was looking at Him, and so was a soldier. *"Now when the centurion saw what was done, he glorified God, saying, Certainly this was a righteous man"* (Luke 23:47). The Spirit opened their eyes, and they were looking at the cross when He did it.
+
+And some said that God had sent the movie as a delusion on people who didn't love the truth. They can't know that. They were talking about a theater full of strangers.
+
+If your conscience tells you not to watch it, don't. That's liberty. When you call it idolatry for everybody else, and judge the ones who wept, that's legalism. It adds a rule that God didn't give, and then it uses the rule to sort people.
+
+I know, because I did it. Then I watched the movie. It made me faint, and I nearly threw up. I've never settled all of that with my theology. I only know that it showed me the wickedness and the cruelty and the shame of the cross, and I thought of my Lord dying for my shame.
 
 <!-- ED2:END -->
 
@@ -460,6 +488,10 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c21-brandan-crosses]: Brandan Kraft, post on the Pristine Grace forum, March 27, 2002, thread "The Nature of the Divine." *New in the upcoming Second Edition.*
 
 [^c21-brandan-necklace]: Brandan Kraft, "Be a Careful Judge," pristinegrace.org, July 12, 2024. *New in the upcoming Second Edition.*
+
+[^c21-brandan-passion]: Brandan Kraft, post on the Pristine Grace forum, March 1, 2004, thread "Five Reasons Not to Go See The Passion of Christ." *New in the upcoming Second Edition.*
+
+[^c21-emmerich]: Anne Catherine Emmerich, *The Dolorous Passion of Our Lord Jesus Christ* (1833), https://www.gutenberg.org/ebooks/10866. *New in the upcoming Second Edition.*
 
 [^c21-smit]: Richard J. Smit, "The Evil of Drama," a pamphlet of the Covenant Protestant Reformed Church. Quoted from the copy posted on the Pristine Grace forum on July 27, 2005. *New in the upcoming Second Edition.*
 

@@ -74,6 +74,8 @@ Gee, Henry, and William John Hardy, eds. *Documents Illustrative of English Chur
 
 Tertullian. *On Baptism.* Circa 200. Chapter 18 counsels delaying the baptism of little children. In *Ante-Nicene Fathers,* vol. 3. Quoted in Chapter 22. *New in the upcoming Second Edition.*
 
+Emmerich, Anne Catherine. *The Dolorous Passion of Our Lord Jesus Christ.* 1833. https://www.gutenberg.org/ebooks/10866. The visions behind parts of *The Passion of the Christ*. Cited in Chapter 21. *New in the upcoming Second Edition.*
+
 Eusebius of Caesarea. *Life of Constantine.* Book IV.61, Constantine's baptism on his deathbed (337). In *Nicene and Post-Nicene Fathers,* series 2, vol. 1. Quoted in Chapter 22. *New in the upcoming Second Edition.*
 
 Eusebius of Caesarea. *Ecclesiastical History.* Book VI.25, Origen on who wrote Hebrews. Translated by Arthur Cushman McGiffert. In *Nicene and Post-Nicene Fathers,* series 2, vol. 1. https://www.newadvent.org/fathers/250106.htm. Quoted in Appendix A5, On Who Wrote Hebrews. *New in the upcoming Second Edition.*

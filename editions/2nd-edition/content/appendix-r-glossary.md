@@ -1107,7 +1107,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Crucifixion.** The Roman way of putting a man to death on a cross, and the death Christ died. The framework calls it the worst thing men ever did and the best thing God ever did, in one act. Wicked hands did it, and God had *"determined before"* that it would be done (Acts 4:28). See Penal substitutionary atonement, Determinate counsel, Tetelestai, and Chapters 13 and 14. *New in the upcoming Second Edition.*
+**Crucifixion.** The Roman way of putting a man to death on a cross, and the death Christ died. The framework calls it the worst thing men ever did and the best thing God ever did, in one act. Wicked hands did it, and God had *"determined before"* that it would be done (Acts 4:28). See Penal substitutionary atonement, Determinate counsel, Tetelestai, Passion of the Christ, The, and Chapters 13 and 14. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2609,7 +2609,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Idolatry.** Worshipping anything in the place of God. It may be a statue, and it may be money, a preacher, or a system of doctrine. John ended his letter with it: *"Little children, keep yourselves from idols"* (1 John 5:21). See Worship, Icon, Veneration, Christmas tree, Nativity scene, Cross (as a symbol), and Chapter 19. *New in the upcoming Second Edition.*
+**Idolatry.** Worshipping anything in the place of God. It may be a statue, and it may be money, a preacher, or a system of doctrine. John ended his letter with it: *"Little children, keep yourselves from idols"* (1 John 5:21). See Worship, Icon, Veneration, Christmas tree, Nativity scene, Cross (as a symbol), Passion of the Christ, The, and Chapter 19. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3133,7 +3133,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Legal register (of marriage).** The register in which Scripture addresses the lawful conditions of marriage among the living. A wife is bound *"so long as he liveth"* (Rom 7:2); if the husband dies she is free to remarry *"only in the Lord"* (1 Cor 7:39). The legal obligation ends at death. Distinct from the ontological register. See Appendix A6 *On Remarriage After the Death of a Spouse.*
 
-**Legalism.** The imposition of law-based requirements on believers as the condition of acceptance, growth, or standing. In the framework, a recurring Platonic costume: the abstract form of righteousness policed over the embodied saint. The believer is dead to the law, married to Christ, and led by the Spirit. Any addition to the gospel is another floor of Plato. See Antinomianism, Liberty (Christian), Moralism, Neonomianism, Christmas tree, Chapters 20 and 21, and Appendix N Costumes 2 and 3.
+**Legalism.** The imposition of law-based requirements on believers as the condition of acceptance, growth, or standing. In the framework, a recurring Platonic costume: the abstract form of righteousness policed over the embodied saint. The believer is dead to the law, married to Christ, and led by the Spirit. Any addition to the gospel is another floor of Plato. See Antinomianism, Liberty (Christian), Moralism, Neonomianism, Christmas tree, Passion of the Christ, The, Chapters 20 and 21, and Appendix N Costumes 2 and 3.
 
 <!-- ED2:START -->
 
@@ -3173,7 +3173,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, Sign of the cross, Christmas tree, Cross (as a symbol), and Chapter 21.
+**Liberty (Christian).** Freedom from the law and all human regulations not demanded by the gospel. Not license (indifference to sin) but the alignment of desires with God's will through the Spirit. See Conscience, Legalism, Third use of the law, Sign of the cross, Christmas tree, Cross (as a symbol), Passion of the Christ, The, and Chapter 21.
 
 <!-- ED2:START -->
 
@@ -3815,7 +3815,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Novels and movies.** A matter of liberty. God tells stories Himself: the prophet Nathan's lamb (2 Samuel 12:1-7), the parables of Jesus, and the history of the world. A story may show sin for what it is, as Hosea and Ezekiel do, because grace means nothing where nobody needs rescue. Pornography is over the line. See Conscience, Liberty (Christian), and Chapter 21. *New in the upcoming Second Edition.*
+**Novels and movies.** A matter of liberty. God tells stories Himself: the prophet Nathan's lamb (2 Samuel 12:1-7), the parables of Jesus, and the history of the world. A story may show sin for what it is, as Hosea and Ezekiel do, because grace means nothing where nobody needs rescue. Pornography is over the line. See Conscience, Liberty (Christian), Passion of the Christ, The, and Chapter 21. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4054,6 +4054,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:END -->
 
 **Particular redemption.** The doctrine that Christ's atoning work was specifically for the elect, by name, before the foundation of the world. Effectual because particular. The substitute knew exactly whose sin He bore. The framework rejects unlimited atonement as logically requiring limited effectiveness. See Universal atonement, Penal substitutionary atonement, TULIP, *Amyraldianism*, Chapter 15, and Appendix A1.
+
+<!-- ED2:START -->
+
+**Passion of the Christ, The.** Mel Gibson's 2004 movie about the last hours of Christ. Many preachers called it idolatry. The framework grants that it never says why He died, that it leans on Rome, and that tears aren't faith. It says that nobody bows to a movie, that He bore our sins *"in his own body on the tree"* (1 Peter 2:24), and that making a rule against watching it is legalism. See Novels and movies, Legalism, Idolatry, Crucifixion, Conscience, and Chapter 21. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
 
 **Passive obedience.** Christ's submission to the Father's will in bearing the curse of the law unto death. This obedience satisfied the law's penalty for the elect's sin. Together with active obedience, it constitutes the fullness of Christ's substitutionary work. See Active obedience, Curse of the law, Penal substitutionary atonement, Chapter 15, and Appendix A1.
 
