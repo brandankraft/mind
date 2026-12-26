@@ -36,34 +36,6 @@ That single mistranslation has shaped the entire Western concept of church. We "
 
 And what they are, by the very meaning of the word, is a participatory, decision-making body. Not an audience. Not a congregation sitting in pews. An *ekklesia*. That's what I advocate. That's what the New Testament describes. And that's what the institutional model replaced.
 
-<!-- ED2:START "The Two Marks of a Church" section, added in the Second Edition, December 2026 -->
-
-## The Two Marks of a Church
-
-*This section is new in the upcoming Second Edition.*
-
-First a word about the word. Everything above says that *ekklesia* means the people gathered, and that *church* came into English from a word for a building. In this section I use *church* anyway, the way nearly everyone does today, and every time I use it I mean the *ekklesia*, the people Christ has called out and gathered. If the *ekklesia* is the people gathered, the next question is which gatherings are churches, because every group that meets wants the name. The Nicene Creed confessed one, holy, catholic, and apostolic church. Those four words are true of the church Christ said He would build (Matthew 16:18), the whole body in heaven and on earth, and Rome has read all four as a description of herself. The Reformers answered with marks you could check. The Belgic Confession of 1561 says, *"The true church can be recognized if it has the following marks: The church engages in the pure preaching of the gospel; it makes use of the pure administration of the sacraments as Christ instituted them; it practices church discipline for correcting faults."*[^c23-belgic] Robert Reymond walks through both answers in his systematic theology.[^c23-reymond-marks]
-
-I count two marks. The first is the gospel. In 2004 I told my old forum, "For a short time, I thought the only true churches were house churches... Boy was I wrong. The only true churches are GOSPEL churches."[^c23-brandan-gospel] Christ crucified and risen is what makes a gathering a church, because *"other foundation can no man lay than that is laid, which is Jesus Christ"* (1 Corinthians 3:11).
-
-The second is love. People can meet together because they agree with each other, and then what they have is a club with a confession. It can say it believes the gospel and put a cross on the building and still be a country club. Christ gave love as His own mark:
-
-*"By this shall all men know that ye are my disciples, if ye have love one to another."* (John 13:35)
-
-John made it the mark of life itself:
-
-*"We know that we have passed from death unto life, because we love the brethren."* (1 John 3:14)
-
-Ephesus is the warning. Its doctrine was right. Christ told them, *"thou hast tried them which say they are apostles, and are not, and hast found them liars"* (Revelation 2:2). Then He said, *"Nevertheless I have somewhat against thee, because thou hast left thy first love,"* and He warned them that He would *"remove thy candlestick out of his place, except thou repent"* (Revelation 2:4-5). A candlestick is a church: *"the seven candlesticks which thou sawest are the seven churches"* (Revelation 1:20). A church that keeps sound doctrine and loses its love is in danger of being a church no longer. Paul said the same of one man:
-
-*"And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing."* (1 Corinthians 13:2)
-
-The Belgic Confession's other two marks are things a church does. The sign of the new covenant is the Spirit, not the water (Chapter 22), and the Supper is the Lord's table for His people (Appendix A5, "On Who May Come to the Table"). Discipline is the body caring for its own members (Appendix A5, "On Church Discipline"). These follow from the gospel and from love, and none of them makes a church by itself.
-
-The Confession also describes a false church. It is the one that *"persecutes those who live holy lives according to the Word of God and who rebuke it for its faults, greed, and idolatry."*[^c23-belgic-false] I keep that name for a church that does what the Confession says. A congregation with a weak or muddled gospel may still be Christ's, because He saves through the cracks (Chapter 30). A congregation with a perfect confession and no love has the harder problem, and the Lord's word to Ephesus is addressed to it.
-
-<!-- ED2:END -->
-
 ## The One-Man Pulpit
 
 Here is the standard model of church in America. One man stands at the front. He preaches for thirty to sixty minutes. Everyone else sits quietly and listens. Maybe they take notes. Maybe they nod along. Maybe they mentally check out after the first ten minutes. But the flow is entirely one-directional. One man speaks. Everyone else receives. He is a ball hog. And nobody in the room has the courage to say it, because the system is designed to keep the ball in his hands.
@@ -110,34 +82,6 @@ Now, I'm not saying that formal church structures are evil. They serve practical
 
 The institutions of man are flawed. Those six words contain my entire worldview, and they apply to the church as much as they apply to government, business, or any other human organization. The church is the body of Christ. The *institution* of the church is a human structure built around the body. And the structure should serve the body, not replace it.
 
-<!-- ED2:START "On Requiring Baptism to Join" section, added in the Second Edition, December 2026 -->
-
-## On Requiring Baptism to Join
-
-*This section is new in the upcoming Second Edition.*
-
-**"You can't be a member here until you've been baptized."**
-
-Nearly every Baptist church says it, and some of them mean their own water. A man can come in resting in Christ, baptized years ago by somebody else, and he'll be told that it didn't count.
-
-I've already said what I think of the membership (it's a formality) and of the water (I'm for it, Chapter 22). This puts the two together. A church takes a ceremony that God commanded and makes it the door to a list that He didn't.
-
-The verse they bring is a good one:
-
-*"Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls."* (Acts 2:41)
-
-They say that the order settles it: believe, be baptized, be added. But read down six verses and see who did the adding. *"And the Lord added to the church daily such as should be saved"* (2:47). Nobody voted. There wasn't a roll to put them on. They were baptized because they already belonged to Him.
-
-Then look at the house of Cornelius. The Holy Ghost fell on those people while Peter was still talking. They were in the body before anybody had found any water, and Peter asked, *"Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?"* (Acts 10:47). He used the Spirit to argue for the water. These churches use the water to decide about the Spirit's people. When the brethren in Jerusalem complained, Peter said, *"What was I, that I could withstand God?"* (11:17).
-
-I'm not telling anybody to skip it. If a believer has never been baptized, I'd ask him why, and I'd open the Bible with him, and I'd be glad to go down to the water with him. But I'd do it as his brother. He wouldn't have to get wet to become one.
-
-I said this on my forum in 2005: *"Participation in a local ekklesia has nothing to do with whether or not a person has been baptized."*[^c23-brandan-membership] John Bunyan got there more than three hundred years ahead of me. He believed that baptism was for believers, and his church in Bedford still took in people who disagreed. He wouldn't let water be "the Door, the Bolt, the Bar" between one righteous man and another (Appendix A5). Baptists and Congregationalists have both claimed him ever since. When somebody asked him what he was, he said, "I would be, and hope I am, a Christian," and he said that the party names came "from hell and Babylon."[^c23-bunyan]
-
-Paul tells us how to receive each other: *"Wherefore receive ye one another, as Christ also received us to the glory of God"* (Romans 15:7). How did Christ receive you? Do it like that.
-
-<!-- ED2:END -->
-
 <!-- ED2:START "More Than One Church" section, added in the Second Edition, December 2026 -->
 
 ## More Than One Church
@@ -153,6 +97,36 @@ It works the same way when people leave. After John Gill died, his church in Lon
 Most of us have seen it go the other way. People leave, and the ones who stay quit saying their names. But those people didn't leave the body of Christ. They went to a different room in the same house. You can still have them over for supper.
 
 I'm not telling anybody to wander around and never belong to anyone. Find some people you can love, and stay long enough for them to know you. Just don't let a church tell you that its walls are the edge of the family.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "The Two Marks of a Church" section, added in the Second Edition, December 2026 -->
+
+## The Two Marks of a Church
+
+*This section is new in the upcoming Second Edition.*
+
+First a word about the word. Everything above says that *ekklesia* means the people gathered, and that *church* came into English from a word for a building. In this section I use *church* anyway, the way nearly everyone does today, and every time I use it I mean the *ekklesia*, the people Christ has called out and gathered.
+
+If the *ekklesia* is the people gathered, the next question is which gatherings are churches, because every group that meets wants the name. The Nicene Creed confessed one, holy, catholic, and apostolic church. Those four words are true of the church Christ said He would build (Matthew 16:18), the whole body in heaven and on earth, and Rome has read all four as a description of herself. The Reformers answered with marks you could check. The Belgic Confession of 1561 says, *"The true church can be recognized if it has the following marks: The church engages in the pure preaching of the gospel; it makes use of the pure administration of the sacraments as Christ instituted them; it practices church discipline for correcting faults."*[^c23-belgic] Robert Reymond walks through both answers in his systematic theology.[^c23-reymond-marks]
+
+I count two marks. The first is the gospel. In 2004 I told my old forum, "For a short time, I thought the only true churches were house churches... Boy was I wrong. The only true churches are GOSPEL churches."[^c23-brandan-gospel] Christ crucified and risen is what makes a gathering a church, because *"other foundation can no man lay than that is laid, which is Jesus Christ"* (1 Corinthians 3:11).
+
+The second is love. People can meet together because they agree with each other, and then what they have is a club with a confession. It can say it believes the gospel and put a cross on the building and still be a country club. Christ gave love as His own mark:
+
+*"By this shall all men know that ye are my disciples, if ye have love one to another."* (John 13:35)
+
+John made it the mark of life itself:
+
+*"We know that we have passed from death unto life, because we love the brethren."* (1 John 3:14)
+
+Ephesus is the warning. Its doctrine was right. Christ told them, *"thou hast tried them which say they are apostles, and are not, and hast found them liars"* (Revelation 2:2). Then He said, *"Nevertheless I have somewhat against thee, because thou hast left thy first love,"* and He warned them that He would *"remove thy candlestick out of his place, except thou repent"* (Revelation 2:4-5). A candlestick is a church: *"the seven candlesticks which thou sawest are the seven churches"* (Revelation 1:20). A church that keeps sound doctrine and loses its love is in danger of being a church no longer. Paul said the same of one man:
+
+*"And though I have the gift of prophecy, and understand all mysteries, and all knowledge; and though I have all faith, so that I could remove mountains, and have not charity, I am nothing."* (1 Corinthians 13:2)
+
+The Belgic Confession's other two marks are things a church does. The sign of the new covenant is the Spirit, not the water (Chapter 22), and the Supper is the Lord's table for His people (Appendix A5, "On Who May Come to the Table"). Discipline is the body caring for its own members (Appendix A5, "On Church Discipline"). These follow from the gospel and from love, and none of them makes a church by itself.
+
+The Confession also describes a false church. It is the one that *"persecutes those who live holy lives according to the Word of God and who rebuke it for its faults, greed, and idolatry."*[^c23-belgic-false] I keep that name for a church that does what the Confession says. A congregation with a weak or muddled gospel may still be Christ's, because He saves through the cracks (Chapter 30). A congregation with a perfect confession and no love has the harder problem, and the Lord's word to Ephesus is addressed to it.
 
 <!-- ED2:END -->
 
@@ -283,6 +257,32 @@ Sometimes you will. I've heard some from pulpits, too. But Paul told the ordinar
 **"More than one teacher will confuse the people."**
 
 The Bereans heard Paul himself, and they *"searched the scriptures daily, whether those things were so"* (Acts 17:11). They were called noble for it. *"Prove all things; hold fast that which is good"* (1 Thessalonians 5:21) was written to a whole church. People who hear only one man never have to prove anything. They learn to agree with him, and the day he goes wrong, they go with him.
+
+<!-- ED2:END -->
+
+<!-- ED2:START "Requiring baptism to join" objection, added in the Second Edition, December 2026 -->
+
+*The next objection is new in the upcoming Second Edition.*
+
+**"You can't be a member here until you've been baptized."**
+
+Nearly every Baptist church says it, and some of them mean their own water. A man can come in resting in Christ, baptized years ago by somebody else, and he'll be told that it didn't count.
+
+I've already said what I think of the membership (it's a formality) and of the water (I'm for it, Chapter 22). This puts the two together. A church takes a ceremony that God commanded and makes it the door to a list that He didn't.
+
+The verse they bring is a good one:
+
+*"Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls."* (Acts 2:41)
+
+They say that the order settles it: believe, be baptized, be added. But read down six verses and see who did the adding. *"And the Lord added to the church daily such as should be saved"* (2:47). Nobody voted. There wasn't a roll to put them on. They were baptized because they already belonged to Him.
+
+Then look at the house of Cornelius. The Holy Ghost fell on those people while Peter was still talking. They were in the body before anybody had found any water, and Peter asked, *"Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?"* (Acts 10:47). He used the Spirit to argue for the water. These churches use the water to decide about the Spirit's people. When the brethren in Jerusalem complained, Peter said, *"What was I, that I could withstand God?"* (11:17).
+
+I'm not telling anybody to skip it. If a believer has never been baptized, I'd ask him why, and I'd open the Bible with him, and I'd be glad to go down to the water with him. But I'd do it as his brother. He wouldn't have to get wet to become one.
+
+I said this on my forum in 2005: *"Participation in a local ekklesia has nothing to do with whether or not a person has been baptized."*[^c23-brandan-membership] John Bunyan got there more than three hundred years ahead of me. He believed that baptism was for believers, and his church in Bedford still took in people who disagreed. He wouldn't let water be "the Door, the Bolt, the Bar" between one righteous man and another (Appendix A5). Baptists and Congregationalists have both claimed him ever since. When somebody asked him what he was, he said, "I would be, and hope I am, a Christian," and he said that the party names came "from hell and Babylon."[^c23-bunyan]
+
+Paul tells us how to receive each other: *"Wherefore receive ye one another, as Christ also received us to the glory of God"* (Romans 15:7). How did Christ receive you? Do it like that.
 
 <!-- ED2:END -->
 
