@@ -65,6 +65,26 @@ The covenant precedes the ceremony (Chapter 10). The substance is still there ev
 
 The Spirit prepares His people their entire lives before they actually believe (Chapter 16). The grammar stage, the loading of data, may take decades. You do not know what frame your son is in. You do not know what the Spirit is loading underneath the surface, beneath awareness, in the firmware your son cannot inspect. You cannot see the filmstrip from above. You can only see the frame you are in. And in this frame, your son does not believe. But the Author who wrote this frame also wrote the next one. And the next. And the one after that. And if your son is elect, the firmware flash is coming. It was decreed before the foundation of the world. And your prayers for him are part of the means the Author ordained to bring it about. Pray. Wait. And trust the Author who sees the whole strip.
 
+<!-- ED2:START "On Being Angry" section, added in the Second Edition, December 2026 -->
+
+## On Being Angry
+
+*This section is new in the upcoming Second Edition.*
+
+**"I'm so angry I can't see straight."**
+
+*"Surely the wrath of man shall praise thee: the remainder of wrath shalt thou restrain."* (Psalm 76:10)
+
+There's more anger in you than you've let out. You know that. You had the words in your mouth and didn't say them. You had your hand on the door and you stopped. You've probably thought that you did that.
+
+God held it. He wrote the anger that He means to use, and He keeps the rest. That means that it can't get away from Him, even when it feels like it's about to get away from you. None of this excuses a man whose family is afraid of him, and if you're the one who's afraid, get somewhere safe (Appendix A7).
+
+What they did was real. You don't have to calm down before you talk to Him about it. Jonah was so mad that he wanted to die, and he said so to God's face, and God kept talking to him (Jonah 4:9).
+
+So tell Him. Then leave the man who did it with Him, too. *"Vengeance is mine; I will repay, saith the Lord"* (Romans 12:19). You can put it down tonight. He won't lose it.
+
+<!-- ED2:END -->
+
 ## On Forgiving Someone Who Will Not Apologize
 
 **"They hurt me and they don't even care."**

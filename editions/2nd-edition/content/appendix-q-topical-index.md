@@ -1715,7 +1715,7 @@ Note: The author signs no confession (Preface, App. A5). All major confessions a
 
 - **Alcohol and drug use (pastoral, the mastery principle)** -- App. A7
 
-- **Anger** -- Ch. 17 (old firmware channel)
+- **Anger** -- Ch. 17 (old firmware channel), Ch. 30, App. A11
 
 - **Animals in the framework (ontology, rendering states, eating meat, reverence)** -- App. A1
 

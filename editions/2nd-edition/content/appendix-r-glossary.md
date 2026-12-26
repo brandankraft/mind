@@ -29,7 +29,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Abuse (in marriage).** A husband who hits his wife, controls her, cuts her off from her friends, or makes her afraid has no claim on her submission. Christ comes first, and He never told her to submit to that. The book calls it grievous sin when pastors send women back to it. See Complementarianism, Non-covenant marriage, and Appendix A7. *New in the upcoming Second Edition.*
+**Abuse (in marriage).** A husband who hits his wife, controls her, cuts her off from her friends, or makes her afraid has no claim on her submission. Christ comes first, and He never told her to submit to that. The book calls it grievous sin when pastors send women back to it. See Complementarianism, Non-covenant marriage, Anger, and Appendix A7. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -127,7 +127,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Amygdala.** A small part of the brain on each side that notices danger and strong feeling in an instant, before you've had time to think. It's why your heart jumps before you know what the noise was. It is hardware, like the rest of the brain, and the framework matches its work to the firmware, because it acts beneath awareness. See Firmware, Three channels to the conscious mind, and Appendix E. *New in the upcoming Second Edition.*
+**Amygdala.** A small part of the brain on each side that notices danger and strong feeling in an instant, before you've had time to think. It's why your heart jumps before you know what the noise was. It is hardware, like the rest of the brain, and the framework matches its work to the firmware, because it acts beneath awareness. See Firmware, Three channels to the conscious mind, Anger, and Appendix E. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -220,6 +220,12 @@ This glossary defines the key terms used throughout this book, including both tr
 <!-- ED2:START -->
 
 **Angelos.** Greek, "messenger." It can mean an angel or a man with a message. The framework says that *"the angels that sinned"* (2 Peter 2:4) were false teachers. See Angelology, Lucifer myth, Chapter 13, and Appendix A2. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Anger.** What rises in a person who has been wronged, or thinks that he has. It comes before he has decided anything, and Scripture says, *"Be ye angry, and sin not"* (Ephesians 4:26). The framework says that God wrote the anger He means to use and holds back the rest (Psalm 76:10). A believer can bring all of it to God, as Jonah did, and leave the other man with Him. None of this excuses someone whose family is afraid of him. See Forgiveness, Wrath of God, Abuse (in marriage), Limbic system, Chapters 17 and 30, and Appendix A11. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1933,7 +1939,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Forgiveness.** Letting go of what is owed. God forgives His people for His own sake (Isaiah 43:25), and the debt was paid by Christ. A believer who forgives isn't saying that the wrong was all right. He is giving up a debt that God has already dealt with, as Joseph did: *"ye thought evil against me; but God meant it unto good"* (Genesis 50:20). See Justification from eternity, Confession of sin, Love of enemies, Chapter 15, and Appendix A11. *New in the upcoming Second Edition.*
+**Forgiveness.** Letting go of what is owed. God forgives His people for His own sake (Isaiah 43:25), and the debt was paid by Christ. A believer who forgives isn't saying that the wrong was all right. He is giving up a debt that God has already dealt with, as Joseph did: *"ye thought evil against me; but God meant it unto good"* (Genesis 50:20). See Justification from eternity, Confession of sin, Love of enemies, Anger, Chapter 15, and Appendix A11. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -2257,7 +2263,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Grief.** Sorrow over a loss. The framework says that believing God ordained it doesn't make it hurt less, and that tears aren't a lack of faith. Jesus wept. A believer who has died is with the Lord, and God hasn't stopped thinking of him. See Intermediate state, Resurrection, Suffering, and Appendices A10 and A11. *New in the upcoming Second Edition.*
+**Grief.** Sorrow over a loss. The framework says that believing God ordained it doesn't make it hurt less, and that tears aren't a lack of faith. Jesus wept. A believer who has died is with the Lord, and God hasn't stopped thinking of him. See Intermediate state, Resurrection, Suffering, Anger, and Appendices A10 and A11. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3189,7 +3195,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Limbic system.** An older name for the parts deep in the brain that deal with feeling and memory, including the amygdala and hippocampus. See Operating system and Appendix E. *New in the upcoming Second Edition.*
+**Limbic system.** An older name for the parts deep in the brain that deal with feeling and memory, including the amygdala and hippocampus. See Operating system, Anger, and Appendix E. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -3247,7 +3253,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Love of enemies.** Christ's command in Matthew 5:44. God hates the reprobate and knows who they are. The believer doesn't know, so he does good to every man as though he may be one of God's elect. It requires kindness. It doesn't require him to tell a man that God loves him, or to trust a man who harms him. See Common bounty, Reprobation / the reprobate, Appendix A10, and Chapter 19. *New in the upcoming Second Edition.*
+**Love of enemies.** Christ's command in Matthew 5:44. God hates the reprobate and knows who they are. The believer doesn't know, so he does good to every man as though he may be one of God's elect. It requires kindness. It doesn't require him to tell a man that God loves him, or to trust a man who harms him. See Common bounty, Reprobation / the reprobate, Anger, Appendix A10, and Chapter 19. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -4425,7 +4431,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Protoevangelium of James.** A second-century apocryphal gospel, outside the canon, the historical source of the doctrine of Mary's perpetual virginity. Jerome later attributed the doctrine to second-century fathers, though no manuscript evidence supports the claim. Cited as the textbook case of tradition manufacturing dogma with no scriptural root. See Perpetual virginity of Mary, Sola Scriptura, Apocrypha, and Foreword.
 
-**Providence.** God's active sustaining and directing of all events. Not watching the machine run, but thinking the machine into existence at every instant. See Decree, Concursus, Secondary causes, Providential grace, and Chapter 5.
+**Providence.** God's active sustaining and directing of all events. Not watching the machine run, but thinking the machine into existence at every instant. See Decree, Concursus, Secondary causes, Providential grace, Anger, and Chapter 5.
 
 **Providential grace.** One of two sub-types of prevenient grace. The grace by which the Spirit orders the circumstances of the elect's life to bring them under the means of grace at the appointed time. Car breakdowns, conversations overheard, books recommended, doors closed and opened. Not saving grace in itself, but saving grace's delivery mechanism. Distinguished from preparatory grace. See Prevenient grace and Appendix A3.
 
@@ -5805,7 +5811,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Wrath of God.** God's holy anger against sin, really poured out. It never rested on His elect. It was always on Christ in their place, and the cross showed it. The reprobate bear their own, each according to his sins and the light he had, and it ends when the account is paid. God isn't reluctant about it: He is *"willing to shew his wrath, and to make his power known"* (Romans 9:22). See Propitiation, Common wrath, Two-consequences position, and Chapters 15 and 28. *New in the upcoming Second Edition.*
+**Wrath of God.** God's holy anger against sin, really poured out. It never rested on His elect. It was always on Christ in their place, and the cross showed it. The reprobate bear their own, each according to his sins and the light he had, and it ends when the account is paid. God isn't reluctant about it: He is *"willing to shew his wrath, and to make his power known"* (Romans 9:22). See Propitiation, Common wrath, Two-consequences position, Anger, and Chapters 15 and 28. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

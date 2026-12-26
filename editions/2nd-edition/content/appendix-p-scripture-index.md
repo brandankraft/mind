@@ -450,6 +450,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Psalm 62:2 - App. A3 (Ed. 2)
 - Psalm 68:5-6 - App. A7
 - Psalm 73:24 - App. A6 (Ed. 2)
+- Psalm 76:10 - App. A11 (Ed. 2)
 - Psalm 89:34 - Ch. 2
 - Psalm 90:2 - Ch. 2, Ch. 6 (Ed. 2), Ch. 13 (Ed. 2), App. A1
 - Psalm 91:4 - App. A1 (Ed. 2)
@@ -704,6 +705,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 
 - Jonah 2:9 - Ch. 11 (Ed. 2)
 - Jonah 3:10 - App. A1 (Ed. 2)
+- Jonah 4:9 - App. A11 (Ed. 2)
 - Jonah 4:11 - App. A1 (Ed. 2)
 
 **Micah**
@@ -1501,7 +1503,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 12:13 - App. A5 (Ed. 2)
 - Romans 12:15 - App. A5 (Ed. 2), App. A10
 - Romans 12:18 - App. A8 (Ed. 2)
-- Romans 12:19 - App. A8
+- Romans 12:19 - App. A8, App. A11 (Ed. 2)
 - Romans 12:20 - App. A10 (Ed. 2)
 - Romans 13:1 - App. A8
 - Romans 13:1-4 - App. A8
