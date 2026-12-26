@@ -230,7 +230,7 @@ He did. "Love God and do what you will."[^c21-augustine] And Augustine was right
 
 *The next objection is new in the upcoming Second Edition.*
 
-**"Jesus said, 'let him deny himself, and take up his cross.' How does that square with 'do as you please'?"**
+**"Jesus said, 'let him deny himself, and take up his cross.' That doesn't square with 'do as you please.'"**
 
 I believe that verse, and I've written about it. In 2021 I wrote an article called "All Sheep Have a Home!" I had moved my family hundreds of miles to sit under the gospel, and it had cost us. I asked, "Where in the Scriptures are we told to make sure that our brief lives in this world are to be as comfortable as possible?" I still stand by every word of that.
 

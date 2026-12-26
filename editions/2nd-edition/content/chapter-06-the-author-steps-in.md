@@ -590,7 +590,7 @@ The Greek three that looks most like it belongs to Plotinus, and he was born mor
 
 *The next objection is new in the upcoming Second Edition.*
 
-**"Isn't the Trinity like water, ice and steam?"**
+**"The Trinity is like water, ice and steam."**
 
 Many of us learned that one in Sunday school, and it teaches an error I answered above. A cup of water takes turns. It's ice, then it's water, then it's steam. That's modalism. Others use an egg, with its shell, its white and its yolk, and that has the opposite problem. The shell is only part of an egg, and the Son isn't part of God. Every picture from creation breaks somewhere, because nothing in creation is like Him. *"To whom then will ye liken God?"* (Isaiah 40:18).
 
@@ -636,19 +636,19 @@ The Author doesn't enter the story through the story's normal mechanisms. A char
 
 *The next five objections are new in the upcoming Second Edition.*
 
-**"Couldn't the universe itself be the thing that exists without a cause?"**
+**"The universe itself could be the thing that exists without a cause."**
 
 The universe changes. Stars are born and die, and everything in it is in motion. The truths we have been talking about don't change, and they have to be held in a mind, and the universe is not a mind. Matter cannot know itself. It cannot turn back on itself and say *I AM*. A universe that just exists for no reason is a brute fact, and a brute fact is not an answer. It is the absence of one.
 
-**"If God is a thought in His own mind, doesn't that make Him just an idea?"**
+**"If God is a thought in His own mind, then He's just an idea."**
 
 No. It makes Him the one idea that is also the One having it. An idea in your mind is less than you, because you could stop thinking it. God's knowledge of Himself is not less than God. It is God, fully present to Himself. That is why He can say *I AM*. An idea can't say anything. A Mind can.
 
-**"Isn't this pantheism? Isn't everything just God?"**
+**"This is pantheism. Everything is just God."**
 
 No. God thinks the world, and the world is not God. He thinks Himself, and He is God. The sentence gives us the line between them: every creature is a thought whose Thinker is Someone else, and God alone is the thought whose Thinker is Himself. The Author is not the book.
 
-**"Why should I believe this Mind is the God of the Bible?"**
+**"Even if there is an eternal Mind, nothing says it's the God of the Bible."**
 
 The argument can take you to the door. It can show you that there must be an eternal, self-knowing Mind, and that nothing else will carry the weight. It cannot open the door. The Son opens it, *"to whomsoever the Son will reveal him"* (Matthew 11:27). The name of the Mind is something He tells, and He told it at the bush, and He told it again in a body in Nazareth.
 

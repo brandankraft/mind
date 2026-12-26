@@ -189,7 +189,7 @@ And particular redemption is the only view that takes "It is finished" seriously
 
 *The next four paragraphs are new in the upcoming Second Edition.*
 
-The same chapter of Hebrews calls the covenant a will.
+Hebrews 9 also calls the covenant a will.
 
 *"And for this cause he is the mediator of the new testament, that by means of death, for the redemption of the transgressions that were under the first testament, they which are called might receive the promise of eternal inheritance. For where a testament is, there must also of necessity be the death of the testator. For a testament is of force after men are dead."* (Hebrews 9:15-17)
 
@@ -281,7 +281,7 @@ The elect experienced the *consequences* of being in a fallen world: ignorance o
 
 *The next objection is new in the upcoming Second Edition.*
 
-**"If God never condemned me, why does 1 John 1:9 tell me to confess my sins and be forgiven?"**
+**"1 John 1:9 tells us to confess our sins and be forgiven. If God never condemned us, there's nothing to forgive."**
 
 Look at the first psalm I quoted in this chapter. *"Blessed is the man unto whom the LORD imputeth not iniquity"* is Psalm 32:2. Three verses later the same man says, *"I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin"* (32:5). David put both of them in one song, and he didn't see a problem. The verdict was settled before the world began, and when he confessed, he heard it. Appendix A10 takes this up in "On Confessing Our Sins."
 
@@ -291,9 +291,9 @@ Look at the first psalm I quoted in this chapter. *"Blessed is the man unto whom
 
 *The next objection is new in the upcoming Second Edition.*
 
-**"If the elect were justified from eternity, why does Christ still intercede for them?"**
+**"If the elect were justified from eternity, Christ has no reason to intercede for them."**
 
-He does, and Scripture says so twice.
+But He does intercede, and Scripture says so twice.
 
 *"He is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them."* (Hebrews 7:25)
 

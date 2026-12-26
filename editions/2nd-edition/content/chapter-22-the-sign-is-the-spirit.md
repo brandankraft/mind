@@ -103,7 +103,7 @@ And that ambiguity is the tell. God didn't make the mode clear because the mode 
 
 *The next three paragraphs are new in the upcoming Second Edition.*
 
-The same goes for the person who was sprinkled as a baby and believed later, and for the one who was baptized in a Roman or Orthodox church. Should they be baptized again? Let the conscience decide. It's water. In 2005 I wrote on my forum, "I believe water baptism should not be a major issue," and I said that a believer who was sprinkled as an infant and baptized after he believed hasn't been rebaptized at all: "The person was baptized for the first time." Some Baptist churches won't receive a member until he's been baptized in their own water, and I said then, "I do not believe in this practice."[^c22-brandan-rebaptism] Other believers look back at the water they were given as children and leave it alone. Either way, the Spirit already baptized every one of them into the one body (1 Corinthians 12:13), and that baptism is never repeated.
+Then there's the person who was sprinkled as a baby and believed later, and the one who was baptized in a Roman or Orthodox church. Should they be baptized again? Let the conscience decide. It's water. In 2005 I wrote on my forum, "I believe water baptism should not be a major issue," and I said that a believer who was sprinkled as an infant and baptized after he believed hasn't been rebaptized at all: "The person was baptized for the first time." Some Baptist churches won't receive a member until he's been baptized in their own water, and I said then, "I do not believe in this practice."[^c22-brandan-rebaptism] Other believers look back at the water they were given as children and leave it alone. Either way, the Spirit already baptized every one of them into the one body (1 Corinthians 12:13), and that baptism is never repeated.
 
 I know the question from the inside. I was baptized when I was about ten, after I made a profession of faith and went through a class. In my senior year of high school I was into New Age teaching for a little while, and I dropped it in my first year of college. In 2002 I asked my forum, "should I be rebaptized?" I explained why I was asking: "I'm not really sure when I came to saving faith."[^c22-brandan-2002] I still don't know the day the Spirit flashed my firmware. I don't need to know it. He did it, and He didn't need the water to do it.
 
@@ -133,7 +133,7 @@ And that's where we should be. Not abandoning water baptism. Not despising it. B
 
 *The next paragraph is new in the upcoming Second Edition.*
 
-Bob Higby drew the line carefully. "Although the practice of infant water baptism in Christian circles no doubt originated much earlier," he wrote, "the notion of a universal and mandatory baptism of the seed of all Christian parents began with state-church rule under Constantine."[^c22-bob] The record bears him out. Around the year 200 Tertullian was still arguing that "the delay of baptism is preferable; principally, however, in the case of little children."[^c22-tertullian] Constantine himself wasn't baptized until he lay dying in 337, believing, Eusebius says, that his soul would be purified of its errors "through the efficacy of the mystical words and the salutary waters of baptism."[^c22-constantine] Within a century of his death it was the church's rule. In 418 a council at Carthage cursed anyone who "denies that infants newly from their mother's wombs should be baptized," because they are baptized "for the remission of sins."[^c22-carthage] Once the church and the state were joined, the magistrate enforced the rule, and a thousand years later Zurich drowned a man for baptizing believers (Appendix A8).
+Mandatory infant baptism came later still, and Bob Higby was careful about when. "Although the practice of infant water baptism in Christian circles no doubt originated much earlier," he wrote, "the notion of a universal and mandatory baptism of the seed of all Christian parents began with state-church rule under Constantine."[^c22-bob] The record bears him out. Around the year 200 Tertullian was still arguing that "the delay of baptism is preferable; principally, however, in the case of little children."[^c22-tertullian] Constantine himself wasn't baptized until he lay dying in 337, believing, Eusebius says, that his soul would be purified of its errors "through the efficacy of the mystical words and the salutary waters of baptism."[^c22-constantine] Within a century of his death it was the church's rule. In 418 a council at Carthage cursed anyone who "denies that infants newly from their mother's wombs should be baptized," because they are baptized "for the remission of sins."[^c22-carthage] Once the church and the state were joined, the magistrate enforced the rule, and a thousand years later Zurich drowned a man for baptizing believers (Appendix A8).
 
 <!-- ED2:END -->
 
@@ -181,7 +181,7 @@ He did, and He went on: *"but he that believeth not shall be damned"* (Mark 16:1
 
 *The next objection is new in the upcoming Second Edition.*
 
-**"Paul speaks of people 'baptized for the dead.' The Mormons do it in their temples. Doesn't that make baptism do something?"**
+**"Paul speaks of people 'baptized for the dead,' and the Mormons do it in their temples. So baptism must do something."**
 
 Read who Paul says does it.
 
