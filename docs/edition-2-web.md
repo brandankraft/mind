@@ -111,9 +111,7 @@ About the Author has a hand edit on the live site (the inthemindofgod.com/contac
 link). A full copy would rewrite about 44 pages for no content reason. The
 `ix-`/`glx-` anchor ids in untouched pages were verified identical between
 builds. The script re-checks that every time and stops if any anchor misses.
-About 42 "legacy heading misses" are normal and pre-existing: the old
-Scripture-index linker points at heading ids that never existed, and those links
-land at page top.
+There should be 0 heading misses too since 2026-12-26 (`transform_scripture_links.py`).
 
 If the script reports `!! <page> changed outside the Edition 2 set`, that's drift.
 Stop and look before deploying.
@@ -297,9 +295,9 @@ topical-index (`.topical-index > ul > li`) filters, and neither is wrapped.
   before print).
 - Edition 2 PDF/EPUB are on hold (~2030). When they come, decide how print
   marks ED2 material; nothing renders the markers there today.
-- The legacy Scripture-index linker anchors by **book name** (it finds the first
-  section citing that book), so many non-Ed. 2 references land in the wrong
-  section or on missing ids. This is pre-existing and Edition 1 behaves the same.
-  The Ed. 2 refs are retargeted correctly by the label transform.
+- (Fixed 2026-12-26.) The legacy Scripture-index linker anchored by **book name**, so about 700 of 1,240 First Edition
+  links opened the wrong section. `engine/transforms/transform_scripture_links.py` now runs last in the web build and sends
+  every link to the section that cites the verse. The build prints `scripture index links: N, M corrected, 0 not found`;
+  a verse named there is in the index and not in the text.
 - `docs/deploy.md` still describes the old PristineGrace deploy path. The web
   reader's home is inthemindofgod.com now (pristinegrace.org/mind 301s there).

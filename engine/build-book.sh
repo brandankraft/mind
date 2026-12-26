@@ -982,6 +982,10 @@ with open(idx_file, 'w') as f:
         # edition without ED2 markers (the First Edition).
         python3 "$SCRIPT_DIR/transforms/transform_edition_labels.py" "$POST_BUILD_DIR" >&2
 
+        # Scripture Index: every link opens the section that cites the verse. It
+        # reads the Ed. 2 regions and marks set above, so it comes after them.
+        python3 "$SCRIPT_DIR/transforms/transform_scripture_links.py" "$POST_BUILD_DIR" >&2
+
         # Add more post-build transforms here as needed
 
         echo -e " ${GREEN}done${NC}"
