@@ -425,7 +425,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Baptismal regeneration.** The doctrine (rejected in this book) that water baptism is the means by which a person is regenerated or saved. Materialism applied to salvation: the visible producing the invisible. See Baptizo, Spirit baptism, Regeneration, Campbellism, and Chapter 22.
 
-**Baptizo.** Greek word translated "baptize." Its meaning is debated across traditions. In the framework, the mode of water baptism is a matter of conscience because the water is not the covenantal sign. The Spirit is. See Spirit baptism, Submersionism, Ceremony, Credobaptism, Holy water, and Chapter 22.
+**Baptizo.** Greek word translated "baptize." Its meaning is debated across traditions. In the framework, the mode of water baptism is a matter of conscience because the water is not the covenantal sign. The Spirit is. See Spirit baptism, Submersionism, Ceremony, Credobaptism, Holy water, Church membership, and Chapter 22.
 
 <!-- ED2:START -->
 
@@ -577,7 +577,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Body of Christ.** Paul's name for the church: *"For as the body is one, and hath many members... so also is Christ"* (1 Corinthians 12:12). The Spirit puts a person into it when He gives him life. No card, class, or vote does that. Every member has something to do, and a meeting where one man does everything leaves most of the body sitting still. See Participatory ecclesiology, *Ekklesia*, Union with Christ, and Chapter 23. *New in the upcoming Second Edition.*
+**Body of Christ.** Paul's name for the church: *"For as the body is one, and hath many members... so also is Christ"* (1 Corinthians 12:12). The Spirit puts a person into it when He gives him life. No card, class, or vote does that. Every member has something to do, and a meeting where one man does everything leaves most of the body sitting still. See Participatory ecclesiology, *Ekklesia*, Union with Christ, Church membership, and Chapter 23. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -669,7 +669,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Bunyan, John.** English preacher (1628-1688) and author of *The Pilgrim's Progress*. He sat twelve years in the Bedford jail because he preached without permission. He thought that infant baptism was wrong, and he still shared the Supper with people who believed in it: "I will not let Water-baptism be the Rule, the Door, the Bolt, the Bar, the Wall of Division between the Righteous, & the Righteous." See Paedobaptism, Closed communion, Nonconformists, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
+**Bunyan, John.** English preacher (1628-1688) and author of *The Pilgrim's Progress*. He sat twelve years in the Bedford jail because he preached without permission. He thought that infant baptism was wrong, and he still shared the Supper with people who believed in it: "I will not let Water-baptism be the Rule, the Door, the Bolt, the Bar, the Wall of Division between the Righteous, & the Righteous." See Paedobaptism, Closed communion, Nonconformists, Church membership, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -825,13 +825,19 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Church.** See *Ekklesia*, *Kuriakon*, Ecclesiology, Body of Christ, Visible and invisible church, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
+**Church.** See *Ekklesia*, *Kuriakon*, Ecclesiology, Body of Christ, Visible and invisible church, Church membership, Chapter 23, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
 <!-- ED2:START -->
 
-**Church discipline.** What the church does when a brother sins and won't turn from it. Christ gave the steps in Matthew 18: go to him alone, then with one or two others, and then tell the church. The whole body does this, and it doesn't take a pastor to begin it. The goal is to get him back: *"if he shall hear thee, thou hast gained thy brother"* (Matthew 18:15). See Gatekeeping, Keys of the kingdom, Excommunication, and Appendix A5. *New in the upcoming Second Edition.*
+**Church discipline.** What the church does when a brother sins and won't turn from it. Christ gave the steps in Matthew 18: go to him alone, then with one or two others, and then tell the church. The whole body does this, and it doesn't take a pastor to begin it. The goal is to get him back: *"if he shall hear thee, thou hast gained thy brother"* (Matthew 18:15). See Gatekeeping, Keys of the kingdom, Excommunication, Church membership, and Appendix A5. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
+<!-- ED2:START -->
+
+**Church membership.** Being on the roll of a local congregation, usually after a class, a vote, or a baptism. The framework calls it a formality. The Spirit puts a believer in the body of Christ when He gives him life, and no card, vote, or water is needed for that (1 Corinthians 12:13). A church may keep a list to look after its building and its money. It has no right to make the list a gate. See Body of Christ, Church, Baptizo, Closed communion, Gatekeeping, and Chapters 22 and 23. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -883,7 +889,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Closed communion.** The practice of keeping believers from the Lord's Supper unless they belong to the right church or were baptized the right way. Rejected. It is the Lord's table, and it is not ours to guard. A preacher says plainly who the Supper is for, each man examines himself, and Christ deals with the impostor. Church discipline is a separate matter. See Gatekeeping, Agape feast, Chapter 10, and Appendix A5. *New in the upcoming Second Edition.*
+**Closed communion.** The practice of keeping believers from the Lord's Supper unless they belong to the right church or were baptized the right way. Rejected. It is the Lord's table, and it is not ours to guard. A preacher says plainly who the Supper is for, each man examines himself, and Christ deals with the impostor. Church discipline is a separate matter. See Gatekeeping, Agape feast, Church membership, Chapter 10, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1087,7 +1093,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Credobaptism.** The practice of baptizing only people who profess faith. Baptists hold it against the baptizing of infants. The framework says that both sides miss the point when they fight over the water, because the baptism that saves is the Spirit's. See Baptizo, Paedobaptism, Spirit baptism, and Chapter 22. *New in the upcoming Second Edition.*
+**Credobaptism.** The practice of baptizing only people who profess faith. Baptists hold it against the baptizing of infants. The framework says that both sides miss the point when they fight over the water, because the baptism that saves is the Spirit's. See Baptizo, Paedobaptism, Spirit baptism, Church membership, and Chapter 22. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -1467,7 +1473,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 **Eisegesis.** Reading a meaning into the text that is not there, the opposite of exegesis. The framework charges much of tradition with eisegesis where it imports a Platonic floor or a threefold division Paul never makes, reading the costume onto the text rather than out of it. See Exegesis, Hermeneutics, Costume (Platonic), Tripartite division of the law, and Appendix N.
 
-**Ekklesia.** Greek word translated "church." It means a called-out, participatory assembly, not a building. The English word "church" comes from kuriakon (the Lord's house), a mistranslation that shifted the concept from participation to location. See *Kuriakon*, Synagoge, Participatory ecclesiology, and Chapter 23.
+**Ekklesia.** Greek word translated "church." It means a called-out, participatory assembly, not a building. The English word "church" comes from kuriakon (the Lord's house), a mistranslation that shifted the concept from participation to location. See *Kuriakon*, Synagoge, Participatory ecclesiology, Church membership, and Chapter 23.
 
 <!-- ED2:START -->
 
@@ -2041,7 +2047,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Gatekeeping.** The practice of standing at the door of fellowship and deciding who belongs to Christ based on doctrinal vocabulary rather than fruit. Distinguished from heresy hunting (which is offensive -- going out to find error) in that gatekeeping is defensive -- controlling who gets in. The framework rejects both. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. The Spirit has root access. The gatekeeper does not. See Heresy hunting, Shibboleth, *Doctrinal regeneration*, Tolerant Calvinist, Nativity scene, Chapter 30, and Appendix A10.
+**Gatekeeping.** The practice of standing at the door of fellowship and deciding who belongs to Christ based on doctrinal vocabulary rather than fruit. Distinguished from heresy hunting (which is offensive -- going out to find error) in that gatekeeping is defensive -- controlling who gets in. The framework rejects both. The test is "who are you resting in?" (Chapter 30), not a doctrinal exam. The Spirit has root access. The gatekeeper does not. See Heresy hunting, Shibboleth, *Doctrinal regeneration*, Tolerant Calvinist, Nativity scene, Church membership, Chapter 30, and Appendix A10.
 
 <!-- ED2:START -->
 
@@ -3101,7 +3107,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Landmarkism.** A movement among Baptists in the South in the 1850s, led by J. R. Graves, which taught that only Baptist churches are true churches and that they go back in an unbroken line to the apostles. Rejected. See Trail of Blood, The, Apostolic succession, and Appendix A5. *New in the upcoming Second Edition.*
+**Landmarkism.** A movement among Baptists in the South in the 1850s, led by J. R. Graves, which taught that only Baptist churches are true churches and that they go back in an unbroken line to the apostles. Rejected. See Trail of Blood, The, Apostolic succession, Church membership, and Appendix A5. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 
@@ -5659,7 +5665,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:START -->
 
-**Visible and invisible church.** The common distinction between the organized church on earth and the whole number of the elect. The framework rejects it as an invention. Scripture knows one church, the body of Christ, made up of every regenerate believer. See Ekklesia, Ecclesiology, and Chapter 23. *New in the upcoming Second Edition.*
+**Visible and invisible church.** The common distinction between the organized church on earth and the whole number of the elect. The framework rejects it as an invention. Scripture knows one church, the body of Christ, made up of every regenerate believer. See Ekklesia, Ecclesiology, Church membership, and Chapter 23. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
 

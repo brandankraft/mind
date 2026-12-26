@@ -193,7 +193,7 @@ They, not we, and not you. In the very next breath he switches back to himself: 
 
 **"Without baptism, there's no way to join a church."**
 
-Church membership is a formality. You're in the body of Christ by regeneration, not by water or church vote. The thief on the cross was in the body of Christ with no baptism, no church membership, no pastor, no congregation, and no formality of any kind. He was in the body because the Spirit put him there. And that's how every believer enters: through the invisible work of God, not through the visible procedures of men.
+Church membership is a formality (see Chapter 23). You're in the body of Christ by regeneration, not by water or church vote. The thief on the cross was in the body of Christ with no baptism, no church membership, no pastor, no congregation, and no formality of any kind. He was in the body because the Spirit put him there. And that's how every believer enters: through the invisible work of God, not through the visible procedures of men.
 
 **"If the mode doesn't matter, you're undermining the symbolism."**
 

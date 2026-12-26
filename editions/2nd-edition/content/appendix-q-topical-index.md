@@ -1014,6 +1014,8 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Baptism, mode of** -- Ch. 22
 
+- **Baptism required for church membership (rejected)** -- Ch. 22, Ch. 23
+
 - **Baptism of the Holy Spirit** -- Ch. 22, App. A4
 
 - **Baptismal regeneration (rejected)** -- Ch. 10, Ch. 22, App. A1, App. I

@@ -110,6 +110,34 @@ Now, I'm not saying that formal church structures are evil. They serve practical
 
 The institutions of man are flawed. Those six words contain my entire worldview, and they apply to the church as much as they apply to government, business, or any other human organization. The church is the body of Christ. The *institution* of the church is a human structure built around the body. And the structure should serve the body, not replace it.
 
+<!-- ED2:START "On Requiring Baptism to Join" section, added in the Second Edition, December 2026 -->
+
+## On Requiring Baptism to Join
+
+*This section is new in the upcoming Second Edition.*
+
+**"You can't be a member here until you've been baptized."**
+
+Nearly every Baptist church says it, and some of them mean their own water. A man can come in resting in Christ, baptized years ago by somebody else, and he'll be told that it didn't count.
+
+I've already said what I think of the membership (it's a formality) and of the water (I'm for it, Chapter 22). This puts the two together. A church takes a ceremony that God commanded and makes it the door to a list that He didn't.
+
+The verse they bring is a good one:
+
+*"Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls."* (Acts 2:41)
+
+They say that the order settles it: believe, be baptized, be added. But read down six verses and see who did the adding. *"And the Lord added to the church daily such as should be saved"* (2:47). Nobody voted. There wasn't a roll to put them on. They were baptized because they already belonged to Him.
+
+Then look at the house of Cornelius. The Holy Ghost fell on those people while Peter was still talking. They were in the body before anybody had found any water, and Peter asked, *"Can any man forbid water, that these should not be baptized, which have received the Holy Ghost as well as we?"* (Acts 10:47). He used the Spirit to argue for the water. These churches use the water to decide about the Spirit's people. When the brethren in Jerusalem complained, Peter said, *"What was I, that I could withstand God?"* (11:17).
+
+I'm not telling anybody to skip it. If a believer has never been baptized, I'd ask him why, and I'd open the Bible with him, and I'd be glad to go down to the water with him. But I'd do it as his brother. He wouldn't have to get wet to become one.
+
+I said this on my forum in 2005: *"Participation in a local ekklesia has nothing to do with whether or not a person has been baptized."*[^c23-brandan-membership] John Bunyan got there more than three hundred years ahead of me. He believed that baptism was for believers, and his church in Bedford still took in people who disagreed. He wouldn't let water be "the Door, the Bolt, the Bar" between one righteous man and another (Appendix A5). Baptists and Congregationalists have both claimed him ever since. When somebody asked him what he was, he said, "I would be, and hope I am, a Christian," and he said that the party names came "from hell and Babylon."[^c23-bunyan]
+
+Paul tells us how to receive each other: *"Wherefore receive ye one another, as Christ also received us to the glory of God"* (Romans 15:7). How did Christ receive you? Do it like that.
+
+<!-- ED2:END -->
+
 <!-- ED2:START "More Than One Church" section, added in the Second Edition, December 2026 -->
 
 ## More Than One Church
@@ -323,6 +351,10 @@ The following passages speak to the themes of this chapter and are commended to 
 [^c23-reymond-marks]: Robert L. Reymond, *A New Systematic Theology of the Christian Faith*, 2nd ed., revised and updated (Nashville: Thomas Nelson, 1998), chap. 21, "The Attributes and Marks of the Church." *New in the upcoming Second Edition.*
 
 [^c23-brandan-gospel]: Brandan Kraft, post on the Pristine Grace forum, April 12, 2004, thread "Anyone here in a house church?" *New in the upcoming Second Edition.*
+
+[^c23-brandan-membership]: Brandan Kraft, post on the Pristine Grace forum, May 10, 2005, thread "Baptism." *New in the upcoming Second Edition.*
+
+[^c23-bunyan]: John Bunyan, *Peaceable Principles and True* (1674), in *The Works of John Bunyan*, ed. George Offor, https://www.gutenberg.org/ebooks/6047. *New in the upcoming Second Edition.*
 
 [^c23-rippon]: Charles H. Spurgeon, *The Metropolitan Tabernacle: Its History and Work* (London: Passmore and Alabaster, 1876), chap. 5, on John Rippon. *New in the upcoming Second Edition.*
 

@@ -7843,7 +7843,7 @@
     "section": "Chapter 10"
    },
    {
-    "phrase": "Church membership is a formality. You're in the body of Christ by regeneration, not by water or church vote.",
+    "phrase": "You're in the body of Christ by regeneration, not by water or church vote.",
     "section": "Chapter 22"
    },
    {
@@ -75867,6 +75867,18 @@
   "see_also": [
    "Images of Christ",
    "Idolatry"
+  ]
+ },
+ {
+  "term": "Church membership",
+  "sub": "requiring baptism to join",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "You can't be a member here until you've been baptized.",
+    "section": "Chapter 23",
+    "edition": 2
+   }
   ]
  },
  {

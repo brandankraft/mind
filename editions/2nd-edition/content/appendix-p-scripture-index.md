@@ -1243,8 +1243,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 2:37 - App. A5 (Ed. 2)
 - Acts 2:38 - Ch. 9
 - Acts 2:40 - App. A3 (Ed. 2)
-- Acts 2:41 - Ch. 9 (Ed. 2)
+- Acts 2:41 - Ch. 9 (Ed. 2), Ch. 23 (Ed. 2)
 - Acts 2:44-45 - App. A8 (Ed. 2)
+- Acts 2:47 - Ch. 23 (Ed. 2)
 - Acts 3:1 - Ch. 9
 - Acts 3:21 - Ch. 29 (Ed. 2)
 - Acts 4:12 - App. J (Ed. 2)
@@ -1290,9 +1291,9 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Acts 10:37 - App. A9 (Ed. 2)
 - Acts 10:41 - Ch. 29 (Ed. 2), App. A6 (Ed. 2)
 - Acts 10:44 - App. A4 (Ed. 2), App. A5 (Ed. 2)
-- Acts 10:47 - App. A5 (Ed. 2)
+- Acts 10:47 - Ch. 23 (Ed. 2), App. A5 (Ed. 2)
 - Acts 11:14 - App. A9 (Ed. 2)
-- Acts 11:17 - App. A4 (Ed. 2)
+- Acts 11:17 - Ch. 23 (Ed. 2), App. A4 (Ed. 2)
 - Acts 11:18 - Ch. 19 (Ed. 2), App. A1 (Ed. 2), App. A4 (Ed. 2)
 - Acts 12:15 - App. A2 (Ed. 2)
 - Acts 13:2 - App. A10 (Ed. 2)
@@ -1516,7 +1517,7 @@ All Scripture quotations are from the King James Version (KJV). References are l
 - Romans 14:17 - Ch. 21
 - Romans 14:23 - Ch. 21 (Ed. 2), App. A7
 - Romans 15:3 - App. A7 (Ed. 2)
-- Romans 15:7 - App. N (Ed. 2)
+- Romans 15:7 - Ch. 23 (Ed. 2), App. N (Ed. 2)
 - Romans 15:8 - App. A5 (Ed. 2)
 - Romans 15:14 - Ch. 23 (Ed. 2)
 - Romans 16:1 - Ch. 24, Ch. 24 (Ed. 2), App. A5 (Ed. 2)

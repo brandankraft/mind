@@ -242,6 +242,8 @@ Bruce, F. F. *The Canon of Scripture.* Downers Grove: InterVarsity, 1988. On the
 
 <!-- ED2:START -->
 
+Bunyan, John. *Peaceable Principles and True.* 1674. In *The Works of John Bunyan*, edited by George Offor. https://www.gutenberg.org/ebooks/6047. On the name of Christian and the party names. Quoted in Chapter 23. *New in the upcoming Second Edition.*
+
 Bunyan, John. *Differences in Judgment about Water-Baptism, No Bar to Communion.* London: John Wilkins, 1673. His answer to the Baptists who faulted him for sharing the Lord's Supper with believers who differed from him about baptism. Text at Early English Books Online, Text Creation Partnership (A30138). Quoted in Appendix A5, On Who May Come to the Table. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
