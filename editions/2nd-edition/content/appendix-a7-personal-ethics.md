@@ -809,6 +809,8 @@ And I lean against it when the church is gathered. I don't see the New Testament
 
 But you've got a kitchen. In 2003 I wrote that when I think about Christ leading me, "a cold hard sinner," out of captivity, it "makes me want to dance and clap and shout for joy (which I have by the way!)"[^a7-brandan-dance] If you can't do it in front of people, shut the door and do it in front of Him.
 
+**For further study:** Ex. 15:20-21; 2 Sam. 6:14-16; Ps. 30:11-12; Ps. 149:3; Ps. 150:4; Eccl. 3:4; Jer. 31:13; Luke 6:23; Luke 15:25; Acts 3:8; 1 Cor. 14:32; 1 Cor. 14:40.
+
 <!-- ED2:END -->
 
 <!-- ED2:START "On Dirty Words" section, added in the Second Edition, December 2026 -->
@@ -887,6 +889,8 @@ In 2005 I told the forum about ours. It was fake, with fiber optic lights, and I
 
 If your conscience won't let you have one, don't. If you've got one, enjoy it. And Jeremiah already told you what to do if somebody else's tree bothers you: *"Be not afraid of them."*
 
+**For further study:** Ps. 24:1; Ps. 115:4-8; Isa. 40:18-20; Isa. 44:13-20; Jer. 10:1-10; Rom. 14:5-6; 1 Cor. 8:4-8; Col. 2:16-17; 1 Tim. 4:4-5.
+
 <!-- ED2:END -->
 
 <!-- ED2:START "On Nativity Scenes and Crosses" section, added in the Second Edition, December 2026 -->
@@ -910,6 +914,8 @@ I haven't always been this easy about it. In 2002 I told a man on the forum that
 I had started asking a better question by 2024: *"When you see a woman with a cross on a necklace around her neck, do you automatically think she's an idolator?"*[^a7-brandan-necklace] You can't tell by looking. Israel nearly went to war once over an altar that turned out to be a memorial, and all they had to do was ask (Chapter 30). *"For man looketh on the outward appearance, but the LORD looketh on the heart"* (1 Samuel 16:7). You surely can't see it from the road.
 
 So wear the cross or don't. Put up the manger or leave it in the attic. *"Who art thou that judgest another man's servant? to his own master he standeth or falleth"* (Romans 14:4).
+
+**For further study:** Ex. 20:4-5; Ex. 25:18-22; Num. 21:8-9; Josh. 22:10-34; 1 Sam. 16:7; 1 Kings 6:23-29; 2 Kings 18:4; Luke 2:7-16; John 7:24; Rom. 14:1-13.
 
 <!-- ED2:END -->
 
@@ -962,6 +968,8 @@ And some said that God had sent the movie as a delusion on people who didn't lov
 If your conscience tells you not to watch it, don't. That's liberty. When you call it idolatry for everybody else, and judge the ones who wept, that's legalism. It adds a rule that God didn't give, and then it uses the rule to sort people.
 
 I know, because I did it. Then I watched the movie. It made me faint, and I nearly threw up. I've never settled all of that with my theology. I only know that it showed me the wickedness and the cruelty and the shame of the cross, and I thought of my Lord dying for my shame.
+
+**For further study:** Ex. 20:4-5; Ps. 22:1-18; Isa. 52:14; Isa. 53:3-10; Matt. 27:26-50; Luke 23:39-48; Rom. 14:4; 1 Cor. 1:21; Gal. 3:1; Heb. 12:2; 1 Pet. 2:24.
 
 <!-- ED2:END -->
 
