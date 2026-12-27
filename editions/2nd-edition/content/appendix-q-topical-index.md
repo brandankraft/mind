@@ -774,7 +774,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **"The field is Christ"** -- Epilogue
 
-- **Filmstrip analogy (eternity and time)** -- Ch. 2, Ch. 5, Ch. 9, Ch. 21, Ch. 26, Epilogue, App. A10
+- **Filmstrip analogy (eternity and time)** -- Ch. 2, Ch. 5, Ch. 9, Ch. 21, Ch. 26, Epilogue, App. A10, App. T
 
 - **Firmware flash (regeneration)** -- Ch. 9, Ch. 12, Ch. 15, Ch. 16, Ch. 17, Ch. 18, Ch. 21, Ch. 25, Ch. 26, App. A1, App. A3, App. A4, App. A7, App. A9, App. A10, App. A11, App. E, App. G, App. I, App. M
 
@@ -930,7 +930,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Fig leaves (first act of the curator, Genesis 3)** -- Ch. 28
 
-- **Filmstrip (eternity and time)** -- Ch. 2, Ch. 5, Ch. 9, Ch. 21, App. A11
+- **Filmstrip (eternity and time)** -- Ch. 2, Ch. 5, Ch. 9, Ch. 21, App. A11, App. T
 
 - **Firmware flash (regeneration)** -- Ch. 9, Ch. 12, Ch. 15, Ch. 16, Ch. 17, Ch. 18, Ch. 21, Ch. 25, Ch. 26, App. A1, App. A3, App. A4, App. A7, App. A9, App. A10, App. A11, App. E, App. G, App. I, App. M
 
@@ -972,7 +972,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Signature vs. surface (recognition in resurrection)** -- Ch. 29
 
-- **Simulation hypothesis (secular version of idealism)** -- Ch. 1, Ch. 3, App. A11, App. A12, App. G, App. J
+- **Simulation hypothesis (secular version of idealism)** -- Ch. 1, Ch. 3, App. A11, App. A12, App. G, App. J, App. T
 
 - **Sinai overlay** -- Ch. 8
 
@@ -1212,7 +1212,7 @@ This index covers topics substantively discussed in each chapter. Chapter number
 
 - **Shibboleths** -- App. A10
 
-- **Simulation hypothesis** -- Ch. 1, Ch. 3, App. A11, App. A12, App. G, App. J
+- **Simulation hypothesis** -- Ch. 1, Ch. 3, App. A11, App. A12, App. G, App. J, App. T
 
 - **Simulation theory incompatible with materialism and realism** -- Ch. 3, App. A11, App. A12, App. J
 

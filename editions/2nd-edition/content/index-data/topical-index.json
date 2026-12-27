@@ -18605,6 +18605,11 @@
     "phrase": "It never says that a man inside one frame can reach into another",
     "section": "Chapter 10",
     "edition": 2
+   },
+   {
+    "phrase": "But that was the filmstrip of Chapter 2, years before I had the film",
+    "section": "Appendix T",
+    "edition": 2
    }
   ],
   "sub": "the Author sees the whole strip; the character one frame",
@@ -51737,6 +51742,11 @@
     "phrase": "One philosopher did follow the hypothesis all the way down to God",
     "section": "Appendix G",
     "edition": 2
+   },
+   {
+    "phrase": "The idea came to me in 2016",
+    "section": "Appendix T",
+    "edition": 2
    }
   ],
   "see_also": [
@@ -76379,6 +76389,20 @@
   ],
   "see_also": [
    "James, Epistle of"
+  ]
+ },
+ {
+  "term": "Ruler (picture of time)",
+  "edition": 2,
+  "locations": [
+   {
+    "phrase": "Imagine for a moment that time is a big ruler",
+    "section": "Appendix T",
+    "edition": 2
+   }
+  ],
+  "see_also": [
+   "Filmstrip (metaphor)"
   ]
  }
 ]

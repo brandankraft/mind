@@ -930,6 +930,8 @@ Darwin, Charles. Letter to William Graham, July 3, 1881. Darwin Correspondence P
 
 Edwards, Morgan. *Two Academical Exercises on Subjects Bearing the Following Titles; Millennium, Last-Novelties.* Philadelphia, 1788. Text at https://pre-trib.org. A Baptist who put the rapture three and a half years before the millennium. Quoted in Appendix A6, On the Origins of Dispensationalism. *New in the upcoming Second Edition.*
 
+Forbes, Kent, writer and director. *The Simulation Hypothesis.* Documentary film, 2015. https://www.youtube.com/watch?v=pznWo8f020I. Sets Plato against Democritus and argues from quantum physics that matter comes from mind. The author watched it before he wrote his 2018 article. It leaves the Mind without a name. Mentioned in Appendix T. *New in the upcoming Second Edition.*
+
 Fraser, Matt. Interviews in *Miami Living Magazine*, *The List* (two interviews) and *TheaterMania*, on his faith, his family, his "open channel" and the other side; and his books *When Heaven Calls* (2020) and *We Never Die: Secrets of the Afterlife* (2022). Quoted and answered in Appendix A9, On the Psychic Medium. *New in the upcoming Second Edition.*
 
 Goff, Philip. *Galileo's Error: Foundations for a New Science of Consciousness.* New York: Pantheon, 2019. The case for panpsychism, answered in Appendix J, The Oldest Idealists. *New in the upcoming Second Edition.*
