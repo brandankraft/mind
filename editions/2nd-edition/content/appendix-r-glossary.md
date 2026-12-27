@@ -1153,7 +1153,7 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
-**Darby, John Nelson.** Nineteenth-century Plymouth Brethren founder who invented modern dispensationalism and spread the pretribulational rapture. Rejected, and named as the source of the error: the charts, the rebuilt temple, and the secret rapture came to the churches through Darby, not from Scripture -- a system imposed on the text, which displaced the eschatology that had stood for a millennium and a half. See Dispensationalism, Premillennialism, Scofield, C.I., Amillennialism, and Chapter 27 and Appendix A6.
+**Darby, John Nelson.** Nineteenth-century Plymouth Brethren founder who invented modern dispensationalism and spread the pretribulational rapture. Rejected, and named as the source of the error: the charts, the rebuilt temple, and the secret rapture came to the churches through Darby, not from Scripture -- a system imposed on the text, which displaced the eschatology that Protestants had held since the Reformation. See Dispensationalism, Premillennialism, Scofield, C.I., Amillennialism, and Chapter 27 and Appendix A6.
 
 <!-- ED2:START -->
 

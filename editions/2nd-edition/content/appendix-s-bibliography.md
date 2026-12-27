@@ -120,6 +120,8 @@ Augustine. *City of God* (De Civitate Dei). Books XI-XII. Fifth century AD. Syst
 
 Augustine. *City of God* (De Civitate Dei). Book I, chapters 12-13. Translated by Marcus Dods. https://www.newadvent.org/fathers/120101.htm. Says that lying unburied does a Christian no harm, and that the bodies of the dead should be cared for anyway. Quoted in Appendix A6, On Burial and Cremation. *New in the upcoming Second Edition.*
 
+Augustine. *City of God* (De Civitate Dei). Book XX, chapter 9. Translated by Marcus Dods. https://www.newadvent.org/fathers/120120.htm. Takes the thousand years as the present age, and the beast as the ungodly city and the community of unbelievers. Quoted in Chapter 27. *New in the upcoming Second Edition.*
+
 Augustine. *City of God* (De Civitate Dei). Book XXII, chapter 17. Argues that both sexes will rise, and that *given in marriage* can only be said of women. Cited in Appendix N, Costume 24. In the same chapter he holds that marriage itself ends, which this book does not. *New in the upcoming Second Edition.*
 
 <!-- ED2:END -->
