@@ -4,7 +4,8 @@
 The PDF and EPUB are one document, so [Glossary](#glossary-of-terms) works there. On the web each chapter is its own page,
 and the same link points at nothing (How This Book Talks, found by Brandan 2026-12-26). Every href="#id" whose id is not on
 its page, and is on exactly one other page, is pointed at that page: /mind/chapter/<slug>, plus #id unless the id is the
-page's own title. Idempotent. Prints what it changed, and warns about an id no page has.
+page's own title. And a link out of the book (the film in Appendix T, 2026-12-26) opens in a new tab, so nobody loses their place.
+Idempotent. Prints what it changed, and warns about an id no page has.
 
     python3 transform_page_links.py <dir of web html>
 """
@@ -42,5 +43,12 @@ for f, t in pages.items():
         print(f'  page links: {f}: #{i} -> {url}')
         return f'href="{url}"'
     new = re.sub(r'(?<![\w-])href="#([^"]+)"', fix, t)
+
+    def out(m):
+        if 'target=' in m[0]:
+            return m[0]
+        print(f'  page links: {f}: {m[1]} opens in a new tab')
+        return m[0][:-1] + ' target="_blank" rel="noopener">'
+    new = re.sub(r'<a\b[^>]*\bhref="(https?://(?!(?:www\.)?inthemindofgod\.com)[^"]+)"[^>]*>', out, new)
     if new != t:
         open(os.path.join(D, f), 'w', encoding='utf-8').write(new)
