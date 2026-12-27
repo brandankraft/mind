@@ -4453,6 +4453,12 @@ This glossary defines the key terms used throughout this book, including both tr
 
 <!-- ED2:END -->
 
+<!-- ED2:START -->
+
+**Protestant Reformed Churches (PRC / PRCA).** A small Dutch Reformed denomination that began in 1924, when the Christian Reformed Church adopted three points on common grace and put out the ministers who wouldn't accept them. Herman Hoeksema was the best known of those men. These churches deny common grace and the well-meant offer, and they teach that God's covenant is unconditional and made with the elect only. The framework calls them the closest denominational tradition to MCT. It parts with them on infant baptism, faith as a duty, and federal headship, and also on two rules for their members: that a divorced person can't remarry while the first spouse is living, and that a believer can't belong to a labor union. See Hoeksema, Herman, Engelsma, David J., Common grace, Free offer, Duty faith, Paedobaptism, Divorce, Appendix I, and Appendix A8. *New in the upcoming Second Edition.*
+
+<!-- ED2:END -->
+
 **Protoevangelium of James.** A second-century apocryphal gospel, outside the canon, the historical source of the doctrine of Mary's perpetual virginity. Jerome later attributed the doctrine to second-century fathers, though no manuscript evidence supports the claim. Cited as the textbook case of tradition manufacturing dogma with no scriptural root. See Perpetual virginity of Mary, Sola Scriptura, Apocrypha, and Foreword.
 
 **Providence.** God's active sustaining and directing of all events. Not watching the machine run, but thinking the machine into existence at every instant. See Decree, Concursus, Secondary causes, Providential grace, Anger, and Chapter 5.
