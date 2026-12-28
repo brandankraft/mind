@@ -125,7 +125,7 @@ The casting out is the same event described in the Binding and Loosing section o
 
 *"And his tail drew the third part of the stars of heaven, and did cast them to the earth."* (Revelation 12:4)
 
-This is read as Satan taking a third of the angels with him in rebellion. But stars in Revelation are not always angels. In Revelation 1:20, the seven stars are the seven churches. In Revelation 8-9, falling stars represent judgments, not beings. The apocalyptic genre uses stars as symbols for authorities, powers, and luminaries of various kinds.
+This is read as Satan taking a third of the angels with him in rebellion. But stars in Revelation are not always heavenly beings. In Revelation 1:20, the seven stars are *"the angels of the seven churches,"* and the word means messengers, the ones who carried the gospel in those churches. In Revelation 8-9, falling stars represent judgments, not beings. The apocalyptic genre uses stars as symbols for authorities, powers, and luminaries of various kinds.
 
 The "third" is symbolic. Revelation is built on symbolic numbers: seven, twelve, forty-two, 144,000. A literal one-third of the literal angels requires importing a narrative framework that the text does not supply. The vision describes the dragon's destructive influence, using the language of cosmic disruption. It is not a census of heaven's population before and after a rebellion.
 
